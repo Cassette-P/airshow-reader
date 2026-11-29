@@ -1,0 +1,2217 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "46208 at https://www.thisamericanlife.org",
+  "title": "895: Label Maker!",
+  "pub_date": "2026-08-17T00:00:00Z",
+  "duration_sec": 3346,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/895.mp3",
+  "summary_zh": "本期围绕“标签的力量与局限”这一母主题，探讨一个词语如何浓缩、规训甚至支撑人的命运处境。Prologue中，代班主持Tobin Low讲述四十多岁的Sara与Ethan走出长久感情后交往十个月仍拒称“男女朋友”，以卸下沉重预期。三幕故事层层呼应：Act One里，Chana Joffe-Walt记录三十万海地移民的“临时保护身份”（TPS）被终止之际，波士顿养老院模范护工Marie在同事毫不知情中体面站完最后一班岗；Act Two中，脱口秀演员Janet McNamara历时十余年求索终获自闭症确诊并与自我和解；Act Three里，丧妻作家Alfred Jung Lee领悟亡妻最鲜活的生命力不在差异标签而在平凡日常，最幸福的描述莫过于扫描报告上的四个“无异常”。",
+  "key_takeaways_zh": [
+    "Prologue（代班主持：Tobin Low）：各自走出十余年伴侣关系的四十多岁恋人 Sara 与 Ethan 亲密交往十个月却坚持不贴“男女朋友”标签，由此引出本期关于标签如何塑造或束缚人生的母主题。",
+    "Act One: Last Shift（记者：Chana Joffe-Walt）：特朗普政府终止三十余万海地移民的“临时保护身份”（TPS）后，波士顿养老院王牌护工 Marie 在同事毫不知情的职场默契中，与不忍开口的上司共同度过职业生涯的最后一班岗。",
+    "Act Two: Diagnose Me, Maybe?（主持与制作：Tobin Low）：波士顿脱口秀演员 Janet McNamara 因台上眼神习惯屡被观众猜测患有自闭症，她在职场社交危机与两次评估受挫后苦求十余年，终获确诊并在无需言说中体会到被看见的释然。",
+    "Act Three: The Last Description（作者与讲述：Alfred Jung Lee；制作：Diane Wu）：经历丧妻之痛的作家 Alfred Jung Lee 审视人们总以“异于常人之处”描述他人的习惯，发现亡妻真正鲜活的存在藏于凡俗日常，而最令他幸福的描述正是医院扫描报告上的“无异常”。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 9,
+      "title_zh": "Prologue: 拒贴标签",
+      "summary_zh": "刚结束十二年恋情的 Sara 与分居前有十三年婚姻的 Ethan 经朋友撮合交往了十个月，几乎每天联系、彼此扶持度过丧友低谷，却一致决定推迟“我们算什么关系”的谈话。对中年重启感情的两人而言，一旦贴上“男女朋友”的标签便意味着排他优先级与对十岁女儿的郑重交代，而暂不命名反而成了一种诚实而成熟的温柔缓冲。",
+      "quote_en": "Ethan and Sara are your classic example of, let's not put a label on it."
+    },
+    {
+      "start_sec": 311,
+      "title_zh": "Act One: 最后一班岗",
+      "summary_zh": "特朗普政府扫清法律障碍终止海地移民的“临时保护身份”（TPS），令三十余万在美合法工作生活多年的海地人瞬间面临身份清零。记者 Chana Joffe-Walt 来到波士顿一家几乎全由海地裔护工支撑的养老院，跟拍在院工作十二年、深受老人与家属信赖却不知哪天是最后一天上班的王牌护工 Marie。",
+      "quote_en": "The label being assigned in this first story is temporary. It's a label that can feel meaningful and definitive."
+    },
+    {
+      "start_sec": 648,
+      "title_zh": "无人知晓的身份秘密",
+      "summary_zh": "跟拍过程中，其他护士纷纷主动向记者夸赞 Marie 记得每位老人的细微习惯、从不拒绝求助，却无人知晓她正面临离职。在海地裔员工之间，大家出于尊重隐私从不直接打听谁持有 TPS；甚至在最高法院放行终止令当天，Marie 还在下班聚谈时温柔安慰受影响的同事，将自己的同等处境深埋心底。",
+      "quote_en": "But the people she works with don't know her job is ending, or that she's on TPS."
+    },
+    {
+      "start_sec": 1029,
+      "title_zh": "走廊里的无声拉锯",
+      "summary_zh": "由于联邦政府迟迟未给出明确生效日期，养老院管理层周二被迫决定将所有受 TPS 影响的员工移出排班表。主管 Colin 不忍在门口拦住刚上班的 Marie，只能在二楼走廊一圈圈徘徊寻找私下开口的时机，而毫不知情的 Marie 仍一丝不苟地整理推车、给九十四岁老人擦洗换衣，怕主动追问会让不舍得她走的上司难堪。",
+      "quote_en": "I did meet with HR today, and we have made a company-wide decision that at this point we are going to take anyone affected by TPS off the schedule."
+    },
+    {
+      "start_sec": 1511,
+      "title_zh": "十二年荣光与体面谢幕",
+      "summary_zh": "傍晚六点收餐盘时，Colin 终于请 Marie 进屋在翻译协助下谈了七分钟，正式通知将她暂时移出排班表，并允许她自选立刻回家或上完当班。一向低调寡言的 Marie 第一次红着眼眶向记者谈起自己的出色表现——十二年间院方年年为她加薪直至起薪翻倍——随后她擦干情绪，转身回到走廊坚持站完最后一班岗。",
+      "quote_en": "Right now, I won't tell you how much I make, but it's double where I started."
+    },
+    {
+      "start_sec": 1629,
+      "title_zh": "Act Two: 求一纸确诊",
+      "summary_zh": "十五年前，波士顿脱口秀新人 Janet McNamara 下台走进休息室时，因思考忘词时习惯翻眼望天，被俱乐部老板突兀追问是否测过自闭症。她起初把这段插曲编成段子带上舞台博取笑声，不料台下频频有自闭症观众散场后笃定地跑来“认亲”，在精神科医生以“智商不够高不算阿斯伯格综合征”敷衍打发后埋下了长达十余年的疑问。",
+      "quote_en": "And he said, have you ever been tested for autism? And I said, no. I've never considered that I'm autistic before."
+    },
+    {
+      "start_sec": 2080,
+      "title_zh": "因不怕领标错失确诊",
+      "summary_zh": "原本在会计岗位如鱼得水的 Janet 换了一位热衷寒暄与集体会议的新上司，因抗拒无效社交和邮件语气生硬被列入绩效改进计划。为申请独立工位等职场便利，她自费接受为期三天的正式自闭症评估，却仅因“衬衫领标不扎脖子、缺乏感官过敏”而以微弱差距落选，被迫自我怀疑“原来我不是自闭症，只是单纯没礼貌”。",
+      "quote_en": "It's not that I'm rude. It's that I don't understand. It turns out I'm just rude."
+    },
+    {
+      "start_sec": 2400,
+      "title_zh": "终获确诊与无需言说的看见",
+      "summary_zh": "经历十年频繁换工作的内耗，直到一次陪熟悉的孩子看电影时因难以忍受孩子依偎抚摸手臂而崩溃落泪，Janet 才在心理咨询师鼓励下再次求诊并终获确诊。神奇的是，确诊后她在课堂上面对坐了自己固定座位的女同学时，无需亮出诊断标签便坦然表达了真实需求并获得善意让座，生平第一次在不自我攻击的状态下体会到被理解的轻松。",
+      "quote_en": "It's like a different way of feeling seen, even without telling people about the diagnosis."
+    },
+    {
+      "start_sec": 2671,
+      "title_zh": "Act Three: 最后描述",
+      "summary_zh": "作家 Alfred Jung Lee 从自己在锡达拉皮兹机场用“行李太多的亚裔男子”被陌生接机人一眼认出谈起，指出人类切中要害的描述往往聚焦于“偏离常规的差异”。然而在丧偶互助小组里，面对亡故伴侣们的职业与性格标签，乃至抗癌五年间妻子因脱发浮肿而不断变形的遗照，他却困惑于这些差异化的标签根本无法拼凑出一个曾真实活着的人。",
+      "quote_en": "Reflecting on this, it occurred to me that when one describes a person, one is also describing how that person deviates from the norm."
+    },
+    {
+      "start_sec": 3176,
+      "title_zh": "四次“无异常”的至福",
+      "summary_zh": "随着时间推移，亡妻在 Alfred 记忆中愈发鲜活的不再是与众不同的特质，而是像普通人一样浴后裹毛巾、绕开水坑、乘飞机起飞时紧张牵手等凡俗瞬间。全篇最终定格在他此生最幸福的一天：陪伴妻子熬过首年手术与化疗走出医院时，她手中紧握的头、胸、腹、盆腔四项放射科扫描报告上，齐刷刷印着四个无需任何特殊描述的“无异常”。",
+      "quote_en": "The report, for each of the four scans, gives the following descriptions. Unremarkable. Unremarkable. Unremarkable. Unremarkable."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "hit it off",
+      "meaning_zh": "一见如故；初次见面便十分投缘",
+      "note_zh": "地道美式日常习语，形容 Sara 与 Ethan 经共同朋友撮合相识后迅速聊得来并持续约会。",
+      "start_sec": 54
+    },
+    {
+      "term": "the 'what are we?' conversation",
+      "meaning_zh": "“我们算什么关系”的确立关系谈话",
+      "note_zh": "当代美国约会文化标志性表达（常简称 DTR，即 define the relationship），指约会双方正式界定彼此是否为排他性男女朋友的关键对话。",
+      "start_sec": 115
+    },
+    {
+      "term": "husky",
+      "meaning_zh": "（委婉语）敦实的；体型偏壮胖的",
+      "note_zh": "美国童装尺码与家庭日常口语中常用来委婉形容男孩偏胖，代班主持人 Tobin Low 回忆父亲曾当众称他为“husky boy”，令这个标签在他心头烙印多年。",
+      "start_sec": 223
+    },
+    {
+      "term": "Temporary Protected Status (TPS)",
+      "meaning_zh": "临时保护身份",
+      "note_zh": "美国移民法下由行政部门裁量授予战乱或重大灾难国家公民的合法居留与工作许可，虽无绿卡路径且随时可被终止，现实中却常延续十余年。",
+      "start_sec": 326
+    },
+    {
+      "term": "vibes-based",
+      "meaning_zh": "凭感觉决定的；全凭当权者心意摇摆的",
+      "note_zh": "当代美式流行新造词，记者 Chana Joffe-Walt 借此辛辣讽刺 TPS 缺乏客观申诉程序、完全随历任总统政治好恶定夺的荒诞制度属性。",
+      "start_sec": 852
+    },
+    {
+      "term": "call out",
+      "meaning_zh": "（向工作单位）临时请假不来上班",
+      "note_zh": "美国护理、餐饮等轮班制行业高频短语动词（相当于 call in sick），文中指另一位受 TPS 终止影响的护工当天请假未到岗。",
+      "start_sec": 1226
+    },
+    {
+      "term": "green room",
+      "meaning_zh": "演员休息室；后台候场室",
+      "note_zh": "演艺与脱口秀行业通用术语，指剧场或喜剧俱乐部供演员上下台前后休息候场的专门房间。",
+      "start_sec": 1662
+    },
+    {
+      "term": "performance improvement plan",
+      "meaning_zh": "绩效改进计划（职场常简称 PIP）",
+      "note_zh": "美国企业人力资源管理机制，名义上设定考核期帮助员工达标，实务中常被视为解雇前的正式铺垫，Janet 自嘲竟在 PIP 面谈时劝上司“放轻松”。",
+      "start_sec": 1997
+    },
+    {
+      "term": "unremarkable",
+      "meaning_zh": "（医学影像术语）未见异常；无显著病变",
+      "note_zh": "日常英语中意为“平庸无奇”，但在临床放射科报告中代表检查部位完全健康正常，作者借这一语义双关完成了全集最动人的情感升华。",
+      "start_sec": 3191
+    }
+  ],
+  "references": [
+    {
+      "title": "Not Smart Enough",
+      "creator": "Janet McNamara",
+      "category": "media",
+      "note_zh": "Act Two 主人公、脱口秀演员 Janet McNamara 在 YouTube 发布的个人专场喜剧特辑，片名源自早年精神科医生称她“不够聪明所以不算阿斯伯格综合征”的荒诞经历。",
+      "start_sec": 2652,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://youtu.be/tGbZqHU-Xew"
+        }
+      ]
+    },
+    {
+      "title": "On Description",
+      "creator": "Alfred Jung Lee",
+      "category": "article",
+      "note_zh": "作家 Alfred Jung Lee 最初发表于文学杂志《The Believer》的散文原作，由制作人 Diane Wu 改编制作为本期 Act Three 的广播叙事。",
+      "start_sec": 3229,
+      "links": [
+        {
+          "source": "article",
+          "label": "原文",
+          "url": "https://www.thebeliever.net/on-description/"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Tobin Low",
+      "en": "A quick warning, there are curse words that are unbleeped in today's episode of the show. If you prefer a bleeped version, you can find that at our website, thisamericanlife.org.",
+      "zh": "先提醒一下，今天的节目里有些粗口没有消音。如果你更喜欢消音版，可以在我们的网站 thisamericanlife.org 上收听。"
+    },
+    {
+      "id": 2,
+      "start_sec": 9,
+      "speaker": "Tobin Low",
+      "en": "From WBEZ Chicago, it's This American Life. I'm Tobin Low, sitting in for Ira Glass.",
+      "zh": "这里是 WBEZ Chicago 制作的《This American Life》，我是代班主持 Tobin Low，今天替 Ira Glass 主持节目。"
+    },
+    {
+      "id": 3,
+      "start_sec": 15,
+      "speaker": "Tobin Low",
+      "en": "The story of Sara and Ethan's relationship starts with heartbreak. She had just gotten out of a 12-year relationship. He was separated after 13 years of marriage. Neither of them were particularly interested in jumping into something new too fast.",
+      "zh": "Sara 和 Ethan 的故事是从心碎开始的。她刚结束一段十二年的感情，他则在十三年的婚姻后分居。两个人都不太想这么快就一头扎进一段新关系。"
+    },
+    {
+      "id": 4,
+      "start_sec": 28,
+      "speaker": "Tobin Low",
+      "en": "But their mutual friends thought, hey, they have that in common. They're both in their 40s, both a little wobbly from their last relationships. They should date. Here's Ethan.",
+      "zh": "但他们的共同朋友觉得，嘿，他俩有共同点啊：都四十多岁了，都刚从上一段感情里走出来，还有点站不稳脚跟，不如试试约会吧。来听听 Ethan 怎么说。"
+    },
+    {
+      "id": 5,
+      "start_sec": 38,
+      "speaker": "Ethan",
+      "en": "I think they saw us both as like people who didn't know what they were doing, and thought, maybe these two can figure it out together.",
+      "zh": "我觉得他们把我们俩都看成是那种搞不清自己在干嘛的人，心想，也许这俩人能凑一块儿琢磨明白。"
+    },
+    {
+      "id": 6,
+      "start_sec": 46,
+      "speaker": "Tobin Low",
+      "en": "That's both like, uh, sweet and maybe a little insulting.",
+      "zh": "这话听着既暖心，又有点冒犯人啊。"
+    },
+    {
+      "id": 7,
+      "start_sec": 50,
+      "speaker": "Ethan",
+      "en": "Yeah. Yeah, I'm going to take it as sweet.",
+      "zh": "是啊，我就当它是暖心吧。"
+    },
+    {
+      "id": 8,
+      "start_sec": 54,
+      "speaker": "Tobin Low",
+      "en": "They hit it off, kept seeing each other, doing date-y stuff, dinners, museums, walks in the park. And as weeks and then months went by, they advanced to the stage of hanging out with no particular plans.",
+      "zh": "两人一拍即合，经常见面，做些约会常做的事——吃晚饭、逛博物馆、去公园散步。几周过去，几个月过去，他们发展到了不用刻意安排、随性待在一起的阶段。"
+    },
+    {
+      "id": 9,
+      "start_sec": 65,
+      "speaker": "Tobin Low",
+      "en": "At one point, a kind of big thing happened. A friend of Sara's died. Ethan knew how hard she was taking it, so he asked her, you want to go to a ball game, take your mind off things? It felt nice to let him take care of her in that way. It's now been 10 months.",
+      "zh": "后来发生了一件挺大的事：Sara 的一位朋友去世了。Ethan 知道她很难过，就问她：要不要去看场棒球赛，散散心？能让他这样照顾自己，感觉挺好的。到现在已经十个月了。"
+    },
+    {
+      "id": 10,
+      "start_sec": 79,
+      "speaker": "Tobin Low",
+      "en": "So, you're in contact pretty much every day. You see each other regularly. You're not seeing anybody else. Is he your boyfriend, then?",
+      "zh": "所以你们几乎每天都联系，经常见面，也没有跟其他人约会。那他算你的男朋友吗？"
+    },
+    {
+      "id": 11,
+      "start_sec": 88,
+      "speaker": "Sara",
+      "en": "No.",
+      "zh": "不算。"
+    },
+    {
+      "id": 12,
+      "start_sec": 89,
+      "speaker": "Tobin Low",
+      "en": "Obviously, this is Sara. What do you refer to him as?",
+      "zh": "显然，这位就是 Sara。那你平时怎么称呼他？"
+    },
+    {
+      "id": 13,
+      "start_sec": 94,
+      "speaker": "Sara",
+      "en": "I guess I use his name.",
+      "zh": "我大概就直接叫他名字吧。"
+    },
+    {
+      "id": 14,
+      "start_sec": 96,
+      "speaker": "Tobin Low",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "id": 15,
+      "start_sec": 98,
+      "speaker": "Sara",
+      "en": "And I will often say, he's the person I'm sort of seeing.",
+      "zh": "我还经常说，他是我“勉强算在约会”的那个人。"
+    },
+    {
+      "id": 16,
+      "start_sec": 101,
+      "speaker": "Tobin Low",
+      "en": "The sort of feels crucial there.",
+      "zh": "这个“勉强算”听起来很关键啊。"
+    },
+    {
+      "id": 17,
+      "start_sec": 104,
+      "speaker": "Sara",
+      "en": "Or kind of. Or I guess I'm-- there's always a bit of a qualifier.",
+      "zh": "或者“差不多吧”，或者“我想我是……”——反正总得加个限定词。"
+    },
+    {
+      "id": 18,
+      "start_sec": 109,
+      "speaker": "Ethan",
+      "en": "Gosh. Um, I think both of us have sort of avoided using the boyfriend-girlfriend terms.",
+      "zh": "天哪，嗯，我觉得我们俩都有点刻意避开“男朋友”“女朋友”这种词。"
+    },
+    {
+      "id": 19,
+      "start_sec": 115,
+      "speaker": "Tobin Low",
+      "en": "In fact, a couple weeks ago, they had a conversation about whether it was time to have the what are we conversation. And they decided to put it off. Ethan and Sara are your classic example of, let's not put a label on it.",
+      "zh": "其实几周前，他们还聊过是不是该谈一谈“我们到底算什么关系”，结果两人决定先搁置。Ethan 和 Sara 就是那种典型的“咱们别给这段关系贴标签”的例子。"
+    },
+    {
+      "id": 20,
+      "start_sec": 127,
+      "speaker": "Tobin Low",
+      "en": "You know couples like this. And I understand that people do this, but I'm always a little like, why are you doing this dance? Like, if it looks like a boyfriend duck and it quacks like a boyfriend duck, it's just a boyfriend duck, right?",
+      "zh": "你肯定见过这样的情侣。我也理解大家会这么做，但我老是忍不住想：干嘛这么绕弯子呢？如果它看起来像“男朋友鸭”，叫起来也像“男朋友鸭”，那它不就是只“男朋友鸭”嘛，对吧？"
+    },
+    {
+      "id": 21,
+      "start_sec": 140,
+      "speaker": "Sara",
+      "en": "Some of my friends will refer to him as my boyfriend, but--",
+      "zh": "我有些朋友会直接管他叫我男朋友，但是——"
+    },
+    {
+      "id": 22,
+      "start_sec": 144,
+      "speaker": "Tobin Low",
+      "en": "You're making a face.",
+      "zh": "你撇嘴了。"
+    },
+    {
+      "id": 23,
+      "start_sec": 145,
+      "speaker": "Sara",
+      "en": "Not very comfortable with it.",
+      "zh": "我不太习惯这么叫。"
+    },
+    {
+      "id": 24,
+      "start_sec": 148,
+      "speaker": "Tobin Low",
+      "en": "Why? Why do you think that is? What does it bring up for you? What is the feeling?",
+      "zh": "为什么？你觉得是为什么呢？这会让你联想到什么？是什么感觉？"
+    },
+    {
+      "id": 25,
+      "start_sec": 152,
+      "speaker": "Sara",
+      "en": "It feels like if we put a label on it, gosh, we're going into the tunnel again. Like, it feels like it could last a long time, and that's a little scary.",
+      "zh": "感觉一旦贴上标签，天哪，我们又得钻进那条长长的隧道里了。就觉得这事儿可能会持续很久，这有点吓人。"
+    },
+    {
+      "id": 26,
+      "start_sec": 161,
+      "speaker": "Sara",
+      "en": "And if I'm someone's girlfriend, I want to be prioritized in a certain way, and I'm going to be reciprocal in that. It's not something that I'm comfortable with right now.",
+      "zh": "而且如果我是谁的女朋友，我会希望被放在某种优先位置，我也会同样回报对方。我现在还没准备好面对这些。"
+    },
+    {
+      "id": 27,
+      "start_sec": 171,
+      "speaker": "Tobin Low",
+      "en": "There are other considerations they're thinking about. Like Ethan's daughter, who is 10 and still doesn't really know about Sara. He's thought a lot about what putting a label on this thing with Sara would trigger.",
+      "zh": "他们还有别的顾虑。比如 Ethan 十岁的女儿，她现在还不太知道 Sara 的存在。他仔细想过，如果给跟 Sara 的这段关系贴上标签，会引发什么连锁反应。"
+    },
+    {
+      "id": 28,
+      "start_sec": 184,
+      "speaker": "Ethan",
+      "en": "If dad had a girlfriend, I think that that would feel very significant to her. Yeah, I think that that would-- I think it would feel like a big deal to a 10-year-old.",
+      "zh": "要是爸爸有了女朋友，我觉得这对她来说会是件很大的事。对，我觉得对一个十岁的孩子来说，这会显得分量很重。"
+    },
+    {
+      "id": 29,
+      "start_sec": 195,
+      "speaker": "Tobin Low",
+      "en": "When I was hearing this described to me at first, I was like, to be honest, I was like, oh, this sounds very like teenager-y, immature, like, we don't want to call it anything.",
+      "zh": "刚开始听他们这么描述的时候，说实话我心想，哦，这听起来挺像青春期小孩的，有点不成熟，就好像“我们不想给它任何名分”。"
+    },
+    {
+      "id": 30,
+      "start_sec": 204,
+      "speaker": "Tobin Low",
+      "en": "And now, the more that I've talked to you, it's like, oh, it's a very mature and sort of being honest with yourself about what you want and what comes with putting a label on it.",
+      "zh": "但现在跟你们聊得越多，我越觉得，哦，其实这挺成熟的，就是对自己足够坦诚，清楚自己想要什么，也明白贴上标签之后意味着什么。"
+    },
+    {
+      "id": 31,
+      "start_sec": 215,
+      "speaker": "Sara",
+      "en": "Oh, yeah. Absolutely. Because there's expectations. And having no expectations is so much nicer right now.",
+      "zh": "哦，对，绝对是这样。因为有了标签就会有期待。而现在没有任何期待，感觉要轻松得多。"
+    },
+    {
+      "id": 32,
+      "start_sec": 223,
+      "speaker": "Tobin Low",
+      "en": "I get what she's saying. Labels, they're powerful. They can distill you down to a single word, can get stuck on you without your permission. I still think about the day when my dad introduced me as his husky boy. I thought about that label for years.",
+      "zh": "我懂她的意思。标签这东西很有力量，它能把你浓缩成一个词，甚至不经你允许就贴在你身上。我至今还记得我爸把我介绍成“他那个壮实小子”的那天。那个标签我琢磨了好多年。"
+    },
+    {
+      "id": 33,
+      "start_sec": 238,
+      "speaker": "Tobin Low",
+      "en": "Today on our show, we have a story of a woman who spent more than a decade trying to get a particular label put on her. And we see what happens when a label that's holding someone's life together gets peeled away.",
+      "zh": "今天我们的节目里，有一个女人的故事，她花了十多年时间，就为了给自己争取到一个特定的标签。我们也会看到，当一个维系着某人生活的标签被撕掉时，会发生什么。"
+    },
+    {
+      "id": 34,
+      "start_sec": 249,
+      "speaker": "Tobin Low",
+      "en": "And also, today, I have the all-powerful label of host, so I am commanding you to stay with us.",
+      "zh": "还有，今天我手握“主持人”这个至高无上的标签，所以我命令你，别走开，继续听下去。"
+    },
+    {
+      "id": 35,
+      "start_sec": 311,
+      "speaker": "Tobin Low",
+      "en": "It's This American Life, Act One, Last Shift. The label being assigned in this first story is temporary. It's a label that can feel meaningful and definitive. You know the thing will end, whatever it is.",
+      "zh": "欢迎回到《This American Life》，Act One：《Last Shift》。这第一个故事里贴上的标签是“临时”。这个标签听起来很有分量，也很明确——你清楚不管是什么事，它终究会结束。"
+    },
+    {
+      "id": 36,
+      "start_sec": 326,
+      "speaker": "Tobin Low",
+      "en": "But temporary is also a flexible term. Your life on earth is temporary, but it can go on for a hundred years. The temporary label plays an important role in the US immigration system for something called Temporary Protected Status, TPS.",
+      "zh": "但“临时”也是个很有弹性的词。人在世上的生命也是临时的，可照样能活上一百年。在美国移民体系里，“临时”这个标签扮演着重要角色，它对应着一项叫作“临时保护身份”（TPS）的政策。"
+    },
+    {
+      "id": 37,
+      "start_sec": 343,
+      "speaker": "Tobin Low",
+      "en": "TPS is a status given to a country all at once. It allows eligible people from that country to live and legally work in the US if their home country has become unsafe or unstable, for instance, because of war or disaster.",
+      "zh": "TPS 是一次性授予某个国家国民的身份。如果他们的母国因为战争或灾难等原因变得不安全或动荡，符合条件的人就能凭这个身份在美国生活并合法工作。"
+    },
+    {
+      "id": 38,
+      "start_sec": 357,
+      "speaker": "Tobin Low",
+      "en": "And if war or disaster goes on, TPS can be extended. For some countries, it's been extended for more than 25 years. Wars can last a long time. A 30-second earthquake can cause damage that takes years to recover from.",
+      "zh": "如果战争或灾难持续不断，TPS 就可以延期。有些国家的 TPS 已经延期超过二十五年了。战争可以打很久，一场三十秒的地震造成的破坏，也可能需要好几年才能恢复。"
+    },
+    {
+      "id": 39,
+      "start_sec": 373,
+      "speaker": "Tobin Low",
+      "en": "Last week, the Trump administration succeeded in ending TPS for people from Haiti. A judge removed the last roadblock. It affected a huge number of people, more than 300,000 Haitians.",
+      "zh": "上周，Trump 政府成功终止了海地移民的 TPS 身份。一位法官扫清了最后一道障碍。这波及了庞大的人群——超过三十万海地人。"
+    },
+    {
+      "id": 40,
+      "start_sec": 386,
+      "speaker": "Tobin Low",
+      "en": "Many have been here in jobs and lives far longer than anyone would consider temporary. So, 300,000 people were facing an end, all at once. Chana Joffe-Walt spent time last week with one of them at her job, a woman named Marie.",
+      "zh": "他们中许多人在美国工作、生活的时间，早已远远超出了任何人眼中“临时”的范畴。就这样，三十万人同时迎来了终点。上周，Chana Joffe-Walt 在工作场所陪伴了其中一位名叫 Marie 的女性。"
+    },
+    {
+      "id": 41,
+      "start_sec": 400,
+      "speaker": "Tobin Low",
+      "en": "And no one, including Marie, knew which day would be her very last on the job. Here's Chana.",
+      "zh": "包括 Marie 自己在内，谁也不知道哪一天会是她在这份工作上的最后一天。下面请听 Chana 的报道。"
+    },
+    {
+      "id": 42,
+      "start_sec": 407,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I had heard about Marie before I showed up at the nursing home in Boston. Her boss told me he was losing his best CNA, the pride of the building, he said. CNA is a Certified Nursing Assistant. Families love Marie, he told me.",
+      "zh": "在去波士顿那家养老院之前，我就听说过 Marie 了。她的老板告诉我，他即将失去手下最优秀的 CNA——“整栋楼的骄傲”，他这么形容。CNA 就是持证护理助理。他说，住户的家属们都非常喜欢 Marie。"
+    },
+    {
+      "id": 43,
+      "start_sec": 422,
+      "speaker": "Chana Joffe-Walt",
+      "en": "When I walked in, the senior nurse leader, Fleurinette, walked me up to the second floor, pointing out details and people along the way. And she pointed to a room and said, the woman staying in this room refused to be moved from her chair to the bed by anyone but Marie.",
+      "zh": "我走进养老院时，资深护士长 Fleurinette 带我上了二楼，一路上给我介绍各种细节和同事。她指着一间病房说，住在这间房里的老太太，除了 Marie，谁都不让扶她从椅子挪到床上。"
+    },
+    {
+      "id": 44,
+      "start_sec": 438,
+      "speaker": "Fleurinette",
+      "en": "If Marie is not here, we have to make sure that we go and tell her why Marie is not here.",
+      "zh": "如果 Marie 不在，我们就得专门过去跟她解释，为什么 Marie 今天没来。"
+    },
+    {
+      "id": 45,
+      "start_sec": 443,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Why?",
+      "zh": "为什么呢？"
+    },
+    {
+      "id": 46,
+      "start_sec": 444,
+      "speaker": "Fleurinette",
+      "en": "Because she's used to Marie. She's used to her, and Marie treats her with respect. So she really is an exemplary CNA. I've worked with many CNAs. I know everyone. This is Marie.",
+      "zh": "因为她习惯了 Marie。她习惯了有她在，而且 Marie 对她特别尊重。所以她真的是模范护理助理。我跟很多 CNA 共事过，这里每个人我都认识。这位就是 Marie。"
+    },
+    {
+      "id": 47,
+      "start_sec": 459,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Oh, hello. How are you doing? I've heard so much about you.",
+      "zh": "哦，你好。最近怎么样？我听说过好多关于你的事。"
+    },
+    {
+      "id": 48,
+      "start_sec": 462,
+      "speaker": "Marie",
+      "en": "Oh, really?",
+      "zh": "哦，真的吗？"
+    },
+    {
+      "id": 49,
+      "start_sec": 463,
+      "speaker": "Fleurinette",
+      "en": "Well, this is another Marie. Yes, this is another Marie.",
+      "zh": "呃，这位是另一个 Marie。对，这是另一个 Marie。"
+    },
+    {
+      "id": 50,
+      "start_sec": 471,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Apparently, there are a lot of Maries in this building. Marie Joulet, Marie Claire, Marie France. I ask Fleurinette, how much of the staff here is Haitian? And she says, oh, we all are, except for-- and she scans the floor-- her.",
+      "zh": "看来这栋楼里叫 Marie 的人还真不少——Marie Joulet、Marie Claire、Marie France。我问 Fleurinette，这里的员工有多少是海地人？她说，哦，我们全都是，除了——她扫视了一圈楼层——她。"
+    },
+    {
+      "id": 51,
+      "start_sec": 486,
+      "speaker": "Fleurinette",
+      "en": "She is not Haitian. But I think I see three CNAs already, and all three of them are Haitian.",
+      "zh": "她不是海地人。不过我这会儿已经看到三个 CNA 了，全都是海地人。"
+    },
+    {
+      "id": 52,
+      "start_sec": 495,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And then, a small woman in glasses, gold hoops, ponytail, and pink scrubs walks purposefully down the hall toward us.",
+      "zh": "就在这时，一位戴着眼镜、金色大耳环、扎着马尾、穿着粉色洗手服的小个子女性，步履坚定地沿着走廊朝我们走来。"
+    },
+    {
+      "id": 53,
+      "start_sec": 503,
+      "speaker": "Fleurinette",
+      "en": "Chana, here is your Marie.",
+      "zh": "Chana，你要找的 Marie 来了。"
+    },
+    {
+      "id": 54,
+      "start_sec": 506,
+      "speaker": "Marie",
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。"
+    },
+    {
+      "id": 55,
+      "start_sec": 507,
+      "speaker": "Chana Joffe-Walt",
+      "en": "So nice to meet you. I've heard so much about you already, before even meeting you.",
+      "zh": "非常高兴认识你。还没见到你之前，我就听说了好多关于你的事。"
+    },
+    {
+      "id": 56,
+      "start_sec": 512,
+      "speaker": "Marie",
+      "en": "Okay, okay. I'm here a long time.",
+      "zh": "好，好。我在这里干了很久了。"
+    },
+    {
+      "id": 57,
+      "start_sec": 515,
+      "speaker": "Chana Joffe-Walt",
+      "en": "How long have you been here?",
+      "zh": "你在这里工作多久了？"
+    },
+    {
+      "id": 58,
+      "start_sec": 516,
+      "speaker": "Marie",
+      "en": "12 years.",
+      "zh": "十二年了。"
+    },
+    {
+      "id": 59,
+      "start_sec": 518,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Do you know that you have a reputation here as being one of the best?",
+      "zh": "你知道你在这里名声特别好，大家都说你是最棒的之一吗？"
+    },
+    {
+      "id": 60,
+      "start_sec": 522,
+      "speaker": "Marie",
+      "en": "Yes, I know.",
+      "zh": "嗯，我知道。"
+    },
+    {
+      "id": 61,
+      "start_sec": 524,
+      "speaker": "Chana Joffe-Walt",
+      "en": "But Marie is not particularly interested in talking about this or dwelling on her talents. Marie's not a dweller. For a person who's a star, she's the opposite of flashy. She's focused, quiet, exceedingly polite.",
+      "zh": "但 Marie 对聊这些或者琢磨自己有多能干并不怎么感兴趣。她不是那种爱沉浸在赞美里的人。作为一个明星员工，她跟张扬完全不沾边。她专注、安静，礼貌得不得了。"
+    },
+    {
+      "id": 62,
+      "start_sec": 538,
+      "speaker": "Chana Joffe-Walt",
+      "en": "But I'm asking questions, and I can tell she's distracted, glancing at the rooms behind me where her residents are.",
+      "zh": "不过我一直在提问，能看出来她有点分心，时不时瞥向我身后的房间，那里住着她照看的老人。"
+    },
+    {
+      "id": 63,
+      "start_sec": 545,
+      "speaker": "Marie",
+      "en": "I have somebody in the bathroom for now. I'm kind of stay for too long. Okay, thank you. Thank you for coming.",
+      "zh": "我现在还有个人在洗手间里，不能耽搁太久。好的，谢谢。谢谢你们过来。"
+    },
+    {
+      "id": 64,
+      "start_sec": 555,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Oh, I'm so glad to be here. From there, Marie is in motion, and she invites me to follow her from one resident to the next.",
+      "zh": "哦，我也很高兴能来。从那一刻起，Marie 就忙活起来了，她还让我跟着她，从一位住户的房间走到下一位。"
+    },
+    {
+      "id": 65,
+      "start_sec": 564,
+      "speaker": "Marie",
+      "en": "I'm coming, mama. I'm coming. I'm coming.",
+      "zh": "我来了，妈妈。我来了，我来了。"
+    },
+    {
+      "id": 66,
+      "start_sec": 567,
+      "speaker": "Chana Joffe-Walt",
+      "en": "In and out of bathrooms and linen closets, between bedsides, humming evangelical hymns to herself as she changes sheets and cleans up messes.",
+      "zh": "她进出洗手间和布草间，穿梭在病床之间，一边换床单、收拾杂物，一边轻声哼着福音赞美诗。"
+    },
+    {
+      "id": 67,
+      "start_sec": 589,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I thought we were going to talk about this huge change that was about to happen in Marie's life, about what is likely her last week on this job.",
+      "zh": "我原以为我们要聊的是 Marie 生活中即将发生的巨大变故，聊她在这份工作上的最后一周。"
+    },
+    {
+      "id": 68,
+      "start_sec": 600,
+      "speaker": "Chana Joffe-Walt",
+      "en": "But actually, it seems like I'm going to watch her do her last week on the job. And the other nurses and CNAs are watching me and my microphone and asking each other, what's she doing? She's following Marie? Why? Because she's good at her job?",
+      "zh": "但实际上，我好像成了来旁观她干完这最后一周的人。其他护士和 CNA 都在看着我和我的话筒，互相打听：她干嘛呢？怎么一直跟着 Marie？为什么？因为 Marie 活儿干得好吗？"
+    },
+    {
+      "id": 69,
+      "start_sec": 613,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And then, they want to talk and add on, saying, I can also tell you how good Marie is at her job.",
+      "zh": "接着，他们就想凑过来聊两句，补充说：我也能跟你说说 Marie 工作有多出色。"
+    },
+    {
+      "id": 70,
+      "start_sec": 619,
+      "speaker": "Nurse 1",
+      "en": "She never say no. She always be there for everybody.",
+      "zh": "她从不说不。大家有需要的时候，她永远都在。"
+    },
+    {
+      "id": 71,
+      "start_sec": 624,
+      "speaker": "Nurse 2",
+      "en": "She's just really special. She knows all their little quirks, and she'll be training someone and say, you know, they like a sock on their left foot, but not on their right.",
+      "zh": "她真的很特别。她清楚每位老人的小习惯，带新人的时候会提醒说，你知道吗，这位老人喜欢左脚穿袜子，右脚不穿。"
+    },
+    {
+      "id": 72,
+      "start_sec": 634,
+      "speaker": "Nurse 2",
+      "en": "And she remembers all those things that you don't have to remember to do your job. She's great, so.",
+      "zh": "她能记住所有这些本不该非记不可的细节。她真的太棒了。"
+    },
+    {
+      "id": 73,
+      "start_sec": 640,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And do you know what's happening with Marie this week, at the end of this week?",
+      "zh": "那你知道 Marie 这周、这周末会发生什么事吗？"
+    },
+    {
+      "id": 74,
+      "start_sec": 644,
+      "speaker": "Nurse 2",
+      "en": "Um, I do not, no.",
+      "zh": "呃，我不知道，真不知道。"
+    },
+    {
+      "id": 75,
+      "start_sec": 648,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Okay, yeah. I get out of the conversation awkwardly and have a couple more moments just like this where I gather, bit by bit, that nobody here knows the major thing that is happening in Marie's life.",
+      "zh": "好吧，嗯。我有点尴尬地结束了这段对话，紧接着又遇到好几次类似的情况，我一点点拼凑出真相：这里根本没人知道 Marie 生活中正在发生的大事。"
+    },
+    {
+      "id": 76,
+      "start_sec": 659,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Marie has invited me here knowing I'm doing a story about people on TPS, about her job ending. But the people she works with don't know her job is ending, or that she's on TPS.",
+      "zh": "Marie 邀请我来这里，她知道我在做一篇关于 TPS 群体的报道，关于她即将失去这份工作。但她的同事们并不知道她的工作要结束了，也不知道她拿的是 TPS 身份。"
+    },
+    {
+      "id": 77,
+      "start_sec": 672,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Even though most people who work here are Haitian, some of them are on TPS like Marie is, but most aren't. A woman on staff named Nancy told me we give each other privacy.",
+      "zh": "虽然这里大部分员工都是海地人，其中也有像 Marie 一样拿 TPS 的，但大多数人不是。一位名叫 Nancy 的员工告诉我，大家会给彼此留出隐私空间。"
+    },
+    {
+      "id": 78,
+      "start_sec": 682,
+      "speaker": "Nancy",
+      "en": "We don't ask questions directly because we don't know who have it, who doesn't have it, and things like that, you know? So we just stay, talks as a group.",
+      "zh": "我们不会直接问，因为不知道谁有这个身份、谁没有，诸如此类的，你懂吧？所以我们就是聚在一起聊聊。"
+    },
+    {
+      "id": 79,
+      "start_sec": 693,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Nancy said the day that the Supreme Court allowed the Trump administration to end TPS for Haitians, the staff got together at the end of the day and talked about how sad it was that TPS was ending, how scared people were.",
+      "zh": "Nancy 说，最高法院允许 Trump 政府终止海地人 TPS 身份的那天，下班后大家聚在一起，聊起 TPS 要结束有多让人难过，大家有多害怕。"
+    },
+    {
+      "id": 80,
+      "start_sec": 706,
+      "speaker": "Chana Joffe-Walt",
+      "en": "She said Marie, in particular, was very sympathetic in those conversations toward our other coworkers who have TPS. But Nancy clearly did not know Marie is one of those coworkers.",
+      "zh": "她说，Marie 在那些谈话里尤其同情我们其他拿 TPS 的同事。但 Nancy 显然不知道，Marie 自己就是其中之一。"
+    },
+    {
+      "id": 81,
+      "start_sec": 717,
+      "speaker": "Nancy",
+      "en": "You know, and she was feeling for everybody else. Everybody was talking about it, especially Marie, because she's very caring like that for everybody.",
+      "zh": "你知道，她是在替其他人难过。大家都在聊这事，尤其是 Marie，因为她对所有人都那么关心。"
+    },
+    {
+      "id": 82,
+      "start_sec": 733,
+      "speaker": "Chana Joffe-Walt",
+      "en": "How's it going?",
+      "zh": "怎么样？"
+    },
+    {
+      "id": 83,
+      "start_sec": 734,
+      "speaker": "Marie",
+      "en": "Good.",
+      "zh": "挺好的。"
+    },
+    {
+      "id": 84,
+      "start_sec": 735,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I catch Marie coming out of a room and pull her aside for a minute. Your coworkers have been asking what I'm doing, and I've been saying I'm following you. And nobody seems to know about TPS and that stuff.",
+      "zh": "我趁 Marie 从房间出来时拦住她，把她拉到一旁聊了一分钟。你的同事一直在问我在干嘛，我就说我在跟拍你。好像没人知道 TPS 那些事。"
+    },
+    {
+      "id": 85,
+      "start_sec": 747,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Do you want me not-- I have not said anything. So you haven't talked to people here about it?",
+      "zh": "你是不是不想让我说——我什么都没提。所以你还没跟这儿的人说过这件事？"
+    },
+    {
+      "id": 86,
+      "start_sec": 752,
+      "speaker": "Marie",
+      "en": "No, I don't want to talk to them about it.",
+      "zh": "没有，我不想跟他们说这个。"
+    },
+    {
+      "id": 87,
+      "start_sec": 756,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Okay. Can I ask why?",
+      "zh": "好。能问问为什么吗？"
+    },
+    {
+      "id": 88,
+      "start_sec": 759,
+      "speaker": "Marie",
+      "en": "I just don't want to. If something happens, I cannot come, I will tell them, but for now, no.",
+      "zh": "我就是不想说。如果真出什么事、我来不了了，我会告诉他们，但现在，不。"
+    },
+    {
+      "id": 89,
+      "start_sec": 771,
+      "speaker": "Chana Joffe-Walt",
+      "en": "If something happens, you will tell them on that day. Is that what you mean?",
+      "zh": "你是说，如果真到那一天，你当天再告诉他们？"
+    },
+    {
+      "id": 90,
+      "start_sec": 774,
+      "speaker": "Marie",
+      "en": "Yeah. I'm not going to-- after 12 years, I'm not going to just disappear. No, I will tell them. But for now, no, I don't tell them anything. They don't know anything about me.",
+      "zh": "对。干了十二年了，我总不能就这么凭空消失。不会的，我会告诉他们。但现在，我什么都不说。他们对我一无所知。"
+    },
+    {
+      "id": 91,
+      "start_sec": 789,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I learned, the more I talked to more people, that this silence is common. There were so many people on TPS moving through their workdays in restaurants, airports, schools, quietly knowing it could end at any moment, and not telling anyone.",
+      "zh": "后来我聊的人越多，越发现这种沉默很普遍。有太多拿 TPS 的人，在餐厅、机场、学校里照常度过每一个工作日，心里默默清楚这一切随时可能戛然而止，却对谁也不说。"
+    },
+    {
+      "id": 92,
+      "start_sec": 805,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Over 300,000 Haitians on TPS. That is so many people. As immigration statuses go, Temporary Protected Status strikes me as a very strange one.",
+      "zh": "超过三十万拿 TPS 的海地人。那是多么庞大的人群。在各种移民身份里，临时保护身份在我看来非常奇特。"
+    },
+    {
+      "id": 93,
+      "start_sec": 818,
+      "speaker": "Chana Joffe-Walt",
+      "en": "It's not an employment visa where there can be a path to a more permanent status, like a green card. TPS offers no path. It leads nowhere. You can have it for years. You can have it for decades. It can be terminated at any time.",
+      "zh": "它不像工作签证那样，还有机会通往绿卡之类的永久身份。TPS 没有通道，它哪儿也通不到。你可以拿好几年，甚至几十年，但随时都可能被终止。"
+    },
+    {
+      "id": 94,
+      "start_sec": 834,
+      "speaker": "Chana Joffe-Walt",
+      "en": "The executive branch has discretion to offer TPS and discretion to take it away. With other immigration statuses, there's a process. There are steps to take and a system for appeals. TPS is more like a gift from the king, just a thumbs up, thumbs down kind of system.",
+      "zh": "行政部门有权决定给予 TPS，也有权随时收回。其他移民身份都有一套程序，有步骤可循，也有上诉机制。而 TPS 更像是国王的恩赐，全凭大拇指朝上还是朝下。"
+    },
+    {
+      "id": 95,
+      "start_sec": 852,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Haiti is arguably more dangerous than it was in 2011 when Marie was granted TPS. But President Obama was into TPS for Haitians back then, and President Trump today is not. So it's like a vibes-based immigration status.",
+      "zh": "如今的海地，可以说比 2011 年 Marie 获批 TPS 时还要危险。但当年的 Obama 总统支持给海地人发 TPS，今天的 Trump 总统不支持。所以这简直成了一种“凭感觉”的移民身份。"
+    },
+    {
+      "id": 96,
+      "start_sec": 868,
+      "speaker": "Chana Joffe-Walt",
+      "en": "When I asked Marie how she was thinking about TPS, she'd just shrug. What's there to say? What can I do?",
+      "zh": "当我问 Marie 怎么看待 TPS 时，她只是耸耸肩。有什么好说的呢？我又能怎么办呢？"
+    },
+    {
+      "id": 97,
+      "start_sec": 900,
+      "speaker": "Chana Joffe-Walt",
+      "en": "She told me in Creole through an interpreter.",
+      "zh": "她通过翻译用克里奥尔语告诉我。"
+    },
+    {
+      "id": 98,
+      "start_sec": 908,
+      "speaker": "Marie (via translator)",
+      "en": "I understand the danger that's hanging, but there's nothing else I can do.",
+      "zh": "我明白头顶悬着的危险，但我也没有别的办法。"
+    },
+    {
+      "id": 99,
+      "start_sec": 913,
+      "speaker": "Chana Joffe-Walt",
+      "en": "She doesn't have a lot more to say about that. And maybe there just isn't a lot more to say.",
+      "zh": "关于这件事，她没有太多话要说。也许，本来也就没什么好说的。"
+    },
+    {
+      "id": 100,
+      "start_sec": 922,
+      "speaker": "Chana Joffe-Walt",
+      "en": "So how was this going to go, the actual end? For weeks, it was unclear when exactly the TPS termination for Haitians would go into effect, like what day.",
+      "zh": "那么，这一切究竟会如何收场，真正的终点会是什么样？一连几周，海地人 TPS 终止的具体生效时间都不明确——到底是在哪一天。"
+    },
+    {
+      "id": 101,
+      "start_sec": 934,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And employers were constantly refreshing government websites and checking the news to try to figure out when to tell their employees they couldn't come back. And how should they do it?",
+      "zh": "雇主们不停地刷新政府网站、盯着新闻，试图弄清楚什么时候该通知员工不能再来上班了，又该如何开口。"
+    },
+    {
+      "id": 102,
+      "start_sec": 945,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Marie's boss, Colin, told me he was trying to figure out what was the least disruptive, least public way to do this, that would protect his employees' privacy.",
+      "zh": "Marie 的老板 Colin 告诉我，他一直在琢磨怎么处理才能把动静降到最小、尽量不张扬，从而保护员工的隐私。"
+    },
+    {
+      "id": 103,
+      "start_sec": 955,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Should he just take them off the schedule? Put them on PTO and tell everyone they're on vacation, and then they just won't come back? Should he do that now? Should he wait?",
+      "zh": "是不是直接把他们从排班表上拿掉？给他们算带薪休假，对外说他们去度假了，然后他们就不再回来？是现在就这么做，还是再等等？"
+    },
+    {
+      "id": 104,
+      "start_sec": 966,
+      "speaker": "Chana Joffe-Walt",
+      "en": "The deadlines kept changing. TPS was ending on Friday, then it seemed like maybe it was Monday. But at the end of the day on Monday, I called him, and it seemed like maybe it wasn't Monday.",
+      "zh": "截止日期一变再变。先是说周五结束，后来又像是周一。但周一快下班时我给他打电话，又好像不是周一了。"
+    },
+    {
+      "id": 105,
+      "start_sec": 978,
+      "speaker": "Colin",
+      "en": "I have no idea. I have no idea what's going on right now. I've heard nothing. It feels like, yeah, today is the date, but I'm not getting anything from, you know, a government source that says, absolutely, it's the date.",
+      "zh": "我完全没头绪。我现在根本不知道是什么情况。我什么消息都没收到。感觉上，对，今天就是截止日，但我没有从任何政府渠道得到确切通知说“绝对就是今天”。"
+    },
+    {
+      "id": 106,
+      "start_sec": 996,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Is there like a someone to reach out to?",
+      "zh": "有没有什么人可以联系问一下？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1001,
+      "speaker": "Colin",
+      "en": "I can't answer that question without being sarcastic. I mean, I don't know that there is somebody.",
+      "zh": "我没法不带讽刺地回答这个问题。我的意思是，我也不知道到底有没有这么个人。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1011,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Tuesday, I walked into the nursing home at 2:45. I saw Colin on my way into the building, sitting at his desk on the first floor by the entrance. Button-down, large beard. He's 40 years old.",
+      "zh": "周二下午两点四十五，我走进养老院。进门时我看到 Colin 坐在一楼入口处的办公桌前。他穿着纽扣衬衫，留着大胡子，今年四十岁。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1022,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I tell Colin I talked to Marie and said I'd be here today for the start of her shift at 3:00. And he said--",
+      "zh": "我告诉 Colin，我跟 Marie 联系过，说好今天三点她上班时过来。结果他说——"
+    },
+    {
+      "id": 110,
+      "start_sec": 1029,
+      "speaker": "Colin",
+      "en": "I did meet with HR today, and we have made a company-wide decision that at this point we are going to take anyone affected by TPS off the schedule. The lack of guidance, we feel like we have to remove them from the schedule.",
+      "zh": "我今天确实跟人力资源部开过会了，我们在全公司范围内做了一个决定，现阶段我们要把所有受 TPS 影响的员工从排班表上撤下来。因为一直没有明确指引，我们觉得必须把他们从排班表上移除了。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1045,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Wow. Okay. So is she working today?",
+      "zh": "哇，好吧。那她今天还上班吗？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1047,
+      "speaker": "Colin",
+      "en": "She's working today. She's working today.",
+      "zh": "她今天上班。她今天会上班。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1050,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Does she know that?",
+      "zh": "她知道这事吗？"
+    },
+    {
+      "id": 114,
+      "start_sec": 1051,
+      "speaker": "Colin",
+      "en": "I've not talked to her yet, no. I'm waiting for Marie to come in. I'll let her get settled, and then I'll have a conversation with her, probably around 4:00 or 5:00.",
+      "zh": "我还没跟她谈，没有。我在等 Marie 来上班，让她先安顿一下，然后大概四五点钟的时候再跟她谈。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1061,
+      "speaker": "Chana Joffe-Walt",
+      "en": "How come you wouldn't just tell her when she gets here?",
+      "zh": "为什么不趁她刚到的时候直接告诉她呢？"
+    },
+    {
+      "id": 116,
+      "start_sec": 1064,
+      "speaker": "Colin",
+      "en": "I don't think it's right to kind of grab somebody walking through the door. Hey, you're walking through the door, let's-- so I want to let her settle and kind of have her normal routine, and then I'll kind of sit down and have a conversation with her when we both have time and space to do it. But I do want to have a face-to-face conversation.",
+      "zh": "我觉得人家刚一进门就把她拉住不太合适。所以我想让她先安顿下来，按平时的节奏开始工作，等我们俩都有时间和空间的时候，再坐下来好好谈一谈。但我确实想跟她面对面谈。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1083,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Meanwhile, Marie is already here. She's upstairs. She came in through a different door. Her coworkers are greeting her as she sets up.",
+      "zh": "与此同时，Marie 其实已经到了。她在楼上，是从另一扇门进来的。她一边准备，同事们一边跟她打招呼。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1091,
+      "speaker": "Nurse 4",
+      "en": "Hey, beauty. How are you?",
+      "zh": "嗨，美女，你好吗？"
+    },
+    {
+      "id": 119,
+      "start_sec": 1093,
+      "speaker": "Marie",
+      "en": "I'm okay, baby.",
+      "zh": "我还好，宝贝。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1094,
+      "speaker": "Chana Joffe-Walt",
+      "en": "She's in lavender scrubs and a gold and silver headwrap, arranging her cart for her shift. Marie doesn't just grab one of the pre-stocked carts.",
+      "zh": "她穿着薰衣草紫的洗手服，戴着金银两色的头巾，正在为当班整理推车。Marie 从不直接推走那些提前备好物品的推车。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1103,
+      "speaker": "Marie",
+      "en": "I like to fix my cart. I have to fix it.",
+      "zh": "我喜欢自己收拾推车，必须自己亲手整理。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1107,
+      "speaker": "Chana Joffe-Walt",
+      "en": "You have to do it yourself.",
+      "zh": "你得自己亲自来。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1108,
+      "speaker": "Marie",
+      "en": "Yeah. I know. I put towels, pad, sheet, gown, pillowcase, face cloth.",
+      "zh": "对，我心里有数。我会放毛巾、护理垫、床单、病号服、枕套、洗脸巾。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1116,
+      "speaker": "Chana Joffe-Walt",
+      "en": "All of a sudden, everything Marie is doing becomes the last time she will do it. Counting the blankets and stacking them neatly on the middle shelf. Fitted sheets, diapers, and cream go on the top shelf. Pushing her cart to room 101 as the morning shift heads out.",
+      "zh": "突然之间，Marie 正在做的每一件事，都成了她最后一次做。数好毯子，整整齐齐码在中间那层；松紧床单、纸尿裤和润肤霜放在最上层。早班人员陆续下班时，她推着车走向 101 号房。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1134,
+      "speaker": "Nurse 5",
+      "en": "Okay, bye, Albert. Bye, Marie.",
+      "zh": "好了，再见，Albert。再见，Marie。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1139,
+      "speaker": "Marie",
+      "en": "Hi, sweetie. Good morning. Just stay home.",
+      "zh": "嗨，甜心，早上好。好好待在家里吧。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1141,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Checking on each resident.",
+      "zh": "她逐一照看每位住户。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1143,
+      "speaker": "Resident",
+      "en": "Hi, Marie. How are you? I didn't see you yesterday.",
+      "zh": "嗨，Marie，你好吗？昨天没看见你。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1146,
+      "speaker": "Marie",
+      "en": "It was my day off.",
+      "zh": "昨天我休息。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1148,
+      "speaker": "Resident",
+      "en": "Oh. I like your silver.",
+      "zh": "哦。我喜欢你这银色的头巾。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1151,
+      "speaker": "Marie",
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1152,
+      "speaker": "Resident",
+      "en": "You got to watch out for the sun. Put your sunglasses on.",
+      "zh": "你可得小心晒着太阳，把墨镜戴上。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1156,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Next door, room 100 is full of visitors. Marie maneuvers quietly around the family, arranging sheets, wiping surfaces, filling water cups. This job is a series of endless small gestures. It's delicate. It's close, difficult work. Marie is both productive and invisible.",
+      "zh": "隔壁 100 号房里挤满了探望的亲友。Marie 安静地在家属之间穿梭，整理床单、擦拭桌面、倒满水杯。这份工作就是一连串永无止境的小动作。它很细致，需要近距离接触，并不轻松。Marie 既高效，又仿佛隐形。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1181,
+      "speaker": "Chana Joffe-Walt",
+      "en": "She preps a bath and then gently guides the family on how they can be helpful as she washes and changes their 94-year-old mother.",
+      "zh": "她准备好洗澡水，然后轻声指导家属如何搭把手，一起为他们九十四岁的老母亲擦洗并换衣服。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1193,
+      "speaker": "Marie",
+      "en": "Hold this.",
+      "zh": "扶着这里。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1200,
+      "speaker": "Marie",
+      "en": "Mama, mama, we're just helping you, okay?",
+      "zh": "妈妈，妈妈，我们只是在帮你，好不好？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1207,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Marie is on her way out of room 100, arms full of dirty linens, when Colin enters the hallway to her unit. He walks toward her.",
+      "zh": "Marie 怀里抱着一摞脏床单走出 100 号房时，Colin 走进了她所在病区的走廊，朝她走了过来。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1215,
+      "speaker": "Colin",
+      "en": "Hey, Marie.",
+      "zh": "嗨，Marie。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1216,
+      "speaker": "Marie",
+      "en": "Yeah, how are you? Good?",
+      "zh": "嗯，你好吗？都好吧？"
+    },
+    {
+      "id": 140,
+      "start_sec": 1218,
+      "speaker": "Chana Joffe-Walt",
+      "en": "But then keeps going. He walks right by her. It looks like he made a last-minute calculation that this is not the time.",
+      "zh": "但他接着就继续往前走了，直接从她身边擦肩而过。看样子他在最后一刻盘算了一下，觉得现在还不是时候。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1226,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Marie rolls a cart of soiled linens to the next room, pulls up next to a coworker and whispers to her, asks her where another CNA is today. Marie says, did she call out? The coworker says yes, I think it's about the TPS thing. They closed it.",
+      "zh": "Marie 推着装满脏床单的车来到下一间房，在一位同事身旁停下，压低声音问她另一个 CNA 今天怎么没来。Marie 问：她请假了吗？同事说：嗯，我觉得是因为 TPS 那事儿，他们把通道关了。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1244,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Marie says, that's what I heard. Then a call button lights up. She heads toward it back down the hall.",
+      "zh": "Marie 说，我也听说了。这时呼叫铃亮了，她转身沿着走廊朝那头走去。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1252,
+      "speaker": "Marie",
+      "en": "You okay? Need to be changed? Okay.",
+      "zh": "你还好吗？需要换一下吗？好的。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1256,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Then she's on her way out of that room, and I interrupt, and I ask, have you checked in with Colin?",
+      "zh": "接着她从那间房出来，我打断了她，问她：你去找 Colin 确认过吗？"
+    },
+    {
+      "id": 145,
+      "start_sec": 1262,
+      "speaker": "Marie",
+      "en": "He told me, anything happen, he will call me. He saw me when he came here earlier, but we did not talk.",
+      "zh": "他跟我说过，真有什么事他会叫我的。刚才他过来的时候看见我了，但我们没说话。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1273,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And you haven't asked-- you haven't asked him anything?",
+      "zh": "那你也没问——你什么都没问他？"
+    },
+    {
+      "id": 147,
+      "start_sec": 1277,
+      "speaker": "Marie",
+      "en": "No, no, no. I don't want to embarrass him.",
+      "zh": "没有，没有。我不想让他难堪。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1282,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Why would it be embarrassing for him?",
+      "zh": "为什么会让他难堪呢？"
+    },
+    {
+      "id": 149,
+      "start_sec": 1285,
+      "speaker": "Marie",
+      "en": "Because he does not like me to leave.",
+      "zh": "因为他不想让我走。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1288,
+      "speaker": "Chana Joffe-Walt",
+      "en": "He doesn't want you to leave.",
+      "zh": "他不想让你离开。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1290,
+      "speaker": "Marie",
+      "en": "Yeah. Yeah, he's not happy to see me leave. So I'm not going to ask him anything.",
+      "zh": "对。对，他看到我走心里也不好受。所以我不会去问他什么的。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1299,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Next to us, a man in the hallway with bright yellow socks has been using his long legs to drag his wheelchair back and forth, saying, I don't know, I don't know, I don't know.",
+      "zh": "就在我们旁边，走廊里一位穿着亮黄色袜子的男住户，一直用他长长的腿把轮椅往前拽、往后蹭，嘴里念叨着：我不知道，我不知道，我不知道。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1311,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And a nurse leans close to Marie and says, could you help my friend with the catheter?",
+      "zh": "一位护士凑近 Marie 说：你能帮我这位朋友处理一下导尿管吗？"
+    },
+    {
+      "id": 154,
+      "start_sec": 1315,
+      "speaker": "Marie",
+      "en": "For the catheter? Yeah. Come. Come, papa.",
+      "zh": "导尿管吗？行。来，来吧，老爹。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1321,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Colin comes by again, glances in the rooms, but Marie is in the bathroom. She empties the catheter.",
+      "zh": "Colin 又过来了，往房间里张望了一下，但 Marie 正在洗手间里。她把导尿袋排空。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1343,
+      "speaker": "Chana Joffe-Walt",
+      "en": "As this is happening, Colin does a lap. Marie pushes the man back into the hallway and Colin spots her coming out of the room, but the man with the yellow socks is agitated and pointing at his pants. He wants Marie to change his pants, too.",
+      "zh": "就在这时，Colin 绕了一圈。Marie 把那位老人推回走廊，Colin 看见她从房间里出来，但穿黄袜子的老人很焦躁，指着自己的裤子，想让 Marie 也帮他把裤子换了。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1357,
+      "speaker": "Marie",
+      "en": "Oh, you want to put on another pants? Come. Okay, stand up, papa. Take your time. No, no, don't slide.",
+      "zh": "哦，你想换条裤子吗？来。好了，站起来，老爹。慢慢来。别，别往下滑。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1369,
+      "speaker": "Chana Joffe-Walt",
+      "en": "So they're back into the room. Colin disappears back downstairs.",
+      "zh": "于是他们又进了房间。Colin 转身又下楼去了。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1383,
+      "speaker": "Chana Joffe-Walt",
+      "en": "How do you end a 12-year career without interrupting, without disruption, without anyone noticing? Colin is looking for an opening to do this quietly, but there is not one.",
+      "zh": "怎样才能在不打断工作、不引起骚动、不让任何人察觉的情况下，结束一份干了十二年的职业生涯呢？Colin 一直在找一个能悄悄把这事办了的空档，但根本没有这样的空档。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1397,
+      "speaker": "Chana Joffe-Walt",
+      "en": "This is a person who is busy and needed. CNAs are hard to find and hard to keep all over the country. The average time people stay in these jobs is two years. And here's Marie. Her boss doesn't want her to leave, and she doesn't want to leave.",
+      "zh": "这是一个忙碌而又被需要的人。全国各地的 CNA 都不好招，更难留住。人们在这类岗位上的平均留任时间只有两年。而 Marie 在这儿干了十二年。她的老板不想让她走，她自己也不想走。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1415,
+      "speaker": "Chana Joffe-Walt",
+      "en": "He doesn't want to embarrass her, and she doesn't want to embarrass him. This is not the version of removing people that we've seen so much of in the last year and a half.",
+      "zh": "他不想让她难堪，她也不想让他难堪。这并不是我们在过去一年半里常见到的那种驱离画面——"
+    },
+    {
+      "id": 162,
+      "start_sec": 1425,
+      "speaker": "Chana Joffe-Walt",
+      "en": "It's not people grabbed in public, pulled out of cars in dramatic, sometimes violent videos. This is a silent play being performed in workplaces across the country. The quietest ending everyone involved can possibly pull off.",
+      "zh": "不是在公共场合被抓走，也不是在戏剧性甚至暴力的视频里被从车里拖出来。这是一场在全国各地的工作场所上演的无声戏剧，是所有相关人员能做到的最安静的告别。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1452,
+      "speaker": "Chana Joffe-Walt",
+      "en": "By 5:30 PM, when the dinner trays arrive, Marie is moving between residents, arranging bedside tables, delivering food trays. A visitor tells her, we're going to head out now. My grandma's alone, keep an eye.",
+      "zh": "到了下午五点半，晚餐餐盘送来了，Marie 在住户之间穿梭，整理床头柜，分发餐盘。一位探视的家属对她说：我们现在要走了，我奶奶一个人，麻烦您多照看一眼。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1466,
+      "speaker": "Marie",
+      "en": "You're leaving? Yeah. Okay. No problem. I will take care.",
+      "zh": "你们要走了吗？嗯，好的，没问题，我会照看好的。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1479,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Marie reassures her, then spots a man who's come to have dinner with his wife. Marie finds a folding chair, places it behind him without saying anything, and keeps walking.",
+      "zh": "Marie 安抚了她，接着看见一位来陪妻子吃晚饭的男士。Marie 找来一把折叠椅，一声不吭地放在他身后，然后继续往前走。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1490,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Meanwhile, Colin is on the second floor now, and he's not leaving. I can hear him faintly somewhere on the other side of the nurses station,",
+      "zh": "与此同时，Colin 这会儿已经上了二楼，而且没有要走的意思。我能隐约听见他在护士站另一头某个地方的声音。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1500,
+      "speaker": "Chana Joffe-Walt",
+      "en": "talking to some guy about printers, I think. At 6:00 PM, Colin just walks straight to Marie's unit and scans the area. He sees her carrying empty dinner trays.",
+      "zh": "好像在跟某个人聊打印机的事。到了晚上六点，Colin 径直走进 Marie 的病区，环顾四周。他看到 Marie 正端着空餐盘。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1511,
+      "speaker": "Chana Joffe-Walt",
+      "en": "He says quietly, hey Marie, you got a minute? Sure, she says. She places the trays down and follows him down the hall. They go into a room with an interpreter. It takes seven minutes.",
+      "zh": "他轻声说：嘿，Marie，有空聊一分钟吗？“好的。”她说。她放下餐盘，跟着他沿着走廊走去。他们进了一间有翻译在的房间，谈了七分钟。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1525,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Colin doesn't want me to record, and when Marie comes out, I don't turn the recorder back on. She says to me, well, they're taking me off the schedule. For now, until he has more information. This is maybe the end.",
+      "zh": "Colin 不希望我录音，Marie 出来时我也没再打开录音笔。她对我说：嗯，他们要把我从排班表上撤下来了。暂时先这样，等他拿到更多消息再说。这大概就是结束了。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1540,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I tell her, I'm sorry. She says, they said I can go home now or finish my shift. It's up to me. I have the choice.",
+      "zh": "我对她说，我很遗憾。她说，他们说我可以现在回家，也可以把这班上完，由我自己决定。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1549,
+      "speaker": "Chana Joffe-Walt",
+      "en": "And then, Marie does something I have not yet seen her do. She talks about how good she is at this job. She says, when I started here in 2014, my salary was very low.",
+      "zh": "接着，Marie 做了件我之前没见她做过的事：她聊起了自己这份工作干得有多出色。她说，2014 年我刚来这儿的时候，工资很低。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1562,
+      "speaker": "Chana Joffe-Walt",
+      "en": "Every year, they saw the way I'm working and the work I've done, and every year they gave me more. Right now, I won't tell you how much I make, but it's double where I started.",
+      "zh": "每一年，他们都看着我怎么干活、做出了什么成绩，每年都给我涨薪。现在我就不告诉你我挣多少了，但已经是刚入职时的两倍。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1575,
+      "speaker": "Chana Joffe-Walt",
+      "en": "I tell her, I'm sure you deserve it. She gets choked up and says, thank you. Then she says she's decided to finish her shift, and she should get back to it. She stands up and walks back down the hall.",
+      "zh": "我对她说，你绝对配得上这份薪水。她声音有些哽咽，说了声谢谢。然后她说她决定把这班上完，得回去干活了。她站起身，沿着走廊走了回去。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1601,
+      "speaker": "Tobin Low",
+      "en": "Chana Joffe-Walt is a producer on our show.",
+      "zh": "Chana Joffe-Walt 是我们节目的制作人。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1615,
+      "speaker": "Tobin Low",
+      "en": "Coming up, a comedian walks into a bar and walks out with a medical mystery. That's in a minute from Chicago Public Radio, when our program continues.",
+      "zh": "稍后回来，一位喜剧演员走进酒吧，走出来时却背上了一个医学谜团。这里是 Chicago Public Radio，精彩内容马上继续。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1629,
+      "speaker": "Tobin Low",
+      "en": "It's This American Life. I'm Tobin Low, sitting in for Ira Glass. Today's show, Label Maker, a show all about the power of labels. We're at Act Two of our show. Act Two, Diagnose Me, Maybe?",
+      "zh": "欢迎回到《This American Life》，我是代班主持 Tobin Low，替 Ira Glass 主持节目。今天的主题是“Label Maker”，一期关于标签力量的节目。现在进入 Act Two：《Diagnose Me, Maybe?》。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1647,
+      "speaker": "Tobin Low",
+      "en": "So the whole reason I've been thinking about labels lately is because of this next story we're doing today. It's about Janet McNamara, a very funny comedian who had this odd thing happen to her 15 years ago when she was first getting started.",
+      "zh": "我最近之所以一直在琢磨标签这事儿，全是因为接下来要讲的这个故事。主角是 Janet McNamara，一位非常风趣的喜剧演员。十五年前她刚入行不久时，遇到过一件怪事。"
+    },
+    {
+      "id": 178,
+      "start_sec": 1662,
+      "speaker": "Tobin Low",
+      "en": "What happened was, this one night, she's performing at a comedy club in Boston, where she's proudly from. I think all Irish Catholics are. Anyway, she gets off stage, goes to the green room, when the owner of the club stops her.",
+      "zh": "事情是这样的：有天晚上，她在波士顿的一家喜剧俱乐部演出——她是土生土长的波士顿人，而且引以为豪，我觉得爱尔兰天主教徒好像都这样。总之，她下台后走进后台休息室，俱乐部老板叫住了她。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1676,
+      "speaker": "Janet McNamara",
+      "en": "He just kind of said, like, out of curiosity, what's that thing when you look up in the air and you dart your eyes? And I do this thing. I have really bad memory recall, so I look up in the air a lot when I can't think of a word or I can't think of what I'm going to say next.",
+      "zh": "他就随口问了句，说出于好奇，你往上看、眼神乱飘的时候是在干嘛？我确实有这个习惯，我记忆力特别差，想不起某个词或者接不上话的时候，就老是往上看。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1692,
+      "speaker": "Janet McNamara",
+      "en": "And I said, that's what I do when I'm thinking. And he said, have you ever been tested for autism? And I said, no. I've never considered that I'm autistic before. Literally, nobody's ever said it to me before.",
+      "zh": "我说，我思考的时候就是这样的。结果他问我：你测过自闭症吗？我说没有，我从来没想过自己会有自闭症。真的一点没夸张，以前从来没人跟我提过这个。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1705,
+      "speaker": "Tobin Low",
+      "en": "And where was this comedy club?",
+      "zh": "这家喜剧俱乐部在哪儿？"
+    },
+    {
+      "id": 182,
+      "start_sec": 1707,
+      "speaker": "Janet McNamara",
+      "en": "It was called Dick Doherty's Comedy Vault. And this guy, Dick Doherty, he's the first person who asked me if I was autistic.",
+      "zh": "叫 Dick Doherty's Comedy Vault。就是这个叫 Dick Doherty 的人，他是第一个问我是不是自闭症的人。"
+    },
+    {
+      "id": 183,
+      "start_sec": 1715,
+      "speaker": "Tobin Low",
+      "en": "Oh, it was the namesake of the club.",
+      "zh": "哦，就是用他自己名字命名的俱乐部。"
+    },
+    {
+      "id": 184,
+      "start_sec": 1717,
+      "speaker": "Janet McNamara",
+      "en": "Yeah, he named a club after himself. Yes, comedy.",
+      "zh": "对，他用自己的名字给俱乐部命名。没错，很喜剧吧。"
+    },
+    {
+      "id": 185,
+      "start_sec": 1721,
+      "speaker": "Tobin Low",
+      "en": "Janet kind of brushed it off, thought it was sort of funny. And she is a comedian, so she started getting on stage around Boston, telling the story about this guy asking this question out of nowhere. It got laughs.",
+      "zh": "Janet 当时没太当回事，觉得还挺好笑的。她本来就是喜剧演员嘛，于是开始在波士顿大大小小的舞台上讲这个段子，说有个人莫名其妙问她这么个问题。台下笑声一片。"
+    },
+    {
+      "id": 186,
+      "start_sec": 1734,
+      "speaker": "Tobin Low",
+      "en": "But also, after the show, people would come up to her and say, hey.",
+      "zh": "但与此同时，演出结束后，总有人走过来对她说，嘿——"
+    },
+    {
+      "id": 187,
+      "start_sec": 1738,
+      "speaker": "Janet McNamara",
+      "en": "I'm autistic, just to let you know you're also autistic.",
+      "zh": "“我是自闭症，顺便告诉你一声，你也是。”"
+    },
+    {
+      "id": 188,
+      "start_sec": 1741,
+      "speaker": "Tobin Low",
+      "en": "They would say it that bluntly?",
+      "zh": "他们就这么直白地说？"
+    },
+    {
+      "id": 189,
+      "start_sec": 1743,
+      "speaker": "Janet McNamara",
+      "en": "Yeah.",
+      "zh": "对啊。"
+    },
+    {
+      "id": 190,
+      "start_sec": 1744,
+      "speaker": "Tobin Low",
+      "en": "And how would that feel? How would you react?",
+      "zh": "那你当时是什么感觉？怎么回应的？"
+    },
+    {
+      "id": 191,
+      "start_sec": 1746,
+      "speaker": "Janet McNamara",
+      "en": "I would say, I don't think I am.",
+      "zh": "我会说，我不觉得我是。"
+    },
+    {
+      "id": 192,
+      "start_sec": 1755,
+      "speaker": "Tobin Low",
+      "en": "Janet says, as a kid growing up in the '90s, she'd been tested many times for learning disabilities, for anxiety. Never once did any of those medical professionals say the word autistic.",
+      "zh": "Janet 说，作为九十年代长大的孩子，她小时候做过很多次学习障碍和焦虑症的测试，但那些专业医生从来没有一个人提过“自闭症”这个词。"
+    },
+    {
+      "id": 193,
+      "start_sec": 1767,
+      "speaker": "Tobin Low",
+      "en": "When she talked about it with her family, her friends, they'd say, yeah, it's a little weird that you get your haircut in slow increments so no one says, hey, you got a haircut. But mainly, they said--",
+      "zh": "她跟家人朋友聊起这事时，他们会说：是啊，你每次理发都只剪一点点，生怕别人发现“嘿，你剪头发了”，这确实有点怪。但他们主要还是说——"
+    },
+    {
+      "id": 194,
+      "start_sec": 1779,
+      "speaker": "Janet McNamara",
+      "en": "You're not autistic, you're from Boston.",
+      "zh": "你不是自闭症，你只是波士顿人而已。"
+    },
+    {
+      "id": 195,
+      "start_sec": 1782,
+      "speaker": "Tobin Low",
+      "en": "But the fact that people kept saying it to her after shows, it raised a curiosity. She thought, it's probably nothing, but what's the harm in asking my psychiatrist if he thinks it's possible? Here's Janet talking on stage about what this all led to.",
+      "zh": "但演出后总有人这么跟她说，还是勾起了她的好奇心。她心想，多半没什么事，不过问问我的精神科医生有没有这种可能，也没什么坏处吧？来听听 Janet 在台上讲这件事后来的发展。"
+    },
+    {
+      "id": 196,
+      "start_sec": 1796,
+      "speaker": "Janet McNamara",
+      "en": "It was when Asperger's was still a thing. Yeah, it's not a thing anymore. Now they call it the autism spectrum. They un-named it. He was a Nazi.",
+      "zh": "那时候“阿斯伯格综合征”这个词还在用。对，现在不用了，现在统称“自闭症谱系”。他们把这个名字取消了，因为那人是个纳粹。"
+    },
+    {
+      "id": 197,
+      "start_sec": 1800,
+      "speaker": "Janet McNamara",
+      "en": "Asperger's was a Nazi. Yeah, read a book. I remember I took the test, and the guy, he just looked up from his notebook and he goes, well, people with Asperger's generally have above-average IQs. So I'm not smart enough to be mildly autistic, is what that doctor told me.",
+      "zh": "Asperger 是个纳粹，对，多读读书吧。我记得我当时去做了测试，那个医生从笔记本上抬起头来说：“嗯，阿斯伯格患者通常智商都高于平均水平。”所以那位医生的意思是，我还不够聪明，连“轻度自闭症”都够不上。"
+    },
+    {
+      "id": 198,
+      "start_sec": 1846,
+      "speaker": "Tobin Low",
+      "en": "This, again, was her actual psychiatrist. Janet decided to let it go, partly because this was back in the 2010s, and the idea of an adult getting tested for autism just wasn't in the air the same way it is now.",
+      "zh": "再强调一遍，这还真是她正经的精神科医生。Janet 决定先放一放，部分是因为那会儿还是 2010 年代，成年人去做自闭症评估这事儿，远没有现在这么普遍。"
+    },
+    {
+      "id": 199,
+      "start_sec": 1862,
+      "speaker": "Tobin Low",
+      "en": "She thought, okay, that's it, no need to keep pushing for a test. So for years, autism was just a funny bit on stage, part of her stand-up. But off stage, Janet had a day job, and what was happening there would turn out to be not so funny.",
+      "zh": "她心想，行吧，就这样了，没必要非去追求一个测试结果。于是好几年里，自闭症就只是她台上的一个搞笑段子，成了她单口喜剧的一部分。但在台下，Janet 还有一份正经的日常工作，而那里发生的事，后来却一点也不好笑。"
+    },
+    {
+      "id": 200,
+      "start_sec": 1882,
+      "speaker": "Tobin Low",
+      "en": "Off stage, Janet had found what she thought was the perfect job. She was an accountant, worked her way into it after being a bookkeeper for a plumbing company right out of college.",
+      "zh": "在台下，Janet 找到了一份她自认为完美的工作。她是一名会计，大学一毕业先在一家管道公司做记账员，后来一步步干到了会计。"
+    },
+    {
+      "id": 201,
+      "start_sec": 1893,
+      "speaker": "Tobin Low",
+      "en": "She liked accounting because she was essentially a problem solver. Looked at ledgers, Excel spreadsheets, pointed out where there were errors. And her boss loved her because Janet got her job done quickly and efficiently, no small talk, no bullshit. She even got raises regularly.",
+      "zh": "她喜欢会计工作，因为说白了她就是个解决问题的人——看账本、查 Excel 表格，找出哪里出了错。老板也特别喜欢她，因为 Janet 干活又快又利索，不闲聊、不废话。她甚至还定期涨薪。"
+    },
+    {
+      "id": 202,
+      "start_sec": 1911,
+      "speaker": "Tobin Low",
+      "en": "That is, until one day she got a new boss, one who liked small talk, wanted more group meetings, more socializing amongst coworkers. Early on, this new boss asked Janet to meet one-on-one so they could get to know each other.",
+      "zh": "直到有一天，公司换了个新老板。这位老板喜欢寒暄，想要更多团队会议，希望同事之间多社交。刚上任没多久，新老板就约 Janet 一对一谈话，好互相了解一下。"
+    },
+    {
+      "id": 203,
+      "start_sec": 1926,
+      "speaker": "Janet McNamara",
+      "en": "And she said, you know, I have two kids, I enjoy hiking. And then she turned around and picked up a framed picture of her two kids and went to hand it to me. And I just said, I could see that from here.",
+      "zh": "她说，你知道，我有两个孩子，我喜欢徒步。然后她转过身，拿起一张装着她两个孩子照片的相框，正要递给我。结果我直接来了一句：我在这儿就能看见。"
+    },
+    {
+      "id": 204,
+      "start_sec": 1943,
+      "speaker": "Janet McNamara",
+      "en": "When I walked into her office, I saw the pictures of her kids. I immediately knew when I walked into her office, she has two kids, they're about 12 years old, the boy's older than the girl. Okay, cool. I know this, I got it.",
+      "zh": "我走进她办公室的时候就看到她孩子的照片了。我一进门就立刻知道了：她有两个孩子，大概十二岁左右，男孩比女孩大。好，挺好，我知道了，明白。"
+    },
+    {
+      "id": 205,
+      "start_sec": 1959,
+      "speaker": "Janet McNamara",
+      "en": "And then she just tells me verbally, and then hands me the picture. And I'm like, I already know this, like, why are we talking about this? You have a picture, that's why you have a picture on your desk, is so that people don't start asking you if you have kids, because there's a picture on your desk.",
+      "zh": "结果她还要口头跟我说一遍，再把照片递给我。我就心想，这些我已经知道了啊，干嘛还要聊这个？你桌上放照片不就是为了让人知道你有孩子、省得别人再问吗？"
+    },
+    {
+      "id": 206,
+      "start_sec": 1974,
+      "speaker": "Tobin Low",
+      "en": "Janet talks in her act about how things started to sour for her in the workplace.",
+      "zh": "Janet 在她的段子里也讲过，职场上的气氛是怎么开始变味的。"
+    },
+    {
+      "id": 207,
+      "start_sec": 1980,
+      "speaker": "Janet McNamara",
+      "en": "I was having a hard time at work at the time. I was having a hard time at work because of my personality. Yeah, they said I was rude at work. They said I had bad tone. They said I had bad tone in my emails.",
+      "zh": "那时候我在公司混得挺艰难的，因为我的性格。对，他们说我在工作上很粗鲁，说我语气不好，甚至说我发邮件语气不好。"
+    },
+    {
+      "id": 208,
+      "start_sec": 1997,
+      "speaker": "Janet McNamara",
+      "en": "I was like, how could you have bad tone in an email? I wasn't singing. I was like, you people need to relax. I told my boss to relax during a performance improvement plan.",
+      "zh": "我就纳闷了，发个邮件怎么还能有语气问题？我又没在里面唱歌。我就说：你们这些人得放轻松点。我在绩效改进计划谈话的时候，直接让我老板放轻松。"
+    },
+    {
+      "id": 209,
+      "start_sec": 2018,
+      "speaker": "Tobin Low",
+      "en": "And even though she joked about it on stage, it was serious. Seemed like she might lose her job. And what made it so difficult was that it felt like she wasn't being asked to improve her work. She was always good at that part.",
+      "zh": "虽然她在台上拿这事开玩笑，但现实很严峻，她看起来随时可能丢掉工作。更让她难受的是，别人并不是要求她改进业务能力——那部分她一直都很出色。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2034,
+      "speaker": "Tobin Low",
+      "en": "It was like she was being asked to change her personality, her fundamental way of being, which, how do you even go about fixing that? She became so anxious and stressed about it, she took medical leave for a while, hoping she could figure out a solution.",
+      "zh": "感觉就像别人要求她改变自己的性格、改变她最根本的处事方式——可这玩意儿叫人怎么改呢？她焦虑得不行，压力巨大，只好请了一段时间的病假，希望能想出个解决之道。"
+    },
+    {
+      "id": 211,
+      "start_sec": 2051,
+      "speaker": "Tobin Low",
+      "en": "And then she went to talk to a doctor about what that might look like. Like a more private desk away from the chatter of the office, the ability to sit out those meetings with large groups of people.",
+      "zh": "于是她去找医生商量，看看能争取什么样的工作调整。比如换一个安静点、远离办公室闲聊的工位，或者可以不参加那些一大群人的会议。"
+    },
+    {
+      "id": 212,
+      "start_sec": 2062,
+      "speaker": "Tobin Low",
+      "en": "She asked the doctor if he could help her ask for these accommodations, and he said, those sound like what you'd ask for if you were autistic. Again, that label. Janet decided to look into a diagnosis again, this time because the need had become dire.",
+      "zh": "她问医生能不能帮她开证明申请这些便利安排，结果医生说：你说的这些，听起来就像自闭症患者会提出的诉求。又是这个标签。Janet 决定再次去寻求诊断，这一次，是因为她真的走投无路了。"
+    },
+    {
+      "id": 213,
+      "start_sec": 2080,
+      "speaker": "Tobin Low",
+      "en": "Janet goes for her first official autism test, which this time was an actual real-deal test. Testing for autism, by the way, is complex because there's no blood test.",
+      "zh": "Janet 去做了她的第一次正式自闭症评估，这一次是动真格的了。顺便说一句，自闭症测试非常复杂，因为它没法靠抽血化验。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2090,
+      "speaker": "Tobin Low",
+      "en": "Instead, there are usually multiple sessions during which the tester is looking at social interactions, sensory issues, repetitive behaviors, or fixated interests. And then they take all of this into account to assign a diagnosis, which is what",
+      "zh": "相反，通常需要进行好几轮会谈，评估师会观察你的社交互动、感官敏感度、重复行为或执着兴趣，然后综合所有这些因素才能下诊断。而这正是"
+    },
+    {
+      "id": 215,
+      "start_sec": 2100,
+      "speaker": "Tobin Low",
+      "en": "Janet went through this time.",
+      "zh": "Janet 这一次经历的，就是这样的评估。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2103,
+      "speaker": "Janet McNamara",
+      "en": "I don't know if anybody's ever had one. It's like this whole thing. It's like a three-day thing. You like look at pictures of people and they're like, they look happy, they look sad. They sense everything. And I was perfect.",
+      "zh": "我不知道你们有没有人做过，那真是折腾死人，前后得花三天。他们给你看各种人的照片，让你判断：“他们看起来开心，他们看起来难过”，各种感官测试。结果我答得完美无缺。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2115,
+      "speaker": "Janet McNamara",
+      "en": "I had everything perfect, and I didn't get the diagnosis. Like I said, I didn't get it. And he knew I wanted it, too.",
+      "zh": "我全答对了，然后我没拿到诊断。就跟我说的一样，我没通过。而且他明明知道我多想拿到这个诊断。"
+    },
+    {
+      "id": 218,
+      "start_sec": 2125,
+      "speaker": "Janet McNamara",
+      "en": "I didn't get it. And I'll tell you what happened. At the end of the day, the guy, he just came back and he just looked at me right in the eye, which I did not care for.",
+      "zh": "我没拿到。我跟你们讲当时发生了什么。到最后，那个医生走回来，直勾勾地盯着我的眼睛——我最讨厌别人这样了。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2142,
+      "speaker": "Janet McNamara",
+      "en": "I swear, he just looks at me right in the eye, and he goes, you are so close.",
+      "zh": "我发誓，他就这么直勾勾地看着我的眼睛说：“你差一点点就够上了。”"
+    },
+    {
+      "id": 220,
+      "start_sec": 2155,
+      "speaker": "Janet McNamara",
+      "en": "I swear to God, he goes, you're so close. You just didn't quite hit all the criteria. And the criteria I didn't hit, the only reason why I'm not autistic according to him, is because the tags on my shirts don't bother me.",
+      "zh": "我向上帝发誓，他说：“你差一点点就够上了，只是没完全满足所有标准。”而我没满足的那条标准，按他的说法我之所以不算自闭症的唯一原因，居然是因为我穿衣服不嫌领标扎人。"
+    },
+    {
+      "id": 221,
+      "start_sec": 2173,
+      "speaker": "Janet McNamara",
+      "en": "Yeah, I don't have sensory issues. I was pissed. I was all ready to go back to work and be like, hey, I don't have to look at you. It's not that I'm rude. It's that I don't understand. It turns out I'm just rude.",
+      "zh": "对，我没有感官敏感的问题。我当时气炸了。我本来都准备好回公司跟他们说：“嘿，我不是故意不看你们的，不是我没礼貌，是我真的理解不了。”结果搞半天，我就是单纯没礼貌。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2196,
+      "speaker": "Janet McNamara",
+      "en": "You could tell that I'm rude, because the tags on my shirts don't bother me. And that's the difference between rude and autistic.",
+      "zh": "你们看得出我没礼貌，因为我衣服上的领标不扎我。这就是“没礼貌”和“自闭症”的区别。"
+    },
+    {
+      "id": 223,
+      "start_sec": 2209,
+      "speaker": "Janet McNamara",
+      "en": "It definitely felt like I had no choice but to change. It felt like I had no choice but to start playing the game, which is talking about the weather and saying hi to people, and I did like start learning people's kids' names.",
+      "zh": "那时候我真的觉得自己别无选择，只能去改变。我觉得我只能开始陪他们玩这套社交游戏——聊聊天气啊，跟人打招呼啊，我甚至真的开始记同事家孩子的名字。"
+    },
+    {
+      "id": 224,
+      "start_sec": 2229,
+      "speaker": "Tobin Low",
+      "en": "How long do you feel like you were able to keep that up at that job specifically?",
+      "zh": "就那份工作而言，你觉得自己大概坚持了多久？"
+    },
+    {
+      "id": 225,
+      "start_sec": 2234,
+      "speaker": "Janet McNamara",
+      "en": "Uh, oh, uh, like three months. My brain just wasn't-- it's so hard to describe. It's probably what dementia feels like, in that you know this isn't hard, but your brain just can't do it. Like I just couldn't function.",
+      "zh": "呃，哦，大概三个月吧。我的大脑就是不行了——这很难形容。大概就像得了失智症的感觉，你明明知道这些事并不难，可你的大脑就是运转不动了。我简直没法正常工作。"
+    },
+    {
+      "id": 226,
+      "start_sec": 2252,
+      "speaker": "Tobin Low",
+      "en": "Janet cycled through several corporate jobs after that. She said she'd do well, but then hit a wall as the demands of interacting and socializing would increase. She'd have to quit or face being fired.",
+      "zh": "那之后，Janet 在几家公司之间辗转。她说自己一开始都干得不错，但随着沟通和社交的要求越来越高，她就会撞上一堵墙，最后只能辞职，否则就得被炒鱿鱼。"
+    },
+    {
+      "id": 227,
+      "start_sec": 2271,
+      "speaker": "Tobin Low",
+      "en": "That's the cycle Janet's been in for the last decade, trying to avoid situations in everyday life that would make her uncomfortable, but then when they do happen, talking about them on stage for laughs, and how she still can't get a fucking diagnosis.",
+      "zh": "过去十年里，Janet 一直困在这个循环里：在日常生活中尽量避开那些让她不自在的场合，真遇到了就拿上台当段子讲逗大家乐，顺便吐槽自己怎么还是拿不到一个见鬼的诊断。"
+    },
+    {
+      "id": 228,
+      "start_sec": 2287,
+      "speaker": "Tobin Low",
+      "en": "So she's just kind of been toughing it out until recently, when she had an experience that flipped her thinking about everything. She took a kid to the movies, a kid she was babysitting, a kid she knew well. And at the movies, this kid started to cuddle with her, as little kids do.",
+      "zh": "她就这么硬扛着，直到最近，一件事彻底颠覆了她的想法。她带一个平时照顾的小孩去看电影，是她很熟的孩子。在电影院里，小孩像所有小孩子那样，开始往她怀里蹭、跟她依偎。"
+    },
+    {
+      "id": 229,
+      "start_sec": 2307,
+      "speaker": "Janet McNamara",
+      "en": "And it was so uncomfortable to me that she was stroking my arm. But I also understood that it was a little kid and that you can't just tell a little kid to like-- like I understood that it was like her way of showing affection. And I just felt so stuck, and I started like crying.",
+      "zh": "她摸着我的手臂，我感到非常非常不自在。但我又明白她只是个小孩子，你不能直接跟小孩说——我知道这是她表达喜欢的方式。我当时觉得自己被困住了，特别无助，然后我就哭了起来。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2329,
+      "speaker": "Tobin Low",
+      "en": "Because you had to deal with it. It was your problem to deal with.",
+      "zh": "因为你得自己扛着，这是你必须去应对的问题。"
+    },
+    {
+      "id": 231,
+      "start_sec": 2332,
+      "speaker": "Janet McNamara",
+      "en": "I felt like I'm the adult. I just need to like take this.",
+      "zh": "我觉得我是个大人了，我只能忍着。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2337,
+      "speaker": "Tobin Low",
+      "en": "Janet went from discomfort to just being flat out mad at herself.",
+      "zh": "Janet 从最初的不自在，彻底变成了生自己的气。"
+    },
+    {
+      "id": 233,
+      "start_sec": 2341,
+      "speaker": "Janet McNamara",
+      "en": "How awful can you be as like a person if you just want to say to a little kid, like, stop touching me, like, stop cuddling with me, stop showing me affection. Like, it just doesn't feel good on a human level as a person to not want to cuddle with a little kid, and for that to be an overwhelming experience.",
+      "zh": "你这个人得有多糟糕，才会想对一个小孩子说“别碰我”“别靠着我”“别对我表达亲近”？作为一个有血有肉的人，连跟小孩亲近一下都会觉得受不了、觉得快被压垮，这种感觉真的太糟糕了。"
+    },
+    {
+      "id": 234,
+      "start_sec": 2373,
+      "speaker": "Tobin Low",
+      "en": "She told all this to her current therapist, and her therapist said to her, I think we should revisit getting a diagnosis. I think it's right for you, and the other testers got it wrong. Janet was ready to stop blaming herself, so she agreed.",
+      "zh": "她把这些都告诉了现在的心理咨询师，咨询师对她说：我觉得我们应该重新考虑做一次诊断，我认为这对你有帮助，以前那些评估师搞错了。Janet 也受够了总是自责，于是答应了。"
+    },
+    {
+      "id": 235,
+      "start_sec": 2389,
+      "speaker": "Janet McNamara",
+      "en": "It was very much a, maybe there's nothing wrong with me, maybe my brain is just wired different, and maybe I need to not beat myself up.",
+      "zh": "当时心里就觉得，也许我并没有什么毛病，也许我的大脑只是回路不太一样，也许我真的不该再这样苛责自己了。"
+    },
+    {
+      "id": 236,
+      "start_sec": 2398,
+      "speaker": "Tobin Low",
+      "en": "And that's when I interviewed Janet, when she was trying, yet again, to get a diagnosis. When I talked to her, it was right before she was",
+      "zh": "就在那时，我采访了 Janet，当时她正准备再一次去争取一个诊断。我跟她聊的时候，正好是在她即将"
+    },
+    {
+      "id": 237,
+      "start_sec": 2400,
+      "speaker": "Tobin Low",
+      "en": "about to find out her results. When they did finally come in, she was standing outside a bar. It was 11:00 PM. She opened an email with a report, and then the next night she went on stage in Portland, Maine and dropped the news.",
+      "zh": "得知评估结果的时候。当结果终于出来时，她正站在一家酒吧外面，晚上十一点。她点开了一封附着报告的邮件，紧接着第二天晚上，她就在缅因州波特兰的舞台上抛出了这个消息。"
+    },
+    {
+      "id": 238,
+      "start_sec": 2418,
+      "speaker": "Janet McNamara",
+      "en": "And the lady was like, I don't know what's going on, but you're definitely autistic. She was like, you're autistic because you are interested in people, and you're just not interested in things that are boring. And you're not interested in boring people who don't do puzzles correctly.",
+      "zh": "那位女医生当时就说：“我也不知道以前是怎么回事，但你绝对是自闭症。”她说：“你是自闭症，因为你其实对人有兴趣，只是对无聊的事情不感兴趣，也不想搭理那些连拼图都拼不对的无聊人士。”"
+    },
+    {
+      "id": 239,
+      "start_sec": 2446,
+      "speaker": "Janet McNamara",
+      "en": "And she said I have a rigid personality. I'm rigid. And I said, I'm not rigid, I'm just most of the time right.",
+      "zh": "她还说我性格很死板，说我固执。我就说：我哪儿固执了，我只是大多数时候都对而已。"
+    },
+    {
+      "id": 240,
+      "start_sec": 2459,
+      "speaker": "Janet McNamara",
+      "en": "And we talked about my least favorite thing my therapist says, is sometimes my therapist will be like, hey, two things can be true. And I'll be like, yeah, I agree two things can be true, but in this case, one thing is true.",
+      "zh": "我们还聊到我最讨厌我咨询师说的一句话，她有时候会说：“嘿，两件事是可以同时成立的。”我就会说：“对，我同意两件事可以同时成立，但在这件事上，只有一件事是真的。”"
+    },
+    {
+      "id": 241,
+      "start_sec": 2482,
+      "speaker": "Tobin Low",
+      "en": "The next time I see her, she tells me she's pretty stoked about it, but not for the reason I thought. She tells me about a recent experience interacting with a woman in a class she's taking.",
+      "zh": "下次再见到她时，她告诉我她对这个结果挺兴奋的，但原因跟我想的不太一样。她跟我讲了最近在上的一个班里，她和一位女同学打交道的经历。"
+    },
+    {
+      "id": 242,
+      "start_sec": 2496,
+      "speaker": "Janet McNamara",
+      "en": "I sit in a specific seat every day, and I walked in and she was sitting in my seat. And she said to me, I'm sitting in your seat, do you want me to move? And I said, no, it's okay, I'll sit over here.",
+      "zh": "我每天都坐同一个固定的座位。那天我走进去，发现她坐在我的位子上。她对我说：“我坐了你的位子，需要我让开吗？”我说：“没事没事，我坐这边就行。”"
+    },
+    {
+      "id": 243,
+      "start_sec": 2510,
+      "speaker": "Janet McNamara",
+      "en": "And she was like, are you sure? And we had this like back and forth. And I actually said, actually, I really want to sit in that seat, can you move? And she moved, and she wasn't upset at all. She was perfectly fine with it, and I've just never felt that seen before.",
+      "zh": "结果她问：“你确定吗？”我们就这么来回推让了几句。后来我真的开口说：“其实我真的很想坐那个位子，你能换一下吗？”她就让开了，而且一点也没生气，完全能接受。我从来没有过那种被理解的感觉。"
+    },
+    {
+      "id": 244,
+      "start_sec": 2533,
+      "speaker": "Janet McNamara",
+      "en": "Where somebody's sitting in my seat, they saw my face, they saw I was distressed. They didn't see it as a control thing or like, they didn't take it personally that I was like, you're in my seat. Like it felt very good.",
+      "zh": "就是有人坐在我的位子上，她看到我的表情，看出我有点焦躁，但她没有觉得我在耍控制欲，也没有往心里去、觉得我在针对她。那种感觉真的特别好。"
+    },
+    {
+      "id": 245,
+      "start_sec": 2554,
+      "speaker": "Janet McNamara",
+      "en": "Yeah, and there's no way she knew I was autistic. There was just something about the way I approached it, which is that I understood, I think six months ago I would have said, she's an asshole, she's sitting in my seat, what's wrong with her?",
+      "zh": "对，她根本不可能知道我是自闭症。只是我处理这件事的方式不一样了，因为我自己想通了。要是放在六个月前，我肯定会想：这人真讨厌，干嘛坐我的位子，她有毛病吧？"
+    },
+    {
+      "id": 246,
+      "start_sec": 2569,
+      "speaker": "Janet McNamara",
+      "en": "I would have taken it personally, like she was fucking with me or she was messing with me by sitting in my seat, as opposed to knowing that it's something that I'm specifically sensitive about, that I want to sit in the same place. So, yeah.",
+      "zh": "我以前肯定会觉得她是故意针对我、跟我过不去才坐我位子的；而现在我知道，这只是我个人特别敏感的一点，我就是想坐在同一个地方。所以，嗯。"
+    },
+    {
+      "id": 247,
+      "start_sec": 2586,
+      "speaker": "Tobin Low",
+      "en": "It seems like it brings up a lot of emotion for you.",
+      "zh": "听起来这让你心里百感交集。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2589,
+      "speaker": "Janet McNamara",
+      "en": "It's weird. It's like a different way of feeling seen, even without telling people about the diagnosis. And there's something different. I don't know exactly how I'm approaching people differently that they're not taking it personally that their behavior is affecting me. I had no idea that it would be so different.",
+      "zh": "挺奇妙的。就算不用把诊断结果告诉别人，这也是一种全新的“被看见”的感觉。有些东西不一样了。我也说不清自己待人接物到底哪里变了，反正别人不会再觉得我是在针对他们。我真没想到会有这么大的不同。"
+    },
+    {
+      "id": 249,
+      "start_sec": 2613,
+      "speaker": "Janet McNamara",
+      "en": "And I didn't realize that you don't even have to tell people. I'm just-- the way I'm approaching people is different.",
+      "zh": "我也没想到，其实根本不用跟人解释。我只是——我与人相处的方式本身就已经变了。"
+    },
+    {
+      "id": 250,
+      "start_sec": 2623,
+      "speaker": "Tobin Low",
+      "en": "It's true. When we sat down for this last interview, we were waiting for the studio to be set up, and she said, I'm fine if we don't make small talk while we wait, pretty matter of factly. And I understood. So we sat there in a very comfortable silence.",
+      "zh": "确实如此。我们坐下来做最后这次采访时，正在等录音棚调试设备，她特别坦然地说：“等着的时候咱们不闲聊也没关系。”我懂她的意思。于是我们就那样，在非常自在的沉默里坐着。"
+    },
+    {
+      "id": 251,
+      "start_sec": 2652,
+      "speaker": "Tobin Low",
+      "en": "Janet McNamara is a comedian. You can watch her full special, Not Smart Enough, on YouTube.",
+      "zh": "Janet McNamara 是一名喜剧演员。你可以在 YouTube 上观看她的完整喜剧专场《Not Smart Enough》。"
+    },
+    {
+      "id": 252,
+      "start_sec": 2671,
+      "speaker": "Tobin Low",
+      "en": "Act Three, The Last Description. You know, when you get down to it, labels are just our way of pointing out what we think is remarkable about other people. That's writer Alfred Jung Lee's argument. He's been thinking a lot about what we notice in each other, especially as he tries to describe someone very close to him. Here's Alfred.",
+      "zh": "Act Three：《The Last Description》。说到底，标签不过是我们用来指出别人身上那些引人注目之处的方式。这是作家 Alfred Jung Lee 的观点。他一直在思考我们如何在彼此身上捕捉特征，尤其是当他试图去描述一个与他极其亲近的人时。下面请听 Alfred 的讲述。"
+    },
+    {
+      "id": 253,
+      "start_sec": 2695,
+      "speaker": "Alfred Jung Lee",
+      "en": "Not long ago, I was reading in a magazine profile a description of a person who, quote, has a prodigious white beard, wavy gray bangs, and dark, beetling eyebrows.",
+      "zh": "不久前，我在一本杂志的人物特写里读到对一个人的描述，原文是这样写的：“他留着一把浓密的白胡子，灰白的波浪形刘海，还有一对浓黑突出的眉毛。”"
+    },
+    {
+      "id": 254,
+      "start_sec": 2700,
+      "speaker": "Alfred Jung Lee",
+      "en": "A photo of the person was included, and as I looked, I admired the efficiency of the description. It did not say that the man had two arms and a nose. These details were assumed.",
+      "zh": "文章还配了那个人的照片。我看着照片，不禁赞叹这段描写的高效。它没有写这个男人有两条胳膊、一个鼻子，因为这些细节是不言而喻的。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2700,
+      "speaker": "Alfred Jung Lee",
+      "en": "Reflecting on this, it occurred to me that when one describes a person, one is also describing how that person deviates from the norm.",
+      "zh": "仔细一想，我意识到：当我们在描述一个人的时候，我们其实是在描述这个人如何偏离了“常态”。"
+    },
+    {
+      "id": 256,
+      "start_sec": 2700,
+      "speaker": "Alfred Jung Lee",
+      "en": "what makes them different from everyone else. Recently, someone I'd never met was supposed to pick me up from an airport in the Midwest, and I offered a succinct description of myself. Asian guy with too much luggage, I texted.",
+      "zh": "是什么让他们与众不同。最近，有个素未谋面的人要去中西部的一座机场接我，我发短信简洁地描述了一下自己的特征：“行李多得离谱的亚裔男。”"
+    },
+    {
+      "id": 257,
+      "start_sec": 2716,
+      "speaker": "Alfred Jung Lee",
+      "en": "I walked out of the airport towing two suitcases, a carry-on, and a backpack. I heard a stranger shout my name. I was recognized before I'd even made it to the curb.",
+      "zh": "我拖着两个大箱子、一个登机箱，还背着个双肩包走出机场，就听见一个陌生人喊出了我的名字。我甚至还没走到路边，就被认出来了。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2728,
+      "speaker": "Alfred Jung Lee",
+      "en": "Description draws attention to what is different about a thing. Asian guy with too much luggage is a good description in Cedar Rapids, less so in Seoul. The greater the focus on what is most different, the better the description.",
+      "zh": "描述会把注意力引向事物与众不同的地方。“行李多得离谱的亚裔男”在锡达拉皮兹是个好描述，但在首尔就不太管用了。越是聚焦于最与众不同的特征，描述就越精准。"
+    },
+    {
+      "id": 259,
+      "start_sec": 2746,
+      "speaker": "Alfred Jung Lee",
+      "en": "In an online support group I attended for spousal loss, people often described their dead spouses. The descriptions usually followed a formula. The points of variation included their job. The dead spouse was an accountant, a store manager, a healthcare worker.",
+      "zh": "在我参加的一个丧偶互助线上小组里，大家经常会描述自己已故的伴侣。这些描述通常遵循着某种套路，差异点往往在于职业：已故的伴侣是会计、店长，或是医护人员。"
+    },
+    {
+      "id": 260,
+      "start_sec": 2766,
+      "speaker": "Alfred Jung Lee",
+      "en": "In personality, they were stubborn or loved to joke. There was a woman who had liked motorcycles, a man who had been a tender father to kids who were not biologically his own. Sometimes we shared pictures.",
+      "zh": "在性格上，他们有的固执，有的爱开玩笑。有位女士生前喜欢摩托车，有位男士曾对并非自己亲生的孩子视如己出、温柔以待。有时候我们还会分享照片。"
+    },
+    {
+      "id": 261,
+      "start_sec": 2782,
+      "speaker": "Alfred Jung Lee",
+      "en": "Even as I looked at the pictures and listened to the descriptions, I found it hard to understand that they were once alive. When someone described their spouse as stubborn, I took it to mean their spouse had been more stubborn than the average person.",
+      "zh": "即便看着照片、听着这些描述，我还是很难真切地感受到他们曾经鲜活地存在过。当有人用“固执”来形容自己的伴侣时，我理解的意思是，他们的伴侣比一般人更固执一些。"
+    },
+    {
+      "id": 262,
+      "start_sec": 2798,
+      "speaker": "Alfred Jung Lee",
+      "en": "But I wasn't sure what this really said. Most of a description goes unsaid.",
+      "zh": "但我并不确定这究竟说明了什么。大多数描述，其实都留在了未尽之言里。"
+    },
+    {
+      "id": 263,
+      "start_sec": 2811,
+      "speaker": "Alfred Jung Lee",
+      "en": "Lately, my reality has transformed without my noticing, and I have been struggling to describe it. My father called me the other day from Korea, and it gave me a chance to try.",
+      "zh": "最近，我的现实生活不知不觉间发生了翻天覆地的变化，我一直不知道该怎么去描述它。前几天我父亲从韩国打来电话，给了我一个尝试描述的机会。"
+    },
+    {
+      "id": 264,
+      "start_sec": 2822,
+      "speaker": "Alfred Jung Lee",
+      "en": "I described the weather in my new hometown in the Midwest, the one where I'd been picked up at the airport, saying that it was in the '70s at the moment, late in the afternoon. That I was 10 minutes from campus, where I decided to go back to school for a writing program, and that the city was hilly and not flat.",
+      "zh": "我向他描述了我位于中西部的新家——也就是我去机场被接走的那个城市——说那会儿已是傍晚，气温在七十多华氏度；说我住的地方离校园只有十分钟路程，我决定重返校园读一个写作项目；还说这座城市起起伏伏，并不平坦。"
+    },
+    {
+      "id": 265,
+      "start_sec": 2843,
+      "speaker": "Alfred Jung Lee",
+      "en": "He asked about my new friends and classmates, and I told him what I've been telling everyone. Mid-20s to late 30s, everyone seemingly smart and nice. I told him about my studio apartment, that there was enough room, that it got good light, about the places I could walk to from the apartment.",
+      "zh": "他问起我的新朋友和同学们，我就把我对所有人说的话又说了一遍：二十多岁到三十多岁不等，看起来都聪明又友善。我还跟他说了我的单间公寓，空间够用，采光很好，以及从公寓步行能到的地方。"
+    },
+    {
+      "id": 266,
+      "start_sec": 2861,
+      "speaker": "Alfred Jung Lee",
+      "en": "But there was something else hovering over our conversation, another picture that was not being described. It was what my life would have looked like if things had gone according to plan, and how this current situation, far from anywhere I'd ever imagined, may or may not have differed from that plan,",
+      "zh": "但我们的对话上空还笼罩着另一件事，另一幅没有被说出口的画面。那是如果一切按原计划发展，我本该拥有的生活；以及眼下这番远在我曾经想象之外的境况，究竟与那个计划有多大出入。"
+    },
+    {
+      "id": 267,
+      "start_sec": 2880,
+      "speaker": "Alfred Jung Lee",
+      "en": "which might also inform whether or not I was doing okay, and therefore, whether or not my father needed to worry. It was this second picture, this other life that we were talking around, and the extent to which my present life may or may not have varied from it, that our conversation was also about.",
+      "zh": "这或许也能说明我过得好不好，进而决定我父亲需不需要为我担心。正是这第二幅画面、这另一种我们避而不谈的生活，以及我如今的生活与之偏离的程度，构成了我们那场对话的另一层底色。"
+    },
+    {
+      "id": 268,
+      "start_sec": 2905,
+      "speaker": "Alfred Jung Lee",
+      "en": "I remember one time when I felt I understood something about one of the other dead spouses. Instead of her spouse, a woman described an electric razor. It had belonged to her husband, and he had used it on many mornings.",
+      "zh": "我记得有一次，我突然觉得自己好像理解了另一位已故伴侣。那位女士没有直接描述她的丈夫，而是描述了一把电动剃须刀。那是她丈夫的，他曾在无数个清晨用过它。"
+    },
+    {
+      "id": 269,
+      "start_sec": 2920,
+      "speaker": "Alfred Jung Lee",
+      "en": "She used to hate the noise. But now that he was dead, she missed the sound of the stupid thing when she woke up. Somehow, he came alive to me then, though this detail was routine and did not distinguish him. She held the razor in her hand and flipped it on for us.",
+      "zh": "她以前很讨厌那嗡嗡的噪音，但如今他不在了，她早上醒来时却无比怀念那个傻东西发出的声响。那一刻，他在我面前仿佛鲜活了起来，尽管这个细节再寻常不过，并不能将他与别人区分开来。她把剃须刀拿在手里，当着我们的面按下了开关。"
+    },
+    {
+      "id": 270,
+      "start_sec": 2948,
+      "speaker": "Alfred Jung Lee",
+      "en": "People want to know what she looked like. Children, especially, want to see pictures. But in the last five years of her life, my wife's most noticeable characteristics were often related to either cancer or treatment.",
+      "zh": "人们总想知道她长什么样，尤其是孩子们，总想看照片。但在我妻子生命的最后五年里，她身上最显眼的特征往往都与癌症或治疗有关。"
+    },
+    {
+      "id": 271,
+      "start_sec": 2964,
+      "speaker": "Alfred Jung Lee",
+      "en": "She lost and regrew her hair more than once, and sometimes wore a rotation of wigs, none of which quite suited her. She gained and lost large amounts of weight, and over time her face swelled.",
+      "zh": "她掉过不止一次头发，又长出来过不止一次，有时候会轮换着戴假发，但没有一顶真正适合她。她的体重剧烈地增增减减，久而久之，脸也肿了起来。"
+    },
+    {
+      "id": 272,
+      "start_sec": 2979,
+      "speaker": "Alfred Jung Lee",
+      "en": "When one looks at a picture of her from these years, one often sees a sick person before anything else. While at other times, one sees someone vibrant and healthy. I am not sure which version to describe.",
+      "zh": "当人们看到她那几年的照片时，往往第一眼看到的是一位病人；而在另一些时候，看到的又是一个充满活力、健康明媚的人。我不知道该去描述哪一个版本的她。"
+    },
+    {
+      "id": 273,
+      "start_sec": 2984,
+      "speaker": "Alfred Jung Lee",
+      "en": "More variables—she was 28 when she was diagnosed with stage IV cancer, 33 when she died. Her driver's license says she was 5 foot 6 and 115 pounds, with brown hair and green eyes—although the weight was incorrect, perhaps one of those things she had filled out as a teenager and carried over for years.",
+      "zh": "还有更多变数——她二十八岁时被确诊为四期癌症，三十三岁时离世。她的驾照上写着身高五英尺六英寸、体重一百一十五磅，棕色头发，绿色眼睛——不过体重其实不对，大概是她十几岁时填的数字，一直沿用了好多年。"
+    },
+    {
+      "id": 274,
+      "start_sec": 2993,
+      "speaker": "Alfred Jung Lee",
+      "en": "It became correct again as she sickened and then dropped well below that number. In my memory, her eyes are more brown than the green that was documented. I could say",
+      "zh": "随着她病情加重，体重又一度回到了那个数字，后来更是远远跌破了它。在我的记忆里，她的眼睛更偏棕色，而不是证件上写的绿色。我可以说"
+    },
+    {
+      "id": 275,
+      "start_sec": 3000,
+      "speaker": "Alfred Jung Lee",
+      "en": "that when she was healthy, her hair was thin, often not much longer than shoulder length, sometimes worn with a headband, and usually not long enough to tie up. Although I can't even be sure about this last part without checking photographs.",
+      "zh": "她健康的时候头发很稀疏，通常也就齐肩长，有时会戴个发带，一般短得扎不起来——不过最后这一点，不翻看照片我甚至都不敢确定。"
+    },
+    {
+      "id": 276,
+      "start_sec": 3014,
+      "speaker": "Alfred Jung Lee",
+      "en": "When she was young, her dad used to tease her about having a big head. Sometimes I offer that she was white, but usually I wait until the question is asked. Sometimes I envy the white person with a dead spouse of whom the question would be less likely to be asked.",
+      "zh": "她小时候，她爸爸总爱拿她头大开玩笑。有时候我会主动提起她是白人，但通常我都会等别人问起才说。有时候我挺羡慕那些同样丧偶的白人，别人不太会去问他们这个问题。"
+    },
+    {
+      "id": 277,
+      "start_sec": 3034,
+      "speaker": "Alfred Jung Lee",
+      "en": "In her eulogy, I described the thing about her that I found most distinctive. The way the air around her would transform and still, and her entire body react when she felt something deeply, whether she was encountering a view of the ocean, the dye of a fabric, a memory.",
+      "zh": "在她的悼词里，我描述了她身上最令我印象深刻的特质：每当她被深深触动时——无论是看到一片海景、一块布料的色泽，还是勾起一段回忆——她周遭的空气仿佛都会凝滞、静止，她的整个身体都会随之做出反应。"
+    },
+    {
+      "id": 278,
+      "start_sec": 3057,
+      "speaker": "Alfred Jung Lee",
+      "en": "In these moments, she might whisper or cry, and I felt that if I touched her skin, she would dissolve into vapor. In those moments, I could also see the young child who had been too sensitive to the world.",
+      "zh": "在那些时刻，她可能会低语，或者落泪，我甚至觉得如果此刻触碰她的皮肤，她会化作一缕轻烟消散。在那些时刻，我也能看见那个对世界过于敏感的小女孩。"
+    },
+    {
+      "id": 279,
+      "start_sec": 3072,
+      "speaker": "Alfred Jung Lee",
+      "en": "In family lore, she had been a problem child, emotional and inconsolable, prone to tantrums. A sense of injustice followed her throughout her life, and still got the better of her sometimes. Perhaps for this reason, she was a quick and firm judge of character.",
+      "zh": "在家里人的口耳相传中，她曾是个“问题儿童”，情绪化、怎么哄都哄不好，动不动就发脾气。一种不平之感伴随了她一生，有时还是会占了上风。或许正因如此，她看人非常准，而且态度坚决。"
+    },
+    {
+      "id": 280,
+      "start_sec": 3090,
+      "speaker": "Alfred Jung Lee",
+      "en": "She gave me a list of people she did not want at her memorial. I can also describe those less obvious distinctions that reveal themselves only after long periods of attention. That she tilted her head slightly as a greeting when she walked toward someone she knew.",
+      "zh": "她甚至列了一张清单，写明不希望哪些人出现在她的追思会上。我还能描述那些不那么明显、只有长久注视才会发现的细微之处：比如她朝熟人走去时，会微微歪一下头算作打招呼；"
+    },
+    {
+      "id": 281,
+      "start_sec": 3109,
+      "speaker": "Alfred Jung Lee",
+      "en": "That in her sleep, she raised her arms into the air and slowly scratched one and then the other. That she became nervous and reached for my hand when an airplane was about to take off.",
+      "zh": "比如她在睡梦中会把手臂举到半空，先慢慢抓挠一只胳膊，再抓挠另一只；比如飞机即将起飞时，她会变得紧张，伸手来握我的手。"
+    },
+    {
+      "id": 282,
+      "start_sec": 3122,
+      "speaker": "Alfred Jung Lee",
+      "en": "Yet increasingly, these details feel irrelevant. As time passes, she becomes more to me, the things that made her just like other people. I think of two arms and two ears, and a nose that sometimes ran.",
+      "zh": "然而，这些细节正变得越来越无关紧要。随着时间流逝，在我心中，她越来越多地变成了那些让她与常人无异的东西。我想起她有两条胳膊、两只耳朵，还有一只偶尔会流鼻涕的鼻子。"
+    },
+    {
+      "id": 283,
+      "start_sec": 3139,
+      "speaker": "Alfred Jung Lee",
+      "en": "She owned socks and scarves, wrapped a towel around herself after a shower, wrote cards, rode the bus, walked around puddles, opened and closed curtains, listened and asked questions, got hungry and tired, sometimes wore sneakers.",
+      "zh": "她有袜子和围巾，洗完澡会用浴巾裹住身体，写卡片，坐公交车，绕开水洼走，拉开又拉上窗帘，倾听并提问，会饿也会累，有时候会穿运动鞋。"
+    },
+    {
+      "id": 284,
+      "start_sec": 3157,
+      "speaker": "Alfred Jung Lee",
+      "en": "She was like anyone else, which is to say that simply by breathing, she created life and atmosphere. This increasingly seems to me the point, the description of the thing itself, rather than what makes it different.",
+      "zh": "她和任何人一样——也就是说，仅仅通过呼吸，她就创造了生命与气息。这越来越让我觉得才是关键所在：去描述事物本身，而不是它与众不同的地方。"
+    },
+    {
+      "id": 285,
+      "start_sec": 3176,
+      "speaker": "Alfred Jung Lee",
+      "en": "I will try to describe one of the happiest days of my life. My partner and I are leaving the hospital. She has been through her first year of surgery, recovery, drug treatment. She holds in her hand the printout of a radiology report.",
+      "zh": "我想试着描述我一生中最快乐的日子之一。我和我的伴侣正走出医院。她刚刚熬过了第一年的手术、康复和药物治疗。她手里攥着一份打印出来的影像学检查报告。"
+    },
+    {
+      "id": 286,
+      "start_sec": 3191,
+      "speaker": "Alfred Jung Lee",
+      "en": "It describes scanned images of her body, of her head, chest, abdomen, pelvis. The report, for each of the four scans, gives the following descriptions. Unremarkable. Unremarkable. Unremarkable. Unremarkable.",
+      "zh": "报告上描述了她全身的扫描图像——头部、胸部、腹部、盆腔。对于这四项扫描结果，报告上给出的描述都是同一个词：未见异常。未见异常。未见异常。未见异常。"
+    },
+    {
+      "id": 287,
+      "start_sec": 3213,
+      "speaker": "Alfred Jung Lee",
+      "en": "On this day, there's nothing about her worth describing.",
+      "zh": "在这一天，她身上没有任何“值得一提”的异常。"
+    },
+    {
+      "id": 288,
+      "start_sec": 3229,
+      "speaker": "Tobin Low",
+      "en": "Alfred Jung Lee is a writer in Iowa City. This essay was originally published in The Believer. Our version was produced by Diane Wu.",
+      "zh": "Alfred Jung Lee 是一位居住在爱荷华城的作家。这篇文章最初发表于《The Believer》，我们的音频版本由 Diane Wu 制作。"
+    },
+    {
+      "id": 289,
+      "start_sec": 3248,
+      "speaker": "Tobin Low",
+      "en": "Well, today's show, the person holding the label of producer was me. It was edited by our executive editor, Emanuele Berry. The people who put today's show together include Phia Bennin, Dana Chivvis, Emmanuel Dzotsi, Cassie Howley, Adrienne Lilly, Seth Lind, Molly Marcello, Andrea Marks, Katherine Rae Mondo, Stowe Nelson, Nadia Reiman, Anthony Roman, Ryan Rumery, Ruby Schwartz, Alissa Shipp, Christopher Swetala.",
+      "zh": "好了，今天的节目中，贴着“制作人”标签的人就是我。本期节目由我们的执行主编 Emanuele Berry 担任编辑。参与制作本期节目的团队成员包括 Phia Bennin、Dana Chivvis、Emmanuel Dzotsi、Cassie Howley、Adrienne Lilly、Seth Lind、Molly Marcello、Andrea Marks、Katherine Rae Mondo、Stowe Nelson、Nadia Reiman、Anthony Roman、Ryan Rumery、Ruby Schwartz、Alissa Shipp 和 Christopher Swetala。"
+    },
+    {
+      "id": 290,
+      "start_sec": 3268,
+      "speaker": "Tobin Low",
+      "en": "Our managing editor is Sarah Abdurrahman. Our senior editors are David Kestenbaum and Nancy Updike. Special thanks this week to Betsy Johnson, Alan Phillips, Lindsey Nader, and Marta Chmielowicz at Autism Speaks, Corey Andreas, Saeun Gong, LeadingAge, Melissa Honig, Evelyn Marte, Amina Dubuisson, Yves Vila, and the other workers on TPS who shared their experiences with us.",
+      "zh": "我们的执行编辑是 Sarah Abdurrahman，资深编辑是 David Kestenbaum 和 Nancy Updike。本周特别鸣谢 Autism Speaks 的 Betsy Johnson、Alan Phillips、Lindsey Nader 和 Marta Chmielowicz，以及 Corey Andreas、Saeun Gong、LeadingAge、Melissa Honig、Evelyn Marte、Amina Dubuisson、Yves Vila，还有其他与我们分享经历的 TPS 工作人员。"
+    },
+    {
+      "id": 291,
+      "start_sec": 3314,
+      "speaker": "Tobin Low",
+      "en": "This American Life is delivered to public radio stations by PRX, the Public Radio Exchange. Thanks, as always, to my boss, Ira Glass. He's off this week working on his new radio show, That American Life. He says our show is old news.",
+      "zh": "《This American Life》由 PRX（Public Radio Exchange）向各公共广播电台传送。一如既往感谢我的老板 Ira Glass，他这周休假去筹备他的新广播节目《That American Life》了，还说我们这档节目已经过时啦。"
+    },
+    {
+      "id": 292,
+      "start_sec": 3328,
+      "speaker": "Janet McNamara",
+      "en": "I'm like, I already know this. Like, why are we talking about this?",
+      "zh": "我就心想，这些我已经知道了啊，干嘛还要聊这个？"
+    },
+    {
+      "id": 293,
+      "start_sec": 3331,
+      "speaker": "Tobin Low",
+      "en": "I'm Tobin Low. Ira Glass will be back next week with more stories of This American Life.",
+      "zh": "我是 Tobin Low。下周 Ira Glass 就会回来，继续为您带来《This American Life》的更多故事。"
+    }
+  ]
+}

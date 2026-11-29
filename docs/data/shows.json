@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "site_title": "Podcast Bilingual Reader",
-  "updated_at": "2026-11-28T06:36:59Z",
+  "updated_at": "2026-11-29T06:01:35Z",
   "shows": [
     {
       "id": "airshow",
@@ -9,7 +9,7 @@
       "subtitle": "Aviation Business & Industry Analysis",
       "accent_color": "#0a2540",
       "index_file": "airshow/index.json",
-      "episode_count": 13,
+      "episode_count": 15,
       "latest_pub_date": "2026-11-19T11:00:00Z"
     },
     {
@@ -18,7 +18,7 @@
       "subtitle": "Current Affairs in China · Hosted by Kaiser Kuo",
       "accent_color": "#9b2226",
       "index_file": "sinica/index.json",
-      "episode_count": 8,
+      "episode_count": 10,
       "latest_pub_date": "2026-11-28T04:30:00Z"
     },
     {
@@ -27,7 +27,7 @@
       "subtitle": "Narrative Journalism & Stories · Hosted by Ira Glass",
       "accent_color": "#2D6A4F",
       "index_file": "tal/index.json",
-      "episode_count": 8,
+      "episode_count": 10,
       "latest_pub_date": "2026-11-23T01:00:00Z"
     }
   ]

@@ -1,0 +1,2024 @@
+{
+  "schema_version": "3.0",
+  "show_id": "sinica",
+  "guid": "gid://art19-episode-locator/V0/6w9VD5HeEfuaiRL4oXleiAze6avvIr32ku5P9ni-mco",
+  "title": "Strategic Stalemate: Ryan Hass on How Beijing Sees America — and Trump",
+  "pub_date": "2026-09-11T04:00:00Z",
+  "duration_sec": 3637,
+  "audio_url": "https://rss.art19.com/episodes/ceb28345-57ba-4d22-b676-3f22854681c5.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+  "summary_zh": "在习近平即将访美之际，Kaiser Kuo对话布鲁金斯学会约翰·桑顿中国中心主任、前白宫国安会中国事务主任Ryan Hass，围绕其新作《中国的大国愿景渐趋清晰》与《为何北京不接特朗普的招》，深入剖析北京的国际秩序构想与对美博弈逻辑。Ryan Hass指出，2020年代标志着中国从国际秩序“参与者”转向“塑造者”：北京并非谋求全面推翻现行体系，而是试图剥离国际政治秩序中的自由主义内核，围绕主权平等与“全球多数”重塑规则；但出于对美苏过度扩张的警觉及国内经济承压，其外援与安全投入仍明显滞后于宏大叙事。针对特朗普第二任期的罕见迎合姿态，北京自认美中已进入“战略相持”且彼此均无“经济升级主导权”，叠加对2020年美方翻脸的记忆与国内整肃议程，遂以冷淡克制维系“脆弱稳定”以换取时间与空间。",
+  "key_takeaways_zh": [
+    "北京在2020年代已清晰亮出大国愿景，其核心并非全面颠覆战后国际体系，而是剥离国际政治秩序的自由主义内核，代之以主权平等、不干涉内政及面向“全球多数”的治理叙事。",
+    "官方语境中“美国衰落”提法降温而“战略相持”升温，反映出北京在顶住高额关税冲击后自认已摆脱被动守势并接近对美均势，转而刻意收敛锋芒以免干扰有利趋势。",
+    "中国的大国愿景面临结构性张力：既以“全球多数”代言人自居又难以舍弃挤压发展中国家产业的全链条制造业优势，且因汲取美苏过度扩张教训与国内经济承压而拒绝充当全球安全保护国。",
+    "面对特朗普去意识形态化与弱化同盟的示好，北京因警惕其反复无常及2028年后的政策反弹，仅务实收下“建设性战略稳定”框架而拒绝“G2”提议，将一切对美交易视作临时安排。",
+    "2025年贸易交锋证明美中在稀土加工与高端芯片等筹码上均无“经济升级主导权”，这种相互脆弱性反而促成双方领导人为应对内部议程、争取降低依赖的时间而共同维系“脆弱稳定”。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 168,
+      "title_zh": "破除中南海秘密战略迷思",
+      "summary_zh": "围绕华盛顿经久不衰的“中国想要什么”之问，Ryan Hass回顾了其早年驻华期间遍访中国官方与学界的调研经历，指出中南海深处根本不存在所谓谋求全球霸权的百年秘密蓝图。他反驳了“崛起国必然全面取代守成国”的零和假设，主张从中国战略界的真实论据出发归纳其意图，而非先入为主地倒推结论。",
+      "quote_en": "So if China rises, it must therefore displace the United States and assume the roles and responsibilities that the United States has held for 75 years. I'm arguing something different."
+    },
+    {
+      "start_sec": 374,
+      "title_zh": "从参与者转向秩序塑造者",
+      "summary_zh": "Ryan Hass指出，随着实力自信增强，北京在2020年代已公开亮明底牌，力图剥离国际政治秩序中的自由主义内核，改以主权平等与不干涉内政为核心原则。针对Kaiser Kuo关于中国究竟是“修正主义”还是回归1945年《联合国宪章》字面精神的“复辟主义”之问，他回应称北京兼具双重色彩，本质上是要求国际体系权重反映2026年权力格局的转移。",
+      "quote_en": "What I'm talking about is one of them, which is the international political order, which is where I think China most desires to make changes."
+    },
+    {
+      "start_sec": 566,
+      "title_zh": "“美国衰落”降温与战略相持",
+      "summary_zh": "知网数据显示官方话语中“美国衰落”的出现频次从2021年的138次骤降至28次，Ryan Hass认为这既体现了不刺激特朗普的刻意克制，也源于北京对自身相对实力地位愈发笃定。与此同时，官方智库提出带有《论持久战》回响的“战略相持”判断，表明在扛住2025年美方高达145%的关税极限施压后，北京自认已走出战略防御并具备与美国平视对峙的综合实力。",
+      "quote_en": "They went through the trade war with President Trump in 2025, where tariffs at one point rose all the way up to 145 percent, and China was the one country in the world that said no, and pushed back, and compelled President Trump to retreat."
+    },
+    {
+      "start_sec": 873,
+      "title_zh": "全球多数叙事与制造业悖论",
+      "summary_zh": "北京试图以反对霸权和聚焦发展来感召“全球多数”，但其未按传统“雁阵模式”向发展中国家让出低附加值制造业，庞大的出口洪流反而冲击了当地工业与就业。此外，中国在乌克兰主权受损问题上的含糊表态，以及在涉华核心利益争端中对日本、菲律宾展现的强硬施压，使其“大小国家一律平等”的道义叙事面临双重标准质疑。",
+      "quote_en": "And so at some level, I think on issues that implicate China's sovereignty, the Chinese have one set of rules. On issues further away, where the Chinese can afford to be magnanimous and big-hearted, they're willing and happy to do so."
+    },
+    {
+      "start_sec": 1181,
+      "title_zh": "中东试金石：拒当安全保护国",
+      "summary_zh": "在中东冲突与能源冲击中，北京严守战略纪律，甘当“经济赋能者”而拒做“安全保护国”，这是其深刻汲取苏联晚期过度扩张与美国深陷中东泥潭教训后的主动抉择。而在东北亚周边，由于议题直接触及领土主权底线，且看到美军资源向中东抽调、涉台海表态软化，北京倾向于持续示强以瓦解邻国依靠美国制衡中国的预期。",
+      "quote_en": "I think that the Chinese are very committed and are very disciplined about not allowing themselves to get drawn into other people's problems."
+    },
+    {
+      "start_sec": 1615,
+      "title_zh": "言盛行寡之谜与上合样板",
+      "summary_zh": "尽管外交口号高调，中国的对外援助长期停留在约40亿美元，“一带一路”政策性贷款亦呈收缩，这既源于不替他国包揽难题的定力，也受制于国内经济承压与就业挑战。Ryan Hass指出，无需承担盟友安全义务却能主导议程的上海合作组织正是北京心仪的国际机制样板；而在拜登这位“最后一位复辟主义总统”之后，盟友对美国单边主义的戒心将难以在2028年后简单修复。",
+      "quote_en": "At the same time as China is becoming more outspoken and direct in articulating what it wants to see happen, it is not matching its words with deeds."
+    },
+    {
+      "start_sec": 2174,
+      "title_zh": "冷对特朗普示好的深层考量",
+      "summary_zh": "面对特朗普淡化意识形态、弱化对华同盟甚至抛出“G2”构想的罕见迎合，北京仅顺势收下“建设性战略稳定”提法，整体回应却异常冷淡。Ryan Hass剖析称，北京既怀疑美方实质竞争态势未改、警惕2020年翻脸重演与2028年政局更迭，又因国内军队整肃与二十一大筹备而亟需维持对美稳定可控的表象，无意轻率接招。",
+      "quote_en": "And so there may be sort of a sense that the rhetorical softening that Trump and others provide is symbolic, but on substance, the Americans remain pretty competitive towards China."
+    },
+    {
+      "start_sec": 2705,
+      "title_zh": "脆弱稳定与华盛顿峰会前瞻",
+      "summary_zh": "2025年的经贸交锋让美中意识到，双方在稀土加工与高端芯片及航发上互握筹码，谁也不具备“经济升级主导权”，这种相互脆弱性促使两国领导人共同维系“脆弱稳定”以争取降低对外依赖的时间。展望即将举行的华盛顿元首峰会，Ryan Hass预计双方将延续釜山贸易休战并达成局部采购或关税豁免，但在AI风险护栏、俄乌与伊朗停火及军控等重大议题上恐难有实质突破。",
+      "quote_en": "I think part of the lesson of 2025 for both countries is that neither country has economic escalation dominance over the other."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "hide and bide",
+      "meaning_zh": "韬光养晦（隐藏实力、等待时机）",
+      "note_zh": "西方政策界对邓小平外交方针“韬光养晦、有所作为”（hide capabilities and bide time）的经典英语缩略译法，片中指2010年前后中国战略界围绕该方针是否仍适用展开的内部讨论。",
+      "start_sec": 300
+    },
+    {
+      "term": "overturn the apple cart",
+      "meaning_zh": "掀翻牌桌；彻底打乱既有秩序或全盘计划",
+      "note_zh": "源自推翻装满苹果的手推车的传统英语习语（常作 upset/overturn the apple cart），片中形容中国作为“选择性修正主义国家”并无意彻底推翻现行国际体系。",
+      "start_sec": 322
+    },
+    {
+      "term": "rub it in someone's face",
+      "meaning_zh": "当面羞辱；拿某人的痛处或失利反复刺激对方",
+      "note_zh": "地道口语习语，指刻意炫耀优势或揭人短处以令对方难堪，片中指中国官媒刻意压低“美国衰落”论调以免当面刺激特朗普。",
+      "start_sec": 631
+    },
+    {
+      "term": "defensive crouch",
+      "meaning_zh": "防御性蜷缩姿态；被动挨打的守势",
+      "note_zh": "源自拳击或格斗中抱头屈膝的防守动作，华盛顿政经评论常用以形容一国或政党处于被动招架状态，片中指北京认为自身在对美博弈中已走出被动守势。",
+      "start_sec": 734
+    },
+    {
+      "term": "haymaker",
+      "meaning_zh": "全力挥出的重拳；致命重击",
+      "note_zh": "拳击术语，指旨在将对手一击倒地的大幅度挥拳，片中比喻过去八年美国在贸易战与科技管制上对中国祭出的多轮极限施压重招。",
+      "start_sec": 756
+    },
+    {
+      "term": "flying geese model",
+      "meaning_zh": "雁阵模式（梯度产业转移模式）",
+      "note_zh": "由日本经济学家赤松要提出的发展经济学模型，指先行工业国逐步将低附加值产业向后发国家梯次转移，片中指出中国保留全产业链的做法打破了这一传统预期。",
+      "start_sec": 900
+    },
+    {
+      "term": "sui generis",
+      "meaning_zh": "独一无二的；自成一格、不可归类的特例",
+      "note_zh": "源自拉丁语的学术与法律高频词（字面意为“属于其自身类别”），片中用于探讨北京对日本的强硬施压究竟是针对日本的特殊孤例，还是系统性的周边政策。",
+      "start_sec": 1500
+    },
+    {
+      "term": "pay through the nose",
+      "meaning_zh": "付出高昂代价；大出血式地掏钱",
+      "note_zh": "色彩鲜明的英语俚语，指支付远超合理水平的巨额成本，片中Kaiser Kuo用以形容二战后美国依靠高额对外援助与刚性同盟维系全球领导地位的高昂开销。",
+      "start_sec": 1786
+    },
+    {
+      "term": "escalation dominance",
+      "meaning_zh": "升级主导权（在冲突逐级升级中稳操胜券的压制力）",
+      "note_zh": "源自冷战威慑理论的战略术语，延伸至经贸领域（economic escalation dominance）指一国握有对方无法快速替代的筹码且能承受反制，片中强调美中目前均不具备这一优势。",
+      "start_sec": 2748
+    }
+  ],
+  "references": [
+    {
+      "title": "China's Great Power Vision Comes into Focus",
+      "creator": "Ryan Hass",
+      "category": "article",
+      "note_zh": "本期核心讨论文本之一，由Ryan Hass发表于《中国领导层观察》（China Leadership Monitor），系统剖析北京在2020年代重塑国际政治秩序的清晰愿景与资源投入悖论。",
+      "start_sec": 67,
+      "links": []
+    },
+    {
+      "title": "Why Beijing Isn't Taking the Bait with Trump",
+      "creator": "Ryan Hass",
+      "category": "article",
+      "note_zh": "本期另一篇核心讨论文本，由Ryan Hass发表于布鲁金斯学会，解读习近平在访美前夕对特朗普罕见妥协姿态保持冷淡克制的深层动因。",
+      "start_sec": 96,
+      "links": []
+    },
+    {
+      "title": "Beijing Brief",
+      "creator": "Ryan Hass",
+      "category": "media",
+      "note_zh": "Kaiser Kuo在开场盛赞推荐的布鲁金斯学会中国议题播客（《北京简报》），由本期嘉宾Ryan Hass联合主持。",
+      "start_sec": 122,
+      "links": []
+    },
+    {
+      "title": "China's Date Debate: How Manchurian Scholars Rewrote World War II",
+      "creator": "Emily Matson",
+      "category": "book",
+      "note_zh": "Ryan Hass在“薪火相传”环节推介的新书，探讨东北学者如何推动中国抗日战争官方叙事从“八年抗战”改为“十四年抗战”。",
+      "start_sec": 3296,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/240339005-china-s-date-debate"
+        }
+      ]
+    },
+    {
+      "title": "Simmering Seas: Escalation and De-escalation in China's Maritime Disputes",
+      "creator": "Shuxian Luo",
+      "category": "book",
+      "note_zh": "Ryan Hass在“薪火相传”环节推介的另一部新著，系统研究中国在海上领土争端中升级与降级危机管控的行为逻辑。",
+      "start_sec": 3296,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/251236903-simmering-seas"
+        }
+      ]
+    },
+    {
+      "title": "The Three-Body Problem (《三体》)",
+      "creator": "Cixin Liu",
+      "category": "book",
+      "note_zh": "Ryan Hass在荐书环节提到近期终于读完并令其大开脑洞的中国科幻代表作。",
+      "start_sec": 3326,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/20518872-the-three-body-problem"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/25841131/"
+        }
+      ]
+    },
+    {
+      "title": "The Guns of August",
+      "creator": "Barbara W. Tuchman",
+      "category": "book",
+      "note_zh": "Ryan Hass正式推荐的一战史经典著作（《八月炮火》），借一战初期骑兵与刺刀冲锋遭遇机枪扫射的历史反思工业变革期发动战争的愚蠢，并与俄乌战场相呼应。",
+      "start_sec": 3342,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Guns_of_August"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/40779082-the-guns-of-august"
+        }
+      ]
+    },
+    {
+      "title": "Regime Change: Inside the Imperial Presidency of Donald Trump",
+      "creator": "Maggie Haberman & Jonathan Swan",
+      "category": "book",
+      "note_zh": "Ryan Hass推荐的特朗普第二任期内幕纪实著作（《政权更迭》），揭示特朗普并无宏大战略指引、而是如被阿谀奉承者包围的“跳棋手”般行事的决策生态。",
+      "start_sec": 3372,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Regime_Change:_Inside_the_Imperial_Presidency_of_Donald_Trump"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/250673180-regime-change"
+        }
+      ]
+    },
+    {
+      "title": "The Sleepwalkers: How Europe Went to War in 1914",
+      "creator": "Christopher Clark",
+      "category": "book",
+      "note_zh": "Kaiser Kuo顺着一战话题强烈推荐的史学力作（《梦游者：1914年欧洲如何走向战争》），认为其细节与当今大国博弈局势有着令人心惊的相似之处。",
+      "start_sec": 3418,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Sleepwalkers:_How_Europe_Went_to_War_in_1914"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/18669169-the-sleepwalkers"
+        }
+      ]
+    },
+    {
+      "title": "Agrippa",
+      "creator": "Robert Harris",
+      "category": "book",
+      "note_zh": "Kaiser Kuo正式推荐的历史小说新作（《阿格里帕》），以名将Marcus Agrippa回忆录视角书写古罗马从共和国转向帝国的关键节点，充满对当下时代的隐喻。",
+      "start_sec": 3447,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/244709937-agrippa"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 5,
+      "speaker": "Kaiser Kuo",
+      "en": "Welcome to the Sinica Podcast, a weekly discussion of current affairs in China. In this program, we look at books, ideas, new research, intellectual currents, and cultural trends that can help us better understand what's happening in China's politics, foreign relations, economics, and society.",
+      "zh": "欢迎收听《汉学》（Sinica）播客，这是一档每周探讨中国时事的节目。在本节目中，我们关注书籍、思想、最新研究、知识思潮和文化趋势，帮助大家更好地理解中国政治、外交、经济与社会的发展动态。"
+    },
+    {
+      "id": 2,
+      "start_sec": 19,
+      "speaker": "Kaiser Kuo",
+      "en": "Join me each week for in-depth conversations that shed more light and bring less heat to how we think and talk about China. I'm Kaiser Kuo, coming to you this week from my home in Beijing.",
+      "zh": "每周与我一同参与深度对话，以更理性的视角、更少的情绪化争论来思考和讨论中国。我是 Kaiser Kuo，本周我在北京的家中为您播音。"
+    },
+    {
+      "id": 3,
+      "start_sec": 54,
+      "speaker": "Kaiser Kuo",
+      "en": "What does China want? It's the question that never seems to go away. It feels at times like it's the question underneath nearly every other question in the discourse on China, and every year, somebody takes another serious run at it.",
+      "zh": "中国想要什么？这个问题似乎永远不会消失。有时它感觉就像隐藏在几乎所有关于中国的讨论背后的根本问题，每年都有人认真地试图回答它。"
+    },
+    {
+      "id": 4,
+      "start_sec": 67,
+      "speaker": "Kaiser Kuo",
+      "en": "My guest today, Ryan Hass, has just undertaken one of the better efforts in recent memory, an essay in the new issue of China Leadership Monitor called \"China's Great Power Vision Comes into Focus,\" which argues that the 2020s may be remembered as the decade when Beijing finally laid its cards on the table.",
+      "zh": "我今天的嘉宾 Ryan Hass 刚刚做出了近年来最出色的尝试之一。他在新一期《中国领导层观察》（China Leadership Monitor）上发表了一篇题为《中国的大国愿景渐趋清晰》的文章，认为 2020 年代可能会被铭记为北京终于亮出底牌的十年。"
+    },
+    {
+      "id": 5,
+      "start_sec": 83,
+      "speaker": "Kaiser Kuo",
+      "en": "A vision for an international political order stripped of what some would call that order's original liberal core and rebuilt around sovereign equality and the global majority. Ryan then asks whether China is actually willing to pay for it.",
+      "zh": "这一愿景描绘了一个剥离了某些人所谓的“原有自由主义核心”、并围绕主权平等与“全球多数”重建的国际政治秩序。随后，Ryan 提出了一个问题：中国是否真的愿意为此付出代价？"
+    },
+    {
+      "id": 6,
+      "start_sec": 96,
+      "speaker": "Kaiser Kuo",
+      "en": "He's also just written a shorter piece for Brookings, where he works, that couldn't be more timely, what with Xi Jinping due in Washington for a state visit later this month. The piece is called \"Why Beijing Isn't Taking the Bait with Trump.\"",
+      "zh": "他还刚刚为他所在的布鲁金斯学会撰写了一篇短文，时机再合适不过了，因为习近平将于本月晚些时候对华盛顿进行国事访问。这篇文章的标题是《为何北京不接特朗普的招》。"
+    },
+    {
+      "id": 7,
+      "start_sec": 109,
+      "speaker": "Kaiser Kuo",
+      "en": "President Trump has given Beijing an awful lot of what it has wanted from an American president for a long time now, 75 years. But Xi Jinping has responded with kind of a poker face. Ryan explains why.",
+      "zh": "特朗普总统已经给了北京许多长期以来（75 年来）一直希望从美国总统那里得到的东西。但习近平却报以一种近乎“扑克脸”的冷淡回应。Ryan 在文中解释了原因。"
+    },
+    {
+      "id": 8,
+      "start_sec": 122,
+      "speaker": "Kaiser Kuo",
+      "en": "Ryan Hass is director of the John L. Thornton China Center at the Brookings Institution. He's co-host of the excellent, excellent Beijing Brief podcast.",
+      "zh": "Ryan Hass 是布鲁金斯学会约翰·桑顿中国中心主任，也是非常优秀的《北京简报》（Beijing Brief）播客的联合主持人。"
+    },
+    {
+      "id": 9,
+      "start_sec": 131,
+      "speaker": "Kaiser Kuo",
+      "en": "From 2013 to 2017, during President Obama's second term, he was director for China, Taiwan, and Mongolia on the National Security Council. He's someone I've come to rely on for exactly the kind of analysis these two pieces represent.",
+      "zh": "2013 年至 2017 年奥巴马总统第二任期内，他曾担任美国国家安全委员会中国、台湾和蒙古事务主任。他所做的分析——正如这两篇文章所展现的那样——是我长期以来非常信赖的。"
+    },
+    {
+      "id": 10,
+      "start_sec": 143,
+      "speaker": "Kaiser Kuo",
+      "en": "Sensitive to, but unsentimental about Beijing; sensitive to, yet also unsentimental about Washington; and really grounded in what Chinese strategists are actually saying rather than what we'd like to imagine they're saying.",
+      "zh": "他对北京保持敏感但不带情绪滤镜，对华盛顿同样敏感且保持冷静客观，并且真正立足于中国战略家们实际在说什么，而不是我们一厢情愿地想象他们在说什么。"
+    },
+    {
+      "id": 11,
+      "start_sec": 155,
+      "speaker": "Kaiser Kuo",
+      "en": "He's been on the show many, many times before, and it's always a pleasure and an inspiration. Ryan, welcome back to Sinica and good evening to you.",
+      "zh": "他之前多次做客本节目，每次交流都令人愉悦且深受启发。Ryan，欢迎回到《汉学》播客，晚上好。"
+    },
+    {
+      "id": 12,
+      "start_sec": 164,
+      "speaker": "Ryan Hass",
+      "en": "Well, thank you, Kaiser. It's really a pleasure and a privilege for me to be with you.",
+      "zh": "谢谢你，Kaiser。能再次和你交流真是我的荣幸。"
+    },
+    {
+      "id": 13,
+      "start_sec": 168,
+      "speaker": "Kaiser Kuo",
+      "en": "So Ryan, let's jump right in and let's start with the framing. \"What does China want\" has been asked so often that it's almost become a genre unto itself. And I have heard answers to it that seem plausible enough and others that sound completely unhinged, or are based as far as I can tell just on mere projection.",
+      "zh": "Ryan，我们直接切入正题，先从框架谈起。“中国想要什么”这个问题被问得太多，几乎已经自成一派了。我听过一些看似颇有道理的回答，也听过另一些听起来完全荒谬、据我判断纯粹是出于主观投射的答案。"
+    },
+    {
+      "id": 14,
+      "start_sec": 187,
+      "speaker": "Kaiser Kuo",
+      "en": "Before we get into your answer, what do you make of what's been suggested by major voices in the discourse focusing on the US to date? Some of the answers, you know, to me don't seem that far off. What's out there?",
+      "zh": "在深入讨论你的回答之前，你如何评价迄今为止美国主流涉华舆论中提出的各种观点？对我来说，其中一些答案似乎也并非完全离谱。目前都有哪些主流看法？"
+    },
+    {
+      "id": 15,
+      "start_sec": 200,
+      "speaker": "Ryan Hass",
+      "en": "Well, I think that there's a range of views in Washington about this question, what does China want? I think some of them, as you suggested, are ideological in their orientation. Some of them are rooted in a view that only one country can lead.",
+      "zh": "我认为华盛顿对于“中国想要什么”这个问题存在多种观点。正如你所说，其中一些带有意识形态色彩；另一些则根植于这样一种观念，即世界上只能有一个国家占据领导地位。"
+    },
+    {
+      "id": 16,
+      "start_sec": 212,
+      "speaker": "Ryan Hass",
+      "en": "So if China rises, it must therefore displace the United States and assume the roles and responsibilities that the United States has held for 75 years. I'm arguing something different.",
+      "zh": "因此，如果中国崛起，就必然要取代美国，并承担起美国 75 年来所扮演的角色和责任。但我提出的是不同的观点。"
+    },
+    {
+      "id": 17,
+      "start_sec": 223,
+      "speaker": "Ryan Hass",
+      "en": "And to be honest, Kaiser, this has sort of been a long, tortured journey. When I was a foreign service officer in the embassy in Beijing in 2008 to 2012, one of the things that I was asked to explore was exactly this question.",
+      "zh": "老实说，Kaiser，这对我而言算是一段漫长而曲折的探索历程。2008 年至 2012 年我在美国驻华大使馆担任外交官时，我被要求调研的课题之一正是这个问题。"
+    },
+    {
+      "id": 18,
+      "start_sec": 236,
+      "speaker": "Ryan Hass",
+      "en": "And so back then, you know, I would go to the Policy Planning Department at the Ministry of Foreign Affairs and ask Le Yucheng, and I would go to the universities and ask Wang Jisi and Yan Xuetong, and go to CICIR and talk to Da Wei and Yuan Peng and all these folks.",
+      "zh": "所以那时，我会去外交部政策规划司请教乐玉成，去高校拜访王缉思和阎学通，也会去中国现代国际关系研究院（CICIR）与达巍、袁鹏等人交流。"
+    },
+    {
+      "id": 19,
+      "start_sec": 252,
+      "speaker": "Ryan Hass",
+      "en": "And back then, there was sort of this question in Washington about whether there's some secret strategy locked in a vault deep in Zhongnanhai that the Chinese are meticulously following to assert their dominance on the world stage.",
+      "zh": "当时华盛顿有一种疑问，即中南海深处的某个保险库里是否锁着一份秘密战略，中国人正一丝不苟地按其行事，以在世界舞台上确立主导地位。"
+    },
+    {
+      "id": 20,
+      "start_sec": 268,
+      "speaker": "Ryan Hass",
+      "en": "And the answer I came away with back then is, it's not there. It just doesn't exist, because they were more consumed by more proximate issues and more...",
+      "zh": "而我当时得出的结论是：根本没有这种东西。它并不存在，因为他们当时更专注于眼前更紧迫的问题以及更……"
+    },
+    {
+      "id": 21,
+      "start_sec": 300,
+      "speaker": "Ryan Hass",
+      "en": "cautious debates, such as whether \"hide and bide\" still applies.",
+      "zh": "谨慎的辩论，比如“韬光养晦”是否依然适用。"
+    },
+    {
+      "id": 22,
+      "start_sec": 304,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right, right. So you had ruled one thing out, that there was no 100-year marathon plan.",
+      "zh": "对，没错。所以你排除了一种可能，即并不存在什么“百年马拉松”计划。"
+    },
+    {
+      "id": 23,
+      "start_sec": 309,
+      "speaker": "Ryan Hass",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 24,
+      "start_sec": 310,
+      "speaker": "Kaiser Kuo",
+      "en": "Some of the answers that are on offer, like I said, they don't seem too far off. I mean, there was that formulation that Jessica Chen Weiss popularized, you know, \"China wants a world safe for autocracy.\"",
+      "zh": "正如我所说，市面上的一些回答似乎也并不算太离谱。比如 Jessica Chen Weiss 推广的那种说法，即“中国想要一个对专制政体安全的世界”。"
+    },
+    {
+      "id": 25,
+      "start_sec": 322,
+      "speaker": "Kaiser Kuo",
+      "en": "There was this RAND report from I think 2017 or 2018 that described China as a kind of selectively revisionist state, not interested in hegemony beyond the region, not interested in overturning the apple cart. That seems to align pretty well with you, no?",
+      "zh": "还有一份大概是 2017 年或 2018 年的兰德公司（RAND）报告，将中国描述为一种“选择性修正主义国家”，无意在本地区之外谋求霸权，也无意彻底推翻现有秩序。这似乎与你的观点相当吻合，不是吗？"
+    },
+    {
+      "id": 26,
+      "start_sec": 337,
+      "speaker": "Ryan Hass",
+      "en": "I think that broadly aligns with where I ended up based upon the research and the evidence that I found. But Kaiser, I think that there are two ways of getting at the answer to this question.",
+      "zh": "我认为这大体上与我基于研究和证据得出的结论是一致的。不过 Kaiser，我觉得回答这个问题有两种方式。"
+    },
+    {
+      "id": 27,
+      "start_sec": 349,
+      "speaker": "Ryan Hass",
+      "en": "One is knowing what conclusion you want and working backwards to fill in the blanks. And the other is trying to take the evidence as it comes and use it to let it guide you towards a hypothesis or theory.",
+      "zh": "一种是先预设想要的结论，再倒推去填补空白；另一种是尽量如实接受呈现出来的证据，让证据引导你形成假设或理论。"
+    },
+    {
+      "id": 28,
+      "start_sec": 363,
+      "speaker": "Ryan Hass",
+      "en": "I'm hoping that this work falls in the latter category, because it was really intended to try to provide as clear and accurate a reflection of my understanding of Chinese strategic thought as possible.",
+      "zh": "我希望我的这项研究属于后一类，因为它的初衷确实是尽可能清晰、准确地反映我对中国战略思维的理解。"
+    },
+    {
+      "id": 29,
+      "start_sec": 374,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, so I would say the most common answer I would hear was one that was rooted admirably in uncertainty, that we just can't really say for sure. But you're saying the ambiguity is now mostly gone.",
+      "zh": "是的，我最常听到的回答往往是审慎地承认不确定性，认为我们无法确切知晓。但你却说，这种模糊性现在大多已经消失了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 388,
+      "speaker": "Kaiser Kuo",
+      "en": "China has moved, in your phrase, from participant to architect. Would you have answered all that differently five years ago? And if so, what has actually changed to make the vision more legible now?",
+      "zh": "用你的话说，中国已经从“参与者”转变为“架构师”。五年前你会给出完全不同的回答吗？如果是的话，究竟发生了什么变化，使得这一愿景如今变得更加清晰可读？"
+    },
+    {
+      "id": 31,
+      "start_sec": 401,
+      "speaker": "Kaiser Kuo",
+      "en": "Is it that Beijing has said new things, or that it started saying old things with a confidence that it didn't have before, or what's changed?",
+      "zh": "是因为北京说了新的东西，还是因为它开始以过去所没有的自信重申旧有的主张，究竟是什么变了？"
+    },
+    {
+      "id": 32,
+      "start_sec": 410,
+      "speaker": "Ryan Hass",
+      "en": "I think the principal thing that has changed is that the Chinese have just become much more open, direct, and consistently repetitive about articulating what type of world they want to see emerge.",
+      "zh": "我认为最主要的变化在于，中国人变得更加公开、直接，并且持续不断地重复阐述他们希望看到怎样的世界。"
+    },
+    {
+      "id": 33,
+      "start_sec": 424,
+      "speaker": "Ryan Hass",
+      "en": "And this is a stark contrast to, you know, when I was chasing this beat as a junior political officer in the embassy over a decade ago. So I think that part of this is born out of a certain degree of growing confidence that China has the capacity to not just react, but to shape the world that they want.",
+      "zh": "这与十多年前我在大使馆担任初级政治官员追踪这一领域时形成了鲜明对比。我认为，这在一定程度上源于一种日益增强的自信，即中国不仅有能力做出反应，更有能力塑造自己想要的世界。"
+    },
+    {
+      "id": 34,
+      "start_sec": 443,
+      "speaker": "Ryan Hass",
+      "en": "And I think part of it is born out of a recognition that nothing's going to be handed to China, so they've got to go out and make what they want. And so I think those two things are coming together in very visible ways.",
+      "zh": "同时我也认为，部分原因在于他们认识到没有任何东西会白白送到中国手中，所以必须主动去争取和创造。这两种因素正在以非常明显的方式结合在一起。"
+    },
+    {
+      "id": 35,
+      "start_sec": 457,
+      "speaker": "Kaiser Kuo",
+      "en": "You're pretty careful to say that China isn't trying to overturn the whole international order. I mean, it wants to hollow out maybe the liberal core of the political order while keeping the parts of the system it benefits from, it has benefited from.",
+      "zh": "你非常谨慎地指出，中国并非试图推翻整个国际秩序。我的意思是，它或许想抽空政治秩序中的自由主义核心，同时保留体系中那些它一直从中受益的部分。"
+    },
+    {
+      "id": 36,
+      "start_sec": 471,
+      "speaker": "Kaiser Kuo",
+      "en": "That's very much like what Ian Johnston said about China sort of inhabiting these multiple orders. We often hear that China's vision is revisionist, but if the replacement principle is actually sovereign equality and non-interference, respect for each country's chosen system, no bullying of the weak by the strong,",
+      "zh": "这与 Ian Johnston 所说的中国同时置身于多重秩序之中的观点非常相似。我们常听到有人说中国的愿景是修正主义的，但如果替代原则实际上是主权平等、互不干涉、尊重各国自主选择的制度、反对以强凌弱，"
+    },
+    {
+      "id": 37,
+      "start_sec": 491,
+      "speaker": "Kaiser Kuo",
+      "en": "that sounds to me less like a new order or a revisionist order than just a return to the letter of the UN Charter, you know, back in 1945. So I guess cheekily I ask, is Beijing revisionist, or could one see it, dare I say, as actually kind of restorationist?",
+      "zh": "在我听来，这与其说是一种新秩序或修正主义秩序，不如说是回归 1945 年《联合国宪章》的字面精神。所以我略带调侃地问一句：北京究竟是修正主义者，还是说——我敢不敢这么说——其实有点像“复辟主义者”（restorationist）？"
+    },
+    {
+      "id": 38,
+      "start_sec": 507,
+      "speaker": "Ryan Hass",
+      "en": "That's an interesting question. I mean, first of all, any day that I get put in the same sentence as Ian Johnston feels like a win, so I'll just take that. But Ian Johnston was very careful, as you pointed out, to observe that there are actually eight international orders.",
+      "zh": "这是个很有意思的问题。首先，只要能和 Ian Johnston 被放在同一个句子里相提并论，对我来说就算是一种胜利了，我就欣然接受吧。不过正如你指出的，Ian Johnston 非常谨慎地观察到，实际上存在八种国际秩序。"
+    },
+    {
+      "id": 39,
+      "start_sec": 525,
+      "speaker": "Ryan Hass",
+      "en": "What I'm talking about is one of them, which is the international political order, which is where I think China most desires to make changes. Is it restorationist? I think to a certain degree it is, but there also is a revisionist thread to it,",
+      "zh": "我谈论的是其中之一，即国际政治秩序，我认为这正是中国最渴望做出改变的领域。它是“复辟主义”的吗？我认为在一定程度上是的，但其中也包含着修正主义的脉络，"
+    },
+    {
+      "id": 40,
+      "start_sec": 541,
+      "speaker": "Ryan Hass",
+      "en": "which is a belief that in 1945 when the international system was created, it gave disproportionate weight to a small number of Western democratic countries. And now in 2026, the distribution of power has shifted, and therefore influence and direction over the international system should reflect that.",
+      "zh": "即认为 1945 年建立国际体系时，赋予了少数西方民主国家不成比例的权重。而到了 2026 年，权力分配已经发生转移，因此国际体系的影响力和主导方向也应当反映这一变化。"
+    },
+    {
+      "id": 41,
+      "start_sec": 562,
+      "speaker": "Ryan Hass",
+      "en": "And I think that that is also at the heart of this project that the Chinese are on.",
+      "zh": "我认为这也是中国人正在推进的这项工程的核心所在。"
+    },
+    {
+      "id": 42,
+      "start_sec": 566,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, part of the change, of course, is this idea that America has in some sense declined. And the American decline thesis has quite deep roots. I mean, you trace it back to the kind of dialectical and historical materialism that every senior cadre has been drilled in.",
+      "zh": "是的，这种变化的一部分当然源于“美国在某种意义上已经衰落”的观念。而“美国衰落论”有着相当深厚的根源。你将其追溯到每位高级干部都受过系统训练的辩证唯物主义和历史唯物主义。"
+    },
+    {
+      "id": 43,
+      "start_sec": 581,
+      "speaker": "Kaiser Kuo",
+      "en": "And then there's your Figure 1 in this piece, which really stopped me. When you search for Meiguo shuailuo in the CNKI database, it went from 138 in 2021—you found that mention of Meiguo shuailuo 138 times just five years ago—now only 28 times.",
+      "zh": "此外，你文章中的图表 1（Figure 1）让我印象深刻。当你在知网（CNKI）数据库中检索“美国衰落”时，它从 2021 年的 138 次——短短五年前你还能看到 138 次提及——降到了如今的仅 28 次。"
+    },
+    {
+      "id": 44,
+      "start_sec": 600,
+      "speaker": "Kaiser Kuo",
+      "en": "You read this as sort of deliberate restraint, Beijing keeping quiet so not as to provoke Trump, not to disrupt a trend line that it actually quite likes.",
+      "zh": "你将此解读为一种刻意的克制，即北京保持低调，以免激怒特朗普，也避免打乱一条它实际上相当乐见的趋势线。"
+    },
+    {
+      "id": 45,
+      "start_sec": 600,
+      "speaker": "Kaiser Kuo",
+      "en": "How confident are you in that reading? Is there an alternative reading, maybe that the decline talk peaked with the pandemic when everyone was really testy, and then January 6th, when, come on, who wasn't saying Meiguo shuailuo?",
+      "zh": "你对这种解读有多大把握？是否存在另一种解读，比如“衰落论”在疫情期间达到顶峰，当时大家都很焦躁，接着又发生了“1月6日国会山事件”，那时候谁不在说“美国衰落”呢？"
+    },
+    {
+      "id": 46,
+      "start_sec": 615,
+      "speaker": "Kaiser Kuo",
+      "en": "Maybe it's run its course, and Beijing has actually revised its view of how fast America is declining. Because we do hear a lot of people in tizhinei, people within the system, warning that we shouldn't be too quick to pronounce the US system in terminal decline.",
+      "zh": "也许这种论调已经走到头了，北京实际上修正了关于美国衰落速度的看法。因为我们确实听到很多体制内人士警告说，不应过早断言美国体制处于不可逆转的衰落之中。"
+    },
+    {
+      "id": 47,
+      "start_sec": 631,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, so look, I think that the hypothesis I put forward is that there is a deliberate restraint on the part of Chinese official media to not rub it in Donald Trump's face that Beijing views the United States in a form of relative decline—not absolute decline, but relative decline compared to China.",
+      "zh": "是的，你看，我提出的假设是，中国官方媒体刻意保持克制，不去在唐纳德·特朗普面前炫耀北京认为美国正处于某种相对衰落——不是绝对衰落，而是相对于中国的衰落。"
+    },
+    {
+      "id": 48,
+      "start_sec": 650,
+      "speaker": "Kaiser Kuo",
+      "en": "Very important distinction, yeah.",
+      "zh": "非常重要的区分，没错。"
+    },
+    {
+      "id": 49,
+      "start_sec": 652,
+      "speaker": "Ryan Hass",
+      "en": "There is another hypothesis that we could put forward, which is that the Chinese are simply more confident in their relative position and feel less need to signal to a primarily domestic audience that America is declining, because they feel pretty good about the self-evident nature of the redistribution of power in the international system.",
+      "zh": "我们也可以提出另一种假设，即中国人只是对自己的相对地位更加自信，觉得没有必要再向主要是国内的受众发出“美国正在衰落”的信号，因为他们对国际体系中权力再分配这一不言自明的趋势感到相当笃定。"
+    },
+    {
+      "id": 50,
+      "start_sec": 673,
+      "speaker": "Kaiser Kuo",
+      "en": "There's another phrase that the state think tank CICIR uses for where the relationship is now, and that is \"strategic stalemate,\" zhanlue xiangchi. A student of Mao will hear echoes of On Protracted War, right? This is the middle phase between strategic defense and strategic counteroffensive.",
+      "zh": "国家智库中国现代国际关系研究院（CICIR）还用了另一个词来形容当前的美中关系，那就是“战略相持”（strategic stalemate）。熟悉毛泽东思想的人会听出《论持久战》的回响，对吧？这是介于战略防御和战略反攻之间的中间阶段。"
+    },
+    {
+      "id": 51,
+      "start_sec": 693,
+      "speaker": "Kaiser Kuo",
+      "en": "Do you read that echo as intentional? And what does that mean practically, that Beijing now believes it is at rough parity with the United States? Does parity make China ultimately more cautious because the risks of a stumble then get bigger, or does it make Beijing more assertive?",
+      "zh": "你认为这种呼应是有意的吗？这在现实中意味着什么，是否意味着北京现在认为自己与美国大致处于均势？这种均势最终会让中国更加谨慎——因为失足的风险变大了——还是会让北京更加强硬？"
+    },
+    {
+      "id": 52,
+      "start_sec": 711,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, I mean, I'm curious to hear how you sort of look at this, Kaiser. My own view is that if the term \"strategic stalemate\" used by the Ministry of State Security-affiliated think tank CICIR was a coincidence and wasn't intended to graft onto Mao's views of protracted war, it's a hell of a coincidence.",
+      "zh": "是的，我其实也很好奇你对此怎么看，Kaiser。我个人的看法是，如果国家安全部下属智库中国现代国际关系研究院使用“战略相持”一词纯属巧合，并非有意嫁接毛泽东关于持久战的论述，那这巧合也未免太惊人了。"
+    },
+    {
+      "id": 53,
+      "start_sec": 733,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah.",
+      "zh": "是啊，没错。"
+    },
+    {
+      "id": 54,
+      "start_sec": 734,
+      "speaker": "Ryan Hass",
+      "en": "My suspicion is that it probably is reflective of an internal conversation taking place within the party about where China is, from sort of strategic defense to stalemate to offense, and they feel like they've graduated from this defensive crouch to more of a position of parity or the ability to stare down the United States.",
+      "zh": "我怀疑这很可能反映了党内正在进行的一场内部讨论，探讨中国从战略防御、相持到进攻的所处阶段；他们觉得自己已经从过去的防御姿态毕业，进入了某种均势地位，或者说具备了与美国正面对峙的能力。"
+    },
+    {
+      "id": 55,
+      "start_sec": 756,
+      "speaker": "Ryan Hass",
+      "en": "And look, I understand how the Chinese have reached that conclusion. They have weathered the biggest sort of haymakers that the United States has to throw over the past eight years, and their development model has not really wavered or been shaken.",
+      "zh": "而且你看，我理解中国人是如何得出这一结论的。过去八年里，他们经受住了美国挥出的最沉重的重拳，而他们的发展模式并没有真正动摇。"
+    },
+    {
+      "id": 56,
+      "start_sec": 771,
+      "speaker": "Ryan Hass",
+      "en": "They went through the trade war with President Trump in 2025, where tariffs at one point rose all the way up to 145 percent, and China was the one country in the world that said no, and pushed back, and compelled President Trump to retreat.",
+      "zh": "他们经历了 2025 年与特朗普总统的贸易战，当时关税一度飙升至 145%，而中国是世界上唯一一个说“不”并予以反击、迫使特朗普总统退让的国家。"
+    },
+    {
+      "id": 57,
+      "start_sec": 787,
+      "speaker": "Ryan Hass",
+      "en": "And so based upon those experiences, I understand why the Chinese leadership is reaching a conclusion that they are nearing or at some form of stalemate with the United States.",
+      "zh": "因此，基于这些经历，我理解为什么中国领导层会得出结论，认为他们正接近或已经与美国处于某种形式的相持阶段。"
+    },
+    {
+      "id": 58,
+      "start_sec": 797,
+      "speaker": "Kaiser Kuo",
+      "en": "So is the strategic stalemate just about then kind of what I've been calling a mutually assured disruption of symmetrical chokepoints—you know, our semiconductor tech, their rare earth elements processing—or is this more about Beijing's overall sense that it's attained kind of parity in comprehensive national power?",
+      "zh": "那么，“战略相持”究竟仅仅关乎我一直所说的对称性“卡脖子”环节的“相互确保破坏”——比如我们的半导体技术、他们的稀土元素加工——还是更多关乎北京整体上认为自己在综合国力上已经达到了某种均势？"
+    },
+    {
+      "id": 59,
+      "start_sec": 819,
+      "speaker": "Kaiser Kuo",
+      "en": "I guess that matters enormously. Is this just sort of all about just the chokepoint parity right now, or is this bigger?",
+      "zh": "我想这至关重要。目前这究竟只是关于“卡脖子”能力的均势，还是更宏观的格局？"
+    },
+    {
+      "id": 60,
+      "start_sec": 829,
+      "speaker": "Ryan Hass",
+      "en": "I would guess—and I don't know the answer to this—but my sense is that this would be more of the latter, that there is a view that this isn't just about a few widgets that one side can withhold from the other.",
+      "zh": "我猜测——虽然我并不确切知道答案——但我的感觉是更偏向后者，即他们认为这不仅仅关乎一方可以卡住另一方的几个零部件。"
+    },
+    {
+      "id": 61,
+      "start_sec": 841,
+      "speaker": "Ryan Hass",
+      "en": "This is a view about whether or not China can sort of stand toe-to-toe with the United States and absorb a blow and provide a counterblow. You know, there is a risk that Beijing could overestimate America's weakness and also overestimate their own strength.",
+      "zh": "这关乎中国是否能够与美国平起平坐，承受一击并予以反击。当然，北京也存在高估美国弱点、同时高估自身实力的风险。"
+    },
+    {
+      "id": 62,
+      "start_sec": 859,
+      "speaker": "Ryan Hass",
+      "en": "So we can explore that too, but my sense just sort of digging into the research is that the Chinese really do believe that they are in a new, relatively stronger position with the United States than they have been in a long time.",
+      "zh": "我们也可以探讨这一点，但我在深入研究后的感觉是，中国人确实相信，他们目前处于长期以来相对于美国而言最强势的新位置。"
+    },
+    {
+      "id": 63,
+      "start_sec": 873,
+      "speaker": "Kaiser Kuo",
+      "en": "So the heart of Beijing's pitch, really, Ryan, is that the global majority—another word for the Global South or the developing world or the third world—will see China as its champion, the development partner, the provider of clean energy, EVs, the open-weight AI models, AI capacity building.",
+      "zh": "那么 Ryan，北京对外宣介的核心其实在于，“全球多数”——也就是全球南方、发展中国家或第三世界的另一种说法——会将中国视为自己的捍卫者、发展伙伴，以及清洁能源、电动车、开源权重 AI 模型和 AI 能力建设的提供者。"
+    },
+    {
+      "id": 64,
+      "start_sec": 895,
+      "speaker": "Kaiser Kuo",
+      "en": "But you also note that China's export surge, the sort of failure",
+      "zh": "但你也指出，中国的出口激增，以及某种程度上的……"
+    },
+    {
+      "id": 65,
+      "start_sec": 900,
+      "speaker": "Kaiser Kuo",
+      "en": "to shed low-value-add industries like textiles and shoes to less developed countries, as the old flying geese model had assumed was going to happen—that this failure is wiping out industries and jobs across the developing world, not just in Germany or in Detroit, right?",
+      "zh": "未能像过去的“雁行模式”所设想的那样，将纺织、制鞋等低附加值产业转移给欠发达国家——这种未能转移的局面正在摧毁整个发展中国家的产业和就业，而不仅仅是在德国或底特律，对吧？"
+    },
+    {
+      "id": 66,
+      "start_sec": 916,
+      "speaker": "Kaiser Kuo",
+      "en": "We've seen that argument in, for instance, that Fardella and Radchenko piece in Foreign Affairs, that China is sabotaging the world that enabled its rise.",
+      "zh": "我们曾在《外交》杂志（Foreign Affairs）上 Fardella 和 Radchenko 的那篇文章中看到过这种观点，即中国正在破坏那个曾促成其崛起的世界。"
+    },
+    {
+      "id": 67,
+      "start_sec": 926,
+      "speaker": "Kaiser Kuo",
+      "en": "Beijing's answer is to promise to be the world's market, not just its factory—$8 trillion in imports from developing countries by 2030, it's held out. But do Chinese strategists actually see this contradiction?",
+      "zh": "北京的回应是承诺成为世界的市场，而不仅仅是世界工厂——提出了到 2030 年从发展中国家进口 8 万亿美元的目标。但中国的战略家们真的看到了这种矛盾吗？"
+    },
+    {
+      "id": 68,
+      "start_sec": 940,
+      "speaker": "Kaiser Kuo",
+      "en": "Is there any way to be at the same time the champion of the global majority and the world's unchallenged manufacturing juggernaut?",
+      "zh": "有没有可能同时既做“全球多数”的捍卫者，又做世界上无可匹敌的制造业巨头？"
+    },
+    {
+      "id": 69,
+      "start_sec": 950,
+      "speaker": "Ryan Hass",
+      "en": "I think that this is sort of like a fundamental question that we will find the answer to in the next five to ten years. Because the proposition that the Chinese are making is that, look, the American style of leadership over the past 75 years has sort of spent its force.",
+      "zh": "我认为这是一个根本性的问题，我们将在未来五到十年内看到答案。因为中国人提出的论点是：你看，过去 75 年来美国式的领导力已经消耗殆尽。"
+    },
+    {
+      "id": 70,
+      "start_sec": 967,
+      "speaker": "Ryan Hass",
+      "en": "It's created all this chaos and conflict around the world. As you were saying earlier, let's get back to the fundamentals of the United Nations founding charter. Let's replace what China refers to as hegemonism and power politics with sovereign equality.",
+      "zh": "它在世界各地制造了种种混乱与冲突。正如你刚才所说，让我们回归《联合国宪章》的立宪初心。让我们用主权平等取代中国所说的霸权主义和强权政治。"
+    },
+    {
+      "id": 71,
+      "start_sec": 981,
+      "speaker": "Ryan Hass",
+      "en": "Let's commit to not interfering inside the internal affairs of other countries. Let's dial back on this emphasis on liberalism and human rights and democracy and universal freedoms. Let's end security blocs, and let's just find ways to help each other develop.",
+      "zh": "让我们承诺互不干涉内政。让我们减少对自由主义、人权、民主和普世自由的强调。让我们结束安全集团，只专注于寻找相互促进发展的方式。"
+    },
+    {
+      "id": 72,
+      "start_sec": 996,
+      "speaker": "Ryan Hass",
+      "en": "That's, I think, at the core of the presentation that the Chinese provide to the global majority. Now, the question is, at the same time, if the global economy is as imbalanced as it is now, will the international environment be as receptive to this pitch as the Chinese believe it will be?",
+      "zh": "我认为这就是中国向“全球多数”呈现的核心主张。现在的问题是，与此同时，如果全球经济像现在这样失衡，国际环境还会像中国人相信的那样乐于接受这套说辞吗？"
+    },
+    {
+      "id": 73,
+      "start_sec": 1015,
+      "speaker": "Ryan Hass",
+      "en": "And as you suggested, the Chinese counter-argument is like, look, who else is going to be the consumer of your country's exports? We are the market that you're going to want to sell into. It would be very costly and prohibitive for you, Country X, to run afoul of China.",
+      "zh": "正如你所提到的，中方的反驳逻辑是：你看，还有谁能成为你们国家出口商品的消费者？我们才是你们想要打入的市场。对你们 X 国而言，得罪中国的代价将非常高昂，甚至难以承受。"
+    },
+    {
+      "id": 74,
+      "start_sec": 1033,
+      "speaker": "Ryan Hass",
+      "en": "It's better to just sort of ride with the crowd and allow China to serve as the champion of your interests.",
+      "zh": "不如顺应大势，让中国来担任你们利益的捍卫者。"
+    },
+    {
+      "id": 75,
+      "start_sec": 1041,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. I think it's one of the really big questions that's been explored in a lot of different venues. James King was on the China Global South podcast and talked about the problem of the $6 toaster. I've been using that metaphor for it.",
+      "zh": "是的。我认为这是一个在很多场合都被探讨过的重大问题。James King 曾在《中国与全球南方》（China Global South）播客上谈到“6 美元烤面包机”的问题，我一直很喜欢用这个比喻。"
+    },
+    {
+      "id": 76,
+      "start_sec": 1055,
+      "speaker": "Kaiser Kuo",
+      "en": "Nobody's going to make a $6 toaster; it's only a China thing. But you know, when China sells this idea of sovereign equality, maybe it's helped along by Iran, and it's helped along by what's happened in Gaza, but it's hurt by Ukraine, right?",
+      "zh": "没人能造出 6 美元的烤面包机，只有中国能做到。但你知道，当中国推销“主权平等”的理念时，伊朗局势和加沙发生的事情或许帮了它一把，但乌克兰问题却损害了它，对吧？"
+    },
+    {
+      "id": 77,
+      "start_sec": 1071,
+      "speaker": "Kaiser Kuo",
+      "en": "There's this credibility problem. The principle says the strong shouldn't bully the weak, and yet Beijing has refused to be more explicit about Russia's violation of Ukrainian sovereignty.",
+      "zh": "这里存在一个公信力问题。原则上说强国不应欺凌弱国，然而北京却拒绝就俄罗斯侵犯乌克兰主权一事做出更明确的表态。"
+    },
+    {
+      "id": 78,
+      "start_sec": 1083,
+      "speaker": "Kaiser Kuo",
+      "en": "It does, every time it talks about Ukraine, talk about China's commitment to territorial integrity and national sovereignty, and maybe that is meant to signal displeasure, but the message is not coming across.",
+      "zh": "每次谈到乌克兰问题时，中方确实都会重申对领土完整和国家主权的承诺，也许这意在表达不满，但外界并没有接收到这个信号。"
+    },
+    {
+      "id": 79,
+      "start_sec": 1097,
+      "speaker": "Kaiser Kuo",
+      "en": "And then there's this year's pressure campaign on Japan. You note that Chinese leaders seem \"perhaps aware,\" is what you said, that coercion doesn't win converts. Is there an actual argument inside the Chinese foreign policy establishment that you've been able to discern over this issue?",
+      "zh": "此外还有今年对日本施加压力的行动。你指出，中国领导人似乎“或许意识到”——这是你的原话——胁迫并不能赢得人心。就这个问题而言，你是否能察觉到中国外交政策界内部确实存在争论？"
+    },
+    {
+      "id": 80,
+      "start_sec": 1116,
+      "speaker": "Kaiser Kuo",
+      "en": "Or is coercion simply what a core interest violation will automatically trigger, no matter what the diplomats think?",
+      "zh": "还是说，无论外交官们怎么想，一旦触及核心利益，就必然会自动触发胁迫反应？"
+    },
+    {
+      "id": 81,
+      "start_sec": 1123,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, I think this is one of those areas where there's just sort of a tension inside the system, right? I think that at a philosophical level, it's clearly understood amongst the Chinese leadership that this is a rare and unique moment for China to attract followers to its vision for the future of the international system.",
+      "zh": "是的，我认为这正是体制内部存在某种张力的领域之一。在哲学层面上，中国领导层非常清楚，这是一个罕见且独特的历史契机，可以让中国吸引追随者认同其对未来国际体系的愿景。"
+    },
+    {
+      "id": 82,
+      "start_sec": 1141,
+      "speaker": "Ryan Hass",
+      "en": "But there are just occasions where China's leaders get so sort of pissed off by something that is happening that is affecting their core interests, that I think that a certain emotion overrides logic, and the Chinese react very strongly.",
+      "zh": "但总有一些时候，某些正在发生的事情触及了中国的核心利益，让中国领导人极为愤怒，以至于某种情绪压倒了理性逻辑，中方就会做出非常强烈的反应。"
+    },
+    {
+      "id": 83,
+      "start_sec": 1155,
+      "speaker": "Ryan Hass",
+      "en": "And we're watching that play out with the Philippines, with Japan. There is increasing pressure directed towards Taiwan. And so at some level, I think on issues that implicate China's sovereignty, the Chinese have one set of rules.",
+      "zh": "我们正在看到这种情况在菲律宾、日本身上上演，针对台湾的压力也在不断加大。因此在某种程度上，我认为在涉及中国主权的问题上，中方有一套行事规则；"
+    },
+    {
+      "id": 84,
+      "start_sec": 1171,
+      "speaker": "Ryan Hass",
+      "en": "On issues further away, where the Chinese can afford to be magnanimous and big-hearted, they're willing and happy to do so.",
+      "zh": "而在距离更远、中国有余力表现得宽宏大度的问题上，他们则非常乐意这样做。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1181,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. I feel like the Middle East is a fascinating test case for your theory, because China rode out the energy shock from the Iran war on diversification, on of course electrification, on pretty substantial petroleum reserves. You've written about this too.",
+      "zh": "是的。我觉得中东是检验你这一理论的绝佳试金石。中国凭借能源多元化、电气化以及相当可观的石油储备，成功扛住了伊朗战争带来的能源冲击。你也曾就此撰文分析。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1196,
+      "speaker": "Kaiser Kuo",
+      "en": "And it presented itself tentatively as the region's peacemaker. You remember the Saudi-Iran deal before, of course that",
+      "zh": "并且它一度试探性地以该地区“和平缔造者”的姿态出现。你一定记得此前的沙伊和解协议，当然那……"
+    },
+    {
+      "id": 87,
+      "start_sec": 1200,
+      "speaker": "Kaiser Kuo",
+      "en": "all went down. The Gulf's response, as you read it and as I read it, is, you know, \"Thanks, you're an economic enabler, not a security patron.\" But my sense of this always has been that Beijing isn't that bothered by that verdict.",
+      "zh": "一切就那样发生了。正如你我所解读的，海湾国家的反应是：“谢谢，你是经济赋能者，而不是安全庇护者。”但我一直觉得，北京对这一评价其实并不怎么在意。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1216,
+      "speaker": "Kaiser Kuo",
+      "en": "It's the role that Beijing's chosen, right? It wants to be an economic enabler and wants to avoid being a security patron, right? They've watched America fritter away blood and treasure in the region for 25 years now, and they have concluded that that's exactly how hegemons decline, so thanks, but no thanks.",
+      "zh": "这正是北京自己选择的角色，对吧？它想做经济赋能者，而不想做安全庇护者，对吧？他们眼看着美国 25 年来在该地区耗费鲜血与财富，得出的结论是：这正是霸权衰落的原因，所以还是免了吧。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1234,
+      "speaker": "Kaiser Kuo",
+      "en": "How do you see that?",
+      "zh": "你怎么看？"
+    },
+    {
+      "id": 90,
+      "start_sec": 1235,
+      "speaker": "Ryan Hass",
+      "en": "I think you're absolutely right. I think that the Chinese are very committed and are very disciplined about not allowing themselves to get drawn into other people's problems. And this is a lesson that they took from the Soviet Union, which they felt became overextended towards the latter years before it collapsed.",
+      "zh": "我认为你完全说对了。中国人非常坚定，也非常自律，绝不允许自己被卷入别人的麻烦中。这是他们从苏联身上吸取的教训，他们认为苏联在解体前的最后几年就是因为过度扩张。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1254,
+      "speaker": "Ryan Hass",
+      "en": "And it's a lesson that they draw from watching the United States in the Middle East, that the United States is draining its power and diverting its attention away from more fundamental issues because it can't find a way to get itself out of these problems, and China is determined not to fall into the same trap.",
+      "zh": "这也是他们观察美国在中东所获得的教训：美国因为找不到脱身之道，正在消耗国力，并将注意力从更根本的问题上转移开，而中国决心不重蹈覆辙。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1273,
+      "speaker": "Ryan Hass",
+      "en": "Now, that comes with a cost. It means that in the Middle East and in other places, China is not seen as being able to deliver the goods when it really counts. It's more rhetorical: can't we all get along, can't we find a way to set down our weapons, but limited in what it's willing to do to try to push that process forward.",
+      "zh": "不过，这也是有代价的。这意味着在中东及其他地区，当真正关键的时刻到来时，人们并不认为中国能拿出实质性的解决方案。它更多的是一种修辞——“大家难道不能和平共处吗？难道不能放下武器吗？”——但在实际愿意采取行动推动这一进程方面却相当有限。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1296,
+      "speaker": "Kaiser Kuo",
+      "en": "So in your day-to-day life, you encounter people all the time who have a more sort of maximalist interpretation of China's ultimate intentions globally. What do they say when you present them with a case like the Middle East?",
+      "zh": "在你的日常工作中，你经常会遇到对中国的全球最终意图持更极端、极大主义解读的人。当你向他们举出中东这样的例子时，他们会怎么说？"
+    },
+    {
+      "id": 94,
+      "start_sec": 1309,
+      "speaker": "Kaiser Kuo",
+      "en": "If you were to try to articulate their good-faith response, why do they look around the world and see China shying away from global responsibilities—there's a sort of limit to the amount of global goods they want to put into the world.",
+      "zh": "如果你试着以善意的方式替他们阐述回应，他们环顾世界时，为什么会看到中国在回避全球责任——也就是中国愿意向世界提供的全球公共产品存在某种上限？"
+    },
+    {
+      "id": 95,
+      "start_sec": 1327,
+      "speaker": "Kaiser Kuo",
+      "en": "Trading system, sure, great; supply chains, great, but not security provider. It seems to me—and of course I'm blinkered and I have my own presuppositions here—but it just doesn't look like China has that appetite. Where does the other side see evidence for more sprawling ambition?",
+      "zh": "贸易体系，当然很好；供应链，也很棒，但就是不愿做安全提供者。在我看来——当然我也有自己的局限和预设——中国似乎根本没有那种胃口。那么另一方究竟在哪里看到了中国拥有更庞大野心的证据？"
+    },
+    {
+      "id": 96,
+      "start_sec": 1347,
+      "speaker": "Ryan Hass",
+      "en": "I think if I was going to represent the views of people who have a more dim or dark view of China's ambitions and intentions, it would be around an argument that the Chinese are willing to see Iran fight to its last man.",
+      "zh": "如果让我来代表那些对中国野心和意图持更悲观或阴暗看法的人的观点，他们的核心论点大概是：中国人乐见伊朗战斗到最后一个人。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1362,
+      "speaker": "Ryan Hass",
+      "en": "In other words, they're willing to provide tools, weapons, MANPADS, dual-use items to help sustain Iran's ability to continue to bleed the United States, but not willing themselves to get involved in the fight. Same with Russia in Ukraine.",
+      "zh": "换句话说，他们愿意提供工具、武器、便携式防空导弹（MANPADS）和军民两用物项，以维持伊朗继续消耗美国的能力，但自己却不愿亲自下场参战。在乌克兰问题上对俄罗斯也是如此。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1380,
+      "speaker": "Ryan Hass",
+      "en": "The Chinese talk a very high-minded game about a universal desire for peace, and yet provide Russia with the inputs necessary for Moscow to continue its fight against Ukrainians.",
+      "zh": "中国人嘴上说着冠冕堂皇的话，大谈普遍的和平愿望，但同时却向俄罗斯提供莫斯科继续对乌克兰作战所需的投入。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1393,
+      "speaker": "Ryan Hass",
+      "en": "So I think the argument would just be, it's not that China lacks ill intent or anything, it's just that it's using a more nefarious means of trying to drain the United States and others of their power and capacity.",
+      "zh": "所以我认为他们的论点就是：并不是中国缺乏恶意，而是它正在采用一种更阴险的手段，试图消耗美国及其他国家的力量与能力。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1405,
+      "speaker": "Kaiser Kuo",
+      "en": "And how do you push back? I mean, I think that was an admirably good articulation in good faith about what some of these folks might say. How would you then push back?",
+      "zh": "那你如何反驳呢？我觉得你刚才非常善意且出色地阐述了那些人的观点。那么你接下来会怎么反驳？"
+    },
+    {
+      "id": 101,
+      "start_sec": 1416,
+      "speaker": "Ryan Hass",
+      "en": "I mean, it's not a fight that I get in often with people, so I don't have a well-rehearsed rebuttal. But Kaiser, I would just say that if that was China's goal, if their goal was to use Iran to weaken and diminish the United States, I think that we would see a lot more than what we do in terms of what China is providing to Iran.",
+      "zh": "我其实并不常和人争论这个问题，所以没有一套演练得很熟的反驳辞令。但 Kaiser，我只想说，如果那真的是中国的目标，如果他们的目标是利用伊朗来削弱美国，那么我们在中国向伊朗提供的援助方面，看到的应该会比现在多得多。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1438,
+      "speaker": "Ryan Hass",
+      "en": "I don't think that the Chinese are interested in solving President Trump's problem for him. I would not suggest that. But I also don't think that the Chinese have some five-dimensional chess game at work to get involved in every conflict around the world opposite the United States to try to do harm to America's interests.",
+      "zh": "我不认为中国人有兴趣替特朗普总统解决他的麻烦，我不会这么说。但我也同样不认为中国人在下一盘什么“五维象棋”，试图在全球每一场冲突中都站在美国对立面，去损害美国的利益。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1459,
+      "speaker": "Ryan Hass",
+      "en": "I just don't think that they are that invested in the fate of the Iranian leadership. I think that they're pretty unsentimental, to be honest with you, about what happens. The Chinese are hedging their bets with the Saudis, with other Gulf countries. They don't have all their eggs in the Iranian carton, for sure.",
+      "zh": "我只是觉得他们对伊朗领导层的命运并没有那么投入。老实说，他们对接下来会发生什么相当冷静、不带感情色彩。中国人在沙特和其他海湾国家身上都在押注对冲，他们绝对没有把所有鸡蛋都放在伊朗这一个篮子里。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1481,
+      "speaker": "Kaiser Kuo",
+      "en": "Right. In East Asia, the picture is maybe starker. Evan Medeiros's line is that China's policies are generating exactly the reactions that they were designed to prevent. You have Japan and the Philippines now kind of doubling down on the US, they're raising their defense budgets, they're coordinating with one another.",
+      "zh": "没错。在东亚，情况或许更加严峻。Evan Medeiros 的观点是，中国的政策恰恰引发了它原本试图阻止的反应。日本和菲律宾现在都在加倍押注美国，提高国防预算，并加强彼此之间的协调。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1500,
+      "speaker": "Kaiser Kuo",
+      "en": "This isn't a new pattern that's been happening for some time now, but",
+      "zh": "这并不是一个新模式，这种情况已经持续一段时间了，但……"
+    },
+    {
+      "id": 106,
+      "start_sec": 1500,
+      "speaker": "Kaiser Kuo",
+      "en": "why does Beijing keep doing this? Is this a learning problem? Is this specific to its immediate neighborhood? Is this a sort of sui generis thing when it comes to Japan? Is it sort of systemic to China?",
+      "zh": "北京为什么还要一直这样做？这是一个学习能力的问题吗？还是仅仅针对其周边邻国？或者对日本来说是一种特殊情况？还是说这是中国体制内的系统性问题？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1513,
+      "speaker": "Kaiser Kuo",
+      "en": "It's hard to tell because the big boss's approach, if we see it as producing the very encirclement that he's afraid of, it's kind of hard to tell him that, or does Beijing simply calculate that regional balancing is a price that's worth paying?",
+      "zh": "这很难说，因为如果我们把最高领导人的做法看作是在制造他自己所担心的包围圈，这种话其实很难当面告诉他；还是说北京只是盘算着，地区制衡是值得付出的代价？"
+    },
+    {
+      "id": 108,
+      "start_sec": 1528,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, I think that the category in Northeast Asia is just sort of a category of its own. I think that China feels very strongly that these are issues that implicate sovereignty and territorial integrity. They're not issues that are up for compromise.",
+      "zh": "是的，我认为东北亚的情况自成一类。中国非常强烈地认为，这些问题涉及主权和领土完整，是不容妥协的问题。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1542,
+      "speaker": "Ryan Hass",
+      "en": "And that it's better to just sort of maintain a firm, hard line to try to disincentivize countries from challenging these fundamental interests for China, than it is to try to find some middle ground of compromise with these countries.",
+      "zh": "因此，与其试图与这些国家寻找折中妥协的中间地带，不如保持坚定强硬的立场，以打消其他国家挑战中国这些根本利益的念头。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1558,
+      "speaker": "Ryan Hass",
+      "en": "The other thing I think that is at work is there is a sort of hardwired belief in Beijing that if the United States can be compelled to pull back, loosen its presence and the strength of its commitments to these countries, that they will take the cue themselves",
+      "zh": "我认为另一个起作用的因素是，北京有一种根深蒂固的信念：如果能迫使美国收缩战线、削弱其在当地的存在以及对这些国家的承诺力度，那么这些国家就会自己心领神会，"
+    },
+    {
+      "id": 111,
+      "start_sec": 1574,
+      "speaker": "Ryan Hass",
+      "en": "and also decide to mellow out a little bit in their willingness to challenge China, because they'll realize that they're on their own in doing so.",
+      "zh": "也会决定在挑战中国的意愿上有所收敛，因为他们会意识到这样做只能孤军奋战。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1584,
+      "speaker": "Ryan Hass",
+      "en": "And so as the United States is flowing resources from Asia to the Middle East, as senior Defense Department officials are moderating and softening their rhetoric on issues related to Taiwan, South China Sea, East China Sea, Japan, etc.,",
+      "zh": "因此，随着美国将资源从亚洲调往中东，随着美国国防部高级官员在涉及台湾、南海、东海、日本等问题上放缓并软化措辞，"
+    },
+    {
+      "id": 113,
+      "start_sec": 1601,
+      "speaker": "Ryan Hass",
+      "en": "I think that the Chinese are learning that trends are beginning to move in their favor, and now's not the time to loosen up or pull back, now's the time to show strength. And so this is a dynamic that's just sort of feeding on itself.",
+      "zh": "我认为中国人正在意识到趋势开始向有利于他们的方向发展，现在不是放松或退缩的时候，而是展现力量的时候。因此，这是一种自我强化的动态。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1615,
+      "speaker": "Kaiser Kuo",
+      "en": "So now maybe there's a central tension in your piece, because rhetoric without resources is just an expression of ambition, it's not an actual plan. Your chart in your piece shows China's foreign aid is essentially flat, it's like $4 billion.",
+      "zh": "那么现在你的文章中或许存在一个核心张力，因为没有资源支撑的言辞只是野心的表达，而不是真正的计划。你文章中的图表显示，中国的对外援助基本持平，大约在 40 亿美元左右。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1633,
+      "speaker": "Kaiser Kuo",
+      "en": "Even after the DOGE cuts, after Trump went after foreign aid, US foreign aid still sits at about $50 billion annually. BRI policy bank lending has shrunk. Beijing looks to some analysts in China like it's \"caught between ambition and restraint,\" to quote you.",
+      "zh": "即使在政府效率部（DOGE）削减预算、特朗普对对外援助下手之后，美国每年的对外援助仍然维持在 500 亿美元左右。“一带一路”政策性银行的贷款也在萎缩。引用你的话说，在一些中国分析人士看来，北京似乎“陷入了野心与克制的两难境地”。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1652,
+      "speaker": "Kaiser Kuo",
+      "en": "So I want to ask which it is. Is Beijing's relative parsimony these days a constraint—is it slowing growth, local debt, deflation, low consumption—or is it a choice, a deliberate refusal to repeat what it sees as America's mistake of underwriting other people's problems?",
+      "zh": "所以我想问究竟是哪一种情况。北京近来相对吝啬的做法是出于无奈的约束——比如经济增长放缓、地方债务、通缩、消费低迷——还是主动的选择，即刻意拒绝重演它眼中的美国式错误，不去替别人兜底解决麻烦？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1671,
+      "speaker": "Kaiser Kuo",
+      "en": "Maybe it's just making a virtue of necessity. Maybe we're looking at the wrong metrics and it's not foreign aid or BRI policy bank lending that we should be looking at, but maybe private sector activity under the Belt and Road, or even trade. Where are you at on this?",
+      "zh": "也许这只是顺水推舟、把不得已而为之变成美德。也许我们看错了指标，不该只盯着对外援助或“一带一路”政策性银行贷款，而应该看“一带一路”框架下的私营部门活动，甚至贸易本身。你对此怎么看？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1689,
+      "speaker": "Ryan Hass",
+      "en": "So Kaiser, I'm so glad you brought this up. I think this is the central riddle for understanding China's sort of global vision right now. At the same time as China is becoming more outspoken and direct in articulating what it wants to see happen, it is not matching its words with deeds.",
+      "zh": "Kaiser，我很高兴你提出这个问题。我认为这是理解中国当前全球愿景的核心谜题。在中国更加直言不讳、直接阐述其期望的同时，它的言辞并没有与行动相匹配。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1708,
+      "speaker": "Ryan Hass",
+      "en": "It is not stepping in to underwrite the type of world that it wants to realize. And so this is the great question of the moment, I think: why is Beijing not doing so?",
+      "zh": "它并没有真正出手为自己想要实现的那种世界提供资金担保。所以我认为这就是当下最重大的问题：为什么北京不这样做？"
+    },
+    {
+      "id": 120,
+      "start_sec": 1720,
+      "speaker": "Ryan Hass",
+      "en": "And I don't know if there's a single explanation. I think it's probably a combination of things. It's probably due to the fact that Beijing has a deep belief that taking on other people's problems as their own is not a wise course of action.",
+      "zh": "我不知道是否有单一的解释，我认为这可能是多种因素叠加的结果。部分原因可能是北京深信，把别人的麻烦揽到自己身上并非明智之举。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1734,
+      "speaker": "Ryan Hass",
+      "en": "Part of it probably is that the United States is pulling back on the resources it is providing, so that puts less pressure on China in a comparative sense. I think part of it is also just a recognition that China has a certain economic squeeze at home of its own.",
+      "zh": "另一部分原因可能是美国正在削减其提供的资源，这在相对意义上减轻了中国的压力。此外，我认为这也源于中方认识到国内自身也面临一定的经济挤压。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1752,
+      "speaker": "Ryan Hass",
+      "en": "And sending wheelbarrows of cash abroad while 20% of the population in China is working in the gig economy and the youth unemployment rate is around 20% is probably not a popular thing to do.",
+      "zh": "当中国有 20% 的人口在从事零工经济、青年失业率也在 20% 左右时，把一车车现金送往国外，恐怕并不是一件讨喜的事。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1766,
+      "speaker": "Ryan Hass",
+      "en": "And so I think it's probably a combination of all of these things, but it most likely will put a bit of a constraint on China's ability to realize its ambitions until and unless it decides to put money where its mouth is.",
+      "zh": "因此，我认为这很可能是上述所有因素综合作用的结果。但在中国决定真正拿出真金白银兑现承诺之前，这很可能会在一定程度上制约其实现自身抱负的能力。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1786,
+      "speaker": "Kaiser Kuo",
+      "en": "I guess where I land is that maybe the post-war American model of global leadership—you know, you pay through the nose with aid, the...",
+      "zh": "我的看法是，也许战后美国式的全球领导模式——你知道，就是花大价钱提供援助……"
+    },
+    {
+      "id": 125,
+      "start_sec": 1800,
+      "speaker": "Kaiser Kuo",
+      "en": "very rigid alliances, you provide these public goods. Is it really the only way to lead, I wonder? Maybe Beijing is trying to figure out a way to lead cheaply through trade and investment and provision of technology.",
+      "zh": "非常僵化的同盟体系，由你来提供这些公共产品。我在想，这真的是唯一的领导方式吗？也许北京正试图找出一种通过贸易、投资和技术供给来实现“低成本领导”的方式。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1815,
+      "speaker": "Kaiser Kuo",
+      "en": "I think if you even look at China's own social welfare model, it's very different than what we've seen in the West. There is this aversion, famously in Xi Jinping, to welfarism, right? He has this kind of like \"tiger father\" approach to it, so maybe it's a species of that.",
+      "zh": "我觉得哪怕你看看中国自身的社会福利模式，也与我们在西方看到的截然不同。众所周知，习近平对“福利主义”颇为排斥，对吧？他对此有一种类似“虎父”式的态度，所以也许这正是同一种思路的体现。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1834,
+      "speaker": "Ryan Hass",
+      "en": "It could be that as well. I think that we're sort of trapped in historical precedent, right? And so traditionally, when countries are rising and want to reshape the international political order, they put resources behind those efforts.",
+      "zh": "也有可能是这样。我认为我们某种程度上被历史先例束缚住了，对吧？传统上，当一个国家正在崛起并希望重塑国际政治秩序时，它会为这些努力投入大量资源。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1849,
+      "speaker": "Ryan Hass",
+      "en": "It could just be that China has a different theory of the case, as you're suggesting. The question will be whether that's enough—is that normative appeal going to satisfy people enough to follow the lead that China's trying to offer?",
+      "zh": "正如你所说，也许中国对这件事有一套不同的理论。问题在于这是否足够——这种规范性的号召力是否足以让各国心悦诚服地追随中国试图提供的引领？"
+    },
+    {
+      "id": 129,
+      "start_sec": 1865,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. At the very beginning, you laid out this zero-sum case that a lot of people think that there can only be one global hegemon. I do not see any reason why that should be the case. Why should there be only one power in the world that's a major provider of public goods? I think that it's entirely possible.",
+      "zh": "是的。在最开始，你提到了很多人持有的那种零和博弈观点，认为世界上只能有一个全球霸主。我看不出有什么理由必须如此。为什么世界上只能有一个大国担任公共产品的主要提供者？我认为完全可能不止一个。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1884,
+      "speaker": "Ryan Hass",
+      "en": "Can I just offer one view on this, which is that I was very struck watching Xi Jinping go to the SCO summit, the Shanghai Cooperation Organization summit, which he did, you know, like a week or two after I finished writing this piece.",
+      "zh": "关于这一点，我能补充一个观察吗？我当时看习近平出席上海合作组织（SCO）峰会时触动很大——那大概是在我写完这篇文章一两周之后。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1899,
+      "speaker": "Ryan Hass",
+      "en": "But it sort of made clear for me that the SCO in a way is sort of like a test bed and a proving ground for China's vision of how it wants to relate to the world. The SCO is an organization where China is the agenda setter. China is the first among equals.",
+      "zh": "这让我更加清楚地认识到，上合组织在某种程度上就像一个试验田和演练场，检验着中国希望如何与世界打交道的愿景。在上合组织中，中国是议程设置者，是“平等中的首席”。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1921,
+      "speaker": "Ryan Hass",
+      "en": "There is a deep consensus amongst the participants on non-interference in each other's internal affairs and respect for each other's sovereignty. They organize themselves around what is referred to as the \"three evils\": terrorism, separatism, and extremism.",
+      "zh": "各成员国在互不干涉内政、尊重彼此主权方面有着深厚的共识。他们围绕所谓“三股势力”——即恐怖主义、分裂主义和极端主义——展开合作。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1937,
+      "speaker": "Ryan Hass",
+      "en": "And China doesn't have any security obligations for any of the other members in the organization. And finally, the SCO headquarters is in China. And so I think at a lot of levels, this is the type of organization, the type of structure, the type of way that China relates to other countries that they're very comfortable with and would love to see take root and broaden out.",
+      "zh": "而且中国对该组织的其他任何成员国都不承担安全义务。最后，上合组织的总部就设在中国。因此我认为在很多层面上，这正是中国感到非常自在、并且非常希望看到其生根发芽、不断扩大的组织形式、架构以及与其他国家打交道的方式。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1962,
+      "speaker": "Kaiser Kuo",
+      "en": "Ryan, that's the beginnings of a very good essay, and I look forward to reading that one, because I think it's a solid thesis: the SCO as the model for China in the world.",
+      "zh": "Ryan，这是一篇非常精彩的文章的雏形，我期待拜读，因为我认为这是一个非常扎实的论点：将上合组织视为中国在世界上的行事模板。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1975,
+      "speaker": "Kaiser Kuo",
+      "en": "One last question on this piece before we move to the other one about why Beijing isn't taking the bait with Trump. The Pew Global Attitudes survey finds that people in many countries now view China actually more favorably than the United States.",
+      "zh": "在转向另一篇关于“为何北京不接特朗普的招”的文章之前，关于这篇文章我还有最后一个问题。皮尤全球态度调查发现，许多国家的民众现在对中国的看法实际上比对美国更正面。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1991,
+      "speaker": "Kaiser Kuo",
+      "en": "And yet, as you note, there has been no genuine swing toward China in Europe, not in the Middle East or East Asia. What would it actually take for China to fill in?",
+      "zh": "然而，正如你所指出的，无论是在欧洲、中东还是东亚，都还没有出现真正倒向中国的转向。中国究竟需要怎么做才能填补这个空白？"
+    },
+    {
+      "id": 137,
+      "start_sec": 2004,
+      "speaker": "Kaiser Kuo",
+      "en": "And obviously, a huge piece of this is just America's misbehavior in the world: Greenland and threats to Canada and all of this. Do you think that people are over-interpreting the Pew survey results, or that maybe China is missing an opportunity, or what's your take on this?",
+      "zh": "显然，其中很大一部分原因只是美国自己在世界上的失当行为：格陵兰岛问题、对加拿大的威胁等等。你认为人们是在过度解读皮尤调查的结果，还是说中国可能正在错失良机？你对此怎么看？"
+    },
+    {
+      "id": 138,
+      "start_sec": 2025,
+      "speaker": "Ryan Hass",
+      "en": "Well, I would not be dismissive of the Pew results. I think that they tell a pretty extraordinary story about how quickly public sentiment has shifted around the world—not just in one country or one region, but literally around the world—in a direction that is favorable to China and unfavorable to the United States.",
+      "zh": "嗯，我不会轻视皮尤的调查结果。我认为它们讲述了一个相当惊人的故事，说明全球公众情绪的转变速度有多快——不仅仅是在某一个国家或某一个地区，而是实实在在遍及全球——朝着有利于中国、不利于美国的方向发展。"
+    },
+    {
+      "id": 139,
+      "start_sec": 2048,
+      "speaker": "Ryan Hass",
+      "en": "We should stand up and take note of that and understand what's driving it. I also think that some of this sentiment is being driven by dissatisfaction with President Trump. The same thing happened during his first term, but to a lesser sort of amplitude than is occurring today.",
+      "zh": "我们应当高度重视这一点，并理解背后的驱动因素。我也认为，这种情绪在一定程度上是由对特朗普总统的不满推动的。在他第一任期内也发生过类似情况，但当时的幅度没有今天这么大。"
+    },
+    {
+      "id": 140,
+      "start_sec": 2066,
+      "speaker": "Ryan Hass",
+      "en": "But it goes back to what we were talking about before: how is China going to sort of cement and capitalize upon this shift, or is it just going to be this ephemeral shift in sentiment that will go back when President Trump leaves office?",
+      "zh": "但这又回到了我们之前讨论的问题：中国将如何巩固并利用这一转变，还是说这只是一种短暂的情绪波动，一旦特朗普总统卸任就会恢复原状？"
+    },
+    {
+      "id": 141,
+      "start_sec": 2080,
+      "speaker": "Kaiser Kuo",
+      "en": "Yes, and who knows? There's been a lot of discussion in there. I listened to a really interesting conversation on the Foreign Affairs podcast in which Dan Kurtz-Phelan interviewed Rush Doshi and Kurt Campbell and Mark Leonard on this very question: can it come back?",
+      "zh": "是的，谁知道呢？这方面有很多讨论。我听了《外交》杂志（Foreign Affairs）播客上一段非常有意思的对话，Dan Kurtz-Phelan 采访了 Rush Doshi、Kurt Campbell 和 Mark Leonard，探讨的正是这个问题：还能回得去吗？"
+    },
+    {
+      "id": 142,
+      "start_sec": 2098,
+      "speaker": "Kaiser Kuo",
+      "en": "Kurt and Rush have been big advocates of allied scale and now are positing that it won't be so bad, that things might snap back, not maybe like they were in the Biden administration, but...",
+      "zh": "Kurt 和 Rush 一直是“盟友规模效应”的大力倡导者，而现在他们提出，情况或许不会那么糟，局势可能会有所回弹——也许回不到拜登政府时期的样子，但……"
+    },
+    {
+      "id": 143,
+      "start_sec": 2100,
+      "speaker": "Kaiser Kuo",
+      "en": "that it's not quite so dire. And, you know, part of me very much hopes they're right.",
+      "zh": "情况并没有那么糟糕。而且说实话，我内心有一部分非常希望他们是对的。"
+    },
+    {
+      "id": 144,
+      "start_sec": 2106,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, time will tell. I'm not sure that I would place my bet there. I think that the world is just different today than it was before. I think that Joe Biden was probably the last restorationist president in the United States.",
+      "zh": "是的，时间会证明一切。我不确定自己是否会押注在这一点上。我认为今天的世界已经与过去不同了。我觉得 Joe Biden 很可能是美国最后一位“复辟派”总统。"
+    },
+    {
+      "id": 145,
+      "start_sec": 2122,
+      "speaker": "Ryan Hass",
+      "en": "And I would not sort of blithely assume that things will just snap back in 2028. I think it's going to be a long-term reconstruction project for the United States to rebuild trust with allies and partners.",
+      "zh": "我不会轻率地假设一切会在 2028 年自动恢复原状。我认为，对美国而言，与盟友和伙伴重建信任将是一项长期的重建工程。"
+    },
+    {
+      "id": 146,
+      "start_sec": 2135,
+      "speaker": "Ryan Hass",
+      "en": "I think that allies and partners are rightly going to have to conclude, based upon the fact that the American people elected Donald Trump twice in non-consecutive elections, where he performed better in the second one than the first one,",
+      "zh": "我认为，基于美国人民在非连续选举中两次选出唐纳德·特朗普——而且他在第二次选举中的表现比第一次更好——盟友和伙伴们理所当然地会得出结论："
+    },
+    {
+      "id": 147,
+      "start_sec": 2150,
+      "speaker": "Ryan Hass",
+      "en": "that some form of hyper-unilateralism and \"America First\" foreign policy is going to be a feature of American foreign policy going forward as power shifts between Democrats and Republicans.",
+      "zh": "随着权力在民主党和共和党之间交替，某种形式的极端单边主义和“美国优先”外交政策将成为未来美国外交的常态特征。"
+    },
+    {
+      "id": 148,
+      "start_sec": 2162,
+      "speaker": "Ryan Hass",
+      "en": "And so against that backdrop, to assume that countries will just sort of wash away four bad years of memories and just sort of pick up where they left off, I think is a hard sell.",
+      "zh": "因此，在这样的背景下，指望各国抹去四年的糟糕记忆、直接从中断的地方重新开始，我认为这很难让人信服。"
+    },
+    {
+      "id": 149,
+      "start_sec": 2174,
+      "speaker": "Kaiser Kuo",
+      "en": "You're probably right. So on the second piece, \"Why Beijing Isn't Taking the Bait with Trump,\" like I said, it's very timely because of the upcoming summit here. Here's the puzzle you set up, and it's a very good one.",
+      "zh": "你很可能是对的。那么我们来谈谈第二篇文章《为何北京不接特朗普的招》。正如我所说，由于即将举行的峰会，这篇文章非常应景。你提出了一个非常好的谜题。"
+    },
+    {
+      "id": 150,
+      "start_sec": 2188,
+      "speaker": "Kaiser Kuo",
+      "en": "Trump is in many respects the American president that Beijing has been waiting for: no moralizing, no democracy promotion, no effective alliance building against China. He's pulled carriers out of the Pacific.",
+      "zh": "在很多方面，特朗普正是北京一直在等待的那种美国总统：不搞道德说教，不输出民主，也没有建立针对中国的有效同盟。他把航母撤出了太平洋。"
+    },
+    {
+      "id": 151,
+      "start_sec": 2201,
+      "speaker": "Kaiser Kuo",
+      "en": "He's got a Secretary of War who doesn't dare to say the word \"Taiwan\" at the Shangri-La summit. He floats a G2—he seems to want to have a preference for a sort of G2. He comes to Beijing and he praises Xi in every room with a camera in it.",
+      "zh": "他手下的国防部长在香格里拉对话会上连“台湾”二字都不敢提。他抛出“G2”的构想，似乎更倾向于某种中美“两国集团”。他来到北京，在每一个有摄像头的房间里都对习近平大加赞赏。"
+    },
+    {
+      "id": 152,
+      "start_sec": 2217,
+      "speaker": "Kaiser Kuo",
+      "en": "And Xi's response, like I said in the opening, is sort of stone-faced. There's no signing ceremony. Putin's state visit is announced while Air Force One is still over the Pacific. Why not take the win? What is the logic of this non-reciprocation?",
+      "zh": "而习近平的回应，正如我在开场时所说，却是一副“扑克脸”。没有签字仪式，在“空军一号”还飞在太平洋上空时，就宣布了普京的国事访问。为什么不顺势收下这份红利？这种“不予回报”背后的逻辑是什么？"
+    },
+    {
+      "id": 153,
+      "start_sec": 2235,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, I mean, it is interesting to observe. The sheets had hardly cooled in President Trump's presidential suite in Beijing before Putin's visit was announced. I think that there are a few things at work.",
+      "zh": "是的，这确实很有意思。特朗普总统在北京总统套房的床单还没凉透，普京访华的消息就公布了。我认为这背后有几个因素在起作用。"
+    },
+    {
+      "id": 154,
+      "start_sec": 2247,
+      "speaker": "Ryan Hass",
+      "en": "The first is that Beijing has growing confidence in its relative position with the United States and doesn't feel like it needs to provide some of the flourishes that it did before during President Trump's last visit in 2017.",
+      "zh": "首先，北京对自己在美中关系中的相对地位越来越有信心，觉得不再需要像 2017 年特朗普总统上次访华时那样，提供各种盛大的礼遇和排场。"
+    },
+    {
+      "id": 155,
+      "start_sec": 2265,
+      "speaker": "Ryan Hass",
+      "en": "The second thing is that I think that there's just this degree of skepticism about how durable this moment is. President Trump's a mercurial guy; he changes his mind often, and it's not clear that whoever succeeds him in 2028 will adopt the same approach to China that he has.",
+      "zh": "其次，我认为中方对当前这种局面能持续多久抱有相当的怀疑态度。特朗普总统是个善变的人，经常改变主意，而且也不清楚 2028 年接替他的人是否会采取与他相同的对华方针。"
+    },
+    {
+      "id": 156,
+      "start_sec": 2283,
+      "speaker": "Ryan Hass",
+      "en": "I think that there's probably still a lot of skepticism that the United States has really abandoned strategic competition as its North Star for dealing with China. Yes, President Trump says a lot of nice things, but members of his administration and different departments and agencies still do things that poke the Chinese in uncomfortable places.",
+      "zh": "我认为中方可能仍然高度怀疑美国是否真的放弃了将“战略竞争”作为对华政策的北极星。是的，特朗普总统说了很多好听的话，但他的政府成员以及各个部门和机构仍在做一些令中方感到不舒服的挑衅举动。"
+    },
+    {
+      "id": 157,
+      "start_sec": 2305,
+      "speaker": "Ryan Hass",
+      "en": "And so there may be sort of a sense that the rhetorical softening that Trump and others provide is symbolic, but on substance, the Americans remain pretty competitive towards China.",
+      "zh": "因此，中方可能觉得特朗普等人释放的修辞软化只是象征性的，但在实质上，美国对华依然保持着相当强的竞争态势。"
+    },
+    {
+      "id": 158,
+      "start_sec": 2319,
+      "speaker": "Ryan Hass",
+      "en": "And then the other feature—and these are not necessarily mutually exclusive—is that President Xi's pretty preoccupied. He's got a lot of his own things going on right now as well. And as much as we in Washington like to think that we are the first, second, and third priority on President Xi's mind when he wakes up in the morning,",
+      "zh": "另一个因素——这些因素彼此并不排斥——是习近平主席现在非常忙碌，他手头也有很多自己的事务要处理。尽管我们华盛顿的人总喜欢以为，习主席每天早上醒来脑子里排在第一、第二、第三位的都是美国，"
+    },
+    {
+      "id": 159,
+      "start_sec": 2338,
+      "speaker": "Ryan Hass",
+      "en": "I think the observable reality is that that is not the case.",
+      "zh": "但我们能观察到的现实并非如此。"
+    },
+    {
+      "id": 160,
+      "start_sec": 2341,
+      "speaker": "Kaiser Kuo",
+      "en": "That's right, that's right. One thing though that Xi Jinping did take is the framing from their meeting in May. Since 2012, he's tried to get successive American presidents to sign on to various formulae: a \"new model of great power relations,\" and then \"mutual respect, peaceful coexistence, win-win cooperation.\"",
+      "zh": "没错，说得对。不过习近平确实接受了他们五月会晤时的一个定调。自 2012 年以来，他一直试图让历任美国总统接受各种表述：先是“新型大国关系”，后来是“相互尊重、和平共处、合作共赢”。"
+    },
+    {
+      "id": 161,
+      "start_sec": 2359,
+      "speaker": "Kaiser Kuo",
+      "en": "They've all been sort of refused. Trump signed on to \"constructive strategic stability\"—reciprocal, he adds \"reciprocal\" to it. Why does this phrase matter so much to Beijing, and what does it lock in actually?",
+      "zh": "这些提法此前几乎都被拒绝了。而特朗普却接受了“建设性战略稳定”——他还在前面加上了“互惠的”（reciprocal）一词。为什么这个表述对北京如此重要？它实际上锁定了什么？"
+    },
+    {
+      "id": 162,
+      "start_sec": 2373,
+      "speaker": "Kaiser Kuo",
+      "en": "Your colleague Jon Czin at Brookings described it as a trap, but I guess I haven't been able to see that. I haven't heard anyone, including Jon, articulate what this trap would actually look like if it were sprung, right? I don't get why we call it a trap.",
+      "zh": "你在布鲁金斯学会的同事 Jon Czin 将其形容为一个“陷阱”，但我一直没太看明白。我还没听过任何人——包括 Jon 本人——说清楚如果这个陷阱真的触发了会是什么样子。我不明白为什么称之为陷阱。"
+    },
+    {
+      "id": 163,
+      "start_sec": 2390,
+      "speaker": "Kaiser Kuo",
+      "en": "And then the flip side: Trump offers this G2, which you'd think Beijing would love. Wang Yi publicly rejects that. Help me think through what's going on here.",
+      "zh": "而另一面是，特朗普主动提出了“G2”，你本以为北京会非常喜欢，但王毅却公开拒绝了。帮我理一理这到底是怎么回事。"
+    },
+    {
+      "id": 164,
+      "start_sec": 2400,
+      "speaker": "Kaiser Kuo",
+      "en": "Why is, well first let's start with why—speaking for Jon, or maybe if you have similar ideas—is constructive strategic stability something that somehow locks in some commitment from the United States?",
+      "zh": "首先我们从这里说起吧——如果你能替 Jon 解释，或者你自己也有类似的想法——为什么“建设性战略稳定”会在某种程度上锁定美国的某种承诺呢？"
+    },
+    {
+      "id": 165,
+      "start_sec": 2415,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, I have to be honest, Kaiser, I can't speak for Jon, so I'll let him represent his own views on this. We don't have a house view on these questions at Brookings; every scholar has his or her own views. I'll tell you what mine are.",
+      "zh": "老实说，Kaiser，我没法替 Jon 发言，所以还是让他自己表达他的观点吧。我们在布鲁金斯学会对这些问题没有统一的机构立场，每位学者都有自己的看法。我可以告诉你我的观点。"
+    },
+    {
+      "id": 166,
+      "start_sec": 2429,
+      "speaker": "Ryan Hass",
+      "en": "Mine are that constructive strategic stability is a concept that we can see in the writings that Da Wei is publishing with Foreign Affairs that Beijing attaches a lot of importance to. I can tell you just living in the ecosystem in Washington that there hasn't been a lot of conversation around constructive strategic stability from May until today,",
+      "zh": "我的看法是，从达巍在《外交》杂志（Foreign Affairs）发表的文章中可以看出，“建设性战略稳定”是北京高度重视的一个概念。我在华盛顿的政策圈子里生活，可以告诉你，从今年五月到今天，围绕“建设性战略稳定”的讨论其实并不多，"
+    },
+    {
+      "id": 167,
+      "start_sec": 2449,
+      "speaker": "Ryan Hass",
+      "en": "from President Trump's state visit to Beijing until now. And I don't have a lot of concern that the Chinese leadership will be able to go to President Trump and say, \"No, no, you can't do that because that would be a violation of our understanding of the framework of constructive strategic stability.\"",
+      "zh": "也就是从特朗普总统对北京进行国事访问至今。我并不太担心中国领导层能够跑到特朗普总统面前说：“不，你不能那样做，因为那会违反我们在建设性战略稳定框架下的共识。”"
+    },
+    {
+      "id": 168,
+      "start_sec": 2468,
+      "speaker": "Ryan Hass",
+      "en": "I don't think that anyone is under any illusion that that's the way that President Trump's mind works, or that he would reverse a decision to maintain fidelity with the concept of constructive strategic stability.",
+      "zh": "我想不会有人天真地以为特朗普总统的思维方式是那样的，或者他会为了忠实于“建设性战略稳定”这一概念而推翻自己的决定。"
+    },
+    {
+      "id": 169,
+      "start_sec": 2481,
+      "speaker": "Ryan Hass",
+      "en": "I think what happened is that President Trump realized that this was something that mattered to President Xi, and it did not come at a high cost to him. And so, being the transactional leader and dealmaker that he is, he saw an opportunity to sweeten a deal.",
+      "zh": "我认为真实的情况是，特朗普总统意识到这是习主席在意的东西，而这对他自己来说成本并不高。因此，作为一个交易型领导人和交易撮合者，他看到了一个为协议加码添彩的机会。"
+    },
+    {
+      "id": 170,
+      "start_sec": 2501,
+      "speaker": "Ryan Hass",
+      "en": "And we'll see when President Xi comes to Washington at the end of this month if the two leaders spend more time fleshing out what the concept means and what it does not mean. My guess is that President Xi will nod to it as something that is important and meaningful, and President Trump will not challenge or disabuse that notion.",
+      "zh": "等到本月底习主席访问华盛顿时，我们可以看看两位领导人是否会花更多时间去充实这个概念的内涵与外延。我猜测，习主席会点头认可这是一个重要且有意义的提法，而特朗普总统也不会去质疑或打破这种认识。"
+    },
+    {
+      "id": 171,
+      "start_sec": 2522,
+      "speaker": "Kaiser Kuo",
+      "en": "Just now you talked about how preoccupation is probably a very, very important reason why Xi has not been so sort of gushing about the opportunity here. He's had this purge that's removed roughly half of the PLA's senior leadership since 2022.",
+      "zh": "刚才你谈到，事务缠身可能是习主席没有对眼前的机会表现得那么热切的一个非常重要的原因。自 2022 年以来，他开展的整肃行动已经撤换了大约一半的解放军高级将领。"
+    },
+    {
+      "id": 172,
+      "start_sec": 2539,
+      "speaker": "Kaiser Kuo",
+      "en": "You have this problem of cadres who are kind of cowed into not being willing to show any initiative. The economy clearly still has the problem with the real estate market and much more. The 21st Party Congress is coming up next fall; Xi Jinping is setting up a possible fourth term.",
+      "zh": "此外还有干部因心存畏惧而不愿主动作为的问题。经济方面显然也依然面临房地产市场等诸多难题。明年秋天中共二十一大即将召开，习近平正在为可能的第四个任期做铺垫。"
+    },
+    {
+      "id": 173,
+      "start_sec": 2557,
+      "speaker": "Kaiser Kuo",
+      "en": "You describe a Beijing that is simultaneously more confident about its external position and more anxious about its internal one. I'm curious what your theory is about how these two things interact.",
+      "zh": "你描绘了一个对外部处境更加自信、同时对内部局势更加焦虑的北京。我很好奇，你认为这两者之间是如何相互作用的？"
+    },
+    {
+      "id": 174,
+      "start_sec": 2571,
+      "speaker": "Kaiser Kuo",
+      "en": "Does domestic anxiety actually make Xi more inclined to keep the US relationship quiet, or is he more likely to reach for a foreign policy win to distract from domestic woes? Do you have a theory of that?",
+      "zh": "国内的焦虑究竟会让习近平更倾向于让美中关系保持平稳低调，还是更有可能去寻求一项外交胜利来转移对国内困境的注意力？你对此有什么理论？"
+    },
+    {
+      "id": 175,
+      "start_sec": 2586,
+      "speaker": "Ryan Hass",
+      "en": "I'll tell you my theory; I welcome you to challenge it. My theory is that against the backdrop that you just described of the challenges that President Xi deals with on a day-to-day basis inside China,",
+      "zh": "我告诉你我的理论，也欢迎你提出质疑。我的理论是，在你刚才描述的习主席在国内每天都要面对的种种挑战的背景下，"
+    },
+    {
+      "id": 176,
+      "start_sec": 2598,
+      "speaker": "Ryan Hass",
+      "en": "being able to demonstrate visibly and empirically that he has the situation with the United States under control is an object of value to him, because it removes a potential point of challenge or criticism that others could levy against Xi Jinping.",
+      "zh": "能够以直观且可验证的方式证明自己已经把对美关系掌控在手中，这对他来说具有很高的价值，因为这消除了一处别人可能用来质疑或批评习近平的潜在把柄。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2617,
+      "speaker": "Ryan Hass",
+      "en": "And it provides a certain degree of confidence that if Xi Jinping is strong enough to manage his relationship with the United States, he's strong enough to lead China forward towards its great rejuvenation.",
+      "zh": "这也传递出一种信心：如果习近平有足够的实力驾驭与美国的关系，他就有足够的实力带领中国迈向伟大复兴。"
+    },
+    {
+      "id": 178,
+      "start_sec": 2629,
+      "speaker": "Ryan Hass",
+      "en": "And so I think that against that backdrop, it makes a presentation of stability in the relationship even more valuable to Xi. It does not make him more aggressive towards the United States.",
+      "zh": "因此我认为，在这样的背景下，展现出双边关系的稳定对习近平而言甚至更有价值。这并不会让他对美国变得更加具有进攻性。"
+    },
+    {
+      "id": 179,
+      "start_sec": 2641,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, no, I fully agree, and I was hoping that you would say the same. You raise a second reason, and I think it's a very, very astute one: that is memory. Beijing remembers early 2020. Trump went from touting the Phase One trade deal to blaming China for the pandemic—\"Kung Flu,\" just from the podium using this overtly racist language—",
+      "zh": "是的，我完全同意，我也正希望你这么说。你还提出了第二个原因，我觉得非常敏锐，那就是“记忆”。北京记得 2020 年初发生的事情。特朗普从大肆吹嘘第一阶段经贸协议，转眼就将疫情归咎于中国——甚至在讲台上公然使用“功夫流感”这样带有明显种族主义色彩的言辞——"
+    },
+    {
+      "id": 180,
+      "start_sec": 2662,
+      "speaker": "Kaiser Kuo",
+      "en": "and then later that spring just sort of letting slip the hounds; every agency, every department was basically told to go out and get China. So it knows that in January 2029 there's going to be a president who may be far less accommodating.",
+      "zh": "随后在那个春天又仿佛放出猎犬一般，几乎所有政府机构和部门都被要求全面出击打压中国。因此北京清楚，2029 年 1 月将会迎来一位可能远不如现在好说话的美国总统。"
+    },
+    {
+      "id": 181,
+      "start_sec": 2679,
+      "speaker": "Kaiser Kuo",
+      "en": "Chinese leaders are pricing every deal with Trump as provisional, as anyone should. What does that do to American leverage, though? If nothing that Washington offers is truly believed to be durable, is there anything at all that Beijing would pay real money for?",
+      "zh": "中国领导人把与特朗普达成的每一项协议都视为临时性的，换作任何人都会这么做。但这会对美国的筹码产生什么影响呢？如果华盛顿开出的任何条件都不被认为具有持久性，北京还会愿意为任何事情付出真金白银吗？"
+    },
+    {
+      "id": 182,
+      "start_sec": 2698,
+      "speaker": "Kaiser Kuo",
+      "en": "Are we just watching",
+      "zh": "我们是否只是在看着……"
+    },
+    {
+      "id": 183,
+      "start_sec": 2700,
+      "speaker": "Kaiser Kuo",
+      "en": "two sides calculate the minimum cost of just like not blowing shit up.",
+      "zh": "双方都在计算如何以最低成本避免把局面彻底搞砸。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2705,
+      "speaker": "Ryan Hass",
+      "en": "I think that the relationship right now is being managed largely by pursuit of small gains and conflict avoidance. For all the reasons you just described, I think that Beijing views this moment as a moment of fragile stability that is not guaranteed to outlast President Trump's time in office.",
+      "zh": "我认为目前双边关系的管理主要围绕“争取小利、避免冲突”展开。基于你刚才描述的所有原因，北京将当前视为一种脆弱的稳定期，并不保证能延续到特朗普总统卸任之后。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2726,
+      "speaker": "Ryan Hass",
+      "en": "And because of that, they're not willing to let their guard down, because they're worried that if they do so, they could take a punch to the face. So I would be surprised if there are any dramatic breakthroughs in a sort of upside direction in terms of a big upswing and improvement in the US-China relationship in the period to come.",
+      "zh": "正因如此，他们不愿放松警惕，因为担心一旦松懈就可能挨上一记重拳。因此，如果未来一段时间美中关系在正向方面出现任何戏剧性的突破或大幅改善，我反而会感到意外。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2748,
+      "speaker": "Ryan Hass",
+      "en": "But there's a flip side of the coin of this as well, which is that I think part of the lesson of 2025 for both countries is that neither country has economic escalation dominance over the other.",
+      "zh": "但事情还有另一面，我认为 2025 年给两国带来的部分教训是：没有任何一方对另一方拥有“经济升级主导权”。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2762,
+      "speaker": "Ryan Hass",
+      "en": "And so both countries have sort of tested the limits and realized that doing so is painful. And so that also, I think, creates an incentive to try to sustain this fragile stability to buy time and space to reduce vulnerability and dependence upon the other side.",
+      "zh": "因此，两国都试探了底线，并意识到这样做代价高昂。这也创造了一种动机，促使双方努力维持这种脆弱的稳定，以换取时间和空间，减少对彼此的脆弱性与依赖。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2781,
+      "speaker": "Kaiser Kuo",
+      "en": "That's yeah, one thing is obviously you want to buy time and space to reduce, so that we can stand up in the United States rare earths processing, and that China can finally master EUV lithography, right? And the bet is who gets there first.",
+      "zh": "是的，显然双方都想争取时间和空间来降低依赖，比如美国可以建立起自己的稀土加工能力，而中国最终能够攻克 EUV 光刻技术，对吧？赌的就是谁能先一步做到。"
+    },
+    {
+      "id": 189,
+      "start_sec": 2796,
+      "speaker": "Kaiser Kuo",
+      "en": "But you lean on this definition of economic escalation dominance by Daleep Singh. I think it's important for people to realize this: you have to supply something the other side can't replace at pace and scale, and you have to be able to absorb the retaliation.",
+      "zh": "但你引用了 Daleep Singh 对“经济升级主导权”的定义。我认为人们必须意识到这一点：你必须能够提供对方无法在同等速度和规模上替代的东西，同时你还必须能够承受对方的报复。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2815,
+      "speaker": "Kaiser Kuo",
+      "en": "Neither side has this right now, your conclusion is, right? Rare earths on one side, chips and jet engines on the other. I discussed the rare earths side of this with Gloria Xiong and Jessica Chen Weiss recently.",
+      "zh": "你的结论是，目前双方都不具备这种能力，对吧？一方握有稀土，另一方握有芯片和航空发动机。我最近刚和 Gloria Xiong 以及 Jessica Chen Weiss 讨论过稀土这一面。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2830,
+      "speaker": "Kaiser Kuo",
+      "en": "I'm not sure if their show will come out before or after this one, but their frame was an action-reaction spiral. Is mutual vulnerability right now actually a stabilizer? I actually think it is. It's allowed us to let the temperature come down, and the temperature clearly has come down, right?",
+      "zh": "我不确定那期节目会在这一期之前还是之后播出，但她们用的框架是“行动—反应螺旋”。眼下的相互脆弱性实际上是否起到了稳定器的作用？我其实觉得是的。它让我们得以给局势降温，而温度显然已经降下来了，对吧？"
+    },
+    {
+      "id": 192,
+      "start_sec": 2852,
+      "speaker": "Kaiser Kuo",
+      "en": "Yes, at the same time, both sides are racing to escape that vulnerability. Maybe that ends worse than where we started, maybe not though, right?",
+      "zh": "是的，与此同时，双方又都在竞相摆脱这种脆弱性。也许最终结果会比起点更糟，但也未必，对吧？"
+    },
+    {
+      "id": 193,
+      "start_sec": 2862,
+      "speaker": "Ryan Hass",
+      "en": "Right. You know, the big debate that people are having in Washington right now, Kaiser, in the China-watching world, is whether or not this fragile stability, or uneasy calm, or whatever term you want to use to describe this moment, will last.",
+      "zh": "没错。Kaiser，目前华盛顿的中国观察界正在激烈争论一个大问题：这种脆弱的稳定、或者说“不安的平静”——无论你用什么词来形容当下——究竟能否持续下去。"
+    },
+    {
+      "id": 194,
+      "start_sec": 2878,
+      "speaker": "Ryan Hass",
+      "en": "Will it outlast President Xi's state visit in September? Will it make it to the end of President Trump's term? And I think that the dominant view in Washington today, I would posit, is that we're likely to see a breakdown in the uneasy calm sooner rather than later and sort of a snapback to a more adversarial dynamic.",
+      "zh": "它能持续到九月习主席国事访问之后吗？能维持到特朗普总统任期结束吗？我认为今天华盛顿的主流观点是：这种不安的平静很可能会较早破裂，并回弹到更具对抗性的态势。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2900,
+      "speaker": "Ryan Hass",
+      "en": "I'm a contrarian on this; I'm probably in the minority. But my argument is that both countries are dominated by strong leaders. Both of these leaders attach value to sustaining the fragile stability in the relationship today.",
+      "zh": "对此我持相反意见，我可能属于少数派。但我的论点是，两国目前都由强势领导人主导。两位领导人都非常看重维持当前双边关系中这种脆弱的稳定。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2915,
+      "speaker": "Ryan Hass",
+      "en": "Both leaders recognize that they have vulnerabilities with each other and that they need time and space to deal with them. And they both have a host of other issues to deal with beyond just the United States and China.",
+      "zh": "两位领导人都认识到彼此存在脆弱性，需要时间和空间去应对。而且除了美中关系之外，他们各自还有一大堆其他事务要处理。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2929,
+      "speaker": "Ryan Hass",
+      "en": "Particularly in the case of Xi, for the reasons that you described, with the Party Congress on the horizon and everything else, I think that there's a real value for him in being able to demonstrate that he has a firm handle on the relationship, and I think the same is true for Trump.",
+      "zh": "尤其是对习近平而言，正如你所说，党代会临近以及种种内部事务在前，能够展现出自己牢牢掌控着对美关系对他具有实实在在的价值；我认为对特朗普来说也是如此。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2948,
+      "speaker": "Ryan Hass",
+      "en": "I think that the American people are reassured when they have a leader who can demonstrate that he has a firm hand on the steering wheel and has things under control.",
+      "zh": "我认为，当美国人民看到一位能够展现出自己稳握方向盘、一切尽在掌握的领导人时，他们也会感到安心。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2959,
+      "speaker": "Kaiser Kuo",
+      "en": "Words I never thought I would use to describe Trump. But what I wonder about is, look, he's many things, but one thing that he possesses is that kind of low animal cunning and this sense for the shifts in political winds.",
+      "zh": "这些词我以前可从没想过会用来形容特朗普。不过我在想，他固然有很多面，但他确实具备一种动物般的狡黠，以及对政治风向变化的敏锐嗅觉。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2976,
+      "speaker": "Kaiser Kuo",
+      "en": "And surely he sees that in this key demographic that helped him into office in 2024, Gen Z, there's been a massive shift away from hostility toward China. I cannot see the GOP now thinking that China-bashing is a good election strategy.",
+      "zh": "他肯定也注意到，在 2024 年助他入主白宫的关键群体——Z世代（Gen Z）中，对华敌意出现了大幅下降。我看不出共和党现在还会认为“抨击中国”是个好用的竞选策略。"
+    },
+    {
+      "id": 201,
+      "start_sec": 2993,
+      "speaker": "Kaiser Kuo",
+      "en": "And I'm feeling like I'm seeing less of it right now, or I'm seeing it sort of laughed down anytime the tech bros talk about how opposition to data centers is ultimately because of Chinese psyops, that they've got these bot farms that have 200 whole accounts that have been spreading—it's very silly, and nobody seems to take it very seriously.",
+      "zh": "我感觉现在这种论调确实少了，或者每当科技圈大佬们说反对建数据中心归根结底是因为中国的心理战、中国有什么水军农场用整整 200 个账号在传播谣言时，都会被大家一笑置之——这太荒谬了，似乎没人真把它当回事。"
+    },
+    {
+      "id": 202,
+      "start_sec": 3000,
+      "speaker": "Kaiser Kuo",
+      "en": "It looks like ineffective electoral strategy right now. I think that's actually a very good sign. It makes me think that maybe temperatures could continue to cool well beyond the midterms.",
+      "zh": "目前看来并不是什么有效的竞选策略。我认为这其实是一个非常好的信号。这让我觉得，也许局势的降温甚至会一直延续到中期选举之后。"
+    },
+    {
+      "id": 203,
+      "start_sec": 3011,
+      "speaker": "Ryan Hass",
+      "en": "Yeah, I think that they will, because it's in the political interest of both leaders for their own respective reasons to have it continue to do so. And in the case of the United States, just to try to build on your point for a second, I think that the big issue today that is only going to grow in the next two years is AI:",
+      "zh": "是的，我认为会的，因为出于各自的考量，维持这种降温符合两位领导人的政治利益。就美国而言，顺着你的观点补充一句，我认为当今一个重大且在未来两年只会愈发突出的议题是人工智能（AI）："
+    },
+    {
+      "id": 204,
+      "start_sec": 3029,
+      "speaker": "Ryan Hass",
+      "en": "how AI is going to affect society and everyone's individual lives, and everything else is going to be downstream of that, including China.",
+      "zh": "即 AI 将如何影响社会以及每个人的日常生活，而其他一切议题——包括中国问题——都将处于这一议题的下游。"
+    },
+    {
+      "id": 205,
+      "start_sec": 3039,
+      "speaker": "Kaiser Kuo",
+      "en": "So I wonder if that is out of reach, though. They're going to sit down in the days before the actual summit for this AI dialogue. What do you see coming out of that? Do you see real AI guardrails?",
+      "zh": "不过我在想，这是否有些遥不可及。他们将在正式峰会前几天坐下来举行这场 AI 对话。你认为会有什么成果？你认为能建立起真正的 AI 护栏吗？"
+    },
+    {
+      "id": 206,
+      "start_sec": 3054,
+      "speaker": "Kaiser Kuo",
+      "en": "Do you see at least shared language on what constitutes alignment or loss of control, or what the priorities should be? What would count as a win for you that seems attainable and realistic?",
+      "zh": "或者至少在什么是“对齐”（alignment）、什么是“失控”，以及优先事项应该是什么等方面，能形成某种共同语言吗？对你来说，什么样既切实可行又现实的成果才算得上是一次胜利？"
+    },
+    {
+      "id": 207,
+      "start_sec": 3067,
+      "speaker": "Ryan Hass",
+      "en": "I think at this stage, I would like to see the United States and China, each for their own self-interest, find ways to reduce risks around misuse of AI for malicious purposes.",
+      "zh": "我认为在现阶段，我希望看到美中两国各自出于自身利益，找到降低 AI 被恶意滥用风险的方法。"
+    },
+    {
+      "id": 208,
+      "start_sec": 3081,
+      "speaker": "Ryan Hass",
+      "en": "We're now just a couple weeks away, and it doesn't seem like there's a lot of process in motion. So to the extent that President Trump and President Xi can continue to identify this as an issue where the United States and China, as the two leaders in this space, have a unique responsibility to the world and to their own people",
+      "zh": "现在距离峰会只有几周时间了，看起来还没有太多实质性的进程在推进。因此，只要特朗普总统和习主席能够继续将此视为一个美中作为该领域两大引领者对世界和本国人民负有独特责任的议题，"
+    },
+    {
+      "id": 209,
+      "start_sec": 3101,
+      "speaker": "Ryan Hass",
+      "en": "to find ways to reduce risks, I think that that would sort of keep space open for creative thinking to emerge down the road.",
+      "zh": "去寻找降低风险的办法，我认为这就能为日后涌现出创造性的思路保留空间。"
+    },
+    {
+      "id": 210,
+      "start_sec": 3108,
+      "speaker": "Kaiser Kuo",
+      "en": "So I guess I want to wrap up here just by asking you to kind of give us a viewer's guide to the coming summitry. What would be a big surprise in either direction? What would be the tell, for example, that Trump actually gave away more on Taiwan than his advisors are willing to admit so far?",
+      "zh": "我想在最后请你为我们提供一份即将到来的峰会的“观战指南”。无论朝哪个方向发展，什么会是最大的意外？比如说，什么迹象会表明特朗普在台湾问题上实际上比他的幕僚迄今愿意承认的让步更多？"
+    },
+    {
+      "id": 211,
+      "start_sec": 3126,
+      "speaker": "Kaiser Kuo",
+      "en": "So, with your old NSC hat on, if you were on the staff prepping this visit, what's the one thing you'd be fighting to get into the president's briefing book?",
+      "zh": "如果戴上你过去在国家安全委员会（NSC）的帽子，假如你是筹备这次访问的工作人员，你最想力争写进总统简报手册的一件事是什么？"
+    },
+    {
+      "id": 212,
+      "start_sec": 3138,
+      "speaker": "Ryan Hass",
+      "en": "Well, look, I would love to see more ambition around AI. I think that the American people would welcome a leader with the temperament and the willingness to sit down knee-to-knee with their Chinese counterparts to work out",
+      "zh": "嗯，你看，我很希望在 AI 问题上看到更大的雄心。我认为美国人民会欢迎一位有气度、也愿意与中国同行促膝而谈的领导人，共同探讨"
+    },
+    {
+      "id": 213,
+      "start_sec": 3152,
+      "speaker": "Ryan Hass",
+      "en": "how the two countries can find ways to reduce risks and harms to people and build guardrails around uses of AI. That would be my aspiration if I was still in that chair, but I'm clearly not.",
+      "zh": "两国如何找到降低对人类风险与伤害的方法，并为 AI 的使用建立护栏。如果我还坐在那个位子上，这会是我的追求，但显然我现在不在了。"
+    },
+    {
+      "id": 214,
+      "start_sec": 3167,
+      "speaker": "Ryan Hass",
+      "en": "My expectation is that the summit will probably not have too many surprises. I think that we can already begin to see the outlines of what is about to emerge. There will probably be references by the Chinese side to \"constructive strategic stability\" as a framework for the relationship.",
+      "zh": "我的预期是，这次峰会可能不会有太多意外。我想我们已经能开始看到即将浮现的轮廓了。中方很可能会提及将“建设性战略稳定”作为双边关系的框架。"
+    },
+    {
+      "id": 215,
+      "start_sec": 3184,
+      "speaker": "Ryan Hass",
+      "en": "I think that there will probably be some type of extension of the trade truce that the two leaders agreed to in Busan a year ago.",
+      "zh": "我认为双方很可能会以某种形式延长两位领导人一年前在釜山达成的贸易休战协议。"
+    },
+    {
+      "id": 216,
+      "start_sec": 3191,
+      "speaker": "Kaiser Kuo",
+      "en": "That expires in November, by the way, right?",
+      "zh": "顺便提一句，那个协议今年十一月到期，对吧？"
+    },
+    {
+      "id": 217,
+      "start_sec": 3193,
+      "speaker": "Ryan Hass",
+      "en": "Right. Some sprinkling of Chinese purchases of American goods. I think that there could be an agreement to exempt some products from tariffs to show that the new Board of Trade is functioning.",
+      "zh": "没错。还会有一些零星的中国采购美国商品的安排。我认为双方可能会达成协议，免除部分产品的关税，以显示新设立的贸易委员会正在发挥作用。"
+    },
+    {
+      "id": 218,
+      "start_sec": 3207,
+      "speaker": "Ryan Hass",
+      "en": "And I guess, like on an upside opportunity, Xi Jinping could find a way to address some of the concerns that US CEOs brought to him when they visited along with President Trump in May.",
+      "zh": "至于一个积极向上的可能性，我想习近平或许会找到办法，回应今年五月随特朗普总统访华的美国企业高管们向他提出的一些关切。"
+    },
+    {
+      "id": 219,
+      "start_sec": 3220,
+      "speaker": "Ryan Hass",
+      "en": "But as important as what is addressed, I think it's worth dwelling for a moment on what won't be. And this is sort of the opportunity cost of the two leaders that we have.",
+      "zh": "但与“谈了什么”同样重要的是，我觉得值得花点时间思考“什么不会被谈及”。这某种程度上也是我们眼下这两位领导人所带来的机会成本。"
+    },
+    {
+      "id": 220,
+      "start_sec": 3232,
+      "speaker": "Ryan Hass",
+      "en": "I don't think that there's going to be dramatic progress on principles to reduce risk of AI. I don't think that there is going to be meaningful progress on reducing conflict and accelerating a process towards a ceasefire in either Ukraine or Iran.",
+      "zh": "我不认为在降低 AI 风险的原则方面会有戏剧性进展。我也不认为在减少乌克兰或伊朗冲突、加速停火进程方面会有实质性进展。"
+    },
+    {
+      "id": 221,
+      "start_sec": 3248,
+      "speaker": "Ryan Hass",
+      "en": "I don't think that there will be any new confidence-building measures around space or cyber capabilities, or any progress on arms control. And we can sort of keep on going down the list, but we will invariably spend time looking at what was achieved.",
+      "zh": "我不认为在太空或网络能力方面会出台任何新的建立信任措施，在军控方面也不会有任何进展。这个清单还可以继续列下去，但我们总是会花时间关注取得了什么成果。"
+    },
+    {
+      "id": 222,
+      "start_sec": 3264,
+      "speaker": "Ryan Hass",
+      "en": "It's also worth bearing in mind what is being left out, because that is equally important.",
+      "zh": "同样值得牢记的是，有哪些议题被搁置了，因为这同样重要。"
+    },
+    {
+      "id": 223,
+      "start_sec": 3270,
+      "speaker": "Kaiser Kuo",
+      "en": "Ryan, what a pleasure it always is to talk to you. It's late for you there. I want to move now on to Paying It Forward and then to recommendations. So who do you want to nominate, Ryan? Anyone whose work has caught your attention lately?",
+      "zh": "Ryan，每次和你交谈都是一种享受。你那边已经很晚了。我们现在进入“薪火相传”（Paying It Forward）环节，然后再聊聊推荐内容。Ryan，你想提名谁？最近有谁的作品引起了你的注意吗？"
+    },
+    {
+      "id": 224,
+      "start_sec": 3283,
+      "speaker": "Ryan Hass",
+      "en": "Well, I would just observe that there are a lot of kick-ass women in the China-watching space these days that are really doing important and valuable work. I'll identify two of them that are coming out with books this fall.",
+      "zh": "嗯，我注意到如今中国观察领域有很多非常厉害的女性，她们正在做着极其重要且有价值的工作。我想点名其中两位今年秋天将有新书出版的学者。"
+    },
+    {
+      "id": 225,
+      "start_sec": 3296,
+      "speaker": "Ryan Hass",
+      "en": "Emily Matson at Georgetown University is coming out with a book on China's Date Debate about the start date of World War II. Shuxian Luo at University of Hawaii at Manoa is coming out with a book on Simmering Seas about how China approaches crises in the maritime domain. And",
+      "zh": "乔治城大学的 Emily Matson 即将出版一本关于中国二战起点之争的书《China's Date Debate》；夏威夷大学马诺阿分校的 Shuxian Luo 即将出版《Simmering Seas》，探讨中国如何应对海上危机。还有……"
+    },
+    {
+      "id": 226,
+      "start_sec": 3300,
+      "speaker": "Ryan Hass",
+      "en": "they're doing just great, groundbreaking work. But I also want to just squeeze in one sentence, Kaiser, to acknowledge the engines of the China Center at Brookings: our two research assistants, Ali Matthias and Joyce Yang, who just do amazing work every day to drive every aspect of our center forward.",
+      "zh": "她们都在做着非常出色且具有开创性的工作。不过 Kaiser，我还想挤出一句话，致敬布鲁金斯学会中国中心的“引擎”——我们的两位研究助理 Ali Matthias 和 Joyce Yang，她们每天都在做着了不起的工作，推动我们中心各项事务不断向前发展。"
+    },
+    {
+      "id": 227,
+      "start_sec": 3318,
+      "speaker": "Kaiser Kuo",
+      "en": "Fantastic. Great, man. What about recommendations? You got a book you read recently that you want to plug, or anything at all?",
+      "zh": "太棒了。那推荐环节呢？你最近有没有读过什么想推荐的书，或者任何其他东西？"
+    },
+    {
+      "id": 228,
+      "start_sec": 3326,
+      "speaker": "Ryan Hass",
+      "en": "Well, I have read fiction recently. I read The Three-Body Problem finally.",
+      "zh": "嗯，我最近确实读了小说。我终于读了《三体》（The Three-Body Problem）。"
+    },
+    {
+      "id": 229,
+      "start_sec": 3331,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, you finally did! What'd you think?",
+      "zh": "哦，你终于读了！觉得怎么样？"
+    },
+    {
+      "id": 230,
+      "start_sec": 3334,
+      "speaker": "Ryan Hass",
+      "en": "I'm familiar now with references to Trisolaris and things like that. It stretched my mind. I actually wanted to flag two books.",
+      "zh": "我现在终于能听懂关于“三体星”之类的梗了。它真是让我大开脑洞。不过我其实想推荐两本书。"
+    },
+    {
+      "id": 231,
+      "start_sec": 3342,
+      "speaker": "Ryan Hass",
+      "en": "The first, that I'm late getting to, but it was pretty poignant to read, is The Guns of August, the account of World War I. And it really sort of brought home to me the folly of waging war during industrial revolutions.",
+      "zh": "第一本我读得有点晚，但读起来非常发人深省，那就是讲述第一次世界大战的《八月炮火》（The Guns of August）。它让我深刻体会到在工业革命时期发动战争是多么愚蠢。"
+    },
+    {
+      "id": 232,
+      "start_sec": 3357,
+      "speaker": "Ryan Hass",
+      "en": "During the start of World War I, you have troops doing bayonet charges, cavalry on horses, they're just getting mowed down by machine guns. There are some eerie echoes to what we're watching today in the battlefields, particularly in Ukraine.",
+      "zh": "在一战初期，士兵们还在端着刺刀冲锋，骑兵还在骑马作战，结果直接被机枪成片扫倒。这与我们今天在战场上——尤其是在乌克兰——看到的情景有着某种诡异的呼应。"
+    },
+    {
+      "id": 233,
+      "start_sec": 3372,
+      "speaker": "Ryan Hass",
+      "en": "But the other one—and I'll stop here—is a book that recently came out called Regime Change. It's an inside account of how the Trump administration operates. And it's a harrowing read, but it really sort of brings home the point that Donald Trump is a world-class checkers player.",
+      "zh": "另一本——我就推荐到这儿——是最近出版的《政权更迭》（Regime Change），这是一本关于特朗普政府如何运作的内幕纪实。读起来令人揪心，但它确实让人深刻意识到，唐纳德·特朗普是个世界级的“跳棋手”。"
+    },
+    {
+      "id": 234,
+      "start_sec": 3390,
+      "speaker": "Ryan Hass",
+      "en": "He's not guided by strategic vision or grand strategy; he's an old man surrounded by sycophants.",
+      "zh": "他并不受什么战略愿景或大战略的指引；他只是一个被阿谀奉承者包围的老人。"
+    },
+    {
+      "id": 235,
+      "start_sec": 3396,
+      "speaker": "Kaiser Kuo",
+      "en": "Maggie Haberman and Jonathan Swan.",
+      "zh": "Maggie Haberman 和 Jonathan Swan 写的。"
+    },
+    {
+      "id": 236,
+      "start_sec": 3398,
+      "speaker": "Ryan Hass",
+      "en": "Yes, Jonathan Swan. And so I think it's just important for us to keep that in mind as we interpret and anticipate future behavior.",
+      "zh": "对，Jonathan Swan。所以我认为，我们在解读和预判未来行为时，牢记这一点非常重要。"
+    },
+    {
+      "id": 237,
+      "start_sec": 3407,
+      "speaker": "Kaiser Kuo",
+      "en": "I've heard them talk about the book quite a bit. I have not yet read it because this whole summer I swore off of nonfiction, so now that is finally over—not that I wanted it to be, but it is finally over.",
+      "zh": "我听他们谈起过这本书很多次，但我还没读，因为今年整个夏天我都发誓不读非虚构类作品。现在夏天终于结束了——倒不是我希望它结束，但它确实结束了。"
+    },
+    {
+      "id": 238,
+      "start_sec": 3418,
+      "speaker": "Kaiser Kuo",
+      "en": "If you've read Guns of August, the book that you should definitely check out is Christopher Clark's The Sleepwalkers: How Europe Went to War in 1914. If you have not read that, it's astonishing, and if you want parallels to what we're living through today, my God.",
+      "zh": "如果你读了《八月炮火》，那你绝对应该看看 Christopher Clark 的《梦游者：1914年欧洲如何走向战争》（The Sleepwalkers）。如果你还没读过，那真是令人震撼；如果你想找与我们今天所经历的一切的相似之处，天呐。"
+    },
+    {
+      "id": 239,
+      "start_sec": 3433,
+      "speaker": "Kaiser Kuo",
+      "en": "There were times in there where I just had to put it down and deep breathe for a little while because I was just sort of entering panic mode. It was an amazing book, in so much detail. You'll love it.",
+      "zh": "读那本书时有好几次我不得不放下书深呼吸一会儿，因为我感觉自己快要进入恐慌模式了。那是一本极其精彩、细节极其丰富的书，你会喜欢的。"
+    },
+    {
+      "id": 240,
+      "start_sec": 3447,
+      "speaker": "Kaiser Kuo",
+      "en": "That is not my official recommendation. My official recommendation is sort of my last gasp of my time reading fiction this summer: it's Robert Harris's Agrippa. It just came out on the 1st of this month. I devoured it really, really greedily.",
+      "zh": "那还不是我的正式推荐。我的正式推荐算是我今年夏天小说阅读时光的“最后一口气”：Robert Harris 的《阿格里帕》（Agrippa）。它本月一号刚出版，我非常贪婪地一口气读完了。"
+    },
+    {
+      "id": 241,
+      "start_sec": 3461,
+      "speaker": "Kaiser Kuo",
+      "en": "It's written as the memoir of Marcus Agrippa, who's Octavian's closest friend, you know, the general who actually won all his battles, including Actium against Antony and Cleopatra. And there's a lot of resentment over that because Octavian takes all the credit—Augustus, right?",
+      "zh": "它以 Marcus Agrippa 的回忆录形式写成，他是屋大维最亲密的朋友，也是真正替他打赢所有战役——包括在阿克提乌姆战役中击败安东尼和克利奥帕特拉——的将军。当然，这其中也夹杂着不少怨怼，因为所有的功劳都被屋大维——也就是奥古斯都——揽走了。"
+    },
+    {
+      "id": 242,
+      "start_sec": 3478,
+      "speaker": "Kaiser Kuo",
+      "en": "And he actually built like half of Augustan Rome; he built all these aqueducts, he built the Pantheon. But anyway, it's just fantastic. Harris is just a master of historical fiction.",
+      "zh": "实际上，奥古斯都时期的罗马城有一半都是他建造的；他修建了那些高架水渠，建造了万神殿。总之，这本书精彩极了。Harris 绝对是历史小说的大师。"
+    },
+    {
+      "id": 243,
+      "start_sec": 3489,
+      "speaker": "Kaiser Kuo",
+      "en": "He wrote this trilogy I've recommended on the show before about Cicero, and I've also recommended his outstanding historical fiction novel on the Dreyfus affair, which was just great. He's just great.",
+      "zh": "他写过一部我以前在节目里推荐过的关于西塞罗的三部曲，我还推荐过他那部关于德雷福斯事件的杰出历史小说，非常棒。他真的太厉害了。"
+    },
+    {
+      "id": 244,
+      "start_sec": 3502,
+      "speaker": "Kaiser Kuo",
+      "en": "He also wrote Munich about the Munich conference, that's a more sympathetic telling of it—sympathetic, that is, to Neville Chamberlain. Anyway, this of course, Agrippa, is the story of the pivot point from Republic to Empire, and there's a lot that feels relevant to the moment we're living in right now.",
+      "zh": "他还写过关于慕尼黑会议的《慕尼黑》（Munich），以一种更具同情心的视角来讲述——也就是对内维尔·张伯伦抱有同情。总之，《阿格里帕》讲述的是从共和国向帝国转折的关键节点的故事，其中很多内容让人觉得与我们当下的时代息息相关。"
+    },
+    {
+      "id": 245,
+      "start_sec": 3525,
+      "speaker": "Kaiser Kuo",
+      "en": "So Agrippa and Octavian would have had some thoughts on this.",
+      "zh": "所以，阿格里帕和屋大维对此大概也会颇有感触吧。"
+    },
+    {
+      "id": 246,
+      "start_sec": 3531,
+      "speaker": "Kaiser Kuo",
+      "en": "Ryan, thank you so much for taking the time to chat. Let me again remind everyone that the two pieces we discussed were first in China Leadership Monitor, a piece titled \"China's Great Power Vision Comes into Focus,\" and second for Brookings, \"Why Beijing Isn't Taking the Bait with Trump.\"",
+      "zh": "Ryan，非常感谢你抽出时间参加对谈。我再提醒一下大家，我们今天讨论的两篇文章，第一篇发表在《中国领导层观察》（China Leadership Monitor），题为《中国的大国愿景渐趋清晰》；第二篇发表于布鲁金斯学会，题为《为何北京不接特朗普的招》。"
+    },
+    {
+      "id": 247,
+      "start_sec": 3548,
+      "speaker": "Kaiser Kuo",
+      "en": "So do check those out. They're outstanding, as is all your work, Ryan, so congrats.",
+      "zh": "请大家一定要去读一读。这两篇文章都非常出色，就像你一贯的所有作品一样，Ryan，祝贺你。"
+    },
+    {
+      "id": 248,
+      "start_sec": 3555,
+      "speaker": "Ryan Hass",
+      "en": "Thank you, Kaiser. I really appreciate this.",
+      "zh": "谢谢你，Kaiser。非常感谢。"
+    },
+    {
+      "id": 249,
+      "start_sec": 3558,
+      "speaker": "Kaiser Kuo",
+      "en": "You've been listening to the Sinica Podcast. The show is produced, recorded, engineered, edited, and mastered by me, Kaiser Kuo.",
+      "zh": "感谢收听《汉学》（Sinica）播客。本节目由我 Kaiser Kuo 制作、录制、工程处理、剪辑并完成母带制作。"
+    },
+    {
+      "id": 250,
+      "start_sec": 3612,
+      "speaker": "Kaiser Kuo",
+      "en": "Don't forget to leave a review on Apple Podcasts. Huge thanks to my guest, Ryan Hass. Thanks for listening, and we'll see you next week. Take care.",
+      "zh": "别忘了在 Apple Podcasts 上留下您的评价。非常感谢我的嘉宾 Ryan Hass。感谢收听，我们下周再见，保重。"
+    }
+  ]
+}

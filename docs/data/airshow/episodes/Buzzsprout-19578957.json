@@ -1,0 +1,1088 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19578957",
+  "title": "The Air Show Attends An Air Show",
+  "pub_date": "2026-07-31T10:00:00Z",
+  "duration_sec": 1833,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19578957-the-air-show-attends-an-air-show.mp3",
+  "summary_zh": "本期节目由刚从英国范堡罗国际航展归来的Jon向Brian与Brett分享现场观察。Jon先回顾了自费实测阿拉斯加航空西雅图直飞伦敦787新航线的体验：机上硬件与夏威夷航空乘务组已比肩美国三大航，但西雅图休息室距离远且暑期爆满，暴露出向全球航司转型初期的地面短板。航展层面，空客与波音逾1.5万架积压订单令新签约更显形式化；英国脱欧十年话语权下滑叠加地缘冲突，使展会显著偏向防务。民机技术最大突破是GE联合NASA、Beta与波音改装的Saab 340B混电验证机攻克高空电弧难题。此外，美联航首秀A321XLR实机获赞，但受北美旅客配重与后中央油箱增重掣肘航程缩水；波音拆解核销一架早期阿联酋航空777-9，凸显近40架库存机改装重负。",
+  "key_takeaways_zh": [
+    "在空客与波音合计积压逾1.5万架订单、供应链持续受限的背景下，范堡罗航展的新机签约趋于形式化，行业重心受地缘冲突驱动显著向防务领域倾斜。",
+    "GE联合NASA、Beta与波音改装的Saab 340B混电验证机攻克了三万英尺以上高空电弧放电瓶颈，标志着混合电推进已跨越基础物理障碍并迈向下一代窄体机工程优化阶段。",
+    "美联航首架A321XLR实机商务舱空间表现出色，但受FAA更高的北美旅客标准配重及后中央油箱适航结构增重双重掣肘，其跨大西洋实际航程将明显低于纸面预期。",
+    "波音已悄然拆解核销一架2019年为阿联酋航空制造的早期777-9且遭客户拒收首批10架早期机，近40架待改装库存机将成为2027年取证交付前后的沉重包袱。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 98,
+      "title_zh": "阿拉斯加航空伦敦线实测",
+      "summary_zh": "Jon以普通旅客身份自费体验了阿拉斯加航空新开通的西雅图至伦敦直飞787航线，并在返程罕见获批国际长途候补升舱。他评价夏威夷航空乘务组与机上商务舱硬件已比肩美国三大航，但西雅图机场S指廊出发距D区休息室步行需15分钟且人满为患，全流程高端地面体验仍有待新国际贵宾室补齐。",
+      "quote_en": "This is where aerospace reporter meets airline secret shopper. This one was actually the first time, for as long as I can remember, I had a nonstop flight from my home in Seattle to the show."
+    },
+    {
+      "start_sec": 334,
+      "title_zh": "万架积压下的航展订单潮",
+      "summary_zh": "本届航展上巴航工业斩获巴西高尔航空（Gol）E195-E2订单，CFM亦获靛蓝航空（IndiGo）逾千台LEAP-1A发动机大单。但Jon指出，当前空客与波音未交付储备订单分别高达9,200架与6,200架，交付排期已延至下个十年，在供给严重受限下航展签单更多沦为姿态性表演。",
+      "quote_en": "As of today, there are 9,200 for Airbus and 6,200 for Boeing. That's insane. That's like 15,000 airplanes waiting to be delivered. But look, demand is not the issue, it's supply."
+    },
+    {
+      "start_sec": 447,
+      "title_zh": "英国脱欧阵痛与防务转向",
+      "summary_zh": "与往届盛况相比，今年范堡罗静态展示区颇为冷清，波音更将737 MAX 10与777-9留在美国全力冲刺适航试飞科目。Jon认为英国脱欧十年严重削弱了其全球航空影响力，航展重心正加速向迪拜转移，而俄乌与中东战火更使本届展会彻底演变为无人机与协同作战飞机主导的防务展。",
+      "quote_en": "I think the center of gravity is changing. I think how this is weighted is evolving, but I think also the reality is this was a defense show."
+    },
+    {
+      "start_sec": 669,
+      "title_zh": "混电验证机攻克高空电弧",
+      "summary_zh": "本届航展最具里程碑意义的民机技术突破，是由GE Aerospace、Beta Technologies、NASA与波音在EPFD项目下联合改装的Saab 340B混合电推进验证机。研发团队成功解决了三万英尺以上稀薄空气中电力电子设备易发生危险电弧放电的物理难题，证明混合电推进有望在下一代单通道客机换代中挑起节油大梁。",
+      "quote_en": "GE and the EPFD coalition figured out how to make these power electronics work above 30,000 feet. That is a huge deal."
+    },
+    {
+      "start_sec": 1041,
+      "title_zh": "美联航A321XLR实机首秀",
+      "summary_zh": "美联航罕见将尚未投入商业运营的首架A321XLR带到范堡罗静展，既向空客催促后续交付，也释放出开拓英国二线航点的信号。Jon登机实测后高度肯定了已获适航认证的新款Polaris商务舱肩部空间与眼镜架细节，该机共设150个可售座位并首发搭载赛峰G5 XL新型厨房。",
+      "quote_en": "The cynic in me would contemplate that it was a reminder to Airbus that they want more of them so they can actually put them into service."
+    },
+    {
+      "start_sec": 1389,
+      "title_zh": "美系航司XLR真实航程缩水",
+      "summary_zh": "机务与航网层面的共识显示，美联航A321XLR的实际可用航程不及最初预期，难以从纽瓦克直飞意大利或芬兰等纵深欧洲市场。一方面FAA规定的北美旅客标准体重高于欧洲标准侵蚀了业载配重，另一方面适航审定末期围绕后中央油箱腹部着陆防护的结构补强大幅增加了机身空重。",
+      "quote_en": "The range on this aircraft is definitely not as far as United first expected. I think that's what the consensus is around the tech ops side of things."
+    },
+    {
+      "start_sec": 1515,
+      "title_zh": "波音拆解早期777-9库存机",
+      "summary_zh": "Jon与同事Julie Johnsson调查披露，波音自2019年以来已提前下线近40架尚未首飞的777-9，其中一架原定交付阿联酋航空的早期机身已于去年夏天被悄然拆解并计提减值。阿联酋航空总裁Tim Clark在航展上公开表态拒收首批10架早期生产型777-9，而美联航亦向Jon明确否认了接盘这批超重库存机的市场传闻。",
+      "quote_en": "Through this process what we learned was that Boeing actually decided that one aircraft was never going to fly. It was never going to go to a customer."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "secret shopper",
+      "meaning_zh": "神秘顾客；暗访评测员",
+      "note_zh": "原指零售服务业的暗访质检员，航空媒体人自费购票、以普通乘客身份实测航司全流程服务体验时常以此自喻。",
+      "start_sec": 98
+    },
+    {
+      "term": "end-of-the-line order",
+      "meaning_zh": "生产线尾单；停产前抄底订单",
+      "note_zh": "指航司在某款机型即将停产换代之际以大幅折扣采购最后批次机位，达美航空尤擅运用这一低资本开支机队策略。",
+      "start_sec": 401
+    },
+    {
+      "term": "drinking the Kool-Aid",
+      "meaning_zh": "盲目跟风热捧；轻信公关造势",
+      "note_zh": "美国商业高频习语，节目中用来形容往届航展上业内人士对主机厂宣传攻势不加批判的狂热追捧氛围。",
+      "start_sec": 436
+    },
+    {
+      "term": "own goal",
+      "meaning_zh": "乌龙球；自毁长城之举",
+      "note_zh": "源自英式足球术语，Jon借此形容英国脱欧十年间重创本国航空航天国际话语权的地缘政治失误。",
+      "start_sec": 447
+    },
+    {
+      "term": "static display",
+      "meaning_zh": "地面静态展示（静展区）",
+      "note_zh": "国际航展核心术语（常简称为the static），指停放在机坪供客户与媒体登机考察的实机展示，与飞行表演相对。",
+      "start_sec": 467
+    },
+    {
+      "term": "open rotor",
+      "meaning_zh": "开式转子发动机",
+      "note_zh": "一种取消外涵道短舱包裹风扇叶片的超高推进效率航空发动机构型（如CFM RISE验证项目），长期面临气动整合与认证挑战。",
+      "start_sec": 861
+    },
+    {
+      "term": "rear center tank",
+      "meaning_zh": "后中央油箱（RCT）",
+      "note_zh": "空客A321XLR的核心增程结构设计，将一体式大油箱整合进起落架与中央翼盒后方的机身结构，但因抗坠毁防护要求带来了额外结构增重。",
+      "start_sec": 1117
+    },
+    {
+      "term": "interior monuments",
+      "meaning_zh": "客舱大型固定设施",
+      "note_zh": "客舱工程术语，特指厨房（galley）、盥洗室（lavatory）与机组休息室等决定客舱客座布局图（LOPA）和空间利用率的舱内大件模块。",
+      "start_sec": 1339
+    },
+    {
+      "term": "change incorporation",
+      "meaning_zh": "工程变更导入；构型改装整合",
+      "note_zh": "飞机制造与适航术语，指对取证前提前下线的早期生产型飞机集中补做设计修改与系统升级，使其符合最终型号合格证构型。",
+      "start_sec": 1515
+    }
+  ],
+  "references": [
+    {
+      "title": "Electrified Powertrain Flight Demonstration",
+      "creator": "NASA",
+      "category": "other",
+      "note_zh": "Jon重点介绍了NASA主导的这一混合电推进飞行验证项目，GE与Beta依托该项目完成了Saab 340B高空混电试飞。",
+      "start_sec": 718,
+      "links": []
+    },
+    {
+      "title": "Airliners.net",
+      "creator": "",
+      "category": "media",
+      "note_zh": "Brian与Jon回忆青少年时期在这家经典航空摄影图库网站浏览并投稿飞机照片的经历，并与新上线的行业图片库作对比。",
+      "start_sec": 1218,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Airliners.net"
+        }
+      ]
+    },
+    {
+      "title": "The Air Current",
+      "creator": "Jon Ostrower & Julie Johnsson",
+      "category": "article",
+      "note_zh": "Jon援引其与资深记者Julie Johnsson在航展前夕发表的深度调查报道，披露波音近40架777-9库存机改装重负及首架拆解机身。",
+      "start_sec": 1515,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是 Jon Ostrower，《The Air Current》主编。"
+    },
+    {
+      "id": 2,
+      "start_sec": 5,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，《The Airline Observer》作者。"
+    },
+    {
+      "id": 3,
+      "start_sec": 8,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky.",
+      "zh": "我是 Brett Snyder，Cranky Flier 的作者。欢迎收听《The Air Show》，一档探讨天空商业世界动态的播客。"
+    },
+    {
+      "id": 4,
+      "start_sec": 33,
+      "speaker": "Jon Ostrower",
+      "en": "Oh man, I missed you guys. Two excellent episodes while I was gone. I found myself reflexively trying to chime in while you were making some points on arcane bits of airplane and aviation history. I guess that's what happens when I put myself on listen-only mode.",
+      "zh": "天哪，我好想你们。我不在的时候你们做了两期非常棒的节目。当你们聊到飞机和航空史上那些冷门细节时，我发现自己下意识地想插话。看来这就是我把自己调成只听模式的结果吧。"
+    },
+    {
+      "id": 5,
+      "start_sec": 50,
+      "speaker": "Brett Snyder",
+      "en": "You just need to bring your mic with you next time you're at the air show and you can join in.",
+      "zh": "下次你去航展的时候带上麦克风就行了，这样你就能一起参与进来了。"
+    },
+    {
+      "id": 6,
+      "start_sec": 54,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, exactly. But it is very good to be back. I do have some less positive news to deliver though. Unfortunately, The Air Show did not pick up Best Multimedia Submission at the Aerospace Media Awards for the second year in a row. Snubbed again.",
+      "zh": "没错。不过能回来真是太好了。但我确实有个不太乐观的消息要宣布。遗憾的是，《The Air Show》连续第二年没能在航空航天媒体奖中拿下最佳多媒体作品奖。又一次落选了。"
+    },
+    {
+      "id": 7,
+      "start_sec": 69,
+      "speaker": "Brett Snyder",
+      "en": "Boo. Clearly the judges have no sense of humor.",
+      "zh": "嘘——很明显评委们一点幽默感都没有。"
+    },
+    {
+      "id": 8,
+      "start_sec": 72,
+      "speaker": "Jon Ostrower",
+      "en": "But it is my pleasure to share that Elan Head and Will Guisbond from my team were honored with awards for Technical Writer of the Year and Best New Journalist, respectively.",
+      "zh": "但令我欣慰的是，我团队的 Elan Head 和 Will Guisbond 分别荣获了年度技术撰稿人奖和最佳新锐记者奖。"
+    },
+    {
+      "id": 9,
+      "start_sec": 82,
+      "speaker": "Brian Sumers",
+      "en": "Well, congratulations to them, Jon, and your team.",
+      "zh": "好吧，祝贺他们，Jon，也祝贺你的团队。"
+    },
+    {
+      "id": 10,
+      "start_sec": 84,
+      "speaker": "Brett Snyder",
+      "en": "Congrats to them. At least the awards made two right decisions.",
+      "zh": "恭喜他们。至少这个奖项做出了两个正确的决定。"
+    },
+    {
+      "id": 11,
+      "start_sec": 88,
+      "speaker": "Jon Ostrower",
+      "en": "Indeed, indeed.",
+      "zh": "确实，确实如此。"
+    },
+    {
+      "id": 12,
+      "start_sec": 89,
+      "speaker": "Brian Sumers",
+      "en": "Before you give us the big scoop about what you learned at the show, why don't you answer for us the most important question I know you're dying to share? How'd you get to London?",
+      "zh": "在你向我们独家爆料你在航展上的所见所闻之前，不如先回答我们最关心的一个问题，我知道你早就迫不及待想分享了。你是怎么去伦敦的？"
+    },
+    {
+      "id": 13,
+      "start_sec": 98,
+      "speaker": "Jon Ostrower",
+      "en": "This is fun. This is where aerospace reporter meets airline secret shopper. This one was actually the first time, for as long as I can remember, I had a nonstop flight from my home in Seattle to the show. In this case, from Seattle to London.",
+      "zh": "这很有意思。这就是航空航天记者化身航司神秘顾客的时刻。这其实是我记忆中第一次从西雅图的家直飞航展举办地。这次是从西雅图直飞伦敦。"
+    },
+    {
+      "id": 14,
+      "start_sec": 113,
+      "speaker": "Jon Ostrower",
+      "en": "Given the amount of time we've talked about Alaska starting their new service to Europe, I thought it would be a good opportunity to try it out. I actually booked the day it went on sale, and literally the seat map was fresh as the driven snow, so I got to pick my seat.",
+      "zh": "考虑到我们之前花了不少时间讨论阿拉斯加航空开通飞往欧洲的新航线，我觉得这是个体验一下的好机会。我其实在机票开售当天就预订了，座位图简直跟刚下的新雪一样干净，所以我可以随便挑座位。"
+    },
+    {
+      "id": 15,
+      "start_sec": 129,
+      "speaker": "Jon Ostrower",
+      "en": "The flight to London is the company's second continental European route, alongside Rome, and it was really interesting to watch Alaska sort of roll into this transition as it aspires to be a global network carrier.",
+      "zh": "飞往伦敦的航线是该公司继罗马之后的第二条欧洲大陆航线，看着阿拉斯加航空在立志成为全球网络型航司的过程中逐步推进这种转型，真的很有意思。"
+    },
+    {
+      "id": 16,
+      "start_sec": 141,
+      "speaker": "Jon Ostrower",
+      "en": "Full disclosure, this was a ticket I booked myself, and I booked into economy initially, and very quickly was offered a very reasonable upgrade to business. So I got to try the front of the cabin.",
+      "zh": "完全坦白地说，这张票是我自己订的。最初我订的是经济舱，但很快就收到了一个价格非常合理的公务舱升舱报价。所以我得以体验了前舱。"
+    },
+    {
+      "id": 17,
+      "start_sec": 152,
+      "speaker": "Brian Sumers",
+      "en": "Not a great sign for the profitability of that route, considering this was peak season.",
+      "zh": "考虑到现在是旺季，这对那条航线的盈利能力来说可不是什么好兆头。"
+    },
+    {
+      "id": 18,
+      "start_sec": 156,
+      "speaker": "Jon Ostrower",
+      "en": "Fair, but what I would say is that when the upgrade upsell was offered, it had, I think, tripled by the time the actual flight came around and there were still seats available. Okay, so my return route was also in economy, but because of my status, I had a first.",
+      "zh": "有道理，但我想说的是，等真正临近起飞时，那个升舱加价的报价好像已经翻了三倍，而且当时依然有空位。好了，我返程订的也是经济舱，但凭借我的会员等级，我经历了人生第一次。"
+    },
+    {
+      "id": 19,
+      "start_sec": 171,
+      "speaker": "Jon Ostrower",
+      "en": "I had a legit waitlist upgrade to business class on an international long-haul flight. That has like never happened before on any airline, and it cleared just as I was about to board. It was really interesting. The onboard product was really solid.",
+      "zh": "我在国际长途航班上实实在在地通过候补升舱升到了公务舱。这在任何航司都从未发生过，而且就在我准备登机时候补成功了。真的很有意思。机上产品非常扎实。"
+    },
+    {
+      "id": 20,
+      "start_sec": 186,
+      "speaker": "Jon Ostrower",
+      "en": "I have flown a similar route on Delta, on American, and on United, and it was on par. The Hawaiian crews flying the route were really excellent. It was really interesting to see the daylight between Alaska domestic and Alaska international.",
+      "zh": "我飞过达美、美航和美联航的类似航线，这次的体验完全不落下风。执飞该航线的夏威夷航空机组人员非常出色。能看到阿拉斯加航空国内线和国际线之间的明显差异，真的很有趣。"
+    },
+    {
+      "id": 21,
+      "start_sec": 200,
+      "speaker": "Jon Ostrower",
+      "en": "And there's some overlaps, but I think that they are definitely early on in this transition, but it seems like they're getting their feet under them pretty quickly, certainly as far as the onboard product.",
+      "zh": "两者之间有一些重叠之处，但我认为他们无疑还处于这种转型的早期阶段，不过看起来他们站稳脚跟的速度相当快，至少在机上产品方面是这样。"
+    },
+    {
+      "id": 22,
+      "start_sec": 211,
+      "speaker": "Jon Ostrower",
+      "en": "There was no Wi-Fi, Starlink is coming. It was actually kind of nice to be offline for nine hours, but certainly by I think hour seven and a half, I was thinking, you know, maybe it would be good to be able to connect.",
+      "zh": "机上没有 Wi-Fi，Starlink 即将上线。其实断网九个小时感觉还挺惬意的，但大概到了七个半小时的时候，我确实在想，要是能连上网就好了。"
+    },
+    {
+      "id": 23,
+      "start_sec": 223,
+      "speaker": "Jon Ostrower",
+      "en": "But on the ground, one observation, not a complaint because this really is not something that bothers me, the lounge situation in Seattle is all over the place. With departures for the 787 from the S gates to London, the D lounge was actually the nearest to the departure gate, and that's like 10, 15 minutes away minimum.",
+      "zh": "不过在地面服务方面有一点观察——不是抱怨，因为这对我来说真不算什么困扰——西雅图的贵宾室布局实在是太分散了。787 飞往伦敦的航班从 S 登机口出发，而离登机口最近的居然是 D 区贵宾室，走过去至少也要 10 到 15 分钟。"
+    },
+    {
+      "id": 24,
+      "start_sec": 241,
+      "speaker": "Jon Ostrower",
+      "en": "The problem is that in the gush of summer travel where everyone gets to use their lounge passes, the lounge was full. And again, observation, not a complaint, but imagine if I were a full-price business class passenger on one of four long-haul widebody flights paying a very healthy four-digit price tag for this route, I might not feel that this was the best way to start a journey.",
+      "zh": "问题在于，在暑期出行高峰期，所有人都能使用贵宾室通行证，结果贵宾室爆满了。再次强调，这是观察而非抱怨，但试想如果我是一位买全价公务舱的旅客，乘坐这四班长途宽体机航班之一，为这条航线支付了高达四位数的票价，我可能会觉得这并不是开启旅程的最佳方式。"
+    },
+    {
+      "id": 25,
+      "start_sec": 262,
+      "speaker": "Jon Ostrower",
+      "en": "Ostensibly there is a big new international lounge coming, but it's going to be interesting to watch this evolve as part of the end-to-end journey. On the flip side, of course, the lounge options at Heathrow were excellent.",
+      "zh": "表面上看，一个新的大型国际贵宾室即将启用，但作为端到端旅程的一部分，观察这一块如何演变将会很有意思。当然，反过来在希思罗机场的贵宾室选择就非常棒。"
+    },
+    {
+      "id": 26,
+      "start_sec": 273,
+      "speaker": "Jon Ostrower",
+      "en": "Even on my economy ticket with Oneworld Emerald, I had a chance to partake in the Cathay Pacific First Lounge. Highly recommend that. Felt like Brian, very premium.",
+      "zh": "哪怕我持的是经济舱机票，凭借寰宇一家绿宝石会籍，我也有机会体验国泰航空头等舱贵宾室。强烈推荐。感觉自己就像 Brian 一样，非常高端。"
+    },
+    {
+      "id": 27,
+      "start_sec": 283,
+      "speaker": "Brian Sumers",
+      "en": "He's got jokes.",
+      "zh": "他还挺会开玩笑的。"
+    },
+    {
+      "id": 28,
+      "start_sec": 285,
+      "speaker": "Brett Snyder",
+      "en": "I just want to make one observation here though. You said where this meets airline secret shopper, but I am pretty sure that any",
+      "zh": "不过我在这里想提一个观察。你刚才说这算是航司神秘顾客体验，但我相当确定任何"
+    },
+    {
+      "id": 29,
+      "start_sec": 300,
+      "speaker": "Brett Snyder",
+      "en": "time you fly Alaska, they have like big red warning lights on some system somewhere in headquarters.",
+      "zh": "时候只要你坐阿拉斯加航空，他们总部的某个系统上就会亮起大大的红色警报灯。"
+    },
+    {
+      "id": 30,
+      "start_sec": 307,
+      "speaker": "Jon Ostrower",
+      "en": "I hope not. That would be terrible. Well, it's like when Brian flies American, they spit in his food.",
+      "zh": "希望没有，那也太可怕了。这就跟 Brian 坐美航时，他们往他食物里吐口水一样。"
+    },
+    {
+      "id": 31,
+      "start_sec": 313,
+      "speaker": "Brian Sumers",
+      "en": "That's right. Well, somebody told me to be aware of that, actually.",
+      "zh": "没错。其实还真有人提醒过我要留神这事。"
+    },
+    {
+      "id": 32,
+      "start_sec": 317,
+      "speaker": "Jon Ostrower",
+      "en": "Ah sir, we have a selection of shelf-stable cheeses for you.",
+      "zh": "“啊，先生，我们为您准备了精选的常温保存奶酪。”"
+    },
+    {
+      "id": 33,
+      "start_sec": 322,
+      "speaker": "Brett Snyder",
+      "en": "All right, enough of this. Let's talk about the air show itself. Who ordered what? Who placed the big deals? What's happening? What did we miss? Tell us what happened.",
+      "zh": "好了，扯远了。咱们来聊聊航展本身吧。谁下了什么订单？谁签了大单？发生了什么？我们错过了哪些事？快给我们讲讲。"
+    },
+    {
+      "id": 34,
+      "start_sec": 334,
+      "speaker": "Jon Ostrower",
+      "en": "I'd say the most consequential order came for Embraer, which won Gol, obviously the Brazilian LCC, which is also rapidly shifting its business model away from just the 737, and now it's a new E195-E2 customer.",
+      "zh": "我认为最具分量的一笔订单来自巴西航空工业公司，他们拿下了巴西低成本航司 Gol 航空的订单。Gol 航空也正在迅速调整商业模式，不再局限于 737，如今成了 E195-E2 的新客户。"
+    },
+    {
+      "id": 35,
+      "start_sec": 349,
+      "speaker": "Jon Ostrower",
+      "en": "Also, GE and Safran, through CFM, announced an order for more than a thousand, yes, more than a thousand, CFM LEAP-1A engines to power more than 500 A320neo family aircraft for IndiGo.",
+      "zh": "此外，GE 和赛峰通过 CFM 宣布了一笔超过 1000 台——没错，超过 1000 台——CFM LEAP-1A 发动机的订单，将用于为靛蓝航空的 500 多架 A320neo 系列飞机提供动力。"
+    },
+    {
+      "id": 36,
+      "start_sec": 362,
+      "speaker": "Brian Sumers",
+      "en": "I was going to say, Jon, I would think that that many engines would power about, you know, 125 airplanes.",
+      "zh": "Jon，我正想说呢，这么多发动机大概够装 125 架飞机吧。"
+    },
+    {
+      "id": 37,
+      "start_sec": 368,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, sorry, just to be clear, 200 of those are for actual delivery and 800 are for spares. Okay, so Riyadh Air bought some more widebodies and some single-aisles, same for Philippine Airlines.",
+      "zh": "哈哈，抱歉，澄清一下，其中 200 台用于实际交付，800 台是备发。好，利雅得航空又买了一些宽体机和单通道飞机，菲律宾航空也是如此。"
+    },
+    {
+      "id": 38,
+      "start_sec": 381,
+      "speaker": "Jon Ostrower",
+      "en": "But I got to admit, when backlogs are as big as they are and the wait times are stretching into the next decade, these orders feel sort of performative and like, okay, cool, more orders, whatever.",
+      "zh": "但我得承认，当储备订单已经如此庞大、交付等待时间都排到下一个十年的时候，这些订单总让人觉得有点作秀的味道，就像是“好吧，不错，又多了些订单，随便吧”。"
+    },
+    {
+      "id": 39,
+      "start_sec": 393,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's why I placed an order.",
+      "zh": "是啊，所以我自己也下了一笔订单。"
+    },
+    {
+      "id": 40,
+      "start_sec": 395,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, oh, congratulations on that. Your 737-600 will be ready for you in 1998.",
+      "zh": "哈哈，那恭喜你了。你的 737-600 将在 1998 年交付给你。"
+    },
+    {
+      "id": 41,
+      "start_sec": 401,
+      "speaker": "Brett Snyder",
+      "en": "I learned from Delta, end-of-the-line orders are the way to go.",
+      "zh": "我是跟达美学的，排在队尾下单才是王道。"
+    },
+    {
+      "id": 42,
+      "start_sec": 404,
+      "speaker": "Jon Ostrower",
+      "en": "There's a lot of truth in that. But look, there's already like a massive backlog here. I mean, as of today, there are 9,200 for Airbus and 6,200 for Boeing. That's insane. That's like 15,000 airplanes waiting to be delivered. But look, demand is not the issue, it's supply.",
+      "zh": "这话很有道理。但你看，目前的储备订单已经非常惊人了。截至今天，空客有 9200 架，波音有 6200 架。太疯狂了，相当于有 15000 架飞机等着交付。所以你看，需求不是问题，供应链才是问题。"
+    },
+    {
+      "id": 43,
+      "start_sec": 422,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Jon, I know you get giddy around airplanes in the same way that I do about a well-crafted cheese plate. I've seen some of your Instagram posts from these events. There are also a lot of people like you that are on there.",
+      "zh": "是啊，Jon，我知道你一看到飞机就兴奋，就像我看到一盘精致的奶酪拼盘一样。我在 Instagram 上看过你发的一些航展动态，上面也有很多像你一样的人。"
+    },
+    {
+      "id": 44,
+      "start_sec": 436,
+      "speaker": "Brian Sumers",
+      "en": "Like, I did not see the same drinking of the Kool-Aid, the same excitement from the show as I have in prior years. Was it all a little bit more subdued than it has been?",
+      "zh": "但我这次没有看到像往年那样狂热的追捧，也没有看到同样高涨的兴奋感。这届航展是不是整体上比以往冷清了一些？"
+    },
+    {
+      "id": 45,
+      "start_sec": 447,
+      "speaker": "Jon Ostrower",
+      "en": "It absolutely was. And look, I think there are a lot of indications that 10 years after Brexit, the role of the UK in aerospace was one of the great own goals, if you will, in geopolitics that ultimately significantly reduced the influence the UK has on the world stage in aerospace.",
+      "zh": "绝对是的。你看，我认为有很多迹象表明，在脱欧十年之后，英国在航空航天领域的角色可以说是地缘政治中的一大“乌龙球”，最终大幅削弱了英国在世界航空航天舞台上的影响力。"
+    },
+    {
+      "id": 46,
+      "start_sec": 467,
+      "speaker": "Jon Ostrower",
+      "en": "And the static was pretty sparse actually, certainly compared to years past. You know, my first Farnborough was 2008, and it was packed. But I think it also is very telling because it's also because of the supply issue.",
+      "zh": "而且静态展示区的飞机确实相当稀疏，至少跟往年相比是这样。我第一次去范堡罗航展是 2008 年，当时简直人满为患。但我觉得这也很能说明问题，因为这也归咎于供应链问题。"
+    },
+    {
+      "id": 47,
+      "start_sec": 482,
+      "speaker": "Jon Ostrower",
+      "en": "Not because there weren't airplanes available, but because airframers, you know, most notably Boeing here, needs the MAX 10 and the 777-9 burning through test points in their certification plan, not sitting on the ramp at Farnborough in the UK amusing folks in a flying display.",
+      "zh": "倒不是因为没有飞机，而是因为主机厂——这里最典型的就是波音——需要让 MAX 10 和 777-9 抓紧完成适航取证计划中的测试科目，而不是停在英国范堡罗的停机坪上做飞行表演供大家消遣。"
+    },
+    {
+      "id": 48,
+      "start_sec": 499,
+      "speaker": "Jon Ostrower",
+      "en": "Like, Boeing doesn't have a week to spare here. But, you know, broadly, there was just less action on the big metal side of things. You know, Airbus didn't bring a 220, nor did we see a launch of the 220-500.",
+      "zh": "波音在这里根本抽不出一周的时间。不过总体而言，大型客机方面的动作确实少了很多。空客没有带来 A220，我们也没有看到 A220-500 的启动发布。"
+    },
+    {
+      "id": 49,
+      "start_sec": 513,
+      "speaker": "Brett Snyder",
+      "en": "Yes, as we joked at the Cranky Network Awards last year, Airbus is waiting until our event next year on 2/25 to launch that airplane. So this stands to reason. But this whole thing, this sounds weird. Like, is Farnborough dying? Is this over? Was this really even a commercial show?",
+      "zh": "没错，就像我们去年在 Cranky 航线网络奖上开玩笑说的，空客要等到我们明年 2 月 25 日的活动上才发布那款飞机。所以这很合理。但整件事听起来有点怪。范堡罗航展是在走向衰落吗？它已经过气了吗？这届真的还算是一场民用航展吗？"
+    },
+    {
+      "id": 50,
+      "start_sec": 531,
+      "speaker": "Jon Ostrower",
+      "en": "This is a good question. I think it also speaks to the shifting importance of these big shows. And whether or not they are as important, I think a lot of people were having meetings in central London, they'll do the same in Paris next year. Where people are going is changing.",
+      "zh": "这是个好问题。我觉得这也反映出这些大型航展的重要性正在发生转移。至于它们是否还像过去那么重要，我认为很多人都在伦敦市中心开会，明年在巴黎也会一样。人们聚集的地点正在发生变化。"
+    },
+    {
+      "id": 51,
+      "start_sec": 548,
+      "speaker": "Jon Ostrower",
+      "en": "And it's not necessarily these gigantic monuments to aerospace. I think Paris will always be big because, number one, the French government is hugely invested in it being huge. It's a different kind of showcase for continental Europe.",
+      "zh": "不再一定是这些献给航空航天业的庞大纪念碑式展会。我认为巴黎航展永远都会保持大规模，首先是因为法国政府投入巨资确保它的规模。这对欧洲大陆来说是一种不同性质的展示窗口。"
+    },
+    {
+      "id": 52,
+      "start_sec": 560,
+      "speaker": "Jon Ostrower",
+      "en": "But I think going to Dubai last November, you could feel how much that was rising. I didn't see the whole static. Like, there were parts of that show that I didn't even get a chance to see because it was so big.",
+      "zh": "但我觉得去年 11 月去迪拜航展时，你能明显感受到它的崛起势头。我甚至没看完整个静态展示区，因为规模太大了，航展有些区域我根本没机会去逛。"
+    },
+    {
+      "id": 53,
+      "start_sec": 572,
+      "speaker": "Jon Ostrower",
+      "en": "So I think the center of gravity is changing. I think how this is weighted is evolving, but I think also the reality is this was a defense show. Commercial aviation literally and figuratively has to like steer its way around the geopolitical dynamics that land like boulders in a river.",
+      "zh": "所以我认为重心正在转移，各方的权重也在演变。但现实情况也是，这届本质上是一场防务展。民用航空无论是字面意义还是比喻意义上，都必须绕开那些像河中巨石般横亘的地缘政治动态。"
+    },
+    {
+      "id": 54,
+      "start_sec": 588,
+      "speaker": "Jon Ostrower",
+      "en": "This was about collaborative combat aircraft, this was about drones, tactical transports, munitions, uncrewed systems. Whether we like it or not, Russia-Ukraine, US-Israel-Iran, China, and even the European buildup in the face of all the uncertainty around the transatlantic relationship is driving the conversation.",
+      "zh": "这届航展的主题是协同作战飞机、无人机、战术运输机、弹药和无人系统。不管我们喜不喜欢，俄乌冲突、美以伊局势、中国议题，乃至欧洲在跨大西洋关系充满不确定性的背景下加强军备，都在主导着当前的讨论。"
+    },
+    {
+      "id": 55,
+      "start_sec": 600,
+      "speaker": "Jon Ostrower",
+      "en": "And so, you know, even when it comes to like how much range does an airplane need, that comes to the geopolitical question around moving around these no-fly zones that are popping up all over the map.",
+      "zh": "所以，哪怕涉及到“一架飞机需要多大航程”这样的问题，归根结底也变成了一个地缘政治问题，即如何绕开地图上不断涌现的这些禁飞区。"
+    },
+    {
+      "id": 56,
+      "start_sec": 611,
+      "speaker": "Jon Ostrower",
+      "en": "So, you know, not great days for commercial aerospace in that respect. I mean, yes, backlogs are huge, supply is scarce, people still want to fly in the face of it all, but the conversation within the industry is still very much tilted toward the geopolitical realities and the defense side of the business.",
+      "zh": "因此，从这个角度来说，民用航空航天业的日子并不算太好过。尽管储备订单庞大、供应链紧张，人们也依然渴望出行，但行业内的讨论重心仍然明显倾向于地缘政治现实和防务业务。"
+    },
+    {
+      "id": 57,
+      "start_sec": 625,
+      "speaker": "Brian Sumers",
+      "en": "What about new technology for commercial jets? Do we hear anything about that? Are we making any step changes?",
+      "zh": "那商用喷气式飞机的新技术呢？这方面有什么消息吗？我们有取得任何跨代式的突破吗？"
+    },
+    {
+      "id": 58,
+      "start_sec": 631,
+      "speaker": "Jon Ostrower",
+      "en": "That's an excellent question because actually I think that was really the big story of the show. This whole decade has really been about how, aside from COVID and the recovery around supply chains and all that and geopolitics, it's really been about how planemakers figure out what technology actually goes into the next airplane.",
+      "zh": "这是个非常好的问题，因为我觉得这才是本届航展真正的重头戏。整个这十年里，除了疫情、供应链复苏以及地缘政治之外，真正的核心议题其实是飞机制造商如何确定下一代飞机究竟该采用什么技术。"
+    },
+    {
+      "id": 59,
+      "start_sec": 650,
+      "speaker": "Jon Ostrower",
+      "en": "And by the way, we are going to have an episode on just the 737/A320 replacement, we'll get to that. But coming back to sort of this show, the most consequential revelation from where I sit was the debut and showcase of a Saab 340B. We're going back in time.",
+      "zh": "顺便说一句，我们之后会专门做一期节目来聊 737 和 A320 的换代机型，到时再展开。但回到本届航展，从我的视角来看，最具分量的发布是一架萨博 340B 的首次亮相和展示。简直像穿越回过去了。"
+    },
+    {
+      "id": 60,
+      "start_sec": 669,
+      "speaker": "Jon Ostrower",
+      "en": "Well, this was not just any Saab 340B. GE Aerospace, Beta Technologies, NASA, and Boeing had modified one of the aircraft's engines to be in a hybrid electric mode. GE flew the aircraft over from the US transatlantic, made a few stops along the way, with it fitted with both electric motors and batteries.",
+      "zh": "不过这可不是普通的萨博 340B。GE 航空航天、Beta Technologies、NASA 和波音将这架飞机的一台发动机改装成了混合动力模式。GE 驾驶这架装有电动机和电池的飞机从美国飞越大西洋来到航展，途中经停了几站。"
+    },
+    {
+      "id": 61,
+      "start_sec": 685,
+      "speaker": "Jon Ostrower",
+      "en": "It was actually able to boost the CT7 gas turbine by effectively giving this aircraft the equivalent of three CT7s. So it actually flew as an experimental aircraft above its certified cruising altitude because it had so much extra power on board.",
+      "zh": "它实际上能够为 CT7 燃气涡轮发动机提供助力，相当于让这架飞机拥有了三台 CT7 的动力。因此，由于机载额外动力非常充沛，它作为实验飞机甚至飞到了超过其适航审定巡航高度的空域。"
+    },
+    {
+      "id": 62,
+      "start_sec": 699,
+      "speaker": "Brett Snyder",
+      "en": "I'm sorry. I just can't get over the fact that we're talking about commercial aviation in 2026 and you just combined Saab 340B and \"the most consequential.\" That is not something I ever thought I'd hear again here.",
+      "zh": "抱歉，我只是有点缓不过神来——我们在 2026 年聊民用航空，你居然把“萨博 340B”和“最具分量”这两个词放在一起。我真没想到这辈子还能在这儿听到这种组合。"
+    },
+    {
+      "id": 63,
+      "start_sec": 718,
+      "speaker": "Jon Ostrower",
+      "en": "Curveball. But look, I think it's interesting because this is all part of NASA's EPFD program, the Electrified Powertrain Flight Demonstration project. It's been underway for a long time, but it was really designed to prove that hybrid electric technology can work in a practical application.",
+      "zh": "确实是个意想不到的转折。但我觉得这很有意思，因为这都是 NASA 的 EPFD 项目，也就是“电气化动力总成飞行演示项目”的一部分。该项目已经推进了很长时间，其真正目的是证明混合动力技术在现实应用中是可行的。"
+    },
+    {
+      "id": 64,
+      "start_sec": 733,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so let's dig into this a little bit. Yes, hybrid doesn't really have a set definition yet; it really exists along a spectrum of options that range from like a limited power boost during takeoff to assisting in cruise by dialing back the gas turbine in favor of electricity from batteries.",
+      "zh": "好，我们来深入聊一下。确实，混合动力目前还没有一个固定的定义，它实际上涵盖了一系列技术路径，比如在起飞阶段提供有限的动力助推，或者在巡航阶段调低燃气涡轮功率、改由电池供电辅助。"
+    },
+    {
+      "id": 65,
+      "start_sec": 750,
+      "speaker": "Jon Ostrower",
+      "en": "You can even use the generated power from the system to do electric taxi. This remains undefined, but it's absolutely one to watch. The goal ultimately is to eventually be able to optimize the core of a jet engine without the constraint of the less dense air that exists at altitude, that ultimately makes engines less efficient.",
+      "zh": "你甚至可以利用这套系统产生的电力进行电动滑行。具体形态仍有待界定，但绝对值得密切关注。最终的目标是优化喷气发动机的核心机，不再受高空稀薄空气的限制——高空稀薄空气正是导致发动机效率下降的原因。"
+    },
+    {
+      "id": 66,
+      "start_sec": 771,
+      "speaker": "Jon Ostrower",
+      "en": "If all of a sudden you don't need to mix air and fuel and combust everything together, and instead use an electric motor, there's potentially a really significant fuel savings here. Just as a side note, I thought it was really interesting to watch the sort of shifting center of gravity, as we talked about at the show, but like GE had an enormous presence, bigger than Boeing, and really even just as large as Airbus.",
+      "zh": "如果突然间你不需要把空气和燃油混合在一起燃烧，而是改用电动机，这背后潜在的燃油节省空间将非常可观。顺便提一句，我觉得观察航展上重心的转移也很有意思——GE 这次的参展规模极其庞大，超过了波音，甚至完全不亚于空客。"
+    },
+    {
+      "id": 67,
+      "start_sec": 797,
+      "speaker": "Jon Ostrower",
+      "en": "That Saab on display was alongside the company's 747-400 testbed. By the way, very awesome seeing a 747 at an air show again. But just highly notable given GE's trajectory after it spun off as an aerospace business a few years back.",
+      "zh": "那架参展的萨博飞机就停在 GE 自己的 747-400 飞行测试平台旁边。顺便说一句，能在航展上再次看到 747 真是太棒了。考虑到 GE 几年前分拆为独立航空航天业务后的发展轨迹，这一点尤其值得注意。"
+    },
+    {
+      "id": 68,
+      "start_sec": 812,
+      "speaker": "Jon Ostrower",
+      "en": "It's just driving a huge part of the industry conversation alongside newcomer Beta Technologies, which assisted with the hybrid program to get it up and running. Super interesting developments here, but again, absolutely one to watch.",
+      "zh": "它正与协助推进该混合动力项目落地的行业新秀 Beta Technologies 一起，主导着行业内的很大一部分讨论。这里的进展非常有趣，再次强调，绝对值得关注。"
+    },
+    {
+      "id": 69,
+      "start_sec": 834,
+      "speaker": "Brett Snyder",
+      "en": "All right, so Saab 340Bs, 747-400s, what's old is new again.",
+      "zh": "好吧，萨博 340B、747-400，老古董又焕发新生了。"
+    },
+    {
+      "id": 70,
+      "start_sec": 841,
+      "speaker": "Jon Ostrower",
+      "en": "Should have had a Dornier 328JET just to throw in there, just for good measure.",
+      "zh": "真该再拉一架道尼尔 328JET 过来凑个热闹。"
+    },
+    {
+      "id": 71,
+      "start_sec": 845,
+      "speaker": "Brett Snyder",
+      "en": "Ooh, now that would be exciting. But here's where I get stuck. We hear about this stuff all the time, right? We hear about this electric, this hybrid, SAF, everything, and I feel like most of it doesn't really turn into anything consequential.",
+      "zh": "噢，那可就太刺激了。但我卡住的地方在于：我们天天都能听到这类消息，对吧？电动、混合动力、可持续航空燃料（SAF），什么都有，但我觉得其中大多数最终都没有真正落地成有实质影响的东西。"
+    },
+    {
+      "id": 72,
+      "start_sec": 861,
+      "speaker": "Brett Snyder",
+      "en": "So are we going to actually see this like on a single-aisle aircraft at some point, or is this all just we're messing around and it's open rotor all over again?",
+      "zh": "所以我们真的会在某个时候看到它应用在单通道飞机上吗？还是说这又只是一场瞎折腾，重演当年开式转子发动机的老路？"
+    },
+    {
+      "id": 73,
+      "start_sec": 872,
+      "speaker": "Jon Ostrower",
+      "en": "Short answer is yes. I think this is actually technology that makes the cut. Flying these technologies at altitude, which was really the goal of this program, comes with some really, really unique challenges. There's a lot of fascinating physics for what happens when you're flying this high for power electronics. It can cause really dangerous arcing.",
+      "zh": "简短的回答是：会的。我认为这项技术确实能过关。在高空飞行中应用这些技术——这正是该项目的真正目标——伴随着极其独特的挑战。在这么高的高度运行电力电子设备，涉及许多迷人的物理现象，它可能会引发非常危险的电弧放电。"
+    },
+    {
+      "id": 74,
+      "start_sec": 891,
+      "speaker": "Jon Ostrower",
+      "en": "But look, GE and the EPFD coalition figured out how to make these power electronics work above 30,000 feet. That is a huge deal. That solves one of the",
+      "zh": "但你看，GE 和 EPFD 联合体成功解决了让这些电力电子设备在 30000 英尺以上高空稳定运行的问题。这意义重大。它解决了其中一个"
+    },
+    {
+      "id": 75,
+      "start_sec": 900,
+      "speaker": "Jon Ostrower",
+      "en": "most important technical questions. And look, in the conversations that I had with folks, they really said this is not a technical problem anymore. Now you get into sort of how do you optimize it and how do you start thinking about does this make the cut for a product.",
+      "zh": "最关键的技术难题。而且你看，在我和业内人士的交流中，他们普遍表示这已经不再是一个技术问题了。现在进入的阶段是思考如何优化它，以及它是否能最终达到量产产品的标准。"
+    },
+    {
+      "id": 76,
+      "start_sec": 915,
+      "speaker": "Jon Ostrower",
+      "en": "No, we didn't see a launch of a new airplane of any kind at the show, but sometimes these kind of technological breakthroughs, like the ones that OEMs actually want to talk about, are equally consequential and actually really signal sort of a culmination of this homework phase that we've been rolling in for the last decade to deliver this next jump in efficiency for this business.",
+      "zh": "没错，我们在航展上没有看到任何新机型的启动发布，但有时这类技术突破——也就是主机厂真正愿意拿出来谈的突破——同样具有分量，而且确实标志着我们过去十年一直在推进的“前期功课”阶段迎来了集大成时刻，从而为这个行业带来下一次效率飞跃。"
+    },
+    {
+      "id": 77,
+      "start_sec": 935,
+      "speaker": "Jon Ostrower",
+      "en": "Look, it's a very mature business. Every pull of the lever gets harder every time you want to make a new product. So it's got to really deliver, but I think it'll be a significant portion of whatever comes next. How this enters the final form on an engine or an aircraft is very TBD right now, but I think Boeing and Airbus are seeing hybrids as sort of this next iteration.",
+      "zh": "要知道，这是一个非常成熟的行业，每次想推出新产品，撬动技术的杠杆都变得越来越难。所以这项技术必须真正拿出实效，但我认为它将在下一代产品中占据重要比重。至于它最终会以何种形态应用在发动机或飞机上，目前还完全待定，但我认为波音和空客都把混合动力视为下一轮迭代的方向。"
+    },
+    {
+      "id": 78,
+      "start_sec": 957,
+      "speaker": "Jon Ostrower",
+      "en": "But also, what's really interesting is that the idea of propulsion and the idea of aircraft systems are really blurred. And that's going to be in terms of technical discussions, that's going to be in terms of certification. I think that's going to cause these airplanes to get defined a lot earlier than we've seen because of the level of integration.",
+      "zh": "此外，非常有趣的一点是，推进系统与飞机系统之间的界限正在变得非常模糊。无论是在技术讨论还是适航取证方面都是如此。我认为由于集成度极高，这将促使这些飞机比以往更早地完成构型定义。"
+    },
+    {
+      "id": 79,
+      "start_sec": 974,
+      "speaker": "Jon Ostrower",
+      "en": "It's not just supplying an engine for an airplane, it's supplying an engine that has an integrated power system and all the different things, and how that's optimized for actually what this eventually ends up looking like.",
+      "zh": "这不再只是为飞机提供一台发动机，而是提供一套集成了电力系统及各种组件的发动机方案，并针对最终的整机形态进行全面优化。"
+    },
+    {
+      "id": 80,
+      "start_sec": 986,
+      "speaker": "Brett Snyder",
+      "en": "Well, I wasn't ready to talk about this, but I think I'm going to do it anyway. I am in talks to have these put on my 737-600.",
+      "zh": "好吧，我本来还没准备好聊这事，但我想我还是说说吧。我正在洽谈把这套系统装到我的 737-600 上。"
+    },
+    {
+      "id": 81,
+      "start_sec": 995,
+      "speaker": "Jon Ostrower",
+      "en": "Tiny little Prius airplane.",
+      "zh": "迷你版普锐斯小飞机。"
+    },
+    {
+      "id": 82,
+      "start_sec": 996,
+      "speaker": "Brett Snyder",
+      "en": "Little baby engines. It'll be great. We're going to have 100 of them.",
+      "zh": "迷你小发动机，太棒了，我们要装上一百台。"
+    },
+    {
+      "id": 83,
+      "start_sec": 1001,
+      "speaker": "Brian Sumers",
+      "en": "Jon, if my first love is airline cheese plates, I think that you know the second could be the way airlines market themselves. And I spoke to somebody at United at some point who said, you know, \"We're kind of playing you guys,\" you guys being the media.",
+      "zh": "Jon，如果说我的第一挚爱是航司的奶酪拼盘，那你知道第二挚爱可能就是航司的自我营销方式了。我曾经跟美联航的某位人士聊过，对方说：“我们其实某种程度上是在‘拿捏’你们这些人”，这里的“你们”指的就是媒体。"
+    },
+    {
+      "id": 84,
+      "start_sec": 1017,
+      "speaker": "Brian Sumers",
+      "en": "United's done a very good job of winning press coverage for itself for things that may or may not be important. So let me just ask you, I'm a marketing guy, so I have an idea of why United sent an A321XLR to this show.",
+      "zh": "美联航非常擅长为自己争取媒体曝光，哪怕有些事本身未必有多重要。所以我想问问你，我是做市场营销的，所以我大概能猜到美联航为什么把一架 A321XLR 送到这次航展。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1033,
+      "speaker": "Brian Sumers",
+      "en": "But purely from an aircraft angle, from needing to be at this show, why the heck was that A321XLR there?",
+      "zh": "但如果纯粹从飞机本身的角度、从是否有必要参加这次航展的角度来看，那架 A321XLR 到底为什么会出现在那儿？"
+    },
+    {
+      "id": 86,
+      "start_sec": 1041,
+      "speaker": "Jon Ostrower",
+      "en": "The cynic in me would contemplate that it was a reminder to Airbus that they want more of them so they can actually put them into service. Number one, that's probably first and foremost, because it's not carrying passengers yet.",
+      "zh": "如果用我比较毒舌的一面来猜测，这大概是在提醒空客：他们想要更多架，这样才能真正把它们投入商业运营。首先，这很可能是最主要的原因，毕竟它现在还没有开始载客。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1054,
+      "speaker": "Jon Ostrower",
+      "en": "But I think it's also probably a signal of the markets that they want to put this airplane into. I think it's probably going to be a UK secondary city, maybe Edinburgh or Glasgow or whatever. That's what American did with their XLR.",
+      "zh": "但我认为这也可能是一个信号，暗示了他们打算把这款飞机投放到哪些市场。我猜很可能是英国的二线城市，比如爱丁堡、格拉斯哥之类的地方。美航的 XLR 就是这么干的。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1067,
+      "speaker": "Jon Ostrower",
+      "en": "I also thought it was really interesting that they brought it, aside from my tongue-in-cheek explanation there. But this is really the first time in a very long time any of the big US airlines have been a showcase at a summer air show.",
+      "zh": "抛开我刚才那番半开玩笑的解释不谈，他们能把飞机带来确实很有意思。这实际上是很长一段时间以来，美国大型航司首次在夏季航展上进行展示。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1080,
+      "speaker": "Jon Ostrower",
+      "en": "We've seen JetBlue in the past, they had a 220 and a 321 a few years back. But yeah, United brought their lone first A321XLR. It was on static display, and of course, you know, I had to make a point of getting on board after all the media day hype from the spring.",
+      "zh": "过去我们见过捷蓝航空，几年前他们带过一架 A220 和一架 A321。但这次，美联航带来了他们唯一的首架 A321XLR。它停在静态展示区，当然，在经历了春季媒体日的一番热炒之后，我肯定得找机会登机体验一下。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1098,
+      "speaker": "Jon Ostrower",
+      "en": "Full disclosure, this is the first XLR that I've actually been on that has had a completed interior. Iberia, Aer Lingus, American, haven't seen those close up. During a visit to Airbus earlier in the year, I got to look at production of the XLR in Hamburg and a lot of the design attributes that make it what it is.",
+      "zh": "坦白说，这是我实际登上的第一架拥有完整客舱内饰的 XLR。伊比利亚航空、爱尔兰航空、美航的我都还没近距离看过。今年早些时候参观空客时，我在汉堡看过 XLR 的生产情况，以及许多造就它独特性能的设计特点。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1117,
+      "speaker": "Jon Ostrower",
+      "en": "Most notably, for listeners who haven't been intimately following the development of the aircraft for the last seven years, Airbus, along with other modifications designed to make it fly longer ranges, took what was effectively a modular auxiliary fuel tank and integrated it into the structure behind the landing gear and the center wing box, what's called the rear center tank.",
+      "zh": "最值得一提的是，对于过去七年没有密切关注这款飞机研发进展的听众来说，空客除了进行其他旨在延长航程的改装外，还将一个原本模块化的辅助油箱集成到了起落架和中央翼盒后方的机身结构中，也就是所谓的后中央油箱。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1141,
+      "speaker": "Jon Ostrower",
+      "en": "This gives the aircraft a lot more range by just having a bigger bag of gas. But again, we haven't heard the first routes for the aircraft yet, but United will most likely run these out of Newark, is what they've signaled, and just as American has run them out of JFK for Edinburgh and other transatlantic flying to Western Europe.",
+      "zh": "仅仅通过装进更大容量的燃油，就让这款飞机的航程大幅增加。不过我们目前还没听到该机型的首批航线公布，但美联航释放的信号是他们很可能会从纽瓦克枢纽执飞，就像美航从肯尼迪机场执飞爱丁堡及其他飞往西欧的跨大西洋航线一样。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1160,
+      "speaker": "Brett Snyder",
+      "en": "Okay, so the XLR, Jon. Now, at media day that we were both at, and Brian was not, they had the Polaris seats sitting there on the floor, which was as good as they could get at the time. But now you've seen them on the airplane, so talk about that a little bit. Was it what we expected it would be like?",
+      "zh": "好了，Jon，聊聊 XLR 吧。之前咱俩都去了但 Brian 没去的那场媒体日上，他们把 Polaris 座椅直接摆在了地上展示，那也是当时能做到的极限了。但现在你在飞机上看到了实装效果，跟我们预想的一样吗？"
+    },
+    {
+      "id": 94,
+      "start_sec": 1179,
+      "speaker": "Jon Ostrower",
+      "en": "It was really interesting because actually, with that very much in mind, we had a chance to try those out at the media day and I wanted to see how they felt actually in service. And they did not disappoint. There was a ton of shoulder room. I would say, and I'm going to be shameless for a moment, if you want to see photos throughout",
+      "zh": "这真的很有意思，因为我正是带着这个想法去看的——我们在媒体日试坐过那些座椅，我想看看它们真正装机投入使用后是什么感觉。它们确实没有让人失望，肩部空间非常充裕。我得厚着脸皮说一句，如果你想看我拍摄的大量照片"
+    },
+    {
+      "id": 95,
+      "start_sec": 1200,
+      "speaker": "Jon Ostrower",
+      "en": "the cabin, go to photos.theaircurrent.com. We just launched a new feature on the site of 25,000 photos from the industry to browse, including, yes, our photos from Farnborough, and we've got all the photos of all the little details. You can check that out there. And yes, this seat is certified.",
+      "zh": "客舱的各个细节，可以去 photos.theaircurrent.com 看看。我们刚在网站上推出了新功能，收录了 25000 张行业照片供大家浏览，当然也包括我们在范堡罗拍的照片，所有小细节的照片都有，大家可以去看看。而且是的，这款座椅已经通过了适航审定。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1218,
+      "speaker": "Brian Sumers",
+      "en": "Jon, can I just stop you there for a second? Take us back to when you were, you know, 15, 16, 17 years old. How much time did you spend on Airliners.net clicking through the pictures?",
+      "zh": "Jon，我能先打断你一秒钟吗？带我们回到你 15、16、17 岁的时候。你当时在 Airliners.net 上花了多少时间一张张点看飞机照片？"
+    },
+    {
+      "id": 97,
+      "start_sec": 1231,
+      "speaker": "Jon Ostrower",
+      "en": "A lot. Next question. I mean, is this surprising? My username was IAD787. Yeah, I actually have a photo or two on there also. It took a lot to get them on there, but yeah, they're on there.",
+      "zh": "非常多。下一个问题。这有什么好惊讶的吗？我当时的用户名就叫 IAD787。其实我在上面还发过一两张照片呢。费了很大劲才通过审核传上去，但没错，确实在上面。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1246,
+      "speaker": "Brett Snyder",
+      "en": "I just want to say something to our friends that are accessing this podcast and are going to go look at these photos at their employers, at their airlines. You may need to talk to your IT departments to have them unblock the site, because so much airplane porn to be found, it might get the wrong idea.",
+      "zh": "我只想对正在收听这期播客、准备在公司或航司内网看这些照片的朋友们说一句：你们可能得找 IT 部门把那个网站解封一下，因为里面全是让人血脉偾张的飞机美图，搞不好会被误会成不正经网站。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1262,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, clear your history after enjoying photos.theaircurrent.com. Okay, moving right along. The seat is certified, and actually had a nice little holder for eyeglasses. Nice touch for those of us with four eyes.",
+      "zh": "哈哈，看完 photos.theaircurrent.com 记得清一下浏览记录。好了，言归正传。这款座椅已经取证，而且还贴心地配了一个放眼镜的小挂架，对我们这些戴眼镜的人来说非常友好。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1281,
+      "speaker": "Jon Ostrower",
+      "en": "I also saw that the new blocked middle seats in one row in economy were there. That brings the count down to a total of 150 bookable seats. United will still fly with five flight attendants, but I also confess that I like Euro business class more than standard first recliners.",
+      "zh": "我还看到经济舱有一排新增了锁定中间座的设计。这使得可预订座位数降至总共 150 个。美联航仍将配备五名乘务员执飞，不过我得坦白，相比标准的大板凳头等舱座椅，我更喜欢欧洲式公务舱。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1299,
+      "speaker": "Jon Ostrower",
+      "en": "So that was kind of cool. I think it's really about having room to spread out more than room forward and back, from where I sit. But also, for those of you who care about such things, and you know who you are because you are our listeners and you've asked me this before, United is the launch customer for Safran's G5 XL galley, interestingly enough.",
+      "zh": "所以这还挺酷的。对我来说，关键在于横向伸展的空间，而不是前后排的间距。此外，对于关心这类细节的听众——你们自己心里有数，因为你们以前就问过我——有趣的是，美联航还是赛峰 G5 XL 厨房的启动客户。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1317,
+      "speaker": "Jon Ostrower",
+      "en": "United was very proud of it. This is a galley that's actually been structurally reshaped to allow for more carts. It even has a cubby for flight attendants to charge their phones. They were very excited about that one too. And in case you're wondering, 50A through C is earmarked for flight attendant crew rest, that's the last row, and 10A for the pilots.",
+      "zh": "美联航对此非常自豪。这款厨房在结构上进行了重新塑形，以容纳更多餐车，甚至还为乘务员专门设计了一个给手机充电的小隔间，他们对此也非常兴奋。顺便满足一下大家的好奇心，最后一排的 50A 到 C 座被划定为乘务员休息区，10A 则是飞行员休息座。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1339,
+      "speaker": "Brian Sumers",
+      "en": "Jon, I'm so glad that we're finally giving aircraft interior monuments their due. Really one of the most important things for a LOPA is where you put your toilets and your galleys.",
+      "zh": "Jon，我真高兴我们终于给了客舱内部设施应有的重视。对于客舱客座布局图（LOPA）来说，洗手间和厨房摆在哪里确实是最关键的问题之一。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1352,
+      "speaker": "Jon Ostrower",
+      "en": "Unapologetically so, sir. This is a podcast on the business of the sky.",
+      "zh": "理直气壮，先生。这可是一档探讨天空商业世界的播客。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1358,
+      "speaker": "Brian Sumers",
+      "en": "No, I actually find this stuff kind of interesting, very interesting, but we'll do it another time. Jon, back to an aircraft question for you. I know some of the XLRs are already flying, many of them in fact, but there is still some skepticism over how far these airplanes can actually fly.",
+      "zh": "说真的，我其实觉得这些内容挺有意思的，非常有意思，但我们改天再细聊。Jon，回到一个关于飞机本身的问题。我知道已经有部分 XLR 投入飞行了，事实上数量还不少，但外界对于这款飞机到底能飞多远依然存在一些质疑。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1376,
+      "speaker": "Brian Sumers",
+      "en": "The difference between what it says in the brochure and the difference between what a US carrier's risk-averse managers are going to permit. Did anybody at the show tell you how far these airplanes can really fly?",
+      "zh": "宣传册上写的航程，和美国航司那些厌恶风险的管理层实际允许飞的距离之间是有差距的。航展上有人告诉你这款飞机到底能飞多远吗？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1389,
+      "speaker": "Jon Ostrower",
+      "en": "The range on this aircraft is definitely not as far as United first expected. I think that's what the consensus is around the tech ops side of things. Exactly how far this airplane can fly is so dependent on a ton of different factors: the winds, each individual airline configuration.",
+      "zh": "这款飞机的航程确实没有美联航最初预期的那么远，我想这在技术运营圈子里已经是共识了。它究竟能飞多远，高度依赖于一系列因素，比如风向、各家航司的具体客舱构型等。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1405,
+      "speaker": "Jon Ostrower",
+      "en": "But interestingly, US carriers are at a disadvantage on the XLR on weight and balance calculations because of US rules that assign summer and winter weights to US passengers that are higher than for Europeans. That's because of the mass disadvantage of North American eating habits, if you will.",
+      "zh": "但有趣的是，美国航司在 XLR 的载重平衡计算上处于劣势，因为美国的规定给美国旅客设定的冬夏季标准体重要高于欧洲旅客。某种程度上，这算得上是北美饮食习惯带来的“重量劣势”吧。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1429,
+      "speaker": "Brett Snyder",
+      "en": "Quite a way to say that.",
+      "zh": "你这说法还真委婉。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1431,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah. So that actually eats into the range capability of the airplane for US configurations, extra fuel or cargo that just doesn't get carried as a result. How deep into Western Europe United's XLR can go has yet to be seen, but by all indications I don't expect to see it flying as far as places like Italy and Finland from Newark.",
+      "zh": "是啊。所以这实际上会侵蚀美国构型飞机的航程能力，导致无法多带燃油或货物。美联航的 XLR 究竟能飞到西欧多深的地方还有待观察，但从各方迹象来看，我不认为它能从纽瓦克飞到意大利或芬兰那么远的地方。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1451,
+      "speaker": "Brett Snyder",
+      "en": "Which is kind of nutty because JetBlue is flying an LR from Boston to Milan. So if this thing isn't getting a ton more range, then what are we even doing here? Like the LR is going to be the rock star. I guess we'll find out. Maybe there'll be changes over time.",
+      "zh": "这听起来有点离谱，因为捷蓝航空都在用 LR 从波士顿飞米兰了。所以如果这架 XLR 的航程并没有多出多少，那我们折腾半天图什么呢？感觉 LR 反倒成了大明星。我想我们拭目以待吧，也许以后还会有所调整。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1470,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, well, Airbus is working on a weight improvement package for the airplane, but there were a lot of certification requirements that came in at the very end, which actually delayed the airplane a bit around that rear center tank and making sure that it was protected in the event of a belly landing. So the weight didn't go to passengers, the weight went to structure.",
+      "zh": "是的，空客正在为这款飞机研发减重改进包，但在取证的最后阶段增加了很多适航要求，这确实让飞机稍微延误了一点，主要围绕后中央油箱，以确保在机腹着陆时油箱能得到充分保护。所以这些重量没有留给旅客，而是加在了机身结构上。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1493,
+      "speaker": "Brian Sumers",
+      "en": "Jon, we've barely talked about Boeing. You had a pretty big report coming out of the",
+      "zh": "Jon，我们几乎还没怎么聊波音。你在航展期间发了一篇相当重磅的报道"
+    },
+    {
+      "id": 114,
+      "start_sec": 1500,
+      "speaker": "Brian Sumers",
+      "en": "show. There were some rumors out there that United might be interested in taking some very early-build 777X airplanes. Presumably they could have gotten a good deal out of them. What's happening with that? What'd you learn?",
+      "zh": "航展。外面有传闻说，美联航可能有意接手一批极早期制造的 777X 飞机。按理说他们或许能借此拿到一个很划算的价格。这事到底是怎么回事？你打听到了什么？"
+    },
+    {
+      "id": 115,
+      "start_sec": 1515,
+      "speaker": "Jon Ostrower",
+      "en": "That is sort of the culmination of reporting that we did going into the show. We did a really detailed look, Julie Johnsson and I, at the state of change incorporation for the 777-9 fleet.",
+      "zh": "这算是我们航展前一系列报道的集大成之作。我和 Julie Johnsson 对 777-9 机队的技术更改落地情况做了一次非常详尽的调查。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1529,
+      "speaker": "Jon Ostrower",
+      "en": "It's almost about 40 airplanes that have been built going back to 2019 that have sat, they have not flown, that will require very, very significant change incorporation work before they can actually be put into service after the aircraft is certified in 2027.",
+      "zh": "这涉及到将近 40 架早在 2019 年就已造好的飞机，它们一直停在那里从未飞过，在 2027 年该机型取得适航证并真正投入运营之前，这些飞机还需要进行非常、非常大规模的改装升级工作。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1546,
+      "speaker": "Jon Ostrower",
+      "en": "Here's the thing. Through this process what we learned was that Boeing actually decided that one aircraft was never going to fly. It was never going to go to a customer. It was an aircraft that was originally built for Emirates back in 2019, and they quietly rolled it into the factory in what we think was probably late summer last year, and it was disassembled.",
+      "zh": "关键在于，在这个过程中我们了解到，波音其实已经决定其中一架飞机永远不会飞上天了，也永远不会交付给客户。那架飞机最初是在 2019 年为阿联酋航空制造的，波音在大概去年夏末的时候悄悄把它拖回了工厂，并将其拆解了。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1567,
+      "speaker": "Jon Ostrower",
+      "en": "That obviously spurred a lot of conversation at the show. Boeing had already taken a write-off on that airplane; it was embedded in other charges that they had last year. But within that was a bigger discussion around what happens to the 777Xs.",
+      "zh": "这在航展上显然引发了大量讨论。波音此前已经对那架飞机进行了资产减记，计入了去年的其他费用中。但由此引出的更大讨论是，这些早期 777X 究竟该何去何从。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1581,
+      "speaker": "Jon Ostrower",
+      "en": "And Tim Clark, Sir Tim Clark, president of Emirates, made the point at the show during a media roundtable that the airline was not going to take any of the original 10 777-9s that were built for them in those early days.",
+      "zh": "阿联酋航空总裁 Tim Clark 爵士在航展期间的一次媒体圆桌会议上明确表示，阿联酋航空不会接收早期为他们制造的那批最初 10 架 777-9 中的任何一架。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1595,
+      "speaker": "Jon Ostrower",
+      "en": "That decision was made a long time ago, but obviously he felt compelled to share that publicly now at the show. Obviously that would make those aircraft available for pickup by someone. There was some weird market sources rumor reporting that said United was interested. United's not interested, I asked them about this. They said, \"Nope, no interest in that.\"",
+      "zh": "这个决定其实很久以前就做出了，但显然他觉得有必要在这次航展上公开表态。这自然意味着那批飞机可能会被其他航司接手。市场上有一些奇怪的消息源传出风声说美联航有兴趣。美联航并不感兴趣，我向他们求证过，他们明确表示“不，对此毫无兴趣”。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1615,
+      "speaker": "Jon Ostrower",
+      "en": "So there are a bunch of early 777s that are probably going to be available fairly inexpensively, but they obviously come with some compromises, because they'll be heavier because of all the changes that are going to be required to put them in a certified configuration, and also the fact that they have been in storage for a long time.",
+      "zh": "所以，市面上可能会有一批早期 777X 以相当低廉的价格出售，但它们显然伴随着妥协：由于需要经过大量改装才能达到取证构型，这些飞机会更重，而且它们已经在封存状态放了很长时间。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1633,
+      "speaker": "Jon Ostrower",
+      "en": "So that is on the horizon, but Boeing certainly wanted to spend the show talking about the momentum around production, which is absolutely happening, progress on the 777 flight test program, 737 MAX 7 almost certified, maybe certified by the time this podcast comes out, MAX 10, all that.",
+      "zh": "这就是未来的大致走向。不过波音在航展上显然更想谈论生产势头——这确实在稳步推进——以及 777 试飞项目的进展、接近取证的 737 MAX 7（说不定这期播客上线时就已经取证了），还有 MAX 10 等等。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1652,
+      "speaker": "Jon Ostrower",
+      "en": "So yeah, this was not a topic that they wanted to spend a lot of time talking about, but obviously is going to guide also how many airplanes are going to be available next year once deliveries actually begin. So very important as far as entry into service, but yeah, it was definitely a big part of the show.",
+      "zh": "所以是的，这并不是波音愿意花大力气去聊的话题，但一旦明年交付真正启动，这显然也会直接影响届时能有多少架飞机可供交付。因此就投入商业运营（EIS）而言这非常关键，也确实是本届航展的一大焦点。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1667,
+      "speaker": "Brett Snyder",
+      "en": "So before we go, I will ask the question that I know Brian wants to know. Was Carsten Spohr there, and are you best friends now?",
+      "zh": "那么在结束之前，我要替 Brian 问一个我知道他很想知道的问题：Carsten Spohr 去航展了吗？你们现在成好朋友了吗？"
+    },
+    {
+      "id": 125,
+      "start_sec": 1676,
+      "speaker": "Jon Ostrower",
+      "en": "No. We are, we're going to do a buddy comedy.",
+      "zh": "没有。哈哈，我们俩准备拍一部双男主喜剧呢。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1679,
+      "speaker": "Brett Snyder",
+      "en": "We know that's not true. Nice try. Even if he was there, he would never have acknowledged you.",
+      "zh": "我们知道那不是真的，想得美。就算他真去了，也绝不会理你的。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1683,
+      "speaker": "Brett Snyder",
+      "en": "But no, really though, did you get a sense of anything kind of behind the scenes that was maybe different than what you two saw when you were at IATA a month and a half ago, two months ago? Has anything shifted that you're hearing differently—the war, oil, anything else that kind of caught your eye or your ear?",
+      "zh": "不过说正经的，你在幕后有没有感受到什么和你们俩一个半月、两个月前在 IATA 大会上看到的不一样的地方？关于战争、油价或者其他方面，有没有什么风向发生了变化，让你特别留意的？"
+    },
+    {
+      "id": 128,
+      "start_sec": 1704,
+      "speaker": "Jon Ostrower",
+      "en": "I think what was sort of a sense of cautious positivity about the trajectory of things that we felt at IATA as far as the price of fuel and sort of the ability for the industry to weather high fuel, I think, you know, it spiked again going into the show.",
+      "zh": "我觉得我们在 IATA 期间对行业走势感受到的那种谨慎乐观——包括燃油价格以及行业抵御高油价的能力——到了航展前夕，油价又一次飙升了。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1720,
+      "speaker": "Jon Ostrower",
+      "en": "And so, you know, I think it's sort of this industry is so volatile and so unpredictable. But I think largely speaking, I had a chance to chat with Tim Clark; he had a round table with reporters, and he said things are going business as usual as best as possible in Dubai, though things are not business as usual in Dubai.",
+      "zh": "所以你看，这个行业就是如此动荡且难以预测。但总体而言，我有机会和 Tim Clark 聊了聊，他在记者圆桌会上表示，迪拜方面正尽最大努力维持业务照常运转，尽管迪拜的局势其实根本谈不上“照常”。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1741,
+      "speaker": "Jon Ostrower",
+      "en": "I mean, the Middle East is very much disrupted right now. And so yeah, it's an open question as to how this plays out. Let's see what happens a year from now. I mean, let's see if this war drags on and there's no resolution despite false starts on potential agreements or whatever, and the state of oil and demand, let's see what happens.",
+      "zh": "我的意思是，中东地区目前受到了极大的冲击。所以接下来会如何演变还是个未知数。让我们看看一年后会发生什么吧。如果这场战争继续拖延下去，尽管有潜在协议的屡次试探却依然没有解决方案，再加上油价和市场需求的变化，我们拭目以待。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1766,
+      "speaker": "Jon Ostrower",
+      "en": "But I mean certainly the tone and tenor of the show was heavily, heavily tilted toward the geopolitical realities that are surrounding us right now. And you've got Ukraine, you've got Iran, you've got all these hot spots that are really driving the conversation around what comes next, even more so than how do we build commercial airplanes at the volumes that they're still needed, even amidst all of that.",
+      "zh": "但毫无疑问，本届航展的基调和氛围严重、严重地倾向于当前围绕在我们周围的地缘政治现实。乌克兰局势、伊朗局势，所有这些热点都在主导着关于“下一步走向”的讨论，其受关注程度甚至超过了“即便在这样的环境下，我们该如何按市场依然需要的规模去制造民用飞机”。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1800,
+      "speaker": "Brian Sumers",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, email us at info@theairshowpodcast.com or visit theairshowpodcast.com to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请发送电子邮件至 info@theairshowpodcast.com，或访问 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1813,
+      "speaker": "Brett Snyder",
+      "en": "Thanks to this week's sponsor, SkyGo. Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "感谢本周赞助商 SkyGo。本期节目由 Leo Duran 制作和剪辑，主题曲由 Joshua Mosier 创作。感谢您的收听，我们很快再见。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1829,
+      "speaker": "Jon Ostrower",
+      "en": "The XLR's for bitches.",
+      "zh": "XLR 是给胆小鬼飞的。"
+    }
+  ]
+}

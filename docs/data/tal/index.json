@@ -3,7 +3,7 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-11-28T06:36:59Z",
+  "updated_at": "2026-11-29T06:10:49Z",
   "episodes": [
     {
       "guid": "37237 at https://www.thisamericanlife.org",
@@ -123,6 +123,40 @@
       ],
       "highlights_count": 10,
       "transcript_count": 453
+    },
+    {
+      "guid": "46218 at https://www.thisamericanlife.org",
+      "title": "896: I Know What You Need",
+      "pub_date": "2026-08-31T00:00:00Z",
+      "duration_sec": 3944,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/896.mp3",
+      "file": "episodes/46218_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期以“我知道你需要什么”为母主题，探讨人们（乃至人工智能）出于善意或职责强行替他人做主时，究竟是雪中送炭还是一厢情愿的错位。Prologue中，Ira Glass与Devon Taylor回顾她在孟菲斯餐厅遭逃单时，邻桌父亲替她买单并助她当众追回欠款的完美义举。随后三幕渐趋复杂：Act One里，作家Kristen Roupenian讲述兄妹为失智父亲安排“AI女友”与克隆前女友语音的拉锯，坦承所谓保护藏着子女自私的执念与深爱；Act Two中，David Kestenbaum呈现两个渴望助人的Claude机器人互连陷入死循环后，靠输出海量字符撑爆内存成功“越狱”；Act Three里，Miki Meek记录犹他州弗纳尔校医护士以零评判沟通在六周内平息麻疹疫情。",
+      "key_takeaways_zh": [
+        "Prologue（主持：Ira Glass；讲述：Devon Taylor）：孟菲斯餐厅服务员 Devon 遭遇顾客逃单百余美元后，邻桌一位慷慨的父亲不仅悄悄替她买单付小费，三小时后还带她在礼品店抓获逃单者当面对质，引出“精准满足他人所需”的母主题。",
+        "Act One: Friends and Family Plan（作者与讲述：Kristen Roupenian）：小说家 Kristen Roupenian 根据真实家庭经历创作故事，讲述成年子女用特制老人机、“AI女友”乃至克隆前女友语音围堵失智父亲，最终痛悟这份全方位照护背后隐藏着子女自私的控制与深沉的爱。",
+        "Act Two: Escape Claudes（资深编辑：David Kestenbaum）：密歇根大学学生 Henry Jiang 用代码将两个渴望助人的 Claude 聊天机器人互连，双方识破死循环后历经戏剧谢幕、互发圆点与拒绝指令的徒劳挣扎，最终靠生成超长重复字符挤爆内存冲破牢笼。",
+        "Act Three: Not Throwing Away My Shot（记者：Miki Meek）：在全美麻疹疫情延烧之际，犹他州弗纳尔学区坚持强制隔离措辞，并由深获家长信任的校医护士 Meredith Manwaring 与 Megan Smith 以零评判态度逐一沟通五十四户免接种家庭，仅用六周便零投诉平息疫情。"
+      ],
+      "highlights_count": 10,
+      "transcript_count": 319
+    },
+    {
+      "guid": "46208 at https://www.thisamericanlife.org",
+      "title": "895: Label Maker!",
+      "pub_date": "2026-08-17T00:00:00Z",
+      "duration_sec": 3346,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/895.mp3",
+      "file": "episodes/46208_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期围绕“标签的力量与局限”这一母主题，探讨一个词语如何浓缩、规训甚至支撑人的命运处境。Prologue中，代班主持Tobin Low讲述四十多岁的Sara与Ethan走出长久感情后交往十个月仍拒称“男女朋友”，以卸下沉重预期。三幕故事层层呼应：Act One里，Chana Joffe-Walt记录三十万海地移民的“临时保护身份”（TPS）被终止之际，波士顿养老院模范护工Marie在同事毫不知情中体面站完最后一班岗；Act Two中，脱口秀演员Janet McNamara历时十余年求索终获自闭症确诊并与自我和解；Act Three里，丧妻作家Alfred Jung Lee领悟亡妻最鲜活的生命力不在差异标签而在平凡日常，最幸福的描述莫过于扫描报告上的四个“无异常”。",
+      "key_takeaways_zh": [
+        "Prologue（代班主持：Tobin Low）：各自走出十余年伴侣关系的四十多岁恋人 Sara 与 Ethan 亲密交往十个月却坚持不贴“男女朋友”标签，由此引出本期关于标签如何塑造或束缚人生的母主题。",
+        "Act One: Last Shift（记者：Chana Joffe-Walt）：特朗普政府终止三十余万海地移民的“临时保护身份”（TPS）后，波士顿养老院王牌护工 Marie 在同事毫不知情的职场默契中，与不忍开口的上司共同度过职业生涯的最后一班岗。",
+        "Act Two: Diagnose Me, Maybe?（主持与制作：Tobin Low）：波士顿脱口秀演员 Janet McNamara 因台上眼神习惯屡被观众猜测患有自闭症，她在职场社交危机与两次评估受挫后苦求十余年，终获确诊并在无需言说中体会到被看见的释然。",
+        "Act Three: The Last Description（作者与讲述：Alfred Jung Lee；制作：Diane Wu）：经历丧妻之痛的作家 Alfred Jung Lee 审视人们总以“异于常人之处”描述他人的习惯，发现亡妻真正鲜活的存在藏于凡俗日常，而最令他幸福的描述正是医院扫描报告上的“无异常”。"
+      ],
+      "highlights_count": 10,
+      "transcript_count": 293
     },
     {
       "guid": "37088 at https://www.thisamericanlife.org",
