@@ -15,19 +15,19 @@
   ],
   "highlights": [
     {
-      "start_sec": 171,
+      "start_sec": 175,
       "title_zh": "从东京成田枢纽到仁川联营",
       "summary_zh": "Brett调取Cirium历史数据指出，2004年达美与西北航空近半数亚洲航班均以日本为基地延远辐射，但随着远程客机航程突破及2018年与大韩航空启动联营，东京中转枢纽在疫情期间彻底谢幕。如今达美出发至首尔仁川的年运力已从2016年不足20万座飙升至近60万座，即将超越羽田成为其最大亚洲航站。",
       "quote_en": "Delta was far more interested at that point in feeding Asia through Incheon than Tokyo. I don't think that Delta's pilots liked that strategy so much, but it worked well enough for Delta."
     },
     {
-      "start_sec": 400,
+      "start_sec": 399,
       "title_zh": "美联航旧金山门户与延远网",
       "summary_zh": "美联航坐拥全美最佳亚洲门户旧金山（SFO），目前已开通包括今冬新增札幌在内的11个亚洲直飞航点。针对直飞需求不足的二线城市，美联航重启东京窄体机基地飞往宿务、高雄与乌兰巴托，并由香港延远至曼谷和胡志明市，将东亚及东南亚航点总数推高至17个。",
       "quote_en": "United has something that Delta does not, which is to say the best Asian gateway from the United States, and that's San Francisco."
     },
     {
-      "start_sec": 557,
+      "start_sec": 549,
       "title_zh": "达美亚洲滞后与宽体机错配",
       "summary_zh": "围绕达美前总裁Glen Hauenstein的十年规划，Brian认为达美优先整合欧美与南美市场合乎逻辑，因为洛杉矶与西雅图均存在门户缺陷。Brett则直言达美过度依赖大韩航空联营而拱手让出份额，且其跨太平洋主力A350-900与未来的A350-1000机型偏大，缺乏787那般开拓瘦长新航线的灵活性。",
       "quote_en": "There definitely seems to have been an over-reliance on Korean over the last few years, and that has given United the opportunity to just walk right in and eat Delta's lunch."
@@ -39,19 +39,19 @@
       "quote_en": "In 2019, more than a quarter of all seats departing LAX for Asia were on a Chinese airline. And that doesn't include Hong Kong."
     },
     {
-      "start_sec": 1180,
+      "start_sec": 1185,
       "title_zh": "西雅图收益垫底与马尼拉逻辑",
       "summary_zh": "截至今年3月的过去四个季度Cirium数据显示，达美西雅图枢纽经航距调整后的国内单位收入比系统均值低逾15%，在全美枢纽中财务表现垫底，还面临阿拉斯加航空进军洲际长航线的正面冲击。相比之下，达美借美航航站楼施工窗口在洛杉矶先后增开香港与马尼拉，意在避开新加坡航空的强势高端壁垒，用大运力A350收割庞大的菲律宾本地客流。",
       "quote_en": "We found that Seattle's domestic stage-length adjusted unit revenue was more than 15% below the system average, and it was 2.5 points below the next lowest, which was Salt Lake."
     },
     {
-      "start_sec": 1467,
+      "start_sec": 1455,
       "title_zh": "美航跨太外包与阿拉斯加变数",
       "summary_zh": "美航在撤出洛杉矶跨太平洋市场后，实际上已将亚洲业务外包给联营伙伴日航，自身仅保留达拉斯、纽约、洛杉矶及即将恢复的芝加哥至东京等极少数航线。Brett指出美航与日航虽日均执飞17班但仅覆盖8个美国城市，远不及达美与大韩覆盖13城的广度，未来阿拉斯加航空能否加入美日联营将成为最大变数。",
       "quote_en": "After American retreated from LA, as far as the transpacific operation, it has basically outsourced its Asia presence to JAL, kind of like how Delta had been doing with Korean."
     },
     {
-      "start_sec": 1664,
+      "start_sec": 1659,
       "title_zh": "加航温哥华门户深耕移民客流",
       "summary_zh": "未加入美联航与全日空跨太联营的加拿大航空，依托温哥华（YVR）北美至亚洲最短航程的地理优势已开通10个亚洲航点。尽管其月度6.4万座运力与10%平躺商务舱配比小于美联航旧金山枢纽的规模与高端密度，但加航紧盯加拿大移民趋势深耕探亲客流（VFR）并吸引北美价格敏感型中转客，打出了极具韧性的差异化表现。",
       "quote_en": "Air Canada has a different strategy than the US airlines. It likes the flatbed revenue and the US customers very much, but Air Canada is really making a play for Canada VFR traffic."
@@ -62,13 +62,13 @@
       "term": "overflight",
       "meaning_zh": "直飞越顶（绕过传统中转站）",
       "note_zh": "航线网络规划术语，指随着远程宽体机航程提升，航司不再经停东京等传统第五航权中转枢纽，改为从北美本土直接飞越日本深入亚洲腹地。",
-      "start_sec": 300
+      "start_sec": 299
     },
     {
       "term": "beyond flying",
       "meaning_zh": "延远飞行；第五航权延伸航段",
       "note_zh": "指航司飞抵境外枢纽（如美联航飞抵东京成田或香港）后，继续使用自有飞机向周边第三国或二线城市执飞延伸航段。",
-      "start_sec": 513
+      "start_sec": 504
     },
     {
       "term": "eat someone's lunch",
@@ -80,13 +80,13 @@
       "term": "trunk route",
       "meaning_zh": "核心干线；大客流主干航线",
       "note_zh": "航空网络术语，指连接大型枢纽或高密度人口都市（如旧金山或洛杉矶至马尼拉、东京）、适合投放A350-1000及777-300ER等旗舰宽体机的航线。",
-      "start_sec": 717
+      "start_sec": 715
     },
     {
       "term": "sub-fleet",
       "meaning_zh": "子机队；细分专用机队",
       "note_zh": "机队规划术语，指在主力机型之外专门引入小批量特定机型（如加拿大航空订购A350-1000）执行超远程任务，但往往伴随更高的维护与排班成本。",
-      "start_sec": 780
+      "start_sec": 778
     },
     {
       "term": "stage-length adjusted unit revenue",
@@ -98,13 +98,13 @@
       "term": "VFR traffic",
       "meaning_zh": "探亲访友客流（Visiting Friends and Relatives）",
       "note_zh": "民航客源分类核心缩写，与商务客流（Corporate）和休闲旅游客流（Leisure）并列，具有需求刚性强、行李多但对高端两舱票价较敏感的特征。",
-      "start_sec": 1776
+      "start_sec": 1770
     },
     {
       "term": "punch above one's weight",
       "meaning_zh": "以小博大；发挥出超越自身体量的影响力",
       "note_zh": "源自拳击运动的英语习语，节目中用来称赞母国人口基数较小的加拿大航空在跨太平洋市场展现出远超机队规模的竞争存在感。",
-      "start_sec": 1840
+      "start_sec": 1842
     }
   ],
   "references": [
@@ -113,7 +113,7 @@
       "creator": "Brett Snyder",
       "category": "article",
       "note_zh": "Brett提及他撰文分析了夏威夷航空选定波音737-800替代717支线机队，并在后文探讨了达美在洛杉矶机场的阶段性登机口优势。",
-      "start_sec": 70,
+      "start_sec": 67,
       "links": []
     },
     {
@@ -121,7 +121,7 @@
       "creator": "Cirium",
       "category": "other",
       "note_zh": "两位主播多次调取该航空数据平台的历史排班与单位收益数据，量化对比北美各大航司的跨太平洋运力变迁及达美西雅图枢纽财务表现。",
-      "start_sec": 171,
+      "start_sec": 175,
       "links": []
     },
     {
@@ -129,7 +129,7 @@
       "creator": "Alison Sider",
       "category": "article",
       "note_zh": "Brian引用《华尔街日报》航空记者Alison Sider对美联航首席商务官Andrew Nocella就洛杉矶市场竞争格局进行的现场提问报道。",
-      "start_sec": 1108,
+      "start_sec": 1115,
       "links": [
         {
           "source": "wikipedia",
@@ -142,63 +142,63 @@
   "transcript": [
     {
       "id": 1,
-      "start_sec": 0,
+      "start_sec": 1,
       "speaker": "Brian Sumers",
       "en": "I'm Brian Sumers and I write The Airline Observer.",
       "zh": "我是 Brian Sumers，我撰写《The Airline Observer》。"
     },
     {
       "id": 2,
-      "start_sec": 5,
+      "start_sec": 4,
       "speaker": "Brett Snyder",
       "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky.",
       "zh": "我是 Brett Snyder，《Cranky Flier》的作者。您正在收听《The Air Show》，一档探讨航空商业动态的播客节目。"
     },
     {
       "id": 3,
-      "start_sec": 32,
+      "start_sec": 28,
       "speaker": "Brett Snyder",
       "en": "Now Brian, you were on the other side of the Atlantic last week on vacation, but this week let's talk about what's going on over a different ocean.",
       "zh": "Brian，你上周在大西洋彼岸度假，但本周我们来聊聊另一片大洋上正在发生的事情。"
     },
     {
       "id": 4,
-      "start_sec": 40,
+      "start_sec": 36,
       "speaker": "Brian Sumers",
       "en": "The Indian?",
       "zh": "印度洋吗？"
     },
     {
       "id": 5,
-      "start_sec": 42,
+      "start_sec": 37,
       "speaker": "Brett Snyder",
       "en": "No, but I appreciate the attempt. We are going to talk about the old Sea of Magellan, the mighty Pacific, as it were.",
       "zh": "不是，但我很欣赏你的猜测。我们要聊的是麦哲伦海，也就是浩瀚的太平洋。"
     },
     {
       "id": 6,
-      "start_sec": 49,
+      "start_sec": 46,
       "speaker": "Brian Sumers",
       "en": "Brett, we're not going to do another inter-island episode, though you guys did a great job with that. Good news here, not that we had any doubt, but Jon's scoop was correct: Hawaiian has now chosen the 737-800 to replace the 717.",
       "zh": "Brett，我们这次不打算再做一期夏威夷岛际航线的节目了，虽然你们上次那期做得很棒。不过这里有个好消息，虽然我们从未怀疑过，但 Jon 的独家消息没错：夏威夷航空现在已经选定用 737-800 来替代 717。"
     },
     {
       "id": 7,
-      "start_sec": 67,
+      "start_sec": 63,
       "speaker": "Brian Sumers",
       "en": "That and many other reasons why we like Jon.",
       "zh": "这也是我们喜欢 Jon 的众多原因之一。"
     },
     {
       "id": 8,
-      "start_sec": 70,
+      "start_sec": 67,
       "speaker": "Brett Snyder",
       "en": "Yes, we do love Jon, but no, that is not what I was going to talk about this week. I did write it up on Cranky Flier for those who want more. But what I really want to talk about is flying over the whole ocean.",
       "zh": "是的，我们都很喜欢 Jon，但那不是我本周想聊的话题。想了解更多详情的听众可以去《Cranky Flier》看我写的文章。我真正想聊的是飞越整片大洋的航线。"
     },
     {
       "id": 9,
-      "start_sec": 81,
+      "start_sec": 80,
       "speaker": "Brett Snyder",
       "en": "Because while transatlantic strategies are pretty well set for North American carriers, transpacific strategies are definitely not.",
       "zh": "因为对于北美航司来说，跨大西洋战略已经基本定型，但跨太平洋战略却远未尘埃落定。"
@@ -212,133 +212,133 @@
     },
     {
       "id": 11,
-      "start_sec": 93,
+      "start_sec": 94,
       "speaker": "Brett Snyder",
       "en": "Yes. You know me so well. To be fair, I do think about this every time there's an announcement over the Pacific, but Delta does seem to have shifted its strategy once again.",
       "zh": "是的，你太了解我了。平心而论，每次有跨太平洋航线的新消息，我都会想到这个问题，但达美这次似乎确实再次调整了战略。"
     },
     {
       "id": 12,
-      "start_sec": 106,
+      "start_sec": 108,
       "speaker": "Brett Snyder",
       "en": "And for an airline that does as well as it does, it's surprising to me that a region as important as the Pacific is still something that does not feel settled.",
       "zh": "对于达美这样业绩出色的航司来说，太平洋这么重要的市场至今仍给人一种尚未定型的感觉，这让我很惊讶。"
     },
     {
       "id": 13,
-      "start_sec": 115,
+      "start_sec": 117,
       "speaker": "Brian Sumers",
       "en": "Certainly not as settled as United, which has a more or less mature network. Delta's in catch-up mode at this point. I do think that's by design.",
       "zh": "确实远不如美联航那样成熟，美联航的航线网络已经基本成型。达美目前处于追赶模式。我认为这其实是刻意为之。"
     },
     {
       "id": 14,
-      "start_sec": 124,
+      "start_sec": 127,
       "speaker": "Brian Sumers",
       "en": "Delta, as we all know, likes to move methodically. It's an airline that has 10-year plans or even more. And now with South America and Europe mostly settled, I think it's taking another look at its Pacific network.",
       "zh": "众所周知，达美喜欢有条不紊地推进。这是一家制定十年甚至更长期规划的航司。现在南美和欧洲市场已基本稳定，我想它正在重新审视自己的太平洋航线网络。"
     },
     {
       "id": 15,
-      "start_sec": 138,
+      "start_sec": 142,
       "speaker": "Brian Sumers",
       "en": "We are probably just at the beginning of a fairly long journey. So, I think you should set the stage for us, Brett, before we get into this chat about what the journey is going to look like.",
       "zh": "我们可能正处于一段相当漫长旅程的起点。所以 Brett，在我们深入讨论这段旅程会是什么样子之前，我觉得你应该先为我们铺垫一下背景。"
     },
     {
       "id": 16,
-      "start_sec": 150,
+      "start_sec": 154,
       "speaker": "Brian Sumers",
       "en": "Jon's out this week, he's at the Farnborough International Airshow. He is, of course, our resident historian and professor. Do you want to fill in now and give us a history lesson?",
       "zh": "Jon 这周缺席，他去参加范堡罗国际航展了。他当然是我们节目的常驻历史学家兼教授。你要不要现在替他补位，给我们上一堂历史课？"
     },
     {
       "id": 17,
-      "start_sec": 161,
+      "start_sec": 166,
       "speaker": "Brett Snyder",
       "en": "I mean, you're saying that, but I think I'm the one who likes to go back. The year was 1929. We don't need to go that far back.",
       "zh": "我是说，虽然你这么讲，但我觉得我才是那个喜欢追根溯源的人。那是在 1929 年——好吧，我们不需要追溯到那么久远。"
     },
     {
       "id": 18,
-      "start_sec": 171,
+      "start_sec": 175,
       "speaker": "Brett Snyder",
       "en": "But I did go into Cirium and I pulled out Delta's flying over the last couple of decades, and of course included Northwest because that's pretty much what Delta's current Asian strategy is from, is the merged carrier.",
       "zh": "不过我确实在 Cirium 里调出了达美航空过去二十年的飞行数据，当然也包括西北航空，因为达美目前的亚洲战略很大程度上就是源自合并后的这家航司。"
     },
     {
       "id": 19,
-      "start_sec": 186,
+      "start_sec": 188,
       "speaker": "Brett Snyder",
       "en": "So, Northwest was one of the beneficiaries of the spoils of World War II. It had the right to use Tokyo as a base to fly beyond into other parts of Asia, and that really mattered when this was going on because back then aircraft didn't have the range to bypass Tokyo anyway.",
       "zh": "西北航空是二战战利品的受益者之一。它拥有以东京为基地、进一步飞往亚洲其他地区的第五航权，这在当时非常关键，因为那时的飞机航程还不足以绕开东京。"
     },
     {
       "id": 20,
-      "start_sec": 202,
+      "start_sec": 204,
       "speaker": "Brett Snyder",
       "en": "But this was a strategy that stuck around well beyond the point that aircraft range required it.",
       "zh": "但这一战略在飞机航程早已不再受限之后，依然延续了很长时间。"
     },
     {
       "id": 21,
-      "start_sec": 207,
+      "start_sec": 210,
       "speaker": "Brian Sumers",
       "en": "So Brett, just to be clear, you weren't going to go back to 1929, but I think you just went back to 1945.",
       "zh": "所以 Brett，说清楚一点，你没追溯到 1929 年，但我觉得你刚刚直接回到了 1945 年。"
     },
     {
       "id": 22,
-      "start_sec": 214,
+      "start_sec": 215,
       "speaker": "Brett Snyder",
       "en": "Well, that's much later. Yes, I'm aware. But that was it, now we're zooming forward to 2004, okay? Because that year, nearly half of all Delta and Northwest flights that went to Asia departed from Japan.",
       "zh": "嗯，那已经晚很多了。是的，我知道。不过就到这儿，现在我们快进到 2004 年，好吗？因为那一年，达美和西北航空飞往亚洲的航班中，有近一半是从日本出发的。"
     },
     {
       "id": 23,
-      "start_sec": 229,
+      "start_sec": 232,
       "speaker": "Brett Snyder",
       "en": "Northwest actually served 10 Asian cities from there. And from the US, Detroit was Northwest's primary gateway, but after that, number two was Honolulu, which is more about serving people in the Tokyo hub than actually people in the US.",
       "zh": "西北航空实际上从那里通航 10 个亚洲城市。而从美国本土出发，底特律是西北航空的主要门户，排在第二的是火奴鲁鲁，那更多是为了服务东京枢纽的客流，而不是美国本土旅客。"
     },
     {
       "id": 24,
-      "start_sec": 244,
+      "start_sec": 247,
       "speaker": "Brian Sumers",
       "en": "Northwest was such an Asian powerhouse back in the day. What I wouldn't do to see some more classic 747s flying across the Pacific. I do miss that era.",
       "zh": "西北航空当年在亚洲真是实力雄厚。我真想再看到更多经典的 747 飞越太平洋。我确实很怀念那个时代。"
     },
     {
       "id": 25,
-      "start_sec": 258,
+      "start_sec": 260,
       "speaker": "Brian Sumers",
       "en": "I do think it's worth noting, Brett, what standalone Delta was up to in that era. It was still like a Georgia crop dusting operation at that point, right?",
       "zh": "Brett，我觉得值得一提的是，合并前的达美航空在那个年代在干嘛。那时候它感觉还像是一家佐治亚州的农用撒药小公司，对吧？"
     },
     {
       "id": 26,
-      "start_sec": 267,
+      "start_sec": 270,
       "speaker": "Brian Sumers",
       "en": "Okay, fine, I kid. But you know, as recently as 20 years ago, it had mostly given up on Asia. Around that time, Atlanta to Narita was the only flight that Delta operated to Asia at all.",
       "zh": "好吧，我开玩笑的。但就在 20 年前，达美基本上已经放弃了亚洲市场。那段时间，亚特兰大到成田是达美飞往亚洲的唯一一条航线。"
     },
     {
       "id": 27,
-      "start_sec": 280,
+      "start_sec": 282,
       "speaker": "Brian Sumers",
       "en": "At one point, it tried a Portland hub on MD-11s back in the day, but by the early 2000s, that was gone.",
       "zh": "它当年也曾尝试过用 MD-11 运营波特兰枢纽，但到了 2000 年代初，那个枢纽也取消了。"
     },
     {
       "id": 28,
-      "start_sec": 288,
+      "start_sec": 290,
       "speaker": "Brett Snyder",
       "en": "Yes, it was. I remember flying an MD-11 from LAX to Portland one time to position for that. I'm sure it was a huge moneymaker for them. But anyway...",
       "zh": "是的，取消了。我记得有一次我还专门坐 MD-11 从洛杉矶飞到波特兰去衔接那条线。我敢肯定那对他们来说是个巨大的摇钱树。不过话说回来……"
     },
     {
       "id": 29,
-      "start_sec": 300,
+      "start_sec": 299,
       "speaker": "Brett Snyder",
       "en": "Fast forward to the Northwest merger. That was around 2010 when Japan started to lose prominence in the network, and then more overflight began deeper into Asia.",
       "zh": "快进到与西北航空合并的时期。大约在 2010 年左右，日本在航线网络中的重要性开始下降，随后更多直飞亚洲腹地的越洋航线陆续开通。"
@@ -352,35 +352,35 @@
     },
     {
       "id": 31,
-      "start_sec": 322,
+      "start_sec": 321,
       "speaker": "Brian Sumers",
       "en": "Right, and I think that this made sense for a couple of reasons. First, Delta could fly wherever it wanted in Asia, or almost wherever it wanted, from the United States nonstop.",
       "zh": "没错，我认为这出于几个原因也是合理的。首先，达美可以从美国直飞亚洲几乎任何它想去的目的地。"
     },
     {
       "id": 32,
-      "start_sec": 334,
+      "start_sec": 332,
       "speaker": "Brian Sumers",
       "en": "And second, it had a partner in Asia that it really liked in Korean Air. A joint venture with Korean started in 2018, and then it was like a switch flipped once the pandemic hit.",
       "zh": "其次，它在亚洲有一个非常合拍的合作伙伴——大韩航空。达美与大韩航空的航线联营于 2018 年启动，而疫情一爆发，一切就像按下了开关一样迅速切换。"
     },
     {
       "id": 33,
-      "start_sec": 346,
+      "start_sec": 344,
       "speaker": "Brian Sumers",
       "en": "Delta was far more interested at that point in feeding Asia through Incheon than Tokyo. I don't think that Delta's pilots liked that strategy so much, but it worked well enough for Delta.",
       "zh": "当时达美对通过仁川而非东京向亚洲各地输送客流要感兴趣得多。我想达美的飞行员们可能不太喜欢这个策略，但对达美公司来说效果很不错。"
     },
     {
       "id": 34,
-      "start_sec": 357,
+      "start_sec": 356,
       "speaker": "Brett Snyder",
       "en": "Yeah, no, I think you're right on the pilots, but hey, now they're getting growth again, so they should be happy. But here's a fun fact for you: in 2016, Delta had fewer than 200,000 seats departing Incheon.",
       "zh": "是的，关于飞行员这一点你说得对，不过现在他们又迎来了业务增长，应该会高兴了。不过给你分享个有趣的数据：2016 年，达美从仁川出发的座位数还不到 20 万个。"
     },
     {
       "id": 35,
-      "start_sec": 369,
+      "start_sec": 368,
       "speaker": "Brett Snyder",
       "en": "That hit 380,000 in 2019, nearly 450,000 in 2023, and it should be just shy of 600,000 this year. This year Incheon and Haneda are almost even, so I imagine next year will be the first to see Incheon become Delta's largest Asian station.",
       "zh": "这一数字在 2019 年达到 38 万，2023 年接近 45 万，今年应该会略低于 60 万。今年仁川和羽田几乎持平，所以我预计明年仁川将首次成为达美在亚洲最大的航站。"
@@ -394,140 +394,140 @@
     },
     {
       "id": 37,
-      "start_sec": 400,
+      "start_sec": 399,
       "speaker": "Brian Sumers",
       "en": "United has learned over the years that it can be more profitable to fly people from the United States directly to Asia. Of course, United has something that Delta does not, which is to say the best Asian gateway from the United States, and that's San Francisco.",
       "zh": "美联航多年来已经意识到，从美国直飞亚洲往往更赚钱。当然，美联航拥有达美所没有的优势，那就是美国通往亚洲的最佳门户——旧金山。"
     },
     {
       "id": 38,
-      "start_sec": 415,
+      "start_sec": 414,
       "speaker": "Brett Snyder",
       "en": "Yes, it does. And United, I should note, was in a similar situation to Northwest since it picked up Pan Am's Japan rights back in 1986 when it bought the Pacific network from them.",
       "zh": "确实如此。而且我得提一下，美联航当年的处境其实和西北航空很像，因为它在 1986 年从泛美航空手中收购太平洋航线网络时，也一并拿下了日本航权。"
     },
     {
       "id": 39,
-      "start_sec": 426,
+      "start_sec": 425,
       "speaker": "Brett Snyder",
       "en": "But United saw the power of SFO and then started to pull back on Japan before Delta. Most of that was gone in the 2012, 2013 timeframe, though Narita-Incheon lasted until 2017.",
       "zh": "但美联航看到了旧金山枢纽的潜力，于是比达美更早开始收缩日本业务。大部分日本延伸航线在 2012、2013 年前后就取消了，不过成田至仁川航线一直维持到了 2017 年。"
     },
     {
       "id": 40,
-      "start_sec": 441,
+      "start_sec": 438,
       "speaker": "Brian Sumers",
       "en": "The interesting thing is that some of that has come back now, albeit in a different way. United has built up San Francisco to serve most of the major cities in Asia, and some smaller ones.",
       "zh": "有意思的是，其中一部分航线现在又恢复了，尽管是以不同的方式。美联航已经将旧金山打造为通往亚洲大多数主要城市以及部分较小城市的门户。"
     },
     {
       "id": 41,
-      "start_sec": 454,
+      "start_sec": 451,
       "speaker": "Brian Sumers",
       "en": "It's pretty incredible what United has done. It now serves 11 airports in Asia from San Francisco, including this winter's newest addition, the Japan skiing hotspot of Sapporo.",
       "zh": "美联航所取得的成就可以说是相当惊人。它目前从旧金山直飞亚洲 11 座机场，包括今年冬季最新开通的日本滑雪胜地札幌。"
     },
     {
       "id": 42,
-      "start_sec": 469,
+      "start_sec": 465,
       "speaker": "Brian Sumers",
       "en": "But there are a lot of cities beyond Tokyo that don't have as much demand, so United has brought back the Tokyo hub so it can fly what are going to be soon 737 MAXs to expand the reach.",
       "zh": "但东京以远还有许多需求没那么大的城市，因此美联航重启了东京枢纽，以便很快用 737 MAX 执飞这些航线，进一步拓展网络覆盖。"
     },
     {
       "id": 43,
-      "start_sec": 485,
+      "start_sec": 480,
       "speaker": "Brett Snyder",
       "en": "And where are those planes going?",
       "zh": "那这些飞机都飞往哪里呢？"
     },
     {
       "id": 44,
-      "start_sec": 487,
+      "start_sec": 482,
       "speaker": "Brian Sumers",
       "en": "You're going to make me do this after last week's debacle with my French pronunciation?",
       "zh": "上周我法语发音刚出过洋相，你这周还要逼我念这些地名吗？"
     },
     {
       "id": 45,
-      "start_sec": 493,
+      "start_sec": 487,
       "speaker": "Brett Snyder",
       "en": "Well, I'd let you say their airport codes instead, but we know you don't know those, so yes I am.",
       "zh": "嗯，我本来可以让你改报机场三字代码，但我们都知道你记不住那些代码，所以没错，你必须念。"
     },
     {
       "id": 46,
-      "start_sec": 499,
+      "start_sec": 492,
       "speaker": "Brian Sumers",
       "en": "Okay, fine, Brett, let me give it a go. United now has flights from Tokyo to Cebu, Kaohsiung, and Ulaanbaatar.",
       "zh": "好吧，Brett，那我试试。美联航目前有从东京飞往宿务、高雄和乌兰巴托的航班。"
     },
     {
       "id": 47,
-      "start_sec": 512,
+      "start_sec": 503,
       "speaker": "Brett Snyder",
       "en": "Well done.",
       "zh": "念得不错。"
     },
     {
       "id": 48,
-      "start_sec": 513,
+      "start_sec": 504,
       "speaker": "Brian Sumers",
       "en": "From Hong Kong on 787s, United now has beyond flying to Bangkok and Ho Chi Minh City. In all, United is up to 17 destinations in East and Southeast Asia.",
       "zh": "从香港出发，美联航用 787 执飞延伸至曼谷和胡志明市的航线。算下来，美联航在东亚和东南亚的通航点已达 17 个。"
     },
     {
       "id": 49,
-      "start_sec": 526,
+      "start_sec": 519,
       "speaker": "Brian Sumers",
       "en": "We're not even including the rest of the Pacific, but United is the clear leader in the whole region, except Adelaide.",
       "zh": "这还没算上太平洋其他地区，但美联航在整个区域无疑是绝对的领跑者——除了阿德莱德。"
     },
     {
       "id": 50,
-      "start_sec": 534,
+      "start_sec": 528,
       "speaker": "Brett Snyder",
       "en": "Well, they're still the leader in Adelaide, who else is there? Good point. Okay, Brian, do you know how many Asian destinations Delta has?",
       "zh": "好吧，他们在阿德莱德也依然是领跑者，毕竟还有谁飞那儿呢？说得有道理。好了，Brian，你知道达美在亚洲有多少个目的地吗？"
     },
     {
       "id": 51,
-      "start_sec": 545,
+      "start_sec": 538,
       "speaker": "Brett Snyder",
       "en": "Five. Or it had five until it announced Manila will start from LA next March, so now it's up to six. The question in my mind though is how did this go so wrong for Delta?",
       "zh": "五个。或者说在宣布明年三月开通洛杉矶至马尼拉航线之前是五个，所以现在是六个。不过我心中的疑问是，达美在这件事上怎么会搞成这样？"
     },
     {
       "id": 52,
-      "start_sec": 557,
+      "start_sec": 549,
       "speaker": "Brian Sumers",
       "en": "Brett, I don't think that wrong is the right word. I spoke before about Delta's 10-year plans. The architect of that was Glen Hauenstein, the former president of Delta. He retired in February, but this is still pretty much the commercial operation that he created.",
       "zh": "Brett，我不觉得用“搞砸”这个词合适。我之前提到过达美的十年规划。这套战略的总设计师是达美前总裁 Glen Hauenstein。他二月份退休了，但目前这套商业运营体系基本还是他一手打造的。"
     },
     {
       "id": 53,
-      "start_sec": 573,
+      "start_sec": 568,
       "speaker": "Brian Sumers",
       "en": "He liked a grand plan and he had a great reputation, so it's hard to criticize him. I would just say that he had not quite gotten to Asia yet. He had some very nice success elsewhere—the Atlantic, of course, and then don't forget he stole LATAM from American.",
       "zh": "他喜欢宏大的规划，而且声誉极佳，所以很难去批评他。我只能说，他当时还没来得及腾出手来布局亚洲。他在其他市场取得了非常亮眼的成绩——当然包括大西洋市场，别忘了他还从美航手里抢走了拉美航空。"
     },
     {
       "id": 54,
-      "start_sec": 590,
+      "start_sec": 588,
       "speaker": "Brian Sumers",
       "en": "That said, I can probably guess why Asia might have come last. Delta doesn't quite have the hubs for it. Seattle should have been the one; it has the corporate base, the...",
       "zh": "话虽如此，我大概能猜到为什么亚洲被排在了最后。达美确实缺乏合适的枢纽。西雅图本该是那个枢纽；它有商旅客户基础，有……"
     },
     {
       "id": 55,
-      "start_sec": 600,
+      "start_sec": 599,
       "speaker": "Brian Sumers",
       "en": "...lucrative local market and very good geography. It also has a little less competition. We know that some Asian airlines fly there, but it doesn't have what I might call the Los Angeles problem, where the most random Asian airline decides that LAX must be its first mainland US destination and it doesn't care how much it loses.",
       "zh": "……利润丰厚的本地市场以及极佳的地理位置。那里的竞争也相对少一些。我们知道有些亚洲航司飞西雅图，但它不像洛杉矶那样存在“洛杉矶难题”——在洛杉矶，随便哪家亚洲航司都会觉得洛杉矶必须是它进军美国本土的第一个目的地，而且根本不在乎会亏多少钱。"
     },
     {
       "id": 56,
-      "start_sec": 625,
+      "start_sec": 623,
       "speaker": "Brian Sumers",
       "en": "Until a year ago, Delta didn't even have a domestic competitor that wanted to fly long-haul from Seattle. But I think we know Seattle hasn't worked out the way Delta thought it would. That's probably a topic for another day, but let's give Alaska some credit for that.",
       "zh": "直到一年前，达美在西雅图甚至都没有一个想飞远程航线的美国本土竞争对手。但我想我们都知道，西雅图枢纽的发展并没有像达美预想的那样顺利。这大概可以留到以后再聊，但我们也得给阿拉斯加航空记上一功。"
@@ -541,14 +541,14 @@
     },
     {
       "id": 58,
-      "start_sec": 657,
+      "start_sec": 658,
       "speaker": "Brian Sumers",
       "en": "And of course, it has that competition problem. Also, one other thing, Brett, Delta likes to crow about how it's number one in LA by a small margin, but it's also real estate constrained, and there isn't that much feed. It's not like there's 600 flights a day that are going to feed these flights to Asia.",
       "zh": "当然，它还存在竞争激烈的问题。另外还有一点，Brett，达美喜欢吹嘘自己在洛杉矶以微弱优势排名第一，但那里也受限于机场空间资源，而且中转喂给客流并不算多。它可没有每天 600 个航班来为这些飞往亚洲的航线输送客源。"
     },
     {
       "id": 59,
-      "start_sec": 677,
+      "start_sec": 678,
       "speaker": "Brian Sumers",
       "en": "Now, on the bright side, Los Angeles is one of those gigantic local markets, so, you know, if your fares are low enough, you can fill the airplane. What do you think, Brett?",
       "zh": "不过往好的一方面看，洛杉矶是一个规模极其庞大的本地始发市场，所以只要你的票价足够低，就能把飞机装满。你怎么看，Brett？"
@@ -562,7 +562,7 @@
     },
     {
       "id": 61,
-      "start_sec": 695,
+      "start_sec": 694,
       "speaker": "Brian Sumers",
       "en": "The man is a deity, Brett.",
       "zh": "他可是神一样的人物，Brett。"
@@ -576,63 +576,63 @@
     },
     {
       "id": 63,
-      "start_sec": 717,
+      "start_sec": 715,
       "speaker": "Brett Snyder",
       "en": "But it's more than that because United also has the right airplanes. Delta's transpac fleet skews big, right? They use the A350-900 today, which is good for trunk routes, although Delta's now going to go even bigger with the A350-1000, which is also a great airplane for that purpose.",
       "zh": "但不仅如此，因为美联航还拥有合适的机型。达美的跨太平洋机队偏大型化，对吧？他们目前使用的是 A350-900，这很适合主干航线，而且达美接下来还要引入更大的 A350-1000，对于这类航线来说它同样是极佳的机型。"
     },
     {
       "id": 64,
-      "start_sec": 733,
+      "start_sec": 732,
       "speaker": "Brett Snyder",
       "en": "But it makes it harder to open new, thinner routes, and the 787 is the better airplane for that kind of flying, as United has shown us. There's also the gateway issue: United is in San Francisco, that is the best Asian gateway, unquestionably.",
       "zh": "但这使得开辟新的、客流较薄的航线变得更加困难，而 787 才是执飞这类航线的更好机型，美联航已经向我们证明了这一点。此外还有门户枢纽的问题：美联航坐镇旧金山，毫无疑问，那是通往亚洲的最佳门户。"
     },
     {
       "id": 65,
-      "start_sec": 750,
+      "start_sec": 747,
       "speaker": "Brett Snyder",
       "en": "And Delta had to pick between Seattle and LA, and you know, as you say, there are reasons to think about either one, but the problem is that they haven't really been able to settle on either.",
       "zh": "而达美不得不在西雅图和洛杉矶之间做出选择，正如你所说，选哪一个都有各自的理由，但问题在于他们至今都没能真正把重心稳定在其中任何一个上。"
     },
     {
       "id": 66,
-      "start_sec": 761,
+      "start_sec": 757,
       "speaker": "Brian Sumers",
       "en": "No, but Brett, let me first respond to the whole airplane thing. I have learned that all these airline planners, they all want what they don't have. So you're right, United has the right airplane for many of these routes, but the 350, I hear, is better on others, especially routes that are a little bit farther.",
       "zh": "没错，但 Brett，让我先回应一下机型的问题。我发现所有这些航司的航线规划师，总是想要自己没有的东西。所以你说得对，美联航在很多航线上确实拥有合适的机型，但我听说 A350 在其他一些航线上表现更好，尤其是航程更远一点的航线。"
     },
     {
       "id": 67,
-      "start_sec": 780,
+      "start_sec": 778,
       "speaker": "Brian Sumers",
       "en": "We saw Air Canada go for the A350 as a sub-fleet for future orders because they have other things that they want to do in Asia. I suspect at United, Patrick Quayle would love some A350-1000s, but because of some drama with Rolls-Royce, he's probably not going to get them.",
       "zh": "我们看到加拿大航空在未来订单中选择了 A350 作为一个子机队，因为他们在亚洲还有其他的布局计划。我猜美联航的 Patrick Quayle 也会很想要一些 A350-1000，但由于和罗尔斯·罗伊斯之间的一些波折，他大概是拿不到了。"
     },
     {
       "id": 68,
-      "start_sec": 799,
+      "start_sec": 796,
       "speaker": "Brett Snyder",
       "en": "I don't disagree with that. Like I said, the A350-1000 is great for big routes, and really, Manila is the kind of route where you want something like that. United's running two 777-300ERs every day. I imagine Patrick would love that A350-1000 for that route, but at least it has an airplane that can do the flight.",
       "zh": "这一点我并不反对。就像我说的，A350-1000 非常适合大客流航线，而马尼拉确实就是那种你需要这种大飞机的航线。美联航每天用两班 777-300ER 执飞。我猜 Patrick 肯定很想用 A350-1000 来飞那条线，但至少美联航手里有能飞这条线的飞机。"
     },
     {
       "id": 69,
-      "start_sec": 818,
+      "start_sec": 817,
       "speaker": "Brett Snyder",
       "en": "But how would Delta do something like a Sapporo? It's just too much airplane, and it hasn't shown an interest in bringing the 330neos over from the Atlantic either, which maybe works, but I'm not sure that it's as good as the 787 for that purpose either.",
       "zh": "但达美要怎么去飞像札幌这样的航线呢？A350 的运力实在太大了，而且达美也没有表现出把 A330neo 从大西洋航线调过来的意愿——虽然这或许可行，但我也不确定它在这类航线上是否能像 787 那样好用。"
     },
     {
       "id": 70,
-      "start_sec": 834,
+      "start_sec": 832,
       "speaker": "Brian Sumers",
       "en": "Yeah, that's an interesting one, Brett. Delta has thus far preferred the A350, especially from Los Angeles. I don't know that they've ever said why; perhaps at some point we can ask Delta why they don't give the 330neo a go.",
       "zh": "是的，这确实是个有意思的问题，Brett。达美迄今为止一直偏爱 A350，尤其是从洛杉矶出发的航线。我不知道他们是否解释过原因；也许以后我们可以找机会问问达美，为什么不试试 A330neo。"
     },
     {
       "id": 71,
-      "start_sec": 848,
+      "start_sec": 847,
       "speaker": "Brian Sumers",
       "en": "As for Seattle, it did seem like Seattle would be the big winner when the Tokyo hub was dismantled. In addition to the long-standing Seattle to Narita flights, Delta added Beijing and Osaka in 2010.",
       "zh": "至于西雅图，当年东京枢纽被拆解时，西雅图看起来确实像是最大赢家。除了长期运营的西雅图至成田航线外，达美在 2010 年还新增了北京和大阪航线。"
@@ -660,14 +660,14 @@
     },
     {
       "id": 75,
-      "start_sec": 893,
+      "start_sec": 894,
       "speaker": "Brett Snyder",
       "en": "Okay, let me just get this straight: Delta has 10-year plans and works in...",
       "zh": "好吧，让我理一理：达美有十年规划，而且行事风格就像……"
     },
     {
       "id": 76,
-      "start_sec": 900,
+      "start_sec": 899,
       "speaker": "Brett Snyder",
       "en": "The Kremlin? Are you calling Delta communist? Is that happening right now?",
       "zh": "克里姆林宫？你是说达美是共产主义企业吗？这会儿就开始这么定性了吗？"
@@ -688,21 +688,21 @@
     },
     {
       "id": 79,
-      "start_sec": 924,
+      "start_sec": 923,
       "speaker": "Brett Snyder",
       "en": "The less obvious though, but maybe more impactful thing, is the reduction in China flying.",
       "zh": "而那个没那么明显、但影响或许更大的原因，则是中美航线运力的削减。"
     },
     {
       "id": 80,
-      "start_sec": 931,
+      "start_sec": 929,
       "speaker": "Brian Sumers",
       "en": "That is a big one, Brett. I got tired before the pandemic of tracking all these Chinese airlines that were flying to Los Angeles. And remember, they were selling lots of extremely cheap beyond connections behind these Chinese cities, so it wasn't just nonstop traffic.",
       "zh": "这确实是个大因素，Brett。疫情前我都懒得去数那些飞往洛杉矶的中国航司了。别忘了，他们当时还在中国这些门户城市之后销售大量极其廉价的中转联程机票，所以这不仅仅是直飞客流的问题。"
     },
     {
       "id": 81,
-      "start_sec": 949,
+      "start_sec": 947,
       "speaker": "Brett Snyder",
       "en": "Oh, exactly right, and they had so many seats. So check this out: in 2019, more than a quarter of all seats departing LAX for Asia were on a Chinese airline. And that doesn't include Hong Kong.",
       "zh": "没错，而且他们的座位数多得惊人。你看这个数据：2019 年，从洛杉矶飞往亚洲的所有座位中，有超过四分之一来自中国内地航司，这还不包括香港。"
@@ -723,98 +723,98 @@
     },
     {
       "id": 84,
-      "start_sec": 1000,
+      "start_sec": 1004,
       "speaker": "Brian Sumers",
       "en": "After the pandemic, it dropped Narita, Hong Kong, Beijing, and Shanghai. It also stopped flying to Buenos Aires and Sao Paulo, and those were partially a play for that Asia-South America traffic.",
       "zh": "疫情之后，美航停飞了成田、香港、北京和上海。它还停飞了布宜诺斯艾利斯和圣保罗，而这两条航线原本部分也是为了承接亚洲至南美的中转客流。"
     },
     {
       "id": 85,
-      "start_sec": 1015,
+      "start_sec": 1018,
       "speaker": "Brett Snyder",
       "en": "Yes, but—",
       "zh": "是的，但是——"
     },
     {
       "id": 86,
-      "start_sec": 1017,
+      "start_sec": 1020,
       "speaker": "Brian Sumers",
       "en": "Always a 'but' with you, Brett. What do you got?",
       "zh": "你总是要说“但是”，Brett。你又有什么发现？"
     },
     {
       "id": 87,
-      "start_sec": 1020,
+      "start_sec": 1023,
       "speaker": "Brett Snyder",
       "en": "Well, it's United. Because American shrunk back down to only serving Haneda, but United has backfilled, and that probably surprises a lot of people. In fact, it surprised me when I looked at the numbers.",
       "zh": "是美联航。因为美航缩减到只飞羽田，但美联航迅速补位了，这可能会让很多人感到惊讶。事实上，我自己看到数据时也吓了一跳。"
     },
     {
       "id": 88,
-      "start_sec": 1033,
+      "start_sec": 1035,
       "speaker": "Brett Snyder",
       "en": "When the pandemic hit, United had one daily to both Narita and Shanghai, and that was it. By fall of 2023, it had Haneda and Hong Kong in the mix alongside Narita. Shanghai returned in August of 2024, and then Beijing in May 2025.",
       "zh": "疫情刚爆发时，美联航在洛杉矶只保留了每天一班成田和一班上海，仅此而已。到了 2023 年秋季，除了成田，它又加入了羽田和香港。上海航线于 2024 年 8 月恢复，北京航线则在 2025 年 5 月恢复。"
     },
     {
       "id": 89,
-      "start_sec": 1050,
+      "start_sec": 1052,
       "speaker": "Brett Snyder",
       "en": "And does that sound familiar? It should, because it basically replaced American. And let me put it another way: in 2019, American and United combined had almost the same exact number of seats from LAX to Asia as in 2025. It's just that in 2019, American had three-quarters of those seats, and in 2025, United had three-quarters of them.",
       "zh": "这听起来是不是很耳熟？应该的，因为它基本上就是取代了美航的位置。换个说法：2019 年美航和美联航合计从洛杉矶飞往亚洲的座位数，与 2025 年几乎完全相同。只不过在 2019 年，美航占了其中的四分之三，而在 2025 年，美联航占了四分之三。"
     },
     {
       "id": 90,
-      "start_sec": 1071,
+      "start_sec": 1072,
       "speaker": "Brian Sumers",
       "en": "So it does make sense why Delta is making this move. We can assume that maybe it doesn't want to let United have two West Coast gateways to itself in very important cities. Delta has also been very focused on corporate sales, and I think it's possible that they're losing some share to United.",
       "zh": "所以达美做出这一举动确实合情合理。我们可以猜测，达美可能不想让美联航在两个极其重要的西海岸城市独占门户。达美一直非常重视商旅客户销售，我认为他们有可能正在把一部分市场份额输给美联航。"
     },
     {
       "id": 91,
-      "start_sec": 1091,
+      "start_sec": 1094,
       "speaker": "Brian Sumers",
       "en": "I sense under the surface there's a nice little rivalry between United and Delta—certainly not at the level of American and United, but we all know that the two airlines notice what each other do. That said, it seems they don't want to make any sort of feud public.",
       "zh": "我能感觉到水面之下，美联航和达美之间正暗暗较劲——当然还没到美航和美联航那种针锋相对的程度，但我们都知道这两家航司都在紧盯彼此的一举一动。不过话虽如此，他们似乎并不想把任何摩擦公开化。"
     },
     {
       "id": 92,
-      "start_sec": 1108,
+      "start_sec": 1115,
       "speaker": "Brian Sumers",
       "en": "Alison Sider of The Wall Street Journal earlier this month asked Andrew Nocella, United's Chief Commercial Officer, directly about the LA competition. I really found it interesting, Brett, that Nocella refused to engage, more or less.",
       "zh": "《华尔街日报》的 Alison Sider 本月早些时候直接就洛杉矶的竞争问题采访了美联航首席商务官 Andrew Nocella。Brett，我觉得很有意思的是，Nocella 基本拒绝正面接招。"
     },
     {
       "id": 93,
-      "start_sec": 1123,
+      "start_sec": 1131,
       "speaker": "Andrew Nocella",
       "en": "It has been a battleground, but so is New York, so is Chicago, so is San Francisco. Like, I feel we're in an incredibly competitive industry. The dynamics in LA are clearly at least four large US carriers with similar shares. I expect that to be true a year from now, five years from now, and 10 years from now.",
       "zh": "那里确实一直是兵家必争之地，但纽约也是，芝加哥也是，旧金山也是。我觉得我们身处一个竞争极其激烈的行业。洛杉矶的格局很明显，至少有四家大型美国航司占据着相近的市场份额。我预计一年后、五年后、甚至十年后依然如此。"
     },
     {
       "id": 94,
-      "start_sec": 1144,
+      "start_sec": 1153,
       "speaker": "Brian Sumers",
       "en": "Translation, of course: Delta's not going to win there, huh?",
       "zh": "言下之意当然就是：达美在那儿赢不了，对吧？"
     },
     {
       "id": 95,
-      "start_sec": 1148,
+      "start_sec": 1156,
       "speaker": "Brett Snyder",
       "en": "Sure, yeah. I mean, it's all coded, but yes, it is competitive, he is not lying about that. But on the other hand, there's Seattle, where, you know, there is now this growing pressure as you mentioned Alaska is now entering the long-haul market.",
       "zh": "没错，是的。我是说，这都是外交辞令，但那里的竞争确实很激烈，他这一点没说假话。但另一方面，还有西雅图，正如你提到的，随着阿拉斯加航空进军远程航线市场，那里的压力也越来越大。"
     },
     {
       "id": 96,
-      "start_sec": 1162,
+      "start_sec": 1170,
       "speaker": "Brett Snyder",
       "en": "And Delta's not just going to let Alaska have that market, but it just makes it tougher for Delta, and it's already a tough market for them. But the big selling point for Delta in the Seattle corporate market was that it could serve a company's full needs and Alaska couldn't, and that is quickly being eroded.",
       "zh": "达美当然不会白白把市场让给阿拉斯加航空，但这只会让达美的处境更加艰难，而西雅图对他们来说本就已经是个硬骨头了。过去达美在西雅图商旅市场的最大卖点，就是它能满足企业客户的全部出行需求，而阿拉斯加航空做不到，但这一优势正在迅速被侵蚀。"
     },
     {
       "id": 97,
-      "start_sec": 1180,
+      "start_sec": 1185,
       "speaker": "Brian Sumers",
       "en": "The numbers show that Seattle is by far Delta's worst-performing hub financially. So we looked back at Cirium for the last four quarters ending in March of this year...",
       "zh": "数据显示，西雅图无疑是达美财务表现最差的枢纽。因此我们回溯了 Cirium 截至今年三月为止的过去四个季度的数据……"
@@ -842,140 +842,140 @@
     },
     {
       "id": 101,
-      "start_sec": 1251,
+      "start_sec": 1249,
       "speaker": "Brett Snyder",
       "en": "Hong Kong stopped in 2018. Both Beijing and Narita ended with the pandemic, so it's a shell of what it used to be.",
       "zh": "香港航线在 2018 年停飞。北京和成田航线都在疫情期间结束了，所以它现在只是昔日规模的一个空壳。"
     },
     {
       "id": 102,
-      "start_sec": 1260,
+      "start_sec": 1256,
       "speaker": "Brian Sumers",
       "en": "So in Seattle, that leaves the big three corporate markets: those are Haneda, Incheon, Shanghai, plus Taipei. I assume the last one is probably about chipmakers, though it is a brutally competitive market with all three Taiwanese airlines also in that market.",
       "zh": "这样一来，西雅图就只剩下三大商旅市场：羽田、仁川、上海，外加一个台北。我猜台北航线大概是为了服务芯片制造商，不过那是个竞争极其残酷的市场，台湾的三家航司也都在飞。"
     },
     {
       "id": 103,
-      "start_sec": 1281,
+      "start_sec": 1277,
       "speaker": "Brian Sumers",
       "en": "Side note: why do they have three of them?",
       "zh": "顺便问一句：为什么台湾会有三家远程航司？"
     },
     {
       "id": 104,
-      "start_sec": 1284,
+      "start_sec": 1280,
       "speaker": "Brett Snyder",
       "en": "Oh, that would be a fascinating podcast: the Starlux-EVA dynamic of hate. Basically, it's a grudge, I think, is why there are three of them. But let's save that for another time.",
       "zh": "哦，那可真是能做一期精彩播客的话题：星宇航空和长荣航空之间的恩怨情仇。简单来说，我觉得就是因为家族恩怨才会有三家。不过这个我们留到以后再聊吧。"
     },
     {
       "id": 105,
-      "start_sec": 1299,
+      "start_sec": 1292,
       "speaker": "Brett Snyder",
       "en": "Taipei, I'm sure it's required for some of the big corporates, and fine, but it should be noted that is the one market Delta serves from Seattle in Asia that's not served from LA.",
       "zh": "台北航线我敢肯定是一些大企业客户的刚需，这没问题，但值得注意的是，它是达美在西雅图飞往亚洲的航线中，唯一一个洛杉矶没有直飞的市场。"
     },
     {
       "id": 106,
-      "start_sec": 1311,
+      "start_sec": 1303,
       "speaker": "Brett Snyder",
       "en": "Well, Delta also doesn't serve Incheon from LA, but, you know, joint venture partner Korean has a ton of service, even more when you include Asiana. Anyway, but now we have Delta adding Hong Kong from LA—just started last month—and then Manila starting next March. It does seem that LA is now the preferred gateway for new service.",
       "zh": "嗯，达美自己也不从洛杉矶飞仁川，但联营伙伴大韩航空在那里有大量航班，算上韩亚航空就更多了。不管怎样，现在达美在洛杉矶新增了香港航线——上个月刚开航——明年三月还将开通马尼拉航线。看起来洛杉矶现在确实成了达美新开亚洲航线的首选门户。"
     },
     {
       "id": 107,
-      "start_sec": 1333,
+      "start_sec": 1321,
       "speaker": "Brian Sumers",
       "en": "You did write on Cranky Flier, Brett, about how Delta has a gate advantage in Los Angeles for a little while thanks to construction that American is doing on its complex. So perhaps now is time to make the move.",
       "zh": "Brett，你之前在《Cranky Flier》上写过，由于美航正在对自己的航站楼设施进行施工，达美在洛杉矶暂时拥有登机口优势。所以也许现在正是出手的时机。"
     },
     {
       "id": 108,
-      "start_sec": 1347,
+      "start_sec": 1337,
       "speaker": "Brian Sumers",
       "en": "Hong Kong seems like a pretty obvious move since Delta doesn't serve it at all, and it is still an important financial and corporate destination. But Delta's only going to be flying it once a day, compared to United at twice, and then Delta does not have the beyond service.",
       "zh": "开通香港航线看起来是个顺理成章的选择，因为达美目前完全没有飞香港，而香港依然是重要的金融和商旅目的地。但达美每天只飞一班，相比之下美联航每天两班，而且达美在香港还没有延伸航线。"
     },
     {
       "id": 109,
-      "start_sec": 1365,
+      "start_sec": 1357,
       "speaker": "Brian Sumers",
       "en": "Let's talk about Manila though. Manila came before another major Asian financial destination, and that is Singapore. Why do you think Delta did that?",
       "zh": "不过我们来聊聊马尼拉吧。马尼拉竟然排在了另一个亚洲主要金融中心——新加坡之前。你觉得达美为什么会这么做？"
     },
     {
       "id": 110,
-      "start_sec": 1377,
+      "start_sec": 1369,
       "speaker": "Brett Snyder",
       "en": "It does seem a little surprising for a premium carrier like Delta, right? You'd think that's where they'd want to be. Manila is definitely less premium. But it is a huge market and Delta operates huge airplanes, so maybe that's why.",
       "zh": "对于达美这样主打高端定位的航司来说，这确实有点令人意外，对吧？你本以为新加坡才是他们想去的地方。马尼拉的高端客流显然少一些。但它是一个极其庞大的市场，而达美运营着大型宽体机，所以也许这就是原因。"
     },
     {
       "id": 111,
-      "start_sec": 1391,
+      "start_sec": 1382,
       "speaker": "Brett Snyder",
       "en": "It's bigger than anything in Asia except Tokyo and Seoul from LA, actually, so it is huge. Plus, in Singapore, you already have that issue of ample service on a very premium airline, Singapore Airlines.",
       "zh": "事实上，从洛杉矶出发，马尼拉是除东京和首尔之外亚洲最大的市场，规模非常惊人。此外，在新加坡航线上，你已经面临着一家顶级高端航司——新加坡航空——提供的充足运力竞争。"
     },
     {
       "id": 112,
-      "start_sec": 1405,
+      "start_sec": 1396,
       "speaker": "Brett Snyder",
       "en": "Manila has a less premium offering from Philippine, though it is trying to improve. So Delta probably sees an opportunity, especially since it can copy United, which only entered SFO-Manila in fall 2023 and has already gone double daily there, so there's clearly something there.",
       "zh": "而马尼拉航线上，菲律宾航空的高端产品相对没那么强，尽管它也在努力改进。所以达美可能看到了机会，尤其是它可以借鉴美联航的做法——美联航 2023 年秋季才开通旧金山至马尼拉航线，现在就已经加密到每天两班了，说明这个市场显然大有可为。"
     },
     {
       "id": 113,
-      "start_sec": 1425,
+      "start_sec": 1413,
       "speaker": "Brian Sumers",
       "en": "And let's remember, Delta has been in this market in the not-so-distant past. Manila was one of the last beyond-Tokyo flights to survive. It made it all the way up until the pandemic, so Delta clearly has some pretty good data on this one.",
       "zh": "而且别忘了，达美在不久前其实也飞过这个市场。马尼拉是东京以远航线中坚持到最后的几条之一。它一直运营到疫情爆发前，所以达美手里显然掌握着相当不错的市场数据。"
     },
     {
       "id": 114,
-      "start_sec": 1441,
+      "start_sec": 1433,
       "speaker": "Brett Snyder",
       "en": "Yeah, it was the last route to survive in the Tokyo hub. So, this wasn't supposed to be just about Delta and United on this episode, and we haven't said too much about American's strategy except for a little bit earlier. So let's talk about that.",
       "zh": "是的，它是东京枢纽最后一条停飞的航线。不过，这期节目本来不该只聊达美和美联航，我们除了前面稍微提了一句，还没怎么聊过美航的战略。那我们来聊聊美航吧。"
     },
     {
       "id": 115,
-      "start_sec": 1458,
+      "start_sec": 1447,
       "speaker": "Brian Sumers",
       "en": "American's strategy? In Asia? Are we sure about that? What do we have, 20 seconds?",
       "zh": "美航的战略？在亚洲？我们确定它有战略吗？我们还有多少时间，20 秒？"
     },
     {
       "id": 116,
-      "start_sec": 1464,
+      "start_sec": 1453,
       "speaker": "Brett Snyder",
       "en": "Go right ahead, knock it out.",
       "zh": "尽管说，20 秒搞定它。"
     },
     {
       "id": 117,
-      "start_sec": 1467,
+      "start_sec": 1455,
       "speaker": "Brian Sumers",
       "en": "Yeah, not so sure there's much of a strategy there. After American retreated from LA, as far as the transpacific operation, it has basically outsourced its Asia presence to JAL, kind of like how Delta had been doing with Korean.",
       "zh": "是啊，不太确定它那儿算不算有什么战略。在美航从洛杉矶撤退之后，就跨太平洋业务而言，它基本上是把亚洲市场外包给了日航，有点像达美之前对大韩航空的做法。"
     },
     {
       "id": 118,
-      "start_sec": 1483,
+      "start_sec": 1473,
       "speaker": "Brian Sumers",
       "en": "American flies to Tokyo from only DFW, JFK, and LA. It is going back into Chicago—it's replacing JAL on the O'Hare-Narita route next year. Other than that, American only does DFW to Incheon and Shanghai. That is it.",
       "zh": "美航目前只从达拉斯、纽约肯尼迪和洛杉矶飞往东京。明年它会重返芝加哥——接替日航执飞奥黑尔至成田航线。除此之外，美航就只剩达拉斯飞仁川和上海这两条线了。仅此而已。"
     },
     {
       "id": 119,
-      "start_sec": 1498,
+      "start_sec": 1494,
       "speaker": "Brett Snyder",
       "en": "Yeah, it's incredible, isn't it? It's amazing how little service there is. But also...",
       "zh": "是的，真是难以置信，对吧？它的亚洲航线少得惊人。但同时……"
     },
     {
       "id": 120,
-      "start_sec": 1500,
+      "start_sec": 1499,
       "speaker": "Brett Snyder",
       "en": "...the partnering thing. This confuses me, because as much as I dislike Delta's over-focus on Incheon, Delta and Korean together serve Incheon with 19 daily flights from 13 markets in the continental US. It is a big presence, so at least it provides a ton of opportunity to feed into Korean's network.",
       "zh": "……合作这件事让我很困惑，因为尽管我不喜欢达美过度押注仁川，但达美和大韩航空加起来每天有 19 班航班从美国本土 13 个市场飞往仁川。这是一个庞大的布局，至少为大韩航空的航线网络提供了大量的客流喂给机会。"
@@ -989,14 +989,14 @@
     },
     {
       "id": 122,
-      "start_sec": 1539,
+      "start_sec": 1538,
       "speaker": "Brett Snyder",
       "en": "But Narita is the connecting hub beyond Tokyo, that's how they build it. And if I'm American, I'm doing Phoenix, I'm thinking about Las Vegas and Portland. I'm probably even pondering Miami. It's probably too early, but I'd think about places like Austin down the line.",
       "zh": "但成田才是东京以远的中转枢纽，他们就是这么搭建网络的。如果我是美航，我会开菲尼克斯，我会考虑拉斯维加斯和波特兰，甚至可能会琢磨迈阿密。虽然现在可能还太早，但长远来看我还会考虑奥斯汀这样的地方。"
     },
     {
       "id": 123,
-      "start_sec": 1555,
+      "start_sec": 1554,
       "speaker": "Brett Snyder",
       "en": "But that requires investment, and I think American is very focused right now on trying to fix its revenue problem in the near term. This is not a short-term solution to that by going into a lot of these markets, but it would be a long-term strategy.",
       "zh": "但这需要投入，而我认为美航目前非常专注于在短期内解决其收入问题。进入这些市场并不是解决短期收入问题的方案，但它会是一项长期战略。"
@@ -1010,112 +1010,112 @@
     },
     {
       "id": 125,
-      "start_sec": 1596,
+      "start_sec": 1597,
       "speaker": "Brett Snyder",
       "en": "Wait, when did Ricky Bobby become a CEO of an airline? This is news. 'If you ain't first, you're last.' Anyway...",
       "zh": "等等，Ricky Bobby 什么时候成了一家航司的 CEO？这可真是新闻。“不是第一，就是垫底。”不过话说回来……"
     },
     {
       "id": 126,
-      "start_sec": 1606,
+      "start_sec": 1604,
       "speaker": "Brian Sumers",
       "en": "He's got jokes.",
       "zh": "他还挺会开玩笑。"
     },
     {
       "id": 127,
-      "start_sec": 1608,
+      "start_sec": 1606,
       "speaker": "Brett Snyder",
       "en": "Ones that almost make you laugh, but most people just laugh at you not laughing at my jokes. I think that's how it works. But that is the big three.",
       "zh": "那种差点把你逗笑的笑话，不过大多数人只是笑你被我的冷笑话冻住的样子。我想大概就是这样。好了，这就是三大航的情况。"
     },
     {
       "id": 128,
-      "start_sec": 1617,
+      "start_sec": 1615,
       "speaker": "Brett Snyder",
       "en": "Oh, and I guess we touched on Alaska. That's obviously the focus on Seattle in the future, mostly hitting big markets to start. We'll see what else they add. That one's pretty straightforward for now.",
       "zh": "哦，另外我们也提到了阿拉斯加航空。它未来的重心显然在西雅图，初期主要切入大市场。我们拭目以待它还会新增哪些航线。目前来看，它的路线图相当明确。"
     },
     {
       "id": 129,
-      "start_sec": 1629,
+      "start_sec": 1624,
       "speaker": "Brett Snyder",
       "en": "The only wildcard there is whether Alaska ends up in the American and Japan Airlines joint venture, because if it does—and by the way, it should—then that actually gives American more of a strategy and, of course, bolsters Alaska's position. But we don't know, we'll see about that.",
       "zh": "唯一的变数在于阿拉斯加航空最终是否会加入美航和日航的航线联营，因为如果它加入的话——顺便说一句，它确实应该加入——那实际上会让美航拥有更完整的战略，当然也会巩固阿拉斯加航空的地位。但现在还不确定，我们走着瞧。"
     },
     {
       "id": 130,
-      "start_sec": 1647,
+      "start_sec": 1641,
       "speaker": "Brian Sumers",
       "en": "I agree with you, Brett, but it seems you have forgotten about one very big competitor.",
       "zh": "我同意你的看法，Brett，但你似乎忘了一个非常大的竞争对手。"
     },
     {
       "id": 131,
-      "start_sec": 1654,
+      "start_sec": 1649,
       "speaker": "Brett Snyder",
       "en": "I did?",
       "zh": "我忘了吗？"
     },
     {
       "id": 132,
-      "start_sec": 1655,
+      "start_sec": 1649,
       "speaker": "Brian Sumers",
       "en": "Yep. Air Canada.",
       "zh": "是的。加拿大航空。"
     },
     {
       "id": 133,
-      "start_sec": 1656,
+      "start_sec": 1652,
       "speaker": "Brett Snyder",
       "en": "Oh, yeah, you're right. Sorry, Canadians, and I don't want to be canceled up there, so let me just add, 'Je suis desole.'",
       "zh": "哦，对，你说得对。抱歉了，加拿大的朋友们，我可不想在加拿大被抵制，所以我赶紧补一句：“Je suis désolé”（法语：我很抱歉）。"
     },
     {
       "id": 134,
-      "start_sec": 1664,
+      "start_sec": 1659,
       "speaker": "Brian Sumers",
       "en": "Congrats, Brett. It seems that you can speak enough French to be a CEO of a Canadian airline. But Air Canada does matter. It's an airline that serves 10 destinations in Asia from Vancouver, including new additions to Bangkok, Sapporo, and Singapore.",
       "zh": "恭喜你，Brett。看来你的法语水平已经够格去当一家加拿大航司的 CEO 了。不过加拿大航空确实不容忽视。它从温哥华出发飞往亚洲 10 个目的地，包括新开通的曼谷、札幌和新加坡航线。"
     },
     {
       "id": 135,
-      "start_sec": 1684,
+      "start_sec": 1679,
       "speaker": "Brian Sumers",
       "en": "And let's not forget, Air Canada serves five destinations from Toronto and two from Montreal. And before anybody interrupts us and says they're not really a competitor, let's remember they're not in the ANA-United transpacific joint venture.",
       "zh": "而且别忘了，加拿大航空还从多伦多飞往 5 个亚洲目的地，从蒙特利尔飞往 2 个。在有人打断我们说它不算真正竞争对手之前，请记住它并没有加入全日空与美联航的跨太平洋航线联营。"
     },
     {
       "id": 136,
-      "start_sec": 1701,
+      "start_sec": 1697,
       "speaker": "Brett Snyder",
       "en": "That's right, they're only in the Atlantic one and the transborder. But Air Canada, it's also a very different kind of market that they're serving. They have a lot fewer premium seats, and Canada's just a smaller market anyway.",
       "zh": "没错，它只加入了跨大西洋和美加跨境联营。但加拿大航空所服务的市场类型也大不相同。它的高端舱位少得多，而且加拿大本身市场规模也更小。"
     },
     {
       "id": 137,
-      "start_sec": 1715,
+      "start_sec": 1709,
       "speaker": "Brett Snyder",
       "en": "Let's put it this way: I went back into Cirium. This month, July 2026, Air Canada has seven or eight daily flights from Vancouver to Asia with just shy of 64,000 seats, about 10% of which are flatbeds.",
       "zh": "这么说吧：我又查了 Cirium 的数据。本月，也就是 2026 年 7 月，加拿大航空每天有 7 到 8 班从温哥华飞往亚洲的航班，总座位数略低于 6.4 万个，其中约 10% 是平躺商务舱座位。"
     },
     {
       "id": 138,
-      "start_sec": 1731,
+      "start_sec": 1722,
       "speaker": "Brett Snyder",
       "en": "From San Francisco, United has 15 daily flights with almost 141,000 seats, more than 18% of which are flatbeds. So yes, Air Canada matters and it's good to see them growing, but from a US perspective, this is going to appeal more to price-sensitive travelers, even though a Vancouver connection is not a bad way to go at all.",
       "zh": "而在旧金山，美联航每天有 15 班航班，近 14.1 万个座位，其中超过 18% 是平躺商务舱座位。所以是的，加拿大航空很重要，很高兴看到他们在增长，但从美国旅客的角度来看，它更吸引价格敏感型旅客，尽管经温哥华转机其实是个很不错的选择。"
     },
     {
       "id": 139,
-      "start_sec": 1754,
+      "start_sec": 1745,
       "speaker": "Brian Sumers",
       "en": "Not bad at all, Brett. I'm not convinced that people look at a map, but YVR is a very nice place to connect—the fastest way from North America to Asia. Also, Air Canada might be smaller in Vancouver than United is in San Francisco, but I have spoken a few times with Chief Commercial Officer Mark Galardo. I don't think he's done.",
       "zh": "一点也不差，Brett。我不确定大家平时看不看地图，但温哥华国际机场是个非常棒的中转地——从北美到亚洲最快的路径。此外，加拿大航空在温哥华的规模或许不如美联航在旧金山，但我和首席商务官 Mark Galardo 聊过几次，我觉得他的布局远未结束。"
     },
     {
       "id": 140,
-      "start_sec": 1776,
+      "start_sec": 1770,
       "speaker": "Brian Sumers",
       "en": "Plus, Air Canada has a different strategy than the US airlines. It likes the flatbed revenue and the US customers very much, but Air Canada is really making a play for Canada VFR traffic. Galardo is looking extremely carefully at immigration flows to Canada. Just want to remind you and our listeners that Canada still accepts immigrants and appreciates them.",
       "zh": "而且加拿大航空的战略与美国航司不同。它当然非常喜欢平躺商务舱的收益和美国客源，但加拿大航空真正发力的是加拿大的探亲访友（VFR）客流。Galardo 正在极其仔细地研究流向加拿大的移民潮。顺便提醒你和我们的听众，加拿大依然欢迎并接纳移民。"
@@ -1143,14 +1143,14 @@
     },
     {
       "id": 144,
-      "start_sec": 1840,
+      "start_sec": 1842,
       "speaker": "Brett Snyder",
       "en": "But Air Canada punches above its weight as well. It just serves a smaller market, it's just slightly different, but doing a great job with that. Delta has finally awakened from its slumber and is trying to play catch-up, but it might not have the fleet to actually get there.",
       "zh": "不过加拿大航空也展现出了超越其体量的实力。它只是服务的市场规模更小、定位略有不同，但做得非常出色。达美终于从沉睡中醒来，正试图迎头赶上，但它可能缺乏真正实现这一目标的机队。"
     },
     {
       "id": 145,
-      "start_sec": 1855,
+      "start_sec": 1856,
       "speaker": "Brett Snyder",
       "en": "Alaska has a very specific goal to serve Seattle, but it's all new, so we'll see how that develops. And American is, um, well, it's American.",
       "zh": "阿拉斯加航空有着非常明确的服务西雅图的目标，但这一切才刚刚起步，我们拭目以待它的发展。至于美航嘛……嗯，它就是美航。"

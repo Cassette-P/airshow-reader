@@ -32,3 +32,5 @@ env/
 .cache/
 scripts/_bench_*.py
 
+# Local Antigravity skills & customizations
+.agents/

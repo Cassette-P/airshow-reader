@@ -165,5 +165,50 @@ class TestAgentPrepBridge(unittest.TestCase):
         self.assertEqual(entry["published"], "2016-04-22T01:00:00Z")
 
 
+class TestChBQaGate(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="test_ch_b_qa_"))
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def _manifest(self, payloads: list[tuple[int, list[dict]]]) -> dict:
+        chunks = []
+        for i, (dur, segs) in enumerate(payloads):
+            p = self.tmp / f"chunk_{i:03d}.json"
+            p.write_text(json.dumps({"segments": segs}), encoding="utf-8")
+            chunks.append({"name": f"chunk_{i:03d}.mp3", "duration_sec": dur, "output_json_path": str(p)})
+        return {"chunks": chunks}
+
+    @staticmethod
+    def _seg(en: str, zh: str = "中文翻译", speaker: str = "Host A") -> dict:
+        return {"timestamp": "00:01", "speaker": speaker, "en": en, "zh": zh}
+
+    def test_empty_long_chunk_is_error_but_short_tail_is_fine(self):
+        busy = [self._seg("word " * 20)] * 20  # 400 words / 300s -> healthy density
+        manifest = self._manifest([(300, busy), (300, []), (13, [])])
+        errors, _ = agent_prep.qa_ch_b_chunks(manifest)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("chunk_001.mp3", errors[0])
+
+    def test_warnings_for_promo_non_cjk_guest_and_low_density(self):
+        segs = [
+            self._seg("Thanks to our sponsors, Plusgrade and SkyGo."),
+            self._seg("Normal sentence here.", zh="no chinese here"),
+        ] + [self._seg("filler words", speaker="Guest")] * 10
+        errors, warnings = agent_prep.qa_ch_b_chunks(self._manifest([(300, segs)]))
+        self.assertEqual(errors, [])
+        joined = "\n".join(warnings)
+        self.assertIn("sponsor/promo", joined)
+        self.assertIn("no CJK", joined)
+        self.assertIn("'Guest' speaker ratio", joined)
+        self.assertIn("low speech density", joined)
+
+    def test_clean_chunk_has_no_findings(self):
+        segs = [self._seg("this is a perfectly normal spoken sentence " * 2)] * 15
+        errors, warnings = agent_prep.qa_ch_b_chunks(self._manifest([(120, segs)]))
+        self.assertEqual((errors, warnings), ([], []))
+
+
 if __name__ == "__main__":
     unittest.main()

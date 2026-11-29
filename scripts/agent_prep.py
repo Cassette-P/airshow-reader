@@ -79,6 +79,7 @@ from pipeline.storage import (
     save_ch_b_cache,
 )
 from validate_data import run_validation
+from realign_timeline import realign_saved_episode
 
 AGENT_PREP_ROOT = PROJECT_ROOT / ".cache" / "agent_prep"
 
@@ -648,6 +649,61 @@ def cmd_prompt_ch_b(args) -> None:
         print(prompt_text)
 
 
+PROMO_RE = re.compile(
+    r"upgrade\.com|plusgrade|flytulsa|squarespace|betterhelp|ziprecruiter|audible\.com|"
+    r"promo code|use code|thanks to our sponsors?|brought to you by",
+    re.IGNORECASE,
+)
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+MIN_NONTRIVIAL_CHUNK_SEC = 45  # shorter chunks (e.g. trailing music) may legitimately be empty
+MAX_QA_WARNINGS_SHOWN = 20
+
+
+def qa_ch_b_chunks(manifest: dict) -> tuple[list[str], list[str]]:
+    """Deterministic, zero-LLM quality gate for Channel B chunk outputs.
+
+    Replaces the expensive 'have the model re-audit its own transcript' step: structural problems are
+    hard errors (re-transcribe only the offending chunk); softer signals are reported as warnings.
+    Timestamp precision is intentionally NOT checked here: `realign_timeline` re-derives start_sec.
+    """
+    errors: list[str] = []
+    warnings: list[str] = []
+    total_segs = 0
+    guest_segs = 0
+    for c in manifest.get("chunks", []):
+        name = c["name"]
+        dur = int(c["duration_sec"])
+        try:
+            obj = ChannelBOutput.model_validate(json.loads(Path(c["output_json_path"]).read_text(encoding="utf-8")))
+        except Exception as e:
+            errors.append(f"{name}: invalid JSON/schema ({e})")
+            continue
+        segs = obj.segments
+        if not segs:
+            if dur >= MIN_NONTRIVIAL_CHUNK_SEC:
+                errors.append(f"{name}: no segments for a {dur}s chunk (re-transcribe this chunk only)")
+            continue
+        words = sum(len(s.en.split()) for s in segs)
+        if dur >= MIN_NONTRIVIAL_CHUNK_SEC and words / dur < 1.0:
+            warnings.append(f"{name}: low speech density {words / dur:.2f} words/s (possible skipped content)")
+        for i, s in enumerate(segs):
+            total_segs += 1
+            if normalize_speaker(s.speaker).lower() == "guest":
+                guest_segs += 1
+            if not s.en.strip() or not s.zh.strip():
+                errors.append(f"{name}#{i}: empty en/zh")
+                continue
+            if not CJK_RE.search(s.zh):
+                warnings.append(f"{name}#{i}: zh has no CJK characters: {s.zh[:40]!r}")
+            if len(s.en.split()) > 70:
+                warnings.append(f"{name}#{i}: very long segment ({len(s.en.split())} words, rule is <=55)")
+            if PROMO_RE.search(s.en):
+                warnings.append(f"{name}#{i}: possible sponsor/promo read: {s.en[:60]!r}")
+    if total_segs and guest_segs / total_segs > 0.15:
+        warnings.append(f"'Guest' speaker ratio {guest_segs / total_segs:.0%} (>15%): check roster/show notes naming")
+    return errors, warnings
+
+
 def merge_ch_b_chunks(work_dir: Path) -> list[dict]:
     """Validate and merge all ch_b_chunks/chunk_XXX.json into .cache/ch_b/ and write ch_a_user_prompt.txt."""
     manifest_path = work_dir / "manifest.json"
@@ -672,6 +728,14 @@ def merge_ch_b_chunks(work_dir: Path) -> list[dict]:
         raise FileNotFoundError(
             f"Missing {len(missing_files)}/{len(chunks)} Channel B chunk JSON(s), first missing: {missing_files[0]}"
         )
+
+    qa_errors, qa_warnings = qa_ch_b_chunks(manifest)
+    for w in qa_warnings[:MAX_QA_WARNINGS_SHOWN]:
+        log("QA-WARN", w, show_id=show_id)
+    if len(qa_warnings) > MAX_QA_WARNINGS_SHOWN:
+        log("QA-WARN", f"... and {len(qa_warnings) - MAX_QA_WARNINGS_SHOWN} more warning(s).", show_id=show_id)
+    if qa_errors:
+        raise ValueError("Channel B QA failed:\n  - " + "\n  - ".join(qa_errors[:20]))
 
     all_raw_segments: list[dict] = []
     for c in chunks:
@@ -755,8 +819,9 @@ def finalize_episode(
     skip_links: bool = False,
     keep_audio: bool = False,
     skip_validate: bool = False,
+    realign: bool = True,
 ) -> Path:
-    """Validate Channel A JSON, resolve links, atomically save episode, clean audio, and run strict validation."""
+    """Validate Channel A JSON, resolve links, atomically save episode, realign timeline, clean audio, validate."""
     manifest_path = work_dir / "manifest.json"
     if not manifest_path.exists():
         raise FileNotFoundError(f"manifest.json not found in {work_dir}")
@@ -813,6 +878,13 @@ def finalize_episode(
     atomic_save_episode(show, episode_record)
     delete_ch_b_cache(show_id, guid)
 
+    if realign:
+        # Inline-audio transcription gets text right but start_sec drifts; re-derive times from the
+        # official TAL transcript or local ASR (reuses the still-present original.mp3; no cloud API).
+        done = realign_saved_episode(show, guid=guid, safe_guid=safe_guid, local_audio=work_dir / "original.mp3")
+        if not done:
+            log("WARN", "Timeline NOT realigned (see warning above); run scripts/realign_timeline.py later.", show_id=show_id)
+
     ep_path = DOCS_DATA_DIR / show_id / "episodes" / f"{safe_guid}.json"
 
     if not skip_validate:
@@ -844,6 +916,7 @@ def cmd_finalize(args, config: dict) -> None:
         skip_links=args.skip_links,
         keep_audio=args.keep_audio,
         skip_validate=args.skip_validate,
+        realign=not args.no_realign,
     )
 
 
@@ -902,6 +975,7 @@ def cmd_finalize_many(args, config: dict) -> None:
             skip_links=args.skip_links,
             keep_audio=args.keep_audio,
             skip_validate=args.skip_validate,
+            realign=not args.no_realign,
         )
 
 
@@ -989,6 +1063,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_fin.add_argument("--skip-links", action="store_true", default=False, help="Skip external reference link resolution")
     p_fin.add_argument("--keep-audio", action="store_true", default=False, help="Keep original.mp3 and chunks/*.mp3 after finalize")
     p_fin.add_argument("--skip-validate", action="store_true", default=False, help="Skip automatic validate_data.py --strict check")
+    p_fin.add_argument("--no-realign", action="store_true", default=False, help="Skip the zero-API timeline realignment step")
 
     # 6. prep-many
     p_pm = sub.add_parser("prep-many", help="Download and slice multiple '<show>:<target>' specs in one run")
@@ -1002,6 +1077,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_fm.add_argument("--skip-links", action="store_true", default=False, help="Skip external reference link resolution")
     p_fm.add_argument("--keep-audio", action="store_true", default=False, help="Keep original.mp3 and chunks/*.mp3 after finalize")
     p_fm.add_argument("--skip-validate", action="store_true", default=False, help="Skip automatic validate_data.py --strict check")
+    p_fm.add_argument("--no-realign", action="store_true", default=False, help="Skip the zero-API timeline realignment step")
 
     # 8. resolve-links
     p_rl = sub.add_parser("resolve-links", help="Resolve external verified links in-place for finalized work_dirs")
