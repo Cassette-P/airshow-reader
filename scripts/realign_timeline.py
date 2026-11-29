@@ -453,11 +453,11 @@ def realign_one(show: dict, ep_meta: dict, args, local_audio: Optional[Path] = N
 
 def realign_saved_episode(
     show: dict, guid: str, safe_guid: str, local_audio: Optional[Path] = None, source: str = "auto",
-    asr_model: str = "base.en", asr_device: str = "cpu",
+    asr_model: str = "base.en", asr_device: Optional[str] = None,
 ) -> bool:
     """Programmatic entry point used by agent_prep.finalize. Never raises on missing optional tooling."""
     args = argparse.Namespace(
-        source=source, asr_model=asr_model, asr_device=asr_device,
+        source=source, asr_model=asr_model, asr_device=asr_device or os.environ.get("ASR_DEVICE", "auto"),
         force_asr=False, dry_run=False, skip_validate=True,
     )
     ep_meta = {"guid": guid, "file": f"episodes/{safe_guid}.json"}
@@ -474,7 +474,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--episodes", nargs="+", required=True, help="Episode selectors: TAL number, GUID, or unique title substring")
     p.add_argument("--source", choices=["auto", "tal", "asr"], default="auto")
     p.add_argument("--asr-model", default="base.en", help="faster-whisper model (default: base.en)")
-    p.add_argument("--asr-device", default="cpu", choices=["cpu", "cuda", "auto"])
+    p.add_argument("--asr-device", default=os.environ.get("ASR_DEVICE", "auto"), choices=["cpu", "cuda", "auto"])
     p.add_argument("--force-asr", action="store_true", help="Ignore cached ASR words and re-run ASR")
     p.add_argument("--dry-run", action="store_true", help="Compute and print stats, do not write files")
     p.add_argument("--skip-validate", action="store_true", help="Skip the final validate_data.py --strict gate")
