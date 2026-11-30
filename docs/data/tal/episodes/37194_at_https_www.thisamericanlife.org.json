@@ -1,0 +1,2399 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "37194 at https://www.thisamericanlife.org",
+  "title": "479: Little War on the Prairie",
+  "pub_date": "2026-11-30T01:00:00Z",
+  "duration_sec": 3714,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/479/yVSrwbArTUG3EqGujy6V3CFQXN6gihxwHMmWr4n0yWg/479.mp3",
+  "summary_zh": "本期节目围绕美国地方记忆中的“集体失忆与历史洗白”这一母主题，揭开1862年明尼苏达州“美达战争”被长期掩盖的血腥过往。Prologue 中，Ira Glass 与记者 John Biewen 从后者的童年切入：尽管成长于关注种族正义的开明家庭，他在故乡曼凯托却从未听说市中心曾发生美国史上最大规模的公开绞刑。Act One 里，他与达科他族学者 Gwen Westerman 重访多处遗迹，还原白人政府与商人 Henry Sibley 如何通过债务陷阱与欺诈条约将达科他人逼入饥荒绝境并引爆战火。Act Two 则回溯惨烈的双向杀戮、无辜平民遭驱逐的死亡行军与38人绞刑，借 Mary Wingerd 的研究剖析当地用浪漫神话掩盖暴力的根源，并见证150周年时达科他后裔重返故土。",
+  "key_takeaways_zh": [
+    "Prologue（主持人 Ira Glass 与记者 John Biewen）：在明尼苏达州曼凯托开明家庭长大的 John Biewen 成年后才惊觉，自己童年常去玩耍的市中心曾发生过处决38名达科他战士的美国史上最大规模绞刑，而整个家乡对此集体失忆。",
+    "Act One（记者 John Biewen）：John Biewen 与同样定居曼凯托却起初对这段过往不知情的达科他族教授 Gwen Westerman 结伴寻访历史现场，揭开联邦政府与毛皮商人 Henry Sibley 如何以债务圈套和阴阳条约榨干达科他人土地与生计、最终引爆战争的前因。",
+    "Act Two（记者 John Biewen）：回溯1862年战火中的平民屠杀、针对无辜达科他妇孺的强制驱逐与曼凯托公开绞刑，结合历史学家 Mary Wingerd 的视角剖析明尼苏达州刻意抹除血腥记忆的根源，并在战争150周年之际见证达科他族人跨越州界重返故土。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 1,
+      "title_zh": "Prologue: 故乡失忆",
+      "summary_zh": "主持人 Ira Glass 与记者 John Biewen 探讨明尼苏达州对自身历史的诡异沉默。在曼凯托长大的 John Biewen 尽管从小接受关注种族不公的家庭教育，却直到离开家乡多年后才得知，儿时常骑车路过的市中心曾在1862年圣诞节次日公开绞死38名达科他战士。",
+      "quote_en": "And the place where that hanging happened, it's right in the heart of downtown."
+    },
+    {
+      "start_sec": 245,
+      "title_zh": "Act One: 隐秘的伤痕",
+      "summary_zh": "Act One 开启，John Biewen 回到曼凯托会合达科他族大学教授 Gwen Westerman。Gwen 讲述自己二十年前搬来任教时同样对当地历史一无所知，直到1993年偶然路过绞刑纪念现场时莫名崩溃痛哭，才从叔父口中得知家族先辈正是当年参战与阵亡的达科他领袖。",
+      "quote_en": "See, I grew up in Mankato, a white kid, knowing next to nothing about the bloody history that happened beneath my feet."
+    },
+    {
+      "start_sec": 757,
+      "title_zh": "债务陷阱与欺诈条约",
+      "summary_zh": "两人探访条约签署地博物馆并与历史学家 Mary Wingerd 交流，揭露 Thomas Jefferson 早在1803年便提出利用赊账迫使原住民割地的策略。深陷毛皮贸易债务的未来州长 Henry Sibley 背叛达科他挚友，在1851年条约签署后诱骗酋长签下附加文件，将绝大部分首付款直接划入白人商人囊中。",
+      "quote_en": "Because of his financial difficulties, he really played the Dakota people false."
+    },
+    {
+      "start_sec": 1339,
+      "title_zh": "饥荒绝境与吃草羞辱",
+      "summary_zh": "到1862年8月，白人移民数量暴增，被挤压在狭长保留地内的达科他人因前一年歉收与联邦年金粮款迟迟未到而陷入绝境，孩童甚至因饥饿吞食未熟野果致死。面对求援的达科他男子，冷血的杂货商 Andrew Myrick 竟拒绝放粮并羞辱道“让他们去吃草吧”，彻底点燃了积压已久的怒火。",
+      "quote_en": "And he said to let them eat grass. He considered them basically like livestock."
+    },
+    {
+      "start_sec": 1581,
+      "title_zh": "明知必败的悲壮演说",
+      "summary_zh": "四名年轻猎人在阿克顿农场枪杀五名白人定居者后，主战派青年深夜聚集在酋长 Little Crow（Taoyateduta）家中要求全面开战。曾到访华盛顿特区的 Little Crow 深知白人兵力如遮天蝗虫般不可战胜，但在被骂作懦夫后发表了悲壮演说，决定带领族人奔赴注定毁灭的战场。",
+      "quote_en": "Taoyateduta is not a coward. He will die with you."
+    },
+    {
+      "start_sec": 1823,
+      "title_zh": "Act Two: 战火与屠杀",
+      "summary_zh": "Act Two 开启，还原持续36天的惨烈冲突：达科他战士攻袭下苏族代理处，射杀商人 Andrew Myrick 并在其口中塞满青草，随后沿河谷袭击手无寸铁的农户，造成至少四百名白人平民丧生。与此同时，许多反战的达科他人并未参与杀戮，如痛失爱女的妇女 Snana 便冒死藏匿并保护了白人少女俘虏。",
+      "quote_en": "The Dakota people were victims big time. And, but most of the people who died were victims as well."
+    },
+    {
+      "start_sec": 2522,
+      "title_zh": "童年公园里的袋鼠法庭",
+      "summary_zh": "战争平息后，大批未参战的达科他妇孺轻信 Henry Sibley 的保护承诺而投降，却被押赴斯内林堡集中营并流放至南达科他州，数百人沿途惨死。John Biewen 站在儿时常去烤棉花糖的西布利公园（Sibley Park）河畔，震惊地意识到这里正是当年 Sibley 私设“袋鼠法庭”五分钟草率判处303人死刑的关押营地，最终经 Abraham Lincoln 复核缩减为38人执行绞刑。",
+      "quote_en": "For me and most people in Mankato, this was just Sibley Park. That's right, Sibley Park."
+    },
+    {
+      "start_sec": 2866,
+      "title_zh": "公关洗白与浪漫神话",
+      "summary_zh": "历史学家 Mary Wingerd 解释了明尼苏达州为何在战后迅速对1862年的暴行闭口不谈：当地政商精英意识到血腥冲突是极糟的公关形象，会吓退潜在的白人移民。于是整个州用《海华沙之歌》式的“高贵野蛮人”浪漫传说和黄油包装上的印第安少女符号取代了真实历史。",
+      "quote_en": "How will we encourage people to come to Minnesota if they think they're going to be scalped the minute they step out of their cabin?"
+    },
+    {
+      "start_sec": 3191,
+      "title_zh": "跨越百年的重返故土",
+      "summary_zh": "在战争爆发150周年之际，达科他族后裔在南达科他州与明尼苏达州交界处举行象征性的徒步返乡仪式，而时任州长 Mark Dayton 也正式宣布当天为纪念与和解日，公开谴责1862年的灭绝与驱逐令。Gwen Westerman 坦言这份迟来百年的官方承认让她感受到意想不到的释然与慰藉。",
+      "quote_en": "What we want is acknowledgment that this happened."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "Little House on the Prairie",
+      "meaning_zh": "美剧及同名小说《草原上的小屋》",
+      "note_zh": "美国家喻户晓的西部拓荒温情经典，节目借用曼凯托在该剧中的频繁出镜并化用为单集标题 Little War on the Prairie，辛辣反讽田园牧歌叙事对原住民血泪史的遮蔽。",
+      "start_sec": 278
+    },
+    {
+      "term": "in hock",
+      "meaning_zh": "负债累累，欠下巨债",
+      "note_zh": "地道美式俚语，原指把财物押在当铺里，文中生动揭示了从达科他猎人到白人经理层层赊账、被毛皮公司债务死死套牢的经济困局。",
+      "start_sec": 1002
+    },
+    {
+      "term": "play someone false",
+      "meaning_zh": "背叛、欺骗某人，辜负信任",
+      "note_zh": "带文学色彩的英语惯用语，比普通欺骗更强调对原有交情与信赖的背刺，精准概括了 Henry Sibley 为清偿自身债务而算计达科他朋友的行径。",
+      "start_sec": 1027
+    },
+    {
+      "term": "dole out",
+      "meaning_zh": "（小气、零星地）按份发放、施舍",
+      "note_zh": "常用于救济金或配给物资的分批派发，暗含上位者把控资源、居高临下拨付的意味，与达科他人原本期待的一次性付清（lump sum）形成鲜明对比。",
+      "start_sec": 1088
+    },
+    {
+      "term": "double-dealing",
+      "meaning_zh": "两面三刀，欺诈行径",
+      "note_zh": "源自牌桌作弊意象的习语，指表面守信实则暗中算计的双面手法，文中指白人官员与商人在条约谈判中篡改条款、阴阳文本的恶劣操弄。",
+      "start_sec": 2038
+    },
+    {
+      "term": "Trail of Tears",
+      "meaning_zh": "“血泪之路”（原住民强制迁徙的死亡行军）",
+      "note_zh": "美国历史核心典故，原指19世纪30年代切罗基等部族被迫西迁的惨剧，记者借“微缩版血泪之路”形容1,700名无辜达科他平民沿河押解途中遭暴民袭击的苦难。",
+      "start_sec": 2407
+    },
+    {
+      "term": "kangaroo court",
+      "meaning_zh": "“袋鼠法庭”，无视正当程序的私设法庭",
+      "note_zh": "源自19世纪美国拓荒时期的法律俚语，讽刺审判像袋鼠跳跃般越过证据与辩护程序，文中指 Sibley 不准达科他战俘聘请律师、短短五分钟便判处死刑的军法审判。",
+      "start_sec": 2564
+    },
+    {
+      "term": "clam up",
+      "meaning_zh": "守口如瓶，闭口不谈",
+      "note_zh": "极具画面感的美式口语短语，比喻像蛤蜊紧紧闭壳一样突然噤声，讽刺明尼苏达州人为维护招揽移民的公关形象而对1862年惨案集体失语。",
+      "start_sec": 2889
+    },
+    {
+      "term": "on the books",
+      "meaning_zh": "仍载于法典之中，法律条文上依然有效",
+      "note_zh": "常见美国法律与公共政策表达，指1863年国会将达科他人驱逐出明尼苏达州的法案至今仍未从联邦法典中正式废除，凸显历史创伤在制度层面的延续。",
+      "start_sec": 3164
+    }
+  ],
+  "references": [
+    {
+      "title": "To Kill a Mockingbird（《杀死一只知更鸟》）",
+      "creator": "Harper Lee",
+      "category": "book",
+      "note_zh": "记者 John Biewen 提及父亲在高中英语课教授这部经典反种族不公小说，借此反衬自己成长过程中唯独对脚下的原住民历史一无所知。",
+      "start_sec": 132,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/1408193/"
+        }
+      ]
+    },
+    {
+      "title": "Little House on the Prairie（《草原上的小屋》）",
+      "creator": "Laura Ingalls Wilder / NBC",
+      "category": "media",
+      "note_zh": "Gwen Westerman 提及这部拓荒题材经典剧集常出现曼凯托镇，与节目主题形成强烈反差，揭示大众流行文化对1862年战事的遗忘。",
+      "start_sec": 278,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Little_House_on_the_Prairie"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://movie.douban.com/subject/21349736/"
+        }
+      ]
+    },
+    {
+      "title": "Mni Sota Makoce: The Land of the Dakota",
+      "creator": "Gwen Westerman, Bruce White",
+      "category": "book",
+      "note_zh": "受访学者 Gwen Westerman 合著的明尼苏达州达科他人历史专著，凝聚了她发现家族与曼凯托渊源后的深入研究成果。",
+      "start_sec": 500,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://www.amazon.com/gp/product/0873518691/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0873518691"
+        },
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mni_Sota_Makoce:_The_Land_of_the_Dakota"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/15805370-mni-sota-makoce"
+        }
+      ]
+    },
+    {
+      "title": "North Country: The Making of Minnesota",
+      "creator": "Mary Wingerd",
+      "category": "book",
+      "note_zh": "受访历史学家 Mary Wingerd 撰写的明尼苏达州建州与“美达战争”权威史著，节目多次援引其对毛皮贸易及战后历史洗白的剖析。",
+      "start_sec": 929,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://www.amazon.com/gp/product/0816648689/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0816648689"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/7785470-north-country"
+        }
+      ]
+    },
+    {
+      "title": "The Song of Hiawatha（《海华沙之歌》）",
+      "creator": "Henry Wadsworth Longfellow",
+      "category": "book",
+      "note_zh": "节目指出明尼苏达州多处地名源自这部浪漫化塑造“高贵野蛮人”的叙事长诗，被当地用来替代真实的1862年血腥冲突记忆。",
+      "start_sec": 2955,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/211918714-the-song-of-hiawatha"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/3231038/"
+        }
+      ]
+    },
+    {
+      "title": "Scene on Radio",
+      "creator": "John Biewen",
+      "category": "media",
+      "note_zh": "本期记者 John Biewen 在杜克大学纪实研究中心主持并制作的叙事播客，片尾由主持人 Ira Glass 向听众专门推荐。",
+      "start_sec": 3581,
+      "links": [
+        {
+          "source": "podcast_site",
+          "label": "播客官网",
+          "url": "http://www.sceneonradio.org/"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 1,
+      "speaker": "Ira Glass",
+      "en": "So John, you're from Minnesota, right?",
+      "zh": "所以John，你是明尼苏达州人，对吧？"
+    },
+    {
+      "id": 2,
+      "start_sec": 2,
+      "speaker": "John Biewen",
+      "en": "I am from Minnesota.",
+      "zh": "对，我是明尼苏达州人。"
+    },
+    {
+      "id": 3,
+      "start_sec": 3,
+      "speaker": "Ira Glass",
+      "en": "John Biewen's a public radio guy, makes documentaries. And he says growing up in Minnesota, there was a way that people usually talked about the history of the state.",
+      "zh": "John Biewen是做公共广播的，拍过不少纪录片。他说在明尼苏达州长大的过程中，人们聊起本州历史时，往往都有一套固定的说法。"
+    },
+    {
+      "id": 4,
+      "start_sec": 11,
+      "speaker": "John Biewen",
+      "en": "And it's often told in a kind of light and self-deprecating way that Northern Europeans came over, and they kind of staggered out onto the tundra and said, 'Oh, this kind of reminds us of home.'",
+      "zh": "大家通常会用一种轻松甚至带点自嘲的口吻讲：北欧人漂洋过海来到这儿，晃晃悠悠地踏上冻原，然后说：“哎哟，这儿跟老家还挺像的。”"
+    },
+    {
+      "id": 5,
+      "start_sec": 24,
+      "speaker": "John Biewen",
+      "en": "And they didn't kind of know enough to keep going to some more pleasant place, and so they built their sod huts and laid out their farms.",
+      "zh": "他们也不知道再往前走走，去个更宜居的地方，于是就地搭起草皮屋，开垦起了农场。"
+    },
+    {
+      "id": 6,
+      "start_sec": 33,
+      "speaker": "John Biewen",
+      "en": "Sometimes there's an, 'Oh, by the way, Indians were here when we got here.' It's either an afterthought or it doesn't come up at all.",
+      "zh": "偶尔还会补上一句：“哦对了，我们来的时候印第安人就在这儿了。”这事儿要么是顺嘴一提，要么干脆只字不提。"
+    },
+    {
+      "id": 7,
+      "start_sec": 42,
+      "speaker": "John Biewen",
+      "en": "And there was always a sense, too, growing up in a place like Southern Minnesota, that nothing had ever happened there.",
+      "zh": "而且在明尼苏达州南部这样的地方长大，你总会有一种感觉，仿佛这片土地上从来没发生过什么大事。"
+    },
+    {
+      "id": 8,
+      "start_sec": 48,
+      "speaker": "Ira Glass",
+      "en": "Which, John points out, is completely weird. Southern Minnesota, he's learned since he grew up there, was the location of one of the major wars with the Plains Indians, the U.S.-Dakota War.",
+      "zh": "但John指出，这其实非常荒谬。长大后他才了解到，明尼苏达州南部正是美国与平原印第安人之间重大战争之一——美达科他战争的发生地。"
+    },
+    {
+      "id": 9,
+      "start_sec": 59,
+      "speaker": "Ira Glass",
+      "en": "Happened during the same period as the Civil War. More people died in that war than died at Little Bighorn or Wounded Knee.",
+      "zh": "这场战争与美国南北战争同期爆发。死于这场战争的人数，比小大角战役或伤膝河大屠杀还要多。"
+    },
+    {
+      "id": 10,
+      "start_sec": 65,
+      "speaker": "Ira Glass",
+      "en": "In fact, John's own hometown, Mankato, was the site of the largest mass execution in U.S. history of Dakota warriors.",
+      "zh": "事实上，John自己的家乡曼凯托，正是美国历史上规模最大的一次集体处决达科他战士的发生地。"
+    },
+    {
+      "id": 11,
+      "start_sec": 73,
+      "speaker": "Ira Glass",
+      "en": "38 of them were hanged by the order of Abraham Lincoln a little more than 150 years ago, the day after Christmas, 1862.",
+      "zh": "150多年前，也就是1862年圣诞节的第二天，经Abraham Lincoln下令，其中38名战士被处以绞刑。"
+    },
+    {
+      "id": 12,
+      "start_sec": 81,
+      "speaker": "John Biewen",
+      "en": "And the place where that hanging happened, it's right in the heart of downtown. I would have hung out at the mall not far from there, a few blocks down the street.",
+      "zh": "而行刑的地点就在市中心最繁华的地段。我以前常去离那儿不远、隔着几个街区的购物中心闲逛。"
+    },
+    {
+      "id": 13,
+      "start_sec": 91,
+      "speaker": "John Biewen",
+      "en": "I would have ridden past that spot on my way to, you know, Pizza Hut with my buddies, who knows how many times, and never, it just never, I didn't hear about it.",
+      "zh": "我和哥们儿去必胜客的路上，骑车经过那个地方不知道多少回，可我从来没有，真的从来没有听说过这件事。"
+    },
+    {
+      "id": 14,
+      "start_sec": 101,
+      "speaker": "Ira Glass",
+      "en": "He says he doesn't remember it being taught in school, or being mentioned at all his entire childhood by anybody. Even though this war is arguably the biggest event in the state's history.",
+      "zh": "他说自己完全不记得学校里教过这段历史，整个童年时期也没听任何人提起过。尽管这场战争可以说是该州历史上最重大的事件。"
+    },
+    {
+      "id": 15,
+      "start_sec": 111,
+      "speaker": "Ira Glass",
+      "en": "It paved the way for Minnesota to become the place it is today, led directly to all the Dakota being kicked off their own land and expelled from the state, under conditions that killed hundreds of them.",
+      "zh": "它为明尼苏达州成为今天的模样铺平了道路，并直接导致所有达科他族人被赶出自己的家园、驱逐出该州，过程中有数百人因此丧生。"
+    },
+    {
+      "id": 16,
+      "start_sec": 122,
+      "speaker": "John Biewen",
+      "en": "And, you know, if anybody should have heard about it, it should have been me. My parents were, you know, they worked on the McGovern campaign, they admired Martin Luther King.",
+      "zh": "说真的，如果谁最该听说过这件事，那一定是我。我父母当年参与过McGovern的竞选活动，他们非常敬仰Martin Luther King。"
+    },
+    {
+      "id": 17,
+      "start_sec": 132,
+      "speaker": "John Biewen",
+      "en": "My dad was a high school English teacher who taught To Kill a Mockingbird, and every Sidney Poitier movie that came on TV they would sit us down and watch it. You know, I was raised to have a social...",
+      "zh": "我爸是高中英语老师，教过《杀死一只知更鸟》；电视上只要播Sidney Poitier的电影，他们就会叫我们坐下来一起看。我从小就被教育要有社会……"
+    },
+    {
+      "id": 18,
+      "start_sec": 143,
+      "speaker": "John Biewen",
+      "en": "You know, look, I went on to be a public radio reporter, right?",
+      "zh": "你看，我后来还成了公共广播记者，对吧？"
+    },
+    {
+      "id": 19,
+      "start_sec": 147,
+      "speaker": "Ira Glass",
+      "en": "I was going to say, really, how did you end up in public broadcasting? Okay.",
+      "zh": "我正想说呢，难怪你最后进了公共广播行业，这下说得通了。"
+    },
+    {
+      "id": 20,
+      "start_sec": 152,
+      "speaker": "John Biewen",
+      "en": "I was raised to be aware of the nation's racial injustices.",
+      "zh": "我从小就被教导要关注这个国家的种族不公问题。"
+    },
+    {
+      "id": 21,
+      "start_sec": 157,
+      "speaker": "Ira Glass",
+      "en": "Mm-hmm.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 22,
+      "start_sec": 158,
+      "speaker": "John Biewen",
+      "en": "It's just that they all happened, you know, someplace else. Not in Minnesota.",
+      "zh": "只不过那些事好像都发生在别的地方，而不是明尼苏达州。"
+    },
+    {
+      "id": 23,
+      "start_sec": 171,
+      "speaker": "Ira Glass",
+      "en": "For the last 17 years, John's lived down South, in North Carolina. And he says that at some point, the contrast in how people saw their own history down South really hit him.",
+      "zh": "过去17年里，John一直住在南方的北卡罗来纳州。他说在某个时刻，南方人看待自身历史的方式与家乡的巨大反差，深深触动了他。"
+    },
+    {
+      "id": 24,
+      "start_sec": 180,
+      "speaker": "John Biewen",
+      "en": "Not that people down South are, you know, sitting around reminiscing about Stonewall Jackson all day long. I mean, that's really not the case.",
+      "zh": "倒不是说南方人整天坐在一起缅怀Stonewall Jackson，实际情况并非如此。"
+    },
+    {
+      "id": 25,
+      "start_sec": 188,
+      "speaker": "John Biewen",
+      "en": "But there is a general and pervasive understanding in the South that something very big happened in the 1860s that shaped the place right up to the present. And that's what's missing in Minnesota.",
+      "zh": "但在南方，人们普遍且深刻地意识到，19世纪60年代发生过一件大事，它塑造了这片土地直至今日的面貌。而这正是明尼苏达州所缺失的。"
+    },
+    {
+      "id": 26,
+      "start_sec": 206,
+      "speaker": "Ira Glass",
+      "en": "So a while back, John Biewen started traveling around the state with two questions. First, what exactly happened back in 1862?",
+      "zh": "于是前段时间，John Biewen带着两个问题开始在全州各地走访。第一，1862年究竟发生了什么？"
+    },
+    {
+      "id": 27,
+      "start_sec": 215,
+      "speaker": "John Biewen",
+      "en": "And second, why don't we talk about it? Why haven't we kind of internalized this story in Minnesota into our understanding of the place?",
+      "zh": "第二，为什么我们不谈论这件事？为什么明尼苏达州的人没有把这段历史内化为我们对这片土地的认知？"
+    },
+    {
+      "id": 28,
+      "start_sec": 223,
+      "speaker": "Ira Glass",
+      "en": "And so today, the week after Thanksgiving, we bring you this story of Indians and settlers. I found so many of the details of what John learned to be completely surprising, maybe you will too.",
+      "zh": "因此在感恩节过后的这一周，我们为您带来这个关于印第安人与定居者的故事。John调查到的许多细节都让我大吃一惊，或许您也会有同感。"
+    },
+    {
+      "id": 29,
+      "start_sec": 236,
+      "speaker": "Ira Glass",
+      "en": "From WBEZ Chicago, it is This American Life. Stay with us.",
+      "zh": "这里是来自WBEZ Chicago的《This American Life》，精彩内容稍后继续。"
+    },
+    {
+      "id": 30,
+      "start_sec": 245,
+      "speaker": "Ira Glass",
+      "en": "So now, I turn things over to John Biewen.",
+      "zh": "现在，我把话筒交给John Biewen。"
+    },
+    {
+      "id": 31,
+      "start_sec": 250,
+      "speaker": "John Biewen",
+      "en": "In setting out to understand what happened in Southern Minnesota in 1862, I called up Gwen Westerman. She agreed to spend a few days with me driving around the state to the spots where it all occurred, so I could tell the story here on the radio.",
+      "zh": "为了弄清楚1862年明尼苏达州南部究竟发生了什么，我联系了Gwen Westerman。她同意花几天时间陪我开车走访全州各地的历史遗迹，好让我能在广播里把这个故事讲出来。"
+    },
+    {
+      "id": 32,
+      "start_sec": 264,
+      "speaker": "John Biewen",
+      "en": "We meet up in Mankato. I grew up there, but haven't lived there for 30 years. She's lived and taught there for the last 20 years.",
+      "zh": "我们在曼凯托碰面。我在那儿长大，但已经离开30年了；而她过去20年一直住在那里教书。"
+    },
+    {
+      "id": 33,
+      "start_sec": 272,
+      "speaker": "Gwen Westerman",
+      "en": "More people probably know about the town of Mankato than realize it.",
+      "zh": "知道曼凯托这个小镇的人，可能比他们自己意识到的还要多。"
+    },
+    {
+      "id": 34,
+      "start_sec": 276,
+      "speaker": "John Biewen",
+      "en": "That's us, in Gwen's SUV.",
+      "zh": "这就是我们俩，坐在Gwen的SUV里。"
+    },
+    {
+      "id": 35,
+      "start_sec": 278,
+      "speaker": "Gwen Westerman",
+      "en": "Because in the television series Little House on the Prairie, the Ingalls family lived in Walnut Grove, and whenever Ma and Pa wanted to get away from the kids, they came to Mankato.",
+      "zh": "因为在电视剧《草原小屋》里，Ingalls一家住在核桃林，每当Ma和Pa想甩开孩子们清静一下时，就会来曼凯托。"
+    },
+    {
+      "id": 36,
+      "start_sec": 292,
+      "speaker": "John Biewen",
+      "en": "Gwen's an English professor at Minnesota State University in Mankato, and a member of the Dakota tribe. She's in her 50s, like me.",
+      "zh": "Gwen是明尼苏达州立大学曼凯托分校的英语教授，也是达科他部落的一员。她和我一样，都是五十多岁。"
+    },
+    {
+      "id": 37,
+      "start_sec": 300,
+      "speaker": "John Biewen",
+      "en": "She grew up in Kansas, part of the Dakota diaspora. A lot of her family was banished from Minnesota after the 1862 war. Not that she's always known that herself.",
+      "zh": "她在堪萨斯州长大，是达科他流散群体的一员。1862年战争后，她的许多家人被驱逐出了明尼苏达州。不过她自己也并不是一直都知道这些。"
+    },
+    {
+      "id": 38,
+      "start_sec": 311,
+      "speaker": "John Biewen",
+      "en": "See, I grew up in Mankato, a white kid, knowing next to nothing about the bloody history that happened beneath my feet. Gwen got a teaching job and moved to Mankato, also knowing nothing about that history. She found out later that some older people in her family did know.",
+      "zh": "你看，我在曼凯托长大，作为一个白人孩子，我对脚下这片土地曾经发生的血腥历史几乎一无所知。Gwen找到了一份教职搬到曼凯托时，同样对那段历史毫无概念。她后来才发现，家里的一些长辈其实是知道的。"
+    },
+    {
+      "id": 39,
+      "start_sec": 328,
+      "speaker": "Gwen Westerman",
+      "en": "And when I took the job here at MSU, my father and my uncle would say, well, hmm, we'll see how long you last there. But they never did explain why they had questions about whether I would stay here or not.",
+      "zh": "当我接下明尼苏达州立大学这份工作时，我父亲和叔叔总是说：“嗯，我们走着瞧，看你在那儿能待多久。”但他们从来没有解释过，为什么会怀疑我能不能留在这里。"
+    },
+    {
+      "id": 40,
+      "start_sec": 355,
+      "speaker": "Gwen Westerman",
+      "en": "So, December 26, 1993, I had a friend who worked at the university, and she said, there are Indians coming. She was also Indian. She said, there are Indians coming, let's go see what they're doing.",
+      "zh": "到了1993年12月26日，我有个在大学工作的朋友，她也是印第安人。她对我说：“有印第安人来了，咱们去看看他们在干嘛吧。”"
+    },
+    {
+      "id": 41,
+      "start_sec": 372,
+      "speaker": "John Biewen",
+      "en": "That's all she said.",
+      "zh": "她就只说了这么一句。"
+    },
+    {
+      "id": 42,
+      "start_sec": 373,
+      "speaker": "Gwen Westerman",
+      "en": "That's all she said. So I said, okay, she came and picked me up.",
+      "zh": "对，就只说了这么一句。于是我说好啊，她就开车过来接我了。"
+    },
+    {
+      "id": 43,
+      "start_sec": 378,
+      "speaker": "John Biewen",
+      "en": "Gwen didn't know it, but she and her friend Kimberly were going to see the annual ceremony for the Dakota warriors who were hanged in the town square in 1862. They arrived late for the ceremony and stood in the back for the prayers and songs.",
+      "zh": "Gwen当时并不知道，她和朋友Kimberly要去看的，是每年一度为1862年在镇广场被绞死的达科他勇士举办的纪念仪式。她们到得有点晚，就站在后排听完了祈祷和吟唱。"
+    },
+    {
+      "id": 44,
+      "start_sec": 392,
+      "speaker": "John Biewen",
+      "en": "They still didn't know what the event was about. And then it was over.",
+      "zh": "她们依然没弄明白这活动是干什么的，然后仪式就结束了。"
+    },
+    {
+      "id": 45,
+      "start_sec": 396,
+      "speaker": "Gwen Westerman",
+      "en": "And Kimberly and I got back in the car and she was driving, and she started to pull around the corner of the building.",
+      "zh": "我和Kimberly回到车上，她开着车，开始绕过那栋建筑的拐角。"
+    },
+    {
+      "id": 46,
+      "start_sec": 404,
+      "speaker": "Gwen Westerman",
+      "en": "And I don't know if your parents drove fast on back country roads when you were small, up and down the hills. We used to love it when my parents would do that, because you'd go over the top of the hill and your stomach would kind of come up.",
+      "zh": "我不知道你小时候，你爸妈有没有在乡间小路上开过快车，在山坡上上上下下的。以前我爸妈那样开车时我们可喜欢了，因为车子冲过坡顶时，你的胃会跟着往上翻涌一下。"
+    },
+    {
+      "id": 47,
+      "start_sec": 422,
+      "speaker": "Gwen Westerman",
+      "en": "But as we rounded the corner of the building, my stomach came up, just like that. And I started to sob. And Kimberly stopped the car and said, what's wrong, what's wrong? And I told her I had no idea what was wrong.",
+      "zh": "但就在我们绕过建筑拐角的那一刻，我的胃猛地往上一翻，就像那样。紧接着我就开始抽泣起来。Kimberly把车停下，问我：“怎么了，怎么了？”我告诉她，我完全不知道自己怎么了。"
+    },
+    {
+      "id": 48,
+      "start_sec": 441,
+      "speaker": "Gwen Westerman",
+      "en": "It was incredible sadness. I didn't really say anything to anybody about that until a few days later when I called my uncle and explained to him what had happened.",
+      "zh": "那是一种难以言喻的悲伤。这件事我没跟任何人提起，直到几天后我给叔叔打了个电话，向他讲了当时的经过。"
+    },
+    {
+      "id": 49,
+      "start_sec": 455,
+      "speaker": "Gwen Westerman",
+      "en": "And after I finished my story, he was quiet for a long time. Then he finally said, well, my girl, you're connected to that place. You are physically and spiritually connected to that place.",
+      "zh": "我讲完之后，他沉默了很久。最后他终于开口说道：“好孩子，你和那个地方是有羁绊的。你在身体和精神上，都与那片土地紧密相连。”"
+    },
+    {
+      "id": 50,
+      "start_sec": 472,
+      "speaker": "John Biewen",
+      "en": "Come on. That's crazy, man.",
+      "zh": "不会吧，这也太不可思议了。"
+    },
+    {
+      "id": 51,
+      "start_sec": 476,
+      "speaker": "Gwen Westerman",
+      "en": "Yeah, so I don't, you know, how do you explain it? I didn't know what had happened here.",
+      "zh": "是啊，我也说不清，你说这该怎么解释呢？我当时根本不知道这里发生过什么。"
+    },
+    {
+      "id": 52,
+      "start_sec": 485,
+      "speaker": "John Biewen",
+      "en": "After that, she learned all about it. How the Dakota chief who led the uprising in 1862, Little Crow, was the brother of her great-great-great-great-grandmother. Another relative, Mazomani, was killed in the last battle of the war.",
+      "zh": "那之后，她把这段历史彻底摸清了。1862年领导起义的达科他酋长Little Crow，正是她高高祖母的亲兄弟。另一位亲戚Mazomani，则战死在了那场战争的最后一役中。"
+    },
+    {
+      "id": 53,
+      "start_sec": 500,
+      "speaker": "John Biewen",
+      "en": "Now she's so steeped in it, she co-wrote a book about the history of the Dakota people in Minnesota.",
+      "zh": "如今她对这段历史已经了如指掌，甚至还与人合著了一本关于明尼苏达州达科他人历史的书。"
+    },
+    {
+      "id": 54,
+      "start_sec": 511,
+      "speaker": "Gwen Westerman",
+      "en": "Oh, the sign is faded. Historic site to the right.",
+      "zh": "哦，牌子都褪色了。“历史遗迹，向右转。”"
+    },
+    {
+      "id": 55,
+      "start_sec": 516,
+      "speaker": "John Biewen",
+      "en": "On a gravel farm road an hour and a half from Mankato, there's an oddly placed historic marker.",
+      "zh": "在距离曼凯托一个半小时车程的一条碎石农庄土路上，立着一块位置颇为奇怪的历史纪念碑。"
+    },
+    {
+      "id": 56,
+      "start_sec": 521,
+      "speaker": "Gwen Westerman",
+      "en": "Here?",
+      "zh": "是这儿吗？"
+    },
+    {
+      "id": 57,
+      "start_sec": 522,
+      "speaker": "John Biewen",
+      "en": "To find it, you have to pull into somebody's driveway. The yard is sheltered by pine trees.",
+      "zh": "要找到它，你得把车开进别人家的私人车道。院子四周被松树遮蔽着。"
+    },
+    {
+      "id": 58,
+      "start_sec": 527,
+      "speaker": "Gwen Westerman",
+      "en": "We've driven onto a farm site with a classic weathered red barn and outbuildings, a small house that looks newer, complete with an American flag and a satellite dish. And then, right in the middle of their yard is a marble monument.",
+      "zh": "我们开进了一处农庄，里面有经典的饱经风霜的红色谷仓和附属棚屋，还有一栋看起来比较新的小房子，屋旁挂着美国国旗，装着卫星天线。然后，就在他们院子正中央，立着一座大理石纪念碑。"
+    },
+    {
+      "id": 59,
+      "start_sec": 550,
+      "speaker": "John Biewen",
+      "en": "It's a short obelisk, etched with the names of five white settlers who were killed here by Dakota men in August of 1862. This was the incident that started the U.S.-Dakota War. Gwen reads a steel plaque that was put up in the 1960s.",
+      "zh": "那是一座矮小的方尖碑，上面刻着五名白人定居者的名字，他们于1862年8月在这里被达科他男子杀害。正是这起事件引发了美达战争。Gwen读着一块上世纪六十年代立起来的钢制铭牌。"
+    },
+    {
+      "id": 60,
+      "start_sec": 567,
+      "speaker": "Gwen Westerman",
+      "en": "Um, the Acton incident. On a bright Sunday afternoon, August 17th, 1862, four young Sioux hunters, on a spur of the moment dare, decided to prove their bravery by shooting Robinson Jones.",
+      "zh": "嗯，“阿克顿事件。1862年8月17日，一个阳光明媚的周日下午，四名年轻的苏族猎人一时兴起互相打赌，决定通过枪杀Robinson Jones来证明自己的勇敢。”"
+    },
+    {
+      "id": 61,
+      "start_sec": 582,
+      "speaker": "Gwen Westerman",
+      "en": "Stopping at his cabin, they requested liquor and were refused. Then Jones, followed by the seemingly friendly Indians, went to the neighboring Howard Baker cabin, which stood on this site.",
+      "zh": "“他们在他的木屋前停下讨要烈酒，但遭到了拒绝。随后Jones前往邻近的Howard Baker木屋——就建在这片遗址上，那几个看似友好的印第安人也跟了过去。”"
+    },
+    {
+      "id": 62,
+      "start_sec": 596,
+      "speaker": "John Biewen",
+      "en": "It's hard for me to picture the story this plaque tells.",
+      "zh": "我很难想象这块铭牌上所讲述的场景。"
+    },
+    {
+      "id": 63,
+      "start_sec": 600,
+      "speaker": "John Biewen",
+      "en": "It says the Dakotas and the white men went to a neighbor's cabin, right here where the monument is now, and got into a target shooting contest. Maybe that's what people did with passing strangers on the frontier in 1862.",
+      "zh": "铭牌上写着，Dakota人和白人去了邻居的木屋——就在现在纪念碑所在的地方——然后进行了一场打靶比赛。也许在1862年的边疆，人们就是这样招待过路的陌生人的。"
+    },
+    {
+      "id": 64,
+      "start_sec": 612,
+      "speaker": "John Biewen",
+      "en": "Then the plaque says the Indians suddenly turned on the whites, and shot three men and two women dead.",
+      "zh": "接着铭牌上写道，印第安人突然向白人发难，开枪打死了三名男子和两名女子。"
+    },
+    {
+      "id": 65,
+      "start_sec": 619,
+      "speaker": "Gwen Westerman",
+      "en": "The Indians fled south to their village, 40 miles away on the Minnesota River. There they reported what they had done, and the Sioux chiefs decided to wage an all-out war against the white man.",
+      "zh": "“印第安人向南逃往40英里外明尼苏达河畔的村庄。他们在那里汇报了所作所为，Sioux族酋长们决定对白人发动全面战争。”"
+    },
+    {
+      "id": 66,
+      "start_sec": 633,
+      "speaker": "Gwen Westerman",
+      "en": "Thus, the unplanned shooting of five settlers here at Acton triggered the bloody Sioux Uprising of 1862. They decided to wage an all-out war against the white man.",
+      "zh": "“就这样，在Acton这起针对五名定居者的意外枪击事件，引发了1862年血腥的Sioux起义。”他们决定对白人发动全面战争。"
+    },
+    {
+      "id": 67,
+      "start_sec": 647,
+      "speaker": "John Biewen",
+      "en": "You shook your head at that part.",
+      "zh": "你刚才读到那段时摇了摇头。"
+    },
+    {
+      "id": 68,
+      "start_sec": 648,
+      "speaker": "Gwen Westerman",
+      "en": "I did. It's as if it were that there was nothing that led up to this. It leaves out so much. But it's a small monument. You can't get everything on there.",
+      "zh": "是的。这听起来就好像此前什么都没发生过一样。它省去了太多背景。不过这只是一座小纪念碑，上面也写不下所有事。"
+    },
+    {
+      "id": 69,
+      "start_sec": 677,
+      "speaker": "John Biewen",
+      "en": "To get some of the story that's not on the sign, Gwen and I drive to a small museum. From the outside it looks like one of those wayside rest buildings. It sits on a highway 15 miles north of Mankato, just outside the town where I went to college, St. Peter.",
+      "zh": "为了解铭牌上没有写出来的那些故事，Gwen和我开车去了一家小博物馆。从外面看，它就像路边那种休息站建筑。它坐落在Mankato以北15英里的公路旁，就在我上大学的小镇St. Peter外。"
+    },
+    {
+      "id": 70,
+      "start_sec": 693,
+      "speaker": "Ben Leonard",
+      "en": "So this is our, uh, this is our cleverly, uh, called intro room.",
+      "zh": "这里就是我们的……呃，被巧妙地命名为“序厅”的房间。"
+    },
+    {
+      "id": 71,
+      "start_sec": 698,
+      "speaker": "John Biewen",
+      "en": "Ben Leonard's tall and lanky. He directs this museum, the Traverse des Sioux treaty site.",
+      "zh": "Ben Leonard高高瘦瘦的。他管理着这家博物馆，也就是Traverse des Sioux条约遗址。"
+    },
+    {
+      "id": 72,
+      "start_sec": 704,
+      "speaker": "Ben Leonard",
+      "en": "I've been here since 2004, and, uh, for the record, I'm a 36-year-old white guy from North Carolina, so.",
+      "zh": "我2004年就在这儿了，呃，顺便说一句，我是个来自北卡罗来纳州的36岁白人小伙，所以。"
+    },
+    {
+      "id": 73,
+      "start_sec": 711,
+      "speaker": "John Biewen",
+      "en": "Really? Our Carolina connection noted, we have the required conversation about college hoops, then get down to the reason Gwen and I are here. This museum, with its big central room of maps and panels, gives the history that led to the 1862 war.",
+      "zh": "真的吗？既然发现我们都和北卡有渊源，我们自然免不了聊几句大学篮球，然后才切入Gwen和我此行的正题。这家博物馆中央有个大展厅，摆满了地图和展板，讲述了导致1862年那场战争的历史。"
+    },
+    {
+      "id": 74,
+      "start_sec": 728,
+      "speaker": "John Biewen",
+      "en": "First, the basics. The Dakota have lived in Minnesota at least a thousand years, and maybe a lot longer. They vastly outnumbered any Europeans who showed up until the mid-1800s, when white people started flooding in.",
+      "zh": "先说最基本的背景。Dakota人在明尼苏达州生活了至少一千年，甚至可能更久。直到19世纪中叶白人开始涌入之前，他们的人数都远远超过来到这里的任何欧洲人。"
+    },
+    {
+      "id": 75,
+      "start_sec": 741,
+      "speaker": "John Biewen",
+      "en": "And you can probably guess what happened next, because it happened all across the country. The country's leaders, going back to the founders, talked bluntly about prying land out of Indian hands. I'd never realized just how bluntly until talking to Ben.",
+      "zh": "你大概能猜到接下来发生了什么，因为全美各地都在上演同样的戏码。从开国元勋开始，美国的领导人们就毫不讳言要从印第安人手中夺取土地。直到和Ben聊过之后，我才意识到他们说话竟然如此直白。"
+    },
+    {
+      "id": 76,
+      "start_sec": 757,
+      "speaker": "John Biewen",
+      "en": "On the wall of the museum is a blown-up text from a letter I'd never seen. Thomas Jefferson wrote it in 1803.",
+      "zh": "博物馆的墙上放大展示了一封我从未见过的信件。这是Thomas Jefferson在1803年写的。"
+    },
+    {
+      "id": 77,
+      "start_sec": 764,
+      "speaker": "Ben Leonard",
+      "en": "Jefferson basically says, look, we want Indian land, um, but they're not just going to give it to us. So we have to, uh, motivate them to sign treaties, and the way that we do that is going to be to get them into debt.",
+      "zh": "Jefferson基本上是说，听着，我们想要印第安人的土地，呃，但他们不会白白送给我们。所以我们必须，呃，激励他们签署条约，而我们的做法就是让他们背上债务。"
+    },
+    {
+      "id": 78,
+      "start_sec": 778,
+      "speaker": "John Biewen",
+      "en": "All right, how did, how did Jefferson really say that?",
+      "zh": "好吧，那Jefferson原话到底是怎么说的？"
+    },
+    {
+      "id": 79,
+      "start_sec": 782,
+      "speaker": "Ben Leonard",
+      "en": "Uh, he said it, the quote is here: 'To promote the disposition to exchange lands, we shall push our trading houses, and be glad to see the good and influential individuals among them run in debt, because we observe that when these debts get beyond what individuals can pay, they are willing to lop them off by the cession of lands.'",
+      "zh": "呃，他是这么说的，原话就在这儿：“为了促使他们产生交换土地的意愿，我们将推进我们的贸易站，并乐见他们当中善良且有影响力的人负债累累，因为我们观察到，当这些债务超出个人偿还能力时，他们就会愿意通过割让土地来一笔勾销。”"
+    },
+    {
+      "id": 80,
+      "start_sec": 799,
+      "speaker": "Ben Leonard",
+      "en": "So that's fairly matter of fact.",
+      "zh": "所以这说得相当直白了。"
+    },
+    {
+      "id": 81,
+      "start_sec": 802,
+      "speaker": "John Biewen",
+      "en": "Yeah, pretty straightforward. That's what he said. Wow.",
+      "zh": "是啊，够直接的。他真是这么说的。哇。"
+    },
+    {
+      "id": 82,
+      "start_sec": 806,
+      "speaker": "John Biewen",
+      "en": "And that's exactly what happened in the Minnesota Territory. By 1851, the Dakota had come to rely on things they got from white traders—guns, food, horses, kettles and blankets and traps. They were deep in debt, at least according to the traders themselves, and they were the ones keeping track. Here's Gwen.",
+      "zh": "而这正是明尼苏达领地发生的事情。到1851年，Dakota人已经开始依赖从白人商人那里买来的东西——枪支、食物、马匹、水壶、毯子和捕兽夹。他们债台高筑，至少按照商人们自己的说法是这样，而且账本也掌握在商人手里。来听听Gwen怎么说。"
+    },
+    {
+      "id": 83,
+      "start_sec": 826,
+      "speaker": "Gwen Westerman",
+      "en": "And the government calls them in again to say, we'll help you with your debt if you sell your land.",
+      "zh": "然后政府又把他们叫来说，只要你们卖掉土地，我们就帮你们还债。"
+    },
+    {
+      "id": 84,
+      "start_sec": 833,
+      "speaker": "John Biewen",
+      "en": "Ben, could you sort of sum up what was the deal essentially in...",
+      "zh": "Ben，你能大概总结一下，当时的交易本质上是怎样的吗？"
+    },
+    {
+      "id": 85,
+      "start_sec": 838,
+      "speaker": "Ben Leonard",
+      "en": "If you look at a map of Minnesota today, uh, land-wise we're talking about basically everything south of Interstate 94. So we're talking essentially about the lower half of Minnesota.",
+      "zh": "如果你看今天的明尼苏达州地图，呃，从土地面积上讲，基本上是94号州际公路以南的所有地区。也就是说，基本上是明尼苏达州的下半部分。"
+    },
+    {
+      "id": 86,
+      "start_sec": 848,
+      "speaker": "John Biewen",
+      "en": "Plus some pieces of what would become Iowa and South Dakota. In two big treaties, one of them signed very near to the spot where the museum sits, the Dakota people traded away 35 million acres for about $3 million, which was a better price than some other tribes got.",
+      "zh": "再加上后来成为艾奥瓦州和南达科他州的部分地区。在两项重大条约中——其中一项就在离这座博物馆非常近的地方签署——Dakota人以大约300万美元的价格，让出了3500万英亩土地，这已经比其他一些部落拿到的价钱要好了。"
+    },
+    {
+      "id": 87,
+      "start_sec": 866,
+      "speaker": "John Biewen",
+      "en": "The treaties set aside a reservation for the Dakota, 10 miles on either side of the Minnesota River, stretching for 150 miles—a skinny strip in the middle of the vast territory the Dakota were giving up. They didn't have much choice.",
+      "zh": "条约为Dakota人划出了一块保留地，位于明尼苏达河两岸各10英里、绵延150英里——在Dakota人放弃的广阔领土中央，这只是一条狭长的地带。他们当时别无选择。"
+    },
+    {
+      "id": 88,
+      "start_sec": 881,
+      "speaker": "John Biewen",
+      "en": "They could see what was coming from the east, a tidal wave of white settlers hungry for farmland, statehood, settlement. The white negotiators didn't have to say it out loud, but one of them did anyway. A guy named Luke Lea reminded the Dakota chiefs that the US government, quote...",
+      "zh": "他们能看到从东方涌来的浪潮——大批渴望农田、建州和定居的白人定居者。白人谈判代表本不必把话说透，但其中一人还是说出了口。一个名叫Luke Lea的人提醒Dakota酋长们，美国政府——引用原话……"
+    },
+    {
+      "id": 89,
+      "start_sec": 900,
+      "speaker": "John Biewen",
+      "en": "...could come with 100,000 men and drive you off to the Rocky Mountains.",
+      "zh": "……可能会派来十万大军，把你们赶到落基山脉去。"
+    },
+    {
+      "id": 90,
+      "start_sec": 912,
+      "speaker": "John Biewen",
+      "en": "A leading negotiator for the whites during these treaty deals was a man named Henry Sibley. Nobody was more important in the creation of the state of Minnesota. He'd later become its first governor.",
+      "zh": "在这些条约谈判中，白人一方的主要谈判代表是个名叫Henry Sibley的人。在明尼苏达州的建立过程中，没有谁比他更重要了。他后来还成了该州的第一任州长。"
+    },
+    {
+      "id": 91,
+      "start_sec": 923,
+      "speaker": "Mary Wingerd",
+      "en": "The treaty couldn't have happened without Henry Sibley.",
+      "zh": "没有Henry Sibley，这项条约根本不可能达成。"
+    },
+    {
+      "id": 92,
+      "start_sec": 926,
+      "speaker": "John Biewen",
+      "en": "To learn more about Sibley, I talked to this historian.",
+      "zh": "为了进一步了解Sibley，我采访了这位历史学家。"
+    },
+    {
+      "id": 93,
+      "start_sec": 929,
+      "speaker": "Mary Wingerd",
+      "en": "I'm Mary Wingerd, and I wrote a book called North Country: The Making of Minnesota.",
+      "zh": "我是Mary Wingerd，我写了一本名叫《North Country: The Making of Minnesota》的书。"
+    },
+    {
+      "id": 94,
+      "start_sec": 935,
+      "speaker": "John Biewen",
+      "en": "And it's pretty much the definitive history of Minnesota up to and including the US-Dakota War, isn't it?",
+      "zh": "这本书可以说是关于明尼苏达州直至美达战争（US-Dakota War）的权威历史著作了，对吧？"
+    },
+    {
+      "id": 95,
+      "start_sec": 943,
+      "speaker": "Mary Wingerd",
+      "en": "Well, I'm not going to say that. But yes, it is.",
+      "zh": "嗯，我可不敢这么自夸。不过，是的。"
+    },
+    {
+      "id": 96,
+      "start_sec": 947,
+      "speaker": "John Biewen",
+      "en": "Wingerd says Henry Sibley moved in from Detroit in the 1830s. He was just 23. The American Fur Company gave him a big job overseeing the southern half of what's now Minnesota.",
+      "zh": "Wingerd说，Henry Sibley是在19世纪30年代从底特律搬来的，当时他只有23岁。美国毛皮公司给了他一份要职，负责监管如今明尼苏达州南半部的业务。"
+    },
+    {
+      "id": 97,
+      "start_sec": 959,
+      "speaker": "John Biewen",
+      "en": "Sibley had a child with a Dakota woman. He understood the Dakota language. He went before Congress criticizing treaties that, quote, betrayed and deceived Indians.",
+      "zh": "Sibley曾与一名Dakota女性育有一子。他懂Dakota语。他还曾去国会批评那些——引用原话——“背叛并欺骗印第安人”的条约。"
+    },
+    {
+      "id": 98,
+      "start_sec": 969,
+      "speaker": "Mary Wingerd",
+      "en": "And as a young man, he just relished spending his time with the Dakota, and he would go out and hunt with them and really fostered good relations with them.",
+      "zh": "年轻的时候，他非常喜欢和Dakota人待在一起，会和他们一起出去打猎，确实与他们建立了非常好的关系。"
+    },
+    {
+      "id": 99,
+      "start_sec": 981,
+      "speaker": "Mary Wingerd",
+      "en": "But the fur trade was a dying business—was economically a dying business when he came here.",
+      "zh": "但毛皮贸易当时已是日薄西山——他来到这里时，这门生意在经济上已经走到了尽头。"
+    },
+    {
+      "id": 100,
+      "start_sec": 990,
+      "speaker": "John Biewen",
+      "en": "By this time, the region had been overhunted. Revenues were down. And everyone from managers like Sibley, to local traders on the frontier, down to the Dakota men who did the actual hunting...",
+      "zh": "到了这个时候，该地区已经过度狩猎，收入大幅下滑。从像Sibley这样的经理，到边境上的当地贸易商，再到实际从事狩猎的Dakota男子，每一个人……"
+    },
+    {
+      "id": 101,
+      "start_sec": 1002,
+      "speaker": "John Biewen",
+      "en": "...was in hock to the fur company, who had advanced them money for all the supplies, traps, and guns.",
+      "zh": "……都欠了毛皮公司的债，因为公司预先垫付了所有的补给品、捕兽夹和枪支费用。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1008,
+      "speaker": "Mary Wingerd",
+      "en": "Even though he may seem to be the big man in Minnesota, he is buried in debt. By 1849, he was really looking around for some other way to make a living, but he couldn't get out of the trade until he could pay his debts.",
+      "zh": "尽管他看起来像是明尼苏达州的大人物，但实际上已是债台高筑。到1849年，他一直在四处寻找其他谋生之道，但在还清债务之前，他根本无法脱身。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1027,
+      "speaker": "Mary Wingerd",
+      "en": "Because of his financial difficulties, he really played the Dakota people false.",
+      "zh": "正是由于自身的财务困境，他最终背信弃义，欺骗了Dakota人。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1043,
+      "speaker": "Mary Wingerd",
+      "en": "You know, Sibley wrote to Pierre Chouteau, who held most of Sibley's debt. He boasted to him, 'The Indians are all prepared to make a treaty when we tell them to do so, and such a one as I may dictate.'",
+      "zh": "要知道，Sibley给持有他大部分债务的Pierre Chouteau写了信。他在信中吹嘘道：“只要我们一声令下，印第安人就随时准备签订条约，而且条约内容完全由我说了算。”"
+    },
+    {
+      "id": 105,
+      "start_sec": 1058,
+      "speaker": "Mary Wingerd",
+      "en": "'I think I may safely promise you that no treaty can be made without our claims being first secured.'",
+      "zh": "“我想我可以稳妥地向你保证，如果不先确保我们的债权得到清偿，任何条约都签不成。”"
+    },
+    {
+      "id": 106,
+      "start_sec": 1066,
+      "speaker": "John Biewen",
+      "en": "Sibley and Chouteau said the Dakota owed them a lot of money. Those are the claims he's talking about. And they saw the treaties as a way to get paid. The way it happened was pretty ugly.",
+      "zh": "Sibley和Chouteau声称Dakota人欠了他们一大笔钱。这就是他所说的“债权”。他们把这些条约视为讨债的途径。而事情的经过相当丑陋。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1078,
+      "speaker": "John Biewen",
+      "en": "Take the treaty signed at Traverse des Sioux. The treaty was copied into the Dakota language for the chiefs to discuss. But their copy left out a key fact.",
+      "zh": "就拿在特拉弗斯德苏（Traverse des Sioux）签订的条约来说吧。条约被抄录成Dakota语供酋长们讨论，但他们拿到的副本却漏掉了一个关键事实。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1088,
+      "speaker": "John Biewen",
+      "en": "The government wasn't going to give the Dakota their payment in a lump sum, as the Dakota wanted and expected. Instead, the money would stay in the hands of the government, to be doled out in much smaller annual payments.",
+      "zh": "政府并不打算像Dakota人所希望和预期的那样一次性付清款项。相反，这笔钱将留在政府手中，以数额小得多的年度款项分期发放。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1102,
+      "speaker": "John Biewen",
+      "en": "Not just in gold, but also food and things like farming equipment. The treaty did provide $305,000 in cash right away, most of it so the Dakota could, quote-unquote, 'settle their affairs.'",
+      "zh": "不仅是黄金，还包括食物和农具等物品。条约确实规定立即支付30.5万美元现金，其中大部分是为了让Dakota人——引用原话——“结清账务”。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1116,
+      "speaker": "John Biewen",
+      "en": "After the signing of the treaty, Sibley's allies took the chiefs aside to sign a second document. The chiefs later said they thought it was just another copy of the treaty.",
+      "zh": "条约签署后，Sibley的同伙把酋长们叫到一旁，让他们签署第二份文件。酋长们后来表示，他们当时以为那只是条约的另一份副本。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1126,
+      "speaker": "John Biewen",
+      "en": "But in fact, they were agreeing to hand over most of that $305,000 to the traders—all but $60,000—to settle their debts.",
+      "zh": "但实际上，他们同意把那30.5万美元中的绝大部分——除了6万美元之外的所有钱——都交给贸易商，用来偿还债务。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1136,
+      "speaker": "John Biewen",
+      "en": "So the traders got their money. Sibley himself walked away with $66,000, more cash than the Dakota people got. Again, Mary Wingerd.",
+      "zh": "就这样，贸易商拿到了钱。Sibley自己拿走了6.6万美元，比所有Dakota人加起来拿到的现金还要多。下面继续听Mary Wingerd的讲述。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1146,
+      "speaker": "Mary Wingerd",
+      "en": "That cleared him. That cleared his debts. That allowed him to get out of the trade. He has to know, you know, what he's doing.",
+      "zh": "这让他脱身了，还清了他的债务，让他得以退出毛皮贸易。他心里肯定非常清楚自己在做什么。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1156,
+      "speaker": "Mary Wingerd",
+      "en": "When he is faced with a moral dilemma of: deal fairly with these people who have been my friends, or take advantage of this opportunity to get out of this situation that I hate...",
+      "zh": "当他面临道德两难：是公平对待这些曾经是自己朋友的人，还是利用这个机会摆脱自己痛恨的处境……"
+    },
+    {
+      "id": 115,
+      "start_sec": 1174,
+      "speaker": "Mary Wingerd",
+      "en": "...he chooses his own self-interest.",
+      "zh": "……他选择了自己的私利。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1186,
+      "speaker": "Man",
+      "en": "Did you get a trail map or anything like that when you came out?",
+      "zh": "你们出来的时候拿步道地图或之类的东西了吗？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1190,
+      "speaker": "John Biewen",
+      "en": "No, I didn't.",
+      "zh": "没有，我没拿。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1191,
+      "speaker": "Man",
+      "en": "We have some in there.",
+      "zh": "我们里面有一些。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1192,
+      "speaker": "John Biewen",
+      "en": "Gwen Westerman and I have driven west out on the prairie for the next bit of the story: the buildup to the war. We've come to the Lower Sioux...",
+      "zh": "Gwen Westerman和我驱车向西驶入大草原，去探寻故事的下一部分：战争爆发前的酝酿。我们来到了下苏族（Lower Sioux）……"
+    },
+    {
+      "id": 120,
+      "start_sec": 1200,
+      "speaker": "John Biewen",
+      "en": "Agency. This was the federal government's outpost on Dakota land, near Redwood Falls, Minnesota. Sioux is the white man's name for the Dakota.",
+      "zh": "管理处。这是联邦政府设在达科他领地上的前哨站，靠近明尼苏达州的雷德伍德福尔斯。“苏族”是白人对达科他人的称呼。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1209,
+      "speaker": "Anthony Morse",
+      "en": "Oh, yeah. My name's Anthony Morse. I'm a ninth-generation Lower Sioux Mdewakanton. My family's been here for at least 150 years. We actually have a picture of my seven-times-great-grandfather in the museum here.",
+      "zh": "哦，你好。我叫Anthony Morse，是下苏族姆德瓦坎顿部的第九代后裔。我们家在这里生活了至少150年。事实上，这里的博物馆里还挂着我七世祖的照片。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1222,
+      "speaker": "John Biewen",
+      "en": "Morse is just 26. He wears glasses and a wispy beard. He directs the historic site.",
+      "zh": "Morse今年才26岁，戴着眼镜，蓄着一撮稀疏的胡须。他是这处历史遗址的负责人。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1230,
+      "speaker": "John Biewen",
+      "en": "The government's two-story stone warehouse is still here, surrounded by open grassland. In 1862, it was stocked with government food shipments for distribution to the Dakota. These were paid out once a year under the terms of the treaty.",
+      "zh": "政府那座两层楼高的石头仓库至今仍矗立在这里，四周是开阔的草地。1862年，里面堆满了政府运来准备分发给达科他人的粮食。按照条约规定，这些物资每年发放一次。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1246,
+      "speaker": "Anthony Morse",
+      "en": "Okay, so in 1862, they're coming off a bad crop year in 1861. There's a lot of bad feelings that are kind of brewing. They're really waiting for that annuity payment in June. They're waiting for their food and gold.",
+      "zh": "事情是这样的，1861年庄稼欠收，到了1862年，人们心里已经积攒了很深的不满。大家都在苦苦等待6月份的年金发放，等着粮食和黄金。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1258,
+      "speaker": "Anthony Morse",
+      "en": "The local area here would really look about like it would right now.",
+      "zh": "当时这一带的风貌，跟现在看起来差不多。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1262,
+      "speaker": "John Biewen",
+      "en": "The annual federal shipment of gold and food, promised in the 1851 treaty, did not arrive on schedule in June. July passed, and it didn't come.",
+      "zh": "1851年条约中承诺的年度联邦黄金和粮食，6月份并没有按时送达。7月过去了，还是没来。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1273,
+      "speaker": "John Biewen",
+      "en": "In the decade since the Dakota signed away their land, Minnesota had become a state. The white population exploded, from 5,000 in 1850 to more than 170,000.",
+      "zh": "在达科他人签字割让土地后的十年间，明尼苏达成了一个州。白人人口激增，从1850年的5,000人暴涨到17万多人。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1286,
+      "speaker": "John Biewen",
+      "en": "Put another way, in 1850, Indians outnumbered whites in Minnesota five to one. By 1860, it was the other way around.",
+      "zh": "换句话说，1850年明尼苏达的印第安人数量是白人的五倍。而到了1860年，情况完全反转了。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1299,
+      "speaker": "John Biewen",
+      "en": "And the Dakota were being squeezed into less and less space. Washington changed the terms of their treaties, took half the reservation back, and forced them to accept the new terms. This didn't go down well.",
+      "zh": "达科他人的生存空间被越挤越小。华盛顿方面更改了条约条款，收回了一半的保留地，并强迫他们接受新条件。这自然引发了强烈不满。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1313,
+      "speaker": "John Biewen",
+      "en": "Minnesota's leaders thought that everything would be fine if the Dakota would just give up hunting, which required lots of land, and take up farming. Some did. Cut their hair, raised crops.",
+      "zh": "明尼苏达的领导层认为，只要达科他人放弃需要大片土地的狩猎，改行种地，一切就都好办了。确实有些人照做了，剪短了头发，种起了庄稼。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1325,
+      "speaker": "John Biewen",
+      "en": "But as you'd expect, a lot of Dakota wanted to live as they always had. Dakota men had always been hunters. Farming was seen as women's work. Hemmed in on their skinny reservation, lots of people couldn't feed themselves.",
+      "zh": "但不出所料，很多达科他人只想按老祖宗的方式生活。达科他男人历来都是猎人，种地被看作是女人的活计。被困在狭长贫瘠的保留地里，许多人根本养不活自己。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1339,
+      "speaker": "John Biewen",
+      "en": "By that August, things were desperate.",
+      "zh": "到了那年8月，局势已经走投无路了。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1342,
+      "speaker": "Anthony Morse",
+      "en": "They were allowing their children to eat the unripened fruit off the trees because they had to eat something. However, this unripened fruit would then make them sick. They would be even worse, and some people would end up dying because of these problems.",
+      "zh": "大人们只能让孩子摘树上没熟的果子吃，因为总得吃点什么。可吃了生果子就会生病，病情越拖越重，甚至有人因此丧命。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1355,
+      "speaker": "John Biewen",
+      "en": "Meanwhile, the federal agent had food in the warehouse. But he refused to give it out to the Dakota until their full June payment arrived.",
+      "zh": "与此同时，联邦专员的仓库里明明有粮食，但他拒绝在6月份的全额款项到账前分发给达科他人。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1364,
+      "speaker": "John Biewen",
+      "en": "Dakota men confronted a storekeeper named Andrew Myrick, asking him for help or credit. 'What do you expect us to feed our families?'",
+      "zh": "达科他男子找上一位名叫Andrew Myrick的店主，请求他帮帮忙或者赊点账。“你让我们拿什么喂饱家人？”"
+    },
+    {
+      "id": 136,
+      "start_sec": 1372,
+      "speaker": "Anthony Morse",
+      "en": "And he said to let them eat grass. He considered them basically like livestock. They were considered animals to him.",
+      "zh": "他说，让他们吃草去吧。他根本就把他们当成牲畜，在他眼里，他们就是动物。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1378,
+      "speaker": "Gwen Westerman",
+      "en": "There are some versions of that story that say Andrew Myrick said, 'Let them eat grass or their own dung.'",
+      "zh": "那个故事还有些版本说，Andrew Myrick的原话是：“让他们吃草或者吃自己的粪便去吧。”"
+    },
+    {
+      "id": 138,
+      "start_sec": 1386,
+      "speaker": "Anthony Morse",
+      "en": "Yep.",
+      "zh": "没错。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1387,
+      "speaker": "John Biewen",
+      "en": "In 200 years, there hadn't been much violence between Indians and whites in Minnesota. But in August of 1862, Dakota country was ready to blow up. Maybe the only question was where would the spark come from.",
+      "zh": "两百年来，明尼苏达的印第安人与白人之间并没有发生过多少暴力冲突。但到了1862年8月，达科他地区已如干柴烈火，一触即发。唯一的问题或许只是：火星会从哪里冒出来。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1413,
+      "speaker": "John Biewen",
+      "en": "That brings us back to the part of the story where Gwen and I began, in that farmyard in Acton, where the four young Dakota men killed the five settlers.",
+      "zh": "这就把我们带回到了Gwen和我最初讲起的那一幕——在阿克顿的那个农家院里，四名年轻的达科他男子杀害了五名定居者。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1423,
+      "speaker": "John Biewen",
+      "en": "There are other versions of the story. One comes from a Dakota who spoke with the four young men that don't include the Indians asking for liquor or the target shooting contest. The story ends the same way, though, with five settlers dead.",
+      "zh": "这个故事还有其他版本。其中一版来自一名曾与那四名年轻人交谈过的达科他人，里面没有提到印第安人讨酒喝，也没有打靶比赛。但结局如出一辙：五名定居者丧命。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1438,
+      "speaker": "Anthony Morse",
+      "en": "After the Acton massacre, the four boys, they rode back to the Lower Sioux Agency. That's where their village was located. They went back to their chief and relayed to him what they had done in Acton.",
+      "zh": "阿克顿惨案发生后，那四个年轻人骑马赶回了下苏族管理处。他们的村子就在那儿。他们回去见了酋长，把在阿克顿干的事一五一十地禀报了。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1449,
+      "speaker": "John Biewen",
+      "en": "This is Anthony Morse again.",
+      "zh": "说话的还是Anthony Morse。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1451,
+      "speaker": "Anthony Morse",
+      "en": "And so their chief called a meeting with more chiefs, and they eventually called a council with all of the chiefs of Lower Sioux at one of Little Crow's houses, I believe. There, they had their council on what they should do.",
+      "zh": "于是他们的酋长召集了更多酋长开会，最后好像是在Little Crow的一处宅子里，召开了整个下苏族所有酋长的议事会。他们在那里商议下一步该怎么办。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1464,
+      "speaker": "John Biewen",
+      "en": "Little Crow was one of the leaders who signed the 1851 treaty that turned out so badly for the Dakota. When the chiefs and some riled-up young men showed up at his house in the middle of the night, Little Crow said the white world would come down hard on all the Dakota, not just the four men who'd been at Acton.",
+      "zh": "Little Crow是当年签署1851年条约的领袖之一，那份条约给达科他人带来了深重灾难。当酋长们和一群群情激愤的年轻人半夜找上门时，Little Crow说，白人世界将会严厉报复所有达科他人，而不仅仅是那四个在阿克顿行凶的人。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1482,
+      "speaker": "John Biewen",
+      "en": "A lot of the young warriors said the Dakota should attack first. 'Enough is enough. Let's drive the whites out.' But Little Crow wanted no part of that. He'd been to Washington, D.C.",
+      "zh": "许多年轻武士主张达科他人应该先发制人。“受够了！把白人赶出去！”但Little Crow并不想这么做。他去过华盛顿特区。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1494,
+      "speaker": "John Biewen",
+      "en": "In those days, the government liked to invite American Indian leaders to the capital to show them how powerful the...",
+      "zh": "在那个年代，政府喜欢邀请美洲印第安人领袖去首都，向他们炫耀……"
+    },
+    {
+      "id": 148,
+      "start_sec": 1500,
+      "speaker": "John Biewen",
+      "en": "white man's country was. Gwen Westerman, my traveling companion, is related to Little Crow. Like I said, her great-great-great-great-grandmother was the chief's sister.",
+      "zh": "白人的国家有多强大。我的旅伴Gwen Westerman是Little Crow的后代。就像我刚才说的，她的曾曾曾曾祖母是这位酋长的妹妹。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1511,
+      "speaker": "John Biewen",
+      "en": "She says Little Crow, whose name in Dakota is Taoyateduta, was one of many Dakota trying to adjust to the white culture and find a place in it.",
+      "zh": "她说Little Crow——他在达科他语里的名字叫Taoyateduta——是当时许多努力适应白人文化、试图在其中找到一席之地的达科他人之一。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1521,
+      "speaker": "Gwen Westerman",
+      "en": "And at this time, Taoyateduta was living in a house and farming, trying...",
+      "zh": "那时候，Taoyateduta住进了房子，开始种地，努力……"
+    },
+    {
+      "id": 151,
+      "start_sec": 1528,
+      "speaker": "John Biewen",
+      "en": "Going to church.",
+      "zh": "去教堂做礼拜。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1530,
+      "speaker": "Gwen Westerman",
+      "en": "And going to church, had cut his hair. And he was trying to establish a homestead here because this is the Dakota homeland, in the hopes, I think, of being able to stay here.",
+      "zh": "还会去教堂，也剪了头发。他努力想在这里安家立业，因为这里是达科他人的故土。我想他是希望能留在这里。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1546,
+      "speaker": "John Biewen",
+      "en": "At first, when the young men started calling for war, what was Taoyateduta's reaction, his take?",
+      "zh": "起初，当年轻人开始叫嚣着要开战时，Taoyateduta是什么反应？他怎么看？"
+    },
+    {
+      "id": 154,
+      "start_sec": 1555,
+      "speaker": "Gwen Westerman",
+      "en": "No. We can't fight. We have a responsibility to stay on this land and to live. And he knew that if the Dakota went to war against the United States, that all of that effort would be lost.",
+      "zh": "“不行，我们不能打。我们有责任留在这片土地上好好活下去。”他心里清楚，如果达科他人向美国开战，之前所有的努力都会付诸东流。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1581,
+      "speaker": "John Biewen",
+      "en": "Everyone argued about what to do. Little Crow made a speech that his son, years later, recited to a lawyer who had it translated and written down. We asked an actor to read it.",
+      "zh": "大家就该怎么办争论不休。Little Crow发表了一番演讲，多年后他的儿子把这段话背给一位律师听，律师找人翻译并记录了下来。我们请了一位演员来朗读这段话。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1593,
+      "speaker": "Actor",
+      "en": "Braves, you are like little children. You know not what you are doing. See, the white men are like the locusts when they fly so thick that the whole sky is a snowstorm.",
+      "zh": "勇士们，你们就像小孩子一样，根本不知道自己在做什么。你们看，白人就像蝗虫，铺天盖地飞来时，整片天空都像下起了暴风雪。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1603,
+      "speaker": "Actor",
+      "en": "You may kill one, two, 10, yes, as many as the leaves in the forest yonder, and their brothers will not miss them. Kill one, two, 10, and 10 times 10 will come to kill you.",
+      "zh": "你们可以杀掉一个、两个、十个，甚至像那边森林里的树叶一样多，但他们的同胞根本不会少。杀一个、两个、十个，就会有一百个人来杀你们。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1617,
+      "speaker": "Actor",
+      "en": "Yes, they fight among themselves a way off.",
+      "zh": "没错，他们是在远方自相残杀。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1620,
+      "speaker": "John Biewen",
+      "en": "He's talking about the Civil War going on to the southeast.",
+      "zh": "他指的是当时正在东南部打响的美国内战。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1623,
+      "speaker": "Actor",
+      "en": "Do you hear the thunder of their big guns? No. It would take you two moons to run down to where they are fighting, and all the way your path would be among white soldiers, as thick as tamaracks in the swamps of the Ojibwes.",
+      "zh": "你们听见他们大炮的轰鸣了吗？没有。你们跑去他们打仗的地方得花上两个月亮的时间，而且一路上到处都是白人士兵，密得就像奥吉布瓦人沼泽地里的落叶松。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1638,
+      "speaker": "Actor",
+      "en": "Yes, they fight among themselves. But if you strike at them, they will all turn on you and devour you, and your women and little children.",
+      "zh": "没错，他们是在内斗。但如果你们去招惹他们，他们就会掉过头来把你们、还有你们的女人和孩子统统吞噬。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1649,
+      "speaker": "John Biewen",
+      "en": "The young warriors called Little Crow a coward. His response:",
+      "zh": "年轻的武士们骂Little Crow是个懦夫。他是这样回应的："
+    },
+    {
+      "id": 163,
+      "start_sec": 1654,
+      "speaker": "Actor",
+      "en": "Taoyateduta is not a coward, and he is not a fool. When did he run away from his enemies? When did he leave his braves behind him on the warpath and turn back to his tepee?",
+      "zh": "Taoyateduta不是懦夫，也不是傻瓜。他什么时候在敌人面前逃跑过？他什么时候在战场上丢下自己的勇士，独自逃回帐篷过？"
+    },
+    {
+      "id": 164,
+      "start_sec": 1666,
+      "speaker": "Actor",
+      "en": "You are fools. Braves, you are little children. You will die like the rabbits when the hungry wolves hunt them in the hard moon.",
+      "zh": "你们才是傻瓜。勇士们，你们就像小孩子一样。你们会像严冬里被饿狼捕猎的兔子一样死去。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1681,
+      "speaker": "Actor",
+      "en": "Taoyateduta is not a coward. He will die with you.",
+      "zh": "Taoyateduta不是懦夫。他会和你们一起赴死。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1693,
+      "speaker": "John Biewen",
+      "en": "Most of Little Crow's band, along with men from other Dakota bands, decided to go to war. Historian Mary Wingerd calls the fighters a group of rash young men. She says this is a crucial point that's often missed when the story of the conflict is told in Minnesota.",
+      "zh": "Little Crow部落的大多数人，连同其他达科他部落的男子，最终决定开战。历史学家Mary Wingerd称这些参战者是一群鲁莽的年轻人。她说，在明尼苏达州讲述这段冲突的历史时，这个关键点常常被忽略。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1710,
+      "speaker": "Mary Wingerd",
+      "en": "It is a complete myth that all the Dakota people went to war against the United States. That's why I have a little bit of trouble with calling it a war, actually.",
+      "zh": "说所有达科他人都向美国宣战，这完全是个误传。事实上，这也是我不太赞成把它称为“战争”的原因。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1723,
+      "speaker": "Mary Wingerd",
+      "en": "I know that that is the preferred terminology now, but they would get the idea that all the Dakota agreed that they were going to go to war the way the United States would go to war. But in fact, of course, that wasn't the case.",
+      "zh": "我知道现在大家都习惯用这个词，但这会让人误以为所有达科他人都像美国那样达成一致去开战。但事实上，情况当然不是这样。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1736,
+      "speaker": "Mary Wingerd",
+      "en": "You know, it was a faction that went on the offensive. And many people, particularly the Sissetons and Wahpetons, were opposed and wanted no part of it.",
+      "zh": "要知道，发起进攻的只是其中一派。而许多人，尤其是Sissetons和Wahpetons部落的人，都表示反对，根本不想卷入其中。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1750,
+      "speaker": "John Biewen",
+      "en": "Many men in those two bands did not fight. Over the coming weeks, the war and peace factions had angry debates and almost went to war with each other. Gwen Westerman tells me her own family was split, and she's not sure who did the right thing.",
+      "zh": "那两个部落的许多男子都没有参战。在接下来的几周里，主战派和主和派爆发了激烈的争吵，甚至差点自己先打起来。Gwen Westerman告诉我，她自己的家族当时也分裂了，她也不知道到底谁做得对。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1767,
+      "speaker": "Gwen Westerman",
+      "en": "One of my three-greats-grandfathers in 1862 was with Sweet Corn's band out on the prairie hunting buffalo. Another of my three-greats-grandfathers was Mazomani, who was killed at the battle at Wood Lake.",
+      "zh": "1862年，我的一位高曾祖父正跟着Sweet Corn的部落在草原上猎杀野牛。另一位高曾祖父叫Mazomani，他在伍德湖战役中阵亡了。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1784,
+      "speaker": "Gwen Westerman",
+      "en": "Another of my three-greats-grandfathers was Ishtakhba, or Sleepy Eye, who didn't want to fight at all. You know, the decisions that people made that allowed them to survive so that I could stand here today.",
+      "zh": "还有一位高曾祖父叫Ishtakhba，也就是Sleepy Eye，他根本不想打仗。正是先人们各自做出的决定，才让他们得以幸存下来，也才有了今天站在这里的我。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1800,
+      "speaker": "Gwen Westerman",
+      "en": "Um, you can't second guess those.",
+      "zh": "嗯，你没法去事后评判那些决定。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1812,
+      "speaker": "Ira Glass",
+      "en": "Coming up, a prairie home explosion, and after it, a prairie home expulsion. That's in a minute from Chicago Public Radio, when our program continues.",
+      "zh": "稍后请听：草原家园的爆发，以及随后的草原驱逐。来自Chicago Public Radio，节目马上继续。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1823,
+      "speaker": "Ira Glass",
+      "en": "It's This American Life, I'm Ira Glass. Our program today, for the week after Thanksgiving: 'Little War on the Prairie,' the history of settlers and Dakota Indians in Minnesota. John Biewen first put the story together for our show a few years ago on the 150th anniversary of the so-called Sioux Uprising, and the war it led to.",
+      "zh": "这里是《This American Life》，我是Ira Glass。我们今天这期感恩节后的特别节目叫《草原上的小战争》，讲述明尼苏达州定居者与达科他印第安人的历史。John Biewen几年前在所谓‘苏族起义’及其引发的战争150周年之际，首次为我们的节目制作了这个故事。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1840,
+      "speaker": "Ira Glass",
+      "en": "During that anniversary year a few years back, probably more was said in Minnesota about these events than in the previous hundred years combined. Lots of newspaper articles, and broadcasts, and talks. Our guide to the story, John Biewen, grew up in Mankato. He now picks up the story where we left off, before the break.",
+      "zh": "几年前的那个周年纪念年里，明尼苏达州关于这些事件的讨论，可能比过去一百年加起来还要多。到处都是报纸文章、广播节目和讲座。我们这个故事的向导John Biewen就在曼凯托长大。现在他将从我们休息前中断的地方继续讲起。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1857,
+      "speaker": "John Biewen",
+      "en": "So the morning after Little Crow's speech, and after the murders at the Acton farm, August 18th, 1862, several hundred Dakota warriors led by Little Crow started their assault at the federal outpost that sat on their land, the Lower Sioux Agency.",
+      "zh": "就在Little Crow发表演讲、以及阿克顿农场发生谋杀案的第二天早晨，1862年8月18日，几百名达科他战士在Little Crow的带领下，对坐落在他们土地上的联邦前哨站——下苏族事务局发起了袭击。"
+    },
+    {
+      "id": 178,
+      "start_sec": 1873,
+      "speaker": "John Biewen",
+      "en": "They took food from the stone warehouse, burned buildings, and killed about 20 men, one fourth of the whites at the agency. The dead included the storekeeper who said that if Dakota families were hungry, they could eat grass. Again, Anthony Morse, who runs the agency's history center.",
+      "zh": "他们从石头仓库抢走食物，烧毁建筑，杀死了大约20名男子，占事务局白人总数的四分之一。死者中就包括那个曾说‘如果达科他家庭饿了就去吃草’的店主。下面还是负责事务局历史中心的Anthony Morse。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1893,
+      "speaker": "Anthony Morse",
+      "en": "Andrew Myrick's body was found, um, he was more than likely fleeing from his home to the tall grass and the trees. Um, however, he didn't quite make it, and his body was found, um, filled with arrows and with grass stuffed in his mouth.",
+      "zh": "Andrew Myrick的尸体被发现时，嗯，他当时很可能是想从家里逃到高草丛和树林里去。不过他没能逃掉，人们发现他的尸体时，身上插满了箭，嘴里还塞满了草。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1905,
+      "speaker": "John Biewen",
+      "en": "Most of Minnesota's trained soldiers were off at the Civil War. When word of the attacks reached a nearby fort, some green, unprepared soldiers came to help. The Dakota ambushed them, killing almost everyone, and sending the rest fleeing for their lives.",
+      "zh": "明尼苏达州大多数训练有素的士兵都去参加南北战争了。袭击的消息传到附近的堡垒后，一些毫无准备的新兵赶来支援。达科他人伏击了他们，几乎把他们全歼，剩下的人也四散逃命。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1922,
+      "speaker": "John Biewen",
+      "en": "From there, the Dakota men fanned out down the river valley, attacking the homes of settlers, most of them unarmed. Joseph Godfrey was a young black man who lived among the Dakota. He testified later that fall, telling how Dakota warriors he was with went house to house. This is an actor reading.",
+      "zh": "随后，达科他男子沿着河谷散开，袭击定居者的家园，其中大多数定居者手无寸铁。Joseph Godfrey是一个生活在达科他人中间的年轻黑人。那年秋天晚些时候他出庭作证，讲述了他所跟随的达科他战士如何挨家挨户地袭击。下面由演员代为朗读。"
+    },
+    {
+      "id": 182,
+      "start_sec": 1941,
+      "speaker": "Actor",
+      "en": "Dinner was on the table, and the Indians said, 'After we kill, then we will have dinner.' When we got near to a house, the Indians all got out and ran ahead of the wagons, and two or three went to each house. And in that way, they killed all the people along the road.",
+      "zh": "晚饭已经摆在桌上了，印第安人说：‘等我们杀完人，再回来吃晚饭。’每当靠近一所房子，印第安人就全都跳下马车跑到前面，两三个人一组冲进每所房子。就这样，他们杀光了沿路的所有人。"
+    },
+    {
+      "id": 183,
+      "start_sec": 1962,
+      "speaker": "John Biewen",
+      "en": "Some Dakota killed every settler they saw. Others killed only the men and took women and children captive. But many Dakota warriors spared and protected white people they knew.",
+      "zh": "有些达科他人见一个定居者杀一个。另一些人只杀男人，把女人和孩子抓起来当俘虏。但也有许多达科他战士饶恕并保护了他们认识的白人。"
+    },
+    {
+      "id": 184,
+      "start_sec": 1974,
+      "speaker": "John Biewen",
+      "en": "Even Chief Little Crow, the leader of the uprising, allowed a white woman named Sarah Wakefield, the wife of a local doctor, to take shelter in his house during the six weeks of the war.",
+      "zh": "就连起义领袖Little Crow酋长，也在战争持续的六个星期里，允许一位名叫Sarah Wakefield的白人女性——当地一位医生的妻子——在他家里避难。"
+    },
+    {
+      "id": 185,
+      "start_sec": 1985,
+      "speaker": "John Biewen",
+      "en": "One Dakota woman who opposed the fighting, named Snana, took in a 14-year-old German girl who had been captured by a warrior. Snana traded him a pony for the girl. Snana wrote down her story in 1901. Turns out her daughter had died recently, and she was heartbroken.",
+      "zh": "一位名叫Snana、反对战争的达科他妇女，收留了一个被战士俘虏的14岁德国女孩。Snana用一匹小马跟那个战士换下了这个女孩。Snana在1901年写下了她的故事。原来她的女儿不久前刚刚去世，她当时心碎不已。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2004,
+      "speaker": "Actor",
+      "en": "The reason why I wish to keep this girl was to have her in place of the one I lost. So I loved her and pitied her, and she was dear to me just the same as my own daughter.",
+      "zh": "我之所以想留下这个女孩，是为了让她代替我失去的女儿。所以我爱她、怜惜她，她对我来说就像我自己的亲生女儿一样珍贵。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2015,
+      "speaker": "Actor",
+      "en": "During the outbreak, when some of the Indians got killed, they began to kill some of the captives. At such times I always hid my dear captive white girl. I thought to myself that if they would kill my girl, they must kill me first.",
+      "zh": "在冲突爆发期间，每当有印第安人被杀，他们就开始杀害一些俘虏。每到这种时候，我总是把我亲爱的白人女孩藏起来。我心里想，如果他们要杀我的女儿，就必须先杀了我。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2038,
+      "speaker": "John Biewen",
+      "en": "The historian Mary Wingerd is a fifth-generation Minnesotan. She says for a hundred years or more, Minnesotans who heard the story at all heard a one-sided tale of savage Indians attacking innocent whites out of the blue. Now, most historians like herself blame the war mainly on white double-dealing and bullying.",
+      "zh": "历史学家Mary Wingerd是第五代明尼苏达人。她说，一百多年来，明尼苏达人听到的都是片面的故事，讲的是野蛮的印第安人毫无缘由地袭击无辜的白人。如今，像她这样的大多数历史学家主要把这场战争归咎于白人的两面派行径和欺压。"
+    },
+    {
+      "id": 189,
+      "start_sec": 2059,
+      "speaker": "Mary Wingerd",
+      "en": "But I also think it's a mistake to try to pretend that there was no wrongs committed by the, uh, the men who rode against the settlers. A minimum 400 innocent civilians were murdered, most of them who didn't even have weapons, women and children.",
+      "zh": "但我同时也认为，试图假装那些袭击定居者的人没有犯下任何罪行，这也是错误的。至少有400名无辜平民被杀害，其中大多数人甚至没有武器，很多都是妇女和儿童。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2081,
+      "speaker": "Mary Wingerd",
+      "en": "The Dakota people were victims big time. And, but most of the people who died were victims as well. The people who would have been worthy opponents in a war were untouchable.",
+      "zh": "达科他人是巨大的受害者。但大多数死去的人也同样是受害者。在战争中本该作为正经对手的那些人，他们根本触及不到。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2095,
+      "speaker": "John Biewen",
+      "en": "Meaning, the men in St. Paul and Washington, D.C., who wrote...",
+      "zh": "意思是指那些在圣保罗和华盛顿特区起草……"
+    },
+    {
+      "id": 192,
+      "start_sec": 2100,
+      "speaker": "John Biewen",
+      "en": "violated the treaties. The fighting lasted 36 days. Dakota warriors attacked New Ulm twice, and looted and burned a couple other towns. White settlers turned into panicked refugees, fleeing across the prairie.",
+      "zh": "撕毁了条约。这场战斗持续了36天。达科他战士两次袭击了新乌尔姆，还洗劫并烧毁了另外几个城镇。白人定居者成了惊恐万分的难民，逃过草原。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2116,
+      "speaker": "John Biewen",
+      "en": "And the man appointed to lead a force to defeat the Dakota? Henry Sibley. You remember Sibley, the fur trader who helped orchestrate the treaties of 1851.",
+      "zh": "而被任命率军击败达科他人的人是谁呢？Henry Sibley。你们还记得Sibley吧，就是那个在1851年协助策划那些条约的毛皮商人。"
+    },
+    {
+      "id": 194,
+      "start_sec": 2128,
+      "speaker": "Mary Wingerd",
+      "en": "Well, Sibley has no military experience whatsoever. But he does know the Dakota well and he knows what great warriors they are. And he has the most, you know, hodgepodge troops ever, and he doesn't have enough weaponry.",
+      "zh": "嗯，Sibley没有任何军事经验。但他确实非常了解达科他人，知道他们是多么出色的战士。而且他手下的部队可以说是史上最杂牌的队伍，武器也不够用。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2148,
+      "speaker": "Mary Wingerd",
+      "en": "And so he's moving very slowly towards southwestern Minnesota, and of course, every step of the way, the newspapers are excoriating him.",
+      "zh": "所以他向明尼苏达州西南部推进得非常缓慢，当然，一路上各大报纸都在痛批他。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2159,
+      "speaker": "John Biewen",
+      "en": "They called him a snail, and a coward, and the state undertaker, because Sibley's militia showed a knack for arriving after battles were over to help bury the dead.",
+      "zh": "他们叫他蜗牛、懦夫，还有“州立殡仪员”，因为Sibley的民兵总是有本事在战斗结束后才赶到，帮忙掩埋尸体。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2170,
+      "speaker": "Mary Wingerd",
+      "en": "They accuse him of not really wanting to go after the Dakota because he's really too close to them and he is, you know, all his sympathies are with them. So, Sibley, with his very thin skin, is beside himself.",
+      "zh": "他们指责他其实根本不想追击达科他人，因为他跟他们走得太近了，而且他所有的同情都站在他们那边。所以，脸皮极薄的Sibley气急败坏。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2188,
+      "speaker": "Mary Wingerd",
+      "en": "And I think that helps explain the really extraordinarily severe attitude he had toward all the Dakota people following the conflict. I really think it was because he felt he was personally betrayed.",
+      "zh": "我认为这有助于解释为什么在冲突之后，他对所有达科他人都采取了极其严厉的态度。我真的觉得是因为他感到自己遭到了个人的背叛。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2205,
+      "speaker": "John Biewen",
+      "en": "Sibley had seen himself as a friend to the Dakota. He believed they could take up farming and coexist with white people in Minnesota. But now, even some Dakota he knew, men who had started to assimilate, were murdering settlers.",
+      "zh": "Sibley一直把自己看作达科他人的朋友。他相信他们可以从事农耕，在明尼苏达州与白人共存。但现在，甚至连他认识的一些已经开始同化的达科他人，也在杀害定居者。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2219,
+      "speaker": "John Biewen",
+      "en": "In his letters, Sibley was bitter. Quote, 'A great public crime has been committed, not by wild Indians who did not know better, but by men who have had advantages, intercourse with white men.'",
+      "zh": "在他的信中，Sibley满怀怨愤。他写道：“一桩重大的公共罪行已经发生，犯下罪行的不是那些不知情理的野蛮印第安人，而是那些曾享有优势、与白人有过交往的人。”"
+    },
+    {
+      "id": 201,
+      "start_sec": 2232,
+      "speaker": "John Biewen",
+      "en": "In another, he wrote, 'Tame the Indian, cultivate him, strive to Christianize him as you will, and the sight of blood will in an instant call out the savage, wolfish, devilish instincts in his race.'",
+      "zh": "在另一封信中，他写道：“无论你如何驯服印第安人、教化他、努力使他皈依基督教，只要一见到血，就会瞬间唤起他种族中那残暴、如狼般、魔鬼般的本能。”"
+    },
+    {
+      "id": 202,
+      "start_sec": 2246,
+      "speaker": "John Biewen",
+      "en": "Years before all this, Sibley had warned that if the federal government kept cheating Indians in treaties, the result would be war. Now that very thing was happening in his own state, and he himself had helped convince the Indians to sign those crooked treaties. But there was no indication Sibley took any blame, says Wingerd.",
+      "zh": "在这一切发生之前的很多年，Sibley就曾警告说，如果联邦政府继续在条约中欺骗印第安人，结果就会是战争。如今，这件事就在他自己的州发生了，而他自己也曾协助说服印第安人签署那些不公正的条约。但Wingerd说，没有任何迹象表明Sibley承担了任何责任。"
+    },
+    {
+      "id": 203,
+      "start_sec": 2267,
+      "speaker": "Mary Wingerd",
+      "en": "To me, it's perfectly plausible that he could deny to himself that all the things he did really hurt them. And if only they would accept the route to civilization and become farmers, they would be fine. If only they would do it this way, they would be okay.",
+      "zh": "对我来说，他完全有可能在心里否认自己所做的一切真的伤害了他们。只要他们愿意接受通往文明的道路，成为农民，他们就会没事的。只要他们肯照这样做，一切都会好起来的。"
+    },
+    {
+      "id": 204,
+      "start_sec": 2295,
+      "speaker": "John Biewen",
+      "en": "All together in the six-week war, somewhere between 400 and 1,000 white people died, most of them settlers. Not as many Dakota died, maybe 50 to 100 in the war itself. But payback was still to come.",
+      "zh": "在这场为期六周的战争中，总共有大约400到1000名白人死亡，其中大多数是定居者。达科他人的死亡人数没有那么多，战争本身可能死了50到100人。但报复还在后头。"
+    },
+    {
+      "id": 205,
+      "start_sec": 2310,
+      "speaker": "Actor",
+      "en": "Our course then is plain. The Sioux Indians of Minnesota must be exterminated, or driven forever beyond the borders of the state.",
+      "zh": "那么我们的方针就很明确了。明尼苏达州的苏族印第安人必须被消灭，或者被永远驱逐出本州边界之外。"
+    },
+    {
+      "id": 206,
+      "start_sec": 2318,
+      "speaker": "John Biewen",
+      "en": "This is what Minnesota Governor Alexander Ramsey said to a special session of the state legislature during the war in September of 1862.",
+      "zh": "这是明尼苏达州州长Alexander Ramsey在1862年9月战争期间，向州议会特别会议发表的讲话。"
+    },
+    {
+      "id": 207,
+      "start_sec": 2327,
+      "speaker": "Actor",
+      "en": "If any shall escape extinction, the wretched remnant must be driven beyond our borders, and our frontier garrisoned with a force sufficient to forever prevent their return.",
+      "zh": "如果还有任何幸免于灭绝的人，这些可怜的残余分子必须被驱逐出我们的边界，我们的边境必须驻扎足够强大的部队，永远阻止他们回来。"
+    },
+    {
+      "id": 208,
+      "start_sec": 2338,
+      "speaker": "John Biewen",
+      "en": "It's not surprising that white Minnesotans were enraged by the attacks, but things got extreme. A newspaper columnist named Jane Grey Swisshelm called for a bounty for Sioux scalps, and months later the state started offering $75 each, and eventually $200.",
+      "zh": "明尼苏达州的白人对袭击感到愤怒并不奇怪，但事情变得极端起来。一位名叫Jane Grey Swisshelm的报纸专栏作家呼吁对苏族人的头皮进行悬赏，几个月后，州政府开始为每张头皮提供75美元的赏金，最终涨到了200美元。"
+    },
+    {
+      "id": 209,
+      "start_sec": 2356,
+      "speaker": "John Biewen",
+      "en": "Chief Little Crow and a couple hundred of the most militant warriors had fled west out of Minnesota. The rest of the Dakota people gathered voluntarily at a makeshift camp on the prairie to wait for Colonel Henry Sibley. Most were women, children, and old men who had not participated in the killing. Here's Gwen again.",
+      "zh": "Little Crow酋长和几百名最激进的战士已经向西逃出了明尼苏达州。其余的达科他人自愿聚集在草原上的一个临时营地里，等待Henry Sibley上校。他们大多是未曾参与杀戮的妇女、儿童和老人。我们再来听听Gwen怎么说。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2380,
+      "speaker": "Gwen Westerman",
+      "en": "There are letters back and forth between Henry Sibley and the leaders on the Dakota side where he specifically said, you know, come out under a flag of truce, you'll be protected. I'll protect you, you have my word.",
+      "zh": "Henry Sibley和达科他方面的领袖之间有来往信件，他在信中明确表示，举着停战旗走出来，你们就会受到保护。我会保护你们的，我向你们保证。"
+    },
+    {
+      "id": 211,
+      "start_sec": 2396,
+      "speaker": "John Biewen",
+      "en": "And, uh, like some other promises that...",
+      "zh": "而且，就像其他一些承诺一样……"
+    },
+    {
+      "id": 212,
+      "start_sec": 2400,
+      "speaker": "John Biewen",
+      "en": "had been made along the way.",
+      "zh": "……就像这一路上许下的其他承诺一样。"
+    },
+    {
+      "id": 213,
+      "start_sec": 2402,
+      "speaker": "Gwen Westerman",
+      "en": "That one, that one was not honored either.",
+      "zh": "那一个……那一个也同样没有兑现。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2407,
+      "speaker": "John Biewen",
+      "en": "The Dakota trusted Sibley's promise that only those who had murdered settlers would be punished. But the 1,700 Dakota civilians were marched 150 miles down the Minnesota River, a mini Trail of Tears.",
+      "zh": "达科他人相信了Sibley的承诺，以为只有杀害定居者的人才会受到惩罚。但那1700名达科他平民却被押送着沿明尼苏达河徒步走了150英里，宛如一场微缩版的“血泪之路”。"
+    },
+    {
+      "id": 215,
+      "start_sec": 2421,
+      "speaker": "John Biewen",
+      "en": "In towns along the way, white people attacked them with rocks, clubs, and knives. A half-Dakota man named Samuel Brown was along for the march, working for the government.",
+      "zh": "在沿途的城镇里，白人用石块、木棒和刀子袭击他们。一位名叫Samuel Brown的半达科他血统男子当时作为政府雇员也随行在队伍中。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2432,
+      "speaker": "John Biewen",
+      "en": "He wrote in his diary that in the town of Henderson, a white woman grabbed a baby from a Dakota woman's arms and threw it at the ground, killing the baby. The Dakota walked for a week, says historian Mary Wingerd, until they reached their destination near St. Paul.",
+      "zh": "他在日记中写道，在亨德森镇，一名白人妇女从一位达科他母亲怀里抢过婴儿摔在地上，活活摔死了孩子。历史学家Mary Wingerd说，达科他人走了一个星期，才抵达圣保罗附近的目的地。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2450,
+      "speaker": "Mary Wingerd",
+      "en": "What was essentially a concentration camp at Fort Snelling where they were kept until the spring of 1863, and then they were transported to a reservation, Crow Creek, South Dakota. It was in Dakota Territory, which was",
+      "zh": "那里本质上就是斯内林堡的一座集中营，他们一直被关押到1863年春天，随后又被转移到南达科他州的克罗克里克保留地。当时那里属于达科他领地，简直就是……"
+    },
+    {
+      "id": 218,
+      "start_sec": 2467,
+      "speaker": "Mary Wingerd",
+      "en": "the next best thing to hell. And the death toll was just shocking.",
+      "zh": "人间地狱。死亡人数简直触目惊心。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2475,
+      "speaker": "John Biewen",
+      "en": "Hundreds of Dakota, mostly children and old people, died of disease over the winter in Fort Snelling. About 100 more died on boats that took them down the Mississippi and up the Missouri to Dakota Territory.",
+      "zh": "数百名达科他人——大多是儿童和老人——在斯内林堡过冬时死于疾病。还有大约100人在顺密西西比河而下、再逆密苏里河而上前往达科他领地的船上丧生。"
+    },
+    {
+      "id": 220,
+      "start_sec": 2490,
+      "speaker": "John Biewen",
+      "en": "Still more hundreds died at the South Dakota reservation. As Wingerd puts it, this was the thanks most of the Dakota got for opposing the war.",
+      "zh": "又有数百人死在了南达科他州的保留地。正如Wingerd所说，这就是大多数达科他人因反对战争而得到的“回报”。"
+    },
+    {
+      "id": 221,
+      "start_sec": 2500,
+      "speaker": "Mary Wingerd",
+      "en": "They lost everything. They lost their lands. They lost all their annuities that were owed them from the treaties. These are people who were guilty of nothing.",
+      "zh": "他们失去了一切。失去了土地，也失去了条约本应支付给他们的所有年金。而这些人根本没有任何罪过。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2518,
+      "speaker": "John Biewen",
+      "en": "Um, I'm just going to get some sound of the wind here.",
+      "zh": "嗯，我先录一点这里的风声。"
+    },
+    {
+      "id": 223,
+      "start_sec": 2522,
+      "speaker": "John Biewen",
+      "en": "Gwen and I are back in Mankato, my hometown, where she now teaches at the state university. It's windy but otherwise a nice day in October. We're in an old park, a favorite place of mine, big trees with bright yellow leaves, picnic tables.",
+      "zh": "Gwen和我回到了我的家乡曼凯托，她现在就在这里的州立大学任教。十月的这一天风很大，但天气还算不错。我们身处一座老公园，这是我最喜欢的地方之一，大树上挂满了明黄色的树叶，还有野餐桌。"
+    },
+    {
+      "id": 224,
+      "start_sec": 2538,
+      "speaker": "John Biewen",
+      "en": "Alongside the park, the Blue Earth River, that I canoed on as a kid, flows into the Minnesota River.",
+      "zh": "公园旁边就是蓝土河，我小时候常在上面划独木舟，它在这里汇入明尼苏达河。"
+    },
+    {
+      "id": 225,
+      "start_sec": 2544,
+      "speaker": "John Biewen",
+      "en": "And it was right down here on this sandy riverbank that my family used to build a fire and roast hot dogs and marshmallows and sit out here at night and have just a lovely time on a fall night like this.",
+      "zh": "就在下面这片沙质河岸上，我家人以前常生起篝火，烤热狗和棉花糖，晚上坐在这里，在这样的秋夜里度过一段无比惬意的时光。"
+    },
+    {
+      "id": 226,
+      "start_sec": 2559,
+      "speaker": "Gwen Westerman",
+      "en": "We should have brought hot dogs.",
+      "zh": "我们刚才真该带点热狗来的。"
+    },
+    {
+      "id": 227,
+      "start_sec": 2564,
+      "speaker": "John Biewen",
+      "en": "This is where the Dakota men ended up, the ones who turned themselves in after Henry Sibley promised to treat them fairly. Sibley set up a kangaroo court out on the prairie and tried 400 of them in a few weeks.",
+      "zh": "而这里正是那些达科他男子最终的归宿——他们是在Henry Sibley承诺会公正对待他们后才自首的。Sibley在草原上设了一个“袋鼠法庭”，几周之内就草草审判了400人。"
+    },
+    {
+      "id": 228,
+      "start_sec": 2576,
+      "speaker": "John Biewen",
+      "en": "He didn't let the Dakota have lawyers or witnesses. Some trials lasted five minutes. He named a panel of five U.S. soldiers who had just been fighting against the Dakota to hand out verdicts and death sentences.",
+      "zh": "他不准达科他人请律师或传唤证人，有些审判只持续了五分钟。他还任命了五名刚与达科他人交过战的美国士兵组成陪审团，由他们来做出裁决并判处死刑。"
+    },
+    {
+      "id": 229,
+      "start_sec": 2590,
+      "speaker": "John Biewen",
+      "en": "Sibley's court condemned 303 Dakota men. A report was sent to President Lincoln on the plan to hang all of them. The president, fresh off the bloodiest day in American history at Antietam, was stunned by the long list.",
+      "zh": "Sibley的法庭判处了303名达科他男子死刑。一份计划将他们全部绞死的报告被呈送给了Lincoln总统。总统刚经历了美国历史上最血腥的安提坦战役，看到这份长长的名单时大为震惊。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2605,
+      "speaker": "John Biewen",
+      "en": "He ordered the Minnesotans to hold off on the hangings until his office could review the trial transcripts. So they waited right here. They called it Camp Lincoln.",
+      "zh": "他下令明尼苏达人暂缓执行绞刑，直到他的办公室审查完审判记录。于是他们就在这里等待，人们把这里叫做林肯营。"
+    },
+    {
+      "id": 231,
+      "start_sec": 2617,
+      "speaker": "Gwen Westerman",
+      "en": "You can imagine teepees and fires and tents, um, soldiers.",
+      "zh": "你可以想象当时的情景：圆锥形帐篷、篝火、军用帐篷，还有……士兵。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2627,
+      "speaker": "John Biewen",
+      "en": "She points up at a high bluff across the river. Vengeful settlers would perch up there and shoot into the camp at the Dakota.",
+      "zh": "她指着河对岸一处高高的峭壁。心怀报复的定居者曾蹲守在上面，朝营地里的达科他人开枪。"
+    },
+    {
+      "id": 233,
+      "start_sec": 2635,
+      "speaker": "Gwen Westerman",
+      "en": "There were people who died here because of that. So a lot of people don't know that that's what was here. Or they think of Camp Lincoln was near here, we don't know where, or they don't think about it at all.",
+      "zh": "曾有人因此死在这里。所以很多人并不知道这里曾经发生过什么。或者他们只知道林肯营就在这附近，却不知道具体在哪儿，又或者他们根本就没想过这件事。"
+    },
+    {
+      "id": 234,
+      "start_sec": 2651,
+      "speaker": "John Biewen",
+      "en": "I can tell you that growing up, I had no idea. Never heard of Camp Lincoln.",
+      "zh": "我可以告诉你，我从小到大对此一无所知，从来没听说过林肯营。"
+    },
+    {
+      "id": 235,
+      "start_sec": 2658,
+      "speaker": "John Biewen",
+      "en": "For me and most people in Mankato, this was just Sibley Park. That's right, Sibley Park. Named after the man who led the charge to shove the Dakota off their homeland to make way for, well, people like me.",
+      "zh": "对我和大多数曼凯托人来说，这里不过就是Sibley公园。没错，Sibley公园。它正是以那个带头把达科他人赶出家园的人命名的，为的是……嗯，为我们这样的人腾出地方。"
+    },
+    {
+      "id": 236,
+      "start_sec": 2676,
+      "speaker": "John Biewen",
+      "en": "There's a Henry Sibley High School in the Twin Cities. Sibley County is just up the road from Mankato. Living in the South for more than a decade, I still shake my head a little at the highways and schools named after the great defenders of slavery:",
+      "zh": "双子城有一所Henry Sibley高中，Sibley县就在离曼凯托不远的地方。在南方生活了十多年，看到那些以奴隶制的坚定捍卫者命名的公路和学校，我还是会忍不住摇头叹息——"
+    },
+    {
+      "id": 237,
+      "start_sec": 2693,
+      "speaker": "John Biewen",
+      "en": "Jeff Davis, Nathan Bedford Forrest. Now here I am, well into middle age,",
+      "zh": "比如Jeff Davis、Nathan Bedford Forrest。而现在，我都已经人到中年了，"
+    },
+    {
+      "id": 238,
+      "start_sec": 2700,
+      "speaker": "John Biewen",
+      "en": "and it's just now sinking in. In my hometown, Sibley Park.",
+      "zh": "直到现在我才真正意识到这一点。在我的家乡，竟然就有一座Sibley公园。"
+    },
+    {
+      "id": 239,
+      "start_sec": 2716,
+      "speaker": "John Biewen",
+      "en": "In Washington, in the fall of 1862, President Lincoln was getting heated messages from the governor and others in Minnesota. They said he'd better allow the hanging of the 303 Dakota men, or else furious white people might go vigilante.",
+      "zh": "1862年秋天，在华盛顿，Lincoln总统不断收到明尼苏达州州长及其他官员发来的措辞激烈的电报。他们声称，总统最好批准绞死这303名达科他族男子，否则愤怒的白人可能会动用私刑。"
+    },
+    {
+      "id": 240,
+      "start_sec": 2733,
+      "speaker": "John Biewen",
+      "en": "Lynch mobs formed in Mankato and other towns and had to be quelled by soldiers. Newspapers told horrifying stories that Dakota warriors had mutilated babies and raped countless settler women, though very few of those claims were ever backed up. President Lincoln wired back to Minnesota.",
+      "zh": "曼凯托和其他城镇聚集了私刑暴徒，不得不由士兵出面镇压。报纸上刊登着骇人听闻的报道，称达科他勇士残害婴儿、强暴了无数定居者妇女，尽管这些说法几乎没有得到证实。Lincoln总统给明尼苏达州回了电报。"
+    },
+    {
+      "id": 241,
+      "start_sec": 2754,
+      "speaker": "Mary Wingerd",
+      "en": "And so Lincoln says, 'Okay, so the ones who ought to be put to death are the ones who raped women. So go through these cases and identify the ones who are guilty of violating women.' And as it turns out, they can only find two cases of rape.",
+      "zh": "于是Lincoln说：‘好吧，真正该被处死的是那些强暴妇女的人。去把这些案子过一遍，找出犯有侵犯妇女罪行的人。’结果，他们只找到了两起强奸案。"
+    },
+    {
+      "id": 242,
+      "start_sec": 2776,
+      "speaker": "John Biewen",
+      "en": "And hanging two Indians would not satisfy the people of Minnesota, the president was told. So Lincoln had his people review the trial transcripts for evidence that the men had attacked settlers, and not just shown up at battles.",
+      "zh": "有人告诉总统，只绞死两名印第安人无法平息明尼苏达州民众的怒火。于是Lincoln让手下重新审查审判记录，寻找这些男子袭击定居者的证据，而不仅仅是参与了战斗。"
+    },
+    {
+      "id": 243,
+      "start_sec": 2791,
+      "speaker": "John Biewen",
+      "en": "In the end, Lincoln himself wrote out a list of 39 Dakota names, later trimmed to 38. The day after Christmas, those men were marched onto a big platform in Mankato's town square.",
+      "zh": "最终，Lincoln亲自写下了一份包含39名达科他族人姓名的名单，后来缩减为38人。圣诞节后的第二天，这些人被押上了曼凯托镇广场的一个大绞刑台。"
+    },
+    {
+      "id": 244,
+      "start_sec": 2805,
+      "speaker": "John Biewen",
+      "en": "Hoods were pulled over their heads. 4,000 people had come from miles around to watch. The men held each other's hands and sang prayers till the moment the floor under them dropped away. They fell. And the chanting stopped.",
+      "zh": "头套罩住了他们的头。四千人从方圆数英里赶来围观。男人们手拉着手，唱着祈祷歌，直到脚下的活板门突然打开。他们坠落下去，歌声戛然而止。"
+    },
+    {
+      "id": 245,
+      "start_sec": 2831,
+      "speaker": "John Biewen",
+      "en": "Little Crow was shot six months after the hangings, and his scalp, skull, and wrist bones were displayed at the Minnesota Historical Society for decades.",
+      "zh": "绞刑六个月后，Little Crow被枪杀，他的头皮、头骨和腕骨在明尼苏达州历史学会展出了数十年。"
+    },
+    {
+      "id": 246,
+      "start_sec": 2841,
+      "speaker": "John Biewen",
+      "en": "Mary Wingerd says for a short time after the war, Minnesotans were triumphant at having beaten back the savage Indians. They relished the story.",
+      "zh": "Mary Wingerd说，战后有一小段时间，明尼苏达州人为击退了‘野蛮的印第安人’而洋洋得意。他们对这个故事津津乐道。"
+    },
+    {
+      "id": 247,
+      "start_sec": 2851,
+      "speaker": "Mary Wingerd",
+      "en": "So there's lots of dime novels coming out and panoramas that are created, and the whole country is fascinated and mesmerized by this horrible thing that happened.",
+      "zh": "于是大量廉价小说出版，全景画也被创作出来，整个国家都被这件发生过的可怕事件深深吸引和迷住了。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2866,
+      "speaker": "Mary Wingerd",
+      "en": "Well, it doesn't take people in Minnesota very long to figure out afterwards, 'This is really, really bad PR. This is not good.'",
+      "zh": "不过，明尼苏达州人很快就反应过来了：‘这公关效果实在太差了，这可不妙。’"
+    },
+    {
+      "id": 249,
+      "start_sec": 2878,
+      "speaker": "Mary Wingerd",
+      "en": "And, 'How will we encourage people to come to Minnesota if they think they're going to be scalped the minute they step out of their cabin?'",
+      "zh": "而且，‘如果人们觉得一走出小木屋就会被剥头皮，我们还怎么鼓励大家来明尼苏达州呢？’"
+    },
+    {
+      "id": 250,
+      "start_sec": 2889,
+      "speaker": "John Biewen",
+      "en": "So she says Minnesotans clammed up about the nastiness of 1862. Instead, they embraced a gauzy, fantastical version of the state's Indian heritage.",
+      "zh": "所以她说，明尼苏达州人对1862年的残酷历史闭口不谈。取而代之的是，他们拥抱了一个朦胧、充满幻想色彩的印第安文化遗产版本。"
+    },
+    {
+      "id": 251,
+      "start_sec": 2899,
+      "speaker": "Mary Wingerd",
+      "en": "The message that boosters wanted to portray of Minnesota is that Minnesota was this beautiful, natural place, and that we have these lovely legends of long-gone, noble savages.",
+      "zh": "当地宣传者想要传达的明尼苏达州形象是：这里风景优美、自然纯净，而且我们还有关于早已逝去的‘高尚野蛮人’的动人传说。"
+    },
+    {
+      "id": 252,
+      "start_sec": 2918,
+      "speaker": "John Biewen",
+      "en": "So does that help explain how I could grow up in Minnesota 100 years later, in Mankato even, and not hear anything about all this history?",
+      "zh": "那么，这是否能解释为什么一百年后我在明尼苏达州长大，甚至就在曼凯托长大，却对这段历史一无所知？"
+    },
+    {
+      "id": 253,
+      "start_sec": 2930,
+      "speaker": "Mary Wingerd",
+      "en": "Well, yes, I think that explains a good part of it. I think people of your generation, my generation, never really felt that Indians were really part of the past of this place, that they were stories like Paul Bunyan and Babe the Blue Ox.",
+      "zh": "嗯，是的，我想这解释了很大一部分原因。我觉得你们这一代、我们这一代人，从来没有真正觉得印第安人是这片土地历史的一部分，而只把他们当成Paul Bunyan和蓝牛Babe那样的民间传说。"
+    },
+    {
+      "id": 254,
+      "start_sec": 2955,
+      "speaker": "John Biewen",
+      "en": "Today, visitors to Minneapolis can drive down Hiawatha Boulevard and visit Minnehaha Falls, references to Longfellow's romanticized poem, Song of Hiawatha.",
+      "zh": "如今，来到明尼阿波利斯的游客可以沿着Hiawatha大道驱车前往Minnehaha瀑布，这些地名都源自Longfellow充满浪漫色彩的诗作《Song of Hiawatha》。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2966,
+      "speaker": "John Biewen",
+      "en": "Countless Minnesota businesses use native names and imagery. Land O'Lakes butter, with its Indian maiden on the box. There's a Little Crow Country Club.",
+      "zh": "无数明尼苏达州的企业使用原住民的名字和形象。比如Land O'Lakes黄油，包装盒上印着一位印第安少女。还有一家Little Crow乡村俱乐部。"
+    },
+    {
+      "id": 256,
+      "start_sec": 2977,
+      "speaker": "John Biewen",
+      "en": "For years, the logo of the gas company Minnegasco was an Indian girl with a blue flame as the feather in her headdress.",
+      "zh": "多年来，燃气公司Minnegasco的标志一直是一个印第安女孩，她头饰上的羽毛是一团蓝色的火焰。"
+    },
+    {
+      "id": 257,
+      "start_sec": 2989,
+      "speaker": "John Biewen",
+      "en": "There are probably other reasons white Minnesotans don't remember the U.S.-Dakota War. I suspect a big one is we won.",
+      "zh": "明尼苏达州白人不记得美达战争可能还有其他原因。我猜一个很大的原因是——我们赢了。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2998,
+      "speaker": "John Biewen",
+      "en": "Mary Wingerd",
+      "zh": "Mary Wingerd"
+    },
+    {
+      "id": 259,
+      "start_sec": 3000,
+      "speaker": "John Biewen",
+      "en": "and Gwen Westerman both say they routinely meet students who've grown up in the area and arrive at college with no knowledge of the U.S.-Dakota War. Never heard of it.",
+      "zh": "和 Gwen Westerman 都表示，他们经常遇到在当地长大的学生，进了大学却对美达战争一无所知。压根没听说过。"
+    },
+    {
+      "id": 260,
+      "start_sec": 3014,
+      "speaker": "Coach",
+      "en": "Girls, let's pick up the balls, please. Go grab a drink of water.",
+      "zh": "姑娘们，请把球捡起来。去喝口水吧。"
+    },
+    {
+      "id": 261,
+      "start_sec": 3018,
+      "speaker": "John Biewen",
+      "en": "I stopped by my old high school, Mankato West, to see what kids know now.",
+      "zh": "我顺道去了我的母校曼凯托西高中，想看看现在的孩子们都知道些什么。"
+    },
+    {
+      "id": 262,
+      "start_sec": 3023,
+      "speaker": "Coach",
+      "en": "I need five upperclassmen over here quick.",
+      "zh": "我需要五个高年级的学生，快过来。"
+    },
+    {
+      "id": 263,
+      "start_sec": 3026,
+      "speaker": "John Biewen",
+      "en": "The girls' tennis coach rounded up a few seniors for an extremely unscientific survey.",
+      "zh": "女子网球教练召集了几名高四学生，让我做一次极其不科学的调查。"
+    },
+    {
+      "id": 264,
+      "start_sec": 3032,
+      "speaker": "John Biewen",
+      "en": "So yeah, what do you know about-- it's usually called these days the Dakota War, the U.S.-Dakota War?",
+      "zh": "嗯，你们对——现在通常被称为达科他战争，或者美达战争——了解多少？"
+    },
+    {
+      "id": 265,
+      "start_sec": 3038,
+      "speaker": "Girl 1",
+      "en": "Um, I know it happened at the same time as the Civil War, which is why a lot of people don't know about it, but it was one of the biggest fights between Americans and the Native Americans.",
+      "zh": "嗯，我知道它发生在南北战争同一时期，所以很多人都不知道这件事，但那是美国人与印第安原住民之间规模最大的冲突之一。"
+    },
+    {
+      "id": 266,
+      "start_sec": 3048,
+      "speaker": "Girl 1",
+      "en": "And we kind of just talk about it like every year, basically. It always comes up, and they always say it's the biggest mass hanging. And it's pretty sad that it had to happen here and that we're known for it.",
+      "zh": "而且我们基本上每年都会聊到这件事。它总会再被提起，大家总说那是规模最大的一次集体绞刑。这件事竟然发生在这里，而且我们还因此而出名，挺让人难过的。"
+    },
+    {
+      "id": 267,
+      "start_sec": 3061,
+      "speaker": "John Biewen",
+      "en": "I did talk to other young people in Southern Minnesota who knew nothing of the Dakota War. But things have changed since I was a kid. Every sixth grader in Minnesota is now supposed to learn about the war, at least a little.",
+      "zh": "我确实也和明尼苏达州南部的其他年轻人聊过，他们对达科他战争一无所知。不过，比起我小时候，情况已经有所改变了。现在明尼苏达州的每个六年级学生都应该学习这场战争，至少了解一点。"
+    },
+    {
+      "id": 268,
+      "start_sec": 3074,
+      "speaker": "John Biewen",
+      "en": "It's a week-long unit in the state's Minnesota history textbook. In Mankato, they do more. I met a teacher who spends twice as much time because of the local connection. Every third grader goes to a Dakota powwow in September. But the quality of the teaching varies.",
+      "zh": "这是该州明尼苏达历史教科书中为期一周的一个单元。在曼凯托，他们教得更多。我遇到一位老师，因为这事与当地息息相关，他会花双倍的时间来讲授。每个三年级学生九月份都会去参加达科他人的帕瓦仪式。但教学质量参差不齐。"
+    },
+    {
+      "id": 269,
+      "start_sec": 3094,
+      "speaker": "John Biewen",
+      "en": "Monroe Elementary is just across the Minnesota River from the hanging site. Patricia Hammann is prepping her third grade class for the powwow. I asked her how she presents the War of 1862, standing with her in front of her students.",
+      "zh": "门罗小学就在绞刑地点明尼苏达河的对岸。Patricia Hammann 正在为她三年级的学生做参加帕瓦仪式的准备。我和她一起站在学生面前，问她是如何讲解1862年那场战争的。"
+    },
+    {
+      "id": 270,
+      "start_sec": 3109,
+      "speaker": "Patricia Hammann",
+      "en": "We just talked about, like, a conflict is a disagreement. And we talked how the Dakota Indians didn't know how to solve their conflicts, and the only way they knew how to solve their disagreements was to fight, which we know we don't fight when we solve conflicts, we use our words.",
+      "zh": "我们刚刚聊到，冲突就是意见不合。我们讲了达科他印第安人不知道该如何解决冲突，他们唯一懂得的解决分歧的方法就是打仗，而我们知道解决冲突不能靠打架，我们要用语言沟通。"
+    },
+    {
+      "id": 271,
+      "start_sec": 3125,
+      "speaker": "Patricia Hammann",
+      "en": "But they, that was their only way that they knew how to solve a conflict, they fought. And so then the white settlers needed to fight back to protect themselves. And then-- and we talked about people were killed, and then we talked about how, um, the Dakota Indians were-- which we call, because we didn't fight them.",
+      "zh": "但对他们来说，那是他们唯一知道的解决冲突的方式，就是打仗。所以白人定居者不得不反击以保护自己。然后——我们还讲到有人被杀害，接着又讲到，嗯，达科他印第安人是如何……我们之所以这样称呼，是因为我们没有主动去攻打他们。"
+    },
+    {
+      "id": 272,
+      "start_sec": 3146,
+      "speaker": "John Biewen",
+      "en": "My guess is that no Dakota children were in the room to take offense. In 1863, Congress passed a law confiscating all the Dakota's land in Minnesota. President Lincoln signed it, effectively banishing the Dakota from the state.",
+      "zh": "我猜当时教室里没有达科他族的孩子，否则他们一定会感到被冒犯。1863年，国会通过了一项法律，没收了达科他人在明尼苏达州的所有土地。林肯总统签署了该法案，实际上将达科他人驱逐出了该州。"
+    },
+    {
+      "id": 273,
+      "start_sec": 3164,
+      "speaker": "John Biewen",
+      "en": "About 25 years later, Congress allowed some Dakota who were considered friendly to return and establish small settlements in the state. So today, four Dakota communities are dotted across Southern Minnesota. But for Gwen and all the other Dakota who grew up elsewhere, the federal expulsion from Minnesota, their homeland, is still on the books.",
+      "zh": "大约25年后，国会允许一些被认为友好的达科他人返回，并在该州建立小型定居点。因此今天，明尼苏达州南部零星分布着四个达科他族社区。但对于 Gwen 和所有在其他地方长大的达科他人来说，联邦政府将他们驱逐出家园明尼苏达州的法令依然有效。"
+    },
+    {
+      "id": 274,
+      "start_sec": 3187,
+      "speaker": "Man",
+      "en": "How everything's going to go is nobody, no walkers go past here.",
+      "zh": "接下来的安排是，任何步行者都不能越过这里。"
+    },
+    {
+      "id": 275,
+      "start_sec": 3191,
+      "speaker": "John Biewen",
+      "en": "This past August, to mark the 150th anniversary of the start of the U.S.-Dakota War, a symbolic walk home organized by several Dakota bands and reservations. Gwen and I went.",
+      "zh": "去年八月，为了纪念美达战争爆发150周年，几个达科他部落和保留地组织了一场象征性的徒步返乡活动。Gwen 和我去了。"
+    },
+    {
+      "id": 276,
+      "start_sec": 3205,
+      "speaker": "Gwen Westerman",
+      "en": "While we're standing here today, in the midst of cornfields on all sides of this intersection, under an incredibly beautiful blue sky, at the state line between South Dakota and Minnesota, as we make that walk back into Minnesota 150 years after we were forced to leave.",
+      "zh": "今天我们站在这里，在这个十字路口四周都是玉米地的环绕下，在无比美丽的蓝天下，在南达科他州和明尼苏达州的州界线上，在被迫离开150年后，我们正迈步走回明尼苏达州。"
+    },
+    {
+      "id": 277,
+      "start_sec": 3243,
+      "speaker": "John Biewen",
+      "en": "The Highway Patrol has closed off a section of road where South Dakota's Highway 34 meets Minnesota Highway 30. There are a dozen Dakota on horseback and many more on foot. A handful of white Minnesotans greet them with signs saying, 'Welcome Home.'",
+      "zh": "公路巡警封闭了南达科他州34号公路与明尼苏达州30号公路交汇处的一段道路。有十几个达科他人骑着马，还有更多的人徒步前行。几位明尼苏达州白人举着写有“欢迎回家”的牌子迎接他们。"
+    },
+    {
+      "id": 278,
+      "start_sec": 3259,
+      "speaker": "Woman",
+      "en": "Thank you. Thank you for coming back. Thank you.",
+      "zh": "谢谢你们。谢谢你们回来。谢谢。"
+    },
+    {
+      "id": 279,
+      "start_sec": 3263,
+      "speaker": "John Biewen",
+      "en": "About 40 yards shy of the state line--",
+      "zh": "在距离州界线大约40码的地方——"
+    },
+    {
+      "id": 280,
+      "start_sec": 3266,
+      "speaker": "Man",
+      "en": "That's about as far as I can, I can let you guys go.",
+      "zh": "我只能让你们走到这里了。"
+    },
+    {
+      "id": 281,
+      "start_sec": 3271,
+      "speaker": "John Biewen",
+      "en": "Organizers ask reporters to turn off our equipment if we want to witness the ceremony up close.",
+      "zh": "组织者要求记者们如果要近距离观礼，就必须关掉录制设备。"
+    },
+    {
+      "id": 282,
+      "start_sec": 3278,
+      "speaker": "John Biewen",
+      "en": "Maybe 100 people form a big circle around eight older Dakota women. They pass eagle feathers across the line into Minnesota and sweep sage smoke on themselves. There are prayers and tears.",
+      "zh": "大约100人围成一个大圈，中间是八位年长的达科他族女性。她们把鹰羽递过州界线进入明尼苏达州，并用鼠尾草的烟雾拂过自己的身体。现场有祈祷声，也有泪水。"
+    },
+    {
+      "id": 283,
+      "start_sec": 3294,
+      "speaker": "Gwen Westerman",
+      "en": "I have a much different response than I had anticipated.",
+      "zh": "我的反应和自己原本预想的完全不同。"
+    },
+    {
+      "id": 284,
+      "start_sec": 3303,
+      "speaker": "Gwen Westerman",
+      "en": "And I think it started yesterday when they told us that Governor Dayton had made today, declared today a day of remembrance and reconciliation, and that he repudiated Governor Ramsey's words about extermination and exile.",
+      "zh": "我想这要从昨天说起。当时他们告诉我们，州长Dayton把今天定为纪念与和解日，并且公开谴责了州长Ramsey当年关于灭绝和流放的言论。"
+    },
+    {
+      "id": 285,
+      "start_sec": 3322,
+      "speaker": "John Biewen",
+      "en": "Minnesota's governor, Mark Dayton, said he was appalled by Governor Ramsey's words in 1862. Dayton stated flatly that the US used deception and force to take Indian lands and broke its promises.",
+      "zh": "明尼苏达州州长Mark Dayton表示，他对1862年州长Ramsey的言论感到震惊。Dayton直言不讳地指出，美国当年用欺骗和武力夺取了印第安人的土地，并且违背了诺言。"
+    },
+    {
+      "id": 286,
+      "start_sec": 3336,
+      "speaker": "Gwen Westerman",
+      "en": "And when I heard that, when I heard that, it was kind of overwhelming in a way that I hadn't anticipated. Because I thought it would be, 'Yes, you know, it's about time,' or I don't know.",
+      "zh": "当我听到这个消息时，那种难以言喻的冲击感是我完全没有预料到的。因为我本以为自己的反应会是“对，早该这样了”之类的，或者别的什么。"
+    },
+    {
+      "id": 287,
+      "start_sec": 3357,
+      "speaker": "Gwen Westerman",
+      "en": "But that's not the way it felt. It was relief. It was an overwhelming feeling, and I wanted to cry, but I was in a restaurant. And I was glad I had sunglasses on, so I held it together then.",
+      "zh": "但实际的感觉并非如此。那是一种释然。那种情绪排山倒海般涌来，我当时很想哭，但我人在餐厅里。幸好我戴着墨镜，所以当时才勉强忍住了。"
+    },
+    {
+      "id": 288,
+      "start_sec": 3383,
+      "speaker": "Gwen Westerman",
+      "en": "But about two weeks ago, I was giving a presentation at the Minnesota Historical Society, and during the question session, somebody said, 'Well, you know, what do you want? Do you want reparations?'",
+      "zh": "不过大约两周前，我在明尼苏达历史学会做一场报告，在提问环节，有人说：“那你们到底想要什么？你们想要赔偿吗？”"
+    },
+    {
+      "id": 289,
+      "start_sec": 3399,
+      "speaker": "Gwen Westerman",
+      "en": "And the person who asked the question was almost accusatory. 'Well, what do you want? What more do you want?' And I said, 'What we want is acknowledgment that this happened.'",
+      "zh": "那个提问的人语气几乎带有指责的意味：“你们到底想怎样？还想要什么？”我说：“我们想要的是承认这件事确实发生过。”"
+    },
+    {
+      "id": 290,
+      "start_sec": 3413,
+      "speaker": "Gwen Westerman",
+      "en": "And so to hear what the governor did, this is a turning point. You know, we want to be acknowledged. And here it is.",
+      "zh": "所以听到州长的这番表态，我觉得这是一个转折点。我们一直希望能得到承认，而现在，我们等到了。"
+    },
+    {
+      "id": 291,
+      "start_sec": 3431,
+      "speaker": "John Biewen",
+      "en": "The history of every place is more complicated than the people who live there like to believe. And every moment in history is just as complex as the moment we're living in right now.",
+      "zh": "每个地方的历史，都比生活在那里的人们愿意相信的要复杂得多。历史上的每一个瞬间，都像我们此刻正在经历的这一刻一样错综复杂。"
+    },
+    {
+      "id": 292,
+      "start_sec": 3443,
+      "speaker": "John Biewen",
+      "en": "I have a friend, Tim Tyson, a historian I work with at Duke, who points out that in his home state of North Carolina, up to one third of the white people were pro-Union during the Civil War. And a year into the war, 1862, the state elected a governor who opposed both slavery and secession.",
+      "zh": "我有个朋友叫Tim Tyson，是我在杜克大学共事的历史学家。他指出，在他的家乡北卡罗来纳州，南北战争期间有多达三分之一的白人是支持联邦政府的。而在战争爆发一年后的1862年，该州还选出了一位既反对奴隶制又反对脱离联邦的州长。"
+    },
+    {
+      "id": 293,
+      "start_sec": 3465,
+      "speaker": "Tim Tyson",
+      "en": "And yet there's no memory that white people opposed the Civil War. There's no memory that General Pickett, of Pickett's Charge, came to Kinston, North Carolina in 1864, and the first thing he did was he hanged 22 local white boys on the courthouse lawn because they were loyal to the United States government.",
+      "zh": "然而，人们却不记得曾有白人反对过南北战争。人们也不记得，当年发动“Pickett冲锋”的Pickett将军在1864年来到北卡罗来纳州的金斯顿后，做的第一件事就是在法院草坪上绞死了22名当地白人青年，只因为他们效忠于美国联邦政府。"
+    },
+    {
+      "id": 294,
+      "start_sec": 3487,
+      "speaker": "Tim Tyson",
+      "en": "And you go down to Kinston now, and you go out to King's Barbecue and you look down the row of cars at all those trucks and all those Confederate flag bumper stickers. And I just want to say, you don't know who you are. They hanged your great-granddaddy, and you got their flag on your bumper. That's kind of interesting.",
+      "zh": "可你现在去金斯顿，去King's Barbecue烤肉店外看看那一排排卡车，保险杠上全贴着南部邦联旗帜的贴纸。我真想对他们说，你们根本不知道自己是谁。当年是他们绞死了你的曾祖父，而你却把他们的旗帜贴在自己的保险杠上。这真是挺讽刺的。"
+    },
+    {
+      "id": 295,
+      "start_sec": 3509,
+      "speaker": "Tim Tyson",
+      "en": "So we invent a fake history for ourselves that doesn't deal with the complexities. And I think in some ways that's what the South and the Upper Midwest have in common, is that there's a delusion at work about who we were. And that's why we have a hard time about who we are.",
+      "zh": "所以我们为自己编造了一段虚假的历史，回避了其中的复杂性。我觉得从某种意义上说，这就是美国南部和中西部上端地区的共同点——人们对“我们曾经是谁”抱有一种幻想。也正因如此，我们才很难看清“我们现在是谁”。"
+    },
+    {
+      "id": 296,
+      "start_sec": 3529,
+      "speaker": "Tim Tyson",
+      "en": "So that the kind of self-congratulatory history that passes for heritage, it keeps us from seeing ourselves and doing better.",
+      "zh": "这种被当作“传统”的自我陶醉式历史，阻碍了我们认清自己，也阻碍了我们做得更好。"
+    },
+    {
+      "id": 297,
+      "start_sec": 3543,
+      "speaker": "John Biewen",
+      "en": "One place to see fake history? On the state flag of Minnesota. The image on the flag, the state seal, was chosen by Henry Sibley. It shows a white farmer behind a plow, tilling the soil.",
+      "zh": "想看虚假历史的例子吗？看看明尼苏达州的州旗就知道了。州旗上的图案——也就是州徽——是由Henry Sibley选定的。画面上是一个白人农民扶着犁在耕地。"
+    },
+    {
+      "id": 298,
+      "start_sec": 3559,
+      "speaker": "John Biewen",
+      "en": "He's looking up to watch an Indian ride away on a horse. In the original, he's literally riding into the sunset. The Indian looks back at the white man. As far as you can tell, he's leaving willingly.",
+      "zh": "他抬起头，看着一个印第安人骑马离去。在原版设计中，那名印第安人正骑马走向日落。他回头望向那个白人。从画面上看，他似乎是心甘情愿离开的。"
+    },
+    {
+      "id": 299,
+      "start_sec": 3581,
+      "speaker": "Ira Glass",
+      "en": "John Biewen. John is the director of the audio program at the Center for Documentary Studies at Duke University. And these days, if you liked this story, you can hear others like it. He's the producer of their Peabody-nominated podcast, Scene on Radio, now in its third season. That's Scene, S-C-E-N-E.",
+      "zh": "以上报道来自John Biewen。John是杜克大学纪录片研究中心音频项目的主任。如果你喜欢今天的故事，现在还可以听到更多类似的作品。他是该中心获得Peabody奖提名的播客《Scene on Radio》的制作人，该节目目前已播出到第三季。Scene的拼写是S-C-E-N-E。"
+    },
+    {
+      "id": 300,
+      "start_sec": 3600,
+      "speaker": "Ira Glass",
+      "en": "on radio.",
+      "zh": "……on Radio。"
+    },
+    {
+      "id": 301,
+      "start_sec": 3627,
+      "speaker": "Ira Glass",
+      "en": "This program was produced by me and Brian Reed with Alex Blumberg, Ben Calhoun, Sarah Koenig, Jonathan Menjivar, Lisa Pollak, Robyn Semien, Alissa Shipp, and Nancy Updike. Our senior producer for today's show is Julie Snyder, mixing today by Stowe Nelson, and our technical director Matt Tierney.",
+      "zh": "本期节目由我和Brian Reed共同制作，参与制作的还有Alex Blumberg、Ben Calhoun、Sarah Koenig、Jonathan Menjivar、Lisa Pollak、Robyn Semien、Alissa Shipp和Nancy Updike。今天节目的高级制作人是Julie Snyder，混音由Stowe Nelson负责，技术总监是Matt Tierney。"
+    },
+    {
+      "id": 302,
+      "start_sec": 3640,
+      "speaker": "Ira Glass",
+      "en": "Production help from Anna Martin. Music help from Damien Graef and Rob Geddes. Our actors today: Jake Hart, Colby LaBree, Irma Laguera, and John Ellison Conlee.",
+      "zh": "制作协助：Anna Martin。音乐协助：Damien Graef和Rob Geddes。今天的配音演员有：Jake Hart、Colby LaBree、Irma Laguera和John Ellison Conlee。"
+    },
+    {
+      "id": 303,
+      "start_sec": 3649,
+      "speaker": "Ira Glass",
+      "en": "Special thanks today to David Larson, Teo Castellanos, Ghosthorse, Seth Barrish, Diane Freyer, Gary Clayton Anderson, and Michelle Harris. Our website, thisamericanlife.org, where you can listen to our archive of over 600 episodes for absolutely free.",
+      "zh": "今天还要特别鸣谢David Larson、Teo Castellanos、Ghosthorse、Seth Barrish、Diane Freyer、Gary Clayton Anderson和Michelle Harris。我们的网站是thisamericanlife.org，你可以在上面完全免费地收听我们超过600期的历史存档节目。"
+    },
+    {
+      "id": 304,
+      "start_sec": 3662,
+      "speaker": "Ira Glass",
+      "en": "This American Life is distributed by PRX, the Public Radio Exchange. Thanks as always to our program's co-founder, Mr. Torey Malatia.",
+      "zh": "《This American Life》由PRX（Public Radio Exchange）发行。一如既往地感谢我们节目的联合创始人Torey Malatia先生。"
+    },
+    {
+      "id": 305,
+      "start_sec": 3670,
+      "speaker": "Ira Glass",
+      "en": "I know what you're asking is the secret to his vast success: a combination of deception, cunning, suavish good looks, rock-hard abs, millions of dollars that he stole from a Federal Reserve armored car, Brylcreem, and the ability to change into a tiny little mouse and crawl into any space at will. Is it?",
+      "zh": "我知道你们都在好奇他取得巨大成功的秘诀是什么：是欺骗、狡黠、迷人的外表、岩石般坚硬的腹肌、从美联储运钞车里偷来的数百万美元、Brylcreem发油，还是能随时变成一只小老鼠钻进任何地方的超能力？是这样吗？"
+    },
+    {
+      "id": 306,
+      "start_sec": 3685,
+      "speaker": "Woman",
+      "en": "Well, I'm not going to say that. But yes, it is.",
+      "zh": "嗯，我可不会这么说。不过，确实是这样。"
+    },
+    {
+      "id": 307,
+      "start_sec": 3689,
+      "speaker": "Ira Glass",
+      "en": "I'm Ira Glass, back next week with more stories of This American Life.",
+      "zh": "我是Ira Glass，下周同一时间，继续为您带来《This American Life》的更多故事。"
+    }
+  ]
+}

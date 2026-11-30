@@ -3,8 +3,24 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-11-29T06:10:49Z",
+  "updated_at": "2026-11-30T05:56:09Z",
   "episodes": [
+    {
+      "guid": "37194 at https://www.thisamericanlife.org",
+      "title": "479: Little War on the Prairie",
+      "pub_date": "2026-11-30T01:00:00Z",
+      "duration_sec": 3714,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/479/yVSrwbArTUG3EqGujy6V3CFQXN6gihxwHMmWr4n0yWg/479.mp3",
+      "file": "episodes/37194_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期节目围绕美国地方记忆中的“集体失忆与历史洗白”这一母主题，揭开1862年明尼苏达州“美达战争”被长期掩盖的血腥过往。Prologue 中，Ira Glass 与记者 John Biewen 从后者的童年切入：尽管成长于关注种族正义的开明家庭，他在故乡曼凯托却从未听说市中心曾发生美国史上最大规模的公开绞刑。Act One 里，他与达科他族学者 Gwen Westerman 重访多处遗迹，还原白人政府与商人 Henry Sibley 如何通过债务陷阱与欺诈条约将达科他人逼入饥荒绝境并引爆战火。Act Two 则回溯惨烈的双向杀戮、无辜平民遭驱逐的死亡行军与38人绞刑，借 Mary Wingerd 的研究剖析当地用浪漫神话掩盖暴力的根源，并见证150周年时达科他后裔重返故土。",
+      "key_takeaways_zh": [
+        "Prologue（主持人 Ira Glass 与记者 John Biewen）：在明尼苏达州曼凯托开明家庭长大的 John Biewen 成年后才惊觉，自己童年常去玩耍的市中心曾发生过处决38名达科他战士的美国史上最大规模绞刑，而整个家乡对此集体失忆。",
+        "Act One（记者 John Biewen）：John Biewen 与同样定居曼凯托却起初对这段过往不知情的达科他族教授 Gwen Westerman 结伴寻访历史现场，揭开联邦政府与毛皮商人 Henry Sibley 如何以债务圈套和阴阳条约榨干达科他人土地与生计、最终引爆战争的前因。",
+        "Act Two（记者 John Biewen）：回溯1862年战火中的平民屠杀、针对无辜达科他妇孺的强制驱逐与曼凯托公开绞刑，结合历史学家 Mary Wingerd 的视角剖析明尼苏达州刻意抹除血腥记忆的根源，并在战争150周年之际见证达科他族人跨越州界重返故土。"
+      ],
+      "highlights_count": 9,
+      "transcript_count": 307
+    },
     {
       "guid": "37237 at https://www.thisamericanlife.org",
       "title": "436: The Psychopath Test",
