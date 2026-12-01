@@ -504,10 +504,19 @@ export function registerServiceWorker() {
     window.location.hostname === '[::1]'
   );
   if (window.location.protocol === 'https:' || isLocalhost) {
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let hasReloadedForSw = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (hadController && !hasReloadedForSw) {
+        hasReloadedForSw = true;
+        window.location.reload();
+      }
+    });
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js')
+      navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
         .then(reg => {
           console.log('[AIRSHOW][UI] ServiceWorker registered with scope:', reg.scope);
+          reg.update().catch(() => {});
         })
         .catch(err => {
           console.warn('[AIRSHOW][UI] ServiceWorker registration failed:', err);

@@ -487,11 +487,11 @@ button {
 }
 .reader-prefs-popover.visible {
   display: flex;
-  animation: fadeInPrefs var(--dur-fast) var(--ease-out) forwards;
+  animation: fadeInPrefs var(--dur-fast) var(--ease-out);
 }
 @keyframes fadeInPrefs {
-  from { opacity: 0; transform: translateY(-6px) scale(0.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .prefs-row {
@@ -499,6 +499,10 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+}
+/* Hide redundant theme switcher in Aa popover on desktop/wide where header toggle is visible */
+.prefs-row-theme {
+  display: none;
 }
 .prefs-label {
   font-size: var(--text-sm);
@@ -1210,6 +1214,9 @@ button {
   .reader-prefs-popover {
     top: calc(var(--header-h) + 14px + env(safe-area-inset-top, 0px) + var(--pwa-top-extra));
     right: calc(10px + env(safe-area-inset-right, 0px));
+  }
+  .prefs-row-theme {
+    display: flex;
   }
 
   .main-content {

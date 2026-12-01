@@ -53,8 +53,8 @@
   --glass-drawer-shadow: 0 18px 48px rgba(28, 27, 24, 0.14), 0 0 0 0.5px rgba(28, 27, 24, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(255, 255, 255, 0.36);
   --glass-drawer-active-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.44) 100%);
   --glass-drawer-active-border: rgba(255, 255, 255, 0.78);
-  --glass-popover-bg: rgba(255, 254, 251, 0.78);
-  --glass-popover-filter: blur(18px) saturate(185%) brightness(1.04);
+  --glass-popover-bg: linear-gradient(180deg, rgba(255, 254, 251, 0.46) 0%, rgba(250, 248, 244, 0.34) 100%);
+  --glass-popover-filter: blur(8px) saturate(180%) brightness(1.06);
 
   /* PWA Standalone Enhanced Glass Optics (Light) */
   --glass-pwa-bg: rgba(250, 248, 244, 0.62);
@@ -168,8 +168,8 @@
   --glass-drawer-shadow: 0 20px 54px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -1px 0 rgba(255, 255, 255, 0.06);
   --glass-drawer-active-bg: rgba(255, 250, 240, 0.11);
   --glass-drawer-active-border: rgba(255, 250, 240, 0.18);
-  --glass-popover-bg: rgba(24, 22, 19, 0.78);
-  --glass-popover-filter: blur(18px) saturate(180%) brightness(0.95);
+  --glass-popover-bg: linear-gradient(180deg, rgba(34, 31, 28, 0.42) 0%, rgba(22, 20, 18, 0.32) 100%);
+  --glass-popover-filter: blur(8px) saturate(175%) brightness(0.92);
 
   /* PWA Standalone Enhanced Glass Optics (Dark) */
   --glass-pwa-bg: rgba(18, 17, 15, 0.68);

@@ -2,7 +2,7 @@
    airshow-reader Service Worker (PWA Shell & Network-Direct Data Engine)
    ========================================================================== */
 
-const CACHE_NAME = 'airshow-reader-v11';
+const CACHE_NAME = 'airshow-reader-v12';
 
 const SHELL_ASSETS = [
   './',
@@ -32,7 +32,13 @@ const SHELL_ASSETS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(SHELL_ASSETS);
+      return Promise.all(
+        SHELL_ASSETS.map((asset) =>
+          fetch(new Request(asset, { cache: 'reload' }))
+            .then((res) => (res && res.ok ? cache.put(asset, res) : null))
+            .catch(() => null)
+        )
+      );
     }).then(() => self.skipWaiting())
   );
 });
@@ -83,15 +89,31 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 3. Static shell assets: Network-First on localhost dev; Cache-First on production
+  // 3. Static shell code (CSS/JS/manifest): Network-First with cache fallback
+  // Prevents stale JS/CSS skew on iOS Safari / PWA after deployments while keeping offline resilience
+  const isCodeShell =
+    url.pathname.endsWith('.js') ||
+    url.pathname.endsWith('.css') ||
+    url.pathname.endsWith('.json') ||
+    url.pathname.endsWith('.svg');
+
   const isLocalDev = url.hostname === 'localhost' || url.hostname === '127.0.0.1' || url.hostname === '[::1]';
-  if (isLocalDev) {
+  if (isLocalDev || isCodeShell) {
     event.respondWith(
-      fetch(request).catch(() => caches.match(request))
+      fetch(request)
+        .then((networkResponse) => {
+          if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
+            const clone = networkResponse.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          }
+          return networkResponse;
+        })
+        .catch(() => caches.match(request))
     );
     return;
   }
 
+  // 4. Static image/icon assets: Cache-First with network fallback
   event.respondWith(
     caches.match(request).then((cachedResponse) => {
       if (cachedResponse) {
