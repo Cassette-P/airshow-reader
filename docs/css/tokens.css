@@ -44,14 +44,23 @@
   --glass-filter: blur(2.5px) saturate(160%) brightness(1.08);
   --glass-border: rgba(255, 255, 255, 0.58);
   --glass-shadow: 0 4px 20px rgba(28, 27, 24, 0.06), 0 0 0 0.5px rgba(28, 27, 24, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(255, 255, 255, 0.35);
+  --text-glass-shadow: 0 0 8px rgba(250, 248, 244, 0.65);
 
-  /* Liquid Glass Archive Drawer Optics (Light — preserved) */
+  /* Liquid Glass Archive Drawer & Popover Optics (Light — preserved) */
   --glass-drawer-bg: linear-gradient(180deg, rgba(255, 254, 251, 0.52) 0%, rgba(250, 248, 244, 0.40) 100%);
   --glass-drawer-filter: blur(11px) saturate(185%) brightness(1.06);
   --glass-drawer-border: rgba(255, 255, 255, 0.80);
   --glass-drawer-shadow: 0 18px 48px rgba(28, 27, 24, 0.14), 0 0 0 0.5px rgba(28, 27, 24, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(255, 255, 255, 0.36);
   --glass-drawer-active-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.44) 100%);
   --glass-drawer-active-border: rgba(255, 255, 255, 0.78);
+  --glass-popover-bg: rgba(255, 254, 251, 0.78);
+  --glass-popover-filter: blur(18px) saturate(185%) brightness(1.04);
+
+  /* PWA Standalone Enhanced Glass Optics (Light) */
+  --glass-pwa-bg: rgba(250, 248, 244, 0.62);
+  --glass-pwa-border: rgba(255, 255, 255, 0.72);
+  --glass-pwa-shadow: 0 4px 20px rgba(28, 27, 24, 0.08), 0 0 0 0.5px rgba(28, 27, 24, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(255, 255, 255, 0.40);
+  --grabber-color: rgba(28, 27, 24, 0.22);
 
   /* Chrome Control Glass Variables (Light — preserved) */
   --chrome-pill-bg: rgba(28, 27, 24, 0.04);
@@ -122,6 +131,7 @@
   /* Subtle Neutral Shadows */
   --shadow-sm: none;
   --shadow-md: 0 4px 16px rgba(28, 27, 24, 0.06);
+  --shadow-modal: 0 12px 32px rgba(28, 27, 24, 0.14);
   --shadow-drawer: -4px 0 24px rgba(28, 27, 24, 0.08);
   --shadow-player: 0 -1px 0 var(--border-color);
 
@@ -149,14 +159,23 @@
   --glass-filter: blur(2.5px) saturate(150%) brightness(0.74);
   --glass-border: rgba(255, 250, 240, 0.14);
   --glass-shadow: 0 6px 24px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+  --text-glass-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
 
-  /* Liquid Glass Archive Drawer Optics (Dark — preserved) */
+  /* Liquid Glass Archive Drawer & Popover Optics (Dark — preserved) */
   --glass-drawer-bg: linear-gradient(180deg, rgba(34, 31, 28, 0.44) 0%, rgba(22, 20, 18, 0.34) 100%);
   --glass-drawer-filter: blur(10px) saturate(175%) brightness(0.98);
   --glass-drawer-border: rgba(255, 250, 240, 0.20);
   --glass-drawer-shadow: 0 20px 54px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -1px 0 rgba(255, 255, 255, 0.06);
   --glass-drawer-active-bg: rgba(255, 250, 240, 0.11);
   --glass-drawer-active-border: rgba(255, 250, 240, 0.18);
+  --glass-popover-bg: rgba(24, 22, 19, 0.78);
+  --glass-popover-filter: blur(18px) saturate(180%) brightness(0.95);
+
+  /* PWA Standalone Enhanced Glass Optics (Dark) */
+  --glass-pwa-bg: rgba(18, 17, 15, 0.68);
+  --glass-pwa-border: rgba(255, 250, 240, 0.22);
+  --glass-pwa-shadow: 0 6px 24px rgba(0, 0, 0, 0.38), 0 0 0 0.5px rgba(255, 255, 255, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+  --grabber-color: rgba(228, 224, 216, 0.28);
 
   /* Chrome Control Glass Variables (Dark — preserved) */
   --chrome-pill-bg: rgba(255, 250, 240, 0.06);
@@ -209,8 +228,17 @@
 
   --shadow-sm: none;
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-modal: 0 16px 40px rgba(0, 0, 0, 0.52);
   --shadow-drawer: -4px 0 24px rgba(0, 0, 0, 0.6);
   --shadow-player: 0 -1px 0 var(--border-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 80ms;
+    --dur-mid: 100ms;
+    --dur-slow: 120ms;
+  }
 }
 
 /* ==========================================================================

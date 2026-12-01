@@ -4,24 +4,48 @@
  */
 
 import { state, elements } from './state.js';
-import { binarySearchActiveIndex } from './utils.js';
+import { binarySearchActiveIndex, activateFocusTrap } from './utils.js';
 import { seekAndPlay, togglePlayPause, rewind, fastForward, startSentenceLoop, exitSentenceLoop } from './player.js';
 import { applySearchFilter, isCompactSearchActive, toggleMobileSearch, cycleBlurMode } from './reader.js';
 import { closeArchiveDrawer } from './archive.js';
 import { closeReaderPrefs } from './theme.js';
 
+let shortcutsLastFocus = null;
+let releaseShortcutsTrap = null;
+
 export function openShortcutsModal() {
-  const { shortcutsModal, shortcutsBackdrop, btnKeyboardShortcuts } = elements;
+  const { shortcutsModal, shortcutsBackdrop, btnKeyboardShortcuts, shortcutsCloseBtn } = elements;
+  shortcutsLastFocus = document.activeElement instanceof HTMLElement ? document.activeElement : btnKeyboardShortcuts;
   if (shortcutsModal) shortcutsModal.classList.add('visible');
   if (shortcutsBackdrop) shortcutsBackdrop.classList.add('visible');
-  if (btnKeyboardShortcuts) btnKeyboardShortcuts.classList.add('active');
+  if (btnKeyboardShortcuts) {
+    btnKeyboardShortcuts.classList.add('active');
+    btnKeyboardShortcuts.setAttribute('aria-expanded', 'true');
+  }
+  if (releaseShortcutsTrap) releaseShortcutsTrap();
+  releaseShortcutsTrap = activateFocusTrap(shortcutsModal);
+  if (shortcutsCloseBtn) {
+    requestAnimationFrame(() => shortcutsCloseBtn.focus({ preventScroll: true }));
+  }
 }
 
-export function closeShortcutsModal() {
+export function closeShortcutsModal(restoreFocus = true) {
   const { shortcutsModal, shortcutsBackdrop, btnKeyboardShortcuts } = elements;
+  const wasVisible = Boolean(shortcutsModal && shortcutsModal.classList.contains('visible'));
   if (shortcutsModal) shortcutsModal.classList.remove('visible');
   if (shortcutsBackdrop) shortcutsBackdrop.classList.remove('visible');
-  if (btnKeyboardShortcuts) btnKeyboardShortcuts.classList.remove('active');
+  if (btnKeyboardShortcuts) {
+    btnKeyboardShortcuts.classList.remove('active');
+    btnKeyboardShortcuts.setAttribute('aria-expanded', 'false');
+  }
+  if (releaseShortcutsTrap) {
+    releaseShortcutsTrap();
+    releaseShortcutsTrap = null;
+  }
+  if (wasVisible && restoreFocus && shortcutsLastFocus && document.contains(shortcutsLastFocus)) {
+    shortcutsLastFocus.focus({ preventScroll: true });
+  }
+  shortcutsLastFocus = null;
 }
 
 export function toggleShortcutsModal() {
@@ -43,25 +67,25 @@ export function initShortcuts() {
     });
   }
   if (shortcutsCloseBtn) {
-    shortcutsCloseBtn.addEventListener('click', closeShortcutsModal);
+    shortcutsCloseBtn.addEventListener('click', () => closeShortcutsModal(true));
   }
   if (shortcutsBackdrop) {
-    shortcutsBackdrop.addEventListener('click', closeShortcutsModal);
+    shortcutsBackdrop.addEventListener('click', () => closeShortcutsModal(true));
   }
 
   window.addEventListener('keydown', (e) => {
     // 1. Esc: close modal/drawer or clear search
     if (e.key === 'Escape') {
       if (elements.readerPrefsPopover && elements.readerPrefsPopover.classList.contains('visible')) {
-        closeReaderPrefs();
+        closeReaderPrefs(true);
         return;
       }
       if (shortcutsModal && shortcutsModal.classList.contains('visible')) {
-        closeShortcutsModal();
+        closeShortcutsModal(true);
         return;
       }
       if (archiveDrawer && archiveDrawer.classList.contains('open')) {
-        closeArchiveDrawer();
+        closeArchiveDrawer(true);
         return;
       }
       if (searchInput && (document.activeElement === searchInput || searchInput.value || (searchBoxWrap && searchBoxWrap.classList.contains('mobile-expanded')))) {

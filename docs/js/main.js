@@ -40,7 +40,7 @@ import {
   initArchiveEvents
 } from './archive.js';
 import { initShortcuts } from './shortcuts.js';
-import { formatTime, escapeHtml } from './utils.js';
+import { formatTime, escapeHtml, getScrollBehavior } from './utils.js';
 
 export function parseHash(shows) {
   const raw = window.location.hash.replace(/^#/, '');
@@ -134,8 +134,8 @@ export async function loadEpisodeDetail(show, epMeta, seq) {
     resetKnowledgeCards();
     if (transcriptContainer) {
       transcriptContainer.innerHTML = `
-        <div class="state-banner state-banner-compact">
-          <h4 class="error-title">单集详情加载失败</h4>
+        <div class="state-banner state-banner-compact" role="alert">
+          <h3 class="error-title">单集详情加载失败</h3>
           <p class="state-desc">${escapeHtml(err.message)}</p>
           <button type="button" class="btn-retry" id="btn-retry-detail">重试加载详情</button>
         </div>
@@ -184,7 +184,13 @@ export function selectEpisode(show, epMeta) {
   if (archiveList) {
     const allArchiveItems = archiveList.querySelectorAll('.archive-item');
     allArchiveItems.forEach(item => {
-      item.classList.toggle('active', item.dataset.guid === epMeta.guid);
+      const isCurrent = item.dataset.guid === epMeta.guid;
+      item.classList.toggle('active', isCurrent);
+      if (isCurrent) {
+        item.setAttribute('aria-current', 'true');
+      } else {
+        item.removeAttribute('aria-current');
+      }
     });
   }
 
@@ -295,7 +301,6 @@ export function handleShowIndexLoaded(show, indexData, targetGuid, seq) {
     headerIssueTitle,
     headerIssueCount,
     btnOpenArchive,
-    mobileArchiveBtn,
     searchInput
   } = elements;
 
@@ -318,7 +323,6 @@ export function handleShowIndexLoaded(show, indexData, targetGuid, seq) {
     if (elements.mobileCatalogShow) elements.mobileCatalogShow.textContent = show.title || '播客选集';
     if (elements.mobileCatalogCount) elements.mobileCatalogCount.textContent = '0期';
     if (btnOpenArchive) btnOpenArchive.disabled = true;
-    if (mobileArchiveBtn) mobileArchiveBtn.disabled = true;
     if (searchInput) searchInput.disabled = true;
 
     if (window.location.hash !== '#' + show.id) {
@@ -331,7 +335,6 @@ export function handleShowIndexLoaded(show, indexData, targetGuid, seq) {
   if (emptyState) emptyState.style.display = 'none';
   if (loadingState) loadingState.style.display = 'none';
   if (btnOpenArchive) btnOpenArchive.disabled = false;
-  if (mobileArchiveBtn) mobileArchiveBtn.disabled = false;
   if (searchInput) searchInput.disabled = false;
 
   renderEpisodeArchive(show, episodes, (s, ep) => selectEpisode(s, ep));
@@ -551,7 +554,7 @@ function bootstrap() {
   if (elements.brandLink) {
     elements.brandLink.addEventListener('click', (e) => {
       e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: getScrollBehavior() });
     });
   }
 

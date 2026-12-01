@@ -5,10 +5,13 @@
 
 import { state, elements } from './state.js';
 import { getEpisodeProgress } from './storage.js';
-import { formatDateZh, formatDurationZh } from './utils.js';
+import { formatDateZh, formatDurationZh, getScrollBehavior, activateFocusTrap } from './utils.js';
 import { closeReaderPrefs } from './theme.js';
 
 let archiveCloseTimer = null;
+let archiveLastFocus = null;
+let releaseArchiveTrap = null;
+let resizeRafId = null;
 
 const PROGRESS_ICON_CHECK = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
 const PROGRESS_ICON_PLAY = `<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>`;
@@ -134,7 +137,7 @@ export function formatOptionText(ep, record) {
 }
 
 export function renderEpisodeArchive(show, episodes, onSelectEpisode) {
-  const { archiveList, headerIssueCount, archiveShowTitle, archiveShowTag, mobileArchiveBtn, mobileCatalogShow, mobileCatalogCount, episodeSelect } = elements;
+  const { archiveList, headerIssueCount, archiveShowTitle, archiveShowTag, mobileCatalogShow, mobileCatalogCount, episodeSelect } = elements;
   if (!archiveList) return;
 
   archiveList.innerHTML = '';
@@ -143,14 +146,13 @@ export function renderEpisodeArchive(show, episodes, onSelectEpisode) {
   if (archiveShowTag) archiveShowTag.textContent = show.subtitle || '往期选集';
   if (mobileCatalogShow) mobileCatalogShow.textContent = show.title || '播客选集';
   if (mobileCatalogCount) mobileCatalogCount.textContent = `${episodes.length}期`;
-  if (mobileArchiveBtn) {
-    mobileArchiveBtn.setAttribute('aria-label', `往期选集目录 (${episodes.length} 期)`);
-  }
 
   // Fallback select sync
   if (episodeSelect) {
     episodeSelect.innerHTML = '';
   }
+
+  const fragment = document.createDocumentFragment();
 
   episodes.forEach((ep, idx) => {
     const record = getEpisodeProgress(show.id, ep.guid);
@@ -163,15 +165,18 @@ export function renderEpisodeArchive(show, episodes, onSelectEpisode) {
       episodeSelect.appendChild(opt);
     }
 
-    // Archive Drawer Item
-    const card = document.createElement('div');
+    // Archive Drawer Item (semantic native button for full keyboard access)
+    const card = document.createElement('button');
+    card.type = 'button';
     card.className = 'archive-item';
     card.dataset.guid = ep.guid;
-    if (state.currentEpisode && state.currentEpisode.guid === ep.guid) {
+    const isActive = Boolean(state.currentEpisode && state.currentEpisode.guid === ep.guid);
+    if (isActive) {
       card.classList.add('active');
+      card.setAttribute('aria-current', 'true');
     }
 
-    const topRow = document.createElement('div');
+    const topRow = document.createElement('span');
     topRow.className = 'archive-item-top';
 
     const issueBadge = document.createElement('span');
@@ -199,11 +204,11 @@ export function renderEpisodeArchive(show, episodes, onSelectEpisode) {
       topRow.appendChild(progressBadge);
     }
 
-    const titleEl = document.createElement('h4');
+    const titleEl = document.createElement('span');
     titleEl.className = 'archive-item-title';
     titleEl.textContent = ep.title;
 
-    const descEl = document.createElement('p');
+    const descEl = document.createElement('span');
     descEl.className = 'archive-item-desc';
     descEl.textContent = ep.summary_zh || '';
 
@@ -213,12 +218,14 @@ export function renderEpisodeArchive(show, episodes, onSelectEpisode) {
 
     card.addEventListener('click', () => {
       if (onSelectEpisode) onSelectEpisode(show, ep);
-      closeArchiveDrawer();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      closeArchiveDrawer(true);
+      window.scrollTo({ top: 0, behavior: getScrollBehavior() });
     });
 
-    archiveList.appendChild(card);
+    fragment.appendChild(card);
   });
+
+  archiveList.appendChild(fragment);
 }
 
 export function updateEpisodeProgressIndicators(showId, guid) {
@@ -270,9 +277,10 @@ export function updateEpisodeProgressIndicators(showId, guid) {
 }
 
 export function openArchiveDrawer() {
-  const { archiveDrawer, archiveBackdrop, btnOpenArchive, mobileArchiveBtn, mobileCatalogBtn } = elements;
+  const { archiveDrawer, archiveBackdrop, btnOpenArchive, mobileCatalogBtn, archiveCloseBtn, archiveList } = elements;
   if (!archiveDrawer || !archiveBackdrop) return;
-  closeReaderPrefs();
+  closeReaderPrefs(false);
+  archiveLastFocus = document.activeElement instanceof HTMLElement ? document.activeElement : (btnOpenArchive || mobileCatalogBtn);
 
   if (archiveCloseTimer) {
     clearTimeout(archiveCloseTimer);
@@ -285,24 +293,36 @@ export function openArchiveDrawer() {
   requestAnimationFrame(() => {
     archiveBackdrop.classList.add('visible');
     archiveDrawer.classList.add('open');
+    const activeCard = archiveList && archiveList.querySelector('.archive-item.active');
+    const initialTarget = activeCard || archiveCloseBtn;
+    if (initialTarget) initialTarget.focus({ preventScroll: true });
   });
+  if (releaseArchiveTrap) releaseArchiveTrap();
+  releaseArchiveTrap = activateFocusTrap(archiveDrawer);
   if (btnOpenArchive) btnOpenArchive.setAttribute('aria-expanded', 'true');
-  if (mobileArchiveBtn) mobileArchiveBtn.setAttribute('aria-expanded', 'true');
   if (mobileCatalogBtn) mobileCatalogBtn.setAttribute('aria-expanded', 'true');
   document.body.style.overflow = 'hidden';
 }
 
-export function closeArchiveDrawer() {
-  const { archiveDrawer, archiveBackdrop, btnOpenArchive, mobileArchiveBtn, mobileCatalogBtn } = elements;
+export function closeArchiveDrawer(restoreFocus = true) {
+  const { archiveDrawer, archiveBackdrop, btnOpenArchive, mobileCatalogBtn } = elements;
   if (!archiveDrawer || !archiveBackdrop) return;
+  const wasOpen = archiveDrawer.classList.contains('open');
 
   archiveDrawer.style.transform = '';
   archiveBackdrop.classList.remove('visible');
   archiveDrawer.classList.remove('open');
   if (btnOpenArchive) btnOpenArchive.setAttribute('aria-expanded', 'false');
-  if (mobileArchiveBtn) mobileArchiveBtn.setAttribute('aria-expanded', 'false');
   if (mobileCatalogBtn) mobileCatalogBtn.setAttribute('aria-expanded', 'false');
   document.body.style.overflow = '';
+  if (releaseArchiveTrap) {
+    releaseArchiveTrap();
+    releaseArchiveTrap = null;
+  }
+  if (wasOpen && restoreFocus && archiveLastFocus && document.contains(archiveLastFocus)) {
+    archiveLastFocus.focus({ preventScroll: true });
+  }
+  archiveLastFocus = null;
   if (archiveCloseTimer) {
     clearTimeout(archiveCloseTimer);
   }
@@ -316,34 +336,37 @@ export function closeArchiveDrawer() {
 export function toggleArchiveDrawer() {
   const { archiveDrawer } = elements;
   if (archiveDrawer && archiveDrawer.classList.contains('open')) {
-    closeArchiveDrawer();
+    closeArchiveDrawer(true);
   } else {
     openArchiveDrawer();
   }
 }
 
 export function initArchiveEvents() {
-  const { podcastTabs, btnOpenArchive, mobileArchiveBtn, mobileCatalogBtn, archiveCloseBtn, archiveBackdrop, archiveGrabber, archiveHeader } = elements;
+  const { podcastTabs, btnOpenArchive, mobileCatalogBtn, archiveCloseBtn, archiveBackdrop, archiveGrabber, archiveHeader } = elements;
 
   if (podcastTabs) {
     podcastTabs.addEventListener('scroll', updateTabsOverflowMask, { passive: true });
   }
-  window.addEventListener('resize', updateTabsOverflowMask);
+  window.addEventListener('resize', () => {
+    if (resizeRafId) return;
+    resizeRafId = requestAnimationFrame(() => {
+      resizeRafId = null;
+      updateTabsOverflowMask();
+    });
+  }, { passive: true });
 
   if (btnOpenArchive) {
     btnOpenArchive.addEventListener('click', toggleArchiveDrawer);
-  }
-  if (mobileArchiveBtn) {
-    mobileArchiveBtn.addEventListener('click', toggleArchiveDrawer);
   }
   if (mobileCatalogBtn) {
     mobileCatalogBtn.addEventListener('click', toggleArchiveDrawer);
   }
   if (archiveCloseBtn) {
-    archiveCloseBtn.addEventListener('click', closeArchiveDrawer);
+    archiveCloseBtn.addEventListener('click', () => closeArchiveDrawer(true));
   }
   if (archiveBackdrop) {
-    archiveBackdrop.addEventListener('click', closeArchiveDrawer);
+    archiveBackdrop.addEventListener('click', () => closeArchiveDrawer(true));
   }
 
   // Mobile Bottom-sheet Drag-to-close Gestures
@@ -393,4 +416,5 @@ export function initArchiveEvents() {
     archiveHeader.addEventListener('touchend', onDrawerTouchEnd, { passive: true });
     archiveHeader.addEventListener('touchcancel', onDrawerTouchEnd, { passive: true });
   }
+  window.addEventListener('blur', onDrawerTouchEnd);
 }

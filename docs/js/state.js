@@ -88,8 +88,6 @@ export function initElements() {
   elements.mobileCatalogShow = document.getElementById('mobile-catalog-show');
   elements.mobileCatalogCount = document.getElementById('mobile-catalog-count');
   elements.archiveShowSwitcher = document.getElementById('archive-show-switcher');
-  elements.mobileArchiveBtn = document.getElementById('mobile-archive-btn');
-  elements.mobileLangBtn = document.getElementById('mobile-lang-btn');
   elements.mobileSearchBtn = document.getElementById('mobile-search-btn');
   elements.readerPrefsBtn = document.getElementById('reader-prefs-btn');
   elements.readerPrefsPopover = document.getElementById('reader-prefs-popover');

@@ -5,10 +5,11 @@
 
 import { state, elements, PLAYBACK_RATES, isCompactLayout } from './state.js';
 import { saveEpisodeProgress } from './storage.js';
-import { formatTime, binarySearchActiveIndex } from './utils.js';
+import { formatTime, binarySearchActiveIndex, getScrollBehavior } from './utils.js';
 
 let updateEpisodeProgressCallback = null;
 let ensureTranscriptTabCallback = null;
+let lastPositionStateSync = 0;
 
 export function setProgressUpdateCallback(cb) {
   updateEpisodeProgressCallback = cb;
@@ -234,7 +235,7 @@ export function updateMastheadPlayhead(currentTime, duration) {
     mastheadRulerProgress.style.transform = `translateY(-50%) scaleX(${ratio})`;
   }
   if (mastheadPlayhead) {
-    mastheadPlayhead.style.left = `${ratio * 100}%`;
+    mastheadPlayhead.style.transform = `translateY(-50%) translateX(${ratio * 100}%)`;
     mastheadPlayhead.classList.toggle('visible', ratio > 0);
   }
 }
@@ -271,12 +272,14 @@ export function renderChapterMarkers(highlights) {
     if (hl.start_sec == null || hl.start_sec < 0) return;
     const pct = Math.min(100, Math.max(0, (hl.start_sec / duration) * 100));
 
-    // 1. Floating player scrubber marker
+    // 1. Floating player scrubber marker (semantic button for keyboard access)
     if (elements.chapterMarkers) {
-      const marker = document.createElement('div');
+      const marker = document.createElement('button');
+      marker.type = 'button';
       marker.className = 'chapter-marker';
       marker.style.left = `${pct}%`;
       marker.dataset.startSec = hl.start_sec;
+      marker.setAttribute('aria-label', `跳转至 ${formatTime(hl.start_sec)} ${hl.title_zh || ''}`);
 
       marker.addEventListener('mouseenter', () => {
         showMarkerTooltip(pct, hl);
@@ -284,8 +287,17 @@ export function renderChapterMarkers(highlights) {
       marker.addEventListener('mouseleave', () => {
         hideMarkerTooltip();
       });
+      marker.addEventListener('focus', () => {
+        showMarkerTooltip(pct, hl);
+      });
+      marker.addEventListener('blur', () => {
+        hideMarkerTooltip();
+      });
       marker.addEventListener('click', (e) => {
         e.stopPropagation();
+        if (state.loopState.active) {
+          exitSentenceLoop();
+        }
         state.userInteractedSeek = true;
         if (elements.resumeBanner) elements.resumeBanner.style.display = 'none';
         seekAndPlay(hl.start_sec);
@@ -429,7 +441,7 @@ export function toggleAutoScroll() {
     }
     if (targetIdx !== -1 && state.transcriptElements[targetIdx]) {
       requestAnimationFrame(() => {
-        state.transcriptElements[targetIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+        state.transcriptElements[targetIdx].scrollIntoView({ behavior: getScrollBehavior(), block: 'center' });
       });
     }
   }
@@ -517,7 +529,11 @@ export function initPlayerEvents() {
     }
 
     throttleSaveProgress(false);
-    updateMediaPositionState();
+    const now = Date.now();
+    if (now - lastPositionStateSync >= 2000) {
+      lastPositionStateSync = now;
+      updateMediaPositionState();
+    }
 
     // M8-A: Single-Sentence Loop driving
     if (state.loopState.active) {
@@ -539,7 +555,7 @@ export function initPlayerEvents() {
         activeTrEl.classList.add('active');
 
         if (state.isAutoScrollEnabled) {
-          activeTrEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          activeTrEl.scrollIntoView({ behavior: getScrollBehavior(), block: 'center' });
         }
 
         const speaker = state.currentEpisode.transcript[activeTrIdx].speaker || 'Air Show';
@@ -560,17 +576,17 @@ export function initPlayerEvents() {
         const ticks = elements.mastheadChapterTicks.querySelectorAll('.masthead-chapter-tick');
         ticks.forEach((tick, i) => tick.classList.toggle('active', i === activeHlIdx));
       }
-      state.lastActiveHighlightIndex = activeHlIdx;
-    }
 
-    // Realtime chapter badge update
-    const activeHl = (state.currentEpisode.highlights && activeHlIdx !== -1) ? state.currentEpisode.highlights[activeHlIdx] : null;
-    if (activeHl && activeHl.title_zh) {
-      playerChapterTitle.textContent = activeHl.title_zh;
-      playerChapterBadge.style.display = 'inline-flex';
-      playerChapterBadge.title = `当前章节：${activeHl.title_zh} (点击跳转)`;
-    } else {
-      playerChapterBadge.style.display = 'none';
+      // Realtime chapter badge update (only when active chapter changes)
+      const activeHl = (state.currentEpisode.highlights && activeHlIdx !== -1) ? state.currentEpisode.highlights[activeHlIdx] : null;
+      if (activeHl && activeHl.title_zh) {
+        playerChapterTitle.textContent = activeHl.title_zh;
+        playerChapterBadge.style.display = 'inline-flex';
+        playerChapterBadge.title = `当前章节：${activeHl.title_zh} (点击跳转)`;
+      } else {
+        playerChapterBadge.style.display = 'none';
+      }
+      state.lastActiveHighlightIndex = activeHlIdx;
     }
   });
 
@@ -613,7 +629,7 @@ export function initPlayerEvents() {
     playerChapterBadge.addEventListener('click', () => {
       if (state.lastActiveHighlightIndex !== -1 && state.highlightElements[state.lastActiveHighlightIndex]) {
         const el = state.highlightElements[state.lastActiveHighlightIndex];
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.scrollIntoView({ behavior: getScrollBehavior(), block: 'center' });
         el.classList.add('flash-focus');
         setTimeout(() => el.classList.remove('flash-focus'), 1200);
       }

@@ -1,0 +1,18 @@
+{
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "docs/index.html"
+        ],
+        "createdAt": "2026-12-01T13:22:25.335Z",
+        "reason": "user confirmed: Uncoated Warm Paper (#FAF8F4) is the intentional reading canvas committed in SPEC.md and DESIGN.md"
+      }
+    ]
+  }
+}

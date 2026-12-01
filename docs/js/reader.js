@@ -5,9 +5,12 @@
 
 import { state, elements, isCompactLayout } from './state.js';
 import { getStoredBlurMode, setStoredBlurMode } from './storage.js';
-import { escapeHtml, formatTime, formatDurationZh, formatDateZh, getSpeakerCssClass, binarySearchActiveIndex } from './utils.js';
+import { escapeHtml, formatTime, formatDurationZh, formatDateZh, getSpeakerCssClass, binarySearchActiveIndex, prefersReducedMotion, getScrollBehavior } from './utils.js';
 import { seekAndPlay, exitSentenceLoop, toggleSentenceLoop, renderChapterMarkers } from './player.js';
 import { closeReaderPrefs } from './theme.js';
+
+const dirtyTranscriptIndices = new Set();
+const dirtyHighlightIndices = new Set();
 
 /* ==========================================================================
    Compact / Mobile 3-Tab View Controller (overview | transcript | notes)
@@ -72,17 +75,21 @@ export function setActiveMobileTab(tab, options = {}) {
   }
 
   if (isCompactLayout() && prevTab !== targetTab) {
-    if (swipeDirection && elements.episodeContent) {
+    if (swipeDirection && elements.episodeContent && !prefersReducedMotion()) {
       const animClass = swipeDirection === 'next' ? 'tab-enter-from-right' : 'tab-enter-from-left';
-      const panels = elements.episodeContent.querySelectorAll(`[data-tab-panel="${targetTab}"]`);
-      panels.forEach(panel => {
-        panel.classList.remove('tab-enter-from-right', 'tab-enter-from-left');
-        void panel.offsetWidth;
-        panel.classList.add(animClass);
-        panel.addEventListener('animationend', () => {
+      const panels = Array.from(elements.episodeContent.querySelectorAll(`[data-tab-panel="${targetTab}"]`));
+      if (panels.length > 0) {
+        panels.forEach(panel => {
           panel.classList.remove('tab-enter-from-right', 'tab-enter-from-left');
-        }, { once: true });
-      });
+        });
+        void elements.episodeContent.offsetWidth;
+        panels.forEach(panel => {
+          panel.classList.add(animClass);
+          panel.addEventListener('animationend', () => {
+            panel.classList.remove('tab-enter-from-right', 'tab-enter-from-left');
+          }, { once: true });
+        });
+      }
     }
 
     if (scrollTop) {
@@ -114,7 +121,7 @@ export function jumpToTranscriptAt(startSec) {
   const idx = binarySearchActiveIndex(tr, Number(startSec) || 0);
   if (idx !== -1 && state.transcriptElements[idx]) {
     requestAnimationFrame(() => {
-      state.transcriptElements[idx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      state.transcriptElements[idx].scrollIntoView({ behavior: getScrollBehavior(), block: 'center' });
     });
   }
 }
@@ -143,7 +150,7 @@ export function renderArticleMeta(show, ep) {
     elements.mastheadRulerProgress.style.transform = 'translateY(-50%) scaleX(0)';
   }
   if (elements.mastheadPlayhead) {
-    elements.mastheadPlayhead.style.left = '0%';
+    elements.mastheadPlayhead.style.transform = 'translateY(-50%) translateX(0%)';
     elements.mastheadPlayhead.classList.remove('visible');
   }
 
@@ -195,15 +202,21 @@ export function renderHighlights(highlights) {
   if (!elements.highlightsGrid) return;
   elements.highlightsGrid.innerHTML = '';
   state.highlightElements = [];
+  dirtyHighlightIndices.clear();
   if (elements.highlightsCountBadge) {
     elements.highlightsCountBadge.textContent = `${highlights.length} 个片段`;
   }
+
+  const fragment = document.createDocumentFragment();
 
   highlights.forEach((hl, idx) => {
     const card = document.createElement('div');
     card.className = 'highlight-card';
     card.dataset.startSec = hl.start_sec;
     card.dataset.index = idx;
+    card.setAttribute('role', 'button');
+    card.setAttribute('tabindex', '0');
+    card.setAttribute('aria-label', `跳播精选原声 ${formatTime(hl.start_sec)} ${hl.title_zh || ''}`);
 
     const header = document.createElement('div');
     header.className = 'highlight-header';
@@ -252,17 +265,27 @@ export function renderHighlights(highlights) {
     });
     card.appendChild(jumpBtn);
 
-    card.addEventListener('click', () => {
+    const activateCard = () => {
       if (state.loopState.active) {
         exitSentenceLoop();
       }
       seekAndPlay(hl.start_sec);
+    };
+
+    card.addEventListener('click', activateCard);
+    card.addEventListener('keydown', (e) => {
+      if (e.target !== card) return;
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        activateCard();
+      }
     });
 
-    elements.highlightsGrid.appendChild(card);
+    fragment.appendChild(card);
     state.highlightElements.push(card);
   });
 
+  elements.highlightsGrid.appendChild(fragment);
   renderChapterMarkers(highlights);
 }
 
@@ -535,6 +558,35 @@ export function renderKnowledgeCards(detail) {
   }
 }
 
+export function syncBlurAccessibility() {
+  if (!elements.transcriptContainer) return;
+  const mode = state.currentBlurMode;
+  const blurEn = mode === 'both';
+  const blurZh = mode === 'zh' || mode === 'both';
+
+  const applyInteractive = (el, isBlurred, label) => {
+    if (!el) return;
+    if (isBlurred) {
+      el.setAttribute('tabindex', '0');
+      el.setAttribute('role', 'button');
+      el.setAttribute('aria-pressed', el.classList.contains('is-revealed') ? 'true' : 'false');
+      el.setAttribute('aria-label', label);
+      el.classList.add('is-blur-interactive');
+    } else {
+      el.removeAttribute('tabindex');
+      el.removeAttribute('role');
+      el.removeAttribute('aria-pressed');
+      el.removeAttribute('aria-label');
+      el.classList.remove('is-blur-interactive');
+    }
+  };
+
+  state.transcriptElements.forEach(row => {
+    applyInteractive(row.querySelector('.transcript-en'), blurEn, '盲听英文原文，按回车或点击显形');
+    applyInteractive(row.querySelector('.transcript-zh'), blurZh, '盲听中文译文，按回车或点击显形');
+  });
+}
+
 export function setBlurMode(mode, save = true) {
   if (!['off', 'zh', 'both'].includes(mode)) mode = 'off';
   state.currentBlurMode = mode;
@@ -545,11 +597,14 @@ export function setBlurMode(mode, save = true) {
 
   if (elements.blurSegmentBtns) {
     elements.blurSegmentBtns.forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.blur === mode);
+      const isActive = btn.dataset.blur === mode;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
   }
 
   clearRevealedStates();
+  syncBlurAccessibility();
 }
 
 export function cycleBlurMode() {
@@ -562,7 +617,12 @@ export function cycleBlurMode() {
 export function clearRevealedStates() {
   if (!elements.transcriptContainer) return;
   const revealedEls = elements.transcriptContainer.querySelectorAll('.is-revealed');
-  revealedEls.forEach(el => el.classList.remove('is-revealed'));
+  revealedEls.forEach(el => {
+    el.classList.remove('is-revealed');
+    if (el.hasAttribute('aria-pressed')) {
+      el.setAttribute('aria-pressed', 'false');
+    }
+  });
 }
 
 export function initBlurMode() {
@@ -586,7 +646,8 @@ export function handleTranscriptTextClick(e, lang, textEl) {
   const isTargetBlurred = (state.currentBlurMode === 'both') || (state.currentBlurMode === 'zh' && lang === 'zh');
   if (isTargetBlurred) {
     e.stopPropagation();
-    textEl.classList.toggle('is-revealed');
+    const isNowRevealed = textEl.classList.toggle('is-revealed');
+    textEl.setAttribute('aria-pressed', isNowRevealed ? 'true' : 'false');
   }
 }
 
@@ -594,9 +655,12 @@ export function renderTranscript(transcript) {
   if (!elements.transcriptContainer) return;
   elements.transcriptContainer.innerHTML = '';
   state.transcriptElements = [];
+  dirtyTranscriptIndices.clear();
   if (elements.transcriptCountBadge) {
     elements.transcriptCountBadge.textContent = `${transcript.length} 段落`;
   }
+
+  const fragment = document.createDocumentFragment();
 
   transcript.forEach((item, idx) => {
     const row = document.createElement('div');
@@ -619,12 +683,14 @@ export function renderTranscript(transcript) {
     const timeBtn = document.createElement('button');
     timeBtn.type = 'button';
     timeBtn.className = 'time-seek-btn tnum';
-    timeBtn.title = `跳转至 ${formatTime(item.start_sec)}`;
+    const timeLabel = formatTime(item.start_sec);
+    timeBtn.title = `跳转至 ${timeLabel}`;
+    timeBtn.setAttribute('aria-label', `播放 ${item.speaker || 'Guest'} 于 ${timeLabel} 的段落`);
     timeBtn.innerHTML = `
       <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <polygon points="6 4 20 12 6 20 6 4"></polygon>
       </svg>
-      ${formatTime(item.start_sec)}
+      ${timeLabel}
     `;
     timeBtn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -640,7 +706,7 @@ export function renderTranscript(transcript) {
     loopBtn.type = 'button';
     loopBtn.className = 'btn-sentence-loop';
     loopBtn.title = '单句复读';
-    loopBtn.setAttribute('aria-label', '单句复读');
+    loopBtn.setAttribute('aria-label', `单句复读第 ${idx + 1} 段`);
     loopBtn.innerHTML = `
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <polyline points="17 1 21 5 17 9"></polyline>
@@ -665,6 +731,15 @@ export function renderTranscript(transcript) {
     enText.addEventListener('click', (e) => {
       handleTranscriptTextClick(e, 'en', enText);
     });
+    enText.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const isBlurred = state.currentBlurMode === 'both';
+        if (isBlurred) {
+          e.preventDefault();
+          handleTranscriptTextClick(e, 'en', enText);
+        }
+      }
+    });
     row.appendChild(enText);
 
     const zhText = document.createElement('div');
@@ -672,6 +747,15 @@ export function renderTranscript(transcript) {
     zhText.textContent = item.zh || '';
     zhText.addEventListener('click', (e) => {
       handleTranscriptTextClick(e, 'zh', zhText);
+    });
+    zhText.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const isBlurred = state.currentBlurMode === 'both' || state.currentBlurMode === 'zh';
+        if (isBlurred) {
+          e.preventDefault();
+          handleTranscriptTextClick(e, 'zh', zhText);
+        }
+      }
     });
     row.appendChild(zhText);
 
@@ -688,9 +772,12 @@ export function renderTranscript(transcript) {
       seekAndPlay(item.start_sec);
     });
 
-    elements.transcriptContainer.appendChild(row);
+    fragment.appendChild(row);
     state.transcriptElements.push(row);
   });
+
+  elements.transcriptContainer.appendChild(fragment);
+  syncBlurAccessibility();
 }
 
 export function highlightTextMatches(rawText, query) {
@@ -716,31 +803,36 @@ export function applySearchFilter(query) {
     updateMobileTabBadges(0, 0);
 
     state.transcriptElements.forEach((el, idx) => {
-      el.classList.remove('is-search-hidden');
-      el.classList.remove('has-search-match');
-      const item = (state.currentEpisode.transcript || [])[idx];
-      if (item) {
-        const enEl = el.querySelector('.transcript-en');
-        const zhEl = el.querySelector('.transcript-zh');
-        if (enEl) enEl.innerHTML = escapeHtml(item.en);
-        if (zhEl) zhEl.innerHTML = escapeHtml(item.zh);
-      }
-    });
-
-    state.highlightElements.forEach((el, idx) => {
-      el.classList.remove('is-search-hidden');
-      const item = (state.currentEpisode.highlights || [])[idx];
-      if (item) {
-        const titleEl = el.querySelector('.highlight-title');
-        const summaryEl = el.querySelector('.highlight-summary');
-        if (titleEl) titleEl.innerHTML = escapeHtml(item.title_zh);
-        if (summaryEl) summaryEl.innerHTML = escapeHtml(item.summary_zh);
-        const quoteEl = el.querySelector('.highlight-quote');
-        if (quoteEl && item.quote_en) {
-          quoteEl.innerHTML = `“${escapeHtml(item.quote_en)}”`;
+      el.classList.remove('is-search-hidden', 'has-search-match');
+      if (dirtyTranscriptIndices.has(idx)) {
+        const item = (state.currentEpisode.transcript || [])[idx];
+        if (item) {
+          const enEl = el.querySelector('.transcript-en');
+          const zhEl = el.querySelector('.transcript-zh');
+          if (enEl) enEl.textContent = item.en || '';
+          if (zhEl) zhEl.textContent = item.zh || '';
         }
       }
     });
+    dirtyTranscriptIndices.clear();
+
+    state.highlightElements.forEach((el, idx) => {
+      el.classList.remove('is-search-hidden');
+      if (dirtyHighlightIndices.has(idx)) {
+        const item = (state.currentEpisode.highlights || [])[idx];
+        if (item) {
+          const titleEl = el.querySelector('.highlight-title');
+          const summaryEl = el.querySelector('.highlight-summary');
+          if (titleEl) titleEl.textContent = item.title_zh || '';
+          if (summaryEl) summaryEl.textContent = item.summary_zh || '';
+          const quoteEl = el.querySelector('.highlight-quote');
+          if (quoteEl && item.quote_en) {
+            quoteEl.textContent = `“${item.quote_en}”`;
+          }
+        }
+      }
+    });
+    dirtyHighlightIndices.clear();
     return;
   }
 
@@ -762,11 +854,19 @@ export function applySearchFilter(query) {
       el.classList.add('has-search-match');
       const enEl = el.querySelector('.transcript-en');
       const zhEl = el.querySelector('.transcript-zh');
-      if (enEl) enEl.innerHTML = highlightTextMatches(item.en, query);
-      if (zhEl) zhEl.innerHTML = highlightTextMatches(item.zh, query);
+      if (enEl) enEl.innerHTML = matchEn ? highlightTextMatches(item.en, query) : escapeHtml(item.en);
+      if (zhEl) zhEl.innerHTML = matchZh ? highlightTextMatches(item.zh, query) : escapeHtml(item.zh);
+      dirtyTranscriptIndices.add(idx);
     } else {
       el.classList.add('is-search-hidden');
       el.classList.remove('has-search-match');
+      if (dirtyTranscriptIndices.has(idx)) {
+        const enEl = el.querySelector('.transcript-en');
+        const zhEl = el.querySelector('.transcript-zh');
+        if (enEl) enEl.textContent = item.en || '';
+        if (zhEl) zhEl.textContent = item.zh || '';
+        dirtyTranscriptIndices.delete(idx);
+      }
     }
   });
 
@@ -782,14 +882,24 @@ export function applySearchFilter(query) {
       el.classList.remove('is-search-hidden');
       const titleEl = el.querySelector('.highlight-title');
       const summaryEl = el.querySelector('.highlight-summary');
-      if (titleEl) titleEl.innerHTML = highlightTextMatches(item.title_zh, query);
-      if (summaryEl) summaryEl.innerHTML = highlightTextMatches(item.summary_zh, query);
+      if (titleEl) titleEl.innerHTML = matchTitle ? highlightTextMatches(item.title_zh, query) : escapeHtml(item.title_zh);
+      if (summaryEl) summaryEl.innerHTML = matchSummary ? highlightTextMatches(item.summary_zh, query) : escapeHtml(item.summary_zh);
       const quoteEl = el.querySelector('.highlight-quote');
       if (quoteEl && item.quote_en) {
-        quoteEl.innerHTML = `“${highlightTextMatches(item.quote_en, query)}”`;
+        quoteEl.innerHTML = matchQuote ? `“${highlightTextMatches(item.quote_en, query)}”` : `“${escapeHtml(item.quote_en)}”`;
       }
+      dirtyHighlightIndices.add(idx);
     } else {
       el.classList.add('is-search-hidden');
+      if (dirtyHighlightIndices.has(idx)) {
+        const titleEl = el.querySelector('.highlight-title');
+        const summaryEl = el.querySelector('.highlight-summary');
+        if (titleEl) titleEl.textContent = item.title_zh || '';
+        if (summaryEl) summaryEl.textContent = item.summary_zh || '';
+        const quoteEl = el.querySelector('.highlight-quote');
+        if (quoteEl && item.quote_en) quoteEl.textContent = `“${item.quote_en}”`;
+        dirtyHighlightIndices.delete(idx);
+      }
     }
   });
 
@@ -820,16 +930,22 @@ export function toggleMobileSearch(forceState) {
   if (!searchBoxWrap) return;
   const willExpand = forceState !== undefined ? forceState : !searchBoxWrap.classList.contains('mobile-expanded');
   if (willExpand) {
-    closeReaderPrefs();
+    closeReaderPrefs(false);
     searchBoxWrap.classList.add('mobile-expanded');
-    if (mobileSearchBtn) mobileSearchBtn.classList.add('active');
+    if (mobileSearchBtn) {
+      mobileSearchBtn.classList.add('active');
+      mobileSearchBtn.setAttribute('aria-expanded', 'true');
+    }
     if (searchInput) {
       void searchBoxWrap.offsetWidth;
       searchInput.focus({ preventScroll: true });
     }
   } else {
     searchBoxWrap.classList.remove('mobile-expanded');
-    if (mobileSearchBtn) mobileSearchBtn.classList.remove('active');
+    if (mobileSearchBtn) {
+      mobileSearchBtn.classList.remove('active');
+      mobileSearchBtn.setAttribute('aria-expanded', 'false');
+    }
     if (searchInput) searchInput.blur();
   }
 }

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T20:53:00+08:00",
+  "title": "Design System: Podcast Bilingual Reader",
+  "extensions": {
+    "colorMeta": {
+      "aviation-navy": {
+        "role": "primary",
+        "displayName": "Aviation Navy",
+        "canonical": "#0A2540",
+        "tonalRamp": ["#040F1A", "#071A2E", "#0A2540", "#183C5E", "#2F587D", "#527DA3", "#89B0D1", "#D8E7F3"]
+      },
+      "aviation-steel": {
+        "role": "primary",
+        "displayName": "Aviation Steel (Dark Accent)",
+        "canonical": "#78B2DF",
+        "tonalRamp": ["#132638", "#203D58", "#325A7F", "#4B7AA6", "#78B2DF", "#9CC7E8", "#C2DEF3", "#E8F3FB"]
+      },
+      "editorial-crimson": {
+        "role": "secondary",
+        "displayName": "Editorial Crimson",
+        "canonical": "#9B2226",
+        "tonalRamp": ["#32090B", "#561114", "#791A1D", "#9B2226", "#BA4649", "#D47274", "#E9A7A8", "#F8DFDF"]
+      },
+      "muted-terracotta": {
+        "role": "secondary",
+        "displayName": "Muted Terracotta (Dark Accent)",
+        "canonical": "#DF7A74",
+        "tonalRamp": ["#3B1816", "#5E2724", "#863A35", "#B3544E", "#DF7A74", "#E99D98", "#F2C2BF", "#FBE7E6"]
+      },
+      "archive-forest": {
+        "role": "tertiary",
+        "displayName": "Archive Forest",
+        "canonical": "#2D6A4F",
+        "tonalRamp": ["#0D2219", "#173A2B", "#22523D", "#2D6A4F", "#47886B", "#70AB90", "#A6CEBC", "#E1F0E9"]
+      },
+      "mint-sage": {
+        "role": "tertiary",
+        "displayName": "Mint Sage (Dark Accent)",
+        "canonical": "#74C69D",
+        "tonalRamp": ["#132A1F", "#204734", "#326B50", "#4F9774", "#74C69D", "#9AD8B8", "#C3E9D5", "#E8F7EF"]
+      },
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Uncoated Warm Paper",
+        "canonical": "#FAF8F4",
+        "tonalRamp": ["#2A2824", "#4A4640", "#726D65", "#9B958C", "#C3BDB2", "#E3DDD2", "#F3EFE6", "#FAF8F4"]
+      },
+      "warm-paper-elevated": {
+        "role": "neutral",
+        "displayName": "Warm Paper Elevated",
+        "canonical": "#F3EFE6",
+        "tonalRamp": ["#282621", "#47433C", "#6E695F", "#969085", "#BEB8AC", "#DFD9CC", "#EFE9DC", "#F7F4ED"]
+      },
+      "obsidian-page": {
+        "role": "neutral",
+        "displayName": "Warm Obsidian",
+        "canonical": "#151412",
+        "tonalRamp": ["#151412", "#1C1A17", "#24211D", "#35312C", "#544F47", "#7D776D", "#B4AEA3", "#E4E0D8"]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Primary Ink",
+        "canonical": "#1C1B18",
+        "tonalRamp": ["#1C1B18", "#2E2C28", "#47443E", "#656159", "#888379", "#AEA99F", "#D5D1C8", "#F2F0EB"]
+      },
+      "parchment-primary": {
+        "role": "neutral",
+        "displayName": "Primary Parchment",
+        "canonical": "#E4E0D8",
+        "tonalRamp": ["#1E1D1A", "#373530", "#55524B", "#78746B", "#9D988E", "#C1BCB2", "#D7D3CA", "#E4E0D8"]
+      },
+      "positive-light": {
+        "role": "semantic",
+        "displayName": "Toned Positive (Light)",
+        "canonical": "#16794B",
+        "tonalRamp": ["#092E1C", "#0E472C", "#12603C", "#16794B", "#329868", "#61B88E", "#9ED7BB", "#DFF3E9"]
+      },
+      "negative-light": {
+        "role": "semantic",
+        "displayName": "Toned Negative (Light)",
+        "canonical": "#B91C1C",
+        "tonalRamp": ["#3B0808", "#650F0F", "#8F1515", "#B91C1C", "#D44848", "#E47A7A", "#F1B0B0", "#FBE4E4"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Editorial Display",
+        "purpose": "Episode masthead headline (h1.article-title)."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Dual-ruled section headers and Issue Archive drawer title."
+      },
+      "title": {
+        "displayName": "Card & Entry Title",
+        "purpose": "Highlight titles, vocab headwords, reference titles, and archive items."
+      },
+      "body": {
+        "displayName": "Primary Chinese Prose",
+        "purpose": "Executive summary standfirst and Chinese transcript stream (scalable via Aa)."
+      },
+      "body-en": {
+        "displayName": "Secondary English & Editorial Prose",
+        "purpose": "English transcript, key takeaways, and highlight summaries (scalable via Aa)."
+      },
+      "label": {
+        "displayName": "UI Label & Note",
+        "purpose": "Show tabs, drawer meta, vocab/reference notes, and popover labels."
+      },
+      "mono": {
+        "displayName": "Tabular Timecode & Meta",
+        "purpose": "Acoustic ruler ticks, playback timers, timestamps, counts, and keycaps."
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-shadow-light",
+        "value": "0 4px 20px rgba(28, 27, 24, 0.06), 0 0 0 0.5px rgba(28, 27, 24, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(255, 255, 255, 0.35)",
+        "purpose": "Floating Liquid Glass header, mobile pill islands, audio player, and banners in Light Mode."
+      },
+      {
+        "name": "glass-shadow-dark",
+        "value": "0 6px 24px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -1px 0 rgba(255, 255, 255, 0.05)",
+        "purpose": "Floating Liquid Glass chrome surfaces in Dark Mode."
+      },
+      {
+        "name": "glass-drawer-shadow-light",
+        "value": "0 18px 48px rgba(28, 27, 24, 0.14), 0 0 0 0.5px rgba(28, 27, 24, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(255, 255, 255, 0.36)",
+        "purpose": "Slide-over Issue Archive drawer and Aa typography popover in Light Mode."
+      },
+      {
+        "name": "glass-drawer-shadow-dark",
+        "value": "0 20px 54px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -1px 0 rgba(255, 255, 255, 0.06)",
+        "purpose": "Slide-over Issue Archive drawer and Aa typography popover in Dark Mode."
+      },
+      {
+        "name": "chrome-pill-rim",
+        "value": "inset 0 1px 0 rgba(255, 255, 255, 0.75)",
+        "purpose": "Specular top highlight on active segmented items, show tabs, and focused glass inputs."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 4px 16px rgba(28, 27, 24, 0.06)",
+        "purpose": "Subtle elevation for acoustic ruler and scrubber chapter tooltips."
+      },
+      {
+        "name": "shortcuts-modal",
+        "value": "0 12px 32px rgba(28, 27, 24, 0.14)",
+        "purpose": "Desktop keyboard shortcuts dialog."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Standard decelerating curve for all UI state transitions, drawer glides, and swipe settles."
+      },
+      {
+        "name": "dur-fast",
+        "value": "150ms",
+        "purpose": "Color, border, background, hover, and micro-interaction transitions."
+      },
+      {
+        "name": "dur-mid",
+        "value": "200ms",
+        "purpose": "Theme transitions, chevron rotations, blur scratch-off reveals, and tab enter animations."
+      },
+      {
+        "name": "dur-slow",
+        "value": "320ms",
+        "purpose": "Slide-over archive drawer and mobile bottom-sheet open/close motion."
+      }
+    ],
+    "breakpoints": [
+      { "name": "narrow", "value": "420px" },
+      { "name": "xs", "value": "480px" },
+      { "name": "compact-island", "value": "560px" },
+      { "name": "mobile", "value": "640px" },
+      { "name": "compact", "value": "768px" },
+      { "name": "tablet", "value": "960px" },
+      { "name": "desktop-wide-player", "value": "1024px" },
+      { "name": "desktop-mid", "value": "1180px" },
+      { "name": "desktop-full", "value": "1260px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action / Play Button",
+      "kind": "button",
+      "refersTo": "button-play-pause",
+      "description": "Show-accented primary playback and retry button with tactile press feedback.",
+      "html": "<div class=\"ds-btn-row\"><button type=\"button\" class=\"ds-btn-play\" aria-label=\"播放\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><polygon points=\"6 4 20 12 6 20 6 4\"></polygon></svg></button><button type=\"button\" class=\"ds-btn-primary\">重新加载</button></div>",
+      "css": ".ds-btn-row { display: inline-flex; align-items: center; gap: 12px; } .ds-btn-play { width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border: none; border-radius: var(--radius-md, 8px); background: var(--accent-primary, #0A2540); color: var(--accent-contrast, #FAF8F4); box-shadow: 0 1px 2px rgba(0,0,0,0.12); cursor: pointer; transition: opacity 150ms cubic-bezier(0.22,1,0.36,1), transform 150ms cubic-bezier(0.22,1,0.36,1); } .ds-btn-play:hover { opacity: 0.92; } .ds-btn-play:active { transform: scale(0.97); } .ds-btn-play:focus-visible, .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-primary, #0A2540); outline-offset: 2px; } .ds-btn-primary { border: none; border-radius: var(--radius-md, 8px); background: var(--accent-primary, #0A2540); color: var(--accent-contrast, #FAF8F4); padding: 8px 16px; font-size: 0.8125rem; font-weight: 500; cursor: pointer; transition: opacity 150ms cubic-bezier(0.22,1,0.36,1); } .ds-btn-primary:hover { opacity: 0.9; }"
+    },
+    {
+      "name": "Bilingual Segmented Control",
+      "kind": "nav",
+      "refersTo": "button-chrome",
+      "description": "Concentric 8px/6px translucent glass segmented switcher for language, blind listening, and Aa controls.",
+      "html": "<div class=\"ds-segmented\" role=\"group\" aria-label=\"双语显示模式切换\"><button type=\"button\" class=\"ds-seg-btn is-active\">双语</button><button type=\"button\" class=\"ds-seg-btn\">中文</button><button type=\"button\" class=\"ds-seg-btn\">英文</button></div>",
+      "css": ".ds-segmented { display: inline-flex; align-items: center; height: 32px; padding: 2px; gap: 2px; border-radius: var(--radius-md, 8px); background: var(--chrome-pill-bg, rgba(28,27,24,0.04)); border: 1px solid var(--chrome-pill-border, rgba(28,27,24,0.09)); } .ds-seg-btn { height: 26px; padding: 0 8px; border-radius: var(--radius-sm, 6px); border: 1px solid transparent; background: transparent; color: var(--text-muted, #6B655D); font-size: 0.75rem; font-weight: 400; cursor: pointer; transition: color 150ms cubic-bezier(0.22,1,0.36,1), background-color 150ms cubic-bezier(0.22,1,0.36,1), border-color 150ms cubic-bezier(0.22,1,0.36,1); } .ds-seg-btn:hover { color: var(--text-primary, #1C1B18); } .ds-seg-btn.is-active { background: var(--chrome-pill-active, rgba(255,255,255,0.52)); color: var(--text-primary, #1C1B18); font-weight: 500; border-color: var(--chrome-pill-border, rgba(28,27,24,0.09)); box-shadow: var(--chrome-pill-rim, inset 0 1px 0 rgba(255,255,255,0.75)); } .ds-seg-btn:focus-visible { outline: 2px solid var(--accent-primary, #0A2540); outline-offset: 2px; }"
+    },
+    {
+      "name": "Timestamp & External Reference Pills",
+      "kind": "chip",
+      "refersTo": "chip-reference-link",
+      "description": "Quiet paper-toned micro-chips for audio seek timestamps and verified multi-source external reference links.",
+      "html": "<div class=\"ds-chip-row\"><button type=\"button\" class=\"ds-ts-chip\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><polygon points=\"6 4 20 12 6 20 6 4\"></polygon></svg>08:45</button><a href=\"#\" class=\"ds-ref-pill\"><span>Wikipedia</span><svg class=\"ds-ref-arrow\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"7\" y1=\"17\" x2=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg></a><a href=\"#\" class=\"ds-ref-pill\"><span>豆瓣</span><svg class=\"ds-ref-arrow\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"7\" y1=\"17\" x2=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg></a></div>",
+      "css": ".ds-chip-row { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; } .ds-ts-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: var(--radius-xs, 4px); border: 1px solid var(--border-color, rgba(28,27,24,0.10)); background: var(--bg-subtle, #F2EDE3); color: var(--text-secondary, #4E4A44); font-family: var(--font-mono, monospace); font-variant-numeric: tabular-nums; font-size: 0.75rem; font-weight: 500; cursor: pointer; transition: color 150ms cubic-bezier(0.22,1,0.36,1), background-color 150ms cubic-bezier(0.22,1,0.36,1), border-color 150ms cubic-bezier(0.22,1,0.36,1); } .ds-ts-chip:hover { border-color: var(--accent-primary, #0A2540); color: var(--accent-primary, #0A2540); background: var(--accent-tint, rgba(10,37,64,0.08)); } .ds-ref-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: var(--radius-xs, 4px); border: 1px solid var(--border-color, rgba(28,27,24,0.10)); background: var(--bg-subtle, #F2EDE3); color: var(--text-secondary, #4E4A44); font-size: 0.75rem; font-weight: 500; line-height: 1.45; text-decoration: none; transition: color 150ms cubic-bezier(0.22,1,0.36,1), background-color 150ms cubic-bezier(0.22,1,0.36,1), border-color 150ms cubic-bezier(0.22,1,0.36,1); } .ds-ref-pill:hover, .ds-ref-pill:focus-visible { border-color: var(--accent-primary, #0A2540); color: var(--accent-primary, #0A2540); background: var(--accent-tint, rgba(10,37,64,0.08)); } .ds-ref-arrow { opacity: 0.72; transition: transform 150ms cubic-bezier(0.22,1,0.36,1), opacity 150ms cubic-bezier(0.22,1,0.36,1); } .ds-ref-pill:hover .ds-ref-arrow { opacity: 1; transform: translate(1px, -1px); } .ds-ts-chip:focus-visible, .ds-ref-pill:focus-visible { outline: 2px solid var(--accent-primary, #0A2540); outline-offset: 2px; }"
+    },
+    {
+      "name": "Chrome Search Input",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Compact glass-tinted search field with inline icon and monospace slash shortcut hint.",
+      "html": "<div class=\"ds-search-wrap\"><svg class=\"ds-search-icon\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line></svg><input type=\"search\" class=\"ds-search-input\" placeholder=\"搜索\" aria-label=\"搜索关键词过滤\" /><kbd class=\"ds-kbd\">/</kbd></div>",
+      "css": ".ds-search-wrap { position: relative; display: inline-flex; align-items: center; } .ds-search-icon { position: absolute; left: 8px; color: var(--text-muted, #6B655D); pointer-events: none; } .ds-search-input { width: 148px; height: 32px; padding: 0 28px; border-radius: var(--radius-md, 8px); border: 1px solid var(--chrome-pill-border, rgba(28,27,24,0.09)); background: var(--chrome-pill-bg, rgba(28,27,24,0.04)); color: var(--text-primary, #1C1B18); font-size: 0.75rem; outline: none; transition: border-color 150ms cubic-bezier(0.22,1,0.36,1), background-color 150ms cubic-bezier(0.22,1,0.36,1); } .ds-search-input::placeholder { color: var(--text-muted, #6B655D); } .ds-search-input:focus { border-color: var(--border-active, rgba(28,27,24,0.34)); background: var(--chrome-pill-active, rgba(255,255,255,0.52)); box-shadow: var(--chrome-pill-rim, inset 0 1px 0 rgba(255,255,255,0.75)); } .ds-search-input:focus-visible { outline: 2px solid var(--accent-primary, #0A2540); outline-offset: 2px; } .ds-kbd { position: absolute; right: 8px; padding: 0 4px; border-radius: var(--radius-xs, 4px); border: 1px solid var(--chrome-pill-border, rgba(28,27,24,0.09)); background: var(--chrome-pill-bg, rgba(28,27,24,0.04)); color: var(--text-muted, #6B655D); font-family: var(--font-mono, monospace); font-size: 0.75rem; line-height: 1.4; pointer-events: none; }"
+    },
+    {
+      "name": "Audio Highlight Card",
+      "kind": "card",
+      "refersTo": "card-highlight",
+      "description": "Soft elevated warm-paper pull-quote card synced to chapter playback with left-bordered English quote.",
+      "html": "<article class=\"ds-hl-card\"><div class=\"ds-hl-head\"><span class=\"ds-hl-ts\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><polygon points=\"6 4 20 12 6 20 6 4\"></polygon></svg>03:22</span></div><h3 class=\"ds-hl-title\">新加坡航空的品牌溢价与航网瓶颈</h3><p class=\"ds-hl-summary\">探讨新航在长途精品服务与区域枢纽运力扩张之间的结构性平衡。</p><blockquote class=\"ds-hl-quote\">“Brand equity only carries you so far when network economics shift.”</blockquote></article>",
+      "css": ".ds-hl-card { max-width: 360px; background: var(--bg-surface-elevated, #F3EFE6); border: 1px solid var(--border-color, rgba(28,27,24,0.10)); border-radius: var(--radius-lg, 12px); padding: 20px; display: flex; flex-direction: column; gap: 8px; cursor: pointer; transition: border-color 150ms cubic-bezier(0.22,1,0.36,1), background-color 150ms cubic-bezier(0.22,1,0.36,1); } .ds-hl-card:hover { border-color: var(--border-hover, rgba(28,27,24,0.20)); background: var(--bg-subtle, #F2EDE3); } .ds-hl-head { display: flex; align-items: center; justify-content: space-between; } .ds-hl-ts { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: var(--radius-xs, 4px); background: var(--bg-subtle, #F2EDE3); border: 1px solid var(--border-color, rgba(28,27,24,0.10)); color: var(--text-secondary, #4E4A44); font-family: var(--font-mono, monospace); font-size: 0.75rem; font-weight: 500; font-variant-numeric: tabular-nums; } .ds-hl-title { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.45; color: var(--text-primary, #1C1B18); } .ds-hl-summary { margin: 0; font-size: 0.875rem; line-height: 1.68; color: var(--text-prose-secondary, #3E3A34); } .ds-hl-quote { margin: 4px 0 0; padding: 4px 0 4px 12px; border-left: 2px solid var(--accent-primary, #0A2540); font-family: var(--font-editorial, Georgia, serif); font-size: 0.875rem; line-height: 1.62; color: var(--text-prose-secondary, #3E3A34); }"
+    },
+    {
+      "name": "Liquid Glass Header Bar",
+      "kind": "nav",
+      "refersTo": "button-chrome",
+      "description": "Translucent frosted navigation capsule with pseudo-element optics, brand monogram, and show tabs.",
+      "html": "<div class=\"ds-glass-header\"><span class=\"ds-brand\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"var(--accent-primary, #0A2540)\" /><rect x=\"6\" y=\"12\" width=\"2.6\" height=\"8\" rx=\"1.3\" fill=\"var(--accent-contrast, #FAF8F4)\" /><rect x=\"10.2\" y=\"8\" width=\"2.6\" height=\"16\" rx=\"1.3\" fill=\"var(--accent-contrast, #FAF8F4)\" /><rect x=\"14.4\" y=\"10.5\" width=\"2.6\" height=\"11\" rx=\"1.3\" fill=\"var(--accent-contrast, #FAF8F4)\" /><rect x=\"19.2\" y=\"9.5\" width=\"7\" height=\"2.4\" rx=\"1.2\" fill=\"var(--accent-contrast, #FAF8F4)\" opacity=\"0.92\" /><rect x=\"19.2\" y=\"14.8\" width=\"7\" height=\"2.4\" rx=\"1.2\" fill=\"var(--accent-contrast, #FAF8F4)\" opacity=\"0.92\" /><rect x=\"19.2\" y=\"20.1\" width=\"4.8\" height=\"2.4\" rx=\"1.2\" fill=\"var(--accent-contrast, #FAF8F4)\" opacity=\"0.78\" /></svg><span>播客双语精读</span></span><div class=\"ds-tabs\"><button type=\"button\" class=\"ds-tab is-active\">The Air Show <span class=\"ds-cnt\">15</span></button><button type=\"button\" class=\"ds-tab\">Sinica <span class=\"ds-cnt\">10</span></button><button type=\"button\" class=\"ds-tab\">TAL <span class=\"ds-cnt\">11</span></button></div></div>",
+      "css": ".ds-glass-header { position: relative; display: inline-flex; align-items: center; gap: 12px; height: 52px; padding: 0 12px; border-radius: var(--radius-xl, 16px); background: var(--bg-surface-header, rgba(250,248,244,0.34)); backdrop-filter: var(--glass-filter, blur(2.5px) saturate(160%) brightness(1.08)); -webkit-backdrop-filter: var(--glass-filter, blur(2.5px) saturate(160%) brightness(1.08)); border: 1px solid var(--glass-border, rgba(255,255,255,0.58)); box-shadow: var(--glass-shadow, 0 4px 20px rgba(28,27,24,0.06), 0 0 0 0.5px rgba(28,27,24,0.08), inset 0 1px 0 rgba(255,255,255,0.85), inset 0 -1px 0 rgba(255,255,255,0.35)); } .ds-brand { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-editorial, Georgia, serif); font-size: 0.875rem; font-weight: 500; color: var(--text-primary, #1C1B18); } .ds-tabs { display: inline-flex; align-items: center; gap: 4px; padding-left: 12px; border-left: 1px solid var(--border-color, rgba(28,27,24,0.10)); } .ds-tab { height: 32px; padding: 0 8px; display: inline-flex; align-items: center; gap: 4px; border-radius: var(--radius-md, 8px); border: 1px solid transparent; background: transparent; color: var(--text-muted, #6B655D); font-size: 0.8125rem; cursor: pointer; transition: color 150ms cubic-bezier(0.22,1,0.36,1), background-color 150ms cubic-bezier(0.22,1,0.36,1); } .ds-tab:hover { color: var(--text-primary, #1C1B18); background: var(--chrome-pill-hover, rgba(28,27,24,0.08)); } .ds-tab.is-active { color: var(--text-primary, #1C1B18); font-weight: 500; background: var(--chrome-pill-active, rgba(255,255,255,0.52)); border-color: var(--chrome-pill-border, rgba(28,27,24,0.09)); box-shadow: var(--chrome-pill-rim, inset 0 1px 0 rgba(255,255,255,0.75)); } .ds-cnt { font-family: var(--font-mono, monospace); font-size: 0.75rem; color: var(--text-muted, #6B655D); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Live Acoustic Micro-Tick Ruler",
+      "kind": "custom",
+      "refersTo": "chip-timestamp",
+      "description": "Signature masthead timeline ruler with 21 micro-ticks, chapter anchors, live playhead, and 5-point tabular timecodes.",
+      "html": "<div class=\"ds-ruler\"><div class=\"ds-ruler-track\"><div class=\"ds-ruler-rail\"></div><div class=\"ds-ruler-progress\"></div><div class=\"ds-ruler-playhead\"></div><button type=\"button\" class=\"ds-ch-tick\" style=\"left: 24%\" aria-label=\"Chapter 1\"></button><button type=\"button\" class=\"ds-ch-tick\" style=\"left: 62%\" aria-label=\"Chapter 2\"></button></div><div class=\"ds-ruler-labels\"><span>00:00</span><span>08:50</span><span>17:40</span><span>26:30</span><span>35:20</span></div></div>",
+      "css": ".ds-ruler { width: 100%; max-width: 520px; padding: 12px 0; border-top: 1px solid var(--border-color, rgba(28,27,24,0.10)); border-bottom: 1px solid var(--border-color, rgba(28,27,24,0.10)); } .ds-ruler-track { position: relative; height: 24px; margin-bottom: 8px; cursor: pointer; } .ds-ruler-rail { position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--border-color, rgba(28,27,24,0.10)); transform: translateY(-50%); } .ds-ruler-progress { position: absolute; left: 0; top: 50%; width: 38%; height: 2px; background: var(--accent-primary, #0A2540); transform: translateY(-50%); } .ds-ruler-playhead { position: absolute; left: 38%; top: 50%; width: 2px; height: 18px; border-radius: 1px; background: var(--accent-primary, #0A2540); transform: translate(-50%, -50%); } .ds-ch-tick { position: absolute; top: 50%; width: 4px; height: 12px; padding: 0; border: none; border-radius: 2px; background: var(--accent-primary, #0A2540); opacity: 0.75; transform: translate(-50%, -50%); cursor: pointer; transition: transform 150ms cubic-bezier(0.22,1,0.36,1), opacity 150ms cubic-bezier(0.22,1,0.36,1); } .ds-ch-tick:hover { opacity: 1; transform: translate(-50%, -50%) scaleY(1.35); } .ds-ruler-labels { display: flex; justify-content: space-between; font-family: var(--font-mono, monospace); font-size: 0.75rem; color: var(--text-muted, #6B655D); font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Acoustic Folio",
+    "overview": "Podcast Bilingual Reader pairs the calm legibility of uncoated warm editorial paper with floating translucent Liquid Glass instruments. Like an annotated audio folio resting on a sunlit desk—or beside a warm bedside lamp at night—long-form bilingual text holds a single, uninterrupted 760px reading column while navigation, playback, typography preferences, and episode archives hover above it as tactile, lightly frosted glass surfaces.\n\nThe interface balances editorial poise with gentle card layering and responsive control feedback. Warm paper surfaces step subtly in tone for takeaways, pull-quote highlights, and collapsible knowledge notes, while translucent chrome bars, slide-over drawers, and popovers carry soft ambient shadows and specular rim highlights that stay crisp without sealing off the underlying page or iOS Safari's progressive blur status bar.\n\nVisual identity shifts cleanly by podcast show—Aviation Navy/Steel for *The Air Show*, Editorial Crimson/Terracotta for *Sinica Podcast*, and Archive Forest/Mint Sage for *This American Life*—without cross-show color bleed or loud third-party badges. Confirmed visual guardrails strictly exclude pure white glare in dark mode, high-saturation rainbow platform pills on external links, legacy serif fallbacks (`Songti SC` / `SimSun`) that fracture CJK typography, and opaque header/footer hosts that paint solid bars behind mobile status bars.",
+    "keyCharacteristics": [
+      "Uncoated Warm Paper (light) and Warm Obsidian (dark) dual-mode reading surfaces tuned for long-session comfort.",
+      "Translucent Liquid Glass floating chrome (header, mobile split islands, audio player, archive drawer, `Aa` typography popover) with specular inset rim highlights.",
+      "Hybrid editorial typography pairing `Newsreader` Latin serifs with clean sans-serif Chinese prose and tabular monospace timecodes.",
+      "Tactile, gently elevated cards and controls with soft shadow depth, subtle press feedback, and zero heavy chrome clutter.",
+      "Dynamic per-show brand accenting and subdued stamp-ink speaker dots that keep multi-speaker transcripts immediately scannable."
+    ],
+    "rules": [
+      {
+        "name": "The Dynamic Single-Show Accent Rule",
+        "body": "Exactly one show accent is active on screen at a time, and `--accent-tint` / `--accent-subtle` are derived from it dynamically; never mix two shows' brand accents or introduce third-party brand-colored pills on reference links.",
+        "section": "colors"
+      },
+      {
+        "name": "The Anti-Glare Dark Paper Rule",
+        "body": "Never use pure `#FFFFFF` text or pure `#000000` canvas in dark mode; pair Warm Obsidian surfaces with Warm Parchment ink and de-fluoresced accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The Decoupled Reading Scale Rule",
+        "body": "User `Aa` font-scale (`standard: 1`, `large: 1.1`, `xlarge: 1.22`) and font-weight (`standard` / `crisp`) preferences scale only reading prose (`--read-*`); navigation chrome, buttons, and player dimensions remain geometrically locked.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Songti Fallback Rule",
+        "body": "Never fall back to `Songti SC` or `SimSun` in `--font-editorial`; keep CJK headings on crisp gothic sans-serif (`PingFang SC` / `Noto Sans SC`) so English serif and Chinese characters sit in visual harmony.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Timecode Rule",
+        "body": "Every timestamp, duration, episode count, and progress percentage applies `font-variant-numeric: tabular-nums` (`.tnum`) to prevent horizontal jitter during playback.",
+        "section": "typography"
+      },
+      {
+        "name": "The Host-Glass Separation Rule",
+        "body": "Sticky header and fixed player outer hosts remain `background: transparent; pointer-events: none;` with zero `backdrop-filter`, `transform`, or `will-change`; all glass blur, borders, and shadows live strictly on inner `::before` pseudo-elements so iOS Safari's translucent status bar stays unblocked.",
+        "section": "elevation"
+      },
+      {
+        "name": "The PWA Opacity Boost Rule",
+        "body": "In standalone PWA mode (`display-mode: standalone` / `html.is-pwa`), floating header glass opacity increases (`0.34 → 0.62` light, `0.38 → 0.68` dark) to preserve label contrast over scrolling content without sacrificing translucency.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the Liquid Glass host-separation architecture: keep `.app-header` and `.audio-player-bar` transparent with `pointer-events: none` and render `backdrop-filter`, borders, and shadows solely on inner `::before` pseudo-elements (plus solid `@supports not (backdrop-filter)` fallbacks).",
+      "Do enforce the concentric radius math (`20px` panel → `12px` card, `16px` chrome → `8px` control, `8px` track → `6px` active segment) and strict `4px` spacing rhythm across all new components.",
+      "Do derive show-specific accent tints (`--accent-tint`, `--accent-subtle`) dynamically from the active show's light/dark accent pair so Air Show, Sinica, and TAL never bleed colors across views.",
+      "Do keep reading typography bound to `calc(var(--read-*) * var(--read-scale))` and `--zh-body-weight` / `--en-body-weight` so user `Aa` preferences work uniformly without breaking chrome layout.",
+      "Do limit transitions to discrete GPU-friendly or color properties (`color`, `background-color`, `border-color`, `opacity`, `transform`) using `--dur-fast: 150ms`, `--dur-mid: 200ms`, `--dur-slow: 320ms` and `--ease-out: cubic-bezier(0.22, 1, 0.36, 1)`.",
+      "Do style external reference link pills with the quiet paper-and-hairline token set and a subtle show-accent hover state."
+    ],
+    "donts": [
+      "Don't apply `backdrop-filter`, `transform`, `will-change`, or opaque background fills to `.app-header` or `.audio-player-bar` hosts, or add `overflow: hidden` to `body` (which breaks iOS Safari's translucent status bar after rotation).",
+      "Don't introduce pure `#FFFFFF` text or `#000000` backgrounds in dark mode, or saturated third-party platform colors (green Douban, yellow Goodreads, purple Apple Podcasts) on reference pills.",
+      "Don't add `Songti SC`, `SimSun`, or decorative script fonts into `--font-editorial` or `--font-sans`.",
+      "Don't wrap transcript paragraphs in bordered/shadowed cards or allow card-inside-card borders in the mobile Notes tab.",
+      "Don't use `transition: all` or add `@import` inside CSS stylesheets (preserve zero-build sequential `<link>` loading).",
+      "Don't let search or form inputs render below `16px` on touch/compact viewports, which triggers unwanted iOS Safari auto-zoom."
+    ]
+  }
+}

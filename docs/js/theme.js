@@ -13,7 +13,10 @@ import {
   getStoredFontWeight,
   setStoredFontWeight
 } from './storage.js';
-import { lightenHexColor, colorToRgba } from './utils.js';
+import { lightenHexColor, colorToRgba, getFocusableElements, activateFocusTrap } from './utils.js';
+
+let readerPrefsLastFocus = null;
+let releaseReaderPrefsTrap = null;
 
 export function detectPwaMode() {
   const isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
@@ -125,19 +128,10 @@ export function setLanguageMode(mode) {
   setStoredLangMode(mode);
 
   document.querySelectorAll('.segment-btn').forEach(btn => {
-    if (btn.getAttribute('data-mode') === mode) {
-      btn.classList.add('active');
-    } else {
-      btn.classList.remove('active');
-    }
+    const isActive = btn.getAttribute('data-mode') === mode;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
   });
-
-  if (elements.mobileLangBtn) {
-    const charMap = { bilingual: '双', zh: '中', en: '英' };
-    const titleMap = { bilingual: '双语模式', zh: '仅中文', en: '仅英文' };
-    elements.mobileLangBtn.textContent = charMap[mode] || '双';
-    elements.mobileLangBtn.setAttribute('title', `当前模式：${titleMap[mode] || mode} (点击切换)`);
-  }
 }
 
 export function cycleLanguageMode() {
@@ -157,10 +151,6 @@ export function initLanguageMode() {
       if (mode) setLanguageMode(mode);
     });
   });
-
-  if (elements.mobileLangBtn) {
-    elements.mobileLangBtn.addEventListener('click', cycleLanguageMode);
-  }
 }
 
 /* ==========================================================================
@@ -182,13 +172,19 @@ export function syncReaderPrefsUI() {
   const activeTheme = document.documentElement.getAttribute('data-theme') || 'light';
 
   readerPrefsPopover.querySelectorAll('[data-font-scale]').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.fontScale === activeScale);
+    const isActive = btn.dataset.fontScale === activeScale;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
   });
   readerPrefsPopover.querySelectorAll('[data-font-weight]').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.fontWeight === activeWeight);
+    const isActive = btn.dataset.fontWeight === activeWeight;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
   });
   readerPrefsPopover.querySelectorAll('[data-theme-choice]').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.themeChoice === activeTheme);
+    const isActive = btn.dataset.themeChoice === activeTheme;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
   });
 }
 
@@ -215,6 +211,7 @@ export function setFontWeight(weight, save = true) {
 export function openReaderPrefs() {
   const { readerPrefsPopover, readerPrefsBackdrop, readerPrefsBtn } = elements;
   if (!readerPrefsPopover) return;
+  readerPrefsLastFocus = document.activeElement instanceof HTMLElement ? document.activeElement : readerPrefsBtn;
   syncReaderPrefsUI();
   readerPrefsPopover.classList.add('visible');
   if (readerPrefsBackdrop) readerPrefsBackdrop.classList.add('visible');
@@ -222,22 +219,37 @@ export function openReaderPrefs() {
     readerPrefsBtn.classList.add('active');
     readerPrefsBtn.setAttribute('aria-expanded', 'true');
   }
+  if (releaseReaderPrefsTrap) releaseReaderPrefsTrap();
+  releaseReaderPrefsTrap = activateFocusTrap(readerPrefsPopover);
+  requestAnimationFrame(() => {
+    const activeTarget = readerPrefsPopover.querySelector('.prefs-seg-btn.active') || getFocusableElements(readerPrefsPopover)[0];
+    if (activeTarget) activeTarget.focus({ preventScroll: true });
+  });
 }
 
-export function closeReaderPrefs() {
+export function closeReaderPrefs(restoreFocus = false) {
   const { readerPrefsPopover, readerPrefsBackdrop, readerPrefsBtn } = elements;
+  const wasVisible = Boolean(readerPrefsPopover && readerPrefsPopover.classList.contains('visible'));
   if (readerPrefsPopover) readerPrefsPopover.classList.remove('visible');
   if (readerPrefsBackdrop) readerPrefsBackdrop.classList.remove('visible');
   if (readerPrefsBtn) {
     readerPrefsBtn.classList.remove('active');
     readerPrefsBtn.setAttribute('aria-expanded', 'false');
   }
+  if (releaseReaderPrefsTrap) {
+    releaseReaderPrefsTrap();
+    releaseReaderPrefsTrap = null;
+  }
+  if (wasVisible && restoreFocus && readerPrefsLastFocus && document.contains(readerPrefsLastFocus)) {
+    readerPrefsLastFocus.focus({ preventScroll: true });
+  }
+  readerPrefsLastFocus = null;
 }
 
 export function toggleReaderPrefs() {
   const { readerPrefsPopover } = elements;
   if (readerPrefsPopover && readerPrefsPopover.classList.contains('visible')) {
-    closeReaderPrefs();
+    closeReaderPrefs(true);
   } else {
     openReaderPrefs();
   }
@@ -257,7 +269,7 @@ export function initReaderPrefs() {
     });
   }
   if (readerPrefsBackdrop) {
-    readerPrefsBackdrop.addEventListener('click', closeReaderPrefs);
+    readerPrefsBackdrop.addEventListener('click', () => closeReaderPrefs(true));
   }
   if (readerPrefsPopover) {
     readerPrefsPopover.querySelectorAll('[data-font-scale]').forEach(btn => {
