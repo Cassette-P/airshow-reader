@@ -945,11 +945,11 @@ class TestChannelADualTransport(unittest.TestCase):
         self.assertEqual(extract_interaction_text(inter_outputs), '{"b": 2}')
 
     def test_ch_a_model_pool_and_default_thinking_levels(self):
-        """Verify CH-A model pool and default high thinking policy across Carbon, Neon, and Flash."""
-        self.assertEqual(DEFAULT_CH_A_POOL, ["gemini-4-carbon", "gemini-4-neon", "gemini-3.8-flash"])
+        """Verify CH-A model pool and default high thinking policy across Neon, Carbon, and Flash."""
+        self.assertEqual(DEFAULT_CH_A_POOL, ["gemini-4-neon", "gemini-4-carbon", "gemini-3.8-flash"])
         with patch.dict("os.environ", {}, clear=False):
-            self.assertEqual(resolve_ch_a_thinking_level("gemini-4-carbon", ""), "high")
             self.assertEqual(resolve_ch_a_thinking_level("gemini-4-neon", ""), "high")
+            self.assertEqual(resolve_ch_a_thinking_level("gemini-4-carbon", ""), "high")
             self.assertEqual(resolve_ch_a_thinking_level("gemini-3.8-flash", ""), "high")
             self.assertEqual(resolve_ch_a_thinking_level("gemini-4-neon", "xhigh"), "xhigh")
 

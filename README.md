@@ -13,7 +13,7 @@
   - GitHub Actions 每 6 小时自动巡检并增量入库；内置四级抗 403 音频下载器、RSS Show Notes 结构化清洗注入与说话人去头衔归一化。
 - **Free/Paid 双 Key 分级模型路由、断点缓存与双模传输（v3.7 / Schema v3.2）**
   - **通道 B（逐片转写 + 术语对齐翻译）**：默认 `300s`（5 分钟，可由 `CH_B_CHUNK_SEC` 或 `--chunk-sec` 覆盖）音频切片锚定时间轴，默认 `gemini-4-hydrogen`（低思考模式、`max_output_tokens=32768`，回退 `gemini-3.8-flash`、`gemini-3.5-flash-lite`）流式转写。支持配置独立无绑卡项目的 **`GEMINI_API_KEY_CH_B`（Free Tier 优先 + Paid 同模型溢出兜底）**，内置 **5 RPM 滑动窗口 + 平滑间隔双保险限速器** 与 **429 RPM/RPD 智能分类**（命中 `PerDay` 零重试立即重传至 Paid Key 续跑同模型，不中断长节目）；完成后原子落盘断点缓存至 `.cache/ch_b/`（支持 `--no-cache` 强制重跑）。
-  - **通道 A（全局摘要 + Highlights + 知识卡片与多源直达外链）**：默认锁定 `gemini-4-carbon @ high`（回退 `gemini-4-neon @ high`、`gemini-3.8-flash @ high`），主路径走 Interactions API `background=True` 异步轮询（超时默认 `900s`，可由 `CH_A_BG_TIMEOUT_SEC` 覆盖），不可用时零耗时回退 `stream_with_thoughts` 心跳保活；一体生成摘要、要点、4–10 条 Highlights、6–10 条地道表达（`vocab_notes`）与参考资源（`references`，自动过滤商业赞助与广告口播），并经确定性外链解析层（`scripts/pipeline/links.py`）自动挂载经校验的直达外链（`Wikipedia`、`豆瓣`、`Goodreads`、`Apple Podcasts`、`播客官网`、`原文`、`官网`）。
+  - **通道 A（全局摘要 + Highlights + 知识卡片与多源直达外链）**：默认锁定 `gemini-4-neon @ high`（回退 `gemini-4-carbon @ high`、`gemini-3.8-flash @ high`），主路径走 Interactions API `background=True` 异步轮询（超时默认 `900s`，可由 `CH_A_BG_TIMEOUT_SEC` 覆盖），不可用时零耗时回退 `stream_with_thoughts` 心跳保活；一体生成摘要、要点、4–10 条 Highlights、6–10 条地道表达（`vocab_notes`）与参考资源（`references`，自动过滤商业赞助与广告口播），并经确定性外链解析层（`scripts/pipeline/links.py`）自动挂载经校验的直达外链（`Wikipedia`、`豆瓣`、`Goodreads`、`Apple Podcasts`、`播客官网`、`原文`、`官网`）。
   - **增量补跑通道（`--enrich` / `--enrich-links`）**：支持对存量单集按需低成本补齐知识卡片（`--enrich`），或单独对已有参考资源幂等回填/刷新多源直达外链（`--enrich-links`），既有摘要与逐字稿字节级不变。
 - **严格 Schema 契约校验与 CI 门禁（`scripts/validate_data.py --strict`）**
   - 内置基于 JSON Schema 与业务完整性的双层自动化校验器。
@@ -129,8 +129,8 @@ $env:GEMINI_API_KEY = "你的_Paid_Tier_Gemini_API_Key"
 # 可选覆盖项
 # $env:GEMINI_MODEL_CH_B = "gemini-4-hydrogen"   # 亦向后兼容 GEMINI_MODEL
 # $env:GEMINI_THINKING_CH_B = "low"
-# $env:GEMINI_MODEL_CH_A = "gemini-4-carbon"
-# $env:GEMINI_THINKING_CH_A = "high"             # 留空默认 Carbon/Neon/Flash 均为 high
+# $env:GEMINI_MODEL_CH_A = "gemini-4-neon"
+# $env:GEMINI_THINKING_CH_A = "high"             # 留空默认 Neon/Carbon/Flash 均为 high
 # $env:CH_A_BG_TIMEOUT_SEC = "900"               # CH-A Interactions 异步轮询超时秒数
 # $env:GEMINI_MODEL_ENRICH = "gemini-3.8-flash"
 # $env:GEMINI_THINKING_ENRICH = "low"
@@ -190,8 +190,8 @@ python -m http.server 8000 --directory docs
 | **Variable** | `CH_B_FREE_RPM` | 否 | Channel B Free Tier RPM 限速上限（默认 `5`；`0` 关闭客户端限速） |
 | **Variable** | `CH_B_FREE_RPD` | 否 | Channel B Free Tier 单轮软 RPD 预算（默认 `20`；`0` 仅依赖实时 429 RPD 检测） |
 | **Variable** | `CH_B_FREE_OVERFLOW_TO_PAID` | 否 | Free Tier RPD 耗尽后是否自动溢出至 Paid Key 同模型续跑（默认 `true`） |
-| **Variable** | `GEMINI_MODEL_CH_A` | 否 | 置顶覆盖通道 A 模型（默认 `gemini-4-carbon`） |
-| **Variable** | `GEMINI_THINKING_CH_A` | 否 | 通道 A 思考等级（留空默认 `carbon`/`neon`/`flash` 均为 `high`） |
+| **Variable** | `GEMINI_MODEL_CH_A` | 否 | 置顶覆盖通道 A 模型（默认 `gemini-4-neon`） |
+| **Variable** | `GEMINI_THINKING_CH_A` | 否 | 通道 A 思考等级（留空默认 `neon`/`carbon`/`flash` 均为 `high`） |
 | **Variable** | `CH_A_BG_TIMEOUT_SEC` | 否 | 通道 A Interactions 后台轮询超时秒数（默认 `900`） |
 | **Variable** | `GEMINI_MODEL_CH_B` | 否 | 置顶覆盖通道 B 转写模型（默认 `gemini-4-hydrogen`） |
 | **Variable** | `GEMINI_THINKING_CH_B` | 否 | 通道 B 思考等级（默认 `low`） |

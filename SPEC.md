@@ -107,7 +107,7 @@
    │      │ (单集内任一切片在候选池重试耗尽后仍失败：中止本集，跳转 [8. CLEANUP])
    │      ▼
    ├─► [6. CHANNEL_A] 输入序列化瘦身（严格仅传 [MM:SS] <speaker>: <en> 英文原声，剔除 zh 译文削减近半 Token 并记录 input_chars）；
-   │      │ 双模传输架构升级：默认锁定 gemini-4-carbon @ high，主路径走 Interactions API background=True 异步提交 + 短连接轮询（默认 10s 间隔，上限 900s 可由 CH_A_BG_TIMEOUT_SEC 覆盖）；
+   │      │ 双模传输架构升级：默认锁定 gemini-4-neon @ high，主路径走 Interactions API background=True 异步提交 + 短连接轮询（默认 10s 间隔，上限 900s 可由 CH_A_BG_TIMEOUT_SEC 覆盖）；
    │      │ 采用 v1 规范多态 response_format={"type": "text", "mime_type": "application/json", "schema": ...}，彻底剥离顶层 response_mime_type；
    │      │ 轮询阶段若遇偶发网络抖动断连，仅重建 genai.Client 继续轮询原 interaction.id（最多允许连续 5 次），不丢弃任务、不重复提交计费；
    │      │ 若 SDK 缺失 interactions 或返回非 thinking 类 400 invalid_request / 不支持错误，立即快速回退至 stream_with_thoughts（generate_content_stream + include_thoughts=True）流式思维心跳保活；
@@ -217,7 +217,7 @@
     - `CH_B_FREE_OVERFLOW_TO_PAID`（默认 `"true"`）：Free Tier RPD 耗尽后，先清理 Free 云端文件，再通过 Paid Client 跨项目重新上传该切片音频并继续使用 `gemini-4-hydrogen` 跑完剩余切片；启用 Paid 溢出时 Free 端单片重试收紧为 **3 次（`15s → 20s`）**，且若 Free 端连续 **2 个切片**命中 `503 UNAVAILABLE` 高负载拥堵则自动触发本轮 503 熔断（后续切片直走 Paid，成功切片清零计数）；遇瞬时 `429 RPM/TPM` 时解析 `retryDelay`（+2s 缓冲，默认 `65s`）在 Free Key 上等待重试，不误切 Paid。
   - **断点缓存机制**：正式全量模式（`--max-chunks == 0` 且非 `--dry-run`）转写完成后落盘至 `.cache/ch_b/<show_id>__<safe_guid>.json`；单集入库前命中缓存（校验 `chunk_sec` 一致）可跳过下载与 CH-B，仅在 `[7. ATOMIC_SAVE]` 成功后删除缓存。
 - **通道 A（全局摘要、Highlights 与知识卡片）**：
-  - 默认候选模型池：`["gemini-4-carbon", "gemini-4-neon", "gemini-3.8-flash"]`（默认锁定 `gemini-4-carbon`）。
+  - 默认候选模型池：`["gemini-4-neon", "gemini-4-carbon", "gemini-3.8-flash"]`（默认锁定 `gemini-4-neon`）。
   - 环境变量覆盖：`GEMINI_MODEL_CH_A`，非空时置顶并去重。
   - **双模传输调度架构**：
     - **主路径（`interactions_bg`）**：调用 Interactions API `client.interactions.create(background=True, store=True)`，传入 `max_output_tokens=65536` 与 `v1` 多态 `response_format={"type": "text", "mime_type": "application/json", "schema": ...}`（无顶层 `response_mime_type` 参数）；通过 `interaction.id` 每 10s 短连接轮询一次（超时默认 900s，可通过 `CH_A_BG_TIMEOUT_SEC` 覆盖）；轮询中遭遇网络断连/抖动时仅重建 Client 并继续轮询原 ID（最多连续容忍 5 次网络异常），不丢弃任务、不重复计费；
@@ -226,7 +226,7 @@
   - **输入逐字稿瘦身**：严格仅向通道 A 传递 `[MM:SS] <speaker>: <en>`（英文原声文本），剔除 `zh` 中文译文以削减近半输入 Token、缩短首字节思考静默时间，调用前记录 `input_chars` 字符数。
   - 思考等级与自动适配：`GEMINI_THINKING_CH_A`（可选）。
     - 显式覆盖：若环境变量非空（`.strip()` 判空），返回其小写值（若显式设为 `"default"` 或 `"none"` 则返回 `None` 走模型默认）；
-    - 模型默认适配：若未设置环境变量，候选池三档模型统一默认 `"high"`（主模型 `gemini-4-carbon @ high`，回退 `gemini-4-neon @ high`、`gemini-3.8-flash @ high`；如需 `xhigh` 可通过 `GEMINI_THINKING_CH_A=xhigh` 显式开启）；
+    - 模型默认适配：若未设置环境变量，候选池三档模型统一默认 `"high"`（主模型 `gemini-4-neon @ high`，回退 `gemini-4-carbon @ high`、`gemini-3.8-flash @ high`；如需 `xhigh` 可通过 `GEMINI_THINKING_CH_A=xhigh` 显式开启）；
     - 容错与平滑降级链：若本地 SDK 校验或远端 API 调用因不支持该档位报错，按 **`xhigh` → `high` → `low` → `None`（移除 `thinking_config`）** 逐级降级并打印降级日志后立即重试；
     - 连续断连降级策略：在同一候选模型的重试循环中，当同一思考档位连续发生 2 次传输断连/超时时，自动将思考档位顺降一级（降级链：`xhigh` → `high` → `low` → `None`），重置断连计数并打印日志继续重试。
 - **片间休眠**：`CHUNK_SLEEP_SEC`（默认 `"2.0"` 秒）。

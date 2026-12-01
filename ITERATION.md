@@ -73,7 +73,7 @@
 
 - **当前线上资产规模**：3 档活跃播客（*The Air Show* 11 期 + *Sinica Podcast* 7 期 + *This American Life* 2 期，共 20 期 / 72 条参考资源 / 103 枚核验直达外链），全量覆盖 v3.2 参考资源多源外链、v3.1 知识卡片与分幕导读，CI 门禁与定时巡检持续自动运行。
 - **架构演进成果**：
-  - 双通道 Gemini 4 + Free/Paid 成本优化：Channel A 默认 Paid Tier `gemini-4-carbon @ high`（Interactions API 异步轮询 + `stream_with_thoughts` 心跳回退），Channel B 默认 `gemini-4-hydrogen`（`300s` 切片、`GEMINI_API_KEY_CH_B` Free Tier 5 RPM / 20 RPD 优先 + Paid 同模型溢出兜底 + 断点缓存 `.cache/ch_b/`）；
+  - 双通道 Gemini 4 + Free/Paid 成本优化：Channel A 默认 Paid Tier `gemini-4-neon @ high`（Interactions API 异步轮询 + `stream_with_thoughts` 心跳回退），Channel B 默认 `gemini-4-hydrogen`（`300s` 切片、`GEMINI_API_KEY_CH_B` Free Tier 5 RPM / 20 RPD 优先 + Paid 同模型溢出兜底 + 断点缓存 `.cache/ch_b/`）；
   - 确定性多源外链引擎：`scripts/pipeline/links.py` 联合 Show Notes 一手链接、MediaWiki / Goodreads / 豆瓣 / iTunes 公开接口与主创消歧规则自动挂链，严禁 LLM 凭记忆盲猜数字 ID；
   - 弹性容灾与门禁：300s 超时、Socket 断连重建、思考档位平滑降级与 `validate_data.py --strict` 发布阻断门禁；
   - 风格自适应：`analytical` 深度分析体与 `narrative` 特稿分幕体双引擎并存驱动。
