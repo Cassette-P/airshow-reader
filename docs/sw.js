@@ -2,7 +2,7 @@
    airshow-reader Service Worker (PWA Shell & Network-Direct Data Engine)
    ========================================================================== */
 
-const CACHE_NAME = 'airshow-reader-v12';
+const CACHE_NAME = 'airshow-reader-v13';
 
 const SHELL_ASSETS = [
   './',
