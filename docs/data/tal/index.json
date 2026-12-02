@@ -3,7 +3,7 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-11-30T05:56:09Z",
+  "updated_at": "2026-12-02T13:39:10Z",
   "episodes": [
     {
       "guid": "37194 at https://www.thisamericanlife.org",
@@ -173,6 +173,24 @@
       ],
       "highlights_count": 10,
       "transcript_count": 293
+    },
+    {
+      "guid": "43997 at https://www.thisamericanlife.org",
+      "title": "654: The Feather Heist",
+      "pub_date": "2018-08-10T00:00:00Z",
+      "duration_sec": 3791,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/654/oAVb2hMqUaJGSZdqr7a6tSjR3f-xhndCQ0w7O4un5cI/654.mp3",
+      "file": "episodes/43997_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期由 Sean Cole 代班主持，以“执念与占有”为母题，讲述一场堪称自然史灾难的离奇盗窃案。Prologue 从曾救助伊拉克难民的 Kirk Johnson 在新墨西哥州飞蝇钓时偶遇三文鱼拟饵切入：20岁美国长笛天才 Edwin Rist 为买一把金长笛，潜入英国自然历史博物馆特林分馆，盗走299件珍稀鸟类标本，拆羽售予地下拟饵圈。随后七幕层层铺展，回溯进化论先驱 Alfred Russel Wallace 采集标本的科学分量，呈现 Edwin 从神童滑向痴狂的经过、漏洞百出的作案与轻判，直至 Kirk 远赴挪威追查同伙线索与失踪羽毛。当他在奥斯陆酒吧翻开失窃羽册，既见证了隐秘圈层的纵容，也在追索中照见自己与 Wallace、Edwin 殊途同归的痴迷。",
+      "key_takeaways_zh": [
+        "Prologue（Sean Cole）：曾致力于解救伊拉克难民的 Kirk Johnson 在新墨西哥州飞蝇钓时听闻英国博物馆惊天鸟羽盗案，因在新泽西州拟饵展上遭到圈内人警告反而燃起斗志，决意深入调查“羽毛地下世界”。",
+        "Act One & Act Two（Sean Cole）：追溯进化论共同发现者 Alfred Russel Wallace 采集这批无价鸟类标本的科学意义与维多利亚时代羽饰狂热，同时刻画美国长笛兼拟饵神童 Edwin Rist 如何一步步深陷珍稀羽毛执念。",
+        "Act Three & Act Four（Sean Cole）：还原 Edwin 假借学术拍摄之名潜入英国自然历史博物馆特林分馆踩点，并在音乐会后的夜晚抄起巨石砸窗、躲过失察保安盗走299件标本，而馆方竟在35天后才惊觉失窃。",
+        "Act Five & Act Six（Sean Cole）：交代警方凭借荷兰一场展览上的举报顺藤摸瓜抓获 Edwin，但辩方引入阿斯伯格综合征诊断使其获缓刑免于入狱，面对下落不明的近百件标本，Kirk 联手耶鲁大学鸟类学家 Rick Prum 锁定神秘网名“Goku”背后的挪威挚友 Long Nguyen。",
+        "Act Seven（Sean Cole）：跟随 Kirk 飞赴挪威奥斯陆与 Long Nguyen 反复交锋，最终在郊区酒吧亲手翻开被私留的失窃标本羽毛册，并在论坛呼吁归还遭删帖的落幕中意识到这场跨越百年的执念已将所有参与者卷入其中。"
+      ],
+      "highlights_count": 10,
+      "transcript_count": 408
     },
     {
       "guid": "37088 at https://www.thisamericanlife.org",

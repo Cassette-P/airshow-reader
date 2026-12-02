@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "site_title": "Podcast Bilingual Reader",
-  "updated_at": "2026-11-30T05:56:09Z",
+  "updated_at": "2026-12-02T13:39:10Z",
   "shows": [
     {
       "id": "airshow",
@@ -27,7 +27,7 @@
       "subtitle": "Narrative Journalism & Stories · Hosted by Ira Glass",
       "accent_color": "#2D6A4F",
       "index_file": "tal/index.json",
-      "episode_count": 11,
+      "episode_count": 12,
       "latest_pub_date": "2026-11-30T01:00:00Z"
     }
   ]

@@ -1,0 +1,3064 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "43997 at https://www.thisamericanlife.org",
+  "title": "654: The Feather Heist",
+  "pub_date": "2018-08-10T00:00:00Z",
+  "duration_sec": 3791,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/654/oAVb2hMqUaJGSZdqr7a6tSjR3f-xhndCQ0w7O4un5cI/654.mp3",
+  "summary_zh": "本期由 Sean Cole 代班主持，以“执念与占有”为母题，讲述一场堪称自然史灾难的离奇盗窃案。Prologue 从曾救助伊拉克难民的 Kirk Johnson 在新墨西哥州飞蝇钓时偶遇三文鱼拟饵切入：20岁美国长笛天才 Edwin Rist 为买一把金长笛，潜入英国自然历史博物馆特林分馆，盗走299件珍稀鸟类标本，拆羽售予地下拟饵圈。随后七幕层层铺展，回溯进化论先驱 Alfred Russel Wallace 采集标本的科学分量，呈现 Edwin 从神童滑向痴狂的经过、漏洞百出的作案与轻判，直至 Kirk 远赴挪威追查同伙线索与失踪羽毛。当他在奥斯陆酒吧翻开失窃羽册，既见证了隐秘圈层的纵容，也在追索中照见自己与 Wallace、Edwin 殊途同归的痴迷。",
+  "key_takeaways_zh": [
+    "Prologue（Sean Cole）：曾致力于解救伊拉克难民的 Kirk Johnson 在新墨西哥州飞蝇钓时听闻英国博物馆惊天鸟羽盗案，因在新泽西州拟饵展上遭到圈内人警告反而燃起斗志，决意深入调查“羽毛地下世界”。",
+    "Act One & Act Two（Sean Cole）：追溯进化论共同发现者 Alfred Russel Wallace 采集这批无价鸟类标本的科学意义与维多利亚时代羽饰狂热，同时刻画美国长笛兼拟饵神童 Edwin Rist 如何一步步深陷珍稀羽毛执念。",
+    "Act Three & Act Four（Sean Cole）：还原 Edwin 假借学术拍摄之名潜入英国自然历史博物馆特林分馆踩点，并在音乐会后的夜晚抄起巨石砸窗、躲过失察保安盗走299件标本，而馆方竟在35天后才惊觉失窃。",
+    "Act Five & Act Six（Sean Cole）：交代警方凭借荷兰一场展览上的举报顺藤摸瓜抓获 Edwin，但辩方引入阿斯伯格综合征诊断使其获缓刑免于入狱，面对下落不明的近百件标本，Kirk 联手耶鲁大学鸟类学家 Rick Prum 锁定神秘网名“Goku”背后的挪威挚友 Long Nguyen。",
+    "Act Seven（Sean Cole）：跟随 Kirk 飞赴挪威奥斯陆与 Long Nguyen 反复交锋，最终在郊区酒吧亲手翻开被私留的失窃标本羽毛册，并在论坛呼吁归还遭删帖的落幕中意识到这场跨越百年的执念已将所有参与者卷入其中。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 0,
+      "title_zh": "Prologue: 河畔偶闻盗羽奇案",
+      "summary_zh": "曾致力救助伊拉克难民的 Kirk Johnson 在新墨西哥州飞蝇钓时，偶然听向导说起美国长笛神童 Edwin Rist 为买金长笛盗窃英国自然历史博物馆299件珍稀鸟类标本的奇案。他随后前往新泽西州国际拟饵大会暗访，却遭圈内人当面警告“别惹我们”，这句威胁反而彻底激起了他的追查执念。",
+      "quote_en": "I was in the middle of a cast when he was telling me this, and I just kind of froze. I was like, this is the craziest sentence I've heard."
+    },
+    {
+      "start_sec": 466,
+      "title_zh": "Act One: 进化论先驱的无价标本",
+      "summary_zh": "本幕追溯被盗标本的惊人科学分量：其中多件由与 Charles Darwin 同期独立提出自然选择进化论的博物学家 Alfred Russel Wallace 于19世纪中叶冒死在马来群岛采集。节目继而剖析维多利亚时代的羽饰时尚狂潮，以及如今只供观赏却执着复刻古法配方的三文鱼拟饵圈如何为濒危珍羽不惜触法。",
+      "quote_en": "I have been struggling to find another hobby whose adherents are so quickly driven to break international laws to do the art. I mean, you don't get into the dark side of knitting."
+    },
+    {
+      "start_sec": 886,
+      "title_zh": "Act Two: 长笛神童的羽毛执念",
+      "summary_zh": "Kirk 飞赴德国杜塞尔多夫，甚至在酒店走廊雇了保镖，才完成对 Edwin Rist 长达八小时的专访。节目回溯这位纽约州居家教育少年10岁迷上拟饵绑制、16岁便成圈内传奇的成长史：受困于囊中羞涩而求真羽不得，考入伦敦皇家音乐学院后，一位加拿大前辈发来的特林分馆鸟羽抽屉照片彻底点燃了他的欲望。",
+      "quote_en": "The knowledge of its falsity eats at you."
+    },
+    {
+      "start_sec": 1341,
+      "title_zh": "Act Three: 伪装学术潜入馆藏库",
+      "summary_zh": "Edwin 谎称替朋友拍摄博士论文素材，用真名登记进入了不对公众开放的特林分馆极乐鸟标本库。看到成抽屉带 Alfred Russel Wallace 亲笔签名标签的科研标本时，他形容那震撼如同踏入诺克斯堡金库；随后他在电脑里直白地建了一个名为 PlanforMuseumInvasion.doc 的文档筹划入室行窃。",
+      "quote_en": "If you go to Fort Knox, if you go into the vault, there's a drastically different feeling than just seeing a gold brick."
+    },
+    {
+      "start_sec": 1561,
+      "title_zh": "Act Four: 砸窗盗走299件标本",
+      "summary_zh": "办案警探 Adele Hopkin 带 Kirk 重走案发现场：2009年6月23日音乐会后，Edwin 乘火车抵达特林，弄丢玻璃刀后竟抄起巨石砸窗入内。警报响起却未引起保安注意，他在黑暗中从容扫荡一小时，装满299件标本后在站台苦等首班车；荒诞的是，馆方次日仅检查了 Darwin 的雀鸟，35天后才发觉失窃，错过了监控保留期。",
+      "quote_en": "The fact that essentially an idiot with a rock could steal a suitcase full of birds from the Natural History Museum, even as I think about it-- and I've thought about this myself-- it's absurd."
+    },
+    {
+      "start_sec": 1934,
+      "title_zh": "Act Five: 迟来的破案与缓刑轻判",
+      "summary_zh": "这批在二战伦敦大轰炸中幸存的珍贵藏品，最终因荷兰展会上一名拟饵师的举报才锁定在 eBay 上自称 FlutePlayer1988 的 Edwin。警方案发一年后上门将其人赃并获，但辩护律师引入阿斯伯格综合征诊断后，法官虽痛斥此案为“世界级自然史灾难”，仍仅判处一年缓刑，且约三分之一标本至今下落不明。",
+      "quote_en": "Alfred Wallace's birds survived Hitler, but not Edwin Rist."
+    },
+    {
+      "start_sec": 2221,
+      "title_zh": "毫无悔意激怒调查者",
+      "summary_zh": "专访中 Edwin 竟直言自己在评估室才表现出阿斯伯格症状、“成了别人期待的样子”，并拒绝承认自己是小偷。这番毫无悔意的态度令原本只当猎奇故事看的 Kirk 彻底动怒：1860年的标本毁一件少一件，而警方与馆方已结案停查，他决心亲自把失踪的鸟羽追查到底。",
+      "quote_en": "You can't go back and get another bird from 1860 anymore. That bird's gone."
+    },
+    {
+      "start_sec": 2350,
+      "title_zh": "Act Six: 锁定神秘网名Goku",
+      "summary_zh": "面对馆方详尽的缺损清单，Edwin 坚称自己“从根本上说”不再持有失窃标本。Kirk 借助网页存档追踪历年地下交易，发现另一个兜售同源羽毛的神秘账号 Goku；在耶鲁大学鸟类学家 Rick Prum 完整保存的 Edwin 旧网站截屏助攻下，线索最终指向居住在挪威的同龄拟饵高手 Long Nguyen。",
+      "quote_en": "And I wrote these notes, because I was trying to get Fish and Wildlife Service to bust these fuckers."
+    },
+    {
+      "start_sec": 2644,
+      "title_zh": "Act Seven: 奥斯陆对质幕后挚友",
+      "summary_zh": "Kirk 原以为 Long Nguyen 是幕后操控的富商同谋，抵达奥斯陆郊区后却发现他只是成长于越南难民家庭、把绑拟饵当作避风港的年轻人。出于对偶像 Edwin 的崇拜，Long 当初糊里糊涂帮对方代挂销赃帖并背上骂名，可在长达七小时的交谈中，他仍对资金流向与羽毛去向闪烁其词。",
+      "quote_en": "I don't know how you look at the chain of events and see this as anything other than Edwin using him as a fence to potentially take the fall for him if things got hairy."
+    },
+    {
+      "start_sec": 3389,
+      "title_zh": "酒吧清点失窃流亡羽毛",
+      "summary_zh": "经过几日紧逼追问，Long 终于泪流满面地承认自己在 Edwin 落网后私留了数百根羽毛，并带 Kirk 来到当地酒吧打开宛如集邮册的羽夹。追踪四年终于亲手触及特林失窃羽毛的瞬间，Kirk 却并无凯旋之喜——被拔下且失去标签的百年羽毛已丧失科学价值，而他在论坛发出的匿名归还呼吁也遭四十余名会员联名要求删除。",
+      "quote_en": "They're just plucked, harvested feathers from 150-year-old birds that will never be returned to their-- you can't reattach them to a bird. You can't do anything with them."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "caper",
+      "meaning_zh": "离奇大胆的盗窃案、颇具戏剧色彩的奇案",
+      "note_zh": "常见于美式新闻与悬疑叙事，专指手法荒诞或带点喜剧与冒险意味的劫案，比严肃的“heist”更具玩味语气。",
+      "start_sec": 436
+    },
+    {
+      "term": "perch",
+      "meaning_zh": "（鸟的）栖木；引申为社会地位、阶层位置",
+      "note_zh": "此处构成精巧的双关（pun），既呼应维多利亚贵妇帽上栖息着整只珍禽的荒诞时尚，又指她们借昂贵羽饰炫耀自己在社会阶梯上的“高枝”。",
+      "start_sec": 631
+    },
+    {
+      "term": "jones over",
+      "meaning_zh": "对某物极度痴迷、瘾头大发",
+      "note_zh": "源自美式俚语“jonesing for”（原指毒瘾发作时的强烈渴望），Kirk 借此形容拟饵狂热者对明令禁止交易的濒危伞鸟羽毛近乎成瘾的追逐。",
+      "start_sec": 803
+    },
+    {
+      "term": "flush with cash",
+      "meaning_zh": "手头宽裕、财力充沛",
+      "note_zh": "地道美式口语搭配，常以否定形式委婉表达手头拮据，点出16岁便成名的 Edwin 在 eBay 拍卖会上屡屡不敌富豪老玩家的憋屈处境。",
+      "start_sec": 1213
+    },
+    {
+      "term": "on the nose",
+      "meaning_zh": "过于直白、毫不遮掩（缺乏含蓄感）",
+      "note_zh": "美式口语与影视评论高频短语，常带调侃意味吐槽某事太过直露生硬，正好对应盗贼竟把作案文档直接命名为“博物馆入侵计划”的荒诞细节。",
+      "start_sec": 1497
+    },
+    {
+      "term": "wing it",
+      "meaning_zh": "临场发挥、不做准备硬上",
+      "note_zh": "原为戏剧俚语，指演员没背熟台词只能在侧幕（wings）临时现编；Kirk 在聊偷鸟计划时脱口而出，立刻被 Sean Cole 抓包调侃成双关梗。",
+      "start_sec": 1498
+    },
+    {
+      "term": "have the run of the place",
+      "meaning_zh": "在某处畅行无阻、如入无人之境",
+      "note_zh": "惯用习语指不受任何限制地随意进出使用某空间，在此充满反讽地描绘警报响起却无人理会后，窃贼竟能在国家级博物馆库房里从容扫荡一小时。",
+      "start_sec": 1658
+    },
+    {
+      "term": "pay through the nose",
+      "meaning_zh": "付出高昂代价、花大价钱",
+      "note_zh": "形象生动的英文习语，强调花冤枉钱或被漫天要价的肉痛感，凸显 Edwin 垄断罕见无瑕标本后，瞬间反转成了向富豪买家坐地起价的一方。",
+      "start_sec": 1842
+    },
+    {
+      "term": "fence",
+      "meaning_zh": "销赃人、赃物中间商",
+      "note_zh": "罪案与司法领域的经典行话，指专门替窃贼倒卖赃物的中间人；Kirk 认为 Edwin 将不知情的挚友 Long 当成“销赃人”，一旦出事还能顺势替自己背锅。",
+      "start_sec": 2979
+    },
+    {
+      "term": "Columbo",
+      "meaning_zh": "神探可伦坡式的温和紧逼问法",
+      "note_zh": "源自美国经典侦探剧《神探可伦坡》（逐字稿误拼作 Colombo），主角以看似随和的“还有最后一个问题”步步拆穿嫌疑人谎言，节目借此形容 Kirk 盘问 Long 的策略。",
+      "start_sec": 2998
+    }
+  ],
+  "references": [
+    {
+      "title": "classicflytying.com",
+      "creator": "",
+      "category": "other",
+      "note_zh": "古典三文鱼拟饵圈的核心线上论坛，节目既引用了会员自述对珍稀羽毛上瘾的帖子，也记录了 Kirk 在此呼吁匿名归还失窃标本却遭联名删帖的结局。",
+      "start_sec": 840,
+      "links": []
+    },
+    {
+      "title": "Fly Tyer Magazine",
+      "creator": "",
+      "category": "media",
+      "note_zh": "飞蝇拟饵垂钓领域的专业杂志，曾将年仅16岁的 Edwin Rist 盛赞为“飞蝇绑制的未来”，也是 Kirk 订阅的刊物。",
+      "start_sec": 1203,
+      "links": []
+    },
+    {
+      "title": "Master of Puppets",
+      "creator": "Metallica",
+      "category": "media",
+      "note_zh": "重金属乐队 Metallica 的经典曲目，节目中播放了 Edwin Rist 用多支长笛分声部翻奏该曲的 YouTube 视频片段，以此展现其惊人的音乐天赋。",
+      "start_sec": 1289,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Master_of_Puppets"
+        }
+      ]
+    },
+    {
+      "title": "The Scream (《呐喊》)",
+      "creator": "Edvard Munch",
+      "category": "other",
+      "note_zh": "1994年曾遭窃贼砸窗盗走的挪威名画，Kirk 与 Long 恰好在收藏该画的奥斯陆国家美术馆台阶上会面，并展开了促成 Long 坦白的关键交锋。",
+      "start_sec": 3180,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Scream"
+        }
+      ]
+    },
+    {
+      "title": "The Feather Thief: Beauty, Obsession, and the Natural History Heist of the Century",
+      "creator": "Kirk Wallace Johnson",
+      "category": "book",
+      "note_zh": "本期节目的原著非虚构作品，详细记录了 Kirk 历时多年追查英国自然历史博物馆特林分馆鸟类标本失窃案与羽毛地下黑市的全过程。",
+      "start_sec": 3703,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://www.amazon.com/Feather-Thief-Obsession-Natural-History/dp/110198161X/ref=tmm_hrd_swatch_0?_encoding=UTF8"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/44153387-the-feather-thief"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Sean Cole",
+      "en": "From WBEZ Chicago, it's This American Life. Ira Glass is off this week, I'm Sean Cole.",
+      "zh": "这里是WBEZ Chicago，欢迎收听《This American Life》。Ira Glass本周休假，我是Sean Cole。"
+    },
+    {
+      "id": 2,
+      "start_sec": 5,
+      "speaker": "Sean Cole",
+      "en": "So there's this guy who's been on our show a few times now, Kirk Johnson. He's this extraordinary person. In his early 20s, he went to Iraq and ran rebuilding projects in Fallujah for USAID after the invasion.",
+      "zh": "我们节目之前请过一位嘉宾，叫Kirk Johnson。他是个非常了不起的人。二十出头时，他在伊拉克战争后前往费卢杰，为美国国际开发署主持重建项目。"
+    },
+    {
+      "id": 3,
+      "start_sec": 18,
+      "speaker": "Sean Cole",
+      "en": "He saw that Iraqis who worked for the US military were being threatened and killed because of it and weren't getting asylum in the US. And he was outraged.",
+      "zh": "他看到那些曾为美军效力的伊拉克人因此遭到威胁甚至杀害，却无法在美国获得庇护，对此他深感愤怒。"
+    },
+    {
+      "id": 4,
+      "start_sec": 26,
+      "speaker": "Sean Cole",
+      "en": "So he single-handedly launched a campaign which changed US law on this. And for years after, he championed these cases, saving thousands of people's lives. It was beyond difficult, an extraordinary stressful job.",
+      "zh": "于是他单枪匹马发起了一场运动，推动修改了美国的相关法律。此后的许多年里，他一直为这些案件奔走呼吁，挽救了数千人的生命。那是一份极其艰难、压力大到难以想象的工作。"
+    },
+    {
+      "id": 5,
+      "start_sec": 38,
+      "speaker": "Sean Cole",
+      "en": "And so to decompress, Kirk took up fly fishing, which is where today's story actually starts. It has nothing to do with Iraq or refugees. It begins on a river in New Mexico.",
+      "zh": "为了减压，Kirk开始玩飞蝇钓，而今天的故事就从这里开始。这与伊拉克或难民毫无关系，它始于新墨西哥州的一条河畔。"
+    },
+    {
+      "id": 6,
+      "start_sec": 48,
+      "speaker": "Sean Cole",
+      "en": "Fly fishing, just in case you don't know, you're using this special lure that looks like an insect. That's the fly. It floats on the water.",
+      "zh": "飞蝇钓，以防你不了解，就是用一种外形像昆虫的特殊拟饵来钓鱼。那种拟饵就叫“飞蝇”，它会漂浮在水面上。"
+    },
+    {
+      "id": 7,
+      "start_sec": 56,
+      "speaker": "Sean Cole",
+      "en": "Kirk makes his own flies out of things like rabbit fur-- so taking parts of one kind of animal, using it to imitate another kind, in order to catch a third kind.",
+      "zh": "Kirk自己动手绑制飞蝇饵，用的材料比如兔毛——也就是取一种动物身上的材料，模仿第二种动物的样子，去钓第三种动物。"
+    },
+    {
+      "id": 8,
+      "start_sec": 68,
+      "speaker": "Sean Cole",
+      "en": "So Kirk's on the river with this guide, a guy named Spencer Seim. This is back in 2011. And at one point, Spencer reaches down to fetch something out of his tackle box. Here's Kirk.",
+      "zh": "那是 2011 年，Kirk正和一位名叫Spencer Seim的向导在河边钓鱼。就在这时，Spencer俯身从他的渔具箱里翻找什么东西。我们来听Kirk讲。"
+    },
+    {
+      "id": 9,
+      "start_sec": 78,
+      "speaker": "Kirk Johnson",
+      "en": "And I caught this really colorful flash-- really beautiful looking fly. And I asked him what it was. And he pulls this thing out, and it's a salmon fly.",
+      "zh": "我瞥见一抹极其绚丽的闪光——一个特别漂亮的飞蝇饵。我问他那是什么。他把它拿了出来，原来是一枚鲑鱼飞蝇饵。"
+    },
+    {
+      "id": 10,
+      "start_sec": 91,
+      "speaker": "Sean Cole",
+      "en": "That is, it's used to catch salmon. Kirk had only ever seen trout flies, which are kind of brown or gray.",
+      "zh": "也就是说，那是用来钓鲑鱼的。Kirk以前只见过鳟鱼飞蝇饵，通常都是棕色或灰色的。"
+    },
+    {
+      "id": 11,
+      "start_sec": 97,
+      "speaker": "Sean Cole",
+      "en": "But this thing was intricately tied together with bird feathers and silvery thread, maybe an inch and a half long, kind of a moth-sized peacock, like an Impressionist version of an insect or a dream about an insect.",
+      "zh": "但眼前这个东西却用鸟羽和银线精巧地绑扎在一起，大概一英寸半长，像一只飞蛾大小的孔雀，又像是印象派画作里的昆虫，或者梦境中的昆虫。"
+    },
+    {
+      "id": 12,
+      "start_sec": 110,
+      "speaker": "Kirk Johnson",
+      "en": "And it's got these emerald, and canary yellow, and ruby-colored strips from feathers of these exotic birds, maybe 10 or 12 species in total. And they're arranged in this really ornate pattern where the hooklets and the barbules will connect to this. It's really nerdy, yes.",
+      "zh": "它上面嵌着祖母绿、金丝雀黄和红宝石色的羽毛条，来自各种珍奇鸟类，总共大概有十到十二个物种。它们按照一种极其繁复华丽的图案排列，羽小钩和羽小枝彼此勾连。确实很宅、很书呆子气，没错。"
+    },
+    {
+      "id": 13,
+      "start_sec": 133,
+      "speaker": "Kirk Johnson",
+      "en": "But I'd never seen anything like it. It's a beautiful piece of art.",
+      "zh": "但我从未见过这样的东西。它简直是一件精美的艺术品。"
+    },
+    {
+      "id": 14,
+      "start_sec": 137,
+      "speaker": "Kirk Johnson",
+      "en": "And he then said to me-- he goes, well, if you think that's crazy, you should hear about this kid who just broke into the British Museum of Natural History to steal hundreds of these exotic birds for their feathers, which he sold to Victorian salmon fly tyers, because he wanted to buy a new golden flute.",
+      "zh": "然后他对我说——他说，你要是觉得这就够疯狂了，那你真该听听那个小子的事：他刚闯进了大英自然历史博物馆，偷走几百只这种珍奇鸟类，就为了取它们的羽毛卖给维多利亚式鲑鱼飞蝇绑制师，好攒钱买一把新的金长笛。"
+    },
+    {
+      "id": 15,
+      "start_sec": 160,
+      "speaker": "Sean Cole",
+      "en": "An actual flute, a musical instrument made of gold.",
+      "zh": "一把真正的长笛，纯金打造的乐器。"
+    },
+    {
+      "id": 16,
+      "start_sec": 164,
+      "speaker": "Kirk Johnson",
+      "en": "And as soon as he said that-- I mean, I'm not over-dramatizing the moment. I was in the middle of a cast when he was telling me this, and I just kind of froze. I was like, this is the craziest sentence I've heard.",
+      "zh": "他一说出这话——我是说，我真不是在刻意戏剧化那一刻。他讲这事的时候，我正抛竿到一半，整个人直接僵住了。我心想，这简直是我听过最荒唐的一句话。"
+    },
+    {
+      "id": 17,
+      "start_sec": 178,
+      "speaker": "Sean Cole",
+      "en": "Kirk started plying Spencer with questions on the spot. He wanted to know everything. So they went back to Spencer's place that night and looked up the kid's profile on Facebook. His name? Edwin Rist, R-I-S-T.",
+      "zh": "Kirk当场就开始向Spencer连珠炮似的发问，想知道全部细节。于是当晚他们回到Spencer家，在 Facebook 上搜到了那个年轻人的主页。他的名字？Edwin Rist，R-I-S-T。"
+    },
+    {
+      "id": 18,
+      "start_sec": 191,
+      "speaker": "Kirk Johnson",
+      "en": "And even that didn't seem like a real name to me. It seemed like some 19th century-- you know, he's one of these Victorian boxers.",
+      "zh": "连这个名字在我听来都不太真实。听起来像某个十九世纪的人物——你知道，就像是维多利亚时代的拳击手。"
+    },
+    {
+      "id": 19,
+      "start_sec": 200,
+      "speaker": "Sean Cole",
+      "en": "Edwin had broken into the museum two years earlier in 2009. This was a branch of Britain's Natural History Museum in a little town called Tring. So Kirk starts Googling around to read everything he can find out about the case.",
+      "zh": "Edwin是在两年前的 2009 年潜入博物馆的。那是英国自然历史博物馆位于特林小镇的一座分馆。于是Kirk开始在谷歌上搜索，想读遍所有能找到的关于这起案件的报道。"
+    },
+    {
+      "id": 20,
+      "start_sec": 212,
+      "speaker": "Sean Cole",
+      "en": "But there wasn't much, just a few articles in the British press that covered the basics, which were-- Edwin Rist was from New York originally. He was in London studying music. He was exceptionally talented on the flute.",
+      "zh": "但资料少得可怜，只有英国媒体几篇报道了基本事实的文章：Edwin Rist原籍纽约，当时在伦敦学音乐，在长笛演奏上天赋异禀。"
+    },
+    {
+      "id": 21,
+      "start_sec": 224,
+      "speaker": "Sean Cole",
+      "en": "He was only 20 when he stole the birds, 299 of them. And not just any dead birds, they were from one of the most important collections in scientific history.",
+      "zh": "他偷鸟的时候年仅 20 岁，一共偷了 299 只。而且那可不是普通的死鸟，它们来自科学史上最重要的标本馆藏之一。"
+    },
+    {
+      "id": 22,
+      "start_sec": 234,
+      "speaker": "Sean Cole",
+      "en": "And also, their feathers would fetch about a million dollars if he took them apart and sold them to salmon fly tyers-- which he did, some of them.",
+      "zh": "此外，如果他把这些标本拆解开来，将羽毛卖给鲑鱼飞蝇绑制师，能卖到大约一百万美元——事实上他也确实卖了一部分。"
+    },
+    {
+      "id": 23,
+      "start_sec": 241,
+      "speaker": "Sean Cole",
+      "en": "And he was caught. The police arrested him. And yet, somehow, he was now walking around free auditioning for orchestras in Europe. And a huge number of the birds were still unaccounted for.",
+      "zh": "后来他被抓了，警方逮捕了他。然而不知怎么的，他现在却自由自在地在外面走动，在欧洲各地参加管弦乐团的试奏。而且还有大批失窃的鸟类标本至今下落不明。"
+    },
+    {
+      "id": 24,
+      "start_sec": 252,
+      "speaker": "Sean Cole",
+      "en": "Kirk wanted to understand how this happened, that a 20-year-old flutist with no particular experience in museum larceny made off with some of the most precious specimens in the world. And he wondered where the missing birds were.",
+      "zh": "Kirk想弄明白这一切是怎么发生的：一个毫无博物馆盗窃经验的 20 岁长笛手，怎么能偷走世界上最珍贵的一批标本。他还想知道，那些失踪的鸟儿如今究竟流落何方。"
+    },
+    {
+      "id": 25,
+      "start_sec": 268,
+      "speaker": "Sean Cole",
+      "en": "Kirk's guide, Spencer, told him, if you really want to find those specimens, you should get yourself to the 21st annual International Fly Tying Symposium. It was in Somerset, New Jersey at the Doubletree Hotel and Conference Center. About a hundred people were there.",
+      "zh": "Kirk的向导Spencer告诉他，如果你真想找到那些标本，就该去参加第 21 届国际飞蝇绑制研讨会。地点在新泽西州萨默塞特的逸林酒店及会议中心，大约有一百人参加。"
+    },
+    {
+      "id": 26,
+      "start_sec": 282,
+      "speaker": "Sean Cole",
+      "en": "If you've been to any trade show, you can picture it, sort of a maze of booths selling all kinds of fly tying supplies, hooks, thread, feathers. And you can buy whole birds there, too.",
+      "zh": "只要你去过任何行业展会，就能想象出那里的画面：一个个摊位排成迷宫，出售各种飞蝇绑制用品、鱼钩、丝线、羽毛。你在那里甚至还能买到整只的鸟。"
+    },
+    {
+      "id": 27,
+      "start_sec": 291,
+      "speaker": "Kirk Johnson",
+      "en": "I went into one guy's booth, and he had a pretty large box just full of parakeet heads. And all of their beaks were kind of open, like they were chirping at the moment of--",
+      "zh": "我走进一个人的摊位，他那里有一个相当大的盒子，里面装满了长尾小鹦鹉的头。它们所有的喙都微微张开，仿佛在那一刻还在鸣叫——"
+    },
+    {
+      "id": 28,
+      "start_sec": 304,
+      "speaker": "Sean Cole",
+      "en": "Oh, my god.",
+      "zh": "天哪。"
+    },
+    {
+      "id": 29,
+      "start_sec": 305,
+      "speaker": "Kirk Johnson",
+      "en": "I won't go too gory there, but--",
+      "zh": "我不想说得太血腥，但是——"
+    },
+    {
+      "id": 30,
+      "start_sec": 308,
+      "speaker": "Sean Cole",
+      "en": "Were you about to say, at the moment of their death?",
+      "zh": "你刚才是想说，在它们死亡的那一刻吗？"
+    },
+    {
+      "id": 31,
+      "start_sec": 310,
+      "speaker": "Kirk Johnson",
+      "en": "Yes, I was. I was actually going to say, at the moment of their decapitation. But there are bits of birds everywhere.",
+      "zh": "是的。我本来想说的是，在它们被砍头的那一刻。不过现场到处都是鸟类的残肢。"
+    },
+    {
+      "id": 32,
+      "start_sec": 319,
+      "speaker": "Sean Cole",
+      "en": "And the guy with the parakeet heads was busily tying a fly in a hook clamped in a little vise, and attached the feathers with thread, wrapping it around the shaft. All of these spectators were gathered around him like he was a sidewalk magician doing a trick.",
+      "zh": "那个摆着鹦鹉头的人正忙着绑制飞蝇饵：一枚鱼钩夹在小台钳上，他用线把羽毛固定上去，一圈圈缠绕在钩柄上。周围挤满了围观的人，就像在看街头魔术师表演戏法。"
+    },
+    {
+      "id": 33,
+      "start_sec": 334,
+      "speaker": "Sean Cole",
+      "en": "Kirk posed as a customer at first, but the guy could tell he wasn't serious about buying anything. So Kirk finally came clean and said to him that he was thinking of writing something about that museum heist.",
+      "zh": "Kirk起初假装成顾客，但那人看出他并不打算真买东西。于是Kirk干脆摊牌，说自己正考虑写一篇关于那起博物馆盗窃案的报道。"
+    },
+    {
+      "id": 34,
+      "start_sec": 344,
+      "speaker": "Kirk Johnson",
+      "en": "And he looks up from his fly, and he said, I don't think you want to write that story. And I said, no? Why?",
+      "zh": "他从正在绑的飞蝇饵上抬起头，对我说：“我觉得你不会想写那个故事的。”我说：“哦？为什么？”"
+    },
+    {
+      "id": 35,
+      "start_sec": 352,
+      "speaker": "Kirk Johnson",
+      "en": "And he goes, because we're a small, tight-knit community. And you do not want to piss us off.",
+      "zh": "他说：“因为我们是个很小、很紧密的圈子。你绝对不想惹恼我们。”"
+    },
+    {
+      "id": 36,
+      "start_sec": 358,
+      "speaker": "Kirk Johnson",
+      "en": "I was just like momentarily stunned. But in my mind, I was like, holy cow, this is awesome. This is so--",
+      "zh": "我当时愣了一下。但心里却在想：天呐，这太棒了。这简直——"
+    },
+    {
+      "id": 37,
+      "start_sec": 369,
+      "speaker": "Sean Cole",
+      "en": "Because what would happen if you pissed them off?",
+      "zh": "要是惹恼了他们会怎么样？"
+    },
+    {
+      "id": 38,
+      "start_sec": 373,
+      "speaker": "Kirk Johnson",
+      "en": "I don't normally pull this card out, but I feel like my time in Fallujah has calibrated my threat perception a little bit differently.",
+      "zh": "我平时不太会拿这个说事，但我觉得自己在费卢杰待过的那段经历，已经把我的威胁感知校准得有点不一样了。"
+    },
+    {
+      "id": 39,
+      "start_sec": 381,
+      "speaker": "Sean Cole",
+      "en": "I would imagine.",
+      "zh": "那是自然。"
+    },
+    {
+      "id": 40,
+      "start_sec": 382,
+      "speaker": "Kirk Johnson",
+      "en": "And so a dude with a bunch of feathers pinched between his fingers does not constitute a threat to me.",
+      "zh": "所以一个手指间捏着几根羽毛的家伙，对我构不成什么威胁。"
+    },
+    {
+      "id": 41,
+      "start_sec": 391,
+      "speaker": "Sean Cole",
+      "en": "That guy's threat had the exact opposite effect on Kirk than he intended. And something kicked in for Kirk at this point, like it sometimes does when he gets an idea in his head.",
+      "zh": "那人的威胁在Kirk身上起到了完全相反的效果。Kirk的某种劲头被激发了出来——就像他有时脑子里冒出某个念头时那样。"
+    },
+    {
+      "id": 42,
+      "start_sec": 401,
+      "speaker": "Kirk Johnson",
+      "en": "To me, it was just a very clear-- you know, a flare fired. Like, if he was trying to turn me away from this story, it was like he had just filled my tank up. It was like, hey, pay more attention to this. This is crazy.",
+      "zh": "对我来说，那就像一个非常明确的信号——你知道，就像发射了一枚信号弹。好像他越是想让我远离这个故事，就越是给我加满了油。就好像在说：嘿，多留意这事，这太疯狂了。"
+    },
+    {
+      "id": 43,
+      "start_sec": 417,
+      "speaker": "Sean Cole",
+      "en": "It is crazy, the stuff Kirk found out. You can't turn away once you start hearing all the details, not just about the heist and risk, but where the birds came from and the whole surreal subculture of salmon fly tying, what Kirk calls the feather underground, sometimes characterized by shady dealings and obsession.",
+      "zh": "Kirk查到的内幕确实疯狂。一旦开始听到这些细节，你就再也移不开视线——不仅关乎那场盗窃和其中的风险，还关乎这些鸟类的来历，以及整个荒诞超现实的鲑鱼飞蝇绑制亚文化，Kirk称之为“羽毛地下世界”，那里时常充斥着暗箱交易与偏执痴迷。"
+    },
+    {
+      "id": 44,
+      "start_sec": 436,
+      "speaker": "Sean Cole",
+      "en": "Kirk interviewed more than 50 fly tyers and discovered things that the people investigating the case didn't find out. And that is our show today, the story of what may be the greatest feather caper in history. Expect high drama and ornithology. And stay with us.",
+      "zh": "Kirk采访了五十多位飞蝇绑制师，发掘出连案件调查人员都未曾发现的真相。这就是我们今天的节目，讲述的或许是史上最离奇的“羽毛大劫案”。接下来既有跌宕剧情，也有鸟类学知识，请继续收听。"
+    },
+    {
+      "id": 45,
+      "start_sec": 466,
+      "speaker": "Sean Cole",
+      "en": "Act One, The Specimens. A quick warning that this episode contains a few swear words that we've un-beeped for the podcast version. You can find a version with beeps at our website, thisamericanlife.org.",
+      "zh": "Act One：标本。提醒一下，本期节目在播客版中保留了几句未消音的脏话。你可以在我们的网站 thisamericanlife.org 上找到消音版本。"
+    },
+    {
+      "id": 46,
+      "start_sec": 478,
+      "speaker": "Sean Cole",
+      "en": "The birds Edwin stole, I said they were valuable. Some of them were collected in the mid 1800s by one of the greatest scientific explorers of his time, a man named Alfred Russel Wallace. He was like another Darwin and a peer of Darwin's.",
+      "zh": "我说过Edwin偷走的鸟很值钱。其中一部分是在 19 世纪中叶由当时最伟大的科学探险家之一——Alfred Russel Wallace采集的。他就像是另一个Darwin，也是Darwin的同辈学者。"
+    },
+    {
+      "id": 47,
+      "start_sec": 492,
+      "speaker": "Sean Cole",
+      "en": "Alfred Wallace spent nearly a decade thrashing through the Malay archipelago, capturing and preparing animal specimens, and shipping them back to England. He lived in tiny huts, his flesh regularly invaded by bugs. And about four years in, he contracted malaria and figured he would just hunker down in his shack to sweat it out.",
+      "zh": "Alfred Wallace花了将近十年时间在马来群岛披荆斩棘，捕捉并制作动物标本，再运回英国。他住在简陋的小屋里，身体经常遭到虫子侵袭。大约第四年时，他染上了疟疾，心想干脆蜷缩在棚屋里硬扛过去。"
+    },
+    {
+      "id": 48,
+      "start_sec": 510,
+      "speaker": "Kirk Johnson",
+      "en": "And while he's in the middle of this fever, he has a eureka moment and figures out evolution through natural selection completely on his own. He's like, I've got it. Like, I figured it out.",
+      "zh": "就在他高烧不退的时候，他突然灵光一闪，完全独立地想通了“自然选择进化论”。他当时就觉得：我明白了，我想通了。"
+    },
+    {
+      "id": 49,
+      "start_sec": 523,
+      "speaker": "Sean Cole",
+      "en": "And this is before Darwin came up with it?",
+      "zh": "这比Darwin提出理论还要早吗？"
+    },
+    {
+      "id": 50,
+      "start_sec": 526,
+      "speaker": "Kirk Johnson",
+      "en": "Well, but this is the kicker. He sits down, and he writes this paper meant for publication. And he puts it in an envelope, and he mails it to Charles Darwin--",
+      "zh": "嗯，最绝的是这个：他坐下来写了一篇准备发表的论文，装进信封，寄给了Charles Darwin——"
+    },
+    {
+      "id": 51,
+      "start_sec": 534,
+      "speaker": "Kirk Johnson",
+      "en": "--who had never published anything on this yet.",
+      "zh": "——而达尔文当时还从未发表过任何相关著作。"
+    },
+    {
+      "id": 52,
+      "start_sec": 539,
+      "speaker": "Sean Cole",
+      "en": "Darwin had figured it out, too, at that point, but he had been too scared to put it out there. These specimens were as important as Darwin's finches-- which, by the way, are also at the Tring Museum. They're early evidence of evolutionary theory.",
+      "zh": "那时Darwin其实也已经想通了，只是一直害怕公之于众。这些标本和“Darwin雀”一样重要——顺便一提，Darwin雀也收藏在特林博物馆。它们都是进化论的早期证据。"
+    },
+    {
+      "id": 53,
+      "start_sec": 550,
+      "speaker": "Sean Cole",
+      "en": "And specimens like these can inform scientists about everything from climate change to the way we perceive color. Scientists are still using them.",
+      "zh": "像这样的标本能为科学家提供从气候变化到人类色彩感知等方方面面的线索。科学家们至今仍在使用它们。"
+    },
+    {
+      "id": 54,
+      "start_sec": 559,
+      "speaker": "Sean Cole",
+      "en": "Alfred Wallace himself once wrote that each species, each bird, is an individual letter building the words and sentences that describe the deep history of our planet. If we allow these letters to disappear, that history disappears with them.",
+      "zh": "Alfred Wallace本人曾写道，每一个物种、每一只鸟，都是一个单独的字母，共同组成了描述地球深远历史的词汇与句子。如果我们任由这些字母消失，那段历史也会随之消逝。"
+    },
+    {
+      "id": 55,
+      "start_sec": 574,
+      "speaker": "Sean Cole",
+      "en": "He also wrote that it's probably best if people from the West never see birds like these in their original habitat in all their beauty and glory because they'd just plunder them and ruin everything. He had no idea how right he would turn out to be.",
+      "zh": "他还写道，西方人最好永远不要在原始栖息地见到这些美丽辉煌的鸟类，因为他们只会大肆掠夺、毁掉一切。他完全没料到自己的话会如此一语成谶。"
+    },
+    {
+      "id": 56,
+      "start_sec": 588,
+      "speaker": "Kirk Johnson",
+      "en": "Not long after, there was an industrialized slaughter all over the world. And it was in the name of women's fashion.",
+      "zh": "没过多久，全世界就爆发了一场工业化的屠杀。而这一切，都是以女性时尚的名义进行的。"
+    },
+    {
+      "id": 57,
+      "start_sec": 596,
+      "speaker": "Sean Cole",
+      "en": "This was back when women wore a lot of hats. And anyone who was anyone wore hats with a lot of feathers on them, from parrots, egrets, ospreys. Designers in the US and Europe couldn't get enough of this stuff.",
+      "zh": "那是在女性流行戴帽子的年代。所有体面人物的帽子上都装饰着大量羽毛，来自鹦鹉、白鹭、鱼鹰。美国和欧洲的设计师对这些羽毛的需求永无止境。"
+    },
+    {
+      "id": 58,
+      "start_sec": 607,
+      "speaker": "Sean Cole",
+      "en": "Whole species were decimated by the fashion industry. You'd see hats decorated with entire birds.",
+      "zh": "整个物种遭到时尚产业的毁灭性捕杀。你能看到帽子上直接装饰着整只鸟。"
+    },
+    {
+      "id": 59,
+      "start_sec": 612,
+      "speaker": "Kirk Johnson",
+      "en": "In the 19th century, this was like the Gucci bag. If you could only afford a robin, that was one thing. But if you could afford a bird of paradise-- and we're talking about the whole bird being mounted with outstretched wings. And sometimes, these hats had several different birds mounted on them.",
+      "zh": "在 19 世纪，这就像如今的古驰手袋。如果你只买得起一只知更鸟，那是一个档次。但如果你买得起极乐鸟——我们说的是整只展开双翼制成的标本。有时，一顶帽子上甚至会装好几只不同的鸟。"
+    },
+    {
+      "id": 60,
+      "start_sec": 628,
+      "speaker": "Sean Cole",
+      "en": "Holy crow. Sorry.",
+      "zh": "我的老天鹅（双关：Holy crow）。抱歉。"
+    },
+    {
+      "id": 61,
+      "start_sec": 631,
+      "speaker": "Kirk Johnson",
+      "en": "And it's-- I mean, it is punny, but it was how they demonstrated their own perch in society.",
+      "zh": "虽然这确实是个双关笑话，但这正是她们在社会上炫耀自己地位的方式。"
+    },
+    {
+      "id": 62,
+      "start_sec": 638,
+      "speaker": "Sean Cole",
+      "en": "Some women had so many birds on their hats that they had to squat just in order to fit into their carriages-- so gaudy and inconvenient. Meanwhile, the gentlemen of the era were also sort of using feathers as accessories. Salmon flies were like hats for guys.",
+      "zh": "有些女士帽子上的鸟多得连马车都钻不进去，只能蹲着身子——既俗艳又不方便。与此同时，那个时代的绅士们也在某种程度上把羽毛当成配饰。鲑鱼飞蝇饵就像是男人的羽毛帽。"
+    },
+    {
+      "id": 63,
+      "start_sec": 653,
+      "speaker": "Sean Cole",
+      "en": "This was also around the time that all these exclusive fishing clubs were popping up on the coasts of England and Scotland. And each club had its own special patented salmon fly. And the flies themselves had all these names.",
+      "zh": "大约同一时期，英格兰和苏格兰沿海涌现出各种高级钓鱼俱乐部。每家俱乐部都有自己专属的专利鲑鱼飞蝇饵，而且这些飞蝇饵本身都有各自的名号。"
+    },
+    {
+      "id": 64,
+      "start_sec": 664,
+      "speaker": "Kirk Johnson",
+      "en": "They're absurd. They're like the Exordium, the Jock Scott, the Durham's Ranger. Can I-- I just wanted to--",
+      "zh": "那些名字都很荒诞。比如“序曲”（Exordium）、“乔克·斯科特”（Jock Scott）、“达勒姆游骑兵”（Durham's Ranger）。我能——我只是想——"
+    },
+    {
+      "id": 65,
+      "start_sec": 673,
+      "speaker": "Sean Cole",
+      "en": "Please.",
+      "zh": "请便。"
+    },
+    {
+      "id": 66,
+      "start_sec": 673,
+      "speaker": "Kirk Johnson",
+      "en": "Can I just--",
+      "zh": "我能稍微——"
+    },
+    {
+      "id": 67,
+      "start_sec": 674,
+      "speaker": "Sean Cole",
+      "en": "Yeah, yeah.",
+      "zh": "嗯，请说。"
+    },
+    {
+      "id": 68,
+      "start_sec": 674,
+      "speaker": "Kirk Johnson",
+      "en": "Just to give people a sense of-- OK, so this is the recipe for the first salmon fly that Edwin ever tied. It's called the Durham Ranger. This is a recipe from the 1840s.",
+      "zh": "只是让大家感受一下——好，这是Edwin有生以来绑制的第一枚鲑鱼飞蝇饵的配方。它叫“达勒姆游骑兵”，是 19 世纪 40 年代的配方。"
+    },
+    {
+      "id": 69,
+      "start_sec": 688,
+      "speaker": "Sean Cole",
+      "en": "And they call it a recipe?",
+      "zh": "他们管这叫“配方”？"
+    },
+    {
+      "id": 70,
+      "start_sec": 690,
+      "speaker": "Kirk Johnson",
+      "en": "Yes. The tail calls for feathers from the Indian crow, which is the red rough fruit crow that's all over South America. The butt requires two turns of black ostrich hurl.",
+      "zh": "是的。尾部需要印度乌鸦的羽毛，也就是遍布南美洲的红领果鸦。尾基需要缠绕两圈黑鸵鸟羽绒。"
+    },
+    {
+      "id": 71,
+      "start_sec": 705,
+      "speaker": "Kirk Johnson",
+      "en": "The throat has light blue hackle, usually from the cotinga, which is from Central America. The wings have a pair of long jungle cock feathers with double tibbetts on both sides.",
+      "zh": "喉部要用浅蓝色颈羽，通常来自中美洲的伞鸟。翅膀部分则是一对长长的原鸡羽毛，两侧还要配上双层缀饰。"
+    },
+    {
+      "id": 72,
+      "start_sec": 717,
+      "speaker": "Sean Cole",
+      "en": "And it goes on like that. The cheeks are from a bird called a chatterer. The horns are blue macaw, which is a parrot.",
+      "zh": "后面还有一长串。腮部要用一种叫辉伞鸟的鸟羽，触角则是蓝金刚鹦鹉的羽毛。"
+    },
+    {
+      "id": 73,
+      "start_sec": 724,
+      "speaker": "Sean Cole",
+      "en": "Of course, back then, when you wanted these feathers, you went down to the local plume merchant-- or in Paris a plumassier-- and you paid real money. Around the year 1900, certain snowy egret feathers were more expensive than gold.",
+      "zh": "当然，在那个年代，你想要这些羽毛，只要去当地的羽毛商行——在巴黎叫羽毛工坊——付真金白银就能买到。大约在 1900 年，某些雪鹭羽毛的价格甚至比黄金还要昂贵。"
+    },
+    {
+      "id": 74,
+      "start_sec": 736,
+      "speaker": "Kirk Johnson",
+      "en": "But for me, all I kept fixating on was that this is all bullshit.",
+      "zh": "但对我来说，我脑子里一直转不过弯的是：这全都是扯淡。"
+    },
+    {
+      "id": 75,
+      "start_sec": 747,
+      "speaker": "Kirk Johnson",
+      "en": "There's no reason why a salmon should care about any of this. They don't. I mean, you could tie a chocolate wrapper to a hook and catch salmon.",
+      "zh": "鲑鱼根本没理由在乎这些东西。它们根本不在乎。我是说，你把一张巧克力包装纸绑在鱼钩上都能钓到鲑鱼。"
+    },
+    {
+      "id": 76,
+      "start_sec": 757,
+      "speaker": "Sean Cole",
+      "en": "Oh.",
+      "zh": "哦。"
+    },
+    {
+      "id": 77,
+      "start_sec": 758,
+      "speaker": "Kirk Johnson",
+      "en": "So all of these little subtleties of which subspecies did you use for the cheek of the feather, they don't even see any of that.",
+      "zh": "所以这些精细到“飞蝇饵腮部到底用了哪个亚种的羽毛”的讲究，鱼根本连看都看不出来。"
+    },
+    {
+      "id": 78,
+      "start_sec": 770,
+      "speaker": "Sean Cole",
+      "en": "But that didn't matter to Victorian salmon fly tyers back then. And these days, the community tying this kind of fly still tries to do it according to the same classical recipes in these 100-year-old manuals. Except now, they don't even fish with them. They're just for show.",
+      "zh": "但当年的维多利亚式鲑鱼飞蝇绑制师并不在乎这些。如今，绑制这种飞蝇饵的圈子依然试图严格按照那些百年老手册里的经典配方来制作。只不过现在，他们甚至不拿它们去钓鱼了，纯粹是为了展示。"
+    },
+    {
+      "id": 79,
+      "start_sec": 785,
+      "speaker": "Sean Cole",
+      "en": "They use feathers from the same species arranged the same exact way. So the fixation is on historical authenticity, like a fly tying version of civil war reenacting. But because we've murdered so many birds for so many reasons over the years, a lot of the most coveted species are now endangered or protected.",
+      "zh": "他们坚持使用同一物种的羽毛，用完全相同的方式排列。所以这种执念在于历史真实性，就像是飞蝇绑制界的“南北战争重演”。但由于人类多年来出于种种原因屠杀了太多鸟类，许多最受追捧的物种如今已濒临灭绝或受到法律保护。"
+    },
+    {
+      "id": 80,
+      "start_sec": 803,
+      "speaker": "Kirk Johnson",
+      "en": "There's a species of cotinga that is just completely illegal to buy and sell. It's the Cotinga maculata. And they completely jones over this stuff.",
+      "zh": "有一种伞鸟，买卖它是完全违法的，叫斑伞鸟（Cotinga maculata）。而他们对这东西简直痴迷到发狂。"
+    },
+    {
+      "id": 81,
+      "start_sec": 815,
+      "speaker": "Kirk Johnson",
+      "en": "I have been struggling to find another hobby whose adherents are so quickly driven to break international laws to do the art. I mean, you don't get into the dark side of knitting.",
+      "zh": "我一直想找找还有没有别的什么爱好，会让它的追随者如此轻易地为了这门手艺去触犯国际法。我是说，你总不会听说“编织界的黑暗面”吧。"
+    },
+    {
+      "id": 82,
+      "start_sec": 830,
+      "speaker": "Sean Cole",
+      "en": "Of course, not every salmon fly tyer is breaking the law, but some of them openly flout the rules or just ignore them. Violators can be fined thousands of dollars.",
+      "zh": "当然，并非所有鲑鱼飞蝇绑制师都在违法，但其中一些人确实公然藐视规则，或者干脆置之不理。违法者可能会被处以数千美元的罚款。"
+    },
+    {
+      "id": 83,
+      "start_sec": 840,
+      "speaker": "Sean Cole",
+      "en": "There was a post on the main web forum for this hobby, classicflytying.com, that sums up this slavish addiction to certain feathers. One guy said, there's something to a fly tied with the old materials.",
+      "zh": "在这个爱好的主要网络论坛 classicflytying.com 上，有一条帖子精辟地总结了人们对特定羽毛的这种病态瘾癖。有个人说：“用老材料绑出来的飞蝇饵，就是有种说不出的东西。”"
+    },
+    {
+      "id": 84,
+      "start_sec": 852,
+      "speaker": "Sean Cole",
+      "en": "And someone else responded, I've met this something. I'm haunted by it constantly now. It's like a drug.",
+      "zh": "另一个人回复道：“我体会过那种东西。它现在无时无刻不在萦绕着我，就像毒品一样。”"
+    },
+    {
+      "id": 85,
+      "start_sec": 859,
+      "speaker": "Sean Cole",
+      "en": "Nothing else matters. Nothing else compares. When it touches my fingers, I feel the history.",
+      "zh": "“其他一切都不重要，其他一切都无法相比。当它触及我的指尖时，我感受到了历史。”"
+    },
+    {
+      "id": 86,
+      "start_sec": 865,
+      "speaker": "Sean Cole",
+      "en": "I'm taken back to a time when fish were as big as logs, fresh from the sea, reds, yellows, and shades of blues. Their texture and color have that power to push you to do your best. There is nothing else that compares to that power.",
+      "zh": "“我被带回了一个大鱼如原木般粗壮、刚从海里游来的时代，满眼都是红、黄和各种层次的蓝。它们的质感与色彩拥有一种力量，能推动你做到极致。没有什么能与那种力量相比。”"
+    },
+    {
+      "id": 87,
+      "start_sec": 886,
+      "speaker": "Sean Cole",
+      "en": "Act Two, The Flutist.",
+      "zh": "Act Two：长笛手。"
+    },
+    {
+      "id": 88,
+      "start_sec": 893,
+      "speaker": "Sean Cole",
+      "en": "Kirk wanted to talk to the bird thief, Edwin Rist. He emailed him every now and then over the course of three years, asking for an interview. Edwin always said, no, that it was still too raw.",
+      "zh": "Kirk想和那个偷鸟贼Edwin Rist谈谈。三年间，他隔三差五给Edwin发邮件请求采访，Edwin总是拒绝，说心里那道坎还没过去。"
+    },
+    {
+      "id": 89,
+      "start_sec": 903,
+      "speaker": "Sean Cole",
+      "en": "And then finally, he agreed, gave Kirk like a week's notice. Kirk and his wife Marie-Josée flew to Dusseldorf where Edwin was living playing in an ensemble, which is the music you're hearing right now.",
+      "zh": "直到最后，他终于答应了，但只提前一周左右通知了Kirk。Kirk和妻子玛丽-若泽飞往杜塞尔多夫，Edwin当时就住在那里，在一个乐团里演奏——你现在听到的就是他的音乐。"
+    },
+    {
+      "id": 90,
+      "start_sec": 922,
+      "speaker": "Sean Cole",
+      "en": "But Marie-Josée was worried. They didn't know this guy. He had broken into a museum, after all.",
+      "zh": "但玛丽-若泽很担心。他们并不了解这个人。他毕竟闯进过博物馆。"
+    },
+    {
+      "id": 91,
+      "start_sec": 927,
+      "speaker": "Sean Cole",
+      "en": "Who knew what he was capable of, if he was dangerous? And they were meeting him at their hotel room.",
+      "zh": "谁知道他能干出什么事，有没有危险？而且他们还是在酒店房间里和他见面。"
+    },
+    {
+      "id": 92,
+      "start_sec": 933,
+      "speaker": "Sean Cole",
+      "en": "So they hired a German bodyguard who sat out in the hallway during the eight-hour interview. They needn't have bothered. Edwin, while tall, was not imposing, even in his black pea coat.",
+      "zh": "于是他们雇了一名德国保镖，在长达八小时的采访期间坐在走廊外。其实他们大可不必如此。Edwin虽然个子很高，但即便穿着黑色呢子大衣，也丝毫没有压迫感。"
+    },
+    {
+      "id": 93,
+      "start_sec": 943,
+      "speaker": "Sean Cole",
+      "en": "He was friendly. Kirk liked him, though they're very different, Kirk's, oh, gosh farm boy Midwestern-ness and Edwin's living in a rarefied world of flutes and feathers in Europe. We asked Edwin if we could air parts of their interview on the show, and he said, no. So you won't hear his voice.",
+      "zh": "他很友善。Kirk很喜欢他，尽管两人截然不同——Kirk带着一种“天呐”式的中西部农场男孩气质，而Edwin则生活在欧洲长笛与羽毛交织的阳春白雪世界里。我们问Edwin能否在节目中播出部分采访录音，他拒绝了，所以你不会听到他的声音。"
+    },
+    {
+      "id": 94,
+      "start_sec": 961,
+      "speaker": "Sean Cole",
+      "en": "But a lot of what we know about how he came to be in the museum that night comes straight from him. He grew up in a quiet town in New York State south of Albany.",
+      "zh": "但关于那天晚上他如何走进博物馆的许多内情，都直接出自他本人。他在纽约州奥尔巴尼以南的一个安静小镇长大。"
+    },
+    {
+      "id": 95,
+      "start_sec": 969,
+      "speaker": "Sean Cole",
+      "en": "He was cute, looked sort of like Harry Potter with thick, wire-rim glasses, a bit of an indoors-y kid, home schooled along with his younger brother.",
+      "zh": "他长得很清秀，戴着厚厚的金属细框眼镜，有点像哈利·波特，是个有点宅的孩子，和弟弟一起在家接受家庭教育。"
+    },
+    {
+      "id": 96,
+      "start_sec": 976,
+      "speaker": "Sean Cole",
+      "en": "And even back then, he was shaping up to be a great musician. Edwin's parents were both journalists. And when Edwin was about 10, his dad was researching a story for Discover Magazine about the physics of fly casting.",
+      "zh": "即便在那时，他就已经显现出成为出色音乐家的潜质。Edwin的父母都是记者。大约十岁那年，他父亲正在为《发现》杂志撰写一篇关于飞蝇抛投物理学的报道。"
+    },
+    {
+      "id": 97,
+      "start_sec": 989,
+      "speaker": "Sean Cole",
+      "en": "So Edwin happened to watch an instructional video on how to tie flies using this specific kind of feather called a hackle.",
+      "zh": "于是Edwin碰巧看到了一段教学视频，教人如何用一种叫做“颈羽”的特定羽毛来绑制飞蝇饵。"
+    },
+    {
+      "id": 98,
+      "start_sec": 995,
+      "speaker": "Man",
+      "en": "--but let's tie the hackle around the base of the wing so that it floats lower in the surface and perhaps looks like a mayfly at rest.",
+      "zh": "……但我们把颈羽绑在翅膀基部，这样它就能更低地浮在水面上，或许看起来就像一只栖息在水面的蜉蝣。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1003,
+      "speaker": "Kirk Johnson",
+      "en": "And the feather is transformed. It's suddenly, the hook has like a thousand little legs sticking out in every different direction.",
+      "zh": "羽毛瞬间发生了蜕变。突然之间，鱼钩上仿佛长出了一千条朝四面八方伸展的小腿。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1012,
+      "speaker": "Sean Cole",
+      "en": "Oh, it looks like a centipede, kind of.",
+      "zh": "哦，看起来有点像蜈蚣。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1014,
+      "speaker": "Kirk Johnson",
+      "en": "Yes. And for whatever reason, 10-year-old Edwin's brain was just frozen by this. Seeing something so ordinary transform into something extraordinary like that was amazing to him.",
+      "zh": "没错。不知出于什么原因，十岁的Edwin大脑一下子被震撼了。看到如此平凡的东西蜕变成那样非凡的形态，让他觉得不可思议。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1032,
+      "speaker": "Sean Cole",
+      "en": "Edwin told Kirk that he and his brother watched that part of the video maybe eight times. And soon, he was rummaging through the garage and the basement looking for a hook and thread, anything he could find to try it himself. He plucked the feathers from his mom's down pillow.",
+      "zh": "Edwin告诉Kirk，他和弟弟把视频的那一段反复看了大概八遍。很快，他就在车库和地下室里翻箱倒柜，寻找鱼钩、丝线以及任何能用来自己尝试的东西。他甚至从妈妈的羽绒枕头里拔羽毛。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1047,
+      "speaker": "Sean Cole",
+      "en": "His dad, seeing all of this, finally brought Edwin to a tackle shop, got him a vise, and some hooks, and other materials, so he could start tying flies for real-- trout flies to begin with, the ugly ones. Edwin's brother got into it, too.",
+      "zh": "他父亲看到这一切，最终带Edwin去了渔具店，给他买了一个台钳、一些鱼钩和其他材料，让他能真正开始绑制飞蝇饵——起初是丑丑的鳟鱼飞蝇饵。Edwin的弟弟也迷上了这个。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1059,
+      "speaker": "Sean Cole",
+      "en": "They took classes, spent hours hunkered over their creations in this kind of fuzzy trance.",
+      "zh": "他们去上课，一连几个小时埋头钻研自己的作品，陷入一种恍惚迷醉的状态。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1065,
+      "speaker": "Sean Cole",
+      "en": "Before too long, they were winning fly tying competitions and going to conventions. And it was at one of those conventions where Edwin laid eyes on his first salmon fly. It was at the booth of a prominent fly tyer named Edward Muzeroll, or Muzzy for short.",
+      "zh": "没过多久，他们就开始赢得飞蝇绑制比赛，并参加各种行业大会。正是在其中一次大会上，Edwin生平第一次见到了鲑鱼飞蝇饵。那是在著名飞蝇绑制师Edward Muzeroll（简称“Muzzy”）的摊位上。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1080,
+      "speaker": "Sean Cole",
+      "en": "And once again, little Edwin's mind just froze. It was the same reaction Kirk had that day on the water, total bedazzlement.",
+      "zh": "小Edwin的大脑再一次僵住了。那和Kirk那天在河边时的反应一模一样，彻底被迷住了。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1086,
+      "speaker": "Kirk Johnson",
+      "en": "And he's kind of oohing and aahing. And he starts talking to Muzzy. And then, before you know it, he's arranging for private lessons with Muzzy to learn how to do this new type of fly tying-- new to Edwin.",
+      "zh": "他忍不住连连惊叹，随后开始和Muzzy聊起来。没过多久，他就安排好向Muzzy上私人课程，学习这种对Edwin来说全新的飞蝇绑制技艺。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1102,
+      "speaker": "Kirk Johnson",
+      "en": "And so I think he was 14 when he went up to Maine one summer and got lessons. I think it was eight or 12 hour days where Muzzy proceeded to walk him through not just the techniques but the history of this art form.",
+      "zh": "我想那年夏天他大概 14 岁，他北上前往缅因州上课。每天大概学八到十二个小时，Muzzy不仅手把手教他技巧，还向他娓娓道来这门艺术形式的历史。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1118,
+      "speaker": "Sean Cole",
+      "en": "During that first tutorial with Muzzy, though, where Edwin tied the Durham Ranger, they used substitute feathers or subs, meaning no red-ruffed fruitcrow, no black ostrich herl. Instead, they used, like, dyed chicken feathers or whatever.",
+      "zh": "不过，在跟着Muzzy上的第一节教程里，Edwin绑制“达勒姆游骑兵”时，他们用的是替代羽毛，也就是“替身”——意思是不用红领果鸦，也不用黑鸵鸟羽绒，而是用染色的鸡毛之类的东西代替。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1130,
+      "speaker": "Sean Cole",
+      "en": "And Muzzy, who'd been tying flies longer than Edwin had been alive, could tell right away that Edwin was a natural, a prodigy.",
+      "zh": "而绑制飞蝇的时间比Edwin年龄还长的Muzzy，一眼就看出Edwin是个天生奇才，是个神童。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1138,
+      "speaker": "Kirk Johnson",
+      "en": "And so at the end of that first session, when Muzzy's saying goodbye, he gives Edwin an envelope and kind of in hushed tones said, this is what it's all about.",
+      "zh": "于是在第一期课程结束告别时，Muzzy递给Edwin一个信封，压低声音说：“这才是这门手艺的真谛。”"
+    },
+    {
+      "id": 112,
+      "start_sec": 1152,
+      "speaker": "Sean Cole",
+      "en": "Edwin opens the envelope. And inside is $150 or $200 worth of exotic bird feathers.",
+      "zh": "Edwin打开信封，里面装着价值 150 到 200 美元的珍奇鸟类羽毛。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1158,
+      "speaker": "Kirk Johnson",
+      "en": "From the red-ruffed fruitcrow and from cotinga, I think. Now Muzzy's stuff was legal. And it was a gesture to this young acolyte, almost like, work your way up to these things.",
+      "zh": "我想是来自红领果鸦和伞鸟的羽毛。Muzzy的这些材料是合法的。这是他送给这位年轻学徒的一份心意，仿佛在说：努力练到配得上这些东西的水平吧。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1172,
+      "speaker": "Kirk Johnson",
+      "en": "You know? Like, when you get good enough, try using one of these red-ruffed fruitcrow feathers.",
+      "zh": "你懂的，就像是在说：等你技艺足够精湛了，就试着用一根这样的红领果鸦羽毛吧。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1178,
+      "speaker": "Sean Cole",
+      "en": "And that's when Edwin caught the bug. All he wanted to use in his flies were exotic bird feathers from then on. He started doing chores for his neighbors, gathering firewood, just for a little extra feather money.",
+      "zh": "Edwin就是从那时起彻底着了魔。从那以后，他绑制飞蝇饵只想用珍奇鸟类的羽毛。他开始帮邻居干杂活、捡柴火，只为多攒一点买羽毛的钱。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1189,
+      "speaker": "Sean Cole",
+      "en": "He soon grew into a master fly tyer-- which, by the way, means an expert mimmicker-- able to consistently and perfectly hew to the same classic recipes again and again. But there was always this one limitation as to what he could accomplish.",
+      "zh": "他很快成长为一名飞蝇绑制大师——顺便说一句，这意味着他是一名模仿高手——能够一次又一次稳定而完美地遵循那些经典配方。但他能达到的境界始终有一个限制。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1203,
+      "speaker": "Kirk Johnson",
+      "en": "As good as Edwin got-- and I mean, he was heralded as the future of fly tying by Fly Tyer Magazine, which I subscribe to.",
+      "zh": "尽管Edwin技艺如此高超——我是说，他甚至被我订阅的《飞蝇绑制师》杂志誉为飞蝇绑制界的未来之星。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1212,
+      "speaker": "Sean Cole",
+      "en": "Of course, you do.",
+      "zh": "你当然订阅了。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1213,
+      "speaker": "Kirk Johnson",
+      "en": "You know, he was completely embraced by this community by his 16th birthday, I think. I mean, he was a legend already. But as good as he was, he was a 16-year-old who wasn't really flush with cash.",
+      "zh": "你知道，我想他在 16 岁生日前就已经完全被这个圈子接纳了。我是说，他当时就已经是个传奇了。但尽管他如此优秀，他毕竟只是个手头并不宽裕的 16 岁少年。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1227,
+      "speaker": "Kirk Johnson",
+      "en": "And so whenever there were these occasional eBay auctions of the species that he wanted, he always got outbid by these wealthier, older fly tyers who had disposable income. And so his devotion to this art form was kind of always defined by a longing for what he didn't have.",
+      "zh": "所以每当 eBay 上偶尔出现他想要的物种羽毛拍卖时，他总是被那些手头有闲钱、更年长富有的绑制师出价压过。因此，他对这门艺术的虔诚热爱，始终伴随着一种对得不到之物的渴望。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1252,
+      "speaker": "Kirk Johnson",
+      "en": "These other guys would say, yeah, well, it's a good fly, but talk to me when you get some real cotinga.",
+      "zh": "其他那些人会说，嗯，这毛钩绑得是不错，但等你弄到真正的伞鸟羽毛再来找我聊吧。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1257,
+      "speaker": "Sean Cole",
+      "en": "That's not going to feel that good.",
+      "zh": "那听起来可不太好受。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1260,
+      "speaker": "Kirk Johnson",
+      "en": "No.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1261,
+      "speaker": "Sean Cole",
+      "en": "Especially to a kid. Edwin has this specific way of talking, perhaps cultivated from living in Europe for many years. And on the topic of using substitute feathers instead of the real thing, he told Kirk, the knowledge of its falsity eats at you.",
+      "zh": "尤其是对一个孩子来说。Edwin说话有种很特别的腔调，也许是在欧洲生活多年养成的。谈到用替代羽毛而不是真货时，他告诉Kirk，心里清楚它是假的，这种感觉会一直啃噬着你。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1276,
+      "speaker": "Sean Cole",
+      "en": "So in a way, Edwin was a pauper musician gazing through a shop window at a shiny musical instrument-- which, by the way, he literally was that, too. At the same time he was excelling at fly tying, he was also excelling at the flute.",
+      "zh": "所以从某种意义上说，Edwin就像个穷困潦倒的乐手，隔着橱窗凝视一件闪闪发光的乐器——顺便一提，他现实中还真就是那样的人。他在绑制毛钩方面出类拔萃的同时，长笛也吹得极好。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1289,
+      "speaker": "Sean Cole",
+      "en": "Just to give you a sense, this is a YouTube video Edwin posted of him covering \"Master of Puppets\" by Metallica, playing all the parts on different flutes.",
+      "zh": "为了让你们有个概念，这是Edwin发在YouTube上的一个视频，他用不同的长笛吹奏了金属乐队《Master of Puppets》里的所有声部。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1296,
+      "speaker": "Sean Cole",
+      "en": "[MUSIC - \"MASTER OF PUPPETS\" BY METALLICA]",
+      "zh": "[音乐 - 金属乐队《Master of Puppets》]"
+    },
+    {
+      "id": 128,
+      "start_sec": 1301,
+      "speaker": "Sean Cole",
+      "en": "Anyway, he was finally admitted to the Royal Academy of Music in London, but he didn't bring any of his fly tying gear or feathers with him. He said, Customs wouldn't have appreciated his birdy bag.",
+      "zh": "不管怎样，他最终被伦敦皇家音乐学院录取了，但他没有带任何绑毛钩的工具或羽毛去。他说，海关可不会喜欢他那一包鸟毛。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1311,
+      "speaker": "Sean Cole",
+      "en": "Around the same time, a fly tying friend in Canada-- and something of a mentor to Edwin-- sent him an email saying basically, hey, while you're over there, you've got to check out this place north of London, a branch of the Natural History Museum in a town called Tring.",
+      "zh": "差不多在同一时间，他在加拿大的一位绑毛钩朋友——也算是Edwin的导师——给他发了封邮件，大意是说，嘿，你在那边的时候，一定要去看看伦敦北边一个叫特林的小镇，那里有自然历史博物馆的一个分馆。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1325,
+      "speaker": "Sean Cole",
+      "en": "He attached pictures of drawers filled with brilliantly colorful bird specimens. They weren't on display. They were stored away in a special wing of the museum that the general public isn't allowed into.",
+      "zh": "他在邮件里附上了照片，抽屉里装满了色彩绚丽的鸟类标本。它们并没有对外展出，而是存放在博物馆一个不对公众开放的特殊侧翼里。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1341,
+      "speaker": "Sean Cole",
+      "en": "Act Three, The Museum. The Tring is this big, old brick Tudor building from the 1880s. On the outside, it looks more like a private mansion or a boy's school than a museum. The only way you can see that special bird collection is for legitimate research purposes.",
+      "zh": "Act Three：博物馆。特林分馆是一座建于19世纪80年代的都铎式红砖老建筑。从外面看，它更像是一座私人宅邸或男校，而不像博物馆。想看到那批特殊的鸟类藏品，唯一的途径就是出于正经的研究目的。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1356,
+      "speaker": "Sean Cole",
+      "en": "So Edwin came up with a plan, a lie. He emailed the museum and told them he needed to photograph the birds for a friend's PhD thesis.",
+      "zh": "于是Edwin想出了一个计划，一个谎言。他给博物馆发邮件，说他需要为一位朋友的博士论文拍摄鸟类照片。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1364,
+      "speaker": "Sean Cole",
+      "en": "And on November 5, 2008, he brought a camera to the museum, signed the visitor logbook using his own name, and was escorted to the Birds of Paradise Collection.",
+      "zh": "2008年11月5日，他带着相机来到博物馆，用自己的真名在访客登记簿上签了字，随后被领进了极乐鸟藏品室。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1375,
+      "speaker": "Sean Cole",
+      "en": "You can tell a research specimen of a bird from a mile away. Their eye sockets are stuffed with cotton, their wings folded down at their sides, legs stiff. They're referred to as bird skins.",
+      "zh": "科研用的鸟类标本一眼就能认出来。它们的眼窝里塞着棉花，翅膀贴在身侧收拢，双腿僵直。行内称之为“鸟皮标本”。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1386,
+      "speaker": "Sean Cole",
+      "en": "And importantly, the legs have these tags attached to them with the species, and date, and other bio-data, and, in this case, Alfred Wallace's signature.",
+      "zh": "更重要的是，鸟腿上系着标签，上面写着物种、日期以及其他生物数据——而在这批标本上，还有Alfred Wallace的亲笔签名。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1395,
+      "speaker": "Sean Cole",
+      "en": "Without that tag, the specimen isn't a specimen anymore. It's just a bird. Who knows where the hell it came from?",
+      "zh": "没有那个标签，标本就不再是标本了。它只是一只鸟。鬼知道它到底是从哪儿来的？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1402,
+      "speaker": "Sean Cole",
+      "en": "But research, of course, was the last thing on Edwin's mind, looking at the birds. He was just in awe of their arresting beauty.",
+      "zh": "当然，看着这些鸟时，搞研究是Edwin最不关心的事。他完全被它们摄人心魄的美震住了。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1408,
+      "speaker": "Sean Cole",
+      "en": "He made this analogy. He said, if I put a gold brick on the table, it's really impressive. There's a shock value of understanding, wow, that's really valuable.",
+      "zh": "他打了个比方。他说，如果我在桌上放一块金砖，那确实很震撼。你会瞬间意识到，哇，这东西真值钱。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1417,
+      "speaker": "Kirk Johnson",
+      "en": "And then this is what he told me. He goes, if you go to Fort Knox, if you go into the vault, there's a drastically different feeling than just seeing a gold brick.",
+      "zh": "然后他是这么跟我说的。他说，如果你去诺克斯堡，走进那个金库里，那种感觉和只看到一块金砖截然不同。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1429,
+      "speaker": "Kirk Johnson",
+      "en": "Quote, \"For a fly tyer, for someone who understands the feathers, and sees the potential in them, and who really has a passion-- I guess you could call it an obsession.",
+      "zh": "原话是，“对于一个绑毛钩的人，对于一个懂羽毛、能看出它们潜力、并且真正怀有热情——我想你可以称之为痴迷的人来说。”"
+    },
+    {
+      "id": 141,
+      "start_sec": 1439,
+      "speaker": "Kirk Johnson",
+      "en": "I don't like to use it, because it sounds like a negative term-- \"but that overwhelming, wow, what have I just seen feeling was all that I had. And I remember it to this point, because it was just so extraordinary.",
+      "zh": "“我不喜欢用‘痴迷’这个词，因为听起来像贬义词——但当时我脑海里只有那种排山倒海的‘哇，我刚才到底看到了什么’的感觉。直到今天我还记得一清二楚，因为那实在太非凡了。”"
+    },
+    {
+      "id": 142,
+      "start_sec": 1452,
+      "speaker": "Kirk Johnson",
+      "en": "And the sad thing,\" he told me, \"is that many, many, many-- well, most people have no idea what that feels like.\"",
+      "zh": "“而可悲的是，”他告诉我，“很多人，很多很多人——好吧，绝大多数人根本不知道那是什么感觉。”"
+    },
+    {
+      "id": 143,
+      "start_sec": 1465,
+      "speaker": "Sean Cole",
+      "en": "Edwin photographed all sorts of different species of birds that day. And he says he wasn't casing the museum that first time. He just wanted to look.",
+      "zh": "那天Edwin拍了各种不同鸟类的照片。他说自己第一次去并不是去踩点的，他只是想看看。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1473,
+      "speaker": "Sean Cole",
+      "en": "Except he also took pictures of the area around the museum. Those surely were not interesting photographs, but they may have proved useful later on. Oh, and also--",
+      "zh": "只不过他还拍了博物馆周边的环境。那些照片肯定算不上有趣，但后来可能派上了用场。哦，还有——"
+    },
+    {
+      "id": 145,
+      "start_sec": 1483,
+      "speaker": "Kirk Johnson",
+      "en": "He opens up Microsoft Word on his computer and creates a file called PlanforMuseumInvasion.doc.",
+      "zh": "他在电脑上打开Microsoft Word，建了一个名叫《入侵博物馆计划.doc》的文件。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1493,
+      "speaker": "Sean Cole",
+      "en": "No, he doesn't.",
+      "zh": "不，不会吧。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1494,
+      "speaker": "Kirk Johnson",
+      "en": "I swear to god.",
+      "zh": "我向上帝发誓。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1497,
+      "speaker": "Sean Cole",
+      "en": "That's a little on the nose.",
+      "zh": "这也太直白了吧。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1498,
+      "speaker": "Kirk Johnson",
+      "en": "I know. But you don't think anyone's ever going to see your hard drive, you know? In some ways, it's a smart thing to do, to build a list of the things that you're going to need to pull off a museum heist. You don't want to just wing that.",
+      "zh": "我知道。但你不会觉得有人会看到你的硬盘，对吧？从某种角度来看，这倒是个挺聪明的做法，把干一票博物馆劫案需要的东西列个清单。你总不想临时瞎蒙着上吧。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1510,
+      "speaker": "Sean Cole",
+      "en": "Wing it? Hey-o!",
+      "zh": "“展翅瞎蒙”？嘿哟！（双关语，wing it意为即兴发挥/瞎蒙，wing也指鸟翅膀）"
+    },
+    {
+      "id": 151,
+      "start_sec": 1512,
+      "speaker": "Kirk Johnson",
+      "en": "No, but I mean, he wrote on there that he would need a glass cutter. And I said, was this like one of those things you see in the movie where it's some perfect, disk-shaped glass that's cut?",
+      "zh": "不是，我的意思是，他在上面写了需要一把玻璃刀。我就问他，是不是像电影里演的那种，能切出一块完美圆形玻璃的工具？"
+    },
+    {
+      "id": 152,
+      "start_sec": 1526,
+      "speaker": "Sean Cole",
+      "en": "Exactly, like in Pink Panther.",
+      "zh": "对对，就像《粉红豹》里那样。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1527,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah. And it was just like a handheld-- almost like an X-ACTO knife. And I was like, well, did you practice?",
+      "zh": "是啊。结果那只是个手持的——有点像美工刀的东西。我就问，那你练过吗？"
+    },
+    {
+      "id": 154,
+      "start_sec": 1534,
+      "speaker": "Kirk Johnson",
+      "en": "And he's like, no. I didn't think is going to be that hard.",
+      "zh": "他说，没有，我当时觉得这能有多难。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1539,
+      "speaker": "Sean Cole",
+      "en": "The evening of June 23, 2009, Edwin finished playing a concert at the Royal Academy of Music and boarded a train to Tring. According to him, he brought along only one empty suitcase, a pair of latex gloves he took from his doctor's office, some wire clippers, a little LED light, and the glass cutter.",
+      "zh": "2009年6月23日傍晚，Edwin在皇家音乐学院演完一场音乐会，随后登上了前往特林的火车。据他所说，他只带了一个空行李箱、一副从医生办公室顺来的乳胶手套、几把钢丝钳、一个LED小手电，还有那把玻璃刀。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1561,
+      "speaker": "Sean Cole",
+      "en": "Act Four, The Heist.",
+      "zh": "Act Four：盗窃。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1568,
+      "speaker": "Adele Hopkin",
+      "en": "So Edwin came up from the station, he's saying on foot, with his suitcase on the night. Obviously, he'd been up here before.",
+      "zh": "所以Edwin从火车站出来，据他说，那天晚上是拎着行李箱步行过来的。显然，他以前来过这儿。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1575,
+      "speaker": "Sean Cole",
+      "en": "The detective on the case, Adele Hopkin, took Kirk to the crime scene, up public footpath 37 in Tring, to a secluded area outside the museum.",
+      "zh": "负责此案的警探Adele Hopkin带着Kirk去了案发现场，沿着特林的第37号公共步道，来到博物馆外一处偏僻的地方。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1585,
+      "speaker": "Adele Hopkin",
+      "en": "--and then came along here. And then he's saying he shimmied up this wall-- which is doable-- up here onto the top.",
+      "zh": "——然后从这里过来。接着他说他顺着这堵墙爬了上去——这确实办得到——一直爬到墙顶。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1595,
+      "speaker": "Sean Cole",
+      "en": "He clips some strands of barbed wire in order to get to a window.",
+      "zh": "他剪断了几股铁丝网，以便够到一扇窗户。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1598,
+      "speaker": "Adele Hopkin",
+      "en": "This window here, which has now got the bars.",
+      "zh": "就是这扇窗户，现在已经装上防盗栏了。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1601,
+      "speaker": "Sean Cole",
+      "en": "And was the reason he brought the glass cutter, which, it turns out, he dropped along the way somewhere.",
+      "zh": "这也是他带玻璃刀的原因，结果证明，他在半路上不知把刀掉哪儿了。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1606,
+      "speaker": "Kirk Johnson",
+      "en": "He had a moment of doubt where he started saying to himself, maybe that's some kind of sign that I'm not supposed to do this. Like, maybe I should just bail on this whole thing. But then this other voice in his head said, no, you've been planning this forever. Just figure it out.",
+      "zh": "他有那么一瞬间动摇了，开始对自己说，也许这是某种征兆，说明我不该干这事。或许我干脆放弃算了。但脑子里另一个声音又说，不，你筹划这事这么久了。自己想办法解决。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1626,
+      "speaker": "Sean Cole",
+      "en": "So he used a different kind of glass cutter, a giant rock.",
+      "zh": "于是他用了另一种“玻璃刀”——一块大石头。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1630,
+      "speaker": "Adele Hopkin",
+      "en": "--and then just smashed one of the windows and then went in.",
+      "zh": "——然后直接砸碎了其中一扇窗户，钻了进去。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1634,
+      "speaker": "Sean Cole",
+      "en": "Edwin says he's not sure how he didn't cut himself up on the glass.",
+      "zh": "Edwin说他自己都不明白当时怎么没被玻璃割伤。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1638,
+      "speaker": "Kirk Johnson",
+      "en": "And an alarm is triggered in the museum. And there is a security guard there that night. This is a very contentious point, but Edwin told me that he thinks that the security guard was engrossed in a soccer match. The museum virulently denies this.",
+      "zh": "博物馆里的警报器响了。那天晚上是有保安值班的。这一点争议很大，但Edwin告诉我，他觉得保安当时正全神贯注地看足球比赛呢。博物馆方面对此予以强烈否认。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1658,
+      "speaker": "Kirk Johnson",
+      "en": "And they told me, that particular security guard doesn't even like soccer. But one thing that we're certain of is that an alarm was triggered. The security guard did not notice it. And Edwin had the run of the place.",
+      "zh": "他们跟我说，那位保安根本就不喜欢足球。但有一点是确定的：警报确实响了，保安没有注意到，而Edwin在里面如入无人之境。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1673,
+      "speaker": "Sean Cole",
+      "en": "And he was in there undetected for at least an hour. It was a weirdly easy thing to pull off. His plan had just been to take a couple of the best specimens of each species.",
+      "zh": "他在里面神不知鬼不觉地待了至少一个小时。这事干得简直出奇地轻松。他原本的计划只是每种鸟挑一两只品相最好的标本。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1683,
+      "speaker": "Sean Cole",
+      "en": "But in the dark, with just his little LED pinch light, he couldn't see which were the best ones. So he just started grabbing whatever he could fit in his hands.",
+      "zh": "但在黑暗中，仅靠那个小小的LED指尖灯，他根本看不清哪些是最好的。于是他见什么抓什么，只要手里拿得下就往里塞。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1692,
+      "speaker": "Sean Cole",
+      "en": "The cotingas were small. He bagged about 100 of those. The resplendent quetzals, though, were trickier. He had to carefully coil their long tails in order to make them fit.",
+      "zh": "伞鸟体型小，他装了大约100只。而凤尾绿咬鹃就麻烦多了，他得小心翼翼地把它们长长的尾巴盘起来，才能塞进箱子。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1702,
+      "speaker": "Sean Cole",
+      "en": "He moved from cabinet to cabinet, sometimes emptying whole drawers-- or nearly. He took 47 of the museum's 48 red-ruffed fruitcrow. He only left the last one because he didn't see it wedged in the back of the tray.",
+      "zh": "他从一个柜子摸到另一个柜子，有时会把整抽屉搬空——或者差不多搬空。博物馆48只红领果鸦标本，他拿走了47只。唯一留下的那只，是因为它卡在托盘最里面，他没看见。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1716,
+      "speaker": "Adele Hopkin",
+      "en": "Because he's been here before, he knew exactly where to go for what he wanted, filled up his suitcase-- you wouldn't believe it, would you-- and just walked back to the train station.",
+      "zh": "因为他以前来过，所以他确切知道想要的东西在哪儿，装满行李箱——你简直不敢相信，对吧——然后就这么走回了火车站。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1725,
+      "speaker": "Sean Cole",
+      "en": "Kirk tried to get Edwin to describe the feeling that he had loading the birds into the suitcase. But sitting together in the hotel in Dusseldorf, Edwin was strangely devoid on this score. He told Kirk, it wasn't like, ah, they're mine now, ho, ho, ho.",
+      "zh": "Kirk试图让Edwin描述一下把鸟装进行李箱时的感受。但两人在杜塞尔多夫的酒店里坐在一起时，Edwin在这方面却出奇地平淡。他告诉Kirk，当时并没有那种“啊哈，它们现在归我了，吼吼吼”的感觉。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1738,
+      "speaker": "Sean Cole",
+      "en": "It was surprisingly unexciting and technical. Like, how do I make them fit?",
+      "zh": "那过程出人意料地枯燥且技术性。满脑子想的都是：我该怎么把它们全塞进去？"
+    },
+    {
+      "id": 176,
+      "start_sec": 1744,
+      "speaker": "Sean Cole",
+      "en": "Though, he did admit that even he was amazed he managed to pull it off. Edwin said, quote, \"the fact that essentially an idiot with a rock could steal a suitcase full of birds from the Natural History Museum, even as I think about it-- and I've thought about this myself-- it's absurd.\"",
+      "zh": "不过，他确实承认，连他自己都惊讶于居然能得手。Edwin说，原话是，“基本上一个拿着石头的蠢货，居然能从自然历史博物馆偷走一箱子鸟，这事连我自己现在想起来——我也琢磨过这事——都觉得荒谬。”"
+    },
+    {
+      "id": 177,
+      "start_sec": 1759,
+      "speaker": "Sean Cole",
+      "en": "And then he went out the way he came in, shoved the suitcase back out of the window first, and climbed out after it. At which point, this total exhaustion fell over him, dragging one foot after the other back to town. And mixed in with the fatigue was paranoia.",
+      "zh": "然后他原路返回，先把行李箱从窗户推了出去，自己再爬出来。就在那一刻，极度的疲惫向他袭来，他拖着灌铅似的双腿往镇上走。伴随疲惫而来的，还有草木皆兵的恐慌。"
+    },
+    {
+      "id": 178,
+      "start_sec": 1775,
+      "speaker": "Sean Cole",
+      "en": "When he got to the train platform, every set of footfalls on the walkway above him was a potential threat. And he was there for hours.",
+      "zh": "当他到达火车站台时，头顶天桥上的每一串脚步声都像是个潜在的威胁。他在那儿一待就是好几个小时。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1783,
+      "speaker": "Sean Cole",
+      "en": "He had missed the last train back to London that night and had to sit on the platform with a million dollars worth of birds until 4:00 in the morning.",
+      "zh": "他错过了当晚回伦敦的末班车，不得不守着价值一百万美元的鸟，在站台上干坐到凌晨4点。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1791,
+      "speaker": "Kirk Johnson",
+      "en": "He got back to his room, had this kind of euphoric moment where he laid out all the birds and realized the success of his haul.",
+      "zh": "他回到房间后，有了一阵狂喜的时刻，他把所有的鸟都摊开，意识到自己这一票收获有多大。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1802,
+      "speaker": "Sean Cole",
+      "en": "On the floor, or where?",
+      "zh": "摊在地板上，还是哪儿？"
+    },
+    {
+      "id": 182,
+      "start_sec": 1804,
+      "speaker": "Kirk Johnson",
+      "en": "I think he laid them out on his bed.",
+      "zh": "我想他是把它们摊在了床上。"
+    },
+    {
+      "id": 183,
+      "start_sec": 1805,
+      "speaker": "Sean Cole",
+      "en": "Uh-huh. Did he like roll around in the dead birds?",
+      "zh": "呃哼。他有没有在死鸟堆里打滚什么的？"
+    },
+    {
+      "id": 184,
+      "start_sec": 1810,
+      "speaker": "Kirk Johnson",
+      "en": "That, I don't know. But there was nobody else on planet Earth that had this many flawless specimens of these species. To now be sitting with this haul, like, he would punch through to the highest level of fly tying because he wouldn't want for anything.",
+      "zh": "这我就不知道了。但全地球上再没有第二个人拥有这么多如此完美无瑕的该物种标本了。手里握着这批战利品，他将一举突破到绑毛钩的最高境界，因为他再也不缺任何材料了。"
+    },
+    {
+      "id": 185,
+      "start_sec": 1834,
+      "speaker": "Kirk Johnson",
+      "en": "And he would just have this kind of-- you're totally in a different game now, and no one else is able to play with it, you know?",
+      "zh": "他会拥有一种……你现在完全处于另一个次元的游戏里了，其他人根本玩不起，你懂吗？"
+    },
+    {
+      "id": 186,
+      "start_sec": 1842,
+      "speaker": "Sean Cole",
+      "en": "And if they wanted to play, they'd have to pay through the nose. Again, Edwin had stolen 299 birds from the museum. He would never have to wonder again where his next feather was coming from.",
+      "zh": "就算他们想玩，也得付出高昂的代价。再说一遍，Edwin从博物馆偷走了299只鸟。他再也不用发愁下一根羽毛该去哪儿找了。"
+    },
+    {
+      "id": 187,
+      "start_sec": 1853,
+      "speaker": "Sean Cole",
+      "en": "The broken window wasn't discovered until the following morning. The cops were called in.",
+      "zh": "破掉的窗户直到第二天早上才被发现。警察被叫了过来。"
+    },
+    {
+      "id": 188,
+      "start_sec": 1858,
+      "speaker": "Kirk Johnson",
+      "en": "They look around, and the museum and the cops together conclude that nothing seems to have been stolen.",
+      "zh": "他们四处查看了一番，博物馆和警方共同得出结论：似乎什么东西都没被偷。"
+    },
+    {
+      "id": 189,
+      "start_sec": 1864,
+      "speaker": "Sean Cole",
+      "en": "Wait. What?",
+      "zh": "等等，什么？"
+    },
+    {
+      "id": 190,
+      "start_sec": 1866,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah. They went looking for the things that they knew had a huge market value, like Darwin's birds.",
+      "zh": "对。他们去检查了那些他们知道市场价值极高的东西，比如Darwin的鸟。"
+    },
+    {
+      "id": 191,
+      "start_sec": 1873,
+      "speaker": "Sean Cole",
+      "en": "Darwin's birds, the famous finches, which were still safely cuddled in their drawer. Once again, Alfred Wallace was second best to Darwin.",
+      "zh": "Darwin的鸟，那些著名的雀类，当时还安然无恙地躺在抽屉里。Alfred Wallace又一次屈居Darwin之后。"
+    },
+    {
+      "id": 192,
+      "start_sec": 1882,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 193,
+      "start_sec": 1883,
+      "speaker": "Sean Cole",
+      "en": "I went through all that.",
+      "zh": "我都快听不下去了。"
+    },
+    {
+      "id": 194,
+      "start_sec": 1884,
+      "speaker": "Kirk Johnson",
+      "en": "To me, it was like one of the final blows to him is that, if they had cared about Wallace as much as they should, they would have gone and checked to make sure that Wallace's birds were still there. But they didn't.",
+      "zh": "对我来说，这简直是对他的最后一击：如果他们当初能对Wallace给予应有的重视，他们就会去检查一下，确保Wallace的鸟还在不在。但他们没有。"
+    },
+    {
+      "id": 195,
+      "start_sec": 1895,
+      "speaker": "Kirk Johnson",
+      "en": "And if they had done that, they would have found out right away that they had been robbed. They would have had a big head start on things. But as it happened, it took them almost-- it was well over a month before they even found out that they were robbed.",
+      "zh": "如果他们当时查了，就会立刻发现被盗了。他们本可以占得很大的先机。但结果却是，他们花了将近——足足过了一个多月，才发现自己被偷了。"
+    },
+    {
+      "id": 196,
+      "start_sec": 1907,
+      "speaker": "Sean Cole",
+      "en": "35 days, in fact. The closed circuit surveillance cameras in the town of Tring reset after 28 days. In a statement to us, the museum said-- I'm paraphrasing here-- that there's nothing more important than the security and welfare of the collection.",
+      "zh": "确切地说是35天。特林镇的闭路监控录像每28天就会覆盖重置。博物馆在给我们的声明中说——我这里转述一下大意——没有什么比藏品的安全和完好更重要的了。"
+    },
+    {
+      "id": 197,
+      "start_sec": 1922,
+      "speaker": "Sean Cole",
+      "en": "And after the theft, they changed how they grant access to the collections and also beefed up their security measures.",
+      "zh": "失窃案发生后，他们改变了批准接触藏品的方式，也加强了安保措施。"
+    },
+    {
+      "id": 198,
+      "start_sec": 1934,
+      "speaker": "Sean Cole",
+      "en": "Act Five, The Investigation. It was only when someone wrote to the museum with a question about one of the species that a curator went to that cabinet, opened the drawer, and saw that it was empty. It was a huge blow.",
+      "zh": "Act Five：调查。直到有人写信给博物馆询问其中一种鸟类，一位馆长走到那个柜子前，拉开抽屉，才发现里面空空如也。这是个沉重的打击。"
+    },
+    {
+      "id": 199,
+      "start_sec": 1953,
+      "speaker": "Sean Cole",
+      "en": "The curators at the Tring are part of a long lineage caring for and protecting this collection. During the Blitz of London in World War II, bombs raining down everywhere, it was their predecessors who bundled up the museum's bird specimens and secreted them out of the city up to their new location in Tring.",
+      "zh": "特林分馆的馆长们肩负着保护和照料这批藏品的悠久传统。二战伦敦大轰炸期间，炸弹四处横飞，正是他们的前辈把博物馆的鸟类标本打包，秘密转移出城，送到了位于特林的新馆址。"
+    },
+    {
+      "id": 200,
+      "start_sec": 1971,
+      "speaker": "Sean Cole",
+      "en": "That's why they're there, so they'd be safe. And now, under the watch of collections manager Robert Prys-Jones, this happened.",
+      "zh": "这就是它们在这里的原因——为了安全。而现在，在藏品经理Robert Prys-Jones的眼皮底下，竟发生了这种事。"
+    },
+    {
+      "id": 201,
+      "start_sec": 1979,
+      "speaker": "Robert Prys-Jones",
+      "en": "There is a missing chunk from the record. And in something like bird, it is a missing chunk that-- you know, a really substantial-- possibly over the half of the world's resource of that species is now missing. The whole thing was a complete kick in the guts. It was desperately, deeply depressing.",
+      "zh": "科研记录上出现了一块缺失。就鸟类而言，这是一块……你知道，相当巨大的缺失——全世界该物种的标本资源中，可能有一半以上现在都下落不明了。整件事就像在肚子上挨了狠狠一脚，令人感到极其绝望和深深的沮丧。"
+    },
+    {
+      "id": 202,
+      "start_sec": 2000,
+      "speaker": "Sean Cole",
+      "en": "Alfred Wallace's birds survived Hitler, but not Edwin Rist. The investigators didn't have a lot of obvious clues to go on. There was almost no physical evidence.",
+      "zh": "Alfred Wallace的鸟躲过了希特勒，却没躲过Edwin Rist。调查人员手头并没有多少明显的线索。现场几乎没有留下任何物证。"
+    },
+    {
+      "id": 203,
+      "start_sec": 2015,
+      "speaker": "Sean Cole",
+      "en": "But had the police or the museum looked in the visitors log, they would have found Edwin's full name, which, if someone had Googled it, they would have found edwinrist.com, on which he was selling some of their specimens, using their Latin names.",
+      "zh": "但只要警方或博物馆查一下访客登记簿，就能找到Edwin的全名；而只要有人在谷歌上搜一下这个名字，就会找到edwinrist.com，他就在那个网站上用拉丁学名出售其中一些标本。"
+    },
+    {
+      "id": 204,
+      "start_sec": 2029,
+      "speaker": "Sean Cole",
+      "en": "They also would have quickly discovered that he played the flute. And if they had gone looking for the birds on eBay or the fly tying forums, they would have found birds for sale from someone with the handle FlutePlayer1988. One of the posts was titled, \"Indian crow feathers for sale-- buying new flute.\"",
+      "zh": "他们也很快就会发现他吹长笛。如果他们去eBay或绑毛钩论坛上找找，就会看到一个网名叫FlutePlayer1988（长笛手1988）的人在卖鸟。其中一篇帖子的标题就叫：“出售印第安乌鸦羽毛——筹钱买新长笛。”"
+    },
+    {
+      "id": 205,
+      "start_sec": 2046,
+      "speaker": "Sean Cole",
+      "en": "If any of the buyers asked, Edwin made up stories as to where the birds came from. But mostly, no one asked. They didn't want to know.",
+      "zh": "如果有买家问起，Edwin就会编造关于这些鸟出处的故事。但大多数情况下，根本没人问。他们不想知道。"
+    },
+    {
+      "id": 206,
+      "start_sec": 2056,
+      "speaker": "Sean Cole",
+      "en": "The way Edwin finally got caught was sort of random. A tip came in from a fly tyer who had seen a bird skin at a festival-- in the Netherlands of all places-- that looked like it might have come from the Tring. And the guy traced it back to FlutePlayer1988 on eBay.",
+      "zh": "Edwin最终落网纯属偶然。一位绑毛钩爱好者在荷兰的一个节日活动上——居然是在荷兰——看到了一张鸟皮标本，看起来像是从特林流出来的，于是他提供了线索。那人顺藤摸瓜，在eBay上追踪到了FlutePlayer1988。"
+    },
+    {
+      "id": 207,
+      "start_sec": 2071,
+      "speaker": "Sean Cole",
+      "en": "It took some doing, but the police finally tracked Edwin down and showed up at his apartment with a warrant, one year after the break-in. He confessed immediately. Brought the officers into his bedroom where his girlfriend was still sleeping and showed them the birds.",
+      "zh": "警方费了些周折，终于在案发一年后追踪到Edwin，拿着搜查令出现在他的公寓门口。他当场就认罪了，把警官领进他的卧室——当时他女朋友还在床上睡觉——指给他们看那些鸟。"
+    },
+    {
+      "id": 208,
+      "start_sec": 2087,
+      "speaker": "Sean Cole",
+      "en": "Since he confessed and plead guilty, the case went right to sentencing. Edwin was looking at 10 years for burglary and 14 years for selling stolen goods. But during the sentencing process, Edwin's lawyers brought in a psychologist who diagnosed him with Asperger's syndrome. That changed everything.",
+      "zh": "由于他招供并认罪，案件直接进入了量刑阶段。Edwin面临着盗窃罪10年和销赃罪14年的刑期。但在量刑过程中，Edwin的律师请来了一位心理学家，诊断他患有阿斯伯格综合征。这改变了一切。"
+    },
+    {
+      "id": 209,
+      "start_sec": 2105,
+      "speaker": "Sean Cole",
+      "en": "The judge in his statement said that Edwin's crime wholly merited a lengthy prison sentence. He said the crime amounted to, quote, \"a natural history disaster of world proportions.\" But he said, because of the diagnosis and a legal precedent in the UK involving Asperger's, a long prison sentence would probably be overturned on appeal.",
+      "zh": "法官在陈述中表示，Edwin的罪行完全应当判处长期监禁。他说这起罪行堪称“世界级规模的自然历史灾难”。但他也表示，鉴于这一诊断结果以及英国涉及阿斯伯格综合征的法律先例，长期监禁在上诉时很可能会被推翻。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2124,
+      "speaker": "Sean Cole",
+      "en": "So he sentenced Edwin to one year, suspended. There was a financial penalty, too, but no time behind bars.",
+      "zh": "因此，他判处Edwin一年监禁，缓刑执行。此外还有一笔罚金，但他一天牢都不用坐。"
+    },
+    {
+      "id": 211,
+      "start_sec": 2137,
+      "speaker": "Sean Cole",
+      "en": "Of the 299 birds, a third of them came back to the Tring unscathed. Another third had been plucked at, or dismantled, or in some way compromised. Chiefly, their bio-data tags had been removed with the date, and species, and Alfred Wallace's signature, which meant those specimens were now useless to science.",
+      "zh": "在被盗的299只鸟中，三分之一完好无损地回到了特林。另外三分之一被拔了毛、拆解了，或者遭到了某种程度的破坏。主要是它们腿上带有日期、物种和Alfred Wallace签名的生物数据标签被摘掉了，这意味着这些标本对科学界来说已经毫无用处。"
+    },
+    {
+      "id": 212,
+      "start_sec": 2156,
+      "speaker": "Sean Cole",
+      "en": "And the last third did not come back to the museum. They were gone, missing. Some of them were sold, but certainly not all of them. Where were they?",
+      "zh": "而最后的三分之一没有回到博物馆。它们消失了，下落不明。其中一部分被卖掉了，但肯定不是全部。它们去哪儿了？"
+    },
+    {
+      "id": 213,
+      "start_sec": 2167,
+      "speaker": "Kirk Johnson",
+      "en": "When Edwin was caught, he pleaded his guilt, which meant that the investigation stopped, and there was no search for anything else. The museum wasn't looking for it. The British police wasn't looking for it.",
+      "zh": "Edwin被捕后就认罪了，这意味着调查就此终止，没有人再继续追查其他东西。博物馆没有在找，英国警方也没有在找。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2177,
+      "speaker": "Kirk Johnson",
+      "en": "And as I was starting to dig around in these forums-- and I would see occasions of guys cracking jokes about the heist, and it wasn't like it was a reformed community-- I was like, this is nuts. Someone's got to find these things.",
+      "zh": "当我开始在这些论坛里深挖时——我看到好几次有人拿这起盗窃案开玩笑，这根本不像是一个改过自新的圈子——我就想，这太疯狂了。得有人把这些东西找回来。"
+    },
+    {
+      "id": 215,
+      "start_sec": 2194,
+      "speaker": "Sean Cole",
+      "en": "And Kirk is someone who can't stop himself when he comes across an injustice that he might actually be able to fix. Also, this unsettling thing happened during the interview. Kirk says Edwin just didn't seem like someone with Asperger's.",
+      "zh": "而Kirk就是那种遇到自己或许真能纠正的不公时，就绝不肯袖手旁观的人。此外，在采访过程中还发生了一件令人不安的事。Kirk说，Edwin看起来根本不像个患有阿斯伯格综合征的人。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2207,
+      "speaker": "Sean Cole",
+      "en": "And after six of their eight hours together, he told him so. Edwin responded that he hadn't exhibited any obvious symptoms of the disorder until he was in the evaluation room, not long before sentencing. He said, I became exactly what I was supposed to be.",
+      "zh": "在总共八小时的采访进行到第六个小时的时候，他直接对Edwin说了出来。Edwin回答说，在量刑前不久走进心理评估室之前，他确实没有表现出任何明显的症状。他说，我当时只是变成了他们期望我成为的样子。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2221,
+      "speaker": "Kirk Johnson",
+      "en": "If I'm being honest, I was pissed off. Like, this started out as just a quirky, funny story to me.",
+      "zh": "老实说，我当时气坏了。一开始，这对我来说只是个离奇、有趣的故事。"
+    },
+    {
+      "id": 218,
+      "start_sec": 2230,
+      "speaker": "Kirk Johnson",
+      "en": "But when I learned about Wallace, when I learned about the debt that we have to these specimen collections and that they were still out there-- a lot of them were still missing-- then it took on a more serious valence where suddenly I was like, OK, this isn't just like a funny thing.",
+      "zh": "但当我了解了Wallace，了解了我们对这些标本藏品的亏欠，而且它们依然流落在外——其中很大一部分依然下落不明——这件事的性质就变得严肃起来，我突然觉得，好吧，这可不是什么好笑的事。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2253,
+      "speaker": "Kirk Johnson",
+      "en": "You can't go back and get another bird from 1860 anymore. That bird's gone.",
+      "zh": "你不可能再回到过去抓一只1860年的鸟了。那只鸟已经没了。"
+    },
+    {
+      "id": 220,
+      "start_sec": 2259,
+      "speaker": "Kirk Johnson",
+      "en": "And what I met was a kid who was not remorseful, who kind of grimaced when I referred to him as a thief at one point. And he told me that he doesn't think of himself as a thief. Are we at the anger level at this point?",
+      "zh": "而我见到的这个年轻人毫无悔意，有一次我称他为小偷时，他还撇了撇嘴。他告诉我，他不认为自己是个小偷。说到这儿，我们是不是已经到愤怒的程度了？"
+    },
+    {
+      "id": 221,
+      "start_sec": 2276,
+      "speaker": "Kirk Johnson",
+      "en": "Like, probably approaching there. Because now it's as if this is a case closed. And no one's looking for these birds.",
+      "zh": "嗯，大概快了。因为现在搞得好像这案子已经结了，没人再去找这些鸟了。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2285,
+      "speaker": "Kirk Johnson",
+      "en": "And I'm still on these forums seeing people trading and selling things that look suspiciously like Edwin's birds.",
+      "zh": "而我依然在这些论坛上看到人们在交易和出售那些看起来极像Edwin偷来的鸟的东西。"
+    },
+    {
+      "id": 223,
+      "start_sec": 2295,
+      "speaker": "Sean Cole",
+      "en": "Had Edwin hidden a bunch away and was still selling them? Was someone else selling them? Kirk couldn't let it go. And then he had a kind of breakthrough and became certain that he knew where all of the missing specimens were.",
+      "zh": "难道Edwin藏了一批起来，还在继续卖？还是别人在卖？Kirk对此耿耿于怀。接着，他取得了一项突破，并且确信自己知道所有失踪标本的下落。"
+    },
+    {
+      "id": 224,
+      "start_sec": 2312,
+      "speaker": "Sean Cole",
+      "en": "Coming up, Kirk goes and confronts his prime suspect. And he learns that ornithologists can have serious potty mouths. That's in a minute from Chicago Public Radio when our program continues.",
+      "zh": "稍后，Kirk前去与他的头号嫌疑人对质。他还见识到，鸟类学家骂起脏话来也是相当厉害的。芝加哥公共广播电台为您播出，精彩稍后继续。"
+    },
+    {
+      "id": 225,
+      "start_sec": 2327,
+      "speaker": "Sean Cole",
+      "en": "It's This American Life. I'm Sean Cole in for Ira Glass. Today's show, the Feather Heist, the true story of one of the weirdest capers in recent history, which was also a tragic loss to natural history.",
+      "zh": "这里是《This American Life》。我是代替Ira Glass主持的Sean Cole。今天的节目是《羽毛大劫案》，一个关于近代史上最离奇盗窃案之一的真实故事，同时也是自然历史界的一场悲剧性损失。"
+    },
+    {
+      "id": 226,
+      "start_sec": 2338,
+      "speaker": "Sean Cole",
+      "en": "And it's the story of Kirk Johnson, who took it upon himself to re-investigate the theft of 299 bird specimens from the Tring Museum north of London.",
+      "zh": "这也是Kirk Johnson的故事，他独自一人重新调查了伦敦北部的特林博物馆299件鸟类标本失窃案。"
+    },
+    {
+      "id": 227,
+      "start_sec": 2350,
+      "speaker": "Sean Cole",
+      "en": "Act Six, The Suspect. Kirk, of course, asked Edwin Rist about the missing bird skins when they were together in Dusseldorf. Edwin told him the police took everything from him. They had everything.",
+      "zh": "Act Six：嫌疑人。当然，两人在杜塞尔多夫见面时，Kirk问过Edwin Rist关于失踪鸟皮的事。Edwin告诉他，警察把他的东西全抄走了，他们把所有东西都拿走了。"
+    },
+    {
+      "id": 228,
+      "start_sec": 2363,
+      "speaker": "Sean Cole",
+      "en": "He also, in the interview, called into question whether the museum knew how many were still missing and suggested they never really knew how many they had in the first place.",
+      "zh": "他在采访中还质疑博物馆到底知不知道还有多少标本失踪，并暗示他们打一开始就没搞清楚自己到底有多少藏品。"
+    },
+    {
+      "id": 229,
+      "start_sec": 2371,
+      "speaker": "Sean Cole",
+      "en": "But the people at the Tring had given Kirk this document, a meticulous accounting of what had come back to them and what was still unaccounted for. And Kirk had it with him. This is him reading it to Edwin in the hotel room.",
+      "zh": "但特林博物馆的人曾给过Kirk一份文件，里面一丝不苟地记录了哪些已经归还，哪些依然下落不明。Kirk当时就带在身上。这是他在酒店房间里把文件念给Edwin听。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2384,
+      "speaker": "Kirk Johnson",
+      "en": "I mean, this is like a pretty thorough-- like the number of specimens missing July '09, intact specimen was labelled-- without label. Approximate number of specimens represented by feathers and skin fragments, and then a total estimate sort of consolidated. I know this is weird.",
+      "zh": "我是说，这份清单非常详尽——比如“2009年7月失踪标本数量”、“带标签的完整标本”、“无标签标本”、“由羽毛和皮肤碎片代表的约略标本数量”，然后是一个汇总的总估计数。我知道这听起来很怪。"
+    },
+    {
+      "id": 231,
+      "start_sec": 2402,
+      "speaker": "Kirk Johnson",
+      "en": "I said, this doesn't seem haphazard. And Edwin said, no, it doesn't seem haphazard. I would agree.",
+      "zh": "我说，这看起来不像是随便敷衍的。Edwin说，嗯，确实不像随便敷衍的，我同意。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2409,
+      "speaker": "Kirk Johnson",
+      "en": "It looks very, very thorough. And it looks very calculated, I guess.",
+      "zh": "它看起来非常、非常详尽，而且我想，看起来经过了非常精密的计算。"
+    },
+    {
+      "id": 233,
+      "start_sec": 2412,
+      "speaker": "Kirk Johnson",
+      "en": "And so I said, well, so then, if that's accurate, where are they? And he goes, if someone has them, I really don't know about it. And the question then is, does one individual have them? Or is it parceled out over time?",
+      "zh": "于是我说，好吧，既然这份清单是准确的，那它们在哪儿呢？他说，如果有人拿着它们，我真的不知道。那么问题就在于，是一个人拿着它们，还是随着时间推移被分散出去了？"
+    },
+    {
+      "id": 234,
+      "start_sec": 2426,
+      "speaker": "Kirk Johnson",
+      "en": "And I look up at him. And I said, but aren't you the person most uniquely positioned to answer that? And he says, in what sense?",
+      "zh": "我抬起头看着他。我说，但你不就是最独特、最合适回答这个问题的人吗？他说，从什么意义上讲？"
+    },
+    {
+      "id": 235,
+      "start_sec": 2437,
+      "speaker": "Kirk Johnson",
+      "en": "And I looked at him. I was like, but you're the one that took them. And after kind of a long-winded response, he said, I don't have them, fundamentally.",
+      "zh": "我盯着他。我说，可是东西是你偷的啊。一番长篇大论的回答之后，他说，从根本上说，我手里没有那些东西。"
+    },
+    {
+      "id": 236,
+      "start_sec": 2450,
+      "speaker": "Sean Cole",
+      "en": "He used the word fundamentally?",
+      "zh": "他用了“从根本上说”这个词？"
+    },
+    {
+      "id": 237,
+      "start_sec": 2453,
+      "speaker": "Kirk Johnson",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "id": 238,
+      "start_sec": 2454,
+      "speaker": "Sean Cole",
+      "en": "Now, a number of Edwin's customers returned the feathers, and bird parts, and whole birds that they'd bought from him to the museum. In some cases, Edwin's dad reimbursed them, spending thousands of dollars. The museum was now faced with the bizarre task of having to calculate how many feathers equaled one red-ruffed fruitcrow.",
+      "zh": "后来，Edwin的一些顾客把从他那里买来的羽毛、鸟类部位和整只鸟退还给了博物馆。在部分案例中，Edwin的父亲自掏腰包赔偿了他们，花了好几千美元。博物馆现在面临着一项离奇的任务：得计算出多少根羽毛才算一只红领果鸦。"
+    },
+    {
+      "id": 239,
+      "start_sec": 2473,
+      "speaker": "Sean Cole",
+      "en": "And factoring all of that in, the number of outstanding birds on the spreadsheet shrank down to 64. And as Kirk waded through all of the past sales of birds online, doing Wayback Machine searches and stuff like that, this sort of pattern started to emerge that seemed odd.",
+      "zh": "把这些全都算进去之后，表格上尚未追回的鸟类数量缩减到了64只。而当Kirk翻遍网上所有过往的鸟类销售记录，利用“网站时光机”之类的工具进行搜索时，一种奇怪的模式开始浮现。"
+    },
+    {
+      "id": 240,
+      "start_sec": 2488,
+      "speaker": "Sean Cole",
+      "en": "There was another user who had clearly posted specimens that came from Edwin's stash.",
+      "zh": "有另一个用户明显发布过来自Edwin那批赃物的标本。"
+    },
+    {
+      "id": 241,
+      "start_sec": 2493,
+      "speaker": "Kirk Johnson",
+      "en": "This different user named Goku, G-O-K-U.",
+      "zh": "另一个叫悟空（Goku）的用户，G-O-K-U。"
+    },
+    {
+      "id": 242,
+      "start_sec": 2497,
+      "speaker": "Sean Cole",
+      "en": "Either it was Edwin under another name, or someone who was working with him to sell the birds, an accomplice.",
+      "zh": "要么是Edwin用的另一个化名，要么是和他一起倒卖鸟类标本的同伙。"
+    },
+    {
+      "id": 243,
+      "start_sec": 2503,
+      "speaker": "Kirk Johnson",
+      "en": "And I really did not know the answer for a long time. But this Goku guy suddenly became like a big person of interest to me.",
+      "zh": "很长一段时间里我都不知道答案。但这个叫“悟空”的家伙突然成了我重点怀疑的对象。"
+    },
+    {
+      "id": 244,
+      "start_sec": 2512,
+      "speaker": "Sean Cole",
+      "en": "Kirk started mapping all of Edwin's closest associates in the fly tying world. And he developed a short list as to who Goku might be, if it wasn't Edwin. And then one day, Kirk happened to be visiting with an ornithologist at Yale named Rick Prum, one of the head curators at the Peabody Museum.",
+      "zh": "Kirk开始梳理Edwin在毛钩绑制圈子里所有最亲近的熟人。如果“悟空”不是Edwin，他列出了几个可能的嫌疑人名单。后来有一天，Kirk碰巧去耶鲁大学拜访一位名叫Rick Prum的鸟类学家，他是皮博迪博物馆的首席策展人之一。"
+    },
+    {
+      "id": 245,
+      "start_sec": 2528,
+      "speaker": "Kirk Johnson",
+      "en": "MacArthur Genius Guggenheim recipient. And you walk in, and he's just like dropping the F-bomb right and left.",
+      "zh": "麦克阿瑟天才奖和古根海姆奖得主。你一走进去，就听见他满嘴脏话，左右开弓。"
+    },
+    {
+      "id": 246,
+      "start_sec": 2534,
+      "speaker": "Kirk Johnson",
+      "en": "And he's just-- I mean, I love this guy.",
+      "zh": "而且他就是——我是说，我太喜欢这家伙了。"
+    },
+    {
+      "id": 247,
+      "start_sec": 2537,
+      "speaker": "Rick Prum",
+      "en": "And I wrote these notes, because I was trying to get Fish and Wildlife Service to bust these fuckers.",
+      "zh": "我记下这些笔记，是因为我当时想让鱼类及野生动物管理局把这帮混蛋抓起来。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2543,
+      "speaker": "Sean Cole",
+      "en": "Rick Prum had taken an enraged interest in the Tring case himself. Like Kirk, he had taken copious notes, kept track of the sales online.",
+      "zh": "Rick Prum自己也对特林博物馆失窃案义愤填膺。和Kirk一样，他记了大量笔记，一直追踪着网上的销售情况。"
+    },
+    {
+      "id": 249,
+      "start_sec": 2551,
+      "speaker": "Sean Cole",
+      "en": "And listening to the two of them talk, it's like they've each met the only other person in the world who's not only heard of but loves just as passionately the same band he worshipped in high school.",
+      "zh": "听着他们俩交谈，感觉就像他们各自遇到了世界上唯一一个不仅听说过、而且同样狂热地喜欢着自己高中时崇拜的同一支乐队的人。"
+    },
+    {
+      "id": 250,
+      "start_sec": 2561,
+      "speaker": "Rick Prum",
+      "en": "I mean, did you ever see Rist-- you never saw his website at the day? Like, when he was busted, what was on his website?",
+      "zh": "我是说，你见过里斯特——你当年见过他的网站吗？就是他被抓的时候，他网站上都有什么？"
+    },
+    {
+      "id": 251,
+      "start_sec": 2568,
+      "speaker": "Kirk Johnson",
+      "en": "His website's down now.",
+      "zh": "他的网站现在已经关了。"
+    },
+    {
+      "id": 252,
+      "start_sec": 2570,
+      "speaker": "Rick Prum",
+      "en": "Yeah, but did you ever record it?",
+      "zh": "是啊，但你有没有备份过？"
+    },
+    {
+      "id": 253,
+      "start_sec": 2571,
+      "speaker": "Kirk Johnson",
+      "en": "No.",
+      "zh": "没有。"
+    },
+    {
+      "id": 254,
+      "start_sec": 2572,
+      "speaker": "Rick Prum",
+      "en": "I have. I've got his whole website,",
+      "zh": "我有。我存了他整个网站。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2577,
+      "speaker": "Kirk Johnson",
+      "en": "All those screenshots?",
+      "zh": "所有的截图都有？"
+    },
+    {
+      "id": 256,
+      "start_sec": 2579,
+      "speaker": "Rick Prum",
+      "en": "Yeah.",
+      "zh": "对。"
+    },
+    {
+      "id": 257,
+      "start_sec": 2579,
+      "speaker": "Kirk Johnson",
+      "en": "No way.",
+      "zh": "不会吧。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2580,
+      "speaker": "Sean Cole",
+      "en": "And looking at Edwin's website definitively narrowed the short list of who Goku who might be down to one guy.",
+      "zh": "看了Edwin的网站后，“悟空”的嫌疑人名单彻底缩小到了一个人身上。"
+    },
+    {
+      "id": 259,
+      "start_sec": 2589,
+      "speaker": "Rick Prum",
+      "en": "OK, right there, Long Nguyen.",
+      "zh": "好，就是这儿，Long Nguyen（Long Nguyen）。"
+    },
+    {
+      "id": 260,
+      "start_sec": 2591,
+      "speaker": "Sean Cole",
+      "en": "Long Nguyen, another top-notch fly tyer who is exactly Edwin's age. They're friends. Long Nguyen lives in Norway.",
+      "zh": "Long Nguyen，另一位顶尖的毛钩绑制师，和Edwin同岁。他们是朋友。Long Nguyen住在挪威。"
+    },
+    {
+      "id": 261,
+      "start_sec": 2599,
+      "speaker": "Kirk Johnson",
+      "en": "Oh yes, it's so perfect. You have no idea how helpful that is.",
+      "zh": "哦，太棒了，简直完美。你不知道这有多大帮助。"
+    },
+    {
+      "id": 262,
+      "start_sec": 2603,
+      "speaker": "Rick Prum",
+      "en": "Wow. I mean, this is why I did it.",
+      "zh": "哇。我是说，这就是我这么做的原因。"
+    },
+    {
+      "id": 263,
+      "start_sec": 2606,
+      "speaker": "Sean Cole",
+      "en": "And Kirk had other evidence implicating Long, some Facebook exchanges, Edwin saying, did your box arrive, pictures of the two of them on a trip to Japan after which all kinds of new birds were posted for sale by Goku.",
+      "zh": "Kirk还掌握了其他牵涉到Long的证据，比如一些脸书聊天记录，Edwin问“你的箱子收到了吗”，还有两人在日本旅行的照片——那次旅行之后，“悟空”就在网上挂出了各种各样的新鸟类标本出售。"
+    },
+    {
+      "id": 264,
+      "start_sec": 2618,
+      "speaker": "Sean Cole",
+      "en": "Not only that, other members of the community were openly accusing Long of working with Edwin, telling him, we know it's you. Your days are numbered.",
+      "zh": "不仅如此，圈子里的其他人也公开指责Long与Edwin勾结，对他说：我们知道是你，你的好日子到头了。"
+    },
+    {
+      "id": 265,
+      "start_sec": 2627,
+      "speaker": "Sean Cole",
+      "en": "Now, Edwin has insisted all along that Long was not involved in the heist. He's defended Long against accusations on the internet. And he told Kirk that Long was not involved.",
+      "zh": "不过，Edwin一直坚持说Long没有参与盗窃案。他在网上为Long辩护，反驳那些指责，也告诉KirkLong与此事无关。"
+    },
+    {
+      "id": 266,
+      "start_sec": 2636,
+      "speaker": "Sean Cole",
+      "en": "And then he put Kirk in touch with Long. And Long, the only other person Kirk knew of who clearly seemed to be selling the stolen birds, agreed to talk.",
+      "zh": "然后他帮Kirk联系上了Long。而Long——Kirk所知道的唯一一个似乎确实在倒卖失窃鸟类的人——同意接受采访。"
+    },
+    {
+      "id": 267,
+      "start_sec": 2644,
+      "speaker": "Sean Cole",
+      "en": "Act Seven, Oslo. Kirk thought maybe Long had been at the museum with Edwin that night. There was always a question as to how Edwin pulled this off on his own.",
+      "zh": "Act Seven，奥斯陆。Kirk曾以为那天晚上Long可能和Edwin一起在博物馆里。大家一直好奇Edwin究竟是怎么独自一人干下这票的。"
+    },
+    {
+      "id": 268,
+      "start_sec": 2664,
+      "speaker": "Sean Cole",
+      "en": "Maybe Long had put him up to it in the first place. He pictured him being wealthy and manipulative, using Edwin as a pawn.",
+      "zh": "也许一开始就是Long唆使他去干的。柯克想象中的Long是个富有且工于心计的人，把Edwin当成棋子。"
+    },
+    {
+      "id": 269,
+      "start_sec": 2670,
+      "speaker": "Sean Cole",
+      "en": "And when Kirk's plane landed in Oslo, he was just about jumping out of his skin he was so eager to talk with Long. He took a train out to a little suburb of the city. Long met him at the station. He was a teenage-looking 20-something with a big smile and Chuck Taylors.",
+      "zh": "当Kirk的飞机降落在奥斯陆时，他激动得几乎要跳起来，迫不及待地想和Long谈谈。他坐火车去了郊区的一个小镇。Long在车站接他。他是个二十多岁、长着一张娃娃脸的年轻人，露出灿烂的笑容，脚上穿着匡威帆布鞋。"
+    },
+    {
+      "id": 270,
+      "start_sec": 2684,
+      "speaker": "Kirk Johnson",
+      "en": "I had miraculously convinced him to do the interview at his home because I had this kind of fantastical notion that he would slip up, and I would find some partially-exposed wing under the couch or something like that, you know?",
+      "zh": "我奇迹般地说服了他在他家里做采访，因为我当时有种异想天开的想法，觉得他可能会露馅，我会在沙发底下之类的地方发现半截露出来的翅膀，你懂吧？"
+    },
+    {
+      "id": 271,
+      "start_sec": 2705,
+      "speaker": "Sean Cole",
+      "en": "Like a box of dead birds would come tumbling out of a closet.",
+      "zh": "就像一箱死鸟会从衣柜里滚出来一样。"
+    },
+    {
+      "id": 272,
+      "start_sec": 2709,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah, when he was trying to reach for some sugar packets or something. So we walk into the apartment, and out of the corner of my eye there's like this green flash just bombing towards my face.",
+      "zh": "对，就在他伸手去拿糖包什么的的时候。于是我们走进公寓，我用余光瞥见一团绿影朝我脸上猛扑过来。"
+    },
+    {
+      "id": 273,
+      "start_sec": 2721,
+      "speaker": "Kirk Johnson",
+      "en": "And it's his parrot that just was loose in the apartment and flapped over and landed on my shoulder and spent most of the-- I think that was like a seven-hour interview the first day.",
+      "zh": "原来是他养的鹦鹉，在公寓里散养着，扑棱着飞过来落在了我的肩膀上，并在接下来的大部分时间里——我记得第一天采访大概持续了七个小时。"
+    },
+    {
+      "id": 274,
+      "start_sec": 2736,
+      "speaker": "Kirk Johnson",
+      "en": "And it was an uncomfortable interview where I'm learning all of these things about his life, but also confronting him with stuff. And his bird is, meanwhile, kind of nibbling on my earlobe.",
+      "zh": "那是一场令人不太自在的采访，我一边了解他生活中的种种事情，一边又要用各种事实质问他。与此同时，他的鸟就在那儿轻轻啄我的耳垂。"
+    },
+    {
+      "id": 275,
+      "start_sec": 2748,
+      "speaker": "Kirk Johnson",
+      "en": "I hope I'm not being like a jerk or like-- I feel like the worst guest ever asking all these questions.",
+      "zh": "希望我不是表现得像个混蛋——问这么多问题，我觉得自己简直是最糟糕的客人了。"
+    },
+    {
+      "id": 276,
+      "start_sec": 2759,
+      "speaker": "Long Nguyen",
+      "en": "No, but those are questions I--",
+      "zh": "不，但这些问题是我——"
+    },
+    {
+      "id": 277,
+      "start_sec": 2762,
+      "speaker": "Sean Cole",
+      "en": "And something else happened when Kirk walked into the apartment. All notions of Long being the rich, conniving mastermind of the Tring heist fell away. Long was from a family of Vietnamese refugees who had fled the war to Norway in the '70s.",
+      "zh": "当Kirk走进公寓时，还发生了另一件事。关于Long是特林盗窃案背后那个富有、狡猾的主谋的所有幻想都破灭了。Long来自一个越南难民家庭，他们一家在70年代逃离战争来到挪威。"
+    },
+    {
+      "id": 278,
+      "start_sec": 2774,
+      "speaker": "Sean Cole",
+      "en": "He started tying flies in a boys home when he was a kid, basically as an escape.",
+      "zh": "他小时候在一家少年之家开始学习绑制毛钩，基本上是作为一种逃避现实的方式。"
+    },
+    {
+      "id": 279,
+      "start_sec": 2779,
+      "speaker": "Long Nguyen",
+      "en": "--because things were turbulent in our family. I mean, yeah, I don't think about that now because it's past. But things were bad. We had our best to just go through it with parents being in Vietnam and all, and after the war and stuff.",
+      "zh": "——因为当时我们家里很动荡。我是说，是啊，我现在不去想那些了，因为都过去了。但那时候情况很糟。父母都在越南，经历战后种种，我们只是尽最大努力熬过来。"
+    },
+    {
+      "id": 280,
+      "start_sec": 2805,
+      "speaker": "Sean Cole",
+      "en": "And Long said he never really had what he called true friends. And around that same time after he had started tying flies, he was reading about other fly tyers online. And he heard about this one kid in America who was exactly his age.",
+      "zh": "Long说他从来没有过所谓真正的朋友。就在他开始绑制毛钩的那段时间里，他在网上看其他毛钩绑制师的文章，听说了美国有这么一个和他同岁的男孩。"
+    },
+    {
+      "id": 281,
+      "start_sec": 2816,
+      "speaker": "Long Nguyen",
+      "en": "I think I start hearing about Edwin when I was 15 or 16, because he was really famous back then.",
+      "zh": "我想我大概十五六岁的时候开始听说Edwin的，因为他那时候真的很有名。"
+    },
+    {
+      "id": 282,
+      "start_sec": 2827,
+      "speaker": "Sean Cole",
+      "en": "Long looked up to Edwin. They met online first, just writing back and forth. They had a ton in common, so they decided to meet.",
+      "zh": "Long很仰慕Edwin。他们起初是在网上认识的，只是互相发消息。他们有很多共同点，于是决定见一面。"
+    },
+    {
+      "id": 283,
+      "start_sec": 2833,
+      "speaker": "Sean Cole",
+      "en": "And that Japan trip was the first time they saw each other in person. They tied flies together there. Edwin had already stolen the birds at that point, but he hadn't been caught yet.",
+      "zh": "那次日本之行是他们第一次线下见面。他们在那里一起绑制毛钩。当时Edwin已经偷了那些鸟，但还没有被抓。"
+    },
+    {
+      "id": 284,
+      "start_sec": 2844,
+      "speaker": "Kirk Johnson",
+      "en": "And he's telling me that Edwin reached out to him to ask him to help sell these things, but just as a friend. He just said, hey, I found these things. Can you post these things online for me?",
+      "zh": "他告诉我，Edwin联系他，请他帮忙卖这些东西，但只是以朋友的身份。他只是说，嘿，我找到这些东西，你能帮我挂到网上卖吗？"
+    },
+    {
+      "id": 285,
+      "start_sec": 2855,
+      "speaker": "Kirk Johnson",
+      "en": "And Long thought that that was what being a friend was. He thought he was going to help Edwin make enough money to buy his new flute. And he also felt really flattered and honored that Edwin Rist was paying attention to him.",
+      "zh": "Long觉得这就是朋友该做的事。他以为自己是在帮Edwin攒钱买他的新长笛。而且，Edwin Rist能关注他，也让他感到非常受宠若惊和荣幸。"
+    },
+    {
+      "id": 286,
+      "start_sec": 2876,
+      "speaker": "Sean Cole",
+      "en": "Long told Kirk he mostly just re-posted some of Edwin's ads, including pictures of birds. But it is true that Edwin sent him a bunch of presorted packets of feathers and three or four whole bird skins to sell.",
+      "zh": "Long告诉Kirk，他主要只是转发了Edwin的一些广告，包括鸟类的照片。但Edwin确实给他寄了一批预先分装好的羽毛包，还有三四张完整的鸟皮让他帮忙卖。"
+    },
+    {
+      "id": 287,
+      "start_sec": 2888,
+      "speaker": "Sean Cole",
+      "en": "And Long did sell some of them, but Long says he didn't know any of it was stolen at the time, which Edwin confirms.",
+      "zh": "Long确实卖掉了一些，但Long说他当时并不知道这些东西是偷来的，Edwin也证实了这一点。"
+    },
+    {
+      "id": 288,
+      "start_sec": 2894,
+      "speaker": "Sean Cole",
+      "en": "Edwin made up stories about where the birds came from. And Long never stopped to think how implausible they were, partly because he was blinded by his love of the birds. But also, probably he was blinded by his infatuation for Edwin.",
+      "zh": "Edwin编造了关于这些鸟来源的故事。Long从来没有停下来想过这些故事有多么漏洞百出，部分原因是他对鸟类的热爱蒙蔽了双眼，但也可能是因为他对Edwin的迷恋蒙蔽了双眼。"
+    },
+    {
+      "id": 289,
+      "start_sec": 2906,
+      "speaker": "Sean Cole",
+      "en": "Looking back, Long says Edwin was probably just trying to attract less attention to himself.",
+      "zh": "如今回头看，Long说Edwin可能只是想减少别人对自己的关注。"
+    },
+    {
+      "id": 290,
+      "start_sec": 2911,
+      "speaker": "Long Nguyen",
+      "en": "My assumption is just like he wanted to erase his traces. But the traces were already there, so I don't know why.",
+      "zh": "我猜他只是想抹去自己的痕迹。但那些痕迹早就留在那儿了，所以我不知道他为什么这么做。"
+    },
+    {
+      "id": 291,
+      "start_sec": 2920,
+      "speaker": "Kirk Johnson",
+      "en": "But he's using you as a friend.",
+      "zh": "但他是在利用你这个朋友。"
+    },
+    {
+      "id": 292,
+      "start_sec": 2922,
+      "speaker": "Long Nguyen",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 293,
+      "start_sec": 2922,
+      "speaker": "Kirk Johnson",
+      "en": "Like he's-- do you see what-- it's not a nice thing to do.",
+      "zh": "就像他——你明白吗——这种事做得很不厚道。"
+    },
+    {
+      "id": 294,
+      "start_sec": 2927,
+      "speaker": "Long Nguyen",
+      "en": "No, it's absolutely not. And I had like a tough decision about how to deal with this friendship. At the time, I think, when he get exposed, I was really shocked.",
+      "zh": "不，绝对不厚道。对于这段友谊该怎么处理，我当时做了一个很艰难的决定。我想，当他东窗事发的时候，我真的很震惊。"
+    },
+    {
+      "id": 295,
+      "start_sec": 2942,
+      "speaker": "Long Nguyen",
+      "en": "I was frozen from the forum because people-- they assumed that I was the one responsible for everything. I was considering if I should turn my back, because it's reasonable for me to erase this friendship. And you can't do this to friends.",
+      "zh": "我被论坛封号了，因为大家——他们认定我就是这一切的幕后黑手。我当时在考虑是不是该转身离开，因为抹掉这段友谊对我来说是合理的。你不能这样对待朋友。"
+    },
+    {
+      "id": 296,
+      "start_sec": 2966,
+      "speaker": "Kirk Johnson",
+      "en": "It made me really upset with Edwin. I don't know how you look at this chain of events and see them as equals.",
+      "zh": "这让我对Edwin感到非常生气。我不知道你怎么看这一连串的事情，还能觉得他们是平等的。"
+    },
+    {
+      "id": 297,
+      "start_sec": 2979,
+      "speaker": "Kirk Johnson",
+      "en": "I don't know how you look at the chain of events and see this as anything other than Edwin using him as a fence to potentially take the fall for him if things got hairy.",
+      "zh": "我不知道你怎么能把这一连串的事情看成别的，而不是Edwin在利用他当销赃人，万一事情败露，还能让他替自己背黑锅。"
+    },
+    {
+      "id": 298,
+      "start_sec": 2998,
+      "speaker": "Sean Cole",
+      "en": "Sitting with Long, Kirk ultimately turned to the question of where the missing birds were. But instead of just asking him outright, he eased into the subject with a kind of Colombo, just-one-more-question gentle persistence.",
+      "zh": "和Long坐在一起时，Kirk最终还是把话题转到了失踪的鸟类下落上。但他没有直接开口质问，而是像神探可伦坡那样，用“再问最后一个问题”的温和坚持，慢慢切入正题。"
+    },
+    {
+      "id": 299,
+      "start_sec": 3011,
+      "speaker": "Sean Cole",
+      "en": "Meanwhile, Long sometimes sounded like a disgraced banker at a congressional hearing, saying he couldn't remember things that seemed basic. For instance, Kirk asked him whether the customers paid Edwin directly, or if Long had handled any of the money.",
+      "zh": "与此同时，Long有时听起来就像国会听证会上声名狼藉的银行家，说自己记不清一些看似很基本的事情。比如，Kirk问他，买家是直接付钱给Edwin，还是Long经手过钱。"
+    },
+    {
+      "id": 300,
+      "start_sec": 3024,
+      "speaker": "Long Nguyen",
+      "en": "I don't remember if I received the money, or if the money went to him.",
+      "zh": "我不记得是我收了钱，还是钱直接给了他。"
+    },
+    {
+      "id": 301,
+      "start_sec": 3030,
+      "speaker": "Kirk Johnson",
+      "en": "You remember, right? I mean, I'm not trying to be an asshole, but you would remember if people-- like, these things were selling for thousands of dollars.",
+      "zh": "你应该记得吧？我是说，我不是想当个混蛋，但你肯定会记得如果有人——我是说，这些东西可是卖几千美元的。"
+    },
+    {
+      "id": 302,
+      "start_sec": 3037,
+      "speaker": "Long Nguyen",
+      "en": "Yeah--",
+      "zh": "是啊——"
+    },
+    {
+      "id": 303,
+      "start_sec": 3039,
+      "speaker": "Kirk Johnson",
+      "en": "Don't you think you would remember?",
+      "zh": "你不觉得你应该会记得吗？"
+    },
+    {
+      "id": 304,
+      "start_sec": 3042,
+      "speaker": "Long Nguyen",
+      "en": "I don't think I sold things for thousands of dollars. What I remember most is selling small amounts, like packages of feathers.",
+      "zh": "我觉得我没卖过几千美元的东西。我印象最深的是卖一些小额的东西，比如成包的羽毛。"
+    },
+    {
+      "id": 305,
+      "start_sec": 3053,
+      "speaker": "Kirk Johnson",
+      "en": "I don't want to be rude, but this is another point where I'm really just--",
+      "zh": "我不想显得无礼，但这也是我真正——"
+    },
+    {
+      "id": 306,
+      "start_sec": 3056,
+      "speaker": "Long Nguyen",
+      "en": "Yeah, I understand. Because I spent like four years to try to forget all this.",
+      "zh": "对，我理解。因为我花了大概四年时间试图忘掉这一切。"
+    },
+    {
+      "id": 307,
+      "start_sec": 3060,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 308,
+      "start_sec": 3061,
+      "speaker": "Long Nguyen",
+      "en": "Yeah. So what are you doing, it's like try to bring up all in the surface. So the details is quite unclear to myself, because I trying to close this case.",
+      "zh": "对。所以你现在做的，就像是把所有事情都重新翻到台面上来。所以连我自己对这些细节都挺模糊的，因为我一直想把这件事翻篇。"
+    },
+    {
+      "id": 309,
+      "start_sec": 3073,
+      "speaker": "Sean Cole",
+      "en": "Yeah, Kirk thought to himself, you and me both, buddy.",
+      "zh": "是啊，Kirk心里想，我也是啊，伙计。"
+    },
+    {
+      "id": 310,
+      "start_sec": 3077,
+      "speaker": "Kirk Johnson",
+      "en": "There are still a lot of skins that are missing.",
+      "zh": "还有很多鸟皮下落不明。"
+    },
+    {
+      "id": 311,
+      "start_sec": 3080,
+      "speaker": "Long Nguyen",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 312,
+      "start_sec": 3080,
+      "speaker": "Kirk Johnson",
+      "en": "Like a lot.",
+      "zh": "很多。"
+    },
+    {
+      "id": 313,
+      "start_sec": 3082,
+      "speaker": "Long Nguyen",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 314,
+      "start_sec": 3083,
+      "speaker": "Long Nguyen",
+      "en": "I don't have any skins. Many people would probably think that I possess those skins.",
+      "zh": "我没有任何鸟皮。很多人可能会以为那些鸟皮在我手里。"
+    },
+    {
+      "id": 315,
+      "start_sec": 3091,
+      "speaker": "Kirk Johnson",
+      "en": "Why?",
+      "zh": "为什么？"
+    },
+    {
+      "id": 316,
+      "start_sec": 3092,
+      "speaker": "Long Nguyen",
+      "en": "Because I was so close related to Edwin. That would be a natural thing to assume.",
+      "zh": "因为我和Edwin走得太近了。大家自然会这么想。"
+    },
+    {
+      "id": 317,
+      "start_sec": 3100,
+      "speaker": "Kirk Johnson",
+      "en": "It would be very logical.",
+      "zh": "这很符合逻辑。"
+    },
+    {
+      "id": 318,
+      "start_sec": 3101,
+      "speaker": "Long Nguyen",
+      "en": "Yeah.",
+      "zh": "对。"
+    },
+    {
+      "id": 319,
+      "start_sec": 3102,
+      "speaker": "Kirk Johnson",
+      "en": "Like pretty reasonable for them to think that, no?",
+      "zh": "他们这么想挺合理的，不是吗？"
+    },
+    {
+      "id": 320,
+      "start_sec": 3104,
+      "speaker": "Long Nguyen",
+      "en": "Yeah. That's what I'm saying.",
+      "zh": "对。我就是这个意思。"
+    },
+    {
+      "id": 321,
+      "start_sec": 3107,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah. If that's not true, than, A, how can we prove that that's not true?",
+      "zh": "好。如果那不是真的，那么，第一，我们怎么证明那不是真的？"
+    },
+    {
+      "id": 322,
+      "start_sec": 3116,
+      "speaker": "Long Nguyen",
+      "en": "I can't prove it.",
+      "zh": "我证明不了。"
+    },
+    {
+      "id": 323,
+      "start_sec": 3118,
+      "speaker": "Kirk Johnson",
+      "en": "You can or you can't?",
+      "zh": "你能还是不能？"
+    },
+    {
+      "id": 324,
+      "start_sec": 3122,
+      "speaker": "Long Nguyen",
+      "en": "Can't.",
+      "zh": "不能。"
+    },
+    {
+      "id": 325,
+      "start_sec": 3123,
+      "speaker": "Kirk Johnson",
+      "en": "Then the question, B, is, where are they?",
+      "zh": "那第二个问题是，它们在哪儿？"
+    },
+    {
+      "id": 326,
+      "start_sec": 3125,
+      "speaker": "Long Nguyen",
+      "en": "Where? I don't know.",
+      "zh": "在哪儿？我不知道。"
+    },
+    {
+      "id": 327,
+      "start_sec": 3126,
+      "speaker": "Kirk Johnson",
+      "en": "How is that possible? How do you not know? Like, you know-- like, I mean, you and Edwin--",
+      "zh": "这怎么可能呢？你怎么会不知道？我是说，你和Edwin——"
+    },
+    {
+      "id": 328,
+      "start_sec": 3131,
+      "speaker": "Long Nguyen",
+      "en": "I know what Ed-- like, I don't know where because a tiny part was sold through me. You can't ask for a receipt for me not having skins.",
+      "zh": "我知道埃德——我是说，我不知道在哪儿，因为只有极少一部分是通过我卖出去的。你总不能让我拿出一张“我没有鸟皮”的收据吧。"
+    },
+    {
+      "id": 329,
+      "start_sec": 3154,
+      "speaker": "Sean Cole",
+      "en": "Kirk left Long's apartment feeling bad for him, but also frustrated. It still seemed like maybe he was holding something back. And he didn't know if he would ever see Long again.",
+      "zh": "Kirk离开Long的公寓时，既为他感到难过，又感到很沮丧。他似乎还是有所隐瞒。而且Kirk也不知道自己还会不会再见到Long。"
+    },
+    {
+      "id": 330,
+      "start_sec": 3163,
+      "speaker": "Sean Cole",
+      "en": "But then, the next morning, Long was waiting for Kirk in the lobby of his hotel. He told Kirk he had been thinking and decided to quit tying flies with exotic bird feathers. He was afraid, though, that he'd lose the few friends he still had.",
+      "zh": "但到了第二天早上，Long却在Kirk下榻酒店的大堂里等他。他告诉Kirk，他想了很多，决定不再用珍稀鸟类的羽毛来绑制毛钩了。不过他担心这样会失去仅有的几个朋友。"
+    },
+    {
+      "id": 331,
+      "start_sec": 3177,
+      "speaker": "Sean Cole",
+      "en": "He said they only liked him because he tied beautiful flies.",
+      "zh": "他说他们喜欢他，只是因为他绑的毛钩很漂亮。"
+    },
+    {
+      "id": 332,
+      "start_sec": 3180,
+      "speaker": "Sean Cole",
+      "en": "Kirk and Long spent the next two days hanging out. They walked around the city together, mostly sightseeing. And at one point, they met up on the steps of the National Gallery where Munch's painting, The Scream, was stolen in 1994 by thieves who broke through a window.",
+      "zh": "接下来的两天，Kirk和Long一起逛了逛。他们一起在城市里漫步，主要是观光。有一次，他们约在国家美术馆的台阶上见面——1994年，蒙克的画作《呐喊》就是被破窗而入的小偷从这里偷走的。"
+    },
+    {
+      "id": 333,
+      "start_sec": 3194,
+      "speaker": "Kirk Johnson",
+      "en": "And I just decided like, ah, screw it. I'm going to just do one more attack on his defenses here and see if I can get him to admit anything.",
+      "zh": "我当时就决定，啊，管他呢。我要再对他的心理防线发起一次进攻，看看能不能让他承认点什么。"
+    },
+    {
+      "id": 334,
+      "start_sec": 3208,
+      "speaker": "Kirk Johnson",
+      "en": "I heard from two separate people that, in the last year, you've told them that you have so much Indian crow, and you don't have any need for it. And so, what am I supposed to do with that?",
+      "zh": "我从两个不同的人那里听说，在过去一年里，你曾对他们说你有太多印度乌鸦的羽毛，根本用不完。那你让我怎么看待这件事？"
+    },
+    {
+      "id": 335,
+      "start_sec": 3223,
+      "speaker": "Long Nguyen",
+      "en": "You do whatever you--",
+      "zh": "你想怎么——"
+    },
+    {
+      "id": 336,
+      "start_sec": 3225,
+      "speaker": "Kirk Johnson",
+      "en": "But is it true?",
+      "zh": "但这是真的吗？"
+    },
+    {
+      "id": 337,
+      "start_sec": 3226,
+      "speaker": "Long Nguyen",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 338,
+      "start_sec": 3227,
+      "speaker": "Kirk Johnson",
+      "en": "That you have a lot of Indian crow?",
+      "zh": "你有很多印度乌鸦的羽毛？"
+    },
+    {
+      "id": 339,
+      "start_sec": 3229,
+      "speaker": "Long Nguyen",
+      "en": "No. I have, like-- I still have some of the packages of the ones I was supposed to sell.",
+      "zh": "不是。我只是——我手里还留着一些原本应该卖掉的羽毛包。"
+    },
+    {
+      "id": 340,
+      "start_sec": 3239,
+      "speaker": "Kirk Johnson",
+      "en": "OK.",
+      "zh": "好吧。"
+    },
+    {
+      "id": 341,
+      "start_sec": 3241,
+      "speaker": "Sean Cole",
+      "en": "Long kept those packages he was supposed to sell for himself, after Edwin was arrested. He sent back the bird skins, but he kept the feathers.",
+      "zh": "Edwin被捕后，Long把那些原本要卖的羽毛包留了下来。他把鸟皮寄了回去，但留下了羽毛。"
+    },
+    {
+      "id": 342,
+      "start_sec": 3249,
+      "speaker": "Kirk Johnson",
+      "en": "And suddenly, I was like, OK, now we're getting somewhere.",
+      "zh": "突然间，我就觉得，好，现在我们总算有点进展了。"
+    },
+    {
+      "id": 343,
+      "start_sec": 3253,
+      "speaker": "Kirk Johnson",
+      "en": "Like, how many?",
+      "zh": "大概有多少？"
+    },
+    {
+      "id": 344,
+      "start_sec": 3254,
+      "speaker": "Kirk Johnson",
+      "en": "And he was just miserable under this line of questioning, but he finally estimated that he had between 600 and 800 of these feathers from Edwin.",
+      "zh": "他在这种盘问下显得痛苦极了，但最后还是估计自己手里有600到800根来自Edwin的羽毛。"
+    },
+    {
+      "id": 345,
+      "start_sec": 3265,
+      "speaker": "Kirk Johnson",
+      "en": "But 800 is a lot of feathers.",
+      "zh": "800根羽毛可不少啊。"
+    },
+    {
+      "id": 346,
+      "start_sec": 3266,
+      "speaker": "Long Nguyen",
+      "en": "Yeah, I know.",
+      "zh": "是啊，我知道。"
+    },
+    {
+      "id": 347,
+      "start_sec": 3268,
+      "speaker": "Sean Cole",
+      "en": "And he didn't have that many anymore. He had sold half of them-- again, back before he knew they were stolen-- and kept the rest, which he had been tying with ever since. He was now down to about 100 feathers.",
+      "zh": "不过他现在没有那么多了。他卖掉了一半——同样是在他知道这些是赃物之前——留下了其余的，一直用来绑毛钩。他现在手里大概只剩100根羽毛了。"
+    },
+    {
+      "id": 348,
+      "start_sec": 3280,
+      "speaker": "Sean Cole",
+      "en": "Kirk says Long also admitted that the number of birds Edwin sent him was more like 10 or 20, rather than just a few. We checked this with Long, and he refutes it. In any case, Kirk finally felt like he was closing in on what he'd been after.",
+      "zh": "Kirk说Long还承认，Edwin寄给他的鸟类数量更像是10只或20只，而不只是几只。我们向Long核实过这一点，他否认了。无论如何，Kirk终于觉得自己离一直追寻的真相越来越近了。"
+    },
+    {
+      "id": 349,
+      "start_sec": 3300,
+      "speaker": "Sean Cole",
+      "en": "Obviously, he had no real standing to be asking any of these questions or making demands. He wasn't the police. He didn't work for the museum. But he had been on this case so doggedly for so long.",
+      "zh": "显然，他其实并没有真正的立场去问这些问题或提出要求。他不是警察，也不在博物馆工作。但他追查这起案件已经如此执着、如此之久。"
+    },
+    {
+      "id": 350,
+      "start_sec": 3311,
+      "speaker": "Kirk Johnson",
+      "en": "I was like, Long, you know you have to show me these things, right? And he kind of very quietly said, yes. And then he started crying. And he--",
+      "zh": "我当时就说，Long，你知道你必须把这些东西给我看看，对吧？他非常小声地说，是的。然后他就哭了起来。然后他——"
+    },
+    {
+      "id": 351,
+      "start_sec": 3322,
+      "speaker": "Sean Cole",
+      "en": "He started crying?",
+      "zh": "他哭了？"
+    },
+    {
+      "id": 352,
+      "start_sec": 3323,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah, and he told me he's never told anyone about this, that not even his family knows about this, that he's never admitted this to anyone. And I saw someone who was really struggling with his actions in a way that I hadn't seen with Edwin. There were no tears in the Edwin interview.",
+      "zh": "是啊，他告诉我他从未对任何人提起过这件事，连他的家人都不知道，他从未向任何人承认过。我看到了一个真正在为自己的行为而挣扎的人，这是我在采访Edwin时从未见过的。采访Edwin时可没有一滴眼泪。"
+    },
+    {
+      "id": 353,
+      "start_sec": 3346,
+      "speaker": "Sean Cole",
+      "en": "Right.",
+      "zh": "没错。"
+    },
+    {
+      "id": 354,
+      "start_sec": 3346,
+      "speaker": "Kirk Johnson",
+      "en": "I mean, there was a kind of a-- he thought it was just as crazy as I did-- this whole story-- attitude, you know?",
+      "zh": "我是说，他当时有种——他觉得这整个故事和我一样疯狂——就是那种态度，你懂吧？"
+    },
+    {
+      "id": 355,
+      "start_sec": 3354,
+      "speaker": "Sean Cole",
+      "en": "So not only are you getting a better accounting of their co-involvement and the number of birds that were involved, but also there's something else that you've been looking for, which is like contrition, kind of.",
+      "zh": "所以你不仅更清楚地掌握了他们共同参与的情况和涉及的鸟类数量，而且还有另一种你一直在寻找的东西，那就是某种悔意。"
+    },
+    {
+      "id": 356,
+      "start_sec": 3369,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah. Yeah.",
+      "zh": "对。对。"
+    },
+    {
+      "id": 357,
+      "start_sec": 3370,
+      "speaker": "Sean Cole",
+      "en": "Kirk and Long took the train back to Long's apartment where Long dipped in and fetched his binder of feathers, sort of like a stamp book with little pockets. They brought it to a local bar, ordered a couple of beers, and opened it.",
+      "zh": "Kirk和Long坐火车回到Long的公寓，Long进去拿出了他的羽毛活页夹，有点像带小口袋的集邮册。他们把它带到当地一家酒吧，点了几杯啤酒，然后打开了活页夹。"
+    },
+    {
+      "id": 358,
+      "start_sec": 3382,
+      "speaker": "Kirk Johnson",
+      "en": "Can I take pictures?",
+      "zh": "我可以拍照吗？"
+    },
+    {
+      "id": 359,
+      "start_sec": 3384,
+      "speaker": "Long Nguyen",
+      "en": "Sure.",
+      "zh": "当然。"
+    },
+    {
+      "id": 360,
+      "start_sec": 3385,
+      "speaker": "Kirk Johnson",
+      "en": "I want to ask you just like, what's what, kind of.",
+      "zh": "我想问问你，哪根是哪根，大概这样。"
+    },
+    {
+      "id": 361,
+      "start_sec": 3389,
+      "speaker": "Sean Cole",
+      "en": "And four years after he had first heard about the heist, Kirk had them in his hands, feathers that no one else knew about, that Edwin Rist had stolen from the Tring Museum. It was the first time he had seen stolen Tring Museum feathers in the wild, fugitive feathers.",
+      "zh": "在第一次听说这起盗窃案四年后，Kirk终于把它们拿在了手里——那些没人知道的、Edwin Rist从特林博物馆偷来的羽毛。这是他第一次在现实中见到失窃的特林博物馆羽毛，这些流落在外的羽毛。"
+    },
+    {
+      "id": 362,
+      "start_sec": 3404,
+      "speaker": "Sean Cole",
+      "en": "Kirk says holding that binder, he felt a straight line back to Wallace, Wallace who wrote, \"All living things were not made for man.\" Still, Wallace probably never pictured two guys poring over the detached feathers of his birds in a bar in suburban Oslo.",
+      "zh": "Kirk说，捧着那个活页夹，他感觉自己与Wallace之间有一条直线相连——Wallace曾写道：“并非所有生灵都是为人类而造。”不过，Wallace大概从未想象过，有两个男人会在奥斯陆郊区的一家酒吧里，仔细端详着他那些鸟儿身上拔下来的羽毛。"
+    },
+    {
+      "id": 363,
+      "start_sec": 3420,
+      "speaker": "Kirk Johnson",
+      "en": "So this is like-- these are Tring, and this is--",
+      "zh": "所以这个是——这些是特林的，这个是——"
+    },
+    {
+      "id": 364,
+      "start_sec": 3423,
+      "speaker": "Long Nguyen",
+      "en": "This is Tring, this is not Tring.",
+      "zh": "这是特林的，这不是特林的。"
+    },
+    {
+      "id": 365,
+      "start_sec": 3426,
+      "speaker": "Kirk Johnson",
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "id": 366,
+      "start_sec": 3426,
+      "speaker": "Long Nguyen",
+      "en": "This is Tring.",
+      "zh": "这是特林的。"
+    },
+    {
+      "id": 367,
+      "start_sec": 3428,
+      "speaker": "Kirk Johnson",
+      "en": "OK, so there's like--",
+      "zh": "好，那这里大概有——"
+    },
+    {
+      "id": 368,
+      "start_sec": 3429,
+      "speaker": "Long Nguyen",
+      "en": "Should we just count only the Tring first?",
+      "zh": "我们要不要先只数特林的？"
+    },
+    {
+      "id": 369,
+      "start_sec": 3432,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah.",
+      "zh": "好。"
+    },
+    {
+      "id": 370,
+      "start_sec": 3432,
+      "speaker": "Long Nguyen",
+      "en": "And then I'll tell about every feather.",
+      "zh": "然后我再告诉你每根羽毛的来历。"
+    },
+    {
+      "id": 371,
+      "start_sec": 3435,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah, that'd be great.",
+      "zh": "好，太好了。"
+    },
+    {
+      "id": 372,
+      "start_sec": 3436,
+      "speaker": "Long Nguyen",
+      "en": "OK. 1, 2, 3, 4 , 5, 6, 7--",
+      "zh": "好。1、2、3、4、5、6、7——"
+    },
+    {
+      "id": 373,
+      "start_sec": 3439,
+      "speaker": "Kirk Johnson",
+      "en": "And I just remember very clearly having two thoughts. One was, here they are. I found them.",
+      "zh": "我非常清楚地记得当时脑海里有两个念头。一个是：它们就在这里，我找到它们了。"
+    },
+    {
+      "id": 374,
+      "start_sec": 3447,
+      "speaker": "Kirk Johnson",
+      "en": "And how can you tell so quickly which ones are Tring?",
+      "zh": "你怎么能这么快就分辨出哪些是特林的？"
+    },
+    {
+      "id": 375,
+      "start_sec": 3449,
+      "speaker": "Long Nguyen",
+      "en": "Wait. Wait.",
+      "zh": "等等。等等。"
+    },
+    {
+      "id": 376,
+      "start_sec": 3450,
+      "speaker": "Kirk Johnson",
+      "en": "OK, sorry. You're at 40 there.",
+      "zh": "好，抱歉。你刚才数到40了。"
+    },
+    {
+      "id": 377,
+      "start_sec": 3452,
+      "speaker": "Long Nguyen",
+      "en": "40?",
+      "zh": "40？"
+    },
+    {
+      "id": 378,
+      "start_sec": 3452,
+      "speaker": "Kirk Johnson",
+      "en": "Mm-hm.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 379,
+      "start_sec": 3452,
+      "speaker": "Long Nguyen",
+      "en": "One.",
+      "zh": "41。"
+    },
+    {
+      "id": 380,
+      "start_sec": 3453,
+      "speaker": "Kirk Johnson",
+      "en": "And then, at the same time, recognizing just how pathetic it all was and how small it all was. There wasn't a box of missing birds. There were no labels.",
+      "zh": "而与此同时，我也意识到这一切是多么可悲，又是多么微不足道。根本没有一箱失踪的鸟，也没有标签。"
+    },
+    {
+      "id": 381,
+      "start_sec": 3467,
+      "speaker": "Kirk Johnson",
+      "en": "These things, I knew what happened. They're just plucked, harvested feathers from 150-year-old birds that will never be returned to their-- you can't reattach them to a bird. You can't do anything with them.",
+      "zh": "这些东西，我知道发生了什么。它们只是从150年前的鸟身上拔下来、收集起来的羽毛，永远也回不到原来的——你没法把它们重新粘回鸟身上。你拿它们毫无办法。"
+    },
+    {
+      "id": 382,
+      "start_sec": 3483,
+      "speaker": "Kirk Johnson",
+      "en": "And so it was this complicated moment where I was really kind of proud, but also a little embarrassed. Because I was like, this is not-- there's nothing really triumphant about this moment.",
+      "zh": "所以那是一个复杂的时刻，我既感到有点骄傲，又觉得有点尴尬。因为我心想，这并不是——这一刻其实并没有什么胜利可言。"
+    },
+    {
+      "id": 383,
+      "start_sec": 3509,
+      "speaker": "Sean Cole",
+      "en": "Kirk told Long he thought Long should send the feathers back to the museum, partly because it might help Long put the whole ugly business behind him. And Long agreed. It took him a few months, but he finally stuffed them all into an envelope with no return address.",
+      "zh": "Kirk对Long说，他认为Long应该把这些羽毛寄回博物馆，部分原因是这或许能帮Long把这整件丑事彻底抛在脑后。Long同意了。他花了好几个月才下定决心，最后终于把它们全部塞进了一个没有寄件人地址的信封里。"
+    },
+    {
+      "id": 384,
+      "start_sec": 3523,
+      "speaker": "Sean Cole",
+      "en": "Kirk learned of two other full bird skins that definitively came from the Tring. The buyer lives in South Africa and has no interest in sending them back. About 20 others belonging to a guy in Montreal looked like possible Tring birds, but he's resold them already.",
+      "zh": "Kirk还了解到另外两张确定来自特林博物馆的完整鸟皮。买家住在南非，根本无意归还。蒙特利尔的一个人手里有大约20张看起来像是特林博物馆的鸟皮，但他已经转手卖掉了。"
+    },
+    {
+      "id": 385,
+      "start_sec": 3537,
+      "speaker": "Sean Cole",
+      "en": "And say Long sold 10 more of them. That would bring the total number of birds unaccounted for down to 32, which means, A, there's just no way to find out what happened to all of them anymore.",
+      "zh": "就算Long卖掉了其中10只，那也让下落不明的鸟类总数降到了32只，这意味着，第一，已经根本不可能查明所有鸟的下落了。"
+    },
+    {
+      "id": 386,
+      "start_sec": 3548,
+      "speaker": "Sean Cole",
+      "en": "And B, Edwin is not the only fly tyer in the world who felt OK about knowingly owning stolen property.",
+      "zh": "第二，Edwin并不是世界上唯一一个明知是赃物却依然心安理得占为己有的毛钩绑制师。"
+    },
+    {
+      "id": 387,
+      "start_sec": 3555,
+      "speaker": "Kirk Johnson",
+      "en": "Anyone who bought anything from him should send it back to the museum in whatever shape it's in.",
+      "zh": "任何从他那里买过东西的人，都应该把东西寄回博物馆，不管它现在是什么样子。"
+    },
+    {
+      "id": 388,
+      "start_sec": 3561,
+      "speaker": "Sean Cole",
+      "en": "But what would come of them sending back parts of birds, or feathers, or whatever?",
+      "zh": "但把鸟的残骸、羽毛之类的东西寄回去又有什么意义呢？"
+    },
+    {
+      "id": 389,
+      "start_sec": 3569,
+      "speaker": "Kirk Johnson",
+      "en": "Nothing.",
+      "zh": "没有意义。"
+    },
+    {
+      "id": 390,
+      "start_sec": 3570,
+      "speaker": "Sean Cole",
+      "en": "Nothing.",
+      "zh": "没有意义。"
+    },
+    {
+      "id": 391,
+      "start_sec": 3570,
+      "speaker": "Kirk Johnson",
+      "en": "No scientific value. I mean, maybe someone will figure out down the line how to figure out which feather came from which bird, but it would just be a moral victory, honestly.",
+      "zh": "没有科研价值。我是说，也许将来会有人想出办法，弄清楚哪根羽毛来自哪只鸟，但说实话，这只是一场道德上的胜利。"
+    },
+    {
+      "id": 392,
+      "start_sec": 3584,
+      "speaker": "Sean Cole",
+      "en": "A moral victory?",
+      "zh": "道德上的胜利？"
+    },
+    {
+      "id": 393,
+      "start_sec": 3585,
+      "speaker": "Kirk Johnson",
+      "en": "Yeah. I mean, it's not-- and I'm fully aware of that. Like, they're not going to be used, but they don't belong to this community.",
+      "zh": "对。我是说，它不会——我完全清楚这一点。就像，它们不会被拿来做什么，但它们不属于这个圈子。"
+    },
+    {
+      "id": 394,
+      "start_sec": 3593,
+      "speaker": "Kirk Johnson",
+      "en": "They belong to that museum. And the end of this should be everyone just return things that they know are stolen, even if it's two feathers. And they can walk around with their head a little bit higher.",
+      "zh": "它们属于那家博物馆。这件事的结局应该是每个人都把明知是偷来的东西还回去，哪怕只有两根羽毛。这样他们走起路来也能稍微挺直一点腰板。"
+    },
+    {
+      "id": 395,
+      "start_sec": 3606,
+      "speaker": "Kirk Johnson",
+      "en": "And maybe that's just so stupid of me for suggesting this. But if the choice is between them returning it and them getting to keep it, that seems easy to me.",
+      "zh": "也许我这么建议显得很蠢。但如果选择是在“他们归还”和“他们留着”之间，对我来说这很容易选。"
+    },
+    {
+      "id": 396,
+      "start_sec": 3616,
+      "speaker": "Sean Cole",
+      "en": "But Kirk finally decided to let go of this case. He realized that he had become just as obsessive as Edwin about the birds and as obsessive as Wallace, for that matter. All three men, for completely different reasons, spent years fixating over the very same birds-- not the same species, the same physical animals.",
+      "zh": "但Kirk最终决定放下这起案件。他意识到自己对这些鸟的执着已经和Edwin不相上下，甚至和Wallace一样执着。这三个男人，出于完全不同的原因，都花了数年时间痴迷于完全相同的那些鸟——不是同一个物种，而是实实在在的同一批动物。"
+    },
+    {
+      "id": 397,
+      "start_sec": 3634,
+      "speaker": "Sean Cole",
+      "en": "Wallace wanted knowledge. Edwin saw a lot of beautiful colors and guessed dollar signs. And Kirk, though he knows how loony this sounds, wanted to avenge the birds.",
+      "zh": "Wallace想要的是知识。Edwin看到的是绚丽的色彩，想到的是钞票。而Kirk，尽管他知道这听起来有多疯狂，他想为这些鸟儿讨回公道。"
+    },
+    {
+      "id": 398,
+      "start_sec": 3645,
+      "speaker": "Sean Cole",
+      "en": "As a last-ditch effort, and with the museum's knowledge, he went on the main fly tying forum and said that the Tring was ready to accept any anonymous returns, no questions asked.",
+      "zh": "作为最后的努力，在博物馆知情的情况下，他去了那个主要的毛钩绑制论坛，表示特林博物馆愿意接受任何匿名归还，绝不追究。"
+    },
+    {
+      "id": 399,
+      "start_sec": 3654,
+      "speaker": "Sean Cole",
+      "en": "He said, as much as I would personally like to know who might be in possession of any of the missing skins, it is much more important that they be returned. And I have included the museum's address below for anyone who is so inclined.",
+      "zh": "他写道：虽然我个人很想知道是谁可能持有失踪的鸟皮，但更重要的是它们能被归还。我在下面附上了博物馆的地址，供有意归还的人参考。"
+    },
+    {
+      "id": 400,
+      "start_sec": 3667,
+      "speaker": "Sean Cole",
+      "en": "I don't mean to lecture-- and I imagine that some of you might be annoyed by this point-- but I am challenging you to help remove this cloud that hangs over your hobby. Simply deleting any reference to what happened at the Tring doesn't seem like the best way of coming to terms with it.",
+      "zh": "我无意说教——我想你们中的一些人到这会儿可能已经烦了——但我是在向你们发起挑战，请帮助消除笼罩在你们这项爱好之上的阴云。仅仅删除任何关于特林博物馆失窃案的提及，似乎并不是面对这件事的最佳方式。"
+    },
+    {
+      "id": 401,
+      "start_sec": 3682,
+      "speaker": "Sean Cole",
+      "en": "And then, more than 40 members of the fly tying community asked the moderator of the forum to delete Kirk's post. And like so many other things in this story, it disappeared.",
+      "zh": "随后，超过40名毛钩绑制圈的成员要求论坛版主删除Kirk的帖子。就像这个故事里的许多其他事物一样，它消失了。"
+    },
+    {
+      "id": 402,
+      "start_sec": 3703,
+      "speaker": "Sean Cole",
+      "en": "Kirk Johnson wrote an excellent book about the museum heist, which was the basis for this story. It has lots of details that we weren't able to get into on the radio. It's called The Feather Thief-- Beauty, Obsession, and the Natural History Heist of the Century.",
+      "zh": "Kirk Johnson写了一本关于这起博物馆盗窃案的精彩著作，这也是本期故事的蓝本。书里有很多我们在广播里没能讲到的细节。这本书叫《羽毛窃贼：美丽、痴迷与世纪自然历史盗窃案》（The Feather Thief: Beauty, Obsession, and the Natural History Heist of the Century）。"
+    },
+    {
+      "id": 403,
+      "start_sec": 3733,
+      "speaker": "Sean Cole",
+      "en": "Our program is produced today by Miki Meek. The people who help make our show-- Dana Chivvis, Neil Drumming, Damian Gray, Hannah Joffe-Walt, David Kestenbaum, Seth Lind, Anna Martin, Robin Simeon, Christopher Switala, Stowe Nelson, Julia Whitaker, and Diane Wu. Our senior producer is Brian Reed, managing editor, Susan Burton, research help from Michelle Harris.",
+      "zh": "本期节目由Miki Meek制作。协助制作我们节目的成员有：Dana Chivvis、Neil Drumming、Damian Gray、Hannah Joffe-Walt、David Kestenbaum、Seth Lind、Anna Martin、Robin Simeon、Christopher Switala、Stowe Nelson、Julia Whitaker和Diane Wu。我们的高级制片人是Brian Reed，执行主编是Susan Burton，研究协助由Michelle Harris提供。"
+    },
+    {
+      "id": 404,
+      "start_sec": 3753,
+      "speaker": "Sean Cole",
+      "en": "Special thanks today to Ellen Paul, James Costa, and Marion Bentley.",
+      "zh": "特别感谢今天的Ellen Paul、James Costa和Marion Bentley。"
+    },
+    {
+      "id": 405,
+      "start_sec": 3757,
+      "speaker": "Sean Cole",
+      "en": "Our website is thisamericanlife.org, where you can listen to our archive of over 600 episodes, totally free. This American Life is delivered to public radio stations by PRX, the Public Radio Exchange. Thanks, as always, to my boss, Ira Glass.",
+      "zh": "我们的网站是 thisamericanlife.org，你可以在那里免费收听我们超过600期的节目存档。《This American Life》由公共广播交换网 PRX 向公共广播电台传送。一如既往，感谢我的老板Ira Glass。"
+    },
+    {
+      "id": 406,
+      "start_sec": 3769,
+      "speaker": "Sean Cole",
+      "en": "You know, I happened to see him in the park last weekend with his two dogs, a labradoodle and a Pomeranian. It was just the three of them walking along. And he got really hostile when I approached them.",
+      "zh": "你知道吗，上周末我在公园里碰巧看到他带着他的两条狗，一只拉布拉多贵宾犬和一只博美犬。就他们三个在散步。当我走近他们时，他变得非常有敌意。"
+    },
+    {
+      "id": 407,
+      "start_sec": 3779,
+      "speaker": "Kirk Johnson",
+      "en": "We're a small, tight-knit community. And you do not want to piss us off.",
+      "zh": "我们是一个很小、联系紧密的圈子。你绝对不想惹恼我们。"
+    },
+    {
+      "id": 408,
+      "start_sec": 3784,
+      "speaker": "Sean Cole",
+      "en": "I'm Sean Cole. Ira's back next week with more stories of This American Life.",
+      "zh": "我是Sean Cole。Ira下周会带着更多《This American Life》的故事回来。"
+    }
+  ]
+}
