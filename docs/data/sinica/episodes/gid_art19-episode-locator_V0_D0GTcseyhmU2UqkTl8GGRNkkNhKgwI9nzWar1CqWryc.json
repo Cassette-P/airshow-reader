@@ -1,0 +1,2995 @@
+{
+  "schema_version": "3.0",
+  "show_id": "sinica",
+  "guid": "gid://art19-episode-locator/V0/D0GTcseyhmU2UqkTl8GGRNkkNhKgwI9nzWar1CqWryc",
+  "title": "A Language Built by Committee: Jeffrey Weng on How Mandarin Conquered China",
+  "pub_date": "2026-12-02T16:00:00Z",
+  "duration_sec": 4437,
+  "audio_url": "https://rss.art19.com/episodes/1dbcb0e3-8de0-45c6-b3c2-df55aed11f7c.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+  "summary_zh": "本期Sinica节目中，Kaiser Kuo对话台湾大学社会学系助理教授Jeffrey Weng，探讨其新著With One Voice: Mandarin's Conquest of China。针对Benedict Anderson、Ernest Gellner等民族主义理论家认为汉字跨方言可读为中国现代国家建构提供“捷径”的观点，Jeffrey Weng指出：现代标准汉语（普通话/国语）并非北京方言的自然延续，而是1910至1930年代由一小批南方精英主导的学者逐字投票设计的制度产物，诞生之初几乎没有母语使用者。对话进一步剖析了科举与文言文的复杂遗产、甲午战败后“文盲问题”的浮现、语言联邦制的落败、1935年国民政府简字风波背后的印刷成本博弈，以及日本、朝鲜半岛与越南在汉字圈现代化中的路径分化。最后，嘉宾以福建祖籍村三代人的语言变迁为例，点明普通话普及虽带来跨地域经济机遇，却也伴随着地方方言消亡的深层现代性矛盾。",
+  "key_takeaways_zh": [
+    "现代标准汉语（普通话/国语）并非北京方言的自然延伸，而是1910至1930年代由一小批以南方籍为主的知识精英逐字投票设计的制度产物，创立之初几乎没有母语使用者。",
+    "汉字并未给中国的现代民族国家建构提供捷径，从面向少数士人的科举文言体系转向全民白话文与标准语教育，耗费了巨大的国家资源与制度工程。",
+    "1895年甲午战败与日本大众教育的冲击催生了中国知识界对“文盲问题”的重新定义，使不识字从前现代的日常常态演变为关乎民族存亡的现代危机。",
+    "1935年国民政府率先推行简体字受阻源于上海书业公会的印刷成本抗议，而繁简之争与注音符号直到1950年代末才彻底政治化为两岸对立的身份标签。",
+    "普通话的全面普及是一场充满张力的现代性进程：它打破地域壁垒、为普通人开启跨省经济流动机遇，但也加速了地方方言与本土文化记忆的代际消亡。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 433,
+      "title_zh": "委员会逐字投票“发明”国语",
+      "summary_zh": "Jeffrey Weng反驳了普通话只是精英强加北京话的传统观点，指出1913年读音统一会由大多非北京籍的代表逐字投票，造出90%北京读书音与10%江浙音混合的人造标准语。事实上当时北京话的声望并不如南京官话，这一结果更多是各方妥协的产物。",
+      "quote_en": "Because the people who invented this language literally did so by committee. They were voting character by character."
+    },
+    {
+      "start_sec": 688,
+      "title_zh": "汉字并非民族建构的“捷径”",
+      "summary_zh": "针对Benedict Anderson、Ernest Gellner等民族主义理论家认为汉字跨方言可读让中国免于语言战争的说法，Jeffrey Weng以宋庆龄用上海音读白话文以及香港的粤语书面语为例，指出书面白话仍需习得特定语法与词汇。让数亿人掌握现代书面汉语是一场极其艰巨的制度工程。",
+      "quote_en": "It's written Mandarin, and it's not a universal language. It's not a symbolic sort of set of rebuses that you can sort of extract meaning from."
+    },
+    {
+      "start_sec": 903,
+      "title_zh": "科举制度与文言文的遗产重估",
+      "summary_zh": "Jeffrey Weng援引Ben Elman与Evelyn Rawski的研究指出，清代科举庞大的“落第者”群体反而支撑了可观的社会基础识字率。五四运动对文言文的排斥并非彻底断裂，现代汉语与台湾公文仍保留大量文言表达，而大众教育普及反倒扩大了普通人接触传统经典的可能。",
+      "quote_en": "The real story as a sociologist is not the test. It's the institutions that sort of are involved in spreading this kind of reading and writing and sort of consciousness to the rest of the population."
+    },
+    {
+      "start_sec": 1748,
+      "title_zh": "为何“语言联邦制”未能胜出",
+      "summary_zh": "清亡后的乱世曾涌现世界语运动与John DeFrancis所述的左翼“语言联邦制”构想，主张以地方母语和拼音开展教育。然而在国家建构的竞争中，缺乏强有力中心支撑的多元标准成本过高，最终能够建立全国性教育制度的单一标准语意识形态占据了上风。",
+      "quote_en": "It's not necessarily the technically most efficient or the most ingenious or the easiest to learn, but it's the ideology that fashions institutions that's able to sort of spread itself all over the country."
+    },
+    {
+      "start_sec": 1955,
+      "title_zh": "赵元任、胡适与“小圈子”造语",
+      "summary_zh": "国语标准的制定高度集中于胡适、赵元任、钱玄同等极少数留美留日精英的沙龙讨论之中。赵元任曾自称1930年代唯一会说标准国语的人，并在录制教学唱片时果断剔除了大量北京话的儿化音，使标准语逐渐脱离具体地域，成为一种“无地域归属”的国家规范。",
+      "quote_en": "He claims to have been the only living speaker of Standard Mandarin in the 1930s."
+    },
+    {
+      "start_sec": 2613,
+      "title_zh": "甲午战败与“文盲问题”的发现",
+      "summary_zh": "在前现代社会，绝大多数人不识字本是常态，直到1895年甲午战败促使中国知识分子考察日本大众教育，文盲才骤然成为民族危亡的症结。伴随工业化与农村人口进厂务工，基础识字与算术成为现代劳动力的刚性需求，但脱离日常生活的乡村扫盲依然阻力重重。",
+      "quote_en": "But I think defeat in war is where the switch gets flipped, and then suddenly they see illiteracy all around them, right? You can't unsee it."
+    },
+    {
+      "start_sec": 2820,
+      "title_zh": "1935年简字风波与文字政治化",
+      "summary_zh": "Jeffrey Weng在上海档案馆发现，1935年国民政府推行324个简体字四个月后撤回，并非单纯因传统派反对，而是遭到上海书业同业公会因换版成本高昂的强烈抵制。直到1950年代末两岸对立加剧，简体字与注音符号才彻底摆脱原本的历史渊源，演变为各自阵营的身份徽章。",
+      "quote_en": "And simplified characters were first implemented as policy by the KMT, the Guomindang, by the Chinese Nationalist Party in 1935, and yet they have become this symbol of PRC distinctiveness."
+    },
+    {
+      "start_sec": 3143,
+      "title_zh": "东亚汉字圈的分道扬镳",
+      "summary_zh": "日本在语言现代化中扮演了模范与威胁的双重角色，现代汉语吸收了大量经日本转译的“回归借词”（如社会、经济、卫生、银行）。相比之下，朝鲜半岛在战后全面转向谚文，越南则将法国传教士发明的拉丁化国语字转化为反殖民的民族独立工具。",
+      "quote_en": "And you look at it and you start to realize that it's impossible to speak modern Chinese without these Japanese sort of round-trip loans."
+    },
+    {
+      "start_sec": 3439,
+      "title_zh": "福建祖籍村三代人的语言得失",
+      "summary_zh": "Jeffrey Weng通过福建福清坑边村三四代人的日常观察，呈现了普通话普及的惊人速度：祖辈仅会方言，而孩童间已全面使用普通话。普通话帮助外出务工的亲戚跨越地域限制获取财富与建房资本，但代价是地方文化表达与祖孙沟通的断裂，令他深感现代化的矛盾与悲喜交织。",
+      "quote_en": "So the local is lost and the national is gained, and, you know, there's no way around it."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "vernacular",
+      "meaning_zh": "白话；地方通俗口语",
+      "note_zh": "在民族主义与语言史讨论中，特指民众日常使用的活态语言，与精英专用的拉丁语、文言文等古典书面语相对。",
+      "start_sec": 66
+    },
+    {
+      "term": "unmitigated",
+      "meaning_zh": "彻头彻尾的、毫无保留的",
+      "note_zh": "英语中常与负面词连用（如 unmitigated disaster），节目中反用于“an unmitigated gift”，指汉字并非毫无弊端的纯粹恩赐。",
+      "start_sec": 104
+    },
+    {
+      "term": "register",
+      "meaning_zh": "语域；语体层次",
+      "note_zh": "社会语言学核心术语，指语言在不同阶层或社交场合的正式程度差异，如读书音（文读）与口语白读、书面语与俚语之分。",
+      "start_sec": 533
+    },
+    {
+      "term": "rebus",
+      "meaning_zh": "画谜；表意符号",
+      "note_zh": "嘉宾借此反驳外界对汉字的刻板印象，强调汉字并非脱离特定语言语法、单靠字形就能跨语种直读的万能表意符号系统。",
+      "start_sec": 837
+    },
+    {
+      "term": "iconoclast",
+      "meaning_zh": "反传统者；打破旧习者",
+      "note_zh": "原指宗教史上破坏圣像的人，在近代思想史语境中常指五四时期激进批判科举、礼教与传统文学的革新知识分子。",
+      "start_sec": 1178
+    },
+    {
+      "term": "heterogeneity",
+      "meaning_zh": "异质性；高度多样性",
+      "note_zh": "社会学与语言学高频词，指一个国家或社会内部在方言、族群或文化结构上高度分化、缺乏同质性的状态。",
+      "start_sec": 1839
+    },
+    {
+      "term": "halcyon",
+      "meaning_zh": "宁静祥和的；黄金时代的",
+      "note_zh": "典出希腊神话中能使海面风平浪静的翠鸟，常见搭配 halcyon past，节目中用以警示不要对前现代方言生态过度浪漫化。",
+      "start_sec": 1918
+    },
+    {
+      "term": "proletarianization",
+      "meaning_zh": "无产阶级化",
+      "note_zh": "马克思主义社会学常用术语，指农民脱离土地进入工厂成为雇佣劳动者的过程，节目中用于解释工业化对大众基础识字的制度需求。",
+      "start_sec": 2773
+    },
+    {
+      "term": "round-trip loans",
+      "meaning_zh": "回归借词（和制汉语回流词）",
+      "note_zh": "语言学专有名词，指源自中国古籍的词汇传入日本后被赋予现代西学含义（如“卫生”“经济”），再反向输入现代汉语的现象。",
+      "start_sec": 3282
+    },
+    {
+      "term": "positionality",
+      "meaning_zh": "立场性；研究者的社会位置",
+      "note_zh": "社会学与人类学反思方法论的重要概念，指学者自身的出身、族群、阶层与语言背景如何塑造其研究视角与认知盲点。",
+      "start_sec": 3725
+    }
+  ],
+  "references": [
+    {
+      "title": "Imagined Communities（想象的共同体）",
+      "creator": "Benedict Anderson",
+      "category": "book",
+      "note_zh": "民族主义研究经典著作，节目中作为“汉字赋予中国民族建构捷径”这一主流叙事的代表被讨论并反思。",
+      "start_sec": 49,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Imagined_Communities"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/399136.Imagined_Communities"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/26810557/"
+        }
+      ]
+    },
+    {
+      "title": "A Billion Voices",
+      "creator": "David Moser",
+      "category": "book",
+      "note_zh": "Kaiser Kuo推荐的面向大众读者的普通话通史读物，与Jeffrey Weng偏向社会学分析的新书形成互补。",
+      "start_sec": 195,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/29501533-a-billion-voices"
+        }
+      ]
+    },
+    {
+      "title": "With One Voice: Mandarin's Conquest of China",
+      "creator": "Jeffrey Weng",
+      "category": "book",
+      "note_zh": "本期节目的核心讨论著作，由斯坦福大学出版社出版，从社会学视角剖析现代标准汉语的制度建构与全国推广历程。",
+      "start_sec": 226,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/249210350-with-one-voice"
+        }
+      ]
+    },
+    {
+      "title": "Kingdom of Characters",
+      "creator": "Jing Tsu",
+      "category": "book",
+      "note_zh": "探讨汉字在打字机、电报与现代信息时代演变的史学著作，Kaiser Kuo将其列为往期Sinica最喜爱的书单之一并推荐回顾。",
+      "start_sec": 256,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Characters"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/57866423-kingdom-of-characters"
+        }
+      ]
+    },
+    {
+      "title": "Translingual Practice（跨语际实践）",
+      "creator": "Lydia Liu",
+      "category": "book",
+      "note_zh": "Jeffrey Weng高度赞誉的语言史名著，其书后附录详尽梳理了现代汉语中大量经日本转译回流的西学概念与借词。",
+      "start_sec": 3257,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/2080346.Translingual_Practice"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/35687331/"
+        }
+      ]
+    },
+    {
+      "title": "The Great Exodus from China: Trauma, Memory, and Identity in Modern Taiwan",
+      "creator": "Dominic Meng-Hsuan Yang",
+      "category": "book",
+      "note_zh": "Jeffrey Weng在“薪火相传”环节特别推荐的史学专著，以极具同理心的笔触书写1949年迁台外省人群体的流亡创伤与返乡记忆。",
+      "start_sec": 3988,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/52628818-the-great-exodus-from-china"
+        }
+      ]
+    },
+    {
+      "title": "Forbidden Colors（禁色）",
+      "creator": "Yukio Mishima",
+      "category": "book",
+      "note_zh": "Jeffrey Weng在结尾推荐的三岛由纪夫小说，称赞其细腻刻画了少数群体置身主流家庭人群中的疏离感与自我审视。",
+      "start_sec": 4180,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Forbidden_Colors"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/62811.Forbidden_Colors"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/25839615/"
+        }
+      ]
+    },
+    {
+      "title": "The Nineties: A Book",
+      "creator": "Chuck Klosterman",
+      "category": "book",
+      "note_zh": "Kaiser Kuo在节目结尾推荐的1990年代美国流行文化史随笔，赞其兼具细致考据、历史纵深与幽默松弛的文风，尤为契合X世代读者。",
+      "start_sec": 4262,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Nineties_(book)"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/58082714-the-nineties"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 9,
+      "speaker": "Kaiser Kuo",
+      "en": "Welcome to the Sinica Podcast, a weekly discussion of current affairs in China. In this program, we look at books, ideas, new research, intellectual currents, and cultural trends that can help us better understand what's happening in China's politics, foreign relations, economics, and society.",
+      "zh": "欢迎收听《Sinica Podcast》（汉学家沙龙），这是一档每周探讨中国时事的节目。在本节目中，我们关注书籍、思想、最新研究、知识思潮与文化趋势，帮助大家更好地理解中国政治、外交、经济与社会正在发生的变化。"
+    },
+    {
+      "id": 2,
+      "start_sec": 25,
+      "speaker": "Kaiser Kuo",
+      "en": "Join me each week for in-depth conversations that shed more light and bring less heat to how we think and talk about China. I'm Kaiser Kuo, coming to you this week from my home in Beijing.",
+      "zh": "每周与我一同参与深度对话，为我们思考和谈论中国带来更多理性之光，减少无谓之争。我是 Kaiser Kuo，本周我在北京的家中为您主持节目。"
+    },
+    {
+      "id": 3,
+      "start_sec": 49,
+      "speaker": "Kaiser Kuo",
+      "en": "There's a story the great theorists of nationalism like to tell about China and the language that we call Mandarin or Putonghua or Guoyu. Ernest Gellner told it. Benedict Anderson, author of Imagined Communities, told it. Eric Hobsbawm told it.",
+      "zh": "民族主义的伟大理论家们在谈到中国以及我们称之为“官话”、“普通话”或“国语”的语言时，都很喜欢讲一个故事。Ernest Gellner 讲过这个故事，《想象的共同体》的作者 Benedict Anderson 讲过，Eric Hobsbawm 也讲过。"
+    },
+    {
+      "id": 4,
+      "start_sec": 66,
+      "speaker": "Kaiser Kuo",
+      "en": "Everywhere else, people building a nation had to pick one vernacular out of many, impose that on the whole nation, and then fight about it for generations. But China somehow got a pass.",
+      "zh": "在世界其他任何地方，建构民族国家的人们都必须从众多方言中挑选出一种白话，将其强加于整个国家，然后为此争斗好几代人。但中国似乎不知怎么就免于此难。"
+    },
+    {
+      "id": 5,
+      "start_sec": 78,
+      "speaker": "Kaiser Kuo",
+      "en": "China had its writing system, the characters, which supposedly sit above speech, as readable in Guangzhou as they are in Beijing. So an empire could soon become a nation without the sort of language wars that everyone else had to go through.",
+      "zh": "中国拥有自己的文字系统——汉字，据说它凌驾于口语之上，无论在广州还是在北京都能同样读懂。因此，一个帝国似乎无需经历其他国家都必须经历的那种“语言战争”，就能迅速转变为一个民族国家。"
+    },
+    {
+      "id": 6,
+      "start_sec": 92,
+      "speaker": "Kaiser Kuo",
+      "en": "It's a tidy story, and as such, I suspect a lot of us who ought to know better still somehow half believe it. My guest today thinks that's wrong in nearly every particular.",
+      "zh": "这是一个很工整的故事，正因如此，我怀疑我们当中许多本该更清楚事实的人，至今仍或多或少有些半信半疑。但我今天的嘉宾认为，这个故事在几乎每一个细节上都是错的。"
+    },
+    {
+      "id": 7,
+      "start_sec": 104,
+      "speaker": "Kaiser Kuo",
+      "en": "In his telling, the people who built China's national language didn't see the script and the classical tradition as an unmitigated gift. They also saw it as a problem.",
+      "zh": "在他的讲述中，当年建构中国国语的人们并没有把汉字和古典传统视为纯粹的天赐礼物。他们同时也将其视为一个问题。"
+    },
+    {
+      "id": 8,
+      "start_sec": 115,
+      "speaker": "Kaiser Kuo",
+      "en": "And the thing we now call Mandarin—Guoyu, as I said, in Taipei where my guest is, and Putonghua here in Beijing—was designed in committee over about three decades, mostly between the 1910s and the 1930s, by a small group of men who, for the most part, didn't grow up speaking that language.",
+      "zh": "而我们如今称之为 Mandarin 的语言——正如我所说，在我嘉宾所在的台北叫“国语”，在北京叫“普通话”——是由一个委员会在大约三十年间（主要是在 1910 年代到 1930 年代）设计出来的，设计者是一小群在成长过程中大多并不说这种语言的人。"
+    },
+    {
+      "id": 9,
+      "start_sec": 133,
+      "speaker": "Kaiser Kuo",
+      "en": "It was built for a kind of society that didn't exist yet, one where everybody goes to school, where everybody reads, and everybody is a citizen of a nation rather than the subject of an empire.",
+      "zh": "它是为一种当时尚不存在的社会而建构的——在那个社会里，人人都上学，人人都识字，人人都是民族国家的公民，而非帝国的臣民。"
+    },
+    {
+      "id": 10,
+      "start_sec": 146,
+      "speaker": "Kaiser Kuo",
+      "en": "When it was first promulgated, practically nobody could speak it. I mean, it was a new language, after all. As late as the year 2000, by the Ministry of Education's own count, only about half the country could.",
+      "zh": "当它最初颁布时，几乎没有人会说。毕竟，它是一种全新的语言。直到 2000 年，根据教育部自己的统计，全国也只有大约一半的人会说。"
+    },
+    {
+      "id": 11,
+      "start_sec": 160,
+      "speaker": "Kaiser Kuo",
+      "en": "Longtime listeners know how much I owe to the scholar Joseph Levenson, who described China's modern history as the long and painful business of turning a civilization into a nation, a tianxia concept into a guojia.",
+      "zh": "老听众都知道我受学者 Joseph Levenson 影响有多深，他将中国的现代史描述为一个漫长而痛苦的过程，即将一个文明转化为一个民族国家，将“天下”的概念转化为“国家”。"
+    },
+    {
+      "id": 12,
+      "start_sec": 174,
+      "speaker": "Kaiser Kuo",
+      "en": "I guess I've always thought of that as a story about ideas and the intellectuals who held them. This book, though, made me see it also as a story about schoolteachers and textbook publishers, about lead type and about ministry budgets, and about what a state can and can't make people do with their own mouths.",
+      "zh": "我想我一直把这个过程看作是一个关于思想以及秉持这些思想的知识分子的故事。但这本书却让我看到，它也是一个关于中小学教师和教科书出版商、关于铅字排版和教育部预算，以及关于国家能强迫和不能强迫人们用自己的嘴说什么话的故事。"
+    },
+    {
+      "id": 13,
+      "start_sec": 195,
+      "speaker": "Kaiser Kuo",
+      "en": "Some of you will have read my dear friend David Moser's A Billion Voices, which tells the story of Putonghua for the general reader. I highly recommend that book.",
+      "zh": "你们中的一些人可能读过我的挚友 David Moser 的《十亿人的声音》（A Billion Voices），这本书面向普通读者讲述了普通话的故事。我强烈推荐那本书。"
+    },
+    {
+      "id": 14,
+      "start_sec": 204,
+      "speaker": "Kaiser Kuo",
+      "en": "But the book that we're going to be talking about today comes at the creation and spread of Mandarin as sociology. It asks what the making of Mandarin tells us about how nations get made, and it sets China beside Japan, Korea, and Vietnam, which all kind of started from the same place and ended up somewhere quite different.",
+      "zh": "但我们今天要谈论的这本书，是从社会学的角度来切入普通话的创造与传播的。它追问普通话的塑造过程能告诉我们民族国家是如何建构的，并将中国与日本、韩国和越南并置比较——这些国家某种程度上都从同一个起点出发，最终却走向了截然不同的终点。"
+    },
+    {
+      "id": 15,
+      "start_sec": 226,
+      "speaker": "Kaiser Kuo",
+      "en": "The book is With One Voice: Mandarin's Conquest of China, just out from Stanford University Press. Its author is Jeffrey Weng, an assistant professor of sociology at National Taiwan University.",
+      "zh": "这本书就是刚刚由斯坦福大学出版社出版的《同声：普通话对中国的征服》（With One Voice: Mandarin's Conquest of China）。作者是国立台湾大学社会学系助理教授 Jeffrey Weng。"
+    },
+    {
+      "id": 16,
+      "start_sec": 238,
+      "speaker": "Kaiser Kuo",
+      "en": "He did his doctorate at Cal Berkeley, Go Bears, and was a Shorenstein postdoctoral fellow at Stanford before moving to Taipei, and he studies language and nationalism in modern China. He joins me from Taipei. Jeff Weng, welcome to Sinica.",
+      "zh": "他在加州大学伯克利分校获得博士学位——加油，金熊队！——在搬到台北之前，他曾是斯坦福大学的肖伦斯坦博士后研究员，主要研究现代中国的语言与民族主义。他今天在台北与我连线。Jeff Weng，欢迎来到 Sinica。"
+    },
+    {
+      "id": 17,
+      "start_sec": 253,
+      "speaker": "Jeffrey Weng",
+      "en": "Thank you for having me. It's a privilege to be here.",
+      "zh": "谢谢邀请，很荣幸来到这里。"
+    },
+    {
+      "id": 18,
+      "start_sec": 256,
+      "speaker": "Kaiser Kuo",
+      "en": "Privilege is entirely mine. So first, congratulations on the book. Most of the people who've written lately about how China got its national language are historians by training, and actually, you thank several of them very generously: Gina Tam, who I happen to know, Janet Chen, Ulu Kuzuoğlu, Jing Tsu, whose book Kingdom of Characters was the subject of a Sinica pod a few years ago, actually, it was one of my favorites, so check that one out.",
+      "zh": "荣幸之至。首先，祝贺你的新书出版。最近撰写中国如何形成国语的学者大多是历史学出身，事实上，你在书中也非常慷慨地感谢了其中几位：我正好认识的 Gina Tam、Janet Chen、Ulu Kuzuoğlu，还有 Jing Tsu，她的著作《汉字王国》（Kingdom of Characters）几年前也是我们 Sinica 播客的主题，实际上那是我最喜欢的几期之一，大家可以去听听。"
+    },
+    {
+      "id": 19,
+      "start_sec": 283,
+      "speaker": "Kaiser Kuo",
+      "en": "But Jeff, you are a sociologist. How did you come to this subject, and what does a sociologist see in this that an historian might walk right past?",
+      "zh": "但是 Jeff，你是一位社会学家。你是如何接触到这个课题的？社会学家在这件事上能看到哪些历史学家可能会忽略的东西？"
+    },
+    {
+      "id": 20,
+      "start_sec": 295,
+      "speaker": "Jeffrey Weng",
+      "en": "One of the biggest divides between sociology and history, I think, is probably",
+      "zh": "我认为社会学和历史学之间最大的分歧之一，大概是"
+    },
+    {
+      "id": 21,
+      "start_sec": 300,
+      "speaker": "Jeffrey Weng",
+      "en": "our embrace of social theory, right? So we're talking people like Marx, we're talking people like Weber, we're talking people like Durkheim.",
+      "zh": "我们对社会理论的拥抱，对吧？我们谈论的是像马克思、Weber、Durkheim 这样的人物。"
+    },
+    {
+      "id": 22,
+      "start_sec": 311,
+      "speaker": "Jeffrey Weng",
+      "en": "And historians often like to say that they're allergic to theory, but I think sociologists like to clap back by saying we're always embedding some sort of assumption into the way we tell our stories.",
+      "zh": "历史学家常常喜欢说他们对理论过敏，但我认为社会学家喜欢反驳说，我们在讲述故事的方式中总是嵌入了某种假设。"
+    },
+    {
+      "id": 23,
+      "start_sec": 324,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure.",
+      "zh": "确实。"
+    },
+    {
+      "id": 24,
+      "start_sec": 324,
+      "speaker": "Jeffrey Weng",
+      "en": "And so from a sociological standpoint, this fascination with language goes way back, but I remember my first trips to Taiwan as a child with my parents to see my grandparents and feeling somewhat ashamed that I couldn't understand their Mandarin because they were from very different parts of China.",
+      "zh": "所以从社会学的角度来看，这种对语言的迷恋由来已久。我记得小时候第一次和父母去台湾看望祖父母时，因为他们来自中国非常不同的地区，我听不懂他们的普通话，当时还觉得有点羞愧。"
+    },
+    {
+      "id": 25,
+      "start_sec": 343,
+      "speaker": "Jeffrey Weng",
+      "en": "My grandfather, it's actually not entirely clear, my mother's father, where he was from. He might have been from Zhejiang as he said, or maybe he was from northern Jiangsu as he later said when his mind was going in his nineties.",
+      "zh": "我的外祖父，也就是我母亲的父亲，其实并不完全清楚他到底来自哪里。他可能像他自己说的那样来自浙江，也可能像他九十多岁神志不清时后来所说的那样来自苏北。"
+    },
+    {
+      "id": 26,
+      "start_sec": 355,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, nobody wants to admit they're from northern Jiangsu, right?",
+      "zh": "是啊，没人愿意承认自己来自苏北，对吧？"
+    },
+    {
+      "id": 27,
+      "start_sec": 358,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, there's a book about Subei people, yeah. And my father's side of the family was from Fujian, and from northern Fujian, so they did not speak the dialect that's closest to Taiwanese, what people call Taiwanese today.",
+      "zh": "是的，有一本专门写苏北人的书。而我父亲那边的家人来自福建，而且是闽北，所以他们说的不是最接近台语——也就是人们今天所说的台湾话——的那种方言。"
+    },
+    {
+      "id": 28,
+      "start_sec": 371,
+      "speaker": "Kaiser Kuo",
+      "en": "Minnan Yu, yeah.",
+      "zh": "闽南语，是的。"
+    },
+    {
+      "id": 29,
+      "start_sec": 372,
+      "speaker": "Jeffrey Weng",
+      "en": "Minnan Yu, yeah. And I remember visiting an old uncle who, we were from Fuqing, he said, and why doesn't this grandson of ours speak Fuqinghua? And I felt kind of ashamed that I didn't fit in that way.",
+      "zh": "对，闽南语。我记得有一次去拜访一位老伯父，他说我们是福清人，为什么我们这个孙子不会说福清话？当时我觉得有点羞愧，觉得自己那样显得格格不入。"
+    },
+    {
+      "id": 30,
+      "start_sec": 384,
+      "speaker": "Jeffrey Weng",
+      "en": "And this extends to my first trip to China in 2007 as part of a college internship, and I got really confused because it was in Beijing, and if you sort of met a salt of the earth local, I had a hard time understanding them too.",
+      "zh": "这种体验延续到了我 2007 年参加大学实习第一次去中国大陆的时候。当时我在北京，感到非常困惑，因为如果你遇到一个地道淳朴的当地人，我也很难听懂他们说话。"
+    },
+    {
+      "id": 31,
+      "start_sec": 398,
+      "speaker": "Jeffrey Weng",
+      "en": "And then so then you see this sort of kaleidoscope of languages in this very large space we call China, and then something will come up on the radio.",
+      "zh": "然后你就会在中国这个非常广阔的空间里看到这种语言万花筒，接着广播里会传来一些声音。"
+    },
+    {
+      "id": 32,
+      "start_sec": 408,
+      "speaker": "Jeffrey Weng",
+      "en": "And so the cab driver in Beijing that I couldn't understand earlier would be superimposed on this sort of extremely precise broadcaster accent, which I had zero problem understanding.",
+      "zh": "于是，我之前听不懂的北京出租车司机的口音，就会与这种极其标准的播音员口音叠加在一起，而播音员的口音我完全没有问题，都能听懂。"
+    },
+    {
+      "id": 33,
+      "start_sec": 419,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 34,
+      "start_sec": 420,
+      "speaker": "Jeffrey Weng",
+      "en": "And so making sense of the weird tapestry of languages, I think, was what got me interested as someone who wants to study society and how people fit together. So I think that's how I got into it.",
+      "zh": "因此，作为一个想要研究社会以及人们如何融为一体的人，理清这种奇特的语言图景，我想正是让我产生兴趣的原因。我想我就是这样进入这个领域的。"
+    },
+    {
+      "id": 35,
+      "start_sec": 433,
+      "speaker": "Kaiser Kuo",
+      "en": "Fantastic. Let's get your basic claim on the table for listeners here. You say that Mandarin was invented, and that at the moment of its creation, it was the living speech of practically no one.",
+      "zh": "太棒了。让我们为听众把你的基本观点摆到台面上来。你说普通话是被“发明”出来的，而且在它诞生之初，几乎没有人在日常生活中说这种语言。"
+    },
+    {
+      "id": 36,
+      "start_sec": 445,
+      "speaker": "Kaiser Kuo",
+      "en": "What do you mean by that? What's the conventional wisdom that you're pushing back against here, that it was just sort of, you know, the propagation of the Beijing dialect or of the Guanhua, the tongue spoken by officials of the Ming and the Qing court?",
+      "zh": "你这么说是什么意思？你在这里反驳的传统观点是什么？传统观点是不是认为它只是北京方言的传播，或者是“官话”——也就是明清朝廷官员所说的语言——的延续？"
+    },
+    {
+      "id": 37,
+      "start_sec": 460,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, so there are a few different stories that are told about how a language becomes a standard language. So the standard sociolinguistic one is that the dominant class of a society, let's say for France, educated Parisians, they force everyone to talk like them because they think they're the best.",
+      "zh": "是的，关于一种语言如何成为标准语，有几种不同的说法。标准的社会语言学解释是，一个社会中的统治阶级——比如法国受过教育的巴黎人——会强迫每个人都像他们那样说话，因为他们认为自己是最好的。"
+    },
+    {
+      "id": 38,
+      "start_sec": 478,
+      "speaker": "Jeffrey Weng",
+      "en": "But when you transpose this to a place like China, which is the size of Western Europe, it becomes a lot messier, the story. Because the people who invented this language literally did so by committee. They were voting character by character.",
+      "zh": "但当你把这套逻辑套用到像中国这样面积相当于西欧的地方时，故事就变得复杂多了。因为发明这种语言的人，字面意义上就是通过委员会来完成的。他们是一个字一个字地投票表决的。"
+    },
+    {
+      "id": 39,
+      "start_sec": 491,
+      "speaker": "Jeffrey Weng",
+      "en": "They took a Qing Dynasty rhyming dictionary, and so the second story that you often hear is that Cantonese nearly became the national language and it lost by one vote.",
+      "zh": "他们拿来一本清代的韵书，于是你经常听到的第二个故事就是，粤语差点成为国语，最后以一票之差落选。"
+    },
+    {
+      "id": 40,
+      "start_sec": 501,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I have heard that.",
+      "zh": "对，我听说过那个故事。"
+    },
+    {
+      "id": 41,
+      "start_sec": 503,
+      "speaker": "Jeffrey Weng",
+      "en": "I still haven't been able to pin down where this story comes from, but they weren't voting dialect by dialect, they were voting character by character, so it would have turned out to be some sort of hybrid in any case. And so that story gets a lot of circulation.",
+      "zh": "我至今还没能查明这个故事的出处，但他们并不是按方言投票，而是逐字投票，所以无论如何结果都会是一种混合体。不过那个故事流传得非常广。"
+    },
+    {
+      "id": 42,
+      "start_sec": 518,
+      "speaker": "Jeffrey Weng",
+      "en": "And finally, what does it mean to vote character by character? Well, some people think that there should be certain distinctions. You'll hear sort of interesting pronunciations in certain practices like Peking Opera, for example, that don't exist in the ordinary spoken language.",
+      "zh": "最后，逐字投票意味着什么呢？有些人认为应该保留某些区分。比如在京剧等特定艺术形式中，你会听到一些在日常口语中并不存在的有趣发音。"
+    },
+    {
+      "id": 43,
+      "start_sec": 533,
+      "speaker": "Jeffrey Weng",
+      "en": "And so there's often a higher register and a lower register when it comes to languages. And so choosing which register, choosing what sounds best to you in your educated opinion, is what happened as people went character by character, sometimes arguing very vociferously.",
+      "zh": "因此，语言往往有高雅语体和通俗语体之分。当人们逐字讨论、有时甚至激烈争论时，所做的就是选择哪一种语体，以及根据他们受过教育的判断，选择听起来最悦耳的发音。"
+    },
+    {
+      "id": 44,
+      "start_sec": 551,
+      "speaker": "Jeffrey Weng",
+      "en": "And what resulted from the first round of voting was indeed a hybrid dialect or language, right? It was 90% Beijing reading pronunciations, so a higher register.",
+      "zh": "第一轮投票的结果确实是一种混合方言或混合语言，对吧？其中 90% 是北京的读书音，也就是一种较高的语体。"
+    },
+    {
+      "id": 45,
+      "start_sec": 562,
+      "speaker": "Jeffrey Weng",
+      "en": "And the remaining 10% were probably influenced by the numerous delegates that were from eastern China, so Jiangsu and Zhejiang. And so you get something very strange.",
+      "zh": "而剩下的 10% 很可能是受到了众多来自华东地区——也就是江苏和浙江——的代表的影响。于是你就得到了一个非常奇特的东西。"
+    },
+    {
+      "id": 46,
+      "start_sec": 574,
+      "speaker": "Kaiser Kuo",
+      "en": "So where does this story then come from? I mean, I think it's understandable that if the reading dialect is 90% Beijing, it's easy to understand why people assume that it's really not much changed from the Beijing dialect,",
+      "zh": "那么这种说法是从哪里来的呢？我的意思是，如果读书音 90% 都是北京音，我想人们很容易理解为什么大家会认为它其实和北京话差别不大，"
+    },
+    {
+      "id": 47,
+      "start_sec": 589,
+      "speaker": "Kaiser Kuo",
+      "en": "and that that was, in fact, essentially what had happened is the same as the sociological story that you tell, that it was the elite that just superimposed their own",
+      "zh": "并且认为事实上发生的事情本质上和你讲的那个社会学故事是一样的，即精英阶层只是把他们自己的"
+    },
+    {
+      "id": 48,
+      "start_sec": 600,
+      "speaker": "Kaiser Kuo",
+      "en": "variant of the language onto the country. Is that— how wrong is that? Is it only 10% wrong?",
+      "zh": "语言变体强加给了全国。这种说法有多离谱？难道它只有 10% 是错的吗？"
+    },
+    {
+      "id": 49,
+      "start_sec": 607,
+      "speaker": "Jeffrey Weng",
+      "en": "That's a great question. Most of the delegates to this 1913 conference in Beijing were not from Beijing.",
+      "zh": "这是个很好的问题。1913 年在北京召开的这次会议，大多数代表都不是北京人。"
+    },
+    {
+      "id": 50,
+      "start_sec": 614,
+      "speaker": "Jeffrey Weng",
+      "en": "In fact, if you ask the famous linguist and pop song composer Zhao Yuanren, even his sort of childhood memories of learning how to read and write sort of eschewed the Beijing dialect that was around them when they were living in northern China, because it wasn't seen as a particularly prestigious form of pronunciation.",
+      "zh": "事实上，如果你去问著名的语言学家兼流行歌曲作曲家赵元任，甚至连他童年学习读写的记忆中，在华北生活时都会刻意避开身边的北京方言，因为当时人们并不认为北京话是一种特别有威望的语音。"
+    },
+    {
+      "id": 51,
+      "start_sec": 634,
+      "speaker": "Jeffrey Weng",
+      "en": "Even the diplomats and missionaries in China in the 19th century avoided Beijing dialect. I think Thomas Wade was one of the first to transcribe it to an early version of what we now think of as Wade-Giles.",
+      "zh": "就连 19 世纪在华的外交官和传教士也避开北京话。我想 Thomas Wade 是最早将其转写为后来我们所知的威妥玛拼音早期版本的人之一。"
+    },
+    {
+      "id": 52,
+      "start_sec": 646,
+      "speaker": "Jeffrey Weng",
+      "en": "And that was controversial because sort of the educated dialect was much more closely related to Nanjing dialect, which is what W. South Coblin likes to argue.",
+      "zh": "这在当时颇具争议，因为受过教育阶层使用的方言与南京话要接近得多，这也是 W. South Coblin 经常主张的观点。"
+    },
+    {
+      "id": 53,
+      "start_sec": 656,
+      "speaker": "Jeffrey Weng",
+      "en": "It had an extra tone, it preserved more distinctions, and so it was closer phonologically to sort of this idealized rhyming scheme that you could find in rhyming dictionaries used for poetry composition that reflected no living language.",
+      "zh": "它多一个声调，保留了更多的音韵区分，因此在音系上更接近那些用于作诗的韵书里所体现的理想化韵律体系——而那种体系并不对应任何活的口语。"
+    },
+    {
+      "id": 54,
+      "start_sec": 671,
+      "speaker": "Jeffrey Weng",
+      "en": "And so Beijing wasn't a particularly prestigious choice. And I think what ended up happening was a compromise of convenience, rather than sort of choosing what people necessarily thought was the most prestigious variety, which they did character by character anyway.",
+      "zh": "因此，北京话并不是一个特别有威望的选择。我认为最终发生的事情是一种出于便利的妥协，而不是去选择人们认为最有威望的变体——反正当时他们也是一个字一个字地去审音的。"
+    },
+    {
+      "id": 55,
+      "start_sec": 688,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, in the first chapter you take on some very big names. I talked about Anderson, Gellner, Hobsbawm, and more recently Andreas Wimmer. I don't profess familiarity with all of these, I mean really just Hobsbawm and Anderson, but",
+      "zh": "我的意思是，你在第一章里挑战了一些响当当的人物。我刚才提到了 Anderson、Gellner、Hobsbawm，还有更近期的 Andreas Wimmer。我不敢说对这些人都很熟悉，其实我真正熟悉的只有 Hobsbawm 和 Anderson，不过"
+    },
+    {
+      "id": 56,
+      "start_sec": 701,
+      "speaker": "Kaiser Kuo",
+      "en": "these theorists of nation, as I was saying in my intro, they seem to tell a version of the same story about China and its script.",
+      "zh": "正如我在开场白中所说，这些民族主义理论家似乎都在讲述关于中国及其文字的同一个版本的故事。"
+    },
+    {
+      "id": 57,
+      "start_sec": 709,
+      "speaker": "Kaiser Kuo",
+      "en": "Lay out that story for us and tell us where you think that goes wrong—this idea that the script was a real leg up, that you know it could be read anywhere in China, and therefore that was a huge advantage.",
+      "zh": "请为我们梳理一下这个故事，并告诉我们你认为它错在哪里——也就是那种认为汉字是一个巨大优势、在中国任何地方都能被读懂，因此带来了莫大便利的观点。"
+    },
+    {
+      "id": 58,
+      "start_sec": 724,
+      "speaker": "Jeffrey Weng",
+      "en": "That's a great question. You know, one thing that I don't want to get across is, you know, these outsiders looking in on China don't get how the Chinese language works and so therefore they think China gets a free pass into nation-building.",
+      "zh": "这是个很好的问题。你知道，我并不想传达这样一种印象，仿佛这些从外部观察中国的学者不懂汉语是如何运作的，所以才认为中国在民族国家建构上拿到了“免试通行证”。"
+    },
+    {
+      "id": 59,
+      "start_sec": 739,
+      "speaker": "Jeffrey Weng",
+      "en": "I think this is an impression of the language where you can read the characters in any number of dialects. This is an impression that I think many Chinese themselves have. I've heard my parents tell this story where you can read a text in at least 30 different dialects.",
+      "zh": "我认为这种认为可以用任何方言去读汉字的印象，其实很多中国人自己也有。我就听我父母讲过这种说法，说同一段文字你可以用至少 30 种不同的方言来念。"
+    },
+    {
+      "id": 60,
+      "start_sec": 752,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think it speaks to the complexity of the language and reading practices of the Chinese themselves. I recently remember watching a video on what used to be called Twitter of Song Qingling giving a speech, and so she's basically reading",
+      "zh": "我认为这恰恰说明了汉语本身以及中国人阅读习惯的复杂性。我记得最近在以前叫 Twitter 的平台上看过一段宋庆龄演讲的视频，她基本上是在照着稿子念"
+    },
+    {
+      "id": 61,
+      "start_sec": 766,
+      "speaker": "Kaiser Kuo",
+      "en": "I saw that.",
+      "zh": "我看过那个视频。"
+    },
+    {
+      "id": 62,
+      "start_sec": 768,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, yeah. She's reading a baihua text, a vernacular Chinese text, right, but using basically what sounded like Shanghainese pronunciations.",
+      "zh": "对，对。她念的是一篇白话文稿子，但用的基本上是听起来像上海话的发音。"
+    },
+    {
+      "id": 63,
+      "start_sec": 778,
+      "speaker": "Jeffrey Weng",
+      "en": "So what she's doing in that video is she's not speaking Shanghainese, right? Shanghainese has different vocabulary and it has some syntactical differences as well, grammar differences, word order differences.",
+      "zh": "所以她在那段视频里其实并不是在“说上海话”，对吧？上海话有不同的词汇，在句法、语法和语序上也都有差异。"
+    },
+    {
+      "id": 64,
+      "start_sec": 789,
+      "speaker": "Jeffrey Weng",
+      "en": "She's reading a text in what, if you read it in Mandarin, would be normal Mandarin sentences, using a different pronunciation system.",
+      "zh": "她念的文本如果用普通话来读，就是正常的普通话句子，只不过她套用了另一套发音系统。"
+    },
+    {
+      "id": 65,
+      "start_sec": 797,
+      "speaker": "Kaiser Kuo",
+      "en": "I see. So yeah, so there was entirely a Mandarin syntax to it, but the pronunciations were Shanghainese, thus the confusion.",
+      "zh": "我明白了。也就是说，它的句法完全是普通话的，但发音是上海话的，这就造成了大家的困惑。"
+    },
+    {
+      "id": 66,
+      "start_sec": 805,
+      "speaker": "Kaiser Kuo",
+      "en": "Because there were people who know Shanghainese who were saying, 'No, this is Shanghainese.'",
+      "zh": "因为有些懂上海话的人会说：“不，这就是上海话。”"
+    },
+    {
+      "id": 67,
+      "start_sec": 810,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, yeah, yeah. Just the bones of it are Mandarin, yeah.",
+      "zh": "对，对，对。只不过它的骨架是普通话的，没错。"
+    },
+    {
+      "id": 68,
+      "start_sec": 813,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, and I gotta dig up that video and put the link of it in.",
+      "zh": "是的，我得把那个视频翻出来，把链接放进节目简介里。"
+    },
+    {
+      "id": 69,
+      "start_sec": 817,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh, definitely. And, you know, that might be out of date with regard to Shanghainese speakers these days, but this is alive and well in Hong Kong. They'll write texts in what you would see as ordinary Mandarin and read them out in Cantonese.",
+      "zh": "哦，绝对应该。而且，这种做法在如今的上海话使用者中可能已经过时了，但在香港依然非常普遍。他们会用我们看来属于普通白话文的文字来写作，然后用粤语念出来。"
+    },
+    {
+      "id": 70,
+      "start_sec": 830,
+      "speaker": "Jeffrey Weng",
+      "en": "And they won't perceive this to be a different language. They'll just perceive it as a different register. They'll say it's shumianyu, right? Reading language.",
+      "zh": "他们不会认为这是另一种语言，而只会将其视为一种不同的语域。他们会称之为“书面语”，对吧？也就是阅读用的语言。"
+    },
+    {
+      "id": 71,
+      "start_sec": 837,
+      "speaker": "Jeffrey Weng",
+      "en": "It's written Mandarin, and it's not a universal language. It's not a symbolic sort of set of rebuses that you can sort of extract meaning from.",
+      "zh": "它是书面的现代汉语，而不是一种普世语言，也不是一套可以直接从中提取意义的符号化字谜。"
+    },
+    {
+      "id": 72,
+      "start_sec": 846,
+      "speaker": "Jeffrey Weng",
+      "en": "So I think that's something that confuses everyone. It's not just people who did not grow up in China.",
+      "zh": "所以我认为这件事让所有人都感到困惑，而不仅仅是没有在中国长大的人。"
+    },
+    {
+      "id": 73,
+      "start_sec": 855,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, I think saying that it provides a shortcut to nation-building is something that insiders and outsiders would perceive alike.",
+      "zh": "因此，认为汉字为民族国家建构提供了一条捷径，这是圈内人和圈外人都会产生的共同误解。"
+    },
+    {
+      "id": 74,
+      "start_sec": 865,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think what I wanted to bring attention to was the enormous amount of work it took to get people to be able to read written Mandarin, baihua, the vernacular written Chinese, modern Chinese, and how difficult that was.",
+      "zh": "而我想让大家关注的是，为了让人们能够阅读书面现代汉语——也就是白话文——背后所付出的巨大努力，以及这件事当时有多么困难。"
+    },
+    {
+      "id": 75,
+      "start_sec": 879,
+      "speaker": "Jeffrey Weng",
+      "en": "I think Zhao Yuanren, when he was talking about his own wife, said that she didn't really write modern Chinese.",
+      "zh": "记得赵元任在谈到他自己的妻子时就曾说过，她其实不太会写现代白话文。"
+    },
+    {
+      "id": 76,
+      "start_sec": 887,
+      "speaker": "Jeffrey Weng",
+      "en": "And so it's something that needs to be learned. And so the enormous amount of resources needed to teach hundreds of millions of people how to write differently from how they used to do it for the last 2,000 years is...",
+      "zh": "所以这是需要专门去学的东西。而要教会数以亿计的人采用一种与过去两千年截然不同的方式来写作，这背后所需的庞大资源是……"
+    },
+    {
+      "id": 77,
+      "start_sec": 900,
+      "speaker": "Jeffrey Weng",
+      "en": "the story that really needs to sort of break out of this shortcut to nationalism.",
+      "zh": "这才是真正需要打破“通往民族主义的捷径”这一叙事的故事。"
+    },
+    {
+      "id": 78,
+      "start_sec": 903,
+      "speaker": "Kaiser Kuo",
+      "en": "For sure. Jeff, you argue that what held the literate class of the empire together was an institution, you know, the keju examination system, and that the script maybe deserves less credit than the civil service exams themselves.",
+      "zh": "确实如此。Jeff，你认为维系帝国文人阶层的是科举考试这一制度，而文字本身所起的凝聚作用，或许并不如科举制度本身那么大。"
+    },
+    {
+      "id": 79,
+      "start_sec": 918,
+      "speaker": "Kaiser Kuo",
+      "en": "I think most of our listeners are going to be familiar enough with the exam system, which has been discussed many times on the show. But as laudable as the exam system was, by my lights at least, as much as a ladder of success it provided, you know, for social mobility, it's still pretty obvious that most people were left on the outside of this thing.",
+      "zh": "我想我们大多数听众对科举制度都很熟悉了，节目里也讨论过很多次。但在我看来，尽管科举制度有其值得称道之处，为社会流动提供了上升阶梯，但很明显，绝大多数人其实都被排除在这个体系之外。"
+    },
+    {
+      "id": 80,
+      "start_sec": 939,
+      "speaker": "Kaiser Kuo",
+      "en": "The low levels of literacy that we're going to talk about, the exams, classical Chinese being so far removed from any vernacular, these were huge problems that were recognized by the men who were working to create a common language.",
+      "zh": "我们接下来要谈到的低识字率问题、科举考试，以及文言文与任何口语都相去甚远，这些都是当时致力于创造共同语的人士所意识到的巨大难题。"
+    },
+    {
+      "id": 81,
+      "start_sec": 953,
+      "speaker": "Kaiser Kuo",
+      "en": "That's the heart of the problem, right? So talk about the relationship of the language reformers to the keju system, to the imperial exam system, and to the language in which it was administered.",
+      "zh": "这正是问题的核心所在，对吧？那么请谈谈语言改革者与科举制度、帝国考试体系，以及科举考试所使用语言之间的关系。"
+    },
+    {
+      "id": 82,
+      "start_sec": 965,
+      "speaker": "Jeffrey Weng",
+      "en": "Well, I think a lot of modernizing intellectuals hit at the keju system. I mean, you know, baguwen, the eight-legged essay form, is still a term of abuse to sort of hurl at someone's mechanical writing these days.",
+      "zh": "嗯，我认为很多追求现代化的知识分子都抨击过科举制度。直到今天，“八股文”依然是一个贬义词，用来嘲讽别人写文章生搬硬套、毫无生气。"
+    },
+    {
+      "id": 83,
+      "start_sec": 980,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think a lot of that negative cast comes from people, say, either involved or allied with people, or similar thinkers to people involved in the May Fourth Movement who wanted to modernize literature.",
+      "zh": "我认为这种负面评价很大程度上源于五四运动时期那些参与其中、与之结盟或思想相近的知识分子，他们当时致力于推动文学的现代化。"
+    },
+    {
+      "id": 84,
+      "start_sec": 994,
+      "speaker": "Jeffrey Weng",
+      "en": "But I think Ben Elman of Princeton, in his magisterial works on the examination system, would like to look at the 'failures', quote unquote, you know, the very great majority of people who never made it all the way through, not as people who didn't make it, but as people who received so much education.",
+      "zh": "但普林斯顿大学的 Ben Elman 在他关于科举制度的权威著作中，倾向于换个角度来看待所谓的“落第者”——也就是绝大多数未能一路考取功名的人。他不把他们视为失败者，而是看作受过相当程度教育的人。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1012,
+      "speaker": "Jeffrey Weng",
+      "en": "And so there's this sort of halo effect around this education system. It's not just the people who were successful in becoming officials, it's also the people who became literate and had to find other ways to support themselves.",
+      "zh": "因此，这套教育体系周围产生了一种“光环效应”。它不仅培养了成功入仕的官员，还造就了大批识字却必须另谋生路的人。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1022,
+      "speaker": "Jeffrey Weng",
+      "en": "And so you get scholars like Evelyn Rawski who say, actually, there was a surprisingly high number of people who were literate. And so then you go back to the modernizers and you're wondering why they're decrying all the illiteracy in China.",
+      "zh": "所以像 Evelyn Rawski 这样的学者就指出，实际上当时识字的人数高得惊人。于是回过头来看那些现代化改革者，你就会疑惑他们为什么一直在痛斥中国的文盲率如此之高。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1034,
+      "speaker": "Jeffrey Weng",
+      "en": "I remember listening to your podcast about Africa recently, and so the comparisons in economic development with East Asia. East Asia had a much higher literacy rate at the end of World War II.",
+      "zh": "我记得最近听过你的一期关于非洲的播客，里面把非洲和东亚的经济发展作了对比。二战结束时，东亚的识字率要高得多。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1045,
+      "speaker": "Jeffrey Weng",
+      "en": "And so there was already a sort of base level of some kind of literacy. But then you have to think about how you define literacy, right? When does illiteracy become a problem, right?",
+      "zh": "也就是说，当时其实已经具备了一定程度的识字基础。但紧接着你得思考一个问题：你如何定义“识字”？“不识字”又是在什么时候才成为一个问题的呢？"
+    },
+    {
+      "id": 89,
+      "start_sec": 1057,
+      "speaker": "Jeffrey Weng",
+      "en": "Because it's not perceived to be an issue when most people can't read the classics, for most of Chinese history. Only the people who really need to do so, spend the time doing so, right?",
+      "zh": "因为在中国历史的大部分时期，大多数人读不懂经典并不被视为一个问题。只有真正需要读的人，才会花时间去学，对吧？"
+    },
+    {
+      "id": 90,
+      "start_sec": 1067,
+      "speaker": "Jeffrey Weng",
+      "en": "And so the recasting of illiteracy is an interesting thing, right? Now we want more than 90% of people to be able to read a newspaper, right? That's a new task you've set for your population.",
+      "zh": "所以，对“文盲”这一概念的重新定义很有意思。现在我们要求超过90%的人都能读报，这是你给国民设定的一项全新任务。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1078,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I think instead of looking at the keju system, the civil examination system, as a terrible, antiquated thing that's holding the country back, right? Another way of looking at it is it provided this foundation of literacy, right, that was actually remarkably higher than we might think, right?",
+      "zh": "因此我认为，与其把科举制度看作一个糟糕、陈腐、拖累国家发展的东西，不如换个角度：它其实提供了一定的识字基础，而且这个基础比我们想象的要高得多。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1097,
+      "speaker": "Jeffrey Weng",
+      "en": "The usual number that the reformers threw out was like 90% illiteracy, right? It was probably not that high. But at the same time, what kind of literacy? Doing business, right? Simple transactions. Do you really need to read Confucius?",
+      "zh": "改革者们常挂在嘴边的数字是90%的文盲率，实际情况可能并没有那么高。但与此同时，那是一种什么样的识字呢？做生意、记账、简单的交易，这些真的需要去读《论语》吗？"
+    },
+    {
+      "id": 93,
+      "start_sec": 1110,
+      "speaker": "Kaiser Kuo",
+      "en": "Or writing eight-legged essays.",
+      "zh": "或者写八股文。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1112,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, exactly. I mean, what is that good for except for the exam, right? To talk about teaching to the test. And so it's both a blessing and a curse.",
+      "zh": "对，没错。除了应付考试，那玩意儿还有什么用呢？这就是典型的应试教育。所以它既是福也是祸。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1120,
+      "speaker": "Jeffrey Weng",
+      "en": "And this system is not only in China, it's also in Korea, it's also in Vietnam. It's quite fascinating how influential Chinese culture was all the way up until the end of the 19th century.",
+      "zh": "而且这套制度不仅存在于中国，也存在于朝鲜和越南。一直到19世纪末，中国文化的影响力依然如此深远，这确实很令人着迷。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1131,
+      "speaker": "Jeffrey Weng",
+      "en": "And so the language modernization was both a repudiation of the previous situation, but in fact, I think it also represents an expansion, right, of this kind of culture, right?",
+      "zh": "因此，语言现代化既是对过去那种局面的否定，但实际上，我认为它也代表了这种文化的某种扩张，对吧？"
+    },
+    {
+      "id": 97,
+      "start_sec": 1142,
+      "speaker": "Jeffrey Weng",
+      "en": "Now everyone is subject to a test, instead of the sort of privileged 10 to 15% that have the time and the resources to do so, right?",
+      "zh": "现在每个人都要接受考试的筛选，而不再只是那10%到15%有时间、有资源的特权阶层了，对吧？"
+    },
+    {
+      "id": 98,
+      "start_sec": 1149,
+      "speaker": "Kaiser Kuo",
+      "en": "It's very interesting, yeah.",
+      "zh": "这非常有意思，是的。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1151,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah. The real story as a sociologist is not the test. It's the institutions that sort of are involved in spreading this kind of reading and writing and sort of consciousness to the rest of the population.",
+      "zh": "是的。作为社会学家，真正重要的不是考试本身，而是那些参与将这种读写能力和现代意识普及到广大民众中的制度机构。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1164,
+      "speaker": "Kaiser Kuo",
+      "en": "Fascinating. Yeah, it's ironic. I mean, these guys who were the greatest intellectuals of their age are themselves mostly the product of this same keju preparation background. Many of them actually were early exam takers.",
+      "zh": "太有意思了。这确实很具有讽刺意味。那个时代最伟大的知识分子们，他们自己大多也是科举备考背景的产物，其中很多人甚至亲身参加过早期的科举考试。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1178,
+      "speaker": "Kaiser Kuo",
+      "en": "I know my grandfather was somebody who was preparing for the keju before it was abolished. And many of them, they were all cultural iconoclasts at the same time.",
+      "zh": "我知道我祖父在科举废除前就一直在备考。而他们中的许多人，同时又是文化的反叛者。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1187,
+      "speaker": "Kaiser Kuo",
+      "en": "They learned to sort of despise everything about that in the May Fourth period, but at the same time, I think they were not conscious of the level to which that really did help them in...",
+      "zh": "他们在五四时期学会了鄙视科举的一切，但与此同时，我觉得他们并没有意识到，那套训练在多大程度上其实帮助了他们……"
+    },
+    {
+      "id": 103,
+      "start_sec": 1200,
+      "speaker": "Kaiser Kuo",
+      "en": "their great endeavor. Um, you mentioned Korea and Vietnam. I mean, it's hard for us now to picture a world in which a scholar in Seoul or in Hanoi or in Kyoto had actually more in common with a scholar in Suzhou",
+      "zh": "他们那场伟大的事业中。嗯，你提到了韩国和越南。我是说，我们现在很难想象这样一个世界：首尔、河内或京都的一位学者，实际上与苏州的一位学者有更多的共同点，"
+    },
+    {
+      "id": 104,
+      "start_sec": 1215,
+      "speaker": "Kaiser Kuo",
+      "en": "than that scholar in Suzhou did with the farmers down the road. I even resist it a bit. I mean, all these scholars did speak their respective vernaculars, right?",
+      "zh": "甚至比那位苏州学者与路边的农夫之间的共同点还要多。我甚至对此有点抵触。我的意思是，所有这些学者确实都说各自的方言白话，对吧？"
+    },
+    {
+      "id": 105,
+      "start_sec": 1226,
+      "speaker": "Kaiser Kuo",
+      "en": "The scholars wouldn't have been able to communicate at all with one another except in writing, but they could presumably communicate with the farmer down the road, right? I mean...",
+      "zh": "学者们彼此之间除了书面语之外根本无法交流，但他们大概还是能和路边的农夫沟通的，对吧？我是说……"
+    },
+    {
+      "id": 106,
+      "start_sec": 1236,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh, so you go from a world in which, you know, people in the same class have more in common with other people in the same class thousands of miles away than they do with people, you know, down the road in some respects. But sure.",
+      "zh": "哦，所以你看到的是这样一个世界：在某些方面，同一阶层的人与千里之外的同阶层人士，比与路边的人有着更多的共同点。但确实如此。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1251,
+      "speaker": "Jeffrey Weng",
+      "en": "I think that you hear stories of intellectuals traveling and having to engage in what they used to call bitan, just, you know, writing... It was like, you know, writing to Beethoven, right? He can't hear a thing, so you've got to write down everything in order to communicate with him.",
+      "zh": "我想你一定听过知识分子出门旅行时不得不进行所谓“笔谈”的故事，就是……就像给贝多芬写字一样，对吧？他什么也听不见，所以你必须把所有东西都写下来才能跟他交流。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1266,
+      "speaker": "Jeffrey Weng",
+      "en": "And so it's almost like...",
+      "zh": "所以这几乎就像是……"
+    },
+    {
+      "id": 109,
+      "start_sec": 1267,
+      "speaker": "Kaiser Kuo",
+      "en": "Right.",
+      "zh": "没错。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1268,
+      "speaker": "Jeffrey Weng",
+      "en": "being deaf-mute. But how were they pronouncing classical Chinese in their heads? Or even aloud, right? And, you know, the Koreans have a system, the Japanese have a system, the Chinese have... well, they do it in many different ways, depending on where they're from.",
+      "zh": "成了聋哑人一样。但他们在脑海里是如何拼读文言文的呢？甚至大声念出来的时候，对吧？韩国人有一套系统，日本人有一套系统，中国人则……嗯，根据他们来自哪里，有很多不同的读法。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1284,
+      "speaker": "Jeffrey Weng",
+      "en": "And so this is a common situation all across the world. I think sometimes when the Chinese back a hundred years ago were complaining about how backwards they were, I think Europe's head start was probably only a few decades.",
+      "zh": "所以这在全世界都是一个普遍现象。我觉得有时候，一百年前的中国人抱怨自己有多么落后，但其实欧洲的领先优势可能也就只有几十年而已。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1298,
+      "speaker": "Jeffrey Weng",
+      "en": "Up until, you know, the 18th century, the intellectuals are writing to each other in Latin, and the Russian imperial family is speaking French. And so they have more in common with other aristocrats and other intellectuals than they do with the ordinary people within their own borders.",
+      "zh": "直到18世纪，知识分子之间还在用拉丁语通信，而俄国皇室说的是法语。因此，他们与其他贵族和知识分子之间的共同点，比与本国境内的普通民众要多得多。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1315,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1316,
+      "speaker": "Jeffrey Weng",
+      "en": "I think one of the chapters on Russian language practices that I read pointed out that the first sentence of War and Peace is in French. And so that's how similar language practices all across the world, right, among the educated classes...",
+      "zh": "我读过一篇关于俄语使用习惯的章节，里面指出《战争与和平》的第一句话就是用法语写的。所以，全世界受过教育的阶层在语言使用习惯上是如此相似，对吧，"
+    },
+    {
+      "id": 115,
+      "start_sec": 1332,
+      "speaker": "Jeffrey Weng",
+      "en": "and sort of the divide between these elites and everybody else, how similar this was all across the world, I think is something that I think we should be mindful of.",
+      "zh": "以及这些精英与其他所有人之间的鸿沟，在全世界都是如此相似，我认为这是我们应该留意的。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1341,
+      "speaker": "Kaiser Kuo",
+      "en": "How useful is the Latin comparison between, you know, guwen, between wenyanwen, and Latin, understanding its sort of divide from vernacular languages of Europe?",
+      "zh": "把古文、文言文与拉丁语作比较有多大用处？用来理解它与欧洲白话语言之间的那种割裂？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1352,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh, yeah. So that's up for... that's somewhat of a subject of debate, but, you know, it's like how good is the analogy is always an interesting question. Let's start with just the divide between guwen and baihua, right, between the classical and the vernacular.",
+      "zh": "哦，是的。这在某种程度上是一个有争议的话题，不过，这个类比到底有多贴切总是一个有趣的问题。我们先从古文和白话之间的鸿沟说起，也就是文言与白话之分。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1368,
+      "speaker": "Jeffrey Weng",
+      "en": "This division is a politically imposed division, right? It's the May Fourth Movement saying that's a dead language and ours is the living language, and we're pushing our living language and the dead language is bad. But the divide is never clean.",
+      "zh": "这种划分是政治上强加的划分，对吧？是五四运动宣称那是死语言，而我们的是活语言，我们要推行活语言，死语言是不好的。但这种界限从来都不是一刀切的。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1381,
+      "speaker": "Jeffrey Weng",
+      "en": "There's a lot of classical vocabulary and turns of phrase in the modern language, and Lord knows I experience it on a daily basis when I get emails in Taiwan.",
+      "zh": "现代汉语中有大量的文言词汇和表达方式，天知道我在台湾每天收邮件时都能体会到这一点。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1393,
+      "speaker": "Jeffrey Weng",
+      "en": "I've discovered that the people in Taiwan love writing more, incorporating more wenyan turns of phrase in their emails than in Mainland China. It's much, much easier to read emails from Mainland China, unfortunately, than sometimes from my own institutions.",
+      "zh": "我发现台湾人比中国大陆人更喜欢在邮件里融入更多文言表达。遗憾的是，读中国大陆发来的邮件，有时比读我自己所在机构发来的邮件要容易得多。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1408,
+      "speaker": "Jeffrey Weng",
+      "en": "But the Latin thing, I think where it breaks down is how ponderously central China is to the story, how asymmetrical the relationship is between China and its neighbors in Asia versus sort of the more multipolar system in Europe.",
+      "zh": "但拉丁语这个类比，我觉得它行不通的地方在于，中国在这个故事中占据了多么沉重的核心地位，中国与其亚洲邻国之间的关系是多么不对称，而欧洲则是一个更加多极化的体系。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1426,
+      "speaker": "Jeffrey Weng",
+      "en": "And so there's... Kornicki, I think, is his name. I'm not sure how he pronounces it, but it's a Polish last name, published with Oxford University Press. He talked about how it was often a one-way street.",
+      "zh": "所以有位学者……我想他叫 Kornicki，我不确定怎么发音，那是个波兰姓氏，他在牛津大学出版社出过书。他谈到这往往是一条单行道。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1438,
+      "speaker": "Jeffrey Weng",
+      "en": "Texts would be produced in classical Chinese in all of these modern countries of East Asia: Japan, Korea, Vietnam, China. But often it was just the texts produced in China that would travel out, and it would not circulate the other way.",
+      "zh": "在东亚所有这些现代国家——日本、韩国、越南、中国——都会产生文言文文本。但通常只有中国产生的文本会向外传播，而不会反向流通。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1452,
+      "speaker": "Jeffrey Weng",
+      "en": "And so that's where things don't really work in the analogy: the sort of utter dominance of Chinese culture. Classical texts produced in Japan and Korea and Vietnam might circulate there, but in order to get noticed, they would have to have it published in China.",
+      "zh": "所以这就是这个类比不太成立的地方：中国文化那种绝对的主导地位。日本、韩国和越南产生的文言文本可能会在当地流传，但要想引起关注，就必须在中国出版。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1465,
+      "speaker": "Jeffrey Weng",
+      "en": "And so you get stories of delegations in the Ming and Qing dynasties of Korean officials going to Beijing and seeking Chinese books to bring back, right? That was sort of the model of the relationship.",
+      "zh": "所以你会听到明清时期朝鲜使团前往北京、求购中国书籍带回国的故事，对吧？那就是这种关系的模式。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1478,
+      "speaker": "Jeffrey Weng",
+      "en": "And so it sort of works, but it doesn't work, right? Present someone who only reads modern Chinese a classical text, they won't be able to read it, right? They might be able to piece together some things.",
+      "zh": "所以这个类比某种程度上成立，但又不完全成立，对吧？给一个只读得懂现代汉语的人看一篇文言文，他们是读不懂的，对吧？他们也许能拼凑出一些意思。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1489,
+      "speaker": "Jeffrey Weng",
+      "en": "And so that probably only works for foreigners because the education system, primary and secondary education system in China, Mainland China and Taiwan, emphasizes guwen in a way that's not...",
+      "zh": "所以这可能只对外国人适用，因为中国大陆和台湾的中小学教育体系对古文的重视程度，是……"
+    },
+    {
+      "id": 128,
+      "start_sec": 1500,
+      "speaker": "Jeffrey Weng",
+      "en": "It's not taught as Latin. It's taught as Chinese, and it's just part of the spectrum of practice. And so I think, yeah, how much it's still living with us is also a point of departure.",
+      "zh": "它不是作为拉丁语来教的，而是作为中文来教的，它只是语言实践光谱的一部分。所以我认为，它在多大程度上依然活在我们的生活中，也是一个值得探讨的出发点。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1511,
+      "speaker": "Kaiser Kuo",
+      "en": "Again, I think owing to the stature of these cultural iconoclasts from the May Fourth period, how they're just so venerated, really on both sides of the strait and in the diaspora, something gets lost here.",
+      "zh": "同样地，我认为由于五四时期这些文化偶像破坏者的崇高地位，他们无论在海峡两岸还是在海外华人中都备受尊崇，有些东西在这个过程中被忽略了。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1522,
+      "speaker": "Kaiser Kuo",
+      "en": "You point out very early in the book that for somebody schooled only in modern Chinese, you can't read the calligraphy on an awful lot of Chinese art. Despite my years of classical Chinese, I have to count myself among those people.",
+      "zh": "你在书的开头就指出，对于只受过现代汉语教育的人来说，很多中国艺术品上的书法都是看不懂的。尽管我学过多年文言文，但我也不得不把自己归入这一类人。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1536,
+      "speaker": "Kaiser Kuo",
+      "en": "It's always a fear that I have when somebody comes to me with a piece of art and says, 'Can you tell me what this says?' I can tell you literally, maybe, when it's... I'm screwed, but that is though a small picture of what sometimes strikes me as a very large break.",
+      "zh": "每当有人拿着一件艺术品来问我“你能告诉我这上面写的是什么吗”，我总是心怀忐忑。我或许能从字面上告诉你……但很多时候我也束手无策。不过，这只是我所感受到的那种巨大断裂的一个缩影。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1552,
+      "speaker": "Kaiser Kuo",
+      "en": "When classical Chinese lost its pride of place, what did China and the region more broadly lose along with it? Because again, we tend to celebrate this, this dead language being finally replaced with a living vernacular.",
+      "zh": "当文言文失去其尊崇地位时，中国乃至更广泛的东亚地区随之失去了什么？因为我们往往倾向于庆祝这种变化——一种“死语言”终于被活生生的白话文所取代。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1569,
+      "speaker": "Kaiser Kuo",
+      "en": "But we lost something in the process. Did we? I don't know. I think so.",
+      "zh": "但我们在这个过程中也失去了一些东西。是吗？我不知道，但我认为是的。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1575,
+      "speaker": "Jeffrey Weng",
+      "en": "That's a great question.",
+      "zh": "这是个很好的问题。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1577,
+      "speaker": "Kaiser Kuo",
+      "en": "It's not just inability to read calligraphy.",
+      "zh": "这不仅仅是看不懂书法的问题。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1580,
+      "speaker": "Jeffrey Weng",
+      "en": "Well, let's... That's a wonderful question. What did we lose in the process of this repudiation of classical Chinese?",
+      "zh": "嗯，让我们……这真是个绝佳的问题。在摒弃文言文的过程中，我们究竟失去了什么？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1589,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah.",
+      "zh": "是的，没错。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1591,
+      "speaker": "Jeffrey Weng",
+      "en": "I'll divide my answer into two parts. First, it died hard. It didn't really die.",
+      "zh": "我把我的回答分成两部分。首先，它并没有那么容易消亡，它其实并没有真正死去。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1597,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, it took a while, yeah.",
+      "zh": "是的，这花了一段相当长的时间。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1599,
+      "speaker": "Jeffrey Weng",
+      "en": "One of the things about reading calligraphy, and the joke even in scholarly circles—because I'm not an early China specialist and I don't read classical texts on a regular basis—but the joke is, the way to be able to read something on a scroll or in a text is to already know what it says.",
+      "zh": "关于辨认书法有一件事——甚至在学术圈里也是个笑谈，因为我不是早期中国研究专家，平时也不常读古籍——但笑话是这样的：想要看懂卷轴或文本上的字，唯一的方法就是你早就知道它写的是什么。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1615,
+      "speaker": "Jeffrey Weng",
+      "en": "I'm sure you've probably seen on the Facebook groups among the scholars of China, sometimes it will just be a picture of a character scribbled onto silk, and people will be like, 'What is this character?' And it'll be people who have studied this for decades.",
+      "zh": "我敢肯定你在那些中国研究学者的 Facebook 群组里也见过，有时有人会发一张写在丝绸上的潦草汉字照片，大家就会问：“这是什么字？”而提问和讨论的往往是研究了几十年的学者。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1631,
+      "speaker": "Jeffrey Weng",
+      "en": "So I think it's a point of difficulty regardless of one's depth of study. So has it really died? I think the ghosts of classical Chinese are still with us.",
+      "zh": "所以我认为无论一个人的研究有多深，这都是个难点。那么它真的死去了吗？我认为文言文的幽灵依然与我们同在。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1641,
+      "speaker": "Jeffrey Weng",
+      "en": "But the other question is, was the connection severed with the past with the modernization of the language? And as a sociologist, I'd have to ask, well, who had that connection with the past in the first place? It was always a privileged minority.",
+      "zh": "但另一个问题是，随着语言的现代化，我们与过去的联系是否被切断了？作为一名社会学家，我必须反问：最初究竟是谁拥有这种与过去的联系？那始终只是少数特权阶层。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1658,
+      "speaker": "Jeffrey Weng",
+      "en": "And so when you expand literacy, the number of resources I think it would have taken to get everyone up to some sort of classical literacy would have been enormous.",
+      "zh": "因此，当你扩大识字率时，如果要让所有人都达到某种程度的文言文阅读水平，所需的资源将是极其庞大的。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1668,
+      "speaker": "Jeffrey Weng",
+      "en": "I think Shang Wei, the literary scholar at Columbia, made an argument that the May Fourth intellectuals weren't doing something that they said that they were doing, right? They weren't promoting living language, ordinary language to everybody.",
+      "zh": "我认为哥伦比亚大学的文学学者商伟提出过一个观点，即五四知识分子并没有在做他们声称自己在做的事情，对吧？他们并不是在向所有人推广活生生的语言、普通人的语言。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1682,
+      "speaker": "Jeffrey Weng",
+      "en": "They were just replacing one elite language with another elite-esque language. If not a living language, at least something that they invented themselves, right? Perhaps something that they couldn't even speak themselves.",
+      "zh": "他们只是用另一种带有精英色彩的语言取代了原有的精英语言。即使不是一种活的语言，至少也是他们自己发明出来的东西，对吧？甚至可能是他们自己都不会说的语言。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1694,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I think maybe the more profitable question to ask is what was gained? And the expansion of mass education to the rest of the population—which I think truly succeeds after the Communist Party is able to bring some measure of stability after 1949—I think is the main story, right?",
+      "zh": "所以我认为，或许更有价值的问题是：我们获得了什么？大众教育向全体人口的普及——我认为这在1949年之后中国共产党带来一定程度的稳定时才真正得以成功——才是核心所在，对吧？"
+    },
+    {
+      "id": 148,
+      "start_sec": 1715,
+      "speaker": "Jeffrey Weng",
+      "en": "Once you get people reading characters, right, they have the potential to access this past that they never did in the past, never did before mass education. And I think that's the bigger story to be told.",
+      "zh": "一旦你让民众学会了识字，他们就有潜力去接触那些他们在过去、在大众教育普及之前从未接触过的历史。我认为这才是更宏大的叙事。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1726,
+      "speaker": "Jeffrey Weng",
+      "en": "I think the connection has actually expanded. And so I don't think the repudiation of classical Chinese was ever clean. I think people refused to give it up.",
+      "zh": "我认为这种联系实际上是扩大了。因此，我不认为对文言文的摒弃曾是彻底的。我认为人们其实不愿放弃它。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1736,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure. No, I agree with you. Put it in the scales and obviously the benefits outweigh the costs of this, but I think it's interesting still to look at that side of the ledger, the loss column.",
+      "zh": "当然，我同意你的看法。放在天平上衡量，显然收益远远大于代价，但我认为审视账本的另一面，也就是损失那一栏，依然很有意思。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1748,
+      "speaker": "Kaiser Kuo",
+      "en": "So Jeff, Korea, Japan, and Vietnam, they were all able to throw off classical Chinese in an act of national self-assertion, right? You have a really nice line, I can't quote you here exactly, but it's to the effect that China could hardly reject itself, right?",
+      "zh": "那么 Jeff，韩国、日本和越南都能够通过一种民族自我主张的行动摆脱文言文，对吧？你书里有一句非常精彩的话，我没法一字不差地引用，但大意是中国很难否定自身，对吧？"
+    },
+    {
+      "id": 152,
+      "start_sec": 1768,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, the language is so integral to the civilization. So what did that predicament look like from the inside, for these reformers whose foreign imposition was their own inheritance?",
+      "zh": "我的意思是，这种语言与这个文明是如此密不可分。那么，对于这些改革者来说，当他们试图摆脱的“外来强加之物”其实就是他们自己的文化遗产时，这种困境从内部看是什么样的？"
+    },
+    {
+      "id": 153,
+      "start_sec": 1788,
+      "speaker": "Jeffrey Weng",
+      "en": "I think I saw a new book coming out yesterday, which is about the Esperanto movement in China in the first three decades of the century.",
+      "zh": "我昨天好像看到一本即将出版的新书，讲的是20世纪头三十年中国的世界语运动。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1796,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh gosh, yeah.",
+      "zh": "天哪，是的。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1798,
+      "speaker": "Jeffrey Weng",
+      "en": "So that's how far people were willing...",
+      "zh": "所以人们当时愿意走得那么远……"
+    },
+    {
+      "id": 156,
+      "start_sec": 1800,
+      "speaker": "Jeffrey Weng",
+      "en": "to go to repudiate China.",
+      "zh": "去彻底否定中国传统。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1802,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah.",
+      "zh": "是啊，是啊。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1803,
+      "speaker": "Jeffrey Weng",
+      "en": "They were only ever a small minority. But I think with the collapse of the Qing dynasty in 1911, you get this opening of a plethora of possibilities in the chaos that ensues, right?",
+      "zh": "他们始终只是一小部分人。但我认为，随着1911年清朝的覆灭，在随之而来的混乱中，各种可能性一下子被打开了，对吧？"
+    },
+    {
+      "id": 159,
+      "start_sec": 1814,
+      "speaker": "Jeffrey Weng",
+      "en": "There's no dominant power that can sort of impose its own solution on the rest of the country for several decades until the end of the Second World War and the end of the Chinese Civil War.",
+      "zh": "在长达几十年的时间里，直到第二次世界大战和国共内战结束之前，都没有一个主导力量能够把自己的方案强加给全国其他地方。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1822,
+      "speaker": "Jeffrey Weng",
+      "en": "And so you get dreamers and cranks and crazy people coming up with, you know, different alphabets, people saying that, you know, as John DeFrancis describes it, dreaming of a linguistically federal China where there is no single unified language, where people are able to engage in mother tongue education.",
+      "zh": "于是就出现了各种梦想家、怪人和狂人，他们发明了不同的字母表；正如John DeFrancis所描述的那样，有人梦想着一个“语言联邦制”的中国——没有单一的统一语言，人们能够接受母语教育。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1839,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, scripts should be devised to fit this linguistic heterogeneity.",
+      "zh": "因此，他们认为应该设计出适合这种语言异质性的文字。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1846,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, I guess part of the story that I'm trying to tell is the sort of Darwinian nature of the competition that ensues.",
+      "zh": "是的，我想我试图讲述的故事中，有一部分就是随后展开的那种达尔文式的竞争。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1855,
+      "speaker": "Jeffrey Weng",
+      "en": "Because what is the thing that wins out? It's not necessarily the technically most efficient or the most ingenious or the easiest to learn, but it's the ideology that fashions institutions that's able to sort of spread itself all over the country.",
+      "zh": "因为最终胜出的是什么呢？它未必是技术上最高效、最巧妙或最容易学的方案，而是那种能够塑造制度、并借此将自身推广到全国各地的意识形态。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1872,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, linguistic federalism without a powerful center is really hard to sustain, because how small are the regional fragments going to be? You're going to have to standardize something at some level, unless you want to go to the level of the village.",
+      "zh": "所以，没有一个强有力的中心，语言联邦制是很难维持的，因为地方碎片化究竟要小到什么程度呢？除非你想细化到村落一级，否则你总得在某个层面上进行某种标准化。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1888,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I think what wins out is the ideology that says one standard taught to a uniform level and that has to be imposed on everybody, right? This is the thing that will drive stability.",
+      "zh": "因此，我认为最终胜出的意识形态是：一套标准、按统一水平教授，并且必须推行到每一个人，对吧？这才是能够推动稳定的东西。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1904,
+      "speaker": "Jeffrey Weng",
+      "en": "Now, if we want to talk about what's lost in that process, well, you know, a lot of the language death literature, there was a stink that arose from a review of some language death books in The New Yorker a month or two ago.",
+      "zh": "至于要谈在这个过程中失去了什么，嗯，有很多关于语言消亡的文献——一两个月前《纽约客》上对几本探讨语言消亡的书的书评还引发了一场风波。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1918,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right.",
+      "zh": "对，对。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1918,
+      "speaker": "Jeffrey Weng",
+      "en": "That's what's lost. I mean, the diversity, right, is lost. But I think what that reminds us is there's no sort of halcyon past that you can return to.",
+      "zh": "这就是失去的东西。我是说，多样性丧失了。但我认为这也提醒我们，并没有一个可以回去的田园牧歌式的过去。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1928,
+      "speaker": "Jeffrey Weng",
+      "en": "There is a cost to being, you know, trapped in your own tiny linguistic world. There's an economic cost, there's a social cost. And so, you know, when you make these decisions, it's just a series of trade-offs.",
+      "zh": "被困在自己狭小的语言世界里是有代价的，既有经济代价，也有社会代价。所以，当你做出这些决定时，它只是一系列的权衡。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1940,
+      "speaker": "Jeffrey Weng",
+      "en": "I think it's a part of growing up as an individual, and I think it's a part of development as a society. And it's tragic, it's tragic, but at the same time, it's also progress. And so, you know, there's a profound ambivalence to the kind of modernity that arises in China.",
+      "zh": "我认为这是个人成长的一部分，也是社会发展的一部分。它是悲剧性的，确实很悲剧，但与此同时，它也是一种进步。所以，中国所兴起的那种现代性，让人怀有一种深深的矛盾心理。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1955,
+      "speaker": "Kaiser Kuo",
+      "en": "What strikes me about the process of creating Mandarin is just the small, the kind of finite number of participants in that actual, you know, language creation.",
+      "zh": "在创造国语（普通话）的过程中，令我印象深刻的是，实际参与语言创造的人数竟然如此之少、如此有限。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1967,
+      "speaker": "Kaiser Kuo",
+      "en": "So tell us a little bit about the men who actually did this. I mean, some of these are familiar names like Hu Shih, but then also, you know, Qian Xuantong and Wu Zhihui and Li Jinxi, and then somebody you've already mentioned, Zhao Yuanren.",
+      "zh": "能跟我们讲讲实际做这件事的那些人吗？我是说，其中有些名字大家很熟悉，比如胡适，还有钱玄同、吴稚晖、黎锦熙，以及你已经提到过的赵元任。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1983,
+      "speaker": "Kaiser Kuo",
+      "en": "A lot of them were actually southerners. Several had studied in Japan or the United States. At least one had been an anarchist who wanted China to switch to Esperanto, which I mean I'm grateful for.",
+      "zh": "他们中很多人其实是南方人。有几位曾在日本或美国留学。至少有一位曾是无政府主义者，希望中国改用世界语——对此我倒是挺庆幸（没有成真）的。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1997,
+      "speaker": "Kaiser Kuo",
+      "en": "What did they think they were doing? Who did they think they were doing this for? And, you know, what brought these guys together?",
+      "zh": "他们觉得自己在做什么？他们认为自己是在为谁做这件事？还有，是什么把这些人聚到了一起？"
+    },
+    {
+      "id": 175,
+      "start_sec": 2004,
+      "speaker": "Jeffrey Weng",
+      "en": "I, oh my goodness. It's such a small social circle. Um, so I'll go back to my favorite person, and I think Gina and I are part of what she calls this Zhao Yuanren fan club.",
+      "zh": "天哪，这真是一个非常小的社交圈子。嗯，我还是回到我最喜欢的人物吧——我想Gina和我都属于她所说的那个“赵元任粉丝俱乐部”。"
+    },
+    {
+      "id": 176,
+      "start_sec": 2014,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah.",
+      "zh": "是啊，是啊。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2015,
+      "speaker": "Jeffrey Weng",
+      "en": "You know, the profile of these people, it's fascinating because, you know, they all know each other. And, you know, they hang out with one another. And so I guess the two I'll focus on in my answer are Zhao Yuanren and Hu Shih.",
+      "zh": "这些人的履历非常迷人，因为他们彼此都认识，而且经常一起聚会。所以我回答时想重点讲两个人：赵元任和胡适。"
+    },
+    {
+      "id": 178,
+      "start_sec": 2027,
+      "speaker": "Jeffrey Weng",
+      "en": "And, you know, part of this makes it into the book where, you know, Zhao Yuanren grows up in the north with a southern family, and so they hire a southern tutor to teach him how to read and write.",
+      "zh": "这其中有一部分也写进了书里：赵元任在北方长大，但家里是南方人，所以家人请了一位南方私塾先生来教他读书写字。"
+    },
+    {
+      "id": 179,
+      "start_sec": 2039,
+      "speaker": "Jeffrey Weng",
+      "en": "But he leaves the country for higher education. He goes to Cornell on a Boxer Indemnity Fellowship, right? And he's there with Hu Shih. And so they're buds, right?",
+      "zh": "但后来他出国接受高等教育，拿了庚子赔款奖学金去康奈尔大学读书，对吧？他在那里和胡适在一起，两人成了好朋友。"
+    },
+    {
+      "id": 180,
+      "start_sec": 2048,
+      "speaker": "Jeffrey Weng",
+      "en": "And you can read about, you know, his experience there in his diaries. They're still housed at UC Berkeley's Bancroft Library. And in the 1910s, his diaries are on a series of index cards.",
+      "zh": "你可以从他的日记中读到他在那里的经历。那些日记至今仍保存在加州大学伯克利分校的班克罗夫特图书馆。在20世纪10年代，他的日记是写在一系列索引卡片上的。"
+    },
+    {
+      "id": 181,
+      "start_sec": 2062,
+      "speaker": "Jeffrey Weng",
+      "en": "It's just amazing. And the kinds of things that he records, you know, when he woke up, when he went to bed, what he ate, his health, the weather, you know, who he hung out with, how they scrimped on food in order to publish their student magazine.",
+      "zh": "简直太了不起了。他记录的内容包括几点起床、几点睡觉、吃了什么、健康状况、天气，还有和谁在一起玩，以及他们为了出版学生杂志如何省吃俭用。"
+    },
+    {
+      "id": 182,
+      "start_sec": 2076,
+      "speaker": "Jeffrey Weng",
+      "en": "It's these, it's hard to describe the sort of class position of these people. I sound like a sociologist now, but they've had enough resources to learn how to read and write to a high level and to sort of express their intellectual talents.",
+      "zh": "很难描述这群人的阶级地位——我现在听起来像个社会学家了——但他们拥有足够的资源，能够将读写能力学到很高的水平，并得以施展自己的才智。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2089,
+      "speaker": "Jeffrey Weng",
+      "en": "And so they have an opportunity to go abroad on these scholarships. And so Zhao Yuanren, after, you know, getting his PhD in, I think, philosophy at Harvard, um, so, you know, these are very brilliant",
+      "zh": "因此他们有机会拿着这些奖学金出国深造。赵元任后来在哈佛大学拿到了哲学博士学位——所以，他们都是非常杰出的人"
+    },
+    {
+      "id": 184,
+      "start_sec": 2100,
+      "speaker": "Jeffrey Weng",
+      "en": "people, very privileged people, goes back to Beijing in the 1920s, and for a time is teaching at, I think, Peking University, I hope I got that right. But he's also hanging out with Hu Shih in his home every now and then.",
+      "zh": "都是些非常享有特权的人。他在20世纪20年代回到北京，有一段时间在——我想是北京大学任教，希望我没记错。但他时不时也会去胡适家里做客。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2112,
+      "speaker": "Jeffrey Weng",
+      "en": "Right, and they have conversations, you know, salons, where they're talking about pronunciation. Sometimes they're doing this at what Zhao Yuanren in his diary calls the Board of Education, which was probably the Education Ministry.",
+      "zh": "他们会进行沙龙式的交谈，讨论发音问题。有时他们会在赵元任日记中称之为“Board of Education”的地方聚会，那大概就是当时的教育部。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2123,
+      "speaker": "Jeffrey Weng",
+      "en": "And they're just chatting with each other, and, you know, it's just a group of people in a room, and it's a very small circle. And they'll discuss things like, well, why can't we put the 'ong' rhyme at the end of B, P, M, and F, bo, po, mo, and fo, right?",
+      "zh": "他们就只是在彼此闲聊，是一群人在房间里讨论，圈子非常小。他们会讨论诸如“为什么我们不能把 ong 这个韵母拼在 b、p、m、f 也就是玻、坡、摸、佛后面”之类的问题。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2139,
+      "speaker": "Jeffrey Weng",
+      "en": "And that appears in a letter from Qian Xuantong, actually. And so they're a bunch of nerds in a room, right? And so, you know, it's a very small circle of people who's really interested in this, and these are the people who are sort of controlling the levers of education policy.",
+      "zh": "这其实出现在钱玄同的一封信里。所以他们就是屋子里的一群书呆子，对吧？这是一个对语言问题真正感兴趣的极小圈子，而正是这些人掌控着教育政策的杠杆。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2156,
+      "speaker": "Jeffrey Weng",
+      "en": "But is it a small group of people lording over like an enormously large population? Sort of, right? Who's going to school at this point? Who has the time and the money, right, to send their kids to do this? And it's very small, and the sovereignty is very fragmented, so it's a very big challenge.",
+      "zh": "但这是不是一小群人对庞大人口的发号施令呢？某种程度上是的。在那个年代，谁能去上学？谁又有时间和金钱送孩子去接受这种教育呢？受众面很小，而且国家主权也支离破碎，所以这面临着巨大的挑战。"
+    },
+    {
+      "id": 189,
+      "start_sec": 2172,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think that sort of ties into the larger theme of the book, which is, it's not easy to build a nation, no matter where you are. And I think the smallness of the social circle sort of speaks to the fragmentation of the period, you know, how far is their reach into society? Not that far at first.",
+      "zh": "我觉得这与本书更大的主题相呼应：无论在哪里，建构一个国家都不容易。这个社交圈之小，正反映了那个时代的碎片化——他们对社会的影响力能触及多远？起初并不远。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2189,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I'll close with just the story about Zhao Yuanren. He claims to have been the only living speaker of Standard Mandarin in the 1930s. We can take that story with a grain of salt, but he does make a set of phonograph records, vinyl records—or maybe they were shellac, it was very heavy when I was handling them—to teach people how to speak.",
+      "zh": "最后我用赵元任的一个故事来收尾。他声称自己在20世纪30年代是唯一会说“标准国语”的在世之人。我们可以对这个说法持保留态度，但他确实录制了一套留声机唱片——黑胶唱片，或者可能是虫胶唱片，我拿在手里时非常沉——用来教大家怎么说国语。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2207,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, you have handled them?",
+      "zh": "哦，你亲手接触过那些唱片？"
+    },
+    {
+      "id": 192,
+      "start_sec": 2209,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, yeah, they're in the Chinese University of Hong Kong music library. Yeah, yeah, I highly recommend.",
+      "zh": "是的，它们就收藏在香港中文大学的音乐图书馆里。我强烈推荐去看看。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2218,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, give me your impressionistic take on those records. Does it sound to you like the modern Mandarin spoken in 2026 in Taipei or in Beijing?",
+      "zh": "那你能谈谈对那些唱片的直观感受吗？在你听来，它听起来像2026年台北或北京所讲的现代普通话/国语吗？"
+    },
+    {
+      "id": 194,
+      "start_sec": 2227,
+      "speaker": "Jeffrey Weng",
+      "en": "Perfectly intelligible, and I think Janet Chen brings this up in her book as well, which is, it seems like Zhao Yuanren made the executive decision to like cut out most of the 'er', the retroflex 'er' suffixes from Beijing dialect.",
+      "zh": "完全听得懂。而且我觉得 Janet Chen 在她的书里也提到过这一点：赵元任似乎做出了一个决定性的选择，把北京话里大部分的“儿化音”后缀都去掉了。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2240,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "没错。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2241,
+      "speaker": "Jeffrey Weng",
+      "en": "He just did it. And some of it is still there, but most of it is gone. Yeah.",
+      "zh": "他就是这么干的。虽然还保留了一小部分，但绝大部分都去掉了。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2247,
+      "speaker": "Kaiser Kuo",
+      "en": "I think that there was this sort of anti-Qing, anti-Manchu thing. I mean, the Beijing dialect had a kind of low prestige, as you were saying earlier, all the wrong associations, because a professor of mine once told me, this guy Donald Harper, that the Beijing dialect was just like Guanhua spoken with an atrocious Manchu accent.",
+      "zh": "我觉得当时存在一种反清、反满的情绪。正如你之前所说，北京话当时的声望并不高，带有各种负面的联想。我的一位教授 Donald Harper 曾经告诉我，北京话就像是带着浓重满洲口音的官话。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2269,
+      "speaker": "Kaiser Kuo",
+      "en": "And I doubted that for a long time. Until one day I was on YouTube and I was listening to Manchu, like ancient tapes of people in, I think, the Jilin Manchu autonomous region or something, speaking actual Manchu. And my God, if it didn't sound like it was drenched in gargling 'r's.",
+      "zh": "我怀疑了很久，直到有一天我在 YouTube 上听到满语录音——像是吉林满族自治地方的人讲真正满语的早期录音。天哪，那听起来简直就像是充满了喉音化的“r”音。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2293,
+      "speaker": "Kaiser Kuo",
+      "en": "So I think the erhuayin is a kind of Manchu artifact, or I'm going to go with that until proven otherwise, but.",
+      "zh": "所以我认为儿化音算是一种满语遗留的产物，至少在被证明有误之前我都会这么认为。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2304,
+      "speaker": "Jeffrey Weng",
+      "en": "I mean, the associations with the dynasty were what, you know, killed it for some people, who thought this definitely should not be the national language, and it should be something more southern.",
+      "zh": "确实，与清朝的这种关联让一些人彻底否定了它，他们认为这绝对不应该成为国语，国语应该更偏南方一些。"
+    },
+    {
+      "id": 201,
+      "start_sec": 2313,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think you might have picked up on this, I mean it's been said in multiple books, but, you know, Guoyu, right, the term for Mandarin mostly currently used in Taiwan, sometimes in the mainland but not so much, in the Qing Dynasty meant Manchu. Yeah, and so...",
+      "zh": "我想你可能也注意到了，很多书里都提到过，“国语”这个词——现在主要在台湾使用，大陆偶尔也用但不多——在清朝指的就是满语。"
+    },
+    {
+      "id": 202,
+      "start_sec": 2329,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right, right. Guoyu meant Manchu, right, right.",
+      "zh": "对对对，“国语”指的就是满语。"
+    },
+    {
+      "id": 203,
+      "start_sec": 2331,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, yeah, so the retranslation of that, you know, or the rejiggering of that term to mean national language, you know, is also an artifact of modernity. It's an argument in itself.",
+      "zh": "是的，所以把这个词重新翻译或改造为“国家语言”，本身也是现代性的产物，它本身就是一种立场宣示。"
+    },
+    {
+      "id": 204,
+      "start_sec": 2342,
+      "speaker": "Kaiser Kuo",
+      "en": "So you're pretty unsentimental about the May Fourth Movement, which is nice. It's kind of refreshing to hear somebody who isn't just—I tend to fanboy about it a little more than I ought to.",
+      "zh": "所以你对五四运动的态度相当冷静客观，这很好。听到有人不盲目追捧它，让人耳目一新——我自己就往往有点过度追捧它了。"
+    },
+    {
+      "id": 205,
+      "start_sec": 2352,
+      "speaker": "Kaiser Kuo",
+      "en": "The story Hu Shih told of a living language of the people replacing a dead language, you know, that doesn't really hold up as history, you say, and I think you're right. But you want us to read it as a prescription. What was new in what they were prescribing about the relationship between a state and the way that its people talk?",
+      "zh": "胡适讲述的那个“活的民众语言取代死语言”的故事，你在书中说作为历史其实站不住脚，我觉得你说得对。但你希望我们把它当作一种“药方”或规范来读。他们所开出的这个药方，在国家与民众说话方式的关系上，有什么新意呢？"
+    },
+    {
+      "id": 206,
+      "start_sec": 2372,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, this becomes very much a national project. I mean, it obviously is in many contexts, but when we think about the road not taken, right, like what John DeFrancis has talked about, the kind of the left in the 1930s, they wanted people to read and write in their own regional languages, right? A kind of linguistic federalism.",
+      "zh": "这在很大程度上变成了一项国家工程。在很多语境下显然如此，但当我们想到“未曾选择的道路”时，比如 John DeFrancis 谈到过的20世纪30年代的左翼，他们希望人们用自己的地方语言来读写，也就是某种“语言联邦主义”。"
+    },
+    {
+      "id": 207,
+      "start_sec": 2395,
+      "speaker": "Kaiser Kuo",
+      "en": "That never took hold in China, but I understand that to be",
+      "zh": "这种主张在中国从未真正落地，但我理解的是"
+    },
+    {
+      "id": 208,
+      "start_sec": 2400,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, whether you're talking about the nationalists or the communists, they had a vision of a unified, linguistically unified nation, yeah? And that's what killed that federal project?",
+      "zh": "我的意思是，无论是国民党还是共产党，他们都怀有一个统一国家的愿景，一个语言上统一的国家，对吧？这就是扼杀那个联邦制方案的原因吗？"
+    },
+    {
+      "id": 209,
+      "start_sec": 2412,
+      "speaker": "Jeffrey Weng",
+      "en": "Well, let's talk about the nature of that project and then what the national project is. I think the federal project would be an interesting thought experiment that we can follow up on.",
+      "zh": "好，我们来谈谈那个方案的性质，以及国家工程的性质。我觉得联邦制方案会是一个很有意思的思想实验，我们待会儿可以接着聊。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2423,
+      "speaker": "Jeffrey Weng",
+      "en": "So the nature of the national project is something, I think, studying China makes something that's implicit for your American listeners very explicit, right? So you have a government body defining what the correct pronunciation is.",
+      "zh": "至于这个国家工程的性质，我认为研究中国会把一些对美国听众而言原本隐含的东西变得非常显性，对吧？也就是由一个政府机构来界定什么是正确的发音。"
+    },
+    {
+      "id": 211,
+      "start_sec": 2436,
+      "speaker": "Jeffrey Weng",
+      "en": "And that correct pronunciation is associated with Beijing, but it's actually separate from Beijing, so it's quite different in its flavor. Not just in the \"er\" sound, but also in a lot of vocabulary.",
+      "zh": "而这种“正确发音”虽然与北京有关，但实际上又独立于北京话之外，所以在风味上大不相同。不仅体现在儿化音上，还体现在大量的词汇中。"
+    },
+    {
+      "id": 212,
+      "start_sec": 2449,
+      "speaker": "Jeffrey Weng",
+      "en": "A lot of classic Beijing dialect is not included in standard Mandarin. And so you've got a standard language that is not connected with any particular place, right?",
+      "zh": "许多经典的北京方言词汇并没有被纳入标准普通话。因此，你就得到了一种不与任何特定地方挂钩的标准语言，对吧？"
+    },
+    {
+      "id": 213,
+      "start_sec": 2461,
+      "speaker": "Jeffrey Weng",
+      "en": "So if you get 100% right on the broadcaster's pronunciation test, for example, so you can be a newscaster, people shouldn't be able to tell where you're from.",
+      "zh": "比如说，如果你在播音员发音测试中拿到满分，从而可以去当新闻主播，别人应该是听不出你是哪里人的。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2471,
+      "speaker": "Jeffrey Weng",
+      "en": "And, you know, this is not a phenomenon that's unique to China. You get people from all regions of the United States going to colleges, and instead of facing government pressure to conform to a particular pronunciation, there's social pressure, right?",
+      "zh": "而且，这并不是中国独有的现象。美国各地的人去上大学时，虽然不像中国那样面临政府要求统一发音的压力，但他们面临着社会压力，对吧？"
+    },
+    {
+      "id": 215,
+      "start_sec": 2484,
+      "speaker": "Jeffrey Weng",
+      "en": "I remember, you know, I'm from New Jersey. I remember going to a summer camp once, it was a writing workshop, so we were all sort of writing fiction and narrative nonfiction.",
+      "zh": "我记得，我是新泽西人。我记得有一次去参加夏令营，那是一个写作工作坊，大家都在写小说和叙事性非虚构作品。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2493,
+      "speaker": "Jeffrey Weng",
+      "en": "And there was this girl from North Jersey in our class, and this is when Starbucks was first becoming a thing, so she said she wanted to order a \"tall coffee.\" And she got laughed at.",
+      "zh": "我们班上有个来自新泽西北部的女孩，那时星巴克刚流行起来，她说她想点一杯“tall coffee”（大杯咖啡，带新泽西口音）。结果她被嘲笑了。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2503,
+      "speaker": "Jeffrey Weng",
+      "en": "She's the only one that talks that way. And should she have been laughed at? No, she shouldn't have been laughed at, right? But that's the kind of social pressure.",
+      "zh": "她是唯一那样说话的人。她应该被嘲笑吗？不，她不该被嘲笑，对吧？但这就是那种社会压力。"
+    },
+    {
+      "id": 218,
+      "start_sec": 2509,
+      "speaker": "Jeffrey Weng",
+      "en": "And so how people lose their accents in higher education in America is a similar story, right? Once you're speaking General American, people aren't supposed to be able to tell where you're from.",
+      "zh": "所以，人们在美国的高等教育中是如何磨掉口音的，也是类似的故事，对吧？一旦你说起了通用美式英语，别人就应该听不出你是哪里人。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2521,
+      "speaker": "Jeffrey Weng",
+      "en": "Now, then there are all these myths, right? Where is the best English spoken? People say it's somewhere from the upper Midwest, but, you know, listen to Pope Leo and you'll hear a regional accent, right?",
+      "zh": "当然，这其中还有各种迷思，对吧？哪里的英语说得最好？人们会说是中西部北部的某个地方，但你听听教宗良（Pope Leo）说话，就能听到地方口音，对吧？"
+    },
+    {
+      "id": 220,
+      "start_sec": 2531,
+      "speaker": "Jeffrey Weng",
+      "en": "It might not be stigmatized, but it is there. And so, you know, that's the process, right? How would linguistic federalism have worked, right?",
+      "zh": "这种口音可能没有被污名化，但它确实存在。所以，这就是整个过程，对吧？那么，语言联邦主义原本会如何运作呢？"
+    },
+    {
+      "id": 221,
+      "start_sec": 2540,
+      "speaker": "Jeffrey Weng",
+      "en": "So you need a laissez-faire policy, right? But this is going to cause any central government a certain amount of anxiety if it can't easily talk to the people in any given region.",
+      "zh": "你需要一种自由放任的政策，对吧？但如果中央政府无法轻易地与任何特定地区的民众沟通，这必然会引起任何中央政府一定程度的焦虑。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2550,
+      "speaker": "Jeffrey Weng",
+      "en": "I remember visiting cousins in Fujian, and the bank that one of them worked at had a policy of: \"You must speak in Mandarin to customers so that we can record this conversation, so there's a record of the transactions that you've engaged in.\"",
+      "zh": "我记得去福建看望表亲时，其中一位工作的银行有一项规定：“你必须用普通话与客户交谈，以便我们对通话进行录音，这样你经手的交易才有记录可查。”"
+    },
+    {
+      "id": 223,
+      "start_sec": 2564,
+      "speaker": "Jeffrey Weng",
+      "en": "And the only exception is old people who can't speak Mandarin. And so there is sort of a surveillance quality to this, right?",
+      "zh": "唯一的例外是不会说普通话的老年人。所以这其中确实带有某种监控的性质，对吧？"
+    },
+    {
+      "id": 224,
+      "start_sec": 2570,
+      "speaker": "Jeffrey Weng",
+      "en": "You want communication among different levels of society to be transparent and intelligible. And linguistic federalism is just going to raise the cost, right?",
+      "zh": "你希望社会不同层级之间的沟通是透明且可理解的。而语言联邦主义只会增加成本，对吧？"
+    },
+    {
+      "id": 225,
+      "start_sec": 2581,
+      "speaker": "Jeffrey Weng",
+      "en": "The languages of the European Union are numerous, and yet often they devolve to English, right? Because the more translations, the more combinations, the more cost in time, in resources.",
+      "zh": "欧盟的语言种类繁多，但往往最终还是会退回到使用英语，对吧？因为翻译越多、组合越多，在时间和资源上的成本就越高。"
+    },
+    {
+      "id": 226,
+      "start_sec": 2594,
+      "speaker": "Jeffrey Weng",
+      "en": "And so it's hard to imagine. It probably could have been achieved had there been a unified will behind it, but when you get a unified will, you often get a unified policy.",
+      "zh": "所以这很难想象。如果背后有统一的意志，它或许能够实现，但当你有了统一的意志时，往往就会产生统一的政策。"
+    },
+    {
+      "id": 227,
+      "start_sec": 2604,
+      "speaker": "Jeffrey Weng",
+      "en": "So I think that's the challenge of the federal dream that, say, John DeFrancis had, as well as the leftists that he describes.",
+      "zh": "所以我认为，这就是像 John DeFrancis 以及他所描述的那些左翼人士所怀有的联邦制梦想所面临的挑战。"
+    },
+    {
+      "id": 228,
+      "start_sec": 2613,
+      "speaker": "Kaiser Kuo",
+      "en": "Jeff, one of my favorite passages is on what you call the \"discovery of illiteracy.\" We've talked about this a little bit. For most of history, the fact that most people couldn't read was just sort of a given, it was a fact.",
+      "zh": "Jeff，我最喜欢的段落之一是关于你所说的“文盲的发现”。我们之前稍微聊过这个。在历史上的大部分时间里，大多数人不识字只是一个既定事实，是理所当然的。"
+    },
+    {
+      "id": 229,
+      "start_sec": 2624,
+      "speaker": "Kaiser Kuo",
+      "en": "Then suddenly it's a national emergency, and you've got statistics, you have Lu Xun comparing literacy to bird's nest and shark's fin, to this sort of hyper-elite refined thing.",
+      "zh": "然后突然之间，它成了国家危机，出现了各种统计数据，鲁迅把识字比作燕窝和鱼翅，比作某种超级精英的精致之物。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2636,
+      "speaker": "Kaiser Kuo",
+      "en": "How does that change happen? Were the reformers right that China was weak and backward because its people couldn't read?",
+      "zh": "这种转变是如何发生的？改革派认为中国之所以贫弱落后是因为民众不识字，他们的看法对吗？"
+    },
+    {
+      "id": 231,
+      "start_sec": 2645,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, it seems kind of obvious from where we sit today looking back, this link between development and literacy. You were talking about that show I did with Joe Studwell on African development.",
+      "zh": "我的意思是，站在今天回望过去，发展与识字率之间的这种联系似乎显而易见。你之前还提到过我跟 Joe Studwell 做的那期关于非洲发展的节目。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2655,
+      "speaker": "Kaiser Kuo",
+      "en": "But where does the switch get flipped for the Chinese intellectuals?",
+      "zh": "但对于中国知识分子来说，这个观念的开关是在哪里被拨动的呢？"
+    },
+    {
+      "id": 233,
+      "start_sec": 2661,
+      "speaker": "Jeffrey Weng",
+      "en": "I think in the comparison with Japan. And I think the loss of the First Sino-Japanese War in 1895 in much of the historical literature is a great shock, right?",
+      "zh": "我认为是在与日本的比较中。而且我认为，在许多历史文献中，1895年甲午战争的战败是一个巨大的冲击，对吧？"
+    },
+    {
+      "id": 234,
+      "start_sec": 2676,
+      "speaker": "Jeffrey Weng",
+      "en": "That a small—well, what they thought of as a small island nation, Japan is actually not that small—could defeat a large continental empire was a wake-up call, right?",
+      "zh": "一个他们原以为很小的岛国——其实日本并不算小——竟然能击败一个庞大的大陆帝国，这无疑是一记警钟，对吧？"
+    },
+    {
+      "id": 235,
+      "start_sec": 2685,
+      "speaker": "Jeffrey Weng",
+      "en": "And so then you see delegations of students sent from China to Japan to study what's going on, right? And then they see this new mass education system.",
+      "zh": "于是你看到中国派出留学生代表团前往日本，去研究那里到底发生了什么，对吧？然后他们看到了这种全新的大众教育体系。"
+    },
+    {
+      "id": 236,
+      "start_sec": 2696,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, anything that the enemy that defeated you is doing...",
+      "zh": "所以，凡是击败你的敌人正在做的事情……"
+    },
+    {
+      "id": 237,
+      "start_sec": 2700,
+      "speaker": "Jeffrey Weng",
+      "en": "...is probably, they're doing right. And, you know, later in the 1960s and 70s you get, you know, more literature on development and literacy and there's a sort of what they call a literacy myth, right?",
+      "zh": "……大概都是对的。到了20世纪六七十年代，关于发展与识字率的文献越来越多，其中就出现了一种所谓的“识字神话”（literacy myth），对吧？"
+    },
+    {
+      "id": 238,
+      "start_sec": 2711,
+      "speaker": "Jeffrey Weng",
+      "en": "Where you need this kind of education and credentials in order to develop an economy and, you know, it may or may not be true. Britain was a very late bloomer when it came to mass literacy compared with other countries like Germany.",
+      "zh": "这种观点认为，发展经济必须具备这类教育和学历，但事实未必如此。与德国等其他国家相比，英国在大众识字方面其实起步非常晚。"
+    },
+    {
+      "id": 239,
+      "start_sec": 2724,
+      "speaker": "Jeffrey Weng",
+      "en": "But I think defeat in war is where the switch gets flipped, and then suddenly they see illiteracy all around them, right? You can't unsee it.",
+      "zh": "但我认为，战败是一个转折点，开关一下子被拨动了，人们突然发现自己周围全是文盲，对吧？一旦看到了，就再也无法视而不见。"
+    },
+    {
+      "id": 240,
+      "start_sec": 2731,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right.",
+      "zh": "对，没错。"
+    },
+    {
+      "id": 241,
+      "start_sec": 2733,
+      "speaker": "Jeffrey Weng",
+      "en": "And, you know, in order to explain this sort of sudden development where illiteracy becomes a feature of the landscape to a bug, right? I'm gonna sound like a Marxist, right? I'm gonna sound like Gellner. Why do you need people to read, right?",
+      "zh": "为了解释这种突然的转变——即文盲从社会图景中的常态变成了一个亟待解决的缺陷——我听起来可能有点像马克思主义者，或者像Gellner那样：你为什么需要人们去识字呢？"
+    },
+    {
+      "id": 242,
+      "start_sec": 2747,
+      "speaker": "Jeffrey Weng",
+      "en": "What in their daily lives is necessary, you know, makes it necessary for them? And so when you get a depopulation of the countryside and, you know, people streaming into the factories to work, well, your workers probably need at least some sort of rudimentary numeracy and literacy in order to function in this new institutional environment.",
+      "zh": "他们日常生活中究竟有什么需要，使得识字成为必需？当农村人口减少、人们涌入工厂做工时，你的工人至少需要具备一些基本的算术和识字能力，才能在这个新的制度环境中正常运转。"
+    },
+    {
+      "id": 243,
+      "start_sec": 2765,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure.",
+      "zh": "确实。"
+    },
+    {
+      "id": 244,
+      "start_sec": 2766,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think sort of the coming of industrial capitalism is a big spur. You need some basic level of literacy in order to have productive workers.",
+      "zh": "我认为工业资本主义的到来是一个巨大的推动力。你需要工人具备一定的基础识字水平，才能拥有高生产率的劳动力。"
+    },
+    {
+      "id": 245,
+      "start_sec": 2773,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I think the proletarianization of the population is probably a very big impetus into sort of this kind of thinking, right? Why people need basic education.",
+      "zh": "因此，我认为人口的无产阶级化，很可能是推动这种思维转变——即为什么人们需要基础教育——的一个非常大的动因。"
+    },
+    {
+      "id": 246,
+      "start_sec": 2783,
+      "speaker": "Jeffrey Weng",
+      "en": "But, right, if you talk about people like Yan Yangchu, Jimmy Yen, you know, the rural education movement, it's hard to get... I talked about how hard it was to get people to speak Mandarin because it had no relevance to their daily lives, even in a place like Shanghai, right? Big cosmopolitan urban.",
+      "zh": "但是，如果你谈到像晏阳初（Jimmy Yen）那样的人物，以及乡村教育运动，你会发现很难让……我之前提到过，让人们说国语有多难，因为这与他们的日常生活毫无关系，即便是在上海这样的大都市也是如此。"
+    },
+    {
+      "id": 247,
+      "start_sec": 2800,
+      "speaker": "Jeffrey Weng",
+      "en": "When you go out into the rural countryside and you try to teach people how to read, where are they going to use it? And I think that was also part of the sort of challenge, right? You're teaching them basically a foreign language, you know, foreign to their daily lives.",
+      "zh": "当你走进农村，试图教人们识字时，他们能在哪里派上用场呢？我认为这也是挑战的一部分：你教给他们的基本上是一门外语，一种脱离他们日常生活的语言。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2814,
+      "speaker": "Jeffrey Weng",
+      "en": "And so the ideology runs into the reality and I think that's a repeated story in the book that I try to tell.",
+      "zh": "于是，意识形态撞上了现实的南墙，我认为这也是我在这本书里反复讲述的一个故事。"
+    },
+    {
+      "id": 249,
+      "start_sec": 2820,
+      "speaker": "Kaiser Kuo",
+      "en": "So Jeff, chapter three is an interesting piece of detective work. In 1935, the Nationalist government ordered 324 simplified characters—we're getting into simplification now—into primary school textbooks, and about four months later, it took that order back.",
+      "zh": "Jeff，第三章是一段很有意思的侦探式考据。1935年，国民政府下令将324个简体字——我们现在聊到汉字简化了——纳入小学教科书，但大约四个月后又收回了这项命令。"
+    },
+    {
+      "id": 250,
+      "start_sec": 2836,
+      "speaker": "Kaiser Kuo",
+      "en": "The usual account has Dai Jitao on his knees pleading for the traditional forms, you know, it's like the victory of traditionalists. But what did you in fact find when you went into the Shanghai archives?",
+      "zh": "通常的说法是戴季陶下跪恳求保留繁体字，仿佛这是传统主义者的胜利。但你查阅上海档案馆时，实际发现了什么？"
+    },
+    {
+      "id": 251,
+      "start_sec": 2850,
+      "speaker": "Jeffrey Weng",
+      "en": "Well, this was a serendipitous find, and I was finishing up at the archives thinking I had found everything that I pretty much needed. And then so, you know, to finish up, I started doing some random keyword searches and so I just decided to search jiantizi, simplified characters.",
+      "zh": "这其实是一个意外的发现。当时我在档案馆的工作即将收尾，以为已经找到了所有需要的资料。为了做最后的收尾，我开始随机检索一些关键词，于是决定搜一下“简体字”。"
+    },
+    {
+      "id": 252,
+      "start_sec": 2866,
+      "speaker": "Jeffrey Weng",
+      "en": "And what popped up was just bewildering at first. It was a bunch of memos passed between the local Education Bureau, the Jiaoyuju, and the Shanghai Shuye Tongye Gonghui, the Booksellers' Association of Shanghai.",
+      "zh": "跳出来的结果起初让我一头雾水。那是一堆在当地教育局和“上海书业同业公会”之间往来的备忘录。"
+    },
+    {
+      "id": 253,
+      "start_sec": 2884,
+      "speaker": "Jeffrey Weng",
+      "en": "You know, these gonghui are sort of...",
+      "zh": "你知道，这些公会有点像是……"
+    },
+    {
+      "id": 254,
+      "start_sec": 2887,
+      "speaker": "Kaiser Kuo",
+      "en": "Unions, trade associations.",
+      "zh": "工会，行业协会。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2889,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, trade associations, a guild among themselves, right? And so it's like this, you know, an interest group, right? And they're complaining about something. They're complaining that it's going to cost them too much to change their equipment to simplify characters, and they don't want to do it.",
+      "zh": "对，行业协会，他们内部的同业行会，也就是一个利益集团。他们在抱怨一件事：把印刷设备更换为简体字成本太高了，他们不想这么做。"
+    },
+    {
+      "id": 256,
+      "start_sec": 2902,
+      "speaker": "Jeffrey Weng",
+      "en": "And I had never thought of character simplification in such material terms. It was just, it boggled my mind. I thought it was always cultural, right? Like my parents are from Taiwan and so the prevailing ideology in Taiwan is that simplified characters are ugly and an act of vandalism on traditional Chinese culture, and they should be poo-pooed and looked down on.",
+      "zh": "我以前从未从如此物质、经济的层面去思考汉字简化。这简直让我大吃一惊。我一直以为这纯粹是文化问题。比如我父母来自台湾，而台湾的主流观念认为简体字很丑陋，是对中华传统文化的破坏，应该遭到轻视和贬低。"
+    },
+    {
+      "id": 257,
+      "start_sec": 2925,
+      "speaker": "Jeffrey Weng",
+      "en": "And so it's purely cultural, it's purely political. But not only was it material, right, the date of this sort of exchange also blew my mind. It was 1935, 1936. It was much earlier than when we think of characters being simplified, which is usually starting in the 1950s and wrapping up in the 1980s.",
+      "zh": "所以它被视为纯粹的文化和政治问题。但不仅因为它涉及物质利益，这批文件往来的日期也让我震惊——是1935年、1936年。这比我们通常认为的汉字简化时间早得多，我们一般认为简化是从20世纪50年代开始、80年代结束的。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2946,
+      "speaker": "Jeffrey Weng",
+      "en": "So it's really strongly associated with the CCP and the People's Republic of China. But it wasn't new, right? The continuities across 1949 I think often astonish people, and this is definitely one of them, because so many of the characters that I saw in the list of characters that were being simplified were familiar simplifications, right?",
+      "zh": "因此它与中共和中华人民共和国紧密联系在一起。但这并非新事物。跨越1949年的历史延续性往往令人惊讶，这绝对是其中之一，因为我在那份简化字表里看到的许多字，都是我们非常熟悉的简体字。"
+    },
+    {
+      "id": 259,
+      "start_sec": 2964,
+      "speaker": "Jeffrey Weng",
+      "en": "And so they had to come from somewhere. And so, you know, often they came from...",
+      "zh": "它们总得有个源头，而很多时候它们就来自……"
+    },
+    {
+      "id": 260,
+      "start_sec": 2969,
+      "speaker": "Kaiser Kuo",
+      "en": "Today, I mean, as you hinted, this choice between simplified and traditional characters is very much a marker of political identity across the Taiwan Strait and in Hong Kong, right? But, you know, as you've shown, the Nationalists got to simplification first, before 1935.",
+      "zh": "正如你所暗示的，在今天，简体字与繁体字的选择在海峡两岸及香港很大程度上成了政治身份的标志，对吧？但正如你所展示的，国民党早在1935年之前就率先推行了简化字。"
+    },
+    {
+      "id": 261,
+      "start_sec": 2985,
+      "speaker": "Kaiser Kuo",
+      "en": "It still had advocates in the KMT on Taiwan well into the 1950s...",
+      "zh": "直到20世纪50年代，台湾的国民党内部依然有简化字的倡导者……"
+    },
+    {
+      "id": 262,
+      "start_sec": 2990,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh, Luo Jialun, yeah, he's a great character, yeah.",
+      "zh": "哦，罗家伦，是的，他是个很有意思的人物。"
+    },
+    {
+      "id": 263,
+      "start_sec": 2992,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, Luo Jialun, yeah, he was actually a friend of my grandfather's, so...",
+      "zh": "对，罗家伦，他其实是我祖父的朋友，所以……"
+    },
+    {
+      "id": 264,
+      "start_sec": 2996,
+      "speaker": "Jeffrey Weng",
+      "en": "Ooh, yeah.",
+      "zh": "哦，是吗。"
+    },
+    {
+      "id": 265,
+      "start_sec": 2997,
+      "speaker": "Kaiser Kuo",
+      "en": "How did a writing reform...",
+      "zh": "一场文字改革是如何……"
+    },
+    {
+      "id": 266,
+      "start_sec": 3000,
+      "speaker": "Kaiser Kuo",
+      "en": "...turn into like a partisan badge? At what point did suddenly it—I mean, I've seen people decry simplified characters and the Beijing pronunciation as like the mainland form of Chinese language and it must be resisted. When did this start happening?",
+      "zh": "……变成某种党派徽章的？是从什么时候开始，突然间——我的意思是，我见过有人谴责简体字和北京语音，把它们视为中文的“大陆形式”，认为必须加以抵制。这种现象是什么时候开始出现的？"
+    },
+    {
+      "id": 267,
+      "start_sec": 3019,
+      "speaker": "Jeffrey Weng",
+      "en": "I mean, this question cuts to the core of the problem of nationalism. It's often where your symbols of your nationalist ideology come from have nothing to do with the actual nation, right?",
+      "zh": "这个问题直击民族主义的核心症结。很多时候，民族主义意识形态的象征符号究竟源自何处，其实与真正的民族本身毫无关系，对吧？"
+    },
+    {
+      "id": 268,
+      "start_sec": 3032,
+      "speaker": "Jeffrey Weng",
+      "en": "So the identification of Zhuyin Fuhao, of Bopomofo, you know, the phonetic transcriptions for learning how to pronounce Chinese, and simplified characters, right?",
+      "zh": "比如对注音符号，也就是“ㄅㄆㄇㄈ”（用来学习中文发音的标音系统），以及对简体字的认同，对吧？"
+    },
+    {
+      "id": 269,
+      "start_sec": 3044,
+      "speaker": "Jeffrey Weng",
+      "en": "You know, Bopomofo was invented to unify the Chinese nation, right, linguistically. But now it has become an emblem of Taiwanese distinctiveness.",
+      "zh": "要知道，注音符号当初发明出来是为了在语言上统一中华民族。但如今，它却成了台湾独特性的象征。"
+    },
+    {
+      "id": 270,
+      "start_sec": 3054,
+      "speaker": "Jeffrey Weng",
+      "en": "And simplified characters were first implemented as policy by the KMT, the Guomindang, by the Chinese Nationalist Party in 1935, and yet they have become this symbol of PRC distinctiveness.",
+      "zh": "而简体字最早是在1935年由国民党作为政策推行的，但如今却成了中华人民共和国独特性的象征。"
+    },
+    {
+      "id": 271,
+      "start_sec": 3069,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, I think the lesson is, it doesn't matter where the symbols come from. Once they take on a life of their own, they've taken on a life of their own. And so the split comes in the late 1950s when it comes to simplified characters.",
+      "zh": "所以，我认为这给我们的启示是：这些符号从何而来并不重要。一旦它们有了自己的生命力，就彻底独立演化了。就简体字而言，这种分裂发生在20世纪50年代末。"
+    },
+    {
+      "id": 272,
+      "start_sec": 3081,
+      "speaker": "Jeffrey Weng",
+      "en": "The split comes in around 1959. And I'm so sorry this wasn't able to be incorporated into the book, you know, space limitations, but Luo Jialun is writing in the newspaper saying, just because the communists on the other side of the strait are building railroads doesn't mean we have to tear up our own railroads.",
+      "zh": "分裂大概发生在1959年前后。非常遗憾由于篇幅所限，这段没能写进书里，但当时罗家伦在报纸上撰文说，不能因为海峡对岸的共产党在修铁路，我们就要把自己的铁路拆掉。"
+    },
+    {
+      "id": 273,
+      "start_sec": 3098,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right, right.",
+      "zh": "对，对，对。"
+    },
+    {
+      "id": 274,
+      "start_sec": 3099,
+      "speaker": "Jeffrey Weng",
+      "en": "Just because they're simplifying characters doesn't mean we have to stop, right? But it becomes such a charged issue, it becomes toxic, and so they stop touching it in the late '50s and early '60s in Taiwan because that's what the communists are doing.",
+      "zh": "不能因为他们在简化汉字，我们就必须停下来，对吧？但这个问题变得高度敏感，甚至带上了政治毒性，因此在50年代末60年代初的台湾，大家都不再碰这个话题，因为那是共产党在做的事。"
+    },
+    {
+      "id": 275,
+      "start_sec": 3111,
+      "speaker": "Kaiser Kuo",
+      "en": "Can't engage in cultural vandalism, right?",
+      "zh": "不能搞文化破坏，对吧？"
+    },
+    {
+      "id": 276,
+      "start_sec": 3113,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, and so once the Nationalists start framing the communist actions as vandalism, then they become the protectors of traditional Chinese culture. And so it's hard to get away from this.",
+      "zh": "是的。一旦国民党开始将共产党的举措定性为“文化破坏”，他们自己就成了中国传统文化的守护者。这种叙事一旦形成，就很难摆脱了。"
+    },
+    {
+      "id": 277,
+      "start_sec": 3125,
+      "speaker": "Jeffrey Weng",
+      "en": "So the politicization of these symbols is endlessly fascinating, and it's definitely, you know, sort of at the core of how nationalism and nation-building happen, right? It's almost a sort of creative, you know, as Ernest Renan says, a form of collective forgetting.",
+      "zh": "因此，这些符号的政治化过程无比耐人寻味，而且它无疑处于民族主义和民族建构的核心位置。正如 Ernest Renan 所说，这几乎是一种创造性的“集体遗忘”。"
+    },
+    {
+      "id": 278,
+      "start_sec": 3143,
+      "speaker": "Kaiser Kuo",
+      "en": "So Japan runs through your whole story as both a model and a menace, and we've already seen both examples. You're talking about the word Guoyu. It actually comes from the Japanese kokugo, which the Japanese had built out of Chinese characters.",
+      "zh": "日本在你的整个讲述中既是榜样也是威胁，我们已经看到了这两方面的例子。你刚才提到的“国语”一词，实际上就源自日语的“国语”（kokugo），那是日本人用汉字构造出来的词。"
+    },
+    {
+      "id": 279,
+      "start_sec": 3157,
+      "speaker": "Kaiser Kuo",
+      "en": "So there's a lot of this back and forth. We look at all these words from, you know, social sciences like the word society itself, shehui. I mean, it has an ancient meaning, you know, it meant sort of community hearth or something like that, but now it was borrowed in from most of the world's social science.",
+      "zh": "所以这里面有很多双向的借用。我们看看社会科学里的这些词，比如“社会”这个词本身。它在古代是有原意的，大概是指乡邻聚会之类的意思，但如今它是从世界通行的社会科学概念中借用过来的。"
+    },
+    {
+      "id": 280,
+      "start_sec": 3176,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, jingji, you know, economics, and zhengzhi itself, politics, and all these things are borrowed back in from Japanese. How much of China's national language project itself was borrowed from Japan? I mean, had Japan already undergone this?",
+      "zh": "还有“经济”、“政治”这些词，全都是从日语里回借过来的。那么，中国的“国语”工程本身有多少是借鉴自日本的？我的意思是，日本当时已经经历过这个过程了吗？"
+    },
+    {
+      "id": 281,
+      "start_sec": 3196,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, look, a lot of these countries that were sort of the East Asian countries that had classical Chinese as their sort of common language or elite language—Japan kept the characters obviously, you know, the kanji for a long time, supplementing it with katakana and hiragana.",
+      "zh": "你看，东亚的这些国家过去都曾以文言文作为某种通用语或精英语言——日本显然长期保留了汉字，并用片假名和平假名作为补充。"
+    },
+    {
+      "id": 282,
+      "start_sec": 3213,
+      "speaker": "Kaiser Kuo",
+      "en": "Korea goes all the way over to Hangul and eventually basically extirpates characters entirely. Vietnam ends up in the Latin script. It's really interesting, just the different decisions they made and the different borrowings back and forth.",
+      "zh": "韩国则彻底转向了谚文（Hangul），最终几乎完全废除了汉字。越南最终采用了拉丁字母。它们各自做出的不同抉择以及彼此间的双向借用，真的非常有意思。"
+    },
+    {
+      "id": 283,
+      "start_sec": 3231,
+      "speaker": "Kaiser Kuo",
+      "en": "Maybe help me to establish a kind of timeline. Did Japan do this first? Was it just a Meiji Restoration project, or...?",
+      "zh": "或许你可以帮我梳理一下时间线。是日本最先这么做的吗？这只是明治维新的一项工程，还是说……？"
+    },
+    {
+      "id": 284,
+      "start_sec": 3240,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, I think Japan is definitely at the forefront of this modernization mindset. And so to what extent is, you know, what is the sort of size of the role that Japan plays in these language movements? Huge.",
+      "zh": "是的，我认为日本无疑处于这种现代化思潮的最前沿。至于日本在这些语言运动中扮演了多大的角色？极其巨大。"
+    },
+    {
+      "id": 285,
+      "start_sec": 3257,
+      "speaker": "Jeffrey Weng",
+      "en": "There's a mini-literature itself on sort of Japan's influence on the Chinese language. I think the sort of biggest book that comes to mind is Lydia Liu's masterpiece, Translingual Practice.",
+      "zh": "关于日本对汉语的影响，学术界本身就有不少专门的研究文献。我脑海里立刻浮现出的最重要的一部著作，就是刘禾（Lydia Liu）的代表作《跨语际实践》（Translingual Practice）。"
+    },
+    {
+      "id": 286,
+      "start_sec": 3268,
+      "speaker": "Jeffrey Weng",
+      "en": "And, you know, that book is amazing, and I think it's amazing for the appendices at the end of the book alone, right? Where she has a whole bunch of terms, a huge number of lists, you know, terms translated from English, from Russian, from German.",
+      "zh": "那本书非常了不起，单是书末的附录就令人叹为观止，对吧？她在附录里列出了大量的词汇清单，涵盖从英语、俄语、德语翻译过来的各种术语。"
+    },
+    {
+      "id": 287,
+      "start_sec": 3282,
+      "speaker": "Jeffrey Weng",
+      "en": "And you look at it and you start to realize that it's impossible to speak modern Chinese without these Japanese sort of round-trip loans. You know, they start off with one classical Chinese meaning—so there's a whole book called about, you know, hygienic modernity, and the term weisheng, right, hygiene.",
+      "zh": "你翻看那些词表就会意识到，如果没有这些来自日本的“回归借词”，我们几乎无法用现代汉语交谈。它们最初在古汉语里有另一种含义——比如有一整本书专门探讨“卫生的现代性”，其中就讲到“卫生”这个词。"
+    },
+    {
+      "id": 288,
+      "start_sec": 3300,
+      "speaker": "Jeffrey Weng",
+      "en": "you know, has a classical Chinese meaning about protecting, you know, one's health and then it goes to Japan and they just—they force the translation to be hygiene, right? And it has this modern health, public health meaning. And then it makes its way back to China with the same, with the same modern meaning.",
+      "zh": "它在古汉语里原本有“保卫生命、养护健康”的意思，后来传到日本，日本人将其强行对译为“hygiene”（卫生），赋予了它现代医学和公共卫生的含义。之后这个词又带着这种全新的现代词义回流到了中国。"
+    },
+    {
+      "id": 289,
+      "start_sec": 3313,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, even simple things like, like yinhang, bank, right? Like, like it's, you know, it's just—it's just astounding how much Japanese there is in, in, in modern Chinese. And so I think that the, the model is enormously influential.",
+      "zh": "甚至连“银行”这样简单的词汇也是如此。现代汉语中来自日语的词汇数量之多令人惊叹。因此我认为，日本模式的影响力是极其深远的。"
+    },
+    {
+      "id": 290,
+      "start_sec": 3328,
+      "speaker": "Jeffrey Weng",
+      "en": "It's an ambivalent topic, this sort of language reform in Korea, because, you know, Korea spends a few decades under Japanese rule. And so, you know, Japan's influence comes to Korea, but in some senses it, it limits the room that the Koreans have to develop their language indigenously.",
+      "zh": "在韩国，这种语言改革是一个令人五味杂陈的话题，因为韩国曾经历了数十年的日本殖民统治。日本的影响确实传入了韩国，但在某种程度上，这也限制了韩国人本土化发展自身语言的空间。"
+    },
+    {
+      "id": 291,
+      "start_sec": 3347,
+      "speaker": "Jeffrey Weng",
+      "en": "And so they get a whole, a whole series of these, these semantic loans, right? These, these lexical loans, these words that come from Japan, but they're not allowed to teach the language more than a few hours a week in, in their public education during the colonial period.",
+      "zh": "因此，韩语吸收了一大批来自日本的意译词和借词，但在殖民时期的公立教育中，每周教授韩语的时间被严格限制在寥寥数小时之内。"
+    },
+    {
+      "id": 292,
+      "start_sec": 3362,
+      "speaker": "Jeffrey Weng",
+      "en": "And so a lot of this development happens after the end of the Second World War. And I think the colonial story extends to Vietnam. I mean, that's the complication. The French are there for almost, you know, more, almost a century, yeah.",
+      "zh": "所以韩语的许多发展都是在二战结束后才真正展开的。我认为这种殖民背景下的语言故事也延伸到了越南。情况同样复杂，法国人在那里统治了将近一个世纪。"
+    },
+    {
+      "id": 293,
+      "start_sec": 3375,
+      "speaker": "Jeffrey Weng",
+      "en": "At least as missionaries in the beginning, that's, you know, when they're—I will butcher, I mean, it's, it's basically Quốc ngữ, but it's something like Quốc ngữ—their Latin alphabet script is invented by missionaries, and so it's also a colonial story.",
+      "zh": "至少最初是以传教士的身份进入的。我可能会念不准，但越南的拉丁化文字——基本上就是“国语字”（Quốc ngữ）——正是由传教士发明的，所以这也是一段殖民历史。"
+    },
+    {
+      "id": 294,
+      "start_sec": 3392,
+      "speaker": "Jeffrey Weng",
+      "en": "But the funny thing is, I mean, as I said with bopomofo and, and, and simplified characters, you know, these, these symbols take on a life of their own regardless of their origin. And so this French-invented script becomes subversive to the French rule in, to the French rulers...",
+      "zh": "但有趣的是，就像我刚才谈到注音符号和简体字时说的那样，这些文字符号一旦诞生，就会脱离其原本的出身，拥有自己的生命力。于是，这种由法国人发明的文字，反而成了颠覆法国殖民统治的工具……"
+    },
+    {
+      "id": 295,
+      "start_sec": 3408,
+      "speaker": "Jeffrey Weng",
+      "en": "...because they're, these revolutionaries are now becoming literate much more easily, and they're communicating among themselves, right? And, and so, you know, this education, you know, that the French sort of only sniffily allow, right? They don't want their colonial subjects to become too educated.",
+      "zh": "因为越南的革命者现在能够更容易地识字，并借此相互联络。法国殖民者原本只是居高临下地勉强允许一点教育，他们并不希望殖民地臣民受太多教育。"
+    },
+    {
+      "id": 296,
+      "start_sec": 3426,
+      "speaker": "Jeffrey Weng",
+      "en": "This turns into a larger national movement against them. They try to shut it down in the early 19, in the 1910s, but, but, you know, they don't entirely succeed. And so this comes back to bite them and then the Americans later in the century.",
+      "zh": "结果这演变成了一场声势浩大的反法民族运动。法国人在20世纪10年代初曾试图取缔它，但并未完全成功。最终这反噬了法国人自己，并在那个世纪晚些时候反噬了美国人。"
+    },
+    {
+      "id": 297,
+      "start_sec": 3439,
+      "speaker": "Kaiser Kuo",
+      "en": "So yeah, you end chapter four with another kind of reversal. You talk about how a hundred years ago the dialects, the, the, you know, the different forms of Sinitic language were threats to national unity.",
+      "zh": "是的，你在第四章的结尾提到了另一种反转。你谈到一百年前，各种方言——也就是汉语的不同分支——被视为国家统一的威胁。"
+    },
+    {
+      "id": 298,
+      "start_sec": 3452,
+      "speaker": "Kaiser Kuo",
+      "en": "Now it feels like Mandarin itself, you know, having conquered the country as you say in the subtitle, is a threat to diversity, you know. Cantonese now is in peril, Shanghainese, even the Beijing dialect, they're all losing ground to Putonghua.",
+      "zh": "而如今，正如你副标题所写的“征服了中国”的官话本身，似乎成了语言多样性的威胁。现在粤语岌岌可危，上海话，甚至连北京话，都在普通话的强势推广下节节败退。"
+    },
+    {
+      "id": 299,
+      "start_sec": 3466,
+      "speaker": "Kaiser Kuo",
+      "en": "In the conclusion, you say that the whole thing leaves you profoundly ambivalent. Walk us through that ambivalence. Talk about that. What, what was gained, what was lost? And, I mean, could it have gone another way?",
+      "zh": "在结语中，你说整件事让你感到深深的矛盾。能跟我们详细谈谈这种矛盾心理吗？究竟得到了什么，又失去了什么？另外，事情原本有可能走向另一种结局吗？"
+    },
+    {
+      "id": 300,
+      "start_sec": 3478,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh, that's a wonderful question. I guess I'll start from the conclusion and I'll work backwards to sort of the enormous barriers that early reformers felt when they were trying to spread Mandarin. So in the conclusion, I talk about my visits to, I guess, is it an ancestral...",
+      "zh": "哦，这是一个非常棒的问题。我想我可以从结语说起，然后再倒推回去，谈谈早期改革者在推广国语时所感受到的巨大障碍。在结语里，我写到了我去拜访……算是我祖籍地吧……"
+    },
+    {
+      "id": 301,
+      "start_sec": 3493,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, your family's...",
+      "zh": "对，你家族的……"
+    },
+    {
+      "id": 302,
+      "start_sec": 3494,
+      "speaker": "Jeffrey Weng",
+      "en": "...sort of hometown, I guess we could call it that. It's where my father's father grew up, in a really small village.",
+      "zh": "……算是老家吧，可以这么称呼。那是我祖父长大的地方，一个非常小的村庄。"
+    },
+    {
+      "id": 303,
+      "start_sec": 3500,
+      "speaker": "Kaiser Kuo",
+      "en": "Is that Fuqing?",
+      "zh": "是福清吗？"
+    },
+    {
+      "id": 304,
+      "start_sec": 3502,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, so, and it's even outside of Fuqing, so they speak Fuqinghua, but it's a town called Kengbian.",
+      "zh": "对，而且还在福清市区之外，那里的人说福清话，是一个叫“坑边”的镇子。"
+    },
+    {
+      "id": 305,
+      "start_sec": 3509,
+      "speaker": "Kaiser Kuo",
+      "en": "Next to the ditch.",
+      "zh": "“水沟旁边”。"
+    },
+    {
+      "id": 306,
+      "start_sec": 3511,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, well, that's, my boyfriend makes fun of me for coming from there, but, uh, sort of. But, um, but then I looked it up in the dictionary and I, like, here's a better translation: keng is really a small valley, as a geographical term.",
+      "zh": "是啊，我男朋友还经常拿我老家这个名字打趣我。不过后来我查了字典，发现其实有更好的解释：作为地理名词，“坑”其实是指小山谷。"
+    },
+    {
+      "id": 307,
+      "start_sec": 3527,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I always thought it was beside the ditch, but actually it's supposed to be a village next to a small valley. I have found neither the ditch nor the, nor the valley, so it's, it's a mystery to me where this name comes from.",
+      "zh": "我以前一直以为是“水沟旁边”，但实际上它应该是指“小山谷旁边的村庄”。不过我在那里既没找到水沟，也没看到山谷，所以这个地名到底怎么来的，对我来说至今是个谜。"
+    },
+    {
+      "id": 308,
+      "start_sec": 3540,
+      "speaker": "Jeffrey Weng",
+      "en": "But, you know, you see three or four generations of people and you see their language situation. And, you know, the kids, you know, the people that are younger than me, elementary, middle school kids, are all talking to each other in Mandarin now.",
+      "zh": "但你在那里能看到三四代人，也能看到他们的语言使用现状。比我年轻的孩子们，比如中小学生，现在彼此之间全都在说普通话。"
+    },
+    {
+      "id": 309,
+      "start_sec": 3552,
+      "speaker": "Jeffrey Weng",
+      "en": "And when they talk with their parents, it's also in Mandarin. When their parents, my age, 40, right, are talking to their parents, often it's in dialect. And they feel more comfortable in Mandarin, but they can certainly speak dialect to their parents.",
+      "zh": "他们和父母交谈时也说普通话。而他们的父母——也就是我这个年纪，40岁左右的人——在和自己的父母说话时，通常还会用方言。他们说普通话其实更自在，但当然也能用方言跟父母沟通。"
+    },
+    {
+      "id": 310,
+      "start_sec": 3565,
+      "speaker": "Jeffrey Weng",
+      "en": "And then their parents, you know, our parents' age, in their sixties, right, probably feel more comfortable in dialect than Mandarin, but they can speak because they went to school. But my grandparents' generation, which has already begun dying off, people in their eighties and nineties...",
+      "zh": "再往上一辈，也就是我们父母那辈，六十多岁的人，说方言可能比说普通话更习惯，但因为上过学，他们也能说普通话。至于我祖父母那一辈——八九十岁的老人，现在已经开始陆续凋零了……"
+    },
+    {
+      "id": 311,
+      "start_sec": 3579,
+      "speaker": "Jeffrey Weng",
+      "en": "...basically can only speak dialect, right? So in the span of these, you know, three to four generations, this, this Mandarin takeover has been incredibly rapid. It's just a generational turnover kind of, kind of situation.",
+      "zh": "……他们基本上就只会说方言。所以仅仅在三四代人的时间里，普通话的普及和替代就以惊人的速度完成了。这完全是一种代际更替的局面。"
+    },
+    {
+      "id": 312,
+      "start_sec": 3590,
+      "speaker": "Jeffrey Weng",
+      "en": "And so what gets lost? Well, you know, can the grandchildren, the great-grandchildren talk to their elders? It becomes a challenge. And I guess it'll become less of an...",
+      "zh": "那么失去了什么呢？孙辈、重孙辈还能和家里的长辈顺畅交流吗？这成了一个难题。我想随着时间推移，这或许会变得不再那么……"
+    },
+    {
+      "id": 313,
+      "start_sec": 3600,
+      "speaker": "Jeffrey Weng",
+      "en": "...issue as that generation passes. But um, but that's definitely something that gets lost. A lot of the, I think the language death literature talks about this a lot, which is ways of thinking, expressions that are explicitly tied to the locality.",
+      "zh": "……成问题。但无论如何，这确实是正在失去的东西。我认为很多关于“语言消亡”的文献都频繁谈到这一点，也就是与当地紧密相连的思维方式和表达习惯。"
+    },
+    {
+      "id": 314,
+      "start_sec": 3612,
+      "speaker": "Jeffrey Weng",
+      "en": "These are, these forms of wisdom and folklore are also lost and have to be preserved somehow, right? So you get linguists scrambling around, you know, struggling to record things before they die off. But what is gained, right? Why did people learn this language in the first place?",
+      "zh": "这些地方智慧和民间传说也随之流失，必须想办法加以保存。于是你会看到语言学家四处奔走，努力在这些语言消亡之前把它们记录下来。但另一方面，人们又获得了什么呢？当初大家为什么要学习这种语言？"
+    },
+    {
+      "id": 315,
+      "start_sec": 3626,
+      "speaker": "Jeffrey Weng",
+      "en": "Why did they feel that it was worth their time? Well, if they had been trapped economically in their locality, there would have been no reason to pay attention to the teachers haranguing them to speak a foreign language to them, right?",
+      "zh": "为什么他们会觉得这值得花时间去学？如果他们在经济上一直被困在本地，那根本没有理由去理会老师喋喋不休地要求他们说一种对他们而言如同外语的语言，对吧？"
+    },
+    {
+      "id": 316,
+      "start_sec": 3638,
+      "speaker": "Jeffrey Weng",
+      "en": "But I remember one of my uncles, he must be in his 60s or 70s now, and he wasn't working in the region. He wasn't working in Fujian. I think he had gone off to like Sichuan or something, right?",
+      "zh": "但我记得我有一位叔叔，现在应该六七十岁了，他当时并不在本地工作。他没有留在福建，我记得他是去了四川之类的地方，对吧？"
+    },
+    {
+      "id": 317,
+      "start_sec": 3650,
+      "speaker": "Jeffrey Weng",
+      "en": "So he was working outside of the province. He had found economic opportunity elsewhere, right? And in order to do that, you have to be able to communicate with your potential employers and potential customers. And so that's what it gained him, right?",
+      "zh": "他在省外工作，在其他地方找到了经济机会。而要做到这一点，你就必须能够与潜在的雇主和客户沟通。这就是普通话带给他的东西，对吧？"
+    },
+    {
+      "id": 318,
+      "start_sec": 3662,
+      "speaker": "Jeffrey Weng",
+      "en": "It gained him this economic opportunity, and you could see it in this village, right? You had like sort of squat things built around the culture of loess that were horrible, you know, horribly cold in the winter and horribly hot in the summer, right?",
+      "zh": "它为他赢得了这种经济机会，而且你在那个村子里就能直观地看到变化。以前村里有些围绕当地文化建的低矮房子，冬天冷得要命，夏天热得要死。"
+    },
+    {
+      "id": 319,
+      "start_sec": 3674,
+      "speaker": "Jeffrey Weng",
+      "en": "And then you could see the boom in the construction. Suddenly you had, you know, in this village you always build in odd-number stories, so you know, three-story, five-story, seven-story single-family houses. You know, and this wealth had been acquired somewhere else in the country.",
+      "zh": "然后你就能看到建筑业的繁荣。突然之间——那个村子盖房习惯盖单数层——出现了三层、五层、七层的独栋住宅。而这些财富都是在全国其他地方赚来的。"
+    },
+    {
+      "id": 320,
+      "start_sec": 3690,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, that's what it opens up for people, right? This entirely much larger market of opportunity. And so that's what's gained. So the local is lost and the national is gained, and, you know, there's no way around it.",
+      "zh": "所以，这就是它为人们打开的天地——一个大得多的机遇市场。这就是所获得的东西。地方性的东西失去了，全国性的东西获得了，这是无可回避的。"
+    },
+    {
+      "id": 321,
+      "start_sec": 3704,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, as you say, there's no such thing as a language that's free of power. A language can never simply be left alone. So for those of us whose instinct is to cheer for the dialect against the standard, what should we take from that?",
+      "zh": "正如你所说，不存在脱离权力而存在的语言。语言永远不可能被完全置之度外。那么，对于我们这些本能地会为方言摇旗呐喊、反对标准语的人来说，我们应该从中得出什么启示呢？"
+    },
+    {
+      "id": 322,
+      "start_sec": 3721,
+      "speaker": "Kaiser Kuo",
+      "en": "What do you tell the Ginas of the world who seem to, you know, be the cheerleaders for the...",
+      "zh": "你会对世界上那些似乎总是为方言欢呼的“吉娜”们说些什么呢……"
+    },
+    {
+      "id": 323,
+      "start_sec": 3725,
+      "speaker": "Jeffrey Weng",
+      "en": "Well, I think this is the part of the story that reflects my own positionality, you know, like a sociologist, the deepest. And I recognize my own limitations when it comes to this. A wonderful sociolinguist, I think his name is Andrew Wong, who's at Cal State East Bay...",
+      "zh": "嗯，我想这部分故事最深刻地反映了我作为一名社会学家的自身立场。我也认识到自己在这方面的局限性。加州州立大学东湾分校有一位很棒的社会语言学家，好像叫 Andrew Wong……"
+    },
+    {
+      "id": 324,
+      "start_sec": 3740,
+      "speaker": "Jeffrey Weng",
+      "en": "...once sort of praised and both praised and criticized my work about this sort of gain and loss ambivalence. And, you know, he had written a wonderful article about the rise of Putonghua or Mandarin in Hong Kong in the last few decades.",
+      "zh": "……他曾对我的研究既赞赏又提出批评，指出了这种关于“得与失”的矛盾心理。他自己也写过一篇非常精彩的论文，探讨过去几十年间普通话在香港的兴起。"
+    },
+    {
+      "id": 325,
+      "start_sec": 3754,
+      "speaker": "Jeffrey Weng",
+      "en": "And he said, you know, it's one thing to sort of talk about the horizons that are opened up by a standard language, but you also have to pay attention to what's lost. And I suddenly realized, right, I myself come from a background where I don't feel any stigma in any of the languages that I speak, right?",
+      "zh": "他说，谈论标准语所开拓的视野是一回事，但你也必须关注失去了什么。我当时突然意识到，我自己成长的背景让我对所说的所有语言都没有任何羞耻感或污名感。"
+    },
+    {
+      "id": 326,
+      "start_sec": 3771,
+      "speaker": "Jeffrey Weng",
+      "en": "I speak Mandarin with a halfway decent accent, um, and...",
+      "zh": "我说的普通话口音还算过得去，而且……"
+    },
+    {
+      "id": 327,
+      "start_sec": 3775,
+      "speaker": "Kaiser Kuo",
+      "en": "Sounds pretty good to me.",
+      "zh": "在我听来相当不错。"
+    },
+    {
+      "id": 328,
+      "start_sec": 3777,
+      "speaker": "Jeffrey Weng",
+      "en": "Very kind. And I speak English with an accent that I'm not embarrassed of either. You know, I grew up in Central New Jersey. There's a lot of mixing there, and so like I don't, you don't get the sort of heavy Northeastern Bernie Sanders type stuff.",
+      "zh": "谢谢夸奖。我说的英语口音也没有让我觉得尴尬的地方。我在新泽西州中部长大，那里各种口音混杂，所以不会有那种很重的东北部口音，比如 Bernie Sanders 那种。"
+    },
+    {
+      "id": 329,
+      "start_sec": 3788,
+      "speaker": "Kaiser Kuo",
+      "en": "Four cups of coffee, yeah.",
+      "zh": "“四杯咖啡”那种，是吧。"
+    },
+    {
+      "id": 330,
+      "start_sec": 3790,
+      "speaker": "Jeffrey Weng",
+      "en": "Yeah, in my speech. And so without that sort of hang-up over me, right, that emotional substratum, I'm not going to look for the vulnerable. I'm not going to look for the language that's about to disappear, and I don't feel that anxiety.",
+      "zh": "对，我说话里没有那种腔调。因此，没有这种心理负担或情感底色，我就不会去主动寻找脆弱的群体，不会去寻找濒临消失的语言，也不会感到那种焦虑。"
+    },
+    {
+      "id": 331,
+      "start_sec": 3808,
+      "speaker": "Jeffrey Weng",
+      "en": "And that's a limitation, quite honestly. I was talking with a linguistic anthropologist in Taiwan recently, and he produced a totally opposite sort of attitude towards me, because he studies indigenous people in Taiwan. And he had a very valid point.",
+      "zh": "老实说，这是一种局限性。我最近在台湾和一位语言人类学家交谈，他对我的观点持完全相反的态度，因为他是研究台湾原住民的。他提出了一个非常有道理的观点。"
+    },
+    {
+      "id": 332,
+      "start_sec": 3822,
+      "speaker": "Jeffrey Weng",
+      "en": "He's like, often languages don't just die out by themselves. They're often murdered, right? The ROC government in Taiwan, the KMT government prohibits the speaking of dialect, prohibits the transmission of indigenous languages. And I think that's something important to keep in mind as well.",
+      "zh": "他说，很多时候语言并不是自然消亡的，而是被“谋杀”的。在台湾，国民党政府曾禁止说方言，禁止原住民语言的传承。我认为这也是一个非常重要、需要牢记的事实。"
+    },
+    {
+      "id": 333,
+      "start_sec": 3838,
+      "speaker": "Jeffrey Weng",
+      "en": "And so, you know, coming from what used to be, you know, a dominant ethnic group in Taiwan, right, and with all the ugliness that that brought after the Civil War, you know, all four of my grandparents are from mainland China, and they settled in Taiwan.",
+      "zh": "而我来自台湾曾经占据主导地位的族群——伴随着内战后所带来的种种不堪——我的祖父母和外祖父母四位都来自中国大陆，后来在台湾定居。"
+    },
+    {
+      "id": 334,
+      "start_sec": 3854,
+      "speaker": "Jeffrey Weng",
+      "en": "And I have family that has continued to sort of make Taiwan its home, but my parents went to the US in the '80s. You know, you don't think that much about Taiwanese. In fact, it's just something annoying, right? I just, I don't understand it.",
+      "zh": "我还有一些亲戚继续把台湾当作自己的家，但我父母在80年代去了美国。在这种情况下，你不会太去想台语的事。事实上，它甚至只是件挺烦人的事，因为我完全听不懂。"
+    },
+    {
+      "id": 335,
+      "start_sec": 3865,
+      "speaker": "Jeffrey Weng",
+      "en": "And I even took classes in it in college as an independent study, and my parents were puzzled, right? Because there's a class and an ethnic component to it, right? Like, if you're an educated person, just speak the national language, right?",
+      "zh": "我甚至在大学时还以独立研究的形式选修过台语课，我父母当时非常困惑。因为这背后涉及阶级和族群的成分，在他们看来，如果你是个受过教育的人，说“国语”就行了，对吧？"
+    },
+    {
+      "id": 336,
+      "start_sec": 3878,
+      "speaker": "Kaiser Kuo",
+      "en": "My parents like yours, I never heard any Taiwanese. I never heard them talk about Taiwanese.",
+      "zh": "我父母和你父母一样，我从来没听过他们说台语，也从来没听他们提起过台语。"
+    },
+    {
+      "id": 337,
+      "start_sec": 3883,
+      "speaker": "Jeffrey Weng",
+      "en": "I thought I was connecting with my roots, but then I quickly realized my parents didn't see it that way. And so it's, you know, when it's the language of the majority of the island prior to the, you know, move of the Nationalist...",
+      "zh": "我本以为我是在寻根，但很快意识到我父母根本不这么看。所以你看，当它曾经是国民党迁台之前岛上绝大多数人的语言时……"
+    },
+    {
+      "id": 338,
+      "start_sec": 3900,
+      "speaker": "Jeffrey Weng",
+      "en": "government from Nanjing to Taipei. You know, it's a significant social factor, and it's important. And the sensitivities surrounding that, right, as a sort of sense of identity and social solidarity, that's also important.",
+      "zh": "政府从南京迁到台北之后。你知道，这是一个重要的社会因素，而且非常关键。围绕这一点所产生的敏感性，作为一种身份认同和社会凝聚力，同样非常重要。"
+    },
+    {
+      "id": 339,
+      "start_sec": 3916,
+      "speaker": "Jeffrey Weng",
+      "en": "And, you know, I wish I had been able to emphasize that more in my own writing, but I don't think that's one of my strengths. And I think Gina actually does it really well in her book on dialect and nationalism.",
+      "zh": "我真希望自己在写作中能更强调这一点，但我不认为这是我的强项。我觉得 Gina 在她那本关于方言与民族主义的书中做得非常出色。"
+    },
+    {
+      "id": 340,
+      "start_sec": 3926,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, it's excellent. Thank you so much. I think that's a really good place to end, and let's move on now.",
+      "zh": "是的，那本书非常棒。非常感谢你。我觉得这是一个很好的收尾，我们现在进入下一个环节。"
+    },
+    {
+      "id": 341,
+      "start_sec": 3933,
+      "speaker": "Kaiser Kuo",
+      "en": "Just to remind everyone, the book, which just came out last week, is called With One Voice: Mandarin's Conquest of China. It's just out, again, from Stanford University Press.",
+      "zh": "提醒一下大家，这本上周刚刚出版的书名为《众口一词：普通话对中国的征服》（With One Voice: Mandarin's Conquest of China），由斯坦福大学出版社出版。"
+    },
+    {
+      "id": 342,
+      "start_sec": 3943,
+      "speaker": "Kaiser Kuo",
+      "en": "Jeffrey Weng, again, is Assistant Professor of Sociology at National Taiwan University. And let's move on now to the section that I call Paying It Forward. Jeff, do you have a young colleague or an associate or just somebody whose work you admire who we should be paying attention to?",
+      "zh": "Jeffrey Weng 是台湾大学社会学系助理教授。现在我们进入我称之为“薪火相传”（Paying It Forward）的环节。Jeff，你有没有哪位年轻的同事、合作伙伴，或者单纯是你非常欣赏其作品的人，值得我们去关注的？"
+    },
+    {
+      "id": 343,
+      "start_sec": 3960,
+      "speaker": "Jeffrey Weng",
+      "en": "I myself, even though I don't quite feel that way, am still young when it comes to academia, and so a lot of my sort of younger colleagues are still students.",
+      "zh": "我自己虽然不觉得，但在学术界还算年轻，所以我很多更年轻的同事其实都还是学生。"
+    },
+    {
+      "id": 344,
+      "start_sec": 3971,
+      "speaker": "Kaiser Kuo",
+      "en": "Students is fine.",
+      "zh": "学生也可以的。"
+    },
+    {
+      "id": 345,
+      "start_sec": 3972,
+      "speaker": "Jeffrey Weng",
+      "en": "And so they don't necessarily have things out for people to check out. But I really want to talk about a work that was very close to my heart when I sort of came upon it in 2021, so just a few years ago.",
+      "zh": "所以他们不一定有已经发表的作品供大家阅读。但我确实很想谈谈一部我在 2021 年、也就是几年前偶然读到的作品，它深深触动了我的心。"
+    },
+    {
+      "id": 346,
+      "start_sec": 3988,
+      "speaker": "Jeffrey Weng",
+      "en": "And it's a book by Dominic Yang, a history professor at Mizzou, and it's called The Great Exodus from China. And it's about Waishengren.",
+      "zh": "那是密苏里大学历史学教授 Dominic Yang 写的一本书，书名叫《大迁徙》（The Great Exodus from China），讲的是外省人的故事。"
+    },
+    {
+      "id": 347,
+      "start_sec": 3999,
+      "speaker": "Jeffrey Weng",
+      "en": "And, you know, it's one of the few academic monographs that I think sort of absorbed me like a novel. I read it in one or two sittings.",
+      "zh": "这是少数几本像小说一样让我沉迷其中的学术专著，我一两口气就读完了。"
+    },
+    {
+      "id": 348,
+      "start_sec": 4008,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh my gosh.",
+      "zh": "天哪。"
+    },
+    {
+      "id": 349,
+      "start_sec": 4009,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think it spoke to me because of my Waisheng background. And he approached it from the opposite point of view. I don't think he comes from a Waisheng background, and I think he was going to write something that was like, how did these people come over and take over our island?",
+      "zh": "我觉得这本书打动我是因为我的外省背景。而他是从相反的视角切入的。我认为他本人并不是外省背景，他原本可能想写的是：这些人当年是怎么过来并接管我们这座岛屿的？"
+    },
+    {
+      "id": 350,
+      "start_sec": 4022,
+      "speaker": "Jeffrey Weng",
+      "en": "And in researching his question, he sort of moved towards a much more sympathetic view. You know, a lot of these people who came over with the KMT army were pressed into service. It was involuntary.",
+      "zh": "但在研究这个问题的过程中，他逐渐转向了一种更具同情心的视角。你知道，当年随国民党军队来到台湾的很多人都是被强征入伍的，并非自愿。"
+    },
+    {
+      "id": 351,
+      "start_sec": 4034,
+      "speaker": "Jeffrey Weng",
+      "en": "A lot of them were quite poor, and so it was a sort of tragedy of exile for these very unprivileged people. And I think one of the most moving passages in this book was the return, starting in the '80s, when people could travel back to mainland China to see their families.",
+      "zh": "他们中的许多人非常贫穷，因此对这些毫无特权的人来说，这是一场流亡的悲剧。我认为书中最动人的篇章之一，是关于 80 年代开始的返乡潮，当时人们终于可以回到中国大陆探亲。"
+    },
+    {
+      "id": 352,
+      "start_sec": 4052,
+      "speaker": "Jeffrey Weng",
+      "en": "How it was, for some people it was happy, but for others it was no return at all. You know, things had changed profoundly. People had very different experiences under the Communist government, and so they were outsiders a second time.",
+      "zh": "对某些人来说，那是快乐的重逢；但对另一些人来说，根本算不上回归。一切都发生了翻天覆地的变化。人们在共产党政府治下经历了截然不同的生活，因此他们第二次成为了局外人。"
+    },
+    {
+      "id": 353,
+      "start_sec": 4069,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think this is reflected in what my grandmother once told me when she first went back to Fujian. People treated her as an outsider.",
+      "zh": "我觉得这也反映在我祖母曾经告诉我的事情上，她第一次回到福建时，当地人把她当成了外人。"
+    },
+    {
+      "id": 354,
+      "start_sec": 4077,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 355,
+      "start_sec": 4078,
+      "speaker": "Jeffrey Weng",
+      "en": "Even though she spoke the local dialect, right, and she had grown up there. But because, you know, she had spent a few decades in Taiwan, she was now a Taiwan ren. And so it was hard to go back, right, for some people.",
+      "zh": "尽管她会说当地的方言，而且是在那里长大的。但因为她在台湾生活了几十年，她现在成了“台湾人”。所以对某些人来说，真的很难再回去了。"
+    },
+    {
+      "id": 356,
+      "start_sec": 4088,
+      "speaker": "Jeffrey Weng",
+      "en": "And so I think that's one of the beautiful things about history is when you look back, you know, you see the profound sort of common humanity in the traumas that people experience. And so I think that's a work that I'd like to highlight.",
+      "zh": "我认为这就是历史的迷人之处：当你回望过去时，你会在人们所经历的创伤中，看到那种深沉的、共通的人性。这就是我想重点推荐的作品。"
+    },
+    {
+      "id": 357,
+      "start_sec": 4102,
+      "speaker": "Kaiser Kuo",
+      "en": "So Dominic Yang. Yeah, yeah, fantastic. Yeah, I'd love to check it out. Ordinarily, we divide it into a Paying It Forward section, where you name a young colleague, and then a Recommendations section. Do you have another book or another recommendation you want to make for that section?",
+      "zh": "好的，Dominic Yang。太棒了，我一定要找来读读。通常我们会分成“薪火相传”环节——由你推荐一位年轻学者，然后再进入“好书推荐”环节。你在那个环节还有其他想推荐的书或作品吗？"
+    },
+    {
+      "id": 358,
+      "start_sec": 4116,
+      "speaker": "Jeffrey Weng",
+      "en": "I was trying to find something that sort of reflected my personality, and I spent an hour on the phone with a friend about this last night, and I think it finally came to me.",
+      "zh": "我一直在想找一部能反映我个性的作品，昨晚还为此和朋友打了一个小时的电话，我想我终于想到了。"
+    },
+    {
+      "id": 359,
+      "start_sec": 4127,
+      "speaker": "Jeffrey Weng",
+      "en": "You know, my nerdiness and my weirdness, and so I'll do fiction, because I heard you speak in a recent episode about how you went on a non-fiction fast.",
+      "zh": "你知道，就是我有点书呆子气又有点古怪的那一面，所以我决定推荐小说，因为我听你在最近的一期节目里提到你曾戒过一阵子非虚构作品。"
+    },
+    {
+      "id": 360,
+      "start_sec": 4139,
+      "speaker": "Kaiser Kuo",
+      "en": "I did. It was a wonderful time.",
+      "zh": "是的，那是一段非常美妙的时光。"
+    },
+    {
+      "id": 361,
+      "start_sec": 4141,
+      "speaker": "Jeffrey Weng",
+      "en": "I can imagine. And I'll talk about fiction that has moved me in the last few years, and it's something that people might have read already, but I think deserves to be mentioned again: Yukio Mishima.",
+      "zh": "我可以想象。我要谈的是过去几年里打动过我的小说，大家可能已经读过了，但我觉得依然值得一再提及：三岛由纪夫。"
+    },
+    {
+      "id": 362,
+      "start_sec": 4152,
+      "speaker": "Jeffrey Weng",
+      "en": "The Japanese writer, most probably best remembered for his right-wing committing suicide in the '70s. But there are two gay novels that, you know, struck me most profoundly, because as a sociologist, the rendering of like sort of gender...",
+      "zh": "这位日本作家最广为人知的可能是他在 70 年代因右翼立场而自杀。但他有两部同性题材的小说深深震撼了我，因为作为一名社会学家，其中对性别的刻画……"
+    },
+    {
+      "id": 363,
+      "start_sec": 4180,
+      "speaker": "Jeffrey Weng",
+      "en": "God, I'm going to sound so nerdy, but you know, there's a scene in Forbidden Colors where he's walking down a shopping thoroughfare on a weekend, I think a Sunday afternoon in Tokyo, this must have been in the '60s.",
+      "zh": "天哪，我听起来肯定像个十足的书呆子，但在《禁色》（Forbidden Colors）里有一幕，他周末走在东京的一条商业大道上，我记得是一个周日下午，那应该是在 60 年代。"
+    },
+    {
+      "id": 364,
+      "start_sec": 4193,
+      "speaker": "Jeffrey Weng",
+      "en": "And he's surrounded by young couples and families, and he wants to look on them with contempt.",
+      "zh": "他周围全是年轻情侣和一家老小，他想用轻蔑的目光去看待他们。"
+    },
+    {
+      "id": 365,
+      "start_sec": 4200,
+      "speaker": "Jeffrey Weng",
+      "en": "the main character, right? Um, but he realizes, you know, the joke's on him, right? Like, you know, he's the minority and they would all look at him askance.",
+      "zh": "也就是主角，对吧？嗯，但他意识到，其实笑话是他自己，对吧？就像，他是少数派，他们都会用异样的眼光看他。"
+    },
+    {
+      "id": 366,
+      "start_sec": 4209,
+      "speaker": "Jeffrey Weng",
+      "en": "And I think novelists really get it. I don't think any work of scholarship would ever be able to capture that feeling, but, you know, I had the identical feeling walking through an outlet mall in Taoyuan just last year.",
+      "zh": "我觉得小说家真的很懂这种感受。我认为没有任何学术著作能够捕捉到这种感觉，但你知道，就在去年，我在桃园逛一家奥特莱斯商场时，也有过一模一样的感受。"
+    },
+    {
+      "id": 367,
+      "start_sec": 4222,
+      "speaker": "Jeffrey Weng",
+      "en": "You know, everyone talks about shaozihua, you know, the sort of shrinking population in Taiwan, but, you know, you would never guess that that was happening,",
+      "zh": "大家都在谈论“少子化”，也就是台湾人口萎缩的趋势，但你绝对想不到这种情况正在发生，"
+    },
+    {
+      "id": 368,
+      "start_sec": 4228,
+      "speaker": "Kaiser Kuo",
+      "en": "Not from an outlet mall.",
+      "zh": "至少从奥特莱斯商场里看不出来。"
+    },
+    {
+      "id": 369,
+      "start_sec": 4229,
+      "speaker": "Jeffrey Weng",
+      "en": "Not from an outlet mall on a weekend. Filled with young families, and I just wanted to scowl at them, be like, \"What is going on? All this conformity.\" And then I realized the joke was on me.",
+      "zh": "至少周末的奥特莱斯商场里看不出来。里面挤满了年轻家庭，我当时真想对着他们皱眉头，心里想：“这是怎么回事？全都这么千篇一律。”然后我意识到，笑话是我自己。"
+    },
+    {
+      "id": 370,
+      "start_sec": 4238,
+      "speaker": "Jeffrey Weng",
+      "en": "You know, I'm the odd one out. And so I think that's a piece of fiction that has really moved me, Yukio Mishima's Forbidden Colors.",
+      "zh": "我才是那个格格不入的人。所以我认为这是一部真正打动过我的小说，三岛由纪夫的《禁色》（Forbidden Colors）。"
+    },
+    {
+      "id": 371,
+      "start_sec": 4246,
+      "speaker": "Kaiser Kuo",
+      "en": "Okay, Forbidden Colors. Thanks, man. Great recommendation. I, uh, that's one I'm not necessarily going to pick up. I try hard, but, you know, right-wing Japanese guy.",
+      "zh": "好的，《禁色》。谢谢兄弟，很棒的推荐。我嘛，这本书我不一定会去读。我尽量去尝试吧，但你知道，他是个日本右翼作家。"
+    },
+    {
+      "id": 372,
+      "start_sec": 4259,
+      "speaker": "Jeffrey Weng",
+      "en": "It's weird. It's definitely weird. Yeah, yeah.",
+      "zh": "确实很怪。绝对很怪。是的，没错。"
+    },
+    {
+      "id": 373,
+      "start_sec": 4262,
+      "speaker": "Kaiser Kuo",
+      "en": "I'm going to recommend a nonfiction book, actually. Um, it's the book The Nineties by Chuck Klosterman from 2022. Have you read that?",
+      "zh": "我要推荐一本非虚构类书籍。是 Chuck Klosterman 在 2022 年出版的《九十年代》（The Nineties）。你读过吗？"
+    },
+    {
+      "id": 374,
+      "start_sec": 4271,
+      "speaker": "Jeffrey Weng",
+      "en": "No, this is the first time I'm hearing of it.",
+      "zh": "没读过，这是我第一次听说这本书。"
+    },
+    {
+      "id": 375,
+      "start_sec": 4273,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, The Nineties. Anyway, I think Klosterman is just like the most readable cultural commentator out there. He combines this really like in-depth, nerdy, granular knowledge of really whatever he's writing about.",
+      "zh": "对，《九十年代》。总之，我觉得 Klosterman 简直是目前作品最具可读性的文化评论家。无论他写什么主题，都能将这种非常深入、书呆子气、极其细致的知识结合起来。"
+    },
+    {
+      "id": 376,
+      "start_sec": 4285,
+      "speaker": "Kaiser Kuo",
+      "en": "I feel like his home is in music, but whether it's music or it's art or television or film, sports he's really, really good on, with actually quite good big-picture insight, a lot of historical perspective.",
+      "zh": "我觉得他的老本行是音乐，但无论是音乐、艺术、电视、电影还是体育，他都非常擅长，而且实际上具备相当不错的大局观和深厚的历史视角。"
+    },
+    {
+      "id": 377,
+      "start_sec": 4299,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, it's everything you would expect from a book on the '90s, you know, everything from like the Oklahoma City bombing, Timothy McVeigh, and Nirvana, and the baseball strike, and everything. It's all in there.",
+      "zh": "我的意思是，你对一本关于 90 年代的书所期待的一切内容，比如俄克拉荷马城爆炸案、Timothy McVeigh、Nirvana 乐队、棒球罢工等等，书里全都有。"
+    },
+    {
+      "id": 378,
+      "start_sec": 4312,
+      "speaker": "Kaiser Kuo",
+      "en": "So, I mean, part of it was jet lag—I'd just come back from a trip—part of it was just finally reading something about Gen X, really my generation, that really resonated with me.",
+      "zh": "一方面是因为倒时差——我刚旅行回来——另一方面也是因为终于读到了一本关于 X 世代（也就是我这一代人）的书，真的引起了我的强烈共鸣。"
+    },
+    {
+      "id": 379,
+      "start_sec": 4323,
+      "speaker": "Kaiser Kuo",
+      "en": "And mainly it was just his prose. It's really erudite, but it's completely casual and just shot through with so much humor. It's really compelling.",
+      "zh": "最主要的还是他的文笔。非常博学，但又完全随性自然，而且字里行间充满了幽默感，非常引人入胜。"
+    },
+    {
+      "id": 380,
+      "start_sec": 4332,
+      "speaker": "Kaiser Kuo",
+      "en": "So, um, I highly recommend The Nineties by Chuck Klosterman, especially for my fellow Gen Xers out there who want to finally be seen, because we're very much not seen.",
+      "zh": "所以，我强烈推荐 Chuck Klosterman 的《九十年代》，尤其是推荐给和我一样的 X 世代朋友们，如果你们想最终被看见的话，因为我们这一代人实在太容易被忽视了。"
+    },
+    {
+      "id": 381,
+      "start_sec": 4344,
+      "speaker": "Jeffrey Weng",
+      "en": "I'm an older millennial, you know. My childhood was the '90s, and looking back, it's weirder than I remember.",
+      "zh": "我算是年龄偏大的千禧一代。我的童年就是在 90 年代度过的，现在回想起来，那段时光比我记忆中还要魔幻。"
+    },
+    {
+      "id": 382,
+      "start_sec": 4352,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, it's different though when your childhood was the '90s and when your 20s were the '90s. When your 20s were the '90s,",
+      "zh": "是啊，不过 90 年代是你的童年，和 90 年代是你的二十多岁，这还是不一样的。当你的二十多岁正值 90 年代时，"
+    },
+    {
+      "id": 383,
+      "start_sec": 4356,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh, that's true. That becomes very interesting.",
+      "zh": "哦，那确实。那就会变得非常有趣了。"
+    },
+    {
+      "id": 384,
+      "start_sec": 4360,
+      "speaker": "Kaiser Kuo",
+      "en": "Jeff, thank you so much for taking the time. I mean, it was a delightful thing to talk. I hope I see you when you come through Beijing next or next time I'm in Taipei. Would love to hang out.",
+      "zh": "Jeff，非常感谢你抽出时间。跟你聊天真是太愉快了。希望你下次路过北京，或者我下次去台北的时候能见到你，很想一起聚聚。"
+    },
+    {
+      "id": 385,
+      "start_sec": 4369,
+      "speaker": "Jeffrey Weng",
+      "en": "Oh yeah, that would be wonderful. Thank you very much for having me on.",
+      "zh": "哦，那太棒了。非常感谢你邀请我上节目。"
+    },
+    {
+      "id": 386,
+      "start_sec": 4372,
+      "speaker": "Kaiser Kuo",
+      "en": "Just a fantastic book. I can't recommend it more highly. Everyone should read it. It's so readable. I love that you write in prose that isn't just destroyed by academese. It's very nice.",
+      "zh": "真是一本非常棒的书，我怎么推荐都不为过。每个人都应该读一读，可读性太强了。我很喜欢你的文风，完全没有被学术腔毁掉，非常棒。"
+    },
+    {
+      "id": 387,
+      "start_sec": 4383,
+      "speaker": "Jeffrey Weng",
+      "en": "Thank you very much.",
+      "zh": "非常感谢。"
+    }
+  ]
+}

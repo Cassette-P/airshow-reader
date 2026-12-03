@@ -3,8 +3,26 @@
   "show_id": "sinica",
   "podcast_title": "Sinica Podcast",
   "rss_url": "https://rss.art19.com/sinica",
-  "updated_at": "2026-11-29T06:04:00Z",
+  "updated_at": "2026-12-03T14:33:00Z",
   "episodes": [
+    {
+      "guid": "gid://art19-episode-locator/V0/D0GTcseyhmU2UqkTl8GGRNkkNhKgwI9nzWar1CqWryc",
+      "title": "A Language Built by Committee: Jeffrey Weng on How Mandarin Conquered China",
+      "pub_date": "2026-12-02T16:00:00Z",
+      "duration_sec": 4437,
+      "audio_url": "https://rss.art19.com/episodes/1dbcb0e3-8de0-45c6-b3c2-df55aed11f7c.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "file": "episodes/gid_art19-episode-locator_V0_D0GTcseyhmU2UqkTl8GGRNkkNhKgwI9nzWar1CqWryc.json",
+      "summary_zh": "本期Sinica节目中，Kaiser Kuo对话台湾大学社会学系助理教授Jeffrey Weng，探讨其新著With One Voice: Mandarin's Conquest of China。针对Benedict Anderson、Ernest Gellner等民族主义理论家认为汉字跨方言可读为中国现代国家建构提供“捷径”的观点，Jeffrey Weng指出：现代标准汉语（普通话/国语）并非北京方言的自然延续，而是1910至1930年代由一小批南方精英主导的学者逐字投票设计的制度产物，诞生之初几乎没有母语使用者。对话进一步剖析了科举与文言文的复杂遗产、甲午战败后“文盲问题”的浮现、语言联邦制的落败、1935年国民政府简字风波背后的印刷成本博弈，以及日本、朝鲜半岛与越南在汉字圈现代化中的路径分化。最后，嘉宾以福建祖籍村三代人的语言变迁为例，点明普通话普及虽带来跨地域经济机遇，却也伴随着地方方言消亡的深层现代性矛盾。",
+      "key_takeaways_zh": [
+        "现代标准汉语（普通话/国语）并非北京方言的自然延伸，而是1910至1930年代由一小批以南方籍为主的知识精英逐字投票设计的制度产物，创立之初几乎没有母语使用者。",
+        "汉字并未给中国的现代民族国家建构提供捷径，从面向少数士人的科举文言体系转向全民白话文与标准语教育，耗费了巨大的国家资源与制度工程。",
+        "1895年甲午战败与日本大众教育的冲击催生了中国知识界对“文盲问题”的重新定义，使不识字从前现代的日常常态演变为关乎民族存亡的现代危机。",
+        "1935年国民政府率先推行简体字受阻源于上海书业公会的印刷成本抗议，而繁简之争与注音符号直到1950年代末才彻底政治化为两岸对立的身份标签。",
+        "普通话的全面普及是一场充满张力的现代性进程：它打破地域壁垒、为普通人开启跨省经济流动机遇，但也加速了地方方言与本土文化记忆的代际消亡。"
+      ],
+      "highlights_count": 9,
+      "transcript_count": 387
+    },
     {
       "guid": "gid://art19-episode-locator/V0/4C9Lzj2IV5YCIcoF373rRCcoVubHmA3S4cfbREt7hx8",
       "title": "Don't Try to Out-Hawk the Hawks: Progressive ForPol Advisor Matt Duss on Democrats, Détente, and 2028",
