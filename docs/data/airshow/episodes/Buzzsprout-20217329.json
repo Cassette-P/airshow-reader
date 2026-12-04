@@ -1,0 +1,1298 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-20217329",
+  "title": "JSX Buys Another Airline",
+  "pub_date": "2026-12-03T15:00:00Z",
+  "duration_sec": 1998,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/20217329-jsx-buys-another-airline.mp3",
+  "summary_zh": "本期节目由Brian与Brett深度剖析半私人航司JSX收购New Pacific航空Part 121运行合格证的商业动因与隐患。JSX目前借Part 380公共包机与Part 135规则运营30座支线客机，但在高油价与热门航线客流溢出背景下，30座上限制约了盈利。引入Part 121牌照后，JSX将采取双资质并行模式：先期将部分E145客机扩至42座，投放南加州至拉斯维加斯等200至300海里高需求短途干线，并依托31至60座部分TSA安检机制继续使用FBO；泰特波罗、纳帕等非Part 139机场仍由Part 135执飞。两位主播就JSX的品牌包装与安检趋严展开交锋，并指出CEO Alex Wilcox最大的顾虑并非客舱变挤，而是高峰期FBO休息室拥堵恐侵蚀其半私人体验。",
+  "key_takeaways_zh": [
+    "JSX收购New Pacific并非为了重启其历史航线或单纯规避监管，而是通过“Part 135 + Part 121”双合格证并行，在守住小众机场护城河的同时突破30座盈利天花板。",
+    "借助Part 121资质，JSX计划在约六个月内启动42座版E145运营并在首年扩至6架，通过利用原1-1客舱布局中的闲置空间，直接承接南加州至拉斯维加斯等热门短途干线的溢出客流。",
+    "受限于Part 121定期航班只能起降Part 139一类机场的规定，泰特波罗、斯科茨代尔、纳帕等核心高净值目的地仍必须由Part 135执飞，业务天然形成双轨分工。",
+    "Part 121针对31至60座客机的部分TSA安检程序使JSX仍有望依托FBO运营，但随着安检要求趋严，其过检速度相较商业航司高端通道的便利优势正不断收窄。",
+    "该扩座计划最大的潜在红线并非票务销售，而是高峰时段多班并发导致拉斯维加斯等小型FBO休息室过度拥挤，进而破坏JSX赖以生存的半私人品牌溢价。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 182,
+      "title_zh": "JSX品牌本质与收购公关风波",
+      "summary_zh": "Brian指出JSX本质上是用20多年机龄的退役E135与E145支线客机打造的“品牌叙事”。Brett宣读了JSX空洞的官方声明，Brian不仅吐槽声明将“Customers”首字母大写的做法，还透露自己已直接致电JSX首席执行官Alex Wilcox了解收购内情。",
+      "quote_en": "Because what is JSX except a branding exercise? E135s, E145s, how many years old? 20-plus years old, taken from the desert, and they're just convincing people that it's going to be a great ride."
+    },
+    {
+      "start_sec": 386,
+      "title_zh": "双牌照架构与30座监管规则",
+      "summary_zh": "Brett拆解了JSX的合规架构：其自身并非传统航司，而是通过Part 380公共包机规则售票，并交由同属JetSuiteX Inc.旗下的Part 135承运人执飞30座客机，巧妙利用了1997年修法后仅将定期航班降至9座的政策豁免。此次收购历经Ravn与Northern Pacific演变的New Pacific，核心目标就是拿下Part 121大型航司运行合格证。",
+      "quote_en": "Now, JetSuiteX Inc. has bought New Pacific, which operates under Part 121 regulations, which is big boy airline rules. And so it has two airlines in its stable."
+    },
+    {
+      "start_sec": 755,
+      "title_zh": "安检趋严争议与收购真实动机",
+      "summary_zh": "尽管Part 135法定门槛较低，JSX仍坚持双机长配置并执行TFSSP安检程序，Brian甚至抱怨如今乘JSX必须掏出电子设备，耗时反超伯班克机场TSA PreCheck。据Alex Wilcox透露，买下Part 121牌照并非防御监管收紧的被动举措，而是出于商业拓展机会，且不会取代现有Part 135业务。",
+      "quote_en": "He said this really isn't about beating regulations. It's not a defensive move. It doesn't have anything to do with Democrats taking over... It's more of an opportunistic matter and also a commercial matter."
+    },
+    {
+      "start_sec": 986,
+      "title_zh": "高油价下E145扩至42座",
+      "summary_zh": "在高油价环境下，仅售卖30个座位难以实现充足盈利。根据监管申报文件，JSX计划在约六个月内率先投入2架42座版E145，并于首年底增至6架；由于原30座E145采用1-1布局并配有闲置边桌，加装12座后乘坐感受与现役E135相近，且两者净推荐值（NPS）差距微乎其微。",
+      "quote_en": "In this era of fuel prices being so high, 30 seats is not that many to sell. And guess what you can do as a Part 121? You can have more seats on the airplane."
+    },
+    {
+      "start_sec": 1253,
+      "title_zh": "机场资质门槛与热门干线布局",
+      "summary_zh": "Part 121定期航班只能使用Part 139一类机场，无法进入泰特波罗、斯科茨代尔、奥帕洛卡及纳帕等JSX核心小众机场，这决定了Part 135护城河不可替代。文件显示42座客机首月预期客座率即达69%、峰值75%，并聚焦200至300海里短途航线，预计率先用于南加州至拉斯维加斯、奥克兰等需求溢出干线。",
+      "quote_en": "One of the rules in a Part 121 operation is in the US, you can only fly scheduled service to a Part 139 Class I airport."
+    },
+    {
+      "start_sec": 1579,
+      "title_zh": "机场博弈与31至60座安检空间",
+      "summary_zh": "主播逐一评估潜在起飞点：达拉斯爱田机场既缺200至300海里存量航线又恐激怒西南航空，橙县机场则一直力主把JSX迁入主航站楼，唯独奥克兰机场明确回复可行。Brett进一步指出，Part 121允许31至60座客机采用“部分TSA安检程序”，无需使用无菌隔离区，从而为继续依托FBO运营留出空间。",
+      "quote_en": "Aircraft from 31 to 60 seats can use a so-called partial TSA security program... that means they don't need to use a sterile area, and the standard baggage screening rules don't apply."
+    },
+    {
+      "start_sec": 1852,
+      "title_zh": "最大隐忧：FBO休息室过度拥挤",
+      "summary_zh": "Alex Wilcox对热门干线填满新增的12个座位信心十足，他坦言唯一可能导致自己叫停该计划的因素是品牌优势受损。相比机舱变密，他更担心拉斯维加斯等小型FBO休息室在多班并发时瞬间多出五六十名旅客，一旦拥挤得像“纽瓦克C航站楼”，半私人体验将荡然无存。",
+      "quote_en": "If it starts looking like Newark Terminal C, then we're not going to be able to do this anymore. That was his worst-case scenario."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "fakakta",
+      "meaning_zh": "荒谬可笑的；糟糕透顶的；胡说八道的",
+      "note_zh": "源自意第绪语的美式口语高频词，常带讽刺意味地吐槽某份公关声明、计划或流程空洞无物且漏洞百出。",
+      "start_sec": 314
+    },
+    {
+      "term": "shell game",
+      "meaning_zh": "壳公司腾挪；暗度陈仓式的架构安排",
+      "note_zh": "原指街头猜球骗局，在商业与监管语境中常用来调侃企业借多层关联实体拆分牌照、规避规则的操作。",
+      "start_sec": 420
+    },
+    {
+      "term": "wayback machine",
+      "meaning_zh": "时光机；历史回溯",
+      "note_zh": "典出经典动画中的时间机器，美式口语中常用来生动引出对久远往事或企业前世今生的梳理。",
+      "start_sec": 503
+    },
+    {
+      "term": "carve-out",
+      "meaning_zh": "法规豁免条款；例外规定",
+      "note_zh": "相比带贬义色彩的loophole（漏洞），航空业与法律界更常用中性词carve-out指代法条中明确保留的特殊豁免空间。",
+      "start_sec": 574
+    },
+    {
+      "term": "nastygram",
+      "meaning_zh": "措辞严厉的投诉信或抗议邮件",
+      "note_zh": "由nasty与telegram拼接而成的非正式俚语，媒体人常用其戏称收到企业公关或利益相关方发来的不满指责。",
+      "start_sec": 672
+    },
+    {
+      "term": "FBO (Fixed Base Operator)",
+      "meaning_zh": "固定基地运营商（公务机/私人航站楼）",
+      "note_zh": "公务航空核心术语，指在机场内独立于主航站楼、专门提供停机加油及快速私密登机候机服务的设施。",
+      "start_sec": 843
+    },
+    {
+      "term": "spill traffic",
+      "meaning_zh": "客流溢出；因运力不足流失的需求",
+      "note_zh": "航司收益管理与网络规划常用术语，指热门班次售罄后未能承接的额外购票需求，是换大机型或增班的重要依据。",
+      "start_sec": 1355
+    },
+    {
+      "term": "scorched earth",
+      "meaning_zh": "焦土策略；不计代价的全面反击",
+      "note_zh": "原为军事术语，在航空商战中常形容枢纽主导航司为捍卫地盘而发动的激烈价格战、监管游说或诉讼阻击。",
+      "start_sec": 1598
+    },
+    {
+      "term": "sterile area",
+      "meaning_zh": "安检隔离区（无菌候机区）",
+      "note_zh": "美国TSA专有安防术语，指机场主航站楼内旅客必须通过标准安全检查后方可进入的封闭候机与登机区域。",
+      "start_sec": 1788
+    }
+  ],
+  "references": [
+    {
+      "title": "JSX / New Pacific Airlines Part 121 Certificate Reactivation Filing",
+      "creator": "JetSuiteX Inc.",
+      "category": "other",
+      "note_zh": "两位主播依据该份向美国监管机构提交的牌照重启申报文件，拆解了JSX计划在E145客机部署42座、首年机队扩张节奏、预期客座率以及200至300海里短途航线规划。",
+      "start_sec": 344,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是Brian Sumers，我在《The Airline Observer》撰写文章。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky, brought to you by the Alaska-Hawaiian Airlines Pilots. This episode is also sponsored by Plusgrade and SkyGo.",
+      "zh": "我是Brett Snyder，《Cranky Flier》的作者。您正在收听《The Air Show》，这是一档探讨航空商业动态的播客。本期节目由阿拉斯加-夏威夷航空飞行员联合会为您呈献，并由Plusgrade和SkyGo赞助播出。"
+    },
+    {
+      "id": 3,
+      "start_sec": 18,
+      "speaker": "Brett Snyder",
+      "en": "Now, before we get into things this week, Brian, uh, you want to say something?",
+      "zh": "不过在开始本周的正题之前，Brian，你是不是有话要说？"
+    },
+    {
+      "id": 4,
+      "start_sec": 22,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I do, uh, Brett. This is our second to last show before our winter break. And I think we should do a mailbag episode to round out this year.",
+      "zh": "是的，Brett。这是我们冬季休假前的倒数第二期节目，我想我们可以做一期听众问答特辑来为今年画上句号。"
+    },
+    {
+      "id": 5,
+      "start_sec": 31,
+      "speaker": "Brian Sumers",
+      "en": "We already have some interesting questions that some of you have sent us, but we want more. So, please email us at info@theairshowpodcast.com to let us know what you'd like us to address next week. And maybe somebody will have a good metal question or two so we can get Jon to show up.",
+      "zh": "我们已经收到了一些听众发来的有趣问题，但我们希望能收到更多。请发送邮件至info@theairshowpodcast.com，告诉我们您希望我们在下周解答什么问题。说不定还会有人提一两个关于飞机制造的好问题，这样我们就能把Jon请出来了。"
+    },
+    {
+      "id": 6,
+      "start_sec": 51,
+      "speaker": "Brett Snyder",
+      "en": "You know, I think we even have enough questions to do an episode as it is, but I always like to put it out there. This is a good idea, so let's see what you think. info@theairshowpodcast.com, send it over to us and we'll pick and choose and put it up next week.",
+      "zh": "其实我觉得我们手头的问题已经够做一期节目了，但我向来很乐意多征集一些。这主意不错，看看大家怎么想吧。请把问题发到info@theairshowpodcast.com，我们会挑选一些在下周的节目里解答。"
+    },
+    {
+      "id": 7,
+      "start_sec": 65,
+      "speaker": "Brian Sumers",
+      "en": "Well, great. I'm looking forward to today's episode, Brett. I think we're going to talk about one of your favorite airlines. But first, uh, I just have something to say as a follow-up to our last episode about Singapore Airlines. We did not like their branding scheme, their cabin scheme at all.",
+      "zh": "太好了，我很期待今天的节目，Brett。我想我们要聊聊你最喜欢的航司之一。不过在此之前，我想就上期关于新加坡航空的节目做个补充。我们当时对他们的品牌视觉方案和客舱设计方案完全不感冒。"
+    },
+    {
+      "id": 8,
+      "start_sec": 82,
+      "speaker": "Brian Sumers",
+      "en": "Brett, did you see, uh, another airline, a value airline, almost a transatlantic low-cost carrier, it announced some new cabin interiors last month? Did you see it?",
+      "zh": "Brett，你看到另一家航司——一家主打高性价比的航司，几乎算是跨大西洋低成本航司——上个月公布的新客舱内饰了吗？你看到了吗？"
+    },
+    {
+      "id": 9,
+      "start_sec": 93,
+      "speaker": "Brett Snyder",
+      "en": "I did not.",
+      "zh": "没看到。"
+    },
+    {
+      "id": 10,
+      "start_sec": 95,
+      "speaker": "Brian Sumers",
+      "en": "Aer Lingus.",
+      "zh": "爱尔兰航空（Aer Lingus）。"
+    },
+    {
+      "id": 11,
+      "start_sec": 96,
+      "speaker": "Brett Snyder",
+      "en": "Oh.",
+      "zh": "哦。"
+    },
+    {
+      "id": 12,
+      "start_sec": 96,
+      "speaker": "Brian Sumers",
+      "en": "People listening should go look at Aer Lingus. You know they didn't spend very much money on their cabin interiors and their look, and yet their color matches, all the cabins match, it's a beautiful interior. Somebody at Singapore Airlines should go talk to somebody in Dublin, figure out what they did wrong.",
+      "zh": "听众朋友们真该去看看爱尔兰航空。要知道他们在客舱内饰和视觉设计上没花多少钱，但配色很协调，所有舱位风格统一，内饰非常漂亮。新加坡航空真该找都柏林那边的人聊聊，弄清楚自己到底哪里做错了。"
+    },
+    {
+      "id": 13,
+      "start_sec": 113,
+      "speaker": "Brett Snyder",
+      "en": "Okay, so note to Singapore: you need more green in your life.",
+      "zh": "好吧，给新航的建议是：你们的生活里需要多一点绿色。"
+    },
+    {
+      "id": 14,
+      "start_sec": 116,
+      "speaker": "Brian Sumers",
+      "en": "No, you need more brown. If an airline's color is an airline's color, you got to embrace it.",
+      "zh": "不，是需要多一点棕色。既然是航司的专属色，就得坦然拥抱它。"
+    },
+    {
+      "id": 15,
+      "start_sec": 121,
+      "speaker": "Brett Snyder",
+      "en": "I know, that wasn't the point. I'm just trying to see if I can get you worked up, and I see it is very easy. This is great. So congratulations to Aer Lingus. I will say one other thing about this: we focused on the branding and marketing pieces in the last episode with Singapore.",
+      "zh": "我知道，重点不在这儿。我就是想看看能不能把你逗急，看来这还挺容易的，太有意思了。恭喜爱尔兰航空。关于这点我还想补充一句：上期聊新航时我们主要关注了品牌和营销层面。"
+    },
+    {
+      "id": 16,
+      "start_sec": 135,
+      "speaker": "Brett Snyder",
+      "en": "Do you have any thoughts on the seats itself? It looked like it kind of checked all the boxes, is that fair, or no?",
+      "zh": "你对座椅本身有什么看法吗？看起来它各方面都挺达标的，这么说公道吗？"
+    },
+    {
+      "id": 17,
+      "start_sec": 141,
+      "speaker": "Brian Sumers",
+      "en": "Once I sit in the chair, Brett, I will let you know. Of course, I don't tend to sit in economy class.",
+      "zh": "等我亲自坐过那把椅子，Brett，我会告诉你的。当然，我通常不怎么坐经济舱。"
+    },
+    {
+      "id": 18,
+      "start_sec": 149,
+      "speaker": "Brett Snyder",
+      "en": "Can we get you into premium economy? Will you even do that?",
+      "zh": "那能请你去坐超级经济舱吗？你愿意吗？"
+    },
+    {
+      "id": 19,
+      "start_sec": 152,
+      "speaker": "Brian Sumers",
+      "en": "Nope.",
+      "zh": "不坐。"
+    },
+    {
+      "id": 20,
+      "start_sec": 153,
+      "speaker": "Brett Snyder",
+      "en": "All right, fine. But maybe we can get you into the business and first, and see if you can show us there.",
+      "zh": "好吧，行。不过也许我们可以安排你坐商务舱和头等舱，看看你能不能在那里给我们展示一下。"
+    },
+    {
+      "id": 21,
+      "start_sec": 158,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I'm sure they'd love to have me on their airline.",
+      "zh": "是啊，我敢说他们肯定特别欢迎我坐他们的飞机。"
+    },
+    {
+      "id": 22,
+      "start_sec": 161,
+      "speaker": "Brett Snyder",
+      "en": "They love you. Everyone loves Brian, come on. But listen, enough talk about branding. We've already had our quota on branding episodes for the year, I'm pretty sure, with one. But this week, let's talk about JSX and the airline it just acquired, New Pacific. Brian, New Pacific lives.",
+      "zh": "他们可喜欢你了，大家都喜欢Brian，得了吧。不过说正经的，品牌的事聊够了，我敢肯定我们今年聊品牌的配额就那一期，已经用完了。这周我们来聊聊JSX以及它刚收购的航司New Pacific。Brian，New Pacific居然还活着！"
+    },
+    {
+      "id": 23,
+      "start_sec": 182,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, we can talk about certificate acquisitions and all that stuff in a moment. But I don't care for what you said about branding, especially as we talk here about JSX. Because what is JSX except a branding exercise?",
+      "zh": "是啊，Brett，我们待会儿再聊收购运营合格证之类的事。但我可不同意你刚才对品牌的评价，尤其是我们现在要聊JSX。因为JSX除了是一场品牌营销，还能是什么呢？"
+    },
+    {
+      "id": 24,
+      "start_sec": 200,
+      "speaker": "Brian Sumers",
+      "en": "E135s, E145s, how many years old? 20-plus years old, taken from the desert, and they're just convincing people that it's going to be a great ride. My friend, that is a brand exercise, okay?",
+      "zh": "那些E135、E145飞机，机龄多少年了？二十多年了，从沙漠封存地拉出来的，他们就靠说服大家这会是一趟很棒的飞行体验。老兄，这就是一场品牌运作，懂吗？"
+    },
+    {
+      "id": 25,
+      "start_sec": 215,
+      "speaker": "Brian Sumers",
+      "en": "I could go on and on about brand, but I hear where you're coming from. We know that JSX bought New Pacific's operating certificate recently. Why don't you tell us why it did that?",
+      "zh": "关于品牌我还能说个没完，但我明白你的意思。我们知道JSX最近收购了New Pacific的运营合格证。不如你来给大家讲讲他们为什么要这么做？"
+    },
+    {
+      "id": 26,
+      "start_sec": 229,
+      "speaker": "Brett Snyder",
+      "en": "Let me just start this conversation with the comment I received from JSX. I emailed them about this, and I was told that this was the only thing they had to say and there would be no further comment.",
+      "zh": "我先用我从JSX收到的回复来开个头吧。我就此事给他们发了邮件，对方告诉我这是他们唯一能说的内容，不会再做进一步评论。"
+    },
+    {
+      "id": 27,
+      "start_sec": 241,
+      "speaker": "Brett Snyder",
+      "en": "So, quote: \"JSX is continually evaluating opportunities to support its long-term growth and brings its distinctive flying experience to more customers and more communities. As part of that work, we are pursuing additional pathways that could provide even more ways to deliver our award-winning service in the future.\"",
+      "zh": "原话如下：“JSX一直在持续评估支持长期增长的机会，并将独特的飞行体验带给更多客户和更多社区。作为这项工作的一部分，我们正在探索更多途径，以便未来能以更多方式提供屡获殊荣的服务。”"
+    },
+    {
+      "id": 28,
+      "start_sec": 260,
+      "speaker": "Brett Snyder",
+      "en": "\"Our focus remains on the exceptional experience, convenience, and hospitality our customers have come to expect from JSX.\" End quote. Brian, wake up, please.",
+      "zh": "“我们的重心依然是提供客户一直以来对JSX所期待的卓越体验、便利性和热情款待。”引用结束。Brian，醒醒啊。"
+    },
+    {
+      "id": 29,
+      "start_sec": 271,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I can't take this statement seriously, and let me tell you why. It's not just because it says absolutely nothing. No, it's also because I'm looking at it now and whoever wrote it has capitalized \"Customers.\" Oh yes. It's an abomination to do that at Southwest, but we know why.",
+      "zh": "Brett，我实在没法认真看待这份声明，我跟你说为什么。不仅因为它什么实质内容都没说，还因为我现在看着它，写这份声明的人居然把“Customers”（客户）的首字母大写了！哦对，在西南航空这么干就已经够让人受不了了，不过我们知道那是为什么。"
+    },
+    {
+      "id": 30,
+      "start_sec": 290,
+      "speaker": "Brian Sumers",
+      "en": "If you're listening to this and you wrote this statement, please, please, never, ever do that again. Uh, but Brett, I will say it's weird...",
+      "zh": "如果你正在听这期节目，而且这份声明就是你写的，求求你，千万别再这么干了。不过Brett，我得说这确实挺奇怪的……"
+    },
+    {
+      "id": 31,
+      "start_sec": 300,
+      "speaker": "Brian Sumers",
+      "en": "...to me that you've been doing this job as a blogger and quasi-journalist analyst for like 20 years now, because you made a rookie mistake. And maybe I'm just on a roll here, but you know how I feel about most PR people.",
+      "zh": "……这让我觉得挺奇怪的，你干博主和准记者分析师这一行都快20年了，居然还犯这种新手错误。也许我今天就是嘴上不饶人，但你是知道我对大多数公关人员的看法的。"
+    },
+    {
+      "id": 32,
+      "start_sec": 314,
+      "speaker": "Brian Sumers",
+      "en": "I actually called Alex Wilcox, and he explained a little bit more to me so we don't necessarily have to rely on this fakakta statement.",
+      "zh": "我其实直接给Alex Wilcox打了电话，他跟我多解释了一些情况，所以我们倒也不必非得指望这份毫无意义的声明。"
+    },
+    {
+      "id": 33,
+      "start_sec": 322,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, okay, first of all, it's not a rookie mistake. I like to reach out and get these to see what they're going to say, because usually they're laughably bad. But it is helpful to know how they think about this stuff.",
+      "zh": "好吧，首先，这可不是什么新手错误。我就是喜欢去联系他们，拿到这些声明，看看他们到底会怎么说，因为通常都烂得可笑。不过了解他们对这些事的看法还是很有帮助的。"
+    },
+    {
+      "id": 34,
+      "start_sec": 334,
+      "speaker": "Brett Snyder",
+      "en": "And second of all, I do not have Alex's phone number, so I'm going to have to get that from you and then next time I'll do it. But frankly, like we didn't need them to do this episode anyway.",
+      "zh": "其次，我没有Alex的电话号码，所以待会儿我得找你要一下，下次就换我来打。但说实话，我们做这期节目本来也不需要他们。"
+    },
+    {
+      "id": 35,
+      "start_sec": 344,
+      "speaker": "Brett Snyder",
+      "en": "We can talk about this on our own because they had to do a government filing which was related to reactivating New Pacific's certificate after they bought the thing and all that.",
+      "zh": "我们自己就能聊这个话题，因为他们在收购之后必须向政府提交一份文件，内容涉及重新激活新太平洋航空（New Pacific）的运营合格证之类的事宜。"
+    },
+    {
+      "id": 36,
+      "start_sec": 354,
+      "speaker": "Brett Snyder",
+      "en": "But before we get into that, we probably need to remind everyone of the airline's basic model, I'd say.",
+      "zh": "不过在深入聊这个之前，我觉得我们大概得先提醒大家一下这家航司的基本运营模式。"
+    },
+    {
+      "id": 37,
+      "start_sec": 361,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, we can do that. I actually think, Brett, there's another thing we need to remind people of, and that is what the hell New Pacific Airlines was.",
+      "zh": "对，我们可以先讲这个。Brett，我其实觉得还有一件事需要提醒大家，那就是新太平洋航空（New Pacific Airlines）到底是个什么来头。"
+    },
+    {
+      "id": 38,
+      "start_sec": 372,
+      "speaker": "Brian Sumers",
+      "en": "Because I know that some of us are big nerds and we were well aware of what that place pretended it might be, but I don't know that all of our listeners were aware of what it was. So why don't you take us through all this?",
+      "zh": "因为我知道我们当中有些人是超级航空迷，很清楚那家公司当年吹嘘自己要做成什么样，但我不知道是不是所有听众都了解它到底是什么。不如你带大家把这些都梳理一遍吧？"
+    },
+    {
+      "id": 39,
+      "start_sec": 386,
+      "speaker": "Brett Snyder",
+      "en": "First of all, on New Pacific, there's a big difference between what it was and what it wanted to be, because those were in no way connected to each other. But let's start with JSX. JSX is not an airline.",
+      "zh": "首先，关于新太平洋航空，它实际是什么和它想成为什么之间有着天壤之别，这两者完全沾不上边。不过我们先从JSX说起。JSX并不是一家航空公司。"
+    },
+    {
+      "id": 40,
+      "start_sec": 400,
+      "speaker": "Brett Snyder",
+      "en": "Instead, what it does is it sells tickets on public charter flights under Part 380 regulations. And right now, it exclusively sells tickets on Embraer 135 and 145 operated flights by Delux Public Charter LLC.",
+      "zh": "相反，它做的是根据第380部（Part 380）法规销售公共包机航班的机票。而目前，它只销售由Delux Public Charter LLC执飞的巴航工业135和145机型航班的机票。"
+    },
+    {
+      "id": 41,
+      "start_sec": 420,
+      "speaker": "Brett Snyder",
+      "en": "So that is an air carrier, airline, whatever, that operates under Part 135 regulations. Both of these are owned by JetSuiteX Inc., so it's a sort of a shell game here.",
+      "zh": "所以这是一家根据第135部（Part 135）法规运营的航空承运人，或者叫航空公司什么的。这两家公司都归JetSuiteX Inc.所有，所以这里面有点像在玩套壳游戏。"
+    },
+    {
+      "id": 42,
+      "start_sec": 433,
+      "speaker": "Brett Snyder",
+      "en": "But now, JetSuiteX Inc. has bought New Pacific, which operates under Part 121 regulations, which is big boy airline rules. And so it has two airlines in its stable.",
+      "zh": "但现在，JetSuiteX Inc.收购了新太平洋航空，后者是根据第121部（Part 121）法规运营的，也就是大型商业航空公司的规则。这样一来，它旗下就有了两家航空公司。"
+    },
+    {
+      "id": 43,
+      "start_sec": 447,
+      "speaker": "Brian Sumers",
+      "en": "Now, I know people might be excited here. Perhaps they think that JSX is going to be opening an Anchorage hub as New Pacific, before that Northern Pacific, had planned to use 757s to fly from the US to Asia.",
+      "zh": "现在，我知道大家可能会很兴奋。也许他们会以为JSX要像新太平洋航空（之前叫北太平洋航空 Northern Pacific）曾经计划的那样，在安克雷奇开设枢纽，用757从美国飞往亚洲。"
+    },
+    {
+      "id": 44,
+      "start_sec": 461,
+      "speaker": "Brian Sumers",
+      "en": "Nor will JSX continue those random flights from Ontario to Nashville or Las Vegas that New Pacific had for a while. This is really about having a Part 121 operator to sit side by side with the existing Part 135 operator, both operating under the JSX brand. This is about buying the certificate.",
+      "zh": "JSX也不会继续运营新太平洋航空之前短暂飞过的那些从安大略到纳什维尔或拉斯维加斯的零星航班。这笔交易真正的目的是拥有一家第121部运营人，与现有的第135部运营人并存，两者都在JSX品牌下运营。说白了，这就是为了买下那张运营合格证。"
+    },
+    {
+      "id": 45,
+      "start_sec": 485,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and I guess since we're going through all of New Pacific's iterations, we should probably also add that I don't believe JSX is planning to start doing NHL hockey charters either.",
+      "zh": "是的，而且既然我们把新太平洋航空的历次演变都捋了一遍，我想我们大概还应该补充一句，我也不认为JSX打算开始做NHL冰球包机业务。"
+    },
+    {
+      "id": 46,
+      "start_sec": 496,
+      "speaker": "Brett Snyder",
+      "en": "That was, before New Pacific shut down, that's how it made its money. It was flying around a ton of NHL teams, go figure.",
+      "zh": "在新太平洋航空停飞之前，那就是它赚钱的方式。它当时拉着一大堆NHL球队到处飞，真让人想不到。"
+    },
+    {
+      "id": 47,
+      "start_sec": 503,
+      "speaker": "Brian Sumers",
+      "en": "Well, also, if we want to go in the wayback machine, this certificate did something even before New Pacific, right?",
+      "zh": "对了，如果我们把时间再往前倒一倒，这张运营合格证在新太平洋航空之前还干过别的，对吧？"
+    },
+    {
+      "id": 48,
+      "start_sec": 510,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, it was Ravn, turboprop flying around Alaska. It goes way back. This is an old certificate, for sure.",
+      "zh": "对，它以前是Ravn，用涡桨飞机在阿拉斯加到处飞。历史非常悠久，这绝对是一张老牌合格证了。"
+    },
+    {
+      "id": 49,
+      "start_sec": 516,
+      "speaker": "Brett Snyder",
+      "en": "But everyone's head's spinning right now, so let me see if I can try and explain all these numbers we're using a little bit better.",
+      "zh": "不过大家现在肯定听得云里雾里的，我来看看能不能把我们刚才提到的这些数字编号解释得更清楚一点。"
+    },
+    {
+      "id": 50,
+      "start_sec": 524,
+      "speaker": "Brett Snyder",
+      "en": "So Part 135, which as I mentioned how Delux Public Charter operates under those rules, it's a looser level of regulation than Part 121, and it's easier and cheaper to comply with.",
+      "zh": "第135部（Part 135），也就是我刚才提到的Delux Public Charter所遵循的规则，它的监管要求比第121部（Part 121）要宽松，合规起来也更容易、成本更低。"
+    },
+    {
+      "id": 51,
+      "start_sec": 536,
+      "speaker": "Brett Snyder",
+      "en": "So back in the day, anything with more than 30 seats had to be operated by Part 121 airlines, but 30 and under could be Part 135, 'cause apparently the right way to measure this is by how many people are on the airplane.",
+      "zh": "在过去，任何超过30个座位的飞机都必须由第121部航司运营，而30座及以下的则可以走第135部，因为显然当时衡量这个的标准就是飞机上能坐多少人。"
+    },
+    {
+      "id": 52,
+      "start_sec": 551,
+      "speaker": "Brett Snyder",
+      "en": "But then in 1997, they changed the rule. And so they said that anything over nine seats now had to be under Part 121, so it really pushed Part 135 out except in a handful of cases.",
+      "zh": "但到了1997年，他们修改了规则。他们规定，现在任何超过9个座位的飞机都必须归入第121部管理，这实际上把第135部挤出了主流市场，只剩下少数例外情况。"
+    },
+    {
+      "id": 53,
+      "start_sec": 565,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, nine seats, you say, Brett. This is funny because I do fly JSX a few times a year. I could have sworn I counted 30 seats.",
+      "zh": "是啊，Brett，你说9个座位。这就有意思了，因为我每年都会坐几次JSX。我发誓我数过，上面明明有30个座位。"
+    },
+    {
+      "id": 54,
+      "start_sec": 574,
+      "speaker": "Brett Snyder",
+      "en": "Right. So this is where this gets very creative. This is the public charter loophole, carve out—I'm sure they don't like when I call it a loophole.",
+      "zh": "没错。这就是整件事变得非常有创意的地方。这就是公共包机的漏洞，或者说豁免条款——我敢肯定他们不喜欢我管这叫漏洞。"
+    },
+    {
+      "id": 55,
+      "start_sec": 585,
+      "speaker": "Brian Sumers",
+      "en": "No, they don't.",
+      "zh": "没错，他们确实不喜欢。"
+    },
+    {
+      "id": 56,
+      "start_sec": 586,
+      "speaker": "Brett Snyder",
+      "en": "But it is, and they found it, and good on them for figuring out how to use it. But when that limit went down from 30 to nine seats for scheduled service, it was only for scheduled service. Public charters...",
+      "zh": "但它就是个漏洞，而且他们发现了它，他们能琢磨出怎么利用这个规则也算他们厉害。不过，当定期航班的座位数上限从30座降到9座时，那项规定仅适用于定期航班。公共包机……"
+    },
+    {
+      "id": 57,
+      "start_sec": 600,
+      "speaker": "Brett Snyder",
+      "en": "that use Part 380 in the rule book to sell tickets and all that, those stayed at 30. So JSX can sell tickets on public charters operated by a Part 135 operator with 30 seats, and that's the way they still do what they could have more easily done prior to 1997.",
+      "zh": "那些依据法规第380部售票的公共包机，座位数上限依然维持在30座。因此，JSX 可以在由第135部运营商执飞的30座公共包机上售票，他们就是这样继续做着1997年之前本可以更轻松做到的事。"
+    },
+    {
+      "id": 58,
+      "start_sec": 623,
+      "speaker": "Brett Snyder",
+      "en": "It's kind of absurd, but it is, look, it's this is the law and they figured out how to use it and good on them.",
+      "zh": "这有点荒谬，但事实就是如此，这就是法律规定，他们琢磨出了怎么利用它，算他们厉害。"
+    },
+    {
+      "id": 59,
+      "start_sec": 629,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, it makes it a little bit easier to run the airline that way. There are looser rules for pilot hiring. Also, JSX really likes this, it can hire say ex-Southwest or American captains past the age of 65. There are different rest rules.",
+      "zh": "是的，这样运营航司会稍微轻松一些。飞行员招聘的规则更宽松。而且 JSX 非常喜欢这一点，他们可以雇佣比如从西南航空或美航退休、年满65岁以上的机长。休息规定也不一样。"
+    },
+    {
+      "id": 60,
+      "start_sec": 648,
+      "speaker": "Brian Sumers",
+      "en": "Part 135 also has lower security requirements for passengers, although JSX is doing more and more security, which I find to be not great, but that's for another time, maybe on this podcast.",
+      "zh": "第135部对旅客的安检要求也更低，尽管 JSX 现在的安检越来越严，我觉得这不太好，但那是另一个话题了，也许以后可以在播客里聊聊。"
+    },
+    {
+      "id": 61,
+      "start_sec": 662,
+      "speaker": "Brian Sumers",
+      "en": "And of course, another thing that JSX can do, which I really think is important for them, it can operate into a bunch more airports than a Part 121 airline.",
+      "zh": "当然，JSX 还能做另一件我认为对他们非常重要的事，就是他们可以飞往比第121部航司多得多的机场。"
+    },
+    {
+      "id": 62,
+      "start_sec": 672,
+      "speaker": "Brett Snyder",
+      "en": "Yep, yeah, all of that is true and more. But once again, before we get nastygrams, let's be clear here that JSX does not do the bare minimum when it comes to Part 135.",
+      "zh": "没错，这些都对，而且还不止这些。不过再次声明，在收到抗议信之前，我们得说清楚，JSX 在第135部的合规方面绝对不是只做最低限度的要求。"
+    },
+    {
+      "id": 63,
+      "start_sec": 685,
+      "speaker": "Brian Sumers",
+      "en": "We're not going to get nastygrams because Alex and I have made up. He called me three times yesterday.",
+      "zh": "我们不会收到抗议信的，因为我和 Alex 已经和好了。他昨天给我打了三次电话。"
+    },
+    {
+      "id": 64,
+      "start_sec": 692,
+      "speaker": "Brett Snyder",
+      "en": "There are more people than Alex who work at that airline. Anyway, like Part 135, you can fly with one pilot. JSX doesn't do that. It also has a safety management system in place. It goes above and beyond the basic 135 stuff.",
+      "zh": "那家航司里可不止 Alex 一个人。不管怎样，比如第135部允许单飞行员执飞，但 JSX 不会这么做。他们还建立了安全管理体系。他们做得远超第135部的基本要求。"
+    },
+    {
+      "id": 65,
+      "start_sec": 706,
+      "speaker": "Brett Snyder",
+      "en": "And it has a security operation that I believe now complies with the new Twelve-Five Standard Security Program. Brian, I know you love a good acronym, so this one is the TFSSP, or as I like to call it, the tif-sis-ippy.",
+      "zh": "而且他们有一套安保流程，我记得现在已经符合新的“12-5标准安保计划”。Brian，我知道你喜欢好听的缩写，所以这个叫 TFSSP，或者我喜欢叫它“tif-sis-ippy”。"
+    },
+    {
+      "id": 66,
+      "start_sec": 723,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, that's a little bit much, Brett. But look, over the years, and I've been flying JSX since the very beginning when the brand name was JetSuiteX, it was really like a semi-private jet. You would go to, in my case, Burbank Airport, you'd get right on the airplane, very little security.",
+      "zh": "好吧，这有点太过了，Brett。不过你看，这些年来，我从 JSX 最开始还叫 JetSuiteX 的时候就坐他们的航班，那时候真的就像半私人飞机。以我为例，去伯班克机场，直接就能登机，几乎没什么安检。"
+    },
+    {
+      "id": 67,
+      "start_sec": 742,
+      "speaker": "Brian Sumers",
+      "en": "Over time, JSX still uses FBOs, but it looks to me a lot more like a regular 121 airline, especially with the security.",
+      "zh": "随着时间推移，JSX 虽然还在用 FBO（固定运营基地），但在我看来它越来越像一家普通的121部航司了，尤其是在安检方面。"
+    },
+    {
+      "id": 68,
+      "start_sec": 755,
+      "speaker": "Brian Sumers",
+      "en": "I guess we could wonder why JSX is bothering now to jump through all of these hoops to get this 121 certificate that may or may not matter. And I'll just tell you, speaking with Alex earlier this week,",
+      "zh": "我想我们可能会好奇，JSX 现在为什么要费这么大劲去走这些程序，拿这个可能重要也可能不重要的121部运营合格证。我可以直接告诉你，本周早些时候我跟 Alex 聊过，"
+    },
+    {
+      "id": 69,
+      "start_sec": 773,
+      "speaker": "Brian Sumers",
+      "en": "he said this really isn't about beating regulations. It's not a defensive move. It doesn't have anything to do with Democrats taking over. He feels very confident about the business. It's more of an opportunistic matter and also a commercial matter.",
+      "zh": "他说这真的不是为了规避监管。这不是防守性举措，也和民主党上台没有任何关系。他对业务非常有信心。这更多是一个机会主义的考量，也是一个商业考量。"
+    },
+    {
+      "id": 70,
+      "start_sec": 788,
+      "speaker": "Brett Snyder",
+      "en": "Commercial, yes. But it still is about the regula- I mean, buying the Part 121 certificate is not about circumventing regulations, but the whole thing is kind of built on this idea that you don't have to use the TSA checkpoints in the terminal.",
+      "zh": "商业考量，是的。但这依然和监管有关——我的意思是，买下第121部运营合格证不是为了规避监管，但整个模式某种程度上就是建立在“你不用走航站楼里的 TSA 安检通道”这个理念上的。"
+    },
+    {
+      "id": 71,
+      "start_sec": 803,
+      "speaker": "Brett Snyder",
+      "en": "And so by definition, this is about trying to circumvent the regulations that the airlines use, no?",
+      "zh": "所以从定义上讲，这就是在试图绕开常规航司适用的那些监管规定，不是吗？"
+    },
+    {
+      "id": 72,
+      "start_sec": 809,
+      "speaker": "Brian Sumers",
+      "en": "Maybe so, Brett, and this does not need to be a show on JSX security, but do you know that you now have to take all of your electronics out to fly JSX before you get on the airplane?",
+      "zh": "也许吧，Brett，而且这期节目也没必要变成专门聊 JSX 安检的节目，但你知道现在坐 JSX 登机前必须把所有电子设备都拿出来吗？"
+    },
+    {
+      "id": 73,
+      "start_sec": 823,
+      "speaker": "Brian Sumers",
+      "en": "I would argue it takes more time now to get through JSX security than it does when I fly out of Burbank and I'm TSA PreCheck and there's no one in the queue and all that.",
+      "zh": "我甚至觉得现在过 JSX 的安检，比我从伯班克机场出发走 TSA PreCheck 通道、前面还没人排队时花的时间还要长。"
+    },
+    {
+      "id": 74,
+      "start_sec": 834,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, well, I guess that's what happens when you have to use the tif-sis-ippy, Brian.",
+      "zh": "是啊，好吧，我想这就是你必须用“tif-sis-ippy”的结果，Brian。"
+    },
+    {
+      "id": 75,
+      "start_sec": 838,
+      "speaker": "Brian Sumers",
+      "en": "I can't even take that seriously.",
+      "zh": "我都不知道该怎么接你这话了。"
+    },
+    {
+      "id": 76,
+      "start_sec": 843,
+      "speaker": "Brett Snyder",
+      "en": "But I mean, there are some benefits, as you mentioned, that they can hire pilots that are over 65. But I think for JSX, the whole point of that airline is to provide this level of convenience that a Fixed Base Operator, an FBO, provides versus having to use the terminal itself.",
+      "zh": "不过我的意思是，确实有一些好处，就像你提到的，他们可以雇佣65岁以上的飞行员。但我认为对 JSX 来说，这家航司的全部意义就在于提供固定运营基地（FBO）所能提供的那种便利性，而不用去挤航站楼。"
+    },
+    {
+      "id": 77,
+      "start_sec": 864,
+      "speaker": "Brett Snyder",
+      "en": "There are some other differences, but those are going to just continue to get slimmer and slimmer as the 121 airline shows up. I think the key point here we have to remember is that JSX is not trying to replace the 135 operation. It's going to want to have both of these.",
+      "zh": "还有其他一些区别，但随着121部航司的加入，这些区别只会越来越小。我认为这里我们必须记住的关键点是，JSX 并不是想取代135部业务。他们是想把这两者都保留下来。"
+    },
+    {
+      "id": 78,
+      "start_sec": 882,
+      "speaker": "Brett Snyder",
+      "en": "So this is just about adding another option and now there's a hedge, yes, in case the 30-seat rule is modified down to nine seats for public charters. But that absolutely can't be the real motivation for this, as it's already been alluded to here as we're talking about it.",
+      "zh": "所以这只是为了增加另一种选择，而且现在也算有了一个对冲——没错，以防公共包机的30座规定被修改降到9座。但这绝对不可能是他们这么做的真正动机，正如我们刚才讨论时已经提到的那样。"
+    },
+    {
+      "id": 79,
+      "start_sec": 900,
+      "speaker": "Brett Snyder",
+      "en": "Let's get more into that and dive into the regulatory filing to understand what we think they're doing after the break.",
+      "zh": "广告之后，我们来深入探讨一下这个问题，并仔细研究一下监管申报文件，看看我们认为他们到底在做什么。"
+    },
+    {
+      "id": 80,
+      "start_sec": 986,
+      "speaker": "Brett Snyder",
+      "en": "And we're back. So, Brian, do you know why JSX wants to be a Part 121 operator?",
+      "zh": "我们回来了。那么 Brian，你知道 JSX 为什么想成为121部运营商吗？"
+    },
+    {
+      "id": 81,
+      "start_sec": 993,
+      "speaker": "Brian Sumers",
+      "en": "Well, I certainly know why from talking to Alex, and I do believe him on this. In this era of fuel prices being so high, 30 seats is not that many to sell. And guess what you can do as a Part 121? You can have more seats on the airplane.",
+      "zh": "嗯，我和 Alex 聊过，当然知道原因，而且在这件事上我确实相信他。在这个燃油价格如此高企的时代，30个座位可卖不了多少。猜猜作为121部运营商你能做什么？你可以在飞机上设置更多座位。"
+    },
+    {
+      "id": 82,
+      "start_sec": 1008,
+      "speaker": "Brett Snyder",
+      "en": "That's right. When I saw this, that was my initial thought as well. And it was noted in the filing, JSX will put 42 seats on its Embraer 145s that move into this operation.",
+      "zh": "没错。我看到这个消息时，第一反应也是这样。而且申报文件中提到，JSX 将在转入这项业务的巴航工业 E145 飞机上设置42个座位。"
+    },
+    {
+      "id": 83,
+      "start_sec": 1020,
+      "speaker": "Brett Snyder",
+      "en": "And it says it will start with two airframes flying within about six months from now, looked like the timeline, and then it'll ramp up to six airplanes by the end of the first year of operation with 42 seats on each of them.",
+      "zh": "文件还称，他们将在大约六个月内先投入两架飞机运营，看起来时间表是这样，然后在运营第一年年底前增加到六架飞机，每架都配备42个座位。"
+    },
+    {
+      "id": 84,
+      "start_sec": 1034,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I don't think this is as far-fetched as you would think. I think it's helpful to know that JSX has two types of airplanes now, right? It has the E135s and it has the E145s.",
+      "zh": "是的，我觉得这并不像你想象的那么牵强。了解 JSX 目前有两种机型很有帮助，对吧？它有 E135，也有 E145。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1045,
+      "speaker": "Brian Sumers",
+      "en": "The E135s, because they're not very long, they have 30 seats in a one-two configuration. The E145s, at 30 seats, they're very, very empty.",
+      "zh": "E135 因为机身不是很长，采用1-2布局，共30个座位。而 E145 如果只放30个座位，那就显得非常空旷了。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1059,
+      "speaker": "Brian Sumers",
+      "en": "And what JSX has done is, it's a one-one configuration, but on one of the sides of the airplane, there's a table next to the seat that does absolutely nothing. So it's not like you get a wider seat in the 145, it's the same seat.",
+      "zh": "JSX 现在的做法是采用1-1布局，但在飞机的一侧，座位旁边放了一张完全没什么用的小桌子。所以你在 E145 上并没有得到更宽的座椅，座椅本身是一样的。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1076,
+      "speaker": "Brian Sumers",
+      "en": "So you're going to add 12 new seats on the 145, all of which you can sell, especially during high demand periods, which is great. And you're going to have an experience for passengers which is no worse than half the airplanes in your fleet anyways.",
+      "zh": "因此，你在 E145 上增加了12个新座位，这些座位全都可以拿来卖，尤其是在需求旺盛的时期，这非常棒。而且无论如何，这给乘客带来的体验也不会比你机队中一半的飞机更差。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1093,
+      "speaker": "Brian Sumers",
+      "en": "And I talked to Alex about this, and he said the NPS scores between the 145s, which have much more space, and the 135s are within a couple of points of each other.",
+      "zh": "我和 Alex 聊过这个，他说空间大得多的 E145 和 E135 之间的净推荐值（NPS）得分相差只有几分。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1105,
+      "speaker": "Brian Sumers",
+      "en": "He really doesn't think that the experience on the 145s will be any worse, and I just think this is a pretty good idea. Twelve more seats to sell, is that ever bad in the airline industry?",
+      "zh": "他真的不认为 E145 上的体验会变差，而且我就是觉得这是个很不错的主意。多出12个座位可以卖，这在航空业里难道会是坏事吗？"
+    },
+    {
+      "id": 90,
+      "start_sec": 1115,
+      "speaker": "Brett Snyder",
+      "en": "When you're going premium it can be, but I mean in this case, I think it makes all too much sense. But that is interesting that the NPS scores are so similar.",
+      "zh": "如果你主打高端市场，那可能会是坏事，但我的意思是，在这个案例中，我觉得这再合理不过了。不过 NPS 得分如此接近确实很有意思。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1124,
+      "speaker": "Brett Snyder",
+      "en": "I have not been on the 145. I have been on the 135, and it was not in great shape, and it just felt like flying any other regional jet. I could have been on Señor Air, Brian, and that one was in great shape.",
+      "zh": "我没坐过 E145。我坐过 E135，那架飞机状况不太好，感觉就像坐其他任何支线喷气式飞机一样。Brian，我还不如坐 Señor Air 呢，那家航司的飞机状况就很好。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1137,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, well, this brings us back to the story about JSX that you don't want to tell today because you only want to talk about the certificate and the filing.",
+      "zh": "是啊，这又回到了你今天不想讲的那个关于 JSX 的故事，因为你只想谈论运营合格证和申报文件。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1144,
+      "speaker": "Brett Snyder",
+      "en": "I do not.",
+      "zh": "我才没有。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1145,
+      "speaker": "Brian Sumers",
+      "en": "It is a branding exercise. Somehow Alex Wilcox has made people think that JSX is a semi-private airline. They can go outside the airplane, they can take a picture, they can put it on the internet, they can pretend that they're flying on a private jet, they can fly out of FBOs and they feel really cool.",
+      "zh": "这就是一场品牌营销。不知怎么的，Alex Wilcox 让人们觉得 JSX 是一家半私人航空公司。他们可以走到飞机外面拍照发到网上，假装自己坐的是私人飞机，从 FBO（固定基地运营商）航站楼出发，感觉自己酷毙了。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1163,
+      "speaker": "Brian Sumers",
+      "en": "But you're right, an airplane is an airplane, 135, 145, it's an airplane, might as well fly Señor Air.",
+      "zh": "但你说得对，飞机终究是飞机，不管是 E135 还是 E145，都是飞机，还不如坐 Señor Air 呢。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1169,
+      "speaker": "Brett Snyder",
+      "en": "And I would if they flew to more places. But 145s feel a lot different in the fleet based on what I've seen of them, not that I've flown it. That's why I was surprised the NPS score was not much lower.",
+      "zh": "如果他们飞的地方更多，我会的。但根据我看到的 E145 的情况——虽然我没坐过——它在机队里的感觉确实很不一样。所以我才惊讶它的 NPS 得分居然没有低很多。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1181,
+      "speaker": "Brian Sumers",
+      "en": "I think at the end of the day, Brett, they've always been selling convenience over comfort.",
+      "zh": "Brett，我觉得归根结底，他们一直卖的是便利性，而不是舒适度。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1185,
+      "speaker": "Brett Snyder",
+      "en": "Right. But you're saying it's getting less and less convenient, so don't you need to have comfort as well to make up for that, or maybe not?",
+      "zh": "没错。但你刚才说它正变得越来越不便利，那你难道不需要用舒适度来弥补这一点吗？或者也许不需要？"
+    },
+    {
+      "id": 99,
+      "start_sec": 1193,
+      "speaker": "Brian Sumers",
+      "en": "We shall see.",
+      "zh": "我们拭目以待吧。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1195,
+      "speaker": "Brett Snyder",
+      "en": "Well, anyway, the way it works today, it looks like about two-thirds of the fleet is",
+      "zh": "好吧，不管怎样，按目前的运作方式来看，机队中大约有三分之二的飞机是"
+    },
+    {
+      "id": 101,
+      "start_sec": 1200,
+      "speaker": "Brett Snyder",
+      "en": "145s. The rest are either the 135s or the little ATR operation that who knows where that's going to go.",
+      "zh": "145型飞机。其余的要么是135型，要么就是那个小型的ATR机队，谁知道那部分未来会怎么发展呢。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1207,
+      "speaker": "Brian Sumers",
+      "en": "Which I have been told actually has the highest NPS scores in the fleet. I did take a joy ride on that airplane not so long ago and I don't think it's because of the comfort. I think it's because people are really stoked to fly out of Santa Monica Airport.",
+      "zh": "据我所知，这架飞机其实是机队里净推荐值（NPS）最高的。不久前我确实坐过一次那架飞机体验了一下，我觉得得分高并不是因为它有多舒适，而是因为大家对能从圣莫尼卡机场起飞感到非常兴奋。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1223,
+      "speaker": "Brett Snyder",
+      "en": "I get that. But what we do have to keep in mind here, I don't see that this 121 operation is going to apply to all of the 145s in the fleet. There are too many of them with two-thirds of the fleet there.",
+      "zh": "我理解。但我们在这里必须记住一点，我不认为这项121部运营资质会适用于机队里所有的145型飞机。它们数量太多了，占了整个机队的三分之二。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1238,
+      "speaker": "Brett Snyder",
+      "en": "And as had been mentioned before, they can't fly a 121 airline to a lot of the airports they already fly to.",
+      "zh": "而且正如之前提到的，他们无法用121部航司的资质飞往许多他们目前已经在运营的机场。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1248,
+      "speaker": "Brian Sumers",
+      "en": "Why don't you tell us more about this, Brett, because it sounds very complicated.",
+      "zh": "Brett，你不如给我们详细讲讲这个吧，因为这听起来非常复杂。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1253,
+      "speaker": "Brett Snyder",
+      "en": "One of the rules in a Part 121 operation is in the US, you can only fly scheduled service to a Part 139 Class I airport. I do not need to get into the details of that, it's like funding and rules and operational design and whatever.",
+      "zh": "在美国，121部运营的规则之一是，你只能飞往139部一类（Class I）机场执行定期航班。我不需要展开讲细节，无非就是资金、规章、运行设计之类的东西。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1275,
+      "speaker": "Brett Snyder",
+      "en": "But JSX today flies to a whole bunch of airports that are not Part 139 Class I airports. And these are some of their bigger operations, so Scottsdale, for example, Opa-locka in Miami, can't do Teterboro, can't do Centennial in Denver, can't do Napa.",
+      "zh": "但JSX目前飞往一大批并非139部一类的机场。而且这些恰恰是他们规模较大的业务点，比如斯科茨代尔、迈阿密的奥帕洛卡，还有泰特波罗、丹佛的森特尼尔以及纳帕，这些都飞不了。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1296,
+      "speaker": "Brett Snyder",
+      "en": "So I am assuming JSX wants to keep serving these airports, and because of that, the 135 operation can't go away. And presumably at least some of the 145s will stay in that operation unless they've found a treasure trove of 135s they want to start acquiring.",
+      "zh": "所以我推测JSX希望继续服务这些机场，正因如此，135部运营不能取消。而且想必至少有一部分145型飞机会留在135部运营中，除非他们突然发现了一大批135型飞机准备开始收购。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1312,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, you know, you give me a hard time about being skeptical about JSX, but that isn't quite right because I really like this idea of flying into airports where there isn't commercial service. I think that's the moat. Have you ever tried to get from Southern California to Napa?",
+      "zh": "是啊，你看，你老是吐槽我对JSX持怀疑态度，但其实并不完全是那样，因为我非常喜欢这种飞往没有商业航班服务的机场的想法。我认为这就是他们的护城河。你试过从南加州去纳帕吗？"
+    },
+    {
+      "id": 110,
+      "start_sec": 1331,
+      "speaker": "Brian Sumers",
+      "en": "If you can fly to an airport that is really hard to reach, that's going to be a lot of money in your pocket as an airline whether you can sell 30 seats or 42. So I feel like it's already been a bifurcated company.",
+      "zh": "如果你能飞往一个平时很难到达的机场，作为一家航司，不管你能卖出30个座位还是42个座位，这都能让你赚得盆满钵满。所以我感觉它其实已经是一家业务分化的公司了。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1347,
+      "speaker": "Brian Sumers",
+      "en": "You have the non-Part 139 airports, and then you have the trunk routes. Those are the routes like Burbank to Las Vegas, things like that.",
+      "zh": "一方面是非139部机场的航线，另一方面则是主干航线，也就是像伯班克到拉斯维加斯这样的航线。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1355,
+      "speaker": "Brian Sumers",
+      "en": "So I talked to Alex about this. There are some pretty obvious places that the 42-seaters are going to fly. One of them is Southern California to Vegas on a Thursday or Friday afternoon going there, Sunday coming back. JSX is spilling a lot of traffic, it knows that, it can fill the 12 extra seats no problem.",
+      "zh": "所以我和Alex聊过这个。42座飞机显然会执飞一些非常明确的市场。其中之一就是周四或周五下午从南加州飞往拉斯维加斯，周日返程。JSX目前溢出很多客流，他们自己也清楚，多出来的12个座位完全不愁卖。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1375,
+      "speaker": "Brian Sumers",
+      "en": "Another place it might work is the bigger airports in Northern California like Oakland. And he also mentioned Carlsbad near San Diego. Brett, do you see any other places the 42-seaters could fly?",
+      "zh": "另一个可能行得通的地方是北加州较大的机场，比如奥克兰。他还提到了圣地亚哥附近的卡尔斯巴德。Brett，你觉得42座飞机还能飞哪些其他地方？"
+    },
+    {
+      "id": 114,
+      "start_sec": 1388,
+      "speaker": "Brett Snyder",
+      "en": "Hmm, yeah, Carlsbad one is interesting. There's so much either litigation or regulatory fighting or something just for any service at that airport. That seems like they're maybe going to run into something there. I was sort of getting into this same place, at least for the beginning.",
+      "zh": "嗯，是啊，卡尔斯巴德那个很有意思。那个机场只要有任何航班服务，就会引来一大堆诉讼或者监管博弈之类的麻烦。他们去那儿的话似乎可能会遇到一些阻力。至少在起步阶段，我的想法也差不多。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1405,
+      "speaker": "Brett Snyder",
+      "en": "So in the data they put in this filing, the first month of operation, JSX says it expects a 69% seat factor. Over the 12 months that follow, it just kind of fluctuates a little, so it gets to 75% at best, but it goes up and down by season.",
+      "zh": "在他们提交的这份文件数据中，JSX表示预计运营首月的客座率为69%。在接下来的12个月里，客座率会有小幅波动，最高能达到75%，但会随季节上下起伏。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1423,
+      "speaker": "Brett Snyder",
+      "en": "This looks like routes that do not need to build. So I assume these have to be routes that are already flying, they just want to now fly them with more seats on the airplane.",
+      "zh": "这看起来像是根本不需要重新培育的航线。所以我推测这些必定是已经在运营的航线，他们只是想换用座位数更多的飞机来飞而已。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1434,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, and look, this happens on all kinds of routes, but the load factor is kind of misleading here because it's either like 100% or it's 30%, right?",
+      "zh": "是啊，你看，这种情况在各种航线上都会发生，但这里的客座率其实有点误导性，因为实际情况要么是100%满座，要么就只有30%，对吧？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1446,
+      "speaker": "Brett Snyder",
+      "en": "Well, yeah, I mean, as you said, the Friday to Vegas, the Sunday back, those will not have trouble being filled, but those Tuesday afternoons, good luck. It'll start on these existing routes.",
+      "zh": "嗯，对，正如你所说，周五去拉斯维加斯、周日回来的航班，坐满完全没问题，但周二下午的航班嘛，祝你好运吧。它会先从这些现有航线开始。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1459,
+      "speaker": "Brett Snyder",
+      "en": "And they also had said, there are some numbers in there, but in the narrative in the filing, it said that these will start on quote, 'short-haul domestic routes of between approximately 200 and 300 nautical miles,' end quote.",
+      "zh": "而且他们还提到，文件里有一些具体数字，但在文字说明部分，他们写到这些航班将从“约200至300海里之间的国内短途航线”开始。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1473,
+      "speaker": "Brett Snyder",
+      "en": "And this part is redacted, but the way that the data is structured, it looks like there are going to be two bases to start, with a third starting five months in. That's just my guess from how this looks because there are a lot of black spots on the page. So we're looking at maybe two or three places with relatively short-haul flying.",
+      "zh": "这部分内容被涂黑了，但从数据的结构来看，一开始似乎会有两个基地，五个月后还会新增第三个。这只是我根据页面呈现的样子做的猜测，因为上面有很多涂黑的地方。所以我们看到的可能是两到三个执飞相对短途航线的基地。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1492,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, and why is it 200 to 300 nautical miles? I talked to Alex about this. First of all, that means it can't be...",
+      "zh": "是啊，那为什么是200到300海里呢？我和Alex聊过这个。首先，这意味着它不可能是……"
+    },
+    {
+      "id": 122,
+      "start_sec": 1500,
+      "speaker": "Brian Sumers",
+      "en": "East for now, an East Coast airplane. I bet Alex would like the extra 12 seats to fly from New York to South Florida.",
+      "zh": "目前来看，这还不是一架东海岸飞机。我敢打赌Alex肯定想要多出来的那12个座位，用来执飞从纽约到南佛罗里达的航线。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1508,
+      "speaker": "Brett Snyder",
+      "en": "Well, except they fly Teterboro to Opa-locka, neither of which is a Part 139 airport.",
+      "zh": "嗯，不过他们飞的是泰特伯勒到奥帕洛卡，这两个机场都不是139部认证机场。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1513,
+      "speaker": "Brian Sumers",
+      "en": "You can't say Teterboro. Did you know that?",
+      "zh": "你不能提泰特伯勒，你知道吗？"
+    },
+    {
+      "id": 125,
+      "start_sec": 1515,
+      "speaker": "Brett Snyder",
+      "en": "I can say Teterboro. They cannot say it. I did get a note from them asking me to remove my mention of Teterboro in a post, and I said, are you telling me it's not Teterboro? Like, I understand you can't say it.",
+      "zh": "我可以提泰特伯勒，是他们不能提。我确实收到过他们的消息，让我把一篇文章里提到的泰特伯勒删掉，我说，你们的意思是那不是泰特伯勒吗？我是说，我理解你们不能说。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1527,
+      "speaker": "Brian Sumers",
+      "en": "I think we should just say Teterboro over and over again. That's our problem. Actually had that with Aero as well. They were like, you can't say it. And I was like, you know, I can say whatever I want. But anyways, why, Brett?",
+      "zh": "我觉得我们就应该一遍又一遍地提泰特伯勒，这是我们自己的事。其实我在Aero那儿也遇到过这种情况。他们当时说你不能提，我就说，我想说什么就说什么。不过话说回来，Brett，为什么会这样？"
+    },
+    {
+      "id": 127,
+      "start_sec": 1538,
+      "speaker": "Brian Sumers",
+      "en": "200 to 300 nautical miles. I know Jon is not here, so he can't give us the technical term, but it turns out the 135 and the 145 is a dog of an airplane, and when you add 12 more seats to it, it cannot fly very far.",
+      "zh": "200到300海里。我知道Jon不在，没法给我们提供专业术语，但事实证明ERJ-135和145这飞机性能很肉，一旦你再往里面塞12个座位，它就飞不了多远了。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1552,
+      "speaker": "Brett Snyder",
+      "en": "Well, 42 seats, it can still fly pretty far, man. I flew a 145 from Newark to Birmingham one time on Continental Express.",
+      "zh": "哎，42个座位的话，它其实还是能飞挺远的。我以前坐过一次大陆航空快运的ERJ-145，从纽瓦克飞到伯明翰。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1559,
+      "speaker": "Brian Sumers",
+      "en": "How's the fuel burn on that?",
+      "zh": "那趟航班的油耗怎么样？"
+    },
+    {
+      "id": 130,
+      "start_sec": 1561,
+      "speaker": "Brett Snyder",
+      "en": "I have no idea. But yes, the point is it can go very far. I guess it depends on which version they have. But yes, the shorter stages are certainly better. The East Coast, they just don't even have the airports that would work with this, so not even worth thinking about that.",
+      "zh": "我完全不知道。但重点是它确实能飞很远，我想这取决于他们用的是哪个型号。不过没错，短途航段肯定更合适。东海岸那边根本就没有适合这种运营模式的机场，所以连想都不用想。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1579,
+      "speaker": "Brett Snyder",
+      "en": "I did think about Love Field as a possibility. That is their home base, maybe they'd like to keep it in their backyard as they get it started. But first of all, there aren't really routes they can do 200 to 300 nautical miles that are existing today, maybe for future growth, but there's very little they could actually do with that.",
+      "zh": "我确实考虑过拉夫菲尔德机场的可能性。那是他们的大本营，也许他们起步时会想把业务放在家门口。但首先，目前并没有多少200到300海里的现成航线可以飞，也许未来扩张时会用到，但现在能做的非常有限。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1598,
+      "speaker": "Brett Snyder",
+      "en": "And second of all, would Southwest go absolutely insane over this? Love Field has so many different regulations already. I just figure at some point Southwest goes scorched earth, no?",
+      "zh": "其次，西南航空难道不会为此彻底抓狂吗？拉夫菲尔德机场本身就已经有那么多各种各样的新规旧制了。我总觉得到了某个节点，西南航空肯定会采取焦土政策死磕到底，不是吗？"
+    },
+    {
+      "id": 133,
+      "start_sec": 1612,
+      "speaker": "Brian Sumers",
+      "en": "Well, I think they already did. It didn't work last time. Who's to say they won't try again?",
+      "zh": "嗯，我觉得他们已经这么干过了。上次没奏效，谁知道他们会不会再试一次呢？"
+    },
+    {
+      "id": 134,
+      "start_sec": 1618,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I mean, maybe. Yeah, anyway though, that's not going to be where it starts. But my first thought on this whole thing is that Vegas, it has to be Vegas, and I'm glad you confirmed that, because that is a big market. That is a place where you can fill more seats than you have.",
+      "zh": "是啊，也许吧。不过不管怎样，这不会是他们起步的地方。但我对这件事的第一反应是拉斯维加斯，必须是拉斯维加斯，很高兴你证实了这一点，因为那是个大市场。在那里，你的客源完全能填满比现在更多的座位。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1636,
+      "speaker": "Brett Snyder",
+      "en": "And it probably isn't going to be that much different for them to comply with 121 regulations on security, stuff like that. They will have to do some work on that front, but still pretty good.",
+      "zh": "而且对他们来说，去满足121部在安保等方面的规定，可能也不会有太大区别。他们在这方面确实得做些工作，但总体来说还是相当不错的。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1650,
+      "speaker": "Brian Sumers",
+      "en": "Brett, we mentioned Carlsbad, Vegas, Oakland. There's another airport in Southern California which has just changed its name. It turns out John Wayne was quite a racist, which I guess we didn't know for many, many years. But anyways, Orange County Airport, what do you think?",
+      "zh": "Brett，我们提到了卡尔斯巴德、拉斯维加斯、奥克兰。南加州还有另一个机场刚刚改了名字。原来约翰·韦恩是个相当严重的种族主义者，我想我们这么多年来都不知道。不过话说回来，奥兰治县机场，你怎么看？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1667,
+      "speaker": "Brett Snyder",
+      "en": "First of all, I think we knew it. It seemed like it was in a public interview. I think we just kind of glossed over that. But yeah, Orange County, that is one where you'd think maybe they would be interested, but I don't even know that they would be able to do that because, like, if you think about that airport, I don't think they even want JSX to be there at all.",
+      "zh": "首先，我觉得我们以前就知道这事，好像是在一次公开采访里提到的，只是大家一直没太在意罢了。不过没错，奥兰治县机场，你可能会觉得他们或许有兴趣，但我甚至不知道他们能不能飞成，因为你想想那个机场，我觉得他们根本就不想让JSX待在那里。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1687,
+      "speaker": "Brian Sumers",
+      "en": "No, you know JetSuiteX used to be based at Orange County Airport. As I recall, the two didn't really get along.",
+      "zh": "没错，你知道JetSuiteX以前的总部就设在奥兰治县机场。我记得他们双方当时处得并不怎么愉快。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1695,
+      "speaker": "Brett Snyder",
+      "en": "They do not get along. And JSX, you know, it's not that Orange County doesn't want them, they just want them in the terminal. And so I think, you know, that might be a sticky one to try there. But I did reach out to Orange County and to Oakland to get an understanding of is this possible.",
+      "zh": "他们确实处不来。而且JSX，怎么说呢，奥兰治县倒也不是完全不想要他们，只是希望他们进驻主航站楼。所以我认为在那里尝试推行会非常棘手。不过我确实联系了奥兰治县和奥克兰机场，想了解一下这事有没有可能。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1712,
+      "speaker": "Brett Snyder",
+      "en": "Orange County never responded. Maybe I should have mentioned something about John Wayne and I would have gotten a response. But Oakland said absolutely possible there. They even pointed to the Kona shuttle operated by KaiserAir 737s, which they run today to Kona.",
+      "zh": "奥兰治县一直没回复。也许我该提一嘴约翰·韦恩，说不定就能收到回复了。但奥克兰机场表示那里绝对可行。他们甚至提到了目前由凯撒航空波音737执飞的科纳摆渡航线，他们现在就在飞往科纳。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1731,
+      "speaker": "Brett Snyder",
+      "en": "But I think that's apples and oranges here because those are scheduled charters for rich people to go to their homes on the Big Island. And it is a Part 121 operation, but they're not public charters under 380. Those are members-only charters that aren't sold to the public, so anyway, doesn't matter.",
+      "zh": "但我觉得这完全是两码事，因为那是专门给富人飞往大岛豪宅的定期包机。虽然它确实是121部运营，但并不属于380部下的公共包机，而是不对公众售票的会员专享包机。不过算了，这不重要。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1747,
+      "speaker": "Brett Snyder",
+      "en": "The point is Oakland said totally would be allowed. And my guess is that the reason this works, as I dug further into this, is because there are different security rules for Part 121 operators between 31 and 60 seats than there are for ones that are bigger than 60 seats. I'm guessing that's what they're tapping into here.",
+      "zh": "重点是奥克兰机场说了完全允许。我深入研究后猜测，这之所以行得通，是因为对于121部运营商而言，31到60座飞机的安保规定与60座以上飞机的规定是不同的。我猜他们正是看中了这一点。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1770,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, seriously, Brett? More security talk?",
+      "zh": "不是吧，Brett，认真的吗？又要聊安保规定？"
+    },
+    {
+      "id": 144,
+      "start_sec": 1773,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, because for some reason, aircraft from 31 to 60 seats can use a so-called partial TSA security program, because again, safety is measured by the number of people on board. I don't really understand how this makes sense.",
+      "zh": "对，因为不知出于什么原因，31到60座的飞机可以使用所谓的“部分TSA安保计划”，毕竟安全标准是按机上人数来衡量的。我实在搞不懂这有什么逻辑。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1788,
+      "speaker": "Brett Snyder",
+      "en": "But that means they don't need to use a sterile area, and the standard baggage screening rules don't apply. So it makes it easier to use an FBO anyway in that range, and so I think that...",
+      "zh": "但这意味着他们不需要使用安检隔离区，标准的行李安检规定也不适用。所以在这个座级范围内，使用FBO无论如何都会更容易，因此我觉得……"
+    },
+    {
+      "id": 146,
+      "start_sec": 1800,
+      "speaker": "Brett Snyder",
+      "en": "...that they're really tapping into here.",
+      "zh": "……这就是他们真正想挖掘的优势。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1802,
+      "speaker": "Brian Sumers",
+      "en": "I'll just reiterate that when JSX started, JetSuiteX started, it was all about no security. I think that they've given that up at this point.",
+      "zh": "我只想重申，当年JSX——也就是最早的JetSuiteX——刚起步时，主打的就是免安检。我觉得到了现在，他们已经放弃这一点了。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1811,
+      "speaker": "Brian Sumers",
+      "en": "They do their own way of security that's allowed under the law. But I kind of joked with Alex that I fly Delta One a bit now from LAX, and it is way faster to go through Delta One security underneath LAX than it is to go through JSX security.",
+      "zh": "他们采用的是法律允许的自有安检方式。但我跟Alex开玩笑说，我现在经常从洛杉矶国际机场坐达美至臻商务舱，走洛杉矶机场底下的Delta One专属安检通道，比过JSX的安检快多了。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1830,
+      "speaker": "Brian Sumers",
+      "en": "And so I just don't think it's the end of the world as it used to be if JSX eventually has to do regular old airport security, because if you can hire contractors, if you can do it fast, it's just going to be fine.",
+      "zh": "所以我认为，如果JSX最终不得不采用传统的机场安检，也不像以前那样是世界末日了。因为只要你能雇到外包安检人员，只要能把速度提上去，一切就都会没问题。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1843,
+      "speaker": "Brett Snyder",
+      "en": "Maybe, but the closer and closer they get, I'm not as sold. I guess then you have to rely more on your brand again, Brian, to make people think that that's the case.",
+      "zh": "也许吧，但他们越是往传统模式靠拢，我就越不买账。我想那样的话，Brian，你就得再次更多地依赖品牌效应，让人们觉得体验依然如此。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1852,
+      "speaker": "Brian Sumers",
+      "en": "Thank you for saying the B word! That allows me to say one other thing that I learned from Alex that I found interesting.",
+      "zh": "谢谢你提到“品牌”这个词！这正好让我能说说从Alex那里了解到的另一件我觉得很有意思的事。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1860,
+      "speaker": "Brian Sumers",
+      "en": "This idea of having 42 seats, commercially in those thick markets, he's not at all worried. They have the data, they know how much traffic they spill, those seats are going to be filled.",
+      "zh": "对于在那些高密度市场推出42座飞机的想法，从商业角度来说，他一点也不担心。他们手里有数据，知道自己溢出了多少客流，这些座位肯定能坐满。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1872,
+      "speaker": "Brian Sumers",
+      "en": "So his biggest issue here, and the reason that he could abort this plan—I don't think that he will, but the reason that he said he could abort it—is if they lose their brand advantage.",
+      "zh": "所以他在这里面临的最大问题，也是他可能会叫停这个计划的原因——虽然我觉得他不会叫停，但他确实说过可能叫停的理由——就是如果他们失去了品牌优势。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1883,
+      "speaker": "Brian Sumers",
+      "en": "And for Alex, we talked about this earlier, he doesn't think it's going to happen on the airplane. Yes, there's going to be 12 more seats, it'll be a little bit more cramped on the 145s, but he thinks people can handle that.",
+      "zh": "对Alex来说，我们之前也聊过，他认为这种品牌流失不会发生在客舱里。没错，机上会多出12个座位，ERJ-145上会稍微挤一点，但他觉得乘客能够接受。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1895,
+      "speaker": "Brian Sumers",
+      "en": "What he's a little bit more worried about, he said, is the ground experience. So JSX operates its own lounge essentially in the FBO in Las Vegas.",
+      "zh": "他说他更担心的是地面体验。比如JSX在拉斯维加斯的FBO里运营着自己的专属休息室。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1905,
+      "speaker": "Brian Sumers",
+      "en": "And if you have multiple departures in an hour, which they do sometimes, and you have 12 extra people times five flights going at roughly the same time, that's 60 more people in your small lounge.",
+      "zh": "如果一小时内有多个航班同时出发——他们有时候确实会这样——每班多出12个人，五班大致同时起飞的航班，就意味着你那个小休息室里要多出60个人。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1919,
+      "speaker": "Brian Sumers",
+      "en": "And he said—this is a paraphrase—but he said, if it starts looking like Newark Terminal C, then we're not going to be able to do this anymore. That was his worst-case scenario.",
+      "zh": "他说——我转述一下他的话——如果那里开始变得像纽瓦克机场C航站楼那样拥挤，那我们就没法再这么干了。这就是他设想的最坏情况。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1927,
+      "speaker": "Brett Snyder",
+      "en": "That is strange. I mean, don't they realize that already? Like, they know how many people fit in these rooms.",
+      "zh": "这挺奇怪的。我的意思是，他们难道现在还没意识到这一点吗？他们应该很清楚这些房间能容纳多少人啊。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1935,
+      "speaker": "Brian Sumers",
+      "en": "Uh, can I just bring you to the Delta Sky Club sometimes? Your numbers on paper look different than the numbers of people that actually show up. You can model it, but eventually you have to see what happens.",
+      "zh": "呃，我能找机会带你去达美飞凡贵宾室看看吗？纸面上的数字和实际到场的人数往往是不一样的。你可以做模型测算，但最终还是得看实际情况如何。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1948,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, but Delta doesn't care. They get paid those sweet, sweet Amex bucks, whereas JSX, it's part of the package.",
+      "zh": "话是这么说，但达美航空不在乎啊。他们能从美国运通那里赚得盆满钵满，而对JSX来说，休息室是整个服务套餐的一部分。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1954,
+      "speaker": "Brian Sumers",
+      "en": "They're going to sell 12 more seats!",
+      "zh": "他们能多卖出12张票呢！"
+    },
+    {
+      "id": 162,
+      "start_sec": 1956,
+      "speaker": "Brett Snyder",
+      "en": "They're going to sell 12 more seats.",
+      "zh": "他们确实能多卖出12张票。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1957,
+      "speaker": "Brian Sumers",
+      "en": "Let's do the math, do the back of the napkin math: $500 one way, 12 seats?",
+      "zh": "我们来算笔粗略的账：单程500美元，12个座位是多少？"
+    },
+    {
+      "id": 164,
+      "start_sec": 1962,
+      "speaker": "Brett Snyder",
+      "en": "I'm sorry, an airline trying to make money selling seats. How quaint.",
+      "zh": "抱歉，一家航空公司居然想靠卖机票赚钱，真是太稀奇了。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1968,
+      "speaker": "Brian Sumers",
+      "en": "You've been listening to The Air Show, brought to you by the Alaska Hawaiian Airlines pilots. We'd like to thank our sponsors, Plusgrade and SkyGo. Don't forget, if you have questions for the mailbag episode next week, or if you're interested in sponsoring the podcast, email us at info@theairshowpodcast.com.",
+      "zh": "您收听的是《The Air Show》，本节目由阿拉斯加航空-夏威夷航空飞行员联合赞助播出。感谢我们的赞助商Plusgrade和SkyGo。别忘了，如果您对下周的听众来信特辑有任何问题，或者有意赞助本播客，请发送邮件至info@theairshowpodcast.com。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1986,
+      "speaker": "Brett Snyder",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由Leo Duran制作和剪辑，主题曲由Joshua Mosier创作。感谢收听，我们很快再见。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1996,
+      "speaker": "Brett Snyder",
+      "en": "Teterboro!",
+      "zh": "泰特伯勒！"
+    }
+  ]
+}

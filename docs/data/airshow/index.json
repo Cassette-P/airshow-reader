@@ -2,8 +2,26 @@
   "schema_version": "3.0",
   "podcast_title": "The Air Show",
   "rss_url": "https://feeds.buzzsprout.com/2329718.rss",
-  "updated_at": "2026-12-04T05:03:03Z",
+  "updated_at": "2026-12-04T05:25:37Z",
   "episodes": [
+    {
+      "guid": "Buzzsprout-20217329",
+      "title": "JSX Buys Another Airline",
+      "pub_date": "2026-12-03T15:00:00Z",
+      "duration_sec": 1998,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/20217329-jsx-buys-another-airline.mp3",
+      "file": "episodes/Buzzsprout-20217329.json",
+      "summary_zh": "本期节目由Brian与Brett深度剖析半私人航司JSX收购New Pacific航空Part 121运行合格证的商业动因与隐患。JSX目前借Part 380公共包机与Part 135规则运营30座支线客机，但在高油价与热门航线客流溢出背景下，30座上限制约了盈利。引入Part 121牌照后，JSX将采取双资质并行模式：先期将部分E145客机扩至42座，投放南加州至拉斯维加斯等200至300海里高需求短途干线，并依托31至60座部分TSA安检机制继续使用FBO；泰特波罗、纳帕等非Part 139机场仍由Part 135执飞。两位主播就JSX的品牌包装与安检趋严展开交锋，并指出CEO Alex Wilcox最大的顾虑并非客舱变挤，而是高峰期FBO休息室拥堵恐侵蚀其半私人体验。",
+      "key_takeaways_zh": [
+        "JSX收购New Pacific并非为了重启其历史航线或单纯规避监管，而是通过“Part 135 + Part 121”双合格证并行，在守住小众机场护城河的同时突破30座盈利天花板。",
+        "借助Part 121资质，JSX计划在约六个月内启动42座版E145运营并在首年扩至6架，通过利用原1-1客舱布局中的闲置空间，直接承接南加州至拉斯维加斯等热门短途干线的溢出客流。",
+        "受限于Part 121定期航班只能起降Part 139一类机场的规定，泰特波罗、斯科茨代尔、纳帕等核心高净值目的地仍必须由Part 135执飞，业务天然形成双轨分工。",
+        "Part 121针对31至60座客机的部分TSA安检程序使JSX仍有望依托FBO运营，但随着安检要求趋严，其过检速度相较商业航司高端通道的便利优势正不断收窄。",
+        "该扩座计划最大的潜在红线并非票务销售，而是高峰时段多班并发导致拉斯维加斯等小型FBO休息室过度拥挤，进而破坏JSX赖以生存的半私人品牌溢价。"
+      ],
+      "highlights_count": 7,
+      "transcript_count": 167
+    },
     {
       "guid": "Buzzsprout-20148830",
       "title": "Singapore's Brand and Network Struggles",
