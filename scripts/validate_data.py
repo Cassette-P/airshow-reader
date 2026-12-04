@@ -29,6 +29,11 @@ PODCASTS_CONFIG_FILE = PROJECT_ROOT / "podcasts.json"
 # Schema version constant
 EXPECTED_SCHEMA_VERSION = "3.0"
 
+# Cross-episode duplicate transcript guard (4-gram containment)
+DUPLICATE_TRANSCRIPT_NGRAM_SIZE = 4
+DUPLICATE_TRANSCRIPT_MIN_NGRAMS = 50
+DUPLICATE_TRANSCRIPT_CONTAINMENT_THRESHOLD = 0.45
+
 # Disallowed title prefixes for speakers
 TITLE_PREFIX_PATTERN = re.compile(
     r"^(?:Dr\.?|Prof\.?|Professor|Ambassador|Mr\.?|Ms\.?|Mrs\.?|Sen\.?|Rep\.?)\s+",
@@ -467,6 +472,7 @@ def validate_show_catalog_and_episodes(
     seen_guids: Set[str] = set()
     referenced_files: Set[str] = set()
     prev_pub_date: Optional[str] = None
+    episode_ngrams_records: List[Tuple[str, str, Set[Tuple[str, ...]]]] = []
 
     required_ep_meta_fields = [
         "guid",
@@ -536,13 +542,38 @@ def validate_show_catalog_and_episodes(
             continue
 
         # 3. Validate Episode File Content
-        validate_episode_file(
+        ep_data = validate_episode_file(
             show_id=show_id,
             guid=guid,
             ep_meta=ep_meta,
             ep_file_path=ep_full_path,
             reporter=reporter,
         )
+        if isinstance(ep_data, dict):
+            tx = ep_data.get("transcript", [])
+            if isinstance(tx, list):
+                text = " ".join(str(seg.get("en", "")) for seg in tx if isinstance(seg, dict))
+                words = re.findall(r"[a-z0-9]+", text.lower())
+                if len(words) >= DUPLICATE_TRANSCRIPT_NGRAM_SIZE:
+                    ngrams = set(zip(*(words[i:] for i in range(DUPLICATE_TRANSCRIPT_NGRAM_SIZE))))
+                    if len(ngrams) >= DUPLICATE_TRANSCRIPT_MIN_NGRAMS:
+                        episode_ngrams_records.append((guid, str(ep_data.get("title", "")), ngrams))
+
+    # 3.5 Cross-episode duplicate transcript check within the show
+    for i in range(len(episode_ngrams_records)):
+        guid_a, title_a, ng_a = episode_ngrams_records[i]
+        for j in range(i + 1, len(episode_ngrams_records)):
+            guid_b, title_b, ng_b = episode_ngrams_records[j]
+            smaller = min(len(ng_a), len(ng_b))
+            if smaller < DUPLICATE_TRANSCRIPT_MIN_NGRAMS:
+                continue
+            containment = len(ng_a & ng_b) / smaller
+            if containment >= DUPLICATE_TRANSCRIPT_CONTAINMENT_THRESHOLD:
+                reporter.error(
+                    f"[{show_id}] Duplicate transcript content detected between '{guid_a}' ({title_a}) "
+                    f"and '{guid_b}' ({title_b}): 4-gram containment={containment:.1%} "
+                    f"(likely upstream wrong MP3 upload)"
+                )
 
     # 4. Check for orphan episode files in docs/data/<show_id>/episodes/
     episodes_dir = show_dir / "episodes"
@@ -568,7 +599,7 @@ def validate_episode_file(
     ep_meta: Dict[str, Any],
     ep_file_path: Path,
     reporter: ValidationReporter,
-) -> None:
+) -> Optional[Dict[str, Any]]:
     """Validate single episode JSON file against schema and cross-check with index.json."""
     ep_tag = f"[{show_id}][{guid}]"
 
@@ -583,11 +614,11 @@ def validate_episode_file(
     ep_data, err = load_json_file(ep_file_path)
     if err:
         reporter.error(f"{ep_tag} {err}")
-        return
+        return None
 
     if not isinstance(ep_data, dict):
         reporter.error(f"{ep_tag} Episode file root structure must be a JSON object")
-        return
+        return None
 
     # Check schema_version and show_id
     if ep_data.get("schema_version") != EXPECTED_SCHEMA_VERSION:
@@ -803,6 +834,8 @@ def validate_episode_file(
                 reporter.warn(
                     f"{ep_tag} references start_sec not sorted in ascending order (with null at end): {ref_secs}"
                 )
+
+    return ep_data
 
 
 def run_validation(target_show: str = "all", strict: bool = False) -> int:

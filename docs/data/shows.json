@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "site_title": "Podcast Bilingual Reader",
-  "updated_at": "2026-12-03T14:33:00Z",
+  "updated_at": "2026-12-04T05:03:03Z",
   "shows": [
     {
       "id": "airshow",
@@ -9,8 +9,8 @@
       "subtitle": "Aviation Business & Industry Analysis",
       "accent_color": "#0a2540",
       "index_file": "airshow/index.json",
-      "episode_count": 16,
-      "latest_pub_date": "2026-12-03T11:00:00Z"
+      "episode_count": 15,
+      "latest_pub_date": "2026-11-19T11:00:00Z"
     },
     {
       "id": "sinica",

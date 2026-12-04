@@ -47,8 +47,10 @@ from pipeline.rss import (
     get_entry_show_notes,
 )
 from pipeline.storage import (
+    DuplicateEpisodeContentError,
     atomic_save_episode,
     delete_ch_b_cache,
+    find_duplicate_transcript_episode,
     format_sec_to_mmss,
     load_ch_b_cache,
     make_safe_guid,
@@ -102,6 +104,17 @@ def process_episode(entry, args, show: dict, glossary_text: str) -> None:
             duration_sec = int(cached_data.get("duration_sec", 0))
             if not audio_url and cached_data.get("audio_url"):
                 audio_url = cached_data["audio_url"]
+            dup_match = find_duplicate_transcript_episode(show_id, guid, transcript)
+            if dup_match:
+                delete_ch_b_cache(show_id, guid)
+                msg = (
+                    f"Duplicate transcript detected for '{title}' ({guid}): "
+                    f"4-gram containment={dup_match['containment']:.1%} against existing episode "
+                    f"'{dup_match['title']}' ({dup_match['guid']}). "
+                    f"Cleared poisoned cache and aborted save (likely upstream wrong MP3 upload)."
+                )
+                log("ERROR", f"[DUPLICATE-GUARD] {msg}", show_id=show_id)
+                raise DuplicateEpisodeContentError(msg)
         else:
             temp_dir = Path(tempfile.mkdtemp(prefix=f"{show_id}_"))
 
@@ -147,6 +160,19 @@ def process_episode(entry, args, show: dict, glossary_text: str) -> None:
 
             if not transcript:
                 raise RuntimeError(f"Channel B returned empty transcript for episode '{title}' ({guid}).")
+
+            # [5.5 DUPLICATE_CONTENT_GUARD] Abort before Channel A / cache / save if audio duplicates a recent episode
+            dup_match = find_duplicate_transcript_episode(show_id, guid, transcript)
+            if dup_match:
+                delete_ch_b_cache(show_id, guid)
+                msg = (
+                    f"Duplicate transcript detected for '{title}' ({guid}): "
+                    f"4-gram containment={dup_match['containment']:.1%} against existing episode "
+                    f"'{dup_match['title']}' ({dup_match['guid']}). "
+                    f"Aborted before Channel A and save (likely upstream wrong MP3 upload)."
+                )
+                log("ERROR", f"[DUPLICATE-GUARD] {msg}", show_id=show_id)
+                raise DuplicateEpisodeContentError(msg)
 
             # Write cache ONLY in formal full mode (--max-chunks == 0 and not --dry-run)
             if not args.dry_run and args.max_chunks == 0:

@@ -18,6 +18,109 @@ from pipeline.config import (
 
 CH_B_CACHE_DIR = PROJECT_ROOT / ".cache" / "ch_b"
 
+DUPLICATE_TRANSCRIPT_NGRAM_SIZE = 4
+DUPLICATE_TRANSCRIPT_MIN_NGRAMS = 50
+DUPLICATE_TRANSCRIPT_CONTAINMENT_THRESHOLD = 0.45
+
+
+class DuplicateEpisodeContentError(RuntimeError):
+    """Raised when a newly transcribed episode duplicates an existing episode's transcript."""
+
+
+def extract_transcript_ngrams(
+    transcript: list[dict],
+    n: int = DUPLICATE_TRANSCRIPT_NGRAM_SIZE,
+) -> set[tuple[str, ...]]:
+    """Build a set of lowercase English word n-grams from transcript segments."""
+    if not transcript or n <= 0:
+        return set()
+    text = " ".join(str(seg.get("en", "")) for seg in transcript if isinstance(seg, dict))
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    if len(words) < n:
+        return set()
+    return set(zip(*(words[i:] for i in range(n))))
+
+
+def compute_transcript_containment(
+    ngrams_a: set[tuple[str, ...]],
+    ngrams_b: set[tuple[str, ...]],
+    min_ngrams: int = DUPLICATE_TRANSCRIPT_MIN_NGRAMS,
+) -> float:
+    """Compute n-gram containment overlap |A ∩ B| / min(|A|, |B|)."""
+    smaller = min(len(ngrams_a), len(ngrams_b))
+    if smaller < min_ngrams:
+        return 0.0
+    return len(ngrams_a & ngrams_b) / smaller
+
+
+def find_duplicate_transcript_episode(
+    show_id: str,
+    guid: str,
+    transcript: list[dict],
+    lookback: int = 5,
+    threshold: float = DUPLICATE_TRANSCRIPT_CONTAINMENT_THRESHOLD,
+    min_ngrams: int = DUPLICATE_TRANSCRIPT_MIN_NGRAMS,
+) -> Optional[dict]:
+    """Compare a newly transcribed episode against recent existing episodes of the same show.
+
+    Returns match metadata dict if 4-gram containment >= threshold (likely upstream wrong MP3
+    upload), or None if content is distinct or too short for reliable comparison.
+    """
+    new_ngrams = extract_transcript_ngrams(transcript)
+    if len(new_ngrams) < min_ngrams:
+        return None
+
+    show_dir = DOCS_DATA_DIR / show_id
+    index_file = show_dir / "index.json"
+    if not index_file.exists():
+        return None
+
+    try:
+        with open(index_file, "r", encoding="utf-8") as f:
+            index_data = json.load(f)
+    except Exception as e:
+        log("WARN", f"Failed to read {index_file} during duplicate transcript check: {e}", show_id=show_id)
+        return None
+
+    episodes = index_data.get("episodes", [])
+    checked = 0
+    for ep_meta in episodes:
+        if not isinstance(ep_meta, dict):
+            continue
+        other_guid = ep_meta.get("guid", "")
+        if not other_guid or other_guid == guid:
+            continue
+        if lookback > 0 and checked >= lookback:
+            break
+
+        safe_other = make_safe_guid(other_guid)
+        ep_rel = ep_meta.get("file") or f"episodes/{safe_other}.json"
+        ep_path = show_dir / ep_rel
+        if not ep_path.exists():
+            continue
+
+        checked += 1
+        try:
+            with open(ep_path, "r", encoding="utf-8") as f:
+                other_data = json.load(f)
+        except Exception as e:
+            log("WARN", f"Failed to read {ep_path} during duplicate transcript check: {e}", show_id=show_id)
+            continue
+
+        other_ngrams = extract_transcript_ngrams(other_data.get("transcript", []))
+        containment = compute_transcript_containment(new_ngrams, other_ngrams, min_ngrams=min_ngrams)
+        if containment >= threshold:
+            return {
+                "guid": other_guid,
+                "title": other_data.get("title") or ep_meta.get("title", ""),
+                "pub_date": other_data.get("pub_date") or ep_meta.get("pub_date", ""),
+                "duration_sec": int(other_data.get("duration_sec") or ep_meta.get("duration_sec") or 0),
+                "containment": round(containment, 4),
+                "file": ep_rel,
+            }
+
+    return None
+
 
 def make_safe_guid(guid: str) -> str:
     """Normalize GUID to a safe filename string: [^A-Za-z0-9._-]+ -> _."""
