@@ -1,0 +1,2613 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "37484 at https://www.thisamericanlife.org",
+  "title": "189: Hitler’s Yacht",
+  "pub_date": "2026-12-07T01:00:00Z",
+  "duration_sec": 3547,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/189/WhJtJIEp2lkONHUiLYLtPYRwsBdBnPOTXBTYNv8byAY/189.mp3",
+  "summary_zh": "本期节目围绕“历史符号与集体幻想”这一母题，追踪了德国帆船“东风号”在美国演变为“希特勒的游艇”的荒诞寓言。Prologue 中，Ira Glass 探访芝加哥博物馆展出的二战德军潜艇，点出馆方淡化纳粹色彩背后的大众猎奇心理。Act One 与 Act Two 里，记者 Alix Spiegel 还原了这艘战利品如何因商业炒作被贴上希特勒标签，历经破产藏家与江湖骗子，最终流落到佛罗里达州码头老板 J.J. Nelson 手中。面对大屠杀幸存者 Abe Resnick 的请求，J.J. 顶住枪击威胁、新纳粹五十万美元重金与官司，信守握手之约将其沉入迈阿密海底。多年后 Alix 不仅发现希特勒可能从未登船，仍在民间遍寻其残片——在憎恨与崇拜共同构筑的象征面前，历史真伪早已无关紧要。",
+  "key_takeaways_zh": [
+    "Prologue（Ira Glass）：通过探访芝加哥科学与工业博物馆展出的二战德国潜艇 U-505，揭示场馆刻意弱化纳粹印记的考量，引出商业利益、媒体炒作与极端情绪撞上纳粹遗物时的现代寓言。",
+    "Act One（Alix Spiegel）：追溯德国赛艇“东风号”如何在美国被包装成“希特勒的游艇”，讲述它历经破产修复者与骗子收藏家后落入佛罗里达州码头老板 J.J. Nelson 之手，并由大屠杀幸存者 Abe Resnick 以握手之约敲定沉船计划的经过。",
+    "Act Two（Alix Spiegel）：记录电视曝光后 J.J. 面对死亡威胁、枪击、新纳粹五十万美元报价与律师起诉仍兑现沉船承诺的风波，并通过重访杰克逊维尔寻获游艇残片与三美元“希特勒之碗”，剖析象征意义如何凌驾于历史真伪之上。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 0,
+      "title_zh": "Prologue: 潜艇展厅里的纳粹难题",
+      "summary_zh": "Ira Glass 跟随导览团钻进芝加哥博物馆展出的二战德国 U-505 潜艇，发现舱内几乎看不到德语标识与纳粹万字旗。他指出，如果博物馆刻意渲染“邪恶纳粹”噱头，虽会丧失尊严，客流量却必定暴涨，由此顺势引出整期关于“希特勒游艇”的荒诞故事。",
+      "quote_en": "A modern fable, of what happens when the free market, the media, the World War II buffs, the neo-Nazis, and the Jews all collide over a huge Nazi tourist trap."
+    },
+    {
+      "start_sec": 197,
+      "title_zh": "Act One: 东风号变身希特勒游艇",
+      "summary_zh": "Alix Spiegel 揭开“东风号”的身世：它原是纳粹德国在1936年奥运会失利后建造的竞速游艇，战后被美军作为战利品运回美国。其姐妹船“北风号”在英国平静地做着包租船，而“东风号”却在1950年代被热衷名流噱头的美国人硬生生塑造成了传说中的“希特勒游艇”。",
+      "quote_en": "When it arrived in this country, it wasn't known as Hitler's yacht. It became Hitler's yacht. More precisely, we made it Hitler's yacht."
+    },
+    {
+      "start_sec": 758,
+      "title_zh": "骗子收藏家与天价木板骗局",
+      "summary_zh": "因前任船主 Horace Glass 为修复游艇倾家荡产，船只停靠在 J.J. Nelson 的码头并被马萨诸塞州争议收藏家 Charles Sanderson 买下。Charles 先是企图在普利茅斯建博物馆遭当地政府痛斥，继而一面假装修复、一面偷偷将船板切块以每块五百美元售卖，最终因欺诈被逐出城，将烂船留给了 J.J.。",
+      "quote_en": "Some of them little old boards the size of a box of matches, he's getting $500 for them."
+    },
+    {
+      "start_sec": 1521,
+      "title_zh": "幸存者的握手之约：沉船雪耻",
+      "summary_zh": "游艇遭纵火后引来各路狂热分子与怪客，曾痛失至亲并亲眼见过柏林地堡的大屠杀幸存者、迈阿密海滩副市长 Abe Resnick 专程飞赴杰克逊维尔劝说 J.J.。他提议在“圣路易斯号”犹太难民船被拒入境五十周年之际炸沉游艇，J.J. 被其打动，未签一纸合同便握手把船无偿相赠。",
+      "quote_en": "We intend to apply the final solution to Hitler's yacht."
+    },
+    {
+      "start_sec": 1749,
+      "title_zh": "Act Two: 枪击威胁与真伪反转",
+      "summary_zh": "随着电视新闻播出两人的握手画面，J.J. 瞬间卷入风暴眼，不仅收到无数恐吓信，住所与办公室更在深夜惨遭驾车枪击。正当局势失控之际，Alix Spiegel 抛出惊人查证：翻遍五十年报刊与船厂记录，几乎没有任何实证表明希特勒曾踏上过这艘被刷灰充作军用运输的游艇。",
+      "quote_en": "When somebody shoots one of my windows out, I just move my chair over to another spot in the house and board that window up."
+    },
+    {
+      "start_sec": 2196,
+      "title_zh": "拒绝五十万重金的江湖信义",
+      "summary_zh": "一个美国中西部的新纳粹组织找上 J.J. 的律师，开出五十万美元高价求购游艇，试图利用“未签书面合同”让 J.J. 反悔。尽管身背已故姐姐留下的沉重债务，甚至遭到家族遗产律师的起诉阻挠，这个自称名声糟糕的佛罗里达老炮依然坚持原则，死守握手诺言。",
+      "quote_en": "No, but I shook hands with the man, and I give him my word."
+    },
+    {
+      "start_sec": 2365,
+      "title_zh": "迈阿密沉船仪式上的沉默转身",
+      "summary_zh": "1989年6月4日，百余名大屠杀及“圣路易斯号”幸存者乘船出海见证沉船。当残破的“东风号”出现在海面即将沉没时，甲板上没有欢呼，人们自发地一个个转过身，在死一般的寂静中集体背对这艘船，以极具冲击力的无声姿态宣泄对纳粹罪恶的厌恶。",
+      "quote_en": "One person turned around and then another person turned around, and the entire deck just turned their backs on the ship."
+    },
+    {
+      "start_sec": 2904,
+      "title_zh": "真伪无关紧要：象征与执念",
+      "summary_zh": "十二年后，Alix 在杰克逊维尔街头接连发现居民私藏的船板和一只三美元淘来的所谓“希特勒餐碗”。当她把游艇系伪造的结论分别告知组织沉船的 Rabbi Barry Konovitch 和把餐碗锁在卧室里夜夜凝望的电工 Walter 时，一方毫不在意，一方矢口否认——两者殊途同归，证明象征的力量早已超越事实本身。",
+      "quote_en": "A symbol is very powerful. It doesn't make any difference whether it's historically valid, as long as it's a symbol."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "war booty",
+      "meaning_zh": "战利品；战争缴获物",
+      "note_zh": "指战胜方在战争中合法或强行夺取的敌方资产，节目中用来说明美军于1947年将“东风号”从德国运回美国的来历。",
+      "start_sec": 314
+    },
+    {
+      "term": "out of hock",
+      "meaning_zh": "摆脱债务；清偿欠款",
+      "note_zh": "地道美式俚语，“in hock”原指物品典当或债台高筑，此处形容为修船倾家荡产的 Horace Glass 急于卖船脱困。",
+      "start_sec": 731
+    },
+    {
+      "term": "fight tooth and nail",
+      "meaning_zh": "拼命抗争；竭尽全力抵制",
+      "note_zh": "形象比喻像野兽一样动用牙齿与利爪死磕到底，报刊借此形容马萨诸塞州普利茅斯镇官员坚决阻挡“希特勒游艇博物馆”落户。",
+      "start_sec": 902
+    },
+    {
+      "term": "slim and none",
+      "meaning_zh": "绝无可能；微乎其微",
+      "note_zh": "极具美式幽默感的反讽惯用语，字面说“有两种机会：极小和没有”，实则干脆利落地宣告这件事绝对没戏。",
+      "start_sec": 915
+    },
+    {
+      "term": "cracker",
+      "meaning_zh": "（美国南部）草根白人；本地乡下人",
+      "note_zh": "带有鲜明美国南部地域与阶层色彩的俚语，他人使用常带贬义，但 J.J. Nelson 在此用于自嘲式自称，流露出佛罗里达老江湖的坦率。",
+      "start_sec": 1020
+    },
+    {
+      "term": "river rat guile",
+      "meaning_zh": "码头老江湖式的精明狡黠",
+      "note_zh": "“river rat”指常年混迹河岸码头的草根老油条，“guile”意为城府与算计，生动概括了 J.J. 如何在骗局收场后顺手接盘游艇。",
+      "start_sec": 1179
+    },
+    {
+      "term": "out of the woodwork",
+      "meaning_zh": "突然纷纷冒出来；不知从哪儿钻出来",
+      "note_zh": "源自虫子从木缝里爬出的意象，多带荒诞或调侃意味，形容游艇出名后各路怀揣隐秘执念的怪人接连现身。",
+      "start_sec": 1312
+    },
+    {
+      "term": "not have a pot or a window",
+      "meaning_zh": "一贫如洗；倾家荡产",
+      "note_zh": "美式粗俗谚语“not have a pot to piss in or a window to throw it out of”的委婉缩略说法，律师用它警告 J.J. 放弃高价会落得身无分文。",
+      "start_sec": 2349
+    },
+    {
+      "term": "born with a silver spoon in his mouth",
+      "meaning_zh": "含着金汤匙出生；出身显赫",
+      "note_zh": "经典英语习语，Walter 竟用此话贬低肯尼迪总统、转而对所谓“白手起家”的希特勒产生草根认同，凸显出令人毛骨悚然的认知扭曲。",
+      "start_sec": 3134
+    }
+  ],
+  "references": [
+    {
+      "title": "The Boston Herald (March 20, 1985)",
+      "creator": "The Boston Herald",
+      "category": "article",
+      "note_zh": "Alix Spiegel 援引该报 1985 年 3 月 20 日的新闻报道，还原普利茅斯地方官员坚决抵制 Charles Sanderson 筹建“希特勒游艇博物馆”的激烈表态。",
+      "start_sec": 902,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Boston_Herald"
+        }
+      ]
+    },
+    {
+      "title": "The Florida Times-Union",
+      "creator": "The Florida Times-Union",
+      "category": "article",
+      "note_zh": "节目先后提及杰克逊维尔当地该报揭露 Charles Sanderson 商业骗局的重磅调查，以及 1989 年 5 月 31 日关于游艇开启最终航程的跟踪报道。",
+      "start_sec": 1157,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Florida_Times-Union"
+        }
+      ]
+    },
+    {
+      "title": "Shoah Foundation Archival Interview with Abe Resnick",
+      "creator": "Shoah Foundation",
+      "category": "media",
+      "note_zh": "节目节选了大屠杀基金会对 Abe Resnick 的口述历史访谈录音，讲述他家人在立陶宛遇害及战后随苏军进入柏林希特勒地堡的经历。",
+      "start_sec": 1331,
+      "links": []
+    },
+    {
+      "title": "ABC News Report on Hitler's Yacht",
+      "creator": "Jackie Judd / ABC News",
+      "category": "media",
+      "note_zh": "节目插入了 ABC News 记者 Jackie Judd 的电视新闻片段，正是这则报道让 J.J. Nelson 与 Abe Resnick 的沉船约定轰动全国并引来威胁。",
+      "start_sec": 1622,
+      "links": []
+    },
+    {
+      "title": "The America Project",
+      "creator": "Corporation for Public Broadcasting / NPR",
+      "category": "media",
+      "note_zh": "Ira Glass 在片尾鸣谢中说明，Alix Spiegel 的这期深度报道隶属于由美国公共广播公司资助的专题系列项目。",
+      "start_sec": 3455,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Ira Glass",
+      "en": "The elite end of the German Navy was the submarine corps. Those who served on subs during World War II were the best paid, the best fed, the smartest, the toughest. 1,100 submarines. They sunk 2,800 Allied ships.",
+      "zh": "德国海军的精锐力量当属潜艇部队。二战期间在潜艇上服役的官兵，军饷最高、伙食最好，也最聪明、最顽强。1100艘潜艇，一共击沉了2800艘盟军船只。"
+    },
+    {
+      "id": 2,
+      "start_sec": 13,
+      "speaker": "Ira Glass",
+      "en": "And of the German subs, the deadliest were the Type IX subs.",
+      "zh": "而在所有德国潜艇中，最致命的就是IX型潜艇。"
+    },
+    {
+      "id": 3,
+      "start_sec": 18,
+      "speaker": "Tour Guide",
+      "en": "You have the sound room and the radio room to the right of that. We're going to go into our officers' quarters and into the kitchen. Where these two have already opted to cook for us today. Come on in, watch your head.",
+      "zh": "声纳室和无线电室就在右边。接下来我们要进入军官舱室，然后是厨房。这两位今天已经自告奋勇要为我们做饭了。大家请进，小心碰头。"
+    },
+    {
+      "id": 4,
+      "start_sec": 32,
+      "speaker": "Ira Glass",
+      "en": "One of these subs, the U-505, has been on permanent display at Chicago's Museum of Science and Industry since the 1950s. It's stuffy, and it's hot, and it's unbelievably cramped.",
+      "zh": "其中一艘名为U-505的潜艇，自20世纪50年代起就永久陈列在芝加哥科学与工业博物馆。里面又闷又热，而且狭窄得令人难以置信。"
+    },
+    {
+      "id": 5,
+      "start_sec": 42,
+      "speaker": "Tour Guide",
+      "en": "Now check this out. This is the kitchen for 59 guys.",
+      "zh": "大家看这里。这就是59个大男人共用的厨房。"
+    },
+    {
+      "id": 6,
+      "start_sec": 48,
+      "speaker": "Ira Glass",
+      "en": "From the point of view of the Nazi government that built this sub, this right here is pretty much a worst-case scenario. Little black and brown-skinned children, climbing through one of the most powerful machines of destruction, pointing and laughing, being interviewed by a Jewish reporter who has not entirely lost that pestering, nasal Jewish quality that was ever so annoying back in the Fatherland.",
+      "zh": "站在建造这艘潜艇的纳粹政府的角度来看，眼前这一幕简直是最糟糕的噩梦。黑皮肤和棕色皮肤的小孩，在他们最强大的毁灭机器里爬来爬去，指指点点、欢声笑语，旁边还有个犹太记者在采访他们，而且这记者身上还带着那种在昔日“第三帝国”最让人厌烦的、爱刨根问底的犹太鼻音。"
+    },
+    {
+      "id": 7,
+      "start_sec": 67,
+      "speaker": "Ira Glass",
+      "en": "That is pretty much not the way they wanted the war to come out. Little American kids thinking that they could have served on this boat.",
+      "zh": "这绝不是他们当年希望看到的战争结局。美国小孩甚至觉得自己也能在这艘潜艇上服役。"
+    },
+    {
+      "id": 8,
+      "start_sec": 74,
+      "speaker": "Tourist Girl",
+      "en": "If I was on board, I would like to be the captain for all that ship. I want to be the captain.",
+      "zh": "如果我在船上，我想当整艘船的船长。我想当船长。"
+    },
+    {
+      "id": 9,
+      "start_sec": 81,
+      "speaker": "Tourist Boy 1",
+      "en": "I want to be the cap-- I want to be the person that walks around and checks around the whole boat.",
+      "zh": "我想当船……我想当那个在整艘船里走来走去、到处巡查的人。"
+    },
+    {
+      "id": 10,
+      "start_sec": 86,
+      "speaker": "Tourist Boy 2",
+      "en": "I want to be the person that carries the torpedoes and put them in the thing, and shoot them off.",
+      "zh": "我想当那个搬运鱼雷、把它们装进发射管里然后发射出去的人。"
+    },
+    {
+      "id": 11,
+      "start_sec": 99,
+      "speaker": "Tour Guide",
+      "en": "Now, believe it or not, we've just walked from the back part of our boat all the way up to the front. Are there any questions yet?",
+      "zh": "不管你们信不信，我们刚才已经从潜艇的尾部一直走到了最前端。大家有什么问题吗？"
+    },
+    {
+      "id": 12,
+      "start_sec": 110,
+      "speaker": "Tourist Boy 3",
+      "en": "Yeah, how come if this was a German U-boat, how come most of the stuff's in English, not German?",
+      "zh": "有，既然这是一艘德国U型潜艇，为什么上面大部分标识都是英文，而不是德文呢？"
+    },
+    {
+      "id": 13,
+      "start_sec": 115,
+      "speaker": "Tour Guide",
+      "en": "Do you speak German?",
+      "zh": "你会说德语吗？"
+    },
+    {
+      "id": 14,
+      "start_sec": 116,
+      "speaker": "Tourist Boy 3",
+      "en": "No.",
+      "zh": "不会。"
+    },
+    {
+      "id": 15,
+      "start_sec": 117,
+      "speaker": "Tour Guide",
+      "en": "See, they were making it easy to help you.",
+      "zh": "看吧，他们这是为了方便你理解呀。"
+    },
+    {
+      "id": 16,
+      "start_sec": 120,
+      "speaker": "Ira Glass",
+      "en": "In fact, this kid is onto something. There are not many German words. There are no swastikas on board, no reminders of Nazis at all, in fact.",
+      "zh": "事实上，这孩子说到了点子上。潜艇上没多少德文。船上没有纳粹万字旗，事实上，没有任何让人联想到纳粹的标记。"
+    },
+    {
+      "id": 17,
+      "start_sec": 128,
+      "speaker": "Ira Glass",
+      "en": "The thought that these are bunk beds where slept men who wanted to kill us, who sunk seven Allied ships themselves, who fought for the notion of an Aryan homeland and a master race—these unpleasant thoughts, they are not encouraged.",
+      "zh": "一想到这些双层铺上曾经睡着想要杀害我们的人——他们亲手击沉了七艘盟军船只，为了雅利安家园和优等民族的理念而战——这种令人不快的念头，在这里是不被鼓励去想的。"
+    },
+    {
+      "id": 18,
+      "start_sec": 141,
+      "speaker": "Ira Glass",
+      "en": "And you know, maybe that is for the best. Because I think if the museum would play up the evil Nazi angle—these are the dishes that the evil men ate from, this is their evil silverware—I think what they would lose in dignity, you can be sure they would gain dozens of times over in attendance.",
+      "zh": "说实话，也许这样反而是最好的。因为我觉得，如果博物馆刻意渲染“邪恶纳粹”这个角度——“这就是那群恶魔用过的餐具，这是他们邪恶的银器”——他们固然会失去格调与尊严，但可以肯定的是，参观人数会暴增几十倍。"
+    },
+    {
+      "id": 19,
+      "start_sec": 162,
+      "speaker": "Ira Glass",
+      "en": "And how do I know this is true? Because my friend, I have heard the story of Hitler's yacht. A fable, if you will, a modern fable, of what happens when the free market, the media, the World War II buffs, the neo-Nazis, and the Jews all collide over a huge Nazi tourist trap.",
+      "zh": "我怎么知道这是真的？因为我的朋友，我听过“希特勒游艇”的故事。你可以把它看作一则寓言，一则现代寓言，讲述当自由市场、媒体、二战迷、新纳粹分子和犹太人，围绕着一个巨大的纳粹旅游噱头狭路相逢时，会发生什么。"
+    },
+    {
+      "id": 20,
+      "start_sec": 180,
+      "speaker": "Ira Glass",
+      "en": "We have devoted our entire program today to this story. It's kind of an amazing story. Alix Spiegel has spent months investigating Hitler's yacht, a craft whose original name was the Ostwind. For this hour, she will be our guide. Here's Alix.",
+      "zh": "我们今天的整期节目都将献给这个故事。这是一个相当不可思议的故事。Alix Spiegel花了几个月时间调查希特勒的游艇，这艘船的原名叫“Ostwind”。在接下来这一小时里，她将担任我们的向导。有请Alix。"
+    },
+    {
+      "id": 21,
+      "start_sec": 197,
+      "speaker": "Alix Spiegel",
+      "en": "There are things that we know, and there are things that we don't know. We know that Hitler ordered it built in 1936, and that it cost a small fortune, close to $250,000.",
+      "zh": "关于这艘船，有些事情我们确切知道，有些则不得而知。我们知道希特勒在1936年下令建造它，而且造价不菲，接近25万美元。"
+    },
+    {
+      "id": 22,
+      "start_sec": 208,
+      "speaker": "Alix Spiegel",
+      "en": "We know that it was completed in 1939, that each cabin was finished in a different fine wood, and that its sail, over 40 feet long, was made of a rare Egyptian linen.",
+      "zh": "我们知道它完工于1939年，每个船舱都用不同的名贵木材装饰，它那超过40英尺长的船帆，是用稀有的埃及亚麻制成的。"
+    },
+    {
+      "id": 23,
+      "start_sec": 219,
+      "speaker": "Alix Spiegel",
+      "en": "We know that its designer was Heinrich Gruber, the most lauded naval architect of the time, and we know that its purpose was to demonstrate the superiority of the master race.",
+      "zh": "我们知道它的设计师是当时最负盛名的船舶建筑师Heinrich Gruber，我们也知道建造它的目的是为了彰显所谓“优等民族”的优越性。"
+    },
+    {
+      "id": 24,
+      "start_sec": 229,
+      "speaker": "Alix Spiegel",
+      "en": "But we don't know, we'll never be able to say with absolute certainty, whether or not Hitler ever actually set foot on the Ostwind, or if this idea was just some twisted collective fantasy, perpetuated for over half a century by celebrity-crazed Americans.",
+      "zh": "但我们不知道，也永远无法百分之百确定，希特勒是否真的踏上过Ostwind号，还是说这个说法仅仅是一种扭曲的集体幻想，被痴迷名人的美国人代代相传了半个多世纪。"
+    },
+    {
+      "id": 25,
+      "start_sec": 248,
+      "speaker": "Alix Spiegel",
+      "en": "Of course, there were always rumors about the yacht, and some of those rumors were repeated so often that it's difficult now to distinguish them from fact. One of the rumors was that Hitler and his mistress Eva Braun used the Ostwind for pleasure cruises.",
+      "zh": "当然，关于这艘游艇一直流传着各种谣言，其中一些传得太久、太广，以至于现在很难将其与事实区分开来。其中一个传言是，希特勒和他的情妇Eva Braun曾乘坐Ostwind号出海游玩。"
+    },
+    {
+      "id": 26,
+      "start_sec": 261,
+      "speaker": "Alix Spiegel",
+      "en": "Another is that Hitler had an extraordinary affection for the boat, that it was very important to him, and that when he talked about it, he always referred to it as his \"special lady.\"",
+      "zh": "另一个传言是，希特勒对这艘船有着非同寻常的喜爱，它对他来说非常重要，每当提起它时，他总是称之为自己的“特别女士”。"
+    },
+    {
+      "id": 27,
+      "start_sec": 274,
+      "speaker": "Alix Spiegel",
+      "en": "But there's no real evidence for any of this. Just as there's no real evidence that Hitler's ghost continues to haunt the decks, or that the boat was used as a brothel by high-ranking Nazi officials, or that the yacht itself is cursed—that it will kill, maim, or financially decimate anyone unfortunate enough to own it.",
+      "zh": "但所有这些都没有任何真凭实据。就像没有任何证据表明希特勒的鬼魂仍在甲板上游荡，或者这艘船曾被纳粹高官用作妓院，又或者游艇本身受到了诅咒——会杀害、致残或让任何不幸拥有它的人倾家荡产。"
+    },
+    {
+      "id": 28,
+      "start_sec": 293,
+      "speaker": "Alix Spiegel",
+      "en": "Although, on this last point at least, there does seem to be a series of suspiciously consistent anecdotes.",
+      "zh": "不过，至少在最后这一点上，似乎确实存在一系列出奇一致的轶事。"
+    },
+    {
+      "id": 29,
+      "start_sec": 305,
+      "speaker": "Alix Spiegel",
+      "en": "This is the story of the last days of the Ostwind, one of two yachts built by the Nazi government after a poor German showing in the 1936 Olympic races.",
+      "zh": "这就是Ostwind号游艇最后岁月的故事。1936年德国在奥运会帆船赛上表现不佳后，纳粹政府建造了两艘游艇，Ostwind号便是其中之一。"
+    },
+    {
+      "id": 30,
+      "start_sec": 314,
+      "speaker": "Alix Spiegel",
+      "en": "Even though its original purpose was to demonstrate the superiority of the German people in Olympic competition, the Ostwind actually spent most of its life in America. War booty transported here by the U.S. Navy in 1947.",
+      "zh": "尽管建造它的初衷是为了在奥运赛场上展示德意志民族的优越性，但Ostwind号一生中的大部分时间其实都在美国度过。1947年，美国海军将它作为战利品运到了这里。"
+    },
+    {
+      "id": 31,
+      "start_sec": 328,
+      "speaker": "Alix Spiegel",
+      "en": "I should tell you that when it arrived in this country, it wasn't known as Hitler's yacht. It became Hitler's yacht. More precisely, we made it Hitler's yacht.",
+      "zh": "我得告诉你，当它刚来到美国时，并没有被称为“希特勒的游艇”。它是后来才变成“希特勒的游艇”的。更准确地说，是我们把它变成了“希特勒的游艇”。"
+    },
+    {
+      "id": 32,
+      "start_sec": 338,
+      "speaker": "Alix Spiegel",
+      "en": "The Ostwind's sister ship, the Nordwind, a boat mind you with an identical pedigree, built at the same time by the same people for the same purpose, has never been known as Hitler's yacht.",
+      "zh": "Ostwind号的姊妹船Nordwind号——请注意，这艘船有着完全相同的出身，由同一批人在同一时间、出于同一目的建造——却从未被称为“希特勒的游艇”。"
+    },
+    {
+      "id": 33,
+      "start_sec": 352,
+      "speaker": "Alix Spiegel",
+      "en": "To this day, it sails in Britain under the name The White Rose, a charter boat which inspires no controversy, attracts no attention at all.",
+      "zh": "直到今天，它依然以The White Rose之名在英国航行，只是一艘平平无奇的租赁游艇，既不会引发任何争议，也完全不引人注目。"
+    },
+    {
+      "id": 34,
+      "start_sec": 361,
+      "speaker": "Alix Spiegel",
+      "en": "But here in America, sometime in the 1950s, we made the Ostwind into Hitler's yacht.",
+      "zh": "但在美国，20世纪50年代的某个时候，我们把Ostwind号塑造成了“希特勒的游艇”。"
+    },
+    {
+      "id": 35,
+      "start_sec": 367,
+      "speaker": "Alix Spiegel",
+      "en": "We made it into Hitler's yacht, and then we sailed it, cursed it, set it on fire, restored it, tried to put it in a museum, stripped it to a skeleton, and finally, sailed it into the Miami harbor, and as a group of Holocaust survivors stood witness on the deck of a boat nearby, sank it to the bottom of the sea.",
+      "zh": "我们把它变成了“希特勒的游艇”，然后驾驶它、诅咒它、放火烧它、修复它、试图把它放进博物馆、把它拆得只剩骨架，最终，把它开进迈阿密港，在一群大屠杀幸存者站在附近一艘船的甲板上见证下，将它沉入海底。"
+    },
+    {
+      "id": 36,
+      "start_sec": 401,
+      "speaker": "J.J. Nelson",
+      "en": "Now that road is the back road to the airport. Pecan Park there, Biscayne there, which runs into Dunn.",
+      "zh": "那条路是通往机场的后路。那边是山核桃公园，那边是比斯坎，一直通到邓恩。"
+    },
+    {
+      "id": 37,
+      "start_sec": 408,
+      "speaker": "Alix Spiegel",
+      "en": "J.J. Nelson has lived in Jacksonville, Florida all his life, on the south side of town in a neighborhood called Panama Park. It's a modest neighborhood which borders the Trout River, a series of small ranch houses with water views and long docks stretching out behind them.",
+      "zh": "J.J. Nelson一辈子都住在佛罗里达州的杰克逊维尔，就在城南一个叫巴拿马公园的社区。那是个简朴的社区，紧邻特劳特河，一排排小平房拥有水景，屋后延伸出长长的码头。"
+    },
+    {
+      "id": 38,
+      "start_sec": 424,
+      "speaker": "Alix Spiegel",
+      "en": "J.J. owned one of those docks. He made his living renting boat space to wealthy weekenders who understood the pleasures of a fishing line and a cold beer. J.J. himself was a fan of fishing lines and cold beer, particularly cold beer. He was a famous Jacksonville drunk.",
+      "zh": "J.J.就拥有其中一个码头。他靠把船位租给那些懂得钓鱼和冰啤酒之乐的周末有钱人维生。J.J.自己也喜欢钓鱼和冰啤酒，尤其是冰啤酒。他是杰克逊维尔有名的酒鬼。"
+    },
+    {
+      "id": 39,
+      "start_sec": 439,
+      "speaker": "Alix Spiegel",
+      "en": "Now this is not a past that J.J. is ashamed of, not at all. More than once he's told me, without a note of regret in his voice, that as a young man he had, and I quote, 'the worst reputation from Miami to Virginia.'",
+      "zh": "不过，J.J.对自己的这段过去并不感到羞耻，一点也不。他不止一次地用毫无悔意的语气告诉我，他年轻时曾拥有——我原话引用——“从迈阿密到弗吉尼亚州最臭的名声”。"
+    },
+    {
+      "id": 40,
+      "start_sec": 455,
+      "speaker": "Alix Spiegel",
+      "en": "So I went down to Jacksonville to visit J.J. I spent two days in his truck listening to his extravagantly entertaining, occasionally appalling, and seemingly endless stories.",
+      "zh": "于是我南下杰克逊维尔去拜访J.J.。我在他的卡车里待了两天，听他讲述那些极其有趣、偶尔令人瞠目结舌、而且似乎没完没了的故事。"
+    },
+    {
+      "id": 41,
+      "start_sec": 465,
+      "speaker": "Alix Spiegel",
+      "en": "J.J. is an excellent storyteller and a genius at Jacksonville history. He specializes in two particular kinds of narratives: tales about crooked politicians cheating the public, and yarns about his own rather intimate experience with debauchery.",
+      "zh": "J.J.是个极佳的讲故事高手，也是杰克逊维尔历史的天才。他擅长讲两类故事：一类是关于腐败政客欺骗公众的奇闻，另一类则是关于他自己相当私密的放荡经历的逸事。"
+    },
+    {
+      "id": 42,
+      "start_sec": 481,
+      "speaker": "Alix Spiegel",
+      "en": "Like the time J.J. tricked a man who had crossed him into marrying the woman that J.J. had tired of living with.",
+      "zh": "比如有一次，J.J.设计让一个得罪过他的男人，娶了J.J.已经厌倦了同居的女人。"
+    },
+    {
+      "id": 43,
+      "start_sec": 487,
+      "speaker": "J.J. Nelson",
+      "en": "She was really a nasty drunk. Pretty, but nasty.",
+      "zh": "她喝醉了真是讨厌透顶。人倒是漂亮，但太讨厌了。"
+    },
+    {
+      "id": 44,
+      "start_sec": 491,
+      "speaker": "J.J. Nelson",
+      "en": "So I said, 'Johnny, you can come visit.' But I said, 'My wife is a millionaire, she's a nymphomaniac, and she's an alcoholic, and it's all I can do to handle her. I can't put up with you.' It don't seem like I hung the phone up, he was there.",
+      "zh": "于是我说：“Johnny，你可以来玩。”但我又说：“我老婆是个百万富翁，还是个色情狂加酒鬼，我光应付她就已经够呛了，可受不了你。”感觉我话筒还没挂上，人就已经到了。"
+    },
+    {
+      "id": 45,
+      "start_sec": 508,
+      "speaker": "J.J. Nelson",
+      "en": "So he came in, and he had been on a ship three years saving his money. So I went down in my office on the side of the house, and I'd left her estate book out, which is about this thick, of all the property she owned and land and her money. And he had smoked a carton of cigarettes and put the ashtray, you know, reading all of what she was worth.",
+      "zh": "他进屋后——他之前在船上干了三年攒了些钱——我就去了房子侧面的办公室，故意把她那本差不多这么厚的财产账簿摊在外面，里面记着她所有的房产、土地和存款。结果他抽了一整条烟，把烟灰缸放一边，就这么把她的全部身家看了一遍。"
+    },
+    {
+      "id": 46,
+      "start_sec": 529,
+      "speaker": "J.J. Nelson",
+      "en": "The next night, she didn't come upstairs to bed, and I went down, and they were both passed out together on the floor, nude. I won't tell you what position, but he was about to choke. Said he has bit the hook.",
+      "zh": "第二天晚上，她没上楼睡觉，我下楼一看，他俩光着身子一起倒在地板上不省人事。我就不告诉你是什么姿势了，反正他都快喘不过气了。看来他是上钩了。"
+    },
+    {
+      "id": 47,
+      "start_sec": 547,
+      "speaker": "Alix Spiegel",
+      "en": "There was a story about the time J.J. shot a man for dunking his dog underwater, a couple of stories which involved J.J. falling off a bridge, and then there was the time that J.J. spent two drunk days on a Danish ship with an entire crew of female sailors.",
+      "zh": "还有一次，J.J.因为有人把他的狗按进水里而开枪打了那个人；还有几个关于J.J.从桥上掉下去的故事；此外还有一次，J.J.在一艘丹麦船上和一船女水手一起喝得酩酊大醉，待了两天。"
+    },
+    {
+      "id": 48,
+      "start_sec": 563,
+      "speaker": "Alix Spiegel",
+      "en": "He had met two or three of the women crew members at a bar downtown, and after a night of drinking, accepted their invitation to continue the party back at the ship.",
+      "zh": "他在市中心的一家酒吧遇到了两三个女船员，喝了一晚上的酒后，他接受了她们的邀请，回船上继续狂欢。"
+    },
+    {
+      "id": 49,
+      "start_sec": 572,
+      "speaker": "Alix Spiegel",
+      "en": "The story from here follows a plot line familiar to any occasional viewer of hotel pay-per-view. For two days, J.J. stumbled from cabin to cabin to cabin, having so much fun that he actually refused to leave the boat, even after it left port.",
+      "zh": "接下来的剧情，任何偶尔看过酒店付费点播频道的人都不会陌生。整整两天，J.J.在一个又一个船舱里醉醺醺地穿梭，玩得实在太开心，甚至在船离港后都不肯下船。"
+    },
+    {
+      "id": 50,
+      "start_sec": 586,
+      "speaker": "J.J. Nelson",
+      "en": "We got out just about the sea buoy, which is about a mile off the jetties in the ocean. And I had a new suit on, new shoes, you know, I'd been to a big party. They got me dressed, got my clothes all on, my shoes...",
+      "zh": "我们开到了海上浮标附近，大概在防波堤外一英里的海面上。当时我穿着新西装、新皮鞋，你知道的，我去参加了个大派对。她们帮我穿好衣服，把衣服、鞋子都穿戴整齐……"
+    },
+    {
+      "id": 51,
+      "start_sec": 601,
+      "speaker": "J.J. Nelson",
+      "en": "They open the door, hatch. I'm figuring, well, hell, they're, you know, I drunk is, they're taking me to better quarters if it's possible. They just opened the side hatch and threw me overboard. Bam, in the ocean.",
+      "zh": "她们打开门，就是那个舱口。我心里琢磨着，好吧，见鬼，我当时醉得不行，她们大概是要带我去更好的船舱吧。结果她们直接打开侧舱口，把我扔进了海里。扑通一声，掉进大海。"
+    },
+    {
+      "id": 52,
+      "start_sec": 623,
+      "speaker": "Alix Spiegel",
+      "en": "And then there's the story of Hitler's yacht, the most eye-popping, jaw-dropping story of all. The yacht arrived at J.J.'s dock in 1982.",
+      "zh": "再然后，就是关于希特勒游艇的故事了，这也是所有故事里最让人目瞪口呆、下巴都要掉下来的一个。1982年，这艘游艇来到了J.J.的码头。"
+    },
+    {
+      "id": 53,
+      "start_sec": 633,
+      "speaker": "J.J. Nelson",
+      "en": "I didn't realize it was anything special. It was an old, half-rotted sailboat that was worm-eaten and sunk down in the mud. And the decks were all right, but it was, you know, it was junk, as far as I was concerned.",
+      "zh": "我当时没觉得它有什么特别的。那就是一艘半腐烂的旧帆船，被虫蛀得不成样子，陷在泥里。甲板倒还行，但在我看来，那就是一堆废品。"
+    },
+    {
+      "id": 54,
+      "start_sec": 649,
+      "speaker": "Alix Spiegel",
+      "en": "By the time the yacht made it to J.J.'s dock in Panama Park, it had had a number of American owners, I think around six or seven. Two had dropped dead of heart attacks shortly after buying the Ostwind.",
+      "zh": "等这艘游艇来到位于巴拿马公园的J.J.码头时，它已经换过好几任美国船主了，我想大概有六七个吧。其中有两位在买下“东风号”后不久，就突发心脏病猝死了。"
+    },
+    {
+      "id": 55,
+      "start_sec": 659,
+      "speaker": "Alix Spiegel",
+      "en": "One had lost his left eye and part of his skull when he was hit in the face by the boat's mainsheet winch handle. There was a lawyer dude who supposedly used it for orgies or prostitution or something like that. And then there was Horace Glass.",
+      "zh": "还有一位被船上的主帆索绞盘手柄砸中了脸，失去了左眼和一部分头骨。还有一个律师老兄，据说拿它来搞群交或卖淫之类的勾当。再后来，就轮到了Horace Glass。"
+    },
+    {
+      "id": 56,
+      "start_sec": 672,
+      "speaker": "Alix Spiegel",
+      "en": "Horace Glass was a restoration enthusiast obsessed with a single purpose: to restore the Ostwind to its original glory and turn it into a floating museum of its own history.",
+      "zh": "Horace Glass是个古船修复发烧友，他执着于一个目标：把“东风号”恢复到昔日的辉煌，把它变成一座记录自身历史的浮动博物馆。"
+    },
+    {
+      "id": 57,
+      "start_sec": 682,
+      "speaker": "Alix Spiegel",
+      "en": "To reach this end, Glass sacrificed 14 years, $178,000, three homes, two businesses, and an antique camera collection. In other words, he bankrupted his family, lost almost everything they had ever owned.",
+      "zh": "为了实现这个目标，Glass付出了14年的光阴、17.8万美元、三套房子、两家公司，还有一批古董相机藏品。换句话说，他把家底都败光了，几乎失去了他们拥有过的一切。"
+    },
+    {
+      "id": 58,
+      "start_sec": 698,
+      "speaker": "Alix Spiegel",
+      "en": "So after the whole floating museum idea didn't really work out, Horace needed a place to store the boat while he searched for a buyer. And this is how the Ostwind ended up at J.J.'s dock.",
+      "zh": "所以，在浮动博物馆的计划彻底泡汤后，Horace需要找个地方停放这艘船，同时寻找买家。这就是“东风号”最终来到J.J.码头的原因。"
+    },
+    {
+      "id": 59,
+      "start_sec": 707,
+      "speaker": "J.J. Nelson",
+      "en": "So he asked me could he store the boat at my dock, and I said yeah, and he brought it around on drums. There was hardly no bottom in it.",
+      "zh": "于是他问我能不能把船停在我的码头，我说行，他就用铁桶浮着把船拖了过来。那船底几乎都烂没了。"
+    },
+    {
+      "id": 60,
+      "start_sec": 715,
+      "speaker": "J.J. Nelson",
+      "en": "Well, after it'd been there a couple of months, people started calling me and saying, 'Do you know what kind of boat you got there, whose boat that is?' And I said, 'Yeah, it's Horace Glass.' They said, 'Hell, that's Hitler's boat.' And I said, 'My God.'",
+      "zh": "船在那儿停了几个月后，人们开始给我打电话，问我：“你知道你那儿停的是什么船吗？知道那是谁的船吗？”我说：“知道啊，是Horace Glass的。”他们说：“见鬼，那是希特勒的船！”我说：“我的天哪。”"
+    },
+    {
+      "id": 61,
+      "start_sec": 731,
+      "speaker": "Alix Spiegel",
+      "en": "Horace, meanwhile, was busy trying to get his family out of hock. He placed a series of advertisements in papers all over the country, and those advertisements attracted a lot of attention. In particular, they attracted the attention of a man from Massachusetts.",
+      "zh": "与此同时，Horace正忙着帮家里还债。他在全国各地的报纸上刊登了一系列广告，这些广告引起了不少人的注意。尤其是，它们吸引了一位来自马萨诸塞州的男子的目光。"
+    },
+    {
+      "id": 62,
+      "start_sec": 746,
+      "speaker": "J.J. Nelson",
+      "en": "Charles T. Sanderson of Kingston, Mass. He seen something about it and he called and he arranged to buy the boat and get it off my property.",
+      "zh": "马萨诸塞州金斯顿的Charles T. Sanderson。他看到了相关消息，就打来电话，安排买下这艘船，并把它从我的地盘上弄走。"
+    },
+    {
+      "id": 63,
+      "start_sec": 758,
+      "speaker": "Alix Spiegel",
+      "en": "Now Charles Sanderson of Kingston, Mass., was a man who'd been involved in a variety of questionable business dealings over the years. I have four solid interview tapes full of colorful examples, all of them highly libelous, half most likely exaggerated.",
+      "zh": "话说这位马萨诸塞州金斯顿的Charles Sanderson，多年来一直卷入各种可疑的商业交易。我手头有整整四盘采访录音带，里面全是五花八门的例子，全都非常容易构成诽谤，而且有一半多半是夸大其词。"
+    },
+    {
+      "id": 64,
+      "start_sec": 773,
+      "speaker": "Alix Spiegel",
+      "en": "A typical story involves a faux English businessman with a fake accent, a historical landmark, Latin American smugglers, and a boat full of frozen flounder.",
+      "zh": "一个典型的故事里，有操着假口音的冒牌英国商人、历史地标、拉丁美洲走私犯，还有一船冷冻比目鱼。"
+    },
+    {
+      "id": 65,
+      "start_sec": 784,
+      "speaker": "Alix Spiegel",
+      "en": "But there are other, flounder-free claims against Charlie, several of which actually made it into the legal system. In 1991, Charlie was found guilty of defrauding the First National Bank of Boston for close to a million dollars and was sentenced to a year in prison.",
+      "zh": "不过，针对Charlie还有其他不涉及比目鱼的指控，其中好几起甚至闹上了法庭。1991年，Charlie因诈骗波士顿第一国民银行近百万美元被判有罪，获刑一年。"
+    },
+    {
+      "id": 66,
+      "start_sec": 798,
+      "speaker": "Alix Spiegel",
+      "en": "So it's fair to say that Charles Sanderson was a controversial character. He was also a memorabilia collector.",
+      "zh": "所以可以公允地说，Charles Sanderson是个极具争议的人物。同时，他还是个纪念品收藏家。"
+    },
+    {
+      "id": 67,
+      "start_sec": 805,
+      "speaker": "J.J. Nelson",
+      "en": "Airplanes, tanks, bazookas, handguns, medals. He's got a three-story house, and I guarantee there's not a place in it you can't walk there's something that the Nazis made or had.",
+      "zh": "飞机、坦克、火箭筒、手枪、勋章。他有一栋三层楼的房子，我敢保证，你在里面随便走到哪儿，都能看到纳粹制造或拥有过的东西。"
+    },
+    {
+      "id": 68,
+      "start_sec": 818,
+      "speaker": "Alix Spiegel",
+      "en": "It wasn't just Nazi memorabilia, not at all. Charlie loved history and owned a huge number of historical artifacts. He specialized in materials from Admiral Richard E. Byrd's Arctic exploration.",
+      "zh": "他收藏的远不止纳粹纪念品，完全不是那样。Charlie热爱历史，拥有大量的历史文物。他尤其专攻Richard E. Byrd海军上将北极探险的相关物品。"
+    },
+    {
+      "id": 69,
+      "start_sec": 830,
+      "speaker": "Alix Spiegel",
+      "en": "So naturally, when he read about the Ostwind in the paper, he immediately contacted Horace and made a deal.",
+      "zh": "所以很自然地，当他在报纸上读到关于“东风号”的消息时，他立刻联系了Horace并达成了交易。"
+    },
+    {
+      "id": 70,
+      "start_sec": 840,
+      "speaker": "Alix Spiegel",
+      "en": "Then Charlie went down to visit the boat at J.J.'s dock. When he arrived, he found it under 15 feet of water.",
+      "zh": "随后，Charlie南下前往J.J.的码头看船。等他到那儿时，发现船已经沉在15英尺深的水下了。"
+    },
+    {
+      "id": 71,
+      "start_sec": 846,
+      "speaker": "J.J. Nelson",
+      "en": "After he spent about two weeks trying to get the boat up, he come to me in my office. He'd never spoke to me up to then, you know, he was eating down at the restaurant and had his crew and he was staying in motels.",
+      "zh": "他花了大概两个星期想把船捞上来，之后就来我办公室找我了。在此之前他从没跟我说过话，你知道的，他一直在餐厅吃饭，带着一帮手下，住在汽车旅馆里。"
+    },
+    {
+      "id": 72,
+      "start_sec": 858,
+      "speaker": "J.J. Nelson",
+      "en": "So finally when he couldn't get the boat up because it was jammed between barges and the dock, he come to me and said, 'Now look here, what'll you charge me to get that boat up?'",
+      "zh": "最后，因为船卡在了驳船和码头之间，他实在捞不上来，就跑来对我说：“我说，你把那艘船捞上来要收多少钱？”"
+    },
+    {
+      "id": 73,
+      "start_sec": 868,
+      "speaker": "J.J. Nelson",
+      "en": "And I said, 'What you going to do when you get it up? It's just going to sink again.' He said, 'I'm going to take it to Boston.'",
+      "zh": "我说：“你捞上来打算怎么办？它很快又会沉下去的。”他说：“我要把它带到波士顿去。”"
+    },
+    {
+      "id": 74,
+      "start_sec": 873,
+      "speaker": "Alix Spiegel",
+      "en": "Like Horace, Charlie wanted to restore the boat and turn it into a museum. Specifically, Charlie proposed to display Hitler's yacht in the town of Plymouth, Massachusetts, at a location 15 minutes from the site where the Pilgrims first landed the Mayflower in 1620.",
+      "zh": "和Horace一样，Charlie也想修复这艘船，把它变成一座博物馆。具体来说，Charlie提议把希特勒的游艇展示在马萨诸塞州的普利茅斯镇，那个地点距离1620年清教徒乘“五月花号”首次登陆的地方只有15分钟路程。"
+    },
+    {
+      "id": 75,
+      "start_sec": 889,
+      "speaker": "Alix Spiegel",
+      "en": "It was an idea which didn't meet with much enthusiasm from the local population.",
+      "zh": "这个想法并没有得到当地民众的热烈欢迎。"
+    },
+    {
+      "id": 76,
+      "start_sec": 894,
+      "speaker": "J.J. Nelson",
+      "en": "City council in Massachusetts or Plymouth had a meeting and wouldn't allow the boat in the state.",
+      "zh": "马萨诸塞州或者说普利茅斯的市议会开了个会，绝不允许这艘船进入该州。"
+    },
+    {
+      "id": 77,
+      "start_sec": 900,
+      "speaker": "J.J. Nelson",
+      "en": "That's a public record.",
+      "zh": "这都是有公开记录的。"
+    },
+    {
+      "id": 78,
+      "start_sec": 902,
+      "speaker": "Alix Spiegel",
+      "en": "The Boston Herald, Wednesday, March 20, 1985. Town fathers said yesterday that they would fight tooth and nail plans by a local developer to turn Adolf Hitler's yacht into a museum in the town where the Pilgrims landed the Mayflower.",
+      "zh": "1985年3月20日星期三的《波士顿先驱报》报道：当地长老们昨日表示，对于一名本地开发商计划将Adolf Hitler的游艇改造成博物馆，并停靠在当年清教徒乘坐“五月花号”登陆的这座小镇上的做法，他们将全力抵制到底。"
+    },
+    {
+      "id": 79,
+      "start_sec": 915,
+      "speaker": "Alix Spiegel",
+      "en": "Local officials described the vessel as an affront to the Jewish community. 'There are two chances we'll let that yacht in here,' Plymouth Selectman William Nolan was quoted as saying. 'Slim and none.'",
+      "zh": "当地官员称这艘船是对犹太社区的冒犯。报道援引普利茅斯镇行政委员William Nolan的话说：“我们让那艘游艇进来的可能性只有两种：微乎其微，以及绝无可能。”"
+    },
+    {
+      "id": 80,
+      "start_sec": 935,
+      "speaker": "Alix Spiegel",
+      "en": "Charlie gave up on his plan to station Hitler's yacht at the landing place of the Pilgrims, but he didn't give up on his idea of returning the Ostwind to its former nautical majesty. He hired a famous yacht builder and undertook what looked to J.J. like an extensive and very expensive restoration project.",
+      "zh": "Charlie放弃了把Hitler的游艇停泊在清教徒登陆地的计划，但他并没有放弃让“东风号”重现昔日航海辉煌的想法。他雇了一位著名的游艇建造师，开启了一项在J.J.看来规模庞大且耗资巨大的修复工程。"
+    },
+    {
+      "id": 81,
+      "start_sec": 951,
+      "speaker": "Alix Spiegel",
+      "en": "There were men working on the boat at all hours. Each plank was carefully removed, sandblasted, and stored. Screws, bolts, rust, everything was saved.",
+      "zh": "工人们夜以继日地在船上忙碌。每一块木板都被小心翼翼地拆下来，经过喷砂处理后再妥善存放。螺丝、螺栓、铁锈，所有东西都保留了下来。"
+    },
+    {
+      "id": 82,
+      "start_sec": 961,
+      "speaker": "J.J. Nelson",
+      "en": "But I didn't know until about two months later, a guy, one of the guys that worked for me, said, 'You know what he's doing with them boat boards he's taking off, the planks?' And I said, 'No.' 'He's cutting them up and marking them and uh selling them for souvenirs.'",
+      "zh": "但我直到大概两个月后才知道真相。有个给我干活的小伙子问我：“你知道他把拆下来的那些船板、木板都拿去干嘛了吗？”我说：“不知道。”他说：“他把木板锯成小块，做上标记，当成纪念品卖呢。”"
+    },
+    {
+      "id": 83,
+      "start_sec": 975,
+      "speaker": "J.J. Nelson",
+      "en": "I said, 'My God, for who would buy them?' He said, 'Some of those boards are— some of them little old boards the size of a box of matches, he's getting $500 for them.'",
+      "zh": "我说：“我的天哪，谁会买那种东西？”他说：“那些木板里，有些就火柴盒那么大一点的小木块，他能卖到500美元一块。”"
+    },
+    {
+      "id": 84,
+      "start_sec": 986,
+      "speaker": "J.J. Nelson",
+      "en": "And I had no idea that somebody would— damn fool would pay $500 for a little piece of teak.",
+      "zh": "我真没想到居然会有哪个大傻瓜愿意花500美元买一小块柚木。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1000,
+      "speaker": "J.J. Nelson",
+      "en": "Charlie would sit sometimes for hours at the foot of the boat and talk to the Führer himself. In his mind, he'd sit there and talk and then he'd chatter about, 'Well, Hitler walked here, Hitler did this, the Führer did this, the Führer did that.'",
+      "zh": "Charlie有时会在船尾一坐就是好几个小时，跟“元首”本人自言自语。在他自己的世界里，他就坐在那儿聊啊聊，然后絮絮叨叨地说：“嗯，Hitler走过这儿，Hitler干过这个，元首做过这个，元首做过那个。”"
+    },
+    {
+      "id": 86,
+      "start_sec": 1015,
+      "speaker": "Alix Spiegel",
+      "en": "Did you ever kind of confront him and say, 'You're crazy?'",
+      "zh": "你有没有当面质问过他，跟他说“你疯了吧”？"
+    },
+    {
+      "id": 87,
+      "start_sec": 1020,
+      "speaker": "J.J. Nelson",
+      "en": "Well, I'm a cracker. I kind of thought it was funny. It was kind of like a circus your kid goes to, you know? First time you see somebody walking around in a cage with lions, you kind of think it's funny, and stupid at the same time. And it was kind of a circus, really.",
+      "zh": "怎么说呢，我就是个南方乡下糙汉。我当时觉得挺好笑的。就像你带孩子去看马戏团一样，懂吧？头一回看见有人在笼子里跟狮子一块儿转悠，你会觉得又好笑又蠢。说真的，那场面就跟马戏团差不多。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1046,
+      "speaker": "Alix Spiegel",
+      "en": "I tried to talk to Charlie about the Ostwind. I called four or five times and asked for an interview, but Charlie wasn't interested. He told me he'd only owned the yacht for a brief period, five or six months at the most, which I knew wasn't true, but when I caught him on it, he just denied it.",
+      "zh": "我试着找Charlie聊一聊“东风号”。我打了四五次电话请求采访，但Charlie并不感兴趣。他告诉我，他拥有这艘游艇的时间很短，最多也就五六个月。我知道这并不是事实，但当我当面揭穿他时，他干脆矢口否认。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1061,
+      "speaker": "Alix Spiegel",
+      "en": "He also denied that he had ever intended to station the yacht near Plymouth Rock, no matter what the papers said, and even denied that he owned an extensive antique collection.",
+      "zh": "他还否认自己曾打算把游艇停靠在普利茅斯岩附近，不管报纸上怎么写他都一概不认，甚至连自己拥有大批古董收藏这件事也否认了。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1070,
+      "speaker": "Alix Spiegel",
+      "en": "Then he told me that he could barely remember a thing about the boat—it was such a brief period so long ago—and that in any case, he had nothing of import to say about it. That was the phrase that he used: 'nothing of import.'",
+      "zh": "接着他又对我说，关于那艘船他几乎什么都不记得了——毕竟那是很久以前一段非常短暂的经历——而且无论如何，他对此“没有什么重要的话可说”。他用的就是这个词组：“nothing of import”（没什么重要的话可说）。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1083,
+      "speaker": "Alix Spiegel",
+      "en": "Charlie, I'm told, is a very pleasing person, a man with charisma you just can't resist. Lots of people told me this, even the ones he had ripped off.",
+      "zh": "据我所知，Charlie是个非常讨人喜欢的人，身上有种让人无法抗拒的魅力。很多人都跟我这么说，甚至包括那些被他坑过的人。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1091,
+      "speaker": "Alix Spiegel",
+      "en": "They'd describe some terrible con Charlie pulled on them, then scratch their heads and tell me how much they still liked the guy, all the while staring off into space with a dazed expression, like they'd just hit their head on something really hard and they were trying to figure out who they were and how they got here.",
+      "zh": "他们会先描述Charlie对他们耍过的某个恶劣骗局，然后挠挠头，告诉我他们依然有多喜欢这家伙。说话的时候，他们总是眼神呆滞地望着远方，就好像刚被什么硬物狠狠撞了脑袋，正努力回想自己是谁、又是怎么到这儿来的一样。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1106,
+      "speaker": "Alix Spiegel",
+      "en": "Charlie's magic certainly worked on J.J. After a couple of months, they became friends and then business partners of sorts, which helps explain J.J.'s tolerance of some of Charlie's more unusual attitudes.",
+      "zh": "Charlie的魔力在J.J.身上显然也奏效了。几个月后，他们成了朋友，随后又成了某种意义上的商业伙伴，这也就解释了为什么J.J.对Charlie那些古怪的态度如此宽容。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1117,
+      "speaker": "Alix Spiegel",
+      "en": "You see, Charlie convinced J.J. that he was in a position to provide him with $50 million to develop the Trout River waterfront into a high-end marine village, a dream which J.J. had harbored since he was a boy.",
+      "zh": "要知道，Charlie让J.J.相信，他有能力为J.J.提供5000万美元，把特劳特河沿岸打造成一个高端滨海度假村——这正是J.J.从少年时代起就怀揣的梦想。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1129,
+      "speaker": "Alix Spiegel",
+      "en": "In return for this promise, J.J. drove Charlie around and introduced him to Jacksonville's rich, powerful, and political—men Charlie viewed as potential business investors.",
+      "zh": "作为对这个承诺的回报，J.J.开车带着Charlie四处转悠，把他介绍给杰克逊维尔的富豪、权贵和政界人士——而Charlie把这些人都看作潜在的商业投资人。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1140,
+      "speaker": "Alix Spiegel",
+      "en": "There's actually a long and sordid story to tell about Charles Sanderson and his con of the city of Jacksonville, a story which begins when Charlie convinces the city to sell him a valuable downtown property at a vastly reduced price, claiming he would bring jobs and economic opportunity by installing a world-class military museum.",
+      "zh": "其实关于Charles Sanderson以及他如何诈骗杰克逊维尔市的，还有一段漫长而肮脏的故事。故事的开头是Charlie说服市政府以极低的价格把市中心一块宝贵的地皮卖给他，声称自己将建造一座世界级的军事博物馆，为当地带来就业机会和经济效益。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1157,
+      "speaker": "Alix Spiegel",
+      "en": "It ends, naturally, with a huge exposé of Charlie and certain civic leaders in Jacksonville's newspaper, The Florida Times-Union. Turns out Charlie had neither the funds to pay for the property nor the objects he had promised to exhibit in the museum.",
+      "zh": "而结局自然是杰克逊维尔的报纸《佛罗里达时报联合报》刊发了一篇重磅揭秘报道，将Charlie和几位市政领导曝光。事实证明，Charlie既没有钱支付地皮款，也没有他承诺要在博物馆里展出的任何展品。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1179,
+      "speaker": "Alix Spiegel",
+      "en": "So Charlie was run out of town, and J.J., through grit and cunning and a certain amount of river rat guile, ended up inheriting Hitler's yacht.",
+      "zh": "于是Charlie被赶出了城。而J.J.凭着一股狠劲、精明，以及某种水边老油条的狡黠，最终接手了Hitler的游艇。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1188,
+      "speaker": "Alix Spiegel",
+      "en": "Unlike Charlie or Horace, J.J. had no great plan for the boat. And so it sat, a rotting ghost of a promise made long ago, on a piece of land near J.J.'s dock for close to two years, until some neighborhood...",
+      "zh": "与Charlie或Horace不同，J.J.对这艘船并没有什么宏伟计划。于是，它就像一个久远承诺的腐朽幽灵，在J.J.码头附近的一块空地上静静停放了将近两年，直到附近的一些邻居……"
+    },
+    {
+      "id": 100,
+      "start_sec": 1200,
+      "speaker": "Alix Spiegel",
+      "en": "boys came by and decided that Hitler's yacht was an ideal place to start a fire.",
+      "zh": "男孩们路过这里，觉得Hitler的游艇简直是放火的绝佳地点。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1204,
+      "speaker": "J.J. Nelson",
+      "en": "When these kids set it afire, the deck afire, one corner, then people were scared to tie their boats at the dock, because if one boat catches afire at a dock with all that gasoline, then they all burn.",
+      "zh": "这帮孩子把船点着了，甲板一角着了火，结果大家就不敢把船停在码头边了。因为码头上全是汽油，只要有一艘船着火，所有的船都得跟着烧起来。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1215,
+      "speaker": "J.J. Nelson",
+      "en": "So then people wouldn't tie their boat there, because they's afraid their boat would catch afire, because they's afraid people would come set that boat afire and catch their boat afire.",
+      "zh": "所以大家都不敢把船停那儿了，怕自己的船被烧着，怕有人再来把那艘船点着，连累自己的船也跟着着火。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1225,
+      "speaker": "J.J. Nelson",
+      "en": "And we had a very popular restaurant right there by the dock, Jackie's, the original, not where it is now.",
+      "zh": "而且我们码头边上就有一家特别火的餐厅，叫Jackie's，是老店，不是现在那个位置。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1232,
+      "speaker": "J.J. Nelson",
+      "en": "And then people started walking out and said, oh, is this the boat? You know, real, a lot of big shots, you know, the higher class of people.",
+      "zh": "后来人们开始走出来问：‘噢，这就是那艘船吗？’你知道的，来了好多大人物，就是那种上流社会的人。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1239,
+      "speaker": "J.J. Nelson",
+      "en": "And they started telling my sister, you ought to get that boat off this dock. That's, you know, it's just a terrible thing to have that boat here.",
+      "zh": "他们就开始跟我姐姐说：‘你得把那艘船从码头弄走。把那艘船放在这儿，真是太不像话了。’"
+    },
+    {
+      "id": 106,
+      "start_sec": 1249,
+      "speaker": "J.J. Nelson",
+      "en": "And then it just, you know how things stockpile and keep blowing and getting bigger.",
+      "zh": "然后事情就这样，你知道的，越积越多，越闹越大，一发不可收拾。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1255,
+      "speaker": "Alix Spiegel",
+      "en": "After the fire, a whole cast of odd and blooded characters began to visit the boat.",
+      "zh": "火灾之后，形形色色、古怪又执拗的人物开始频繁造访这艘船。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1260,
+      "speaker": "Alix Spiegel",
+      "en": "There was the Holocaust survivor whose wife had died in a concentration camp, and who claimed that when he stood near the yacht, he could hear the voice of his long-dead love.",
+      "zh": "有一位大屠杀幸存者，他的妻子死在了集中营里，他声称每当自己站在这艘游艇附近，就能听到逝去已久的爱人的声音。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1268,
+      "speaker": "Alix Spiegel",
+      "en": "And then there was the old woman with the portable plastic lawn chair.",
+      "zh": "还有一位带着便携式塑料草坪椅的老太太。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1272,
+      "speaker": "J.J. Nelson",
+      "en": "German lady, and she spoke mostly German, and she would sit there by the boat in a chair. She'd bring her chair and hold on to the boat and pray and what, that she could feel the presence of the Fuhrer.",
+      "zh": "是个德国老太太，平时基本只说德语。她会自己带把椅子，坐在船边，手扶着船身祈祷什么的，说这样能感受到元首的存在。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1286,
+      "speaker": "J.J. Nelson",
+      "en": "So she would, she'd take little, scrape little pieces of paint off the boat for souvenirs.",
+      "zh": "她还会从船上刮下一点点油漆碎屑，拿回去当纪念品。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1293,
+      "speaker": "J.J. Nelson",
+      "en": "A lot of people came down. One person come down the dock and pulled a piece of planking off and run up the dock and fell and broke his leg.",
+      "zh": "来了好多人。有个人跑到码头上，从船上扯下一块木板，往码头上跑的时候摔了一跤，把腿给摔断了。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1301,
+      "speaker": "J.J. Nelson",
+      "en": "And, you know, he could've had the wood as far as I was concerned, but he thought he was stealing it. So we had to put a guard on the dock to keep people from vandalizing it or tearing up other people's boats.",
+      "zh": "其实在我看来，那木头他想要拿走就是了，但他自己以为是在偷。所以我们不得不在码头上派了个保安，防止人们搞破坏，或者把别人的船也给拆了。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1312,
+      "speaker": "Alix Spiegel",
+      "en": "Even with a guard, there were problems. Fights and thieves, and all kinds of strange people who appeared out of the woodwork, drawn for very personal, private reasons to what Hitler represented.",
+      "zh": "就算派了保安，麻烦还是不断。打架的、偷东西的，各种各样古怪的人不知从哪儿冒了出来，出于各自非常私密、个人的原因，被Hitler所象征的一切吸引而来。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1331,
+      "speaker": "Shoah Foundation Interviewer",
+      "en": "Where were you born?",
+      "zh": "你出生在哪里？"
+    },
+    {
+      "id": 116,
+      "start_sec": 1332,
+      "speaker": "Abe Resnick",
+      "en": "I was born in a small city in Lithuania, Rokishki.",
+      "zh": "我出生在立陶宛的一个小城市，Rokishki。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1339,
+      "speaker": "Shoah Foundation Interviewer",
+      "en": "And what was your date of birth?",
+      "zh": "你的出生日期是？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1341,
+      "speaker": "Abe Resnick",
+      "en": "My date of birth was 2/27/1924.",
+      "zh": "我的出生日期是1924年2月27日。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1348,
+      "speaker": "Alix Spiegel",
+      "en": "The very personal, private reasons which drew Abe Resnick to Hitler's yacht can be found in a mass grave near Rokiskis, Lithuania. His father, his mother, his two sisters.",
+      "zh": "将Abe Resnick吸引到Hitler游艇身边的那些极其私密、个人的原因，就埋藏在立陶宛Rokiskis附近的一个万人坑里。那是他的父亲、母亲和两个姐妹。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1359,
+      "speaker": "Alix Spiegel",
+      "en": "In this interview with the Shoah Foundation, Abe describes the death of his family. He also talks about watching his neighbors dig their own graves, and saving his grandmother from some prison guards, and wandering for days in the woods, cold, afraid, and half mad with hunger, after escaping from his German captors in 1941.",
+      "zh": "在接受大屠杀幸存者基金会的这次采访时，Abe讲述了自己家人的遇难。他还谈到亲眼看着邻居们挖掘自己的坟墓，从狱警手中救出祖母，以及1941年从德国看守手中逃脱后，在树林里流浪数日，又冷又怕，饿得几乎发疯。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1378,
+      "speaker": "Alix Spiegel",
+      "en": "After his escape, Abe joined the Russian army, looking, he says, for revenge. And in a way, he found it.",
+      "zh": "逃脱之后，Abe加入了苏联红军，用他的话说，是为了复仇。某种程度上，他确实如愿以偿。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1385,
+      "speaker": "Alix Spiegel",
+      "en": "He was in one of the first army units to come across Hitler's bunker, the site of Hitler's last days and death by suicide, immediately after the fall of Berlin.",
+      "zh": "柏林陷落之后，他所在的部队是最早一批发现Hitler地堡的军队之一——那里正是Hitler度过最后时光并自杀身亡的地方。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1393,
+      "speaker": "Abe Resnick",
+      "en": "You should have seen that inside the bunker. I mean, it was amazing. I didn't have a camera to shoot pictures, you know, but it was a whole, a little city within the city.",
+      "zh": "你真该看看地堡里面的样子。我是说，太震撼了。我当时没有相机可以拍照，但它简直就是城中之城，一个完整的小城市。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1405,
+      "speaker": "Abe Resnick",
+      "en": "And I want to mention to you that we have seen the corpses, the burned corpses of Eva Braun and of Adolf Hitler. It was an incredible experience for us, and especially for those Jews who were in the camps.",
+      "zh": "我还想跟你们说，我们亲眼看到了尸体，Eva Braun和Adolf Hitler被烧焦的尸体。对我们来说，那是一次难以置信的经历，尤其是对那些曾被关在集中营里的犹太人而言。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1434,
+      "speaker": "Alix Spiegel",
+      "en": "In 1985, 40 years after Abe stood over what he believed was the burned corpse of Adolf Hitler, he got a call from a rabbi in Mandarin, Florida.",
+      "zh": "1985年，也就是Abe站在他所认为的Adolf Hitler焦尸旁40年后，他接到了来自佛罗里达州曼达林一位拉比的电话。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1443,
+      "speaker": "Alix Spiegel",
+      "en": "At the time, Abe was a real estate developer and the vice mayor of Miami Beach. He was also very active in the movement to keep the memory of the Holocaust alive, so active that the street next to the Holocaust Memorial in Miami is called the Abe Resnick Boulevard.",
+      "zh": "当时，Abe是一名房地产开发商，也是迈阿密海滩的副市长。他还非常积极地投身于铭记大屠杀历史的运动中——积极到迈阿密大屠杀纪念馆旁边的那条街道，就以他的名字命名为Abe Resnick大道。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1457,
+      "speaker": "Alix Spiegel",
+      "en": "So it was only natural for the rabbi to call Abe. Only natural for the rabbi to ask Abe what he thought should be done about the problems presented by Hitler's yacht, the constant traffic, the freak show atmosphere.",
+      "zh": "所以拉比打电话给Abe是再自然不过的事。拉比问Abe，对于Hitler游艇带来的种种问题——川流不息的人群、宛如畸形秀般的氛围——他认为该如何处理，这也是顺理成章。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1469,
+      "speaker": "Alix Spiegel",
+      "en": "Turned out, Abe did have an idea for the boat. And after talking to the rabbi, he flew to Jacksonville to discuss his idea with J.J.",
+      "zh": "结果，Abe还真对这艘船有个主意。和拉比通完电话后，他便飞往杰克逊维尔，去找J.J.商量他的想法。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1477,
+      "speaker": "J.J. Nelson",
+      "en": "Well, he came up and asked me what I wanted to do with it, what did I think about doing with it. I said, well, I'd had some offers.",
+      "zh": "嗯，他过来问我想怎么处理这艘船，我有什么打算。我说，其实已经有人出过价了。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1483,
+      "speaker": "J.J. Nelson",
+      "en": "And we had dinner at my sister's restaurant, Jackie's, the original one on Trout River, and spent the afternoon talking and walking and, you know.",
+      "zh": "然后我们在我姐姐的餐厅Jackie's吃了晚饭，就是特劳特河边上的那家老店，整个下午我们都在散步、聊天，你知道的。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1493,
+      "speaker": "J.J. Nelson",
+      "en": "And he was telling me, you know, what did your daddy do? And I told him he was a seaman, and, you know. And he said, well, what do you think",
+      "zh": "他还问我，你爸爸以前是做什么的？我告诉他我爸爸是个海员，之类的。然后他说，那你觉得……"
+    },
+    {
+      "id": 132,
+      "start_sec": 1500,
+      "speaker": "J.J. Nelson",
+      "en": "he would want this thing? You know, he's a good salesman. He said, what would you... He's dead, don't you think it'd be kind of a disgrace to give this something that represents this much tyranny and horror to the world, and make a shrine out of it?",
+      "zh": "他会想要这东西吗？你知道，他很会做推销。他说，你会怎么想……他已经死了，你不觉得把一个代表了这么多暴政和恐怖的东西送出去，给它建个圣殿，是种耻辱吗？"
+    },
+    {
+      "id": 133,
+      "start_sec": 1514,
+      "speaker": "J.J. Nelson",
+      "en": "And I said, well, you're absolutely right. He said, I think, let me tell you what I'd like to do with it. And he told me.",
+      "zh": "我说，嗯，你说得太对了。他说，我想，让我告诉你我想拿它怎么办。然后他就告诉了我。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1521,
+      "speaker": "Alix Spiegel",
+      "en": "Abe wanted to sink Hitler's yacht in the Miami harbor, to blow it up while a group of Holocaust survivors watched from a boat nearby. He thought this act would provide the survivors with some kind of closure, with a sense that we now lived in a very different world.",
+      "zh": "Abe想把希特勒的游艇沉在迈阿密港，在一群大屠杀幸存者从旁边船上的注视下把它炸毁。他觉得这个举动能给幸存者某种心理上的了结，让他们感受到我们现在生活在一个截然不同的世界里。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1535,
+      "speaker": "Alix Spiegel",
+      "en": "Abe told J.J. he wanted to plan this sinking to coincide with the 50th anniversary of the Voyage of the Damned, when 900 Jewish refugees on board a ship called the St. Louis were denied entrance to the United States and forced to return to Europe.",
+      "zh": "Abe告诉J.J.，他想把这次沉船安排在“被诅咒的航行”50周年纪念日那天。当年，一艘名为“圣路易斯号”的船上载着900名犹太难民，他们被拒绝进入美国，被迫返回欧洲。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1549,
+      "speaker": "Alix Spiegel",
+      "en": "About 700 of the 900 Jewish passengers were slaughtered in concentration camps. And the idea was to collect whatever survivors there were, and maybe some other dignitaries, perhaps even some Nobel Prize winners, and sail them all out to the point in the Miami harbor where the St. Louis had been turned away.",
+      "zh": "这900名犹太乘客中约有700人在集中营被屠杀。他的想法是把还健在的幸存者召集起来，也许还有其他政要，甚至一些诺贝尔奖得主，一起乘船前往当年“圣路易斯号”在迈阿密港被拒之门外的地方。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1565,
+      "speaker": "Alix Spiegel",
+      "en": "At that point, at that point exactly, they would demonstrate to themselves and to anyone else who cared to notice that the tide had certainly changed.",
+      "zh": "就在那个地方，分毫不差地就在那里，他们要向自己以及所有愿意关注的人证明，时代确实已经变了。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1573,
+      "speaker": "Alix Spiegel",
+      "en": "In the words of Abe Resnick, words which were quoted extensively after his meeting with J.J. became public, \"We intend to apply the final solution. We intend to apply the final solution to Hitler's yacht.\"",
+      "zh": "用Abe Resnick的话来说——在他与J.J.的会面公开后，这句话被广泛引用——“我们打算实施最终解决方案。我们打算对希特勒的游艇实施最终解决方案。”"
+    },
+    {
+      "id": 139,
+      "start_sec": 1585,
+      "speaker": "J.J. Nelson",
+      "en": "But it was certainly better to sink that boat off Miami where it'd do some good for some fish to breed and reproduce, than to put it somewhere and make a shrine for a bunch of skinhead Nazis. America, you know, we don't believe in that kind of stuff.",
+      "zh": "但把那艘船沉在迈阿密外海，让鱼群在那里繁殖生长做点好事，肯定比把它放在什么地方给一群光头党纳粹当圣殿要强。在美国，你知道，我们不信那一套。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1599,
+      "speaker": "J.J. Nelson",
+      "en": "So I said, well, that sounds like a good idea to me. He said, well, what do you want to do with it? I said, well, I guess I'll give it to you then. He said, well, you know people's going to be offering you more money now than I want it.",
+      "zh": "所以我说，嗯，我觉得这主意不错。他说，那你想怎么处理它？我说，那我想我就把它送给你吧。他说，嗯，你知道现在会有人出比我更高的价钱来买它。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1611,
+      "speaker": "J.J. Nelson",
+      "en": "I said, do we need a contract? And he said, you shook my hand. I said, yeah. He said, then that's all the contract we need, ain't it? And I said, that's absolutely with me if it's all right with you.",
+      "zh": "我说，我们需要签合同吗？他说，你跟我握过手了。我说，是的。他说，那这就是我们需要的全部合同了，不是吗？我说，只要你觉得没问题，我这边完全没问题。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1622,
+      "speaker": "Jackie Judd",
+      "en": "This is what is left of Adolf Hitler's once glorious yacht: rotting wood, rusted steel, broken glass. It's enough though to remind a concentration camp survivor of Hitler's evils, and to want the boat destroyed.",
+      "zh": "这就是阿道夫·希特勒曾经辉煌的游艇所剩的一切：腐烂的木头、生锈的钢铁、破碎的玻璃。不过，这足以让一位集中营幸存者想起希特勒的罪恶，并想要摧毁这艘船。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1637,
+      "speaker": "Alix Spiegel",
+      "en": "That handshake got a lot of press. Jackie Judd from ABC News did a whole story about it. She explained how Hitler would stroll the decks of the Ostwind with his mistress, Eva Braun, and talked to a couple of hollow-eyed Holocaust survivors who seemed to think that the sinking was a good idea.",
+      "zh": "那次握手引来了大量媒体报道。ABC新闻的Jackie Judd专门为此做了一期报道。她讲述了希特勒当年如何与他的情妇Eva Braun在“东风号”的甲板上漫步，并采访了几位目光空洞的大屠杀幸存者，他们似乎都认为沉船是个好主意。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1652,
+      "speaker": "Alix Spiegel",
+      "en": "Then J.J. got up and shook Abe's hand again. Only this time they did it in front of the cameras. They promised that within the year, Hitler's yacht would be at the bottom of the Miami harbor, nothing more than a playground for interested marine life.",
+      "zh": "接着J.J.站起身，再次握住了Abe的手。只不过这一次，他们是在镜头前握手的。他们承诺在一年之内，希特勒的游艇就会沉入迈阿密港的海底，成为海洋生物嬉戏的乐园。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1666,
+      "speaker": "Alix Spiegel",
+      "en": "And this is when the trouble really began.",
+      "zh": "而麻烦正是从这时真正开始的。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1669,
+      "speaker": "J.J. Nelson",
+      "en": "I wish I'd never seen this boat.",
+      "zh": "我真希望我从来没见过这艘船。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1671,
+      "speaker": "Jackie Judd",
+      "en": "Because so many people, for their own reasons, want a piece of it. It's been burned by those who hate it...",
+      "zh": "因为有太多人出于各自的原因，想要分一杯羹。它曾被憎恨它的人纵火焚烧……"
+    },
+    {
+      "id": 148,
+      "start_sec": 1678,
+      "speaker": "Ira Glass",
+      "en": "Coming up, lawyers, guns and money. Lots and lots of money, neo-Nazi money. In a minute, from Public Radio International, when our program continues.",
+      "zh": "稍后回来，律师、枪支与金钱。大把大把的金钱，新纳粹的钱。一分钟后，来自Public Radio International的节目将继续为您呈现。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1749,
+      "speaker": "Ira Glass",
+      "en": "It's This American Life. I'm Ira Glass. Today we are devoting our entire program to the story of the boat known as Hitler's yacht. Alix Spiegel continues the story.",
+      "zh": "这里是《This American Life》，我是Ira Glass。今天我们整期节目都将讲述这艘被称为“希特勒的游艇”的船的故事。Alix Spiegel继续讲述。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1759,
+      "speaker": "Alix Spiegel",
+      "en": "The market for Hitler and Nazi memorabilia, as far as anyone can tell, is relatively modest, in the millions each year. And what dealers of these materials will tell you is that while a small percentage of their business is Nazi sympathizers, the vast bulk of the market is history buffs, the kind of people who can recite every battle in the Civil War.",
+      "zh": "据大家所知，希特勒和纳粹纪念品的市场规模相对不大，每年大约在数百万美元左右。这些物品的经销商会告诉你，虽然他们的生意中有一小部分客户是纳粹同情者，但市场的绝大多数买家其实是历史迷，就是那种能背出美国内战每一场战役的人。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1778,
+      "speaker": "Alix Spiegel",
+      "en": "Hitler's yacht seemed to capture the imagination of these collectors, and a lot of other people too, particularly after the boat appeared on television alongside Abe, J.J., and Jackie Judd.",
+      "zh": "希特勒的游艇似乎激发了这些收藏家的想象力，也吸引了许多其他人，尤其是在这艘船与Abe、J.J.以及Jackie Judd一同出现在电视上之后。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1789,
+      "speaker": "J.J. Nelson",
+      "en": "After that, people really started sending in letters, telegrams. I've got boxes of them here. Of, well, some wanting to buy it to preserve it, some wanting, thinking it was a good idea...",
+      "zh": "在那之后，人们真的开始寄来信件和电报。我这里有好几箱呢。有的，嗯，有想买下来保存它的，也有人觉得这是个好主意……"
+    },
+    {
+      "id": 153,
+      "start_sec": 1800,
+      "speaker": "J.J. Nelson",
+      "en": "to destroy it. Some thought they ought to burn it right there. And there was threats made in every direction.",
+      "zh": "把它毁掉。有些人觉得应该当场就把它烧了。而且来自四面八方的威胁也接踵而至。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1808,
+      "speaker": "Alix Spiegel",
+      "en": "There were angry letters from historical preservationists, and angrier letters from neo-Nazis.",
+      "zh": "有来自历史文物保护者的愤怒信件，也有来自新纳粹分子更加愤怒的信件。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1813,
+      "speaker": "J.J. Nelson",
+      "en": "You know, they're going to kill you, but they just say that, you know, they... Nazis are spineless anyway. They probably could beat up some old woman or something, but it's not an easy thing to go kill somebody that's prepared.",
+      "zh": "你知道，他们扬言要杀了你，但也就是嘴上说说而已……纳粹分子本来就是群没骨气的家伙。他们或许能欺负欺负老太太什么的，但想杀掉一个有所准备的人，可没那么容易。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1832,
+      "speaker": "Alix Spiegel",
+      "en": "And so J.J. got prepared. He stopped going out at night and refused to meet strangers unless they agreed to meet at his house.",
+      "zh": "于是J.J.做好了准备。他晚上不再出门，也拒绝见陌生人，除非对方同意在他家里见面。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1839,
+      "speaker": "J.J. Nelson",
+      "en": "Well, I just changed a few of my habits. I didn't eat at the same restaurants, I didn't, like I say, go out in the evenings or meet strangers or, and, of course, I had fences, dogs, and security, and, you know, proper firearms myself.",
+      "zh": "嗯，我只是改变了一些习惯。我不再去同一家餐馆吃饭，就像我说的，晚上不出门，也不见陌生人，而且，当然了，我家里装了围栏、养了狗、有安保措施，我自己也备好了趁手的枪支。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1854,
+      "speaker": "Alix Spiegel",
+      "en": "Despite these precautions, there were incidents. One of the windows in J.J.'s house was shot out during a midnight drive-by, and there was a similar attack on his office.",
+      "zh": "尽管采取了这些防范措施，还是出了些事。J.J.家的一扇窗户在午夜被人开车路过时开枪打碎了，他的办公室也遭遇了类似的袭击。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1863,
+      "speaker": "Alix Spiegel",
+      "en": "Because J.J. is J.J., these late-night shootings didn't really make much of an impression. In fact, I first learned about the shootings not from J.J. himself—he forgot to tell me—but from his companion, a woman named Linda he's known since he was a teenager.",
+      "zh": "因为J.J.就是J.J.，这些深夜枪击事件并没有给他留下太深的印象。事实上，我最初得知这些枪击事件并不是从J.J.本人口中——他忘了告诉我——而是从他的伴侣那里听说的，一位名叫Linda的女士，他从十几岁起就认识她了。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1877,
+      "speaker": "Alix Spiegel",
+      "en": "Of course, Linda didn't seem particularly impressed either.",
+      "zh": "当然，Linda似乎也并没有觉得这有什么大不了的。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1881,
+      "speaker": "Linda",
+      "en": "I recall one particular night, someone drove by his office and shot a gun. And I said, \"Small caliber.\"",
+      "zh": "我记得有个晚上，有人开车经过他的办公室，开了一枪。我说：‘小口径的。’"
+    },
+    {
+      "id": 162,
+      "start_sec": 1896,
+      "speaker": "J.J. Nelson",
+      "en": "It was just small caliber, it was a .22. It's, you know, it wasn't no big gun. And that was just, hell, it might have been one of my neighbors, but they, uh, they called up and took credit for it.",
+      "zh": "就是小口径的，点22口径的枪。那不算什么大枪。而且那事儿，见鬼，说不定是我哪个邻居干的呢，不过他们，呃，他们打电话来认领了这事。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1917,
+      "speaker": "J.J. Nelson",
+      "en": "Well, when somebody shoots one of my windows out, I just move my chair over to another spot in the house and board that window up.",
+      "zh": "嗯，要是有人打碎了我家的一扇窗户，我就把椅子挪到屋里另一个地方，然后用木板把那扇窗封上。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1930,
+      "speaker": "Alix Spiegel",
+      "en": "At this point in our story, as events begin to spiral, I'd like to take a moment to point out just how unlikely it is that the Ostwind was actually used by Adolf Hitler.",
+      "zh": "在故事讲到这里、事态开始急转直下之际，我想花点时间指出，Ostwind号当年其实根本不太可能被阿道夫·希特勒使用过。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1940,
+      "speaker": "Alix Spiegel",
+      "en": "Horace Glass, the man who first brought the boat to J.J.'s dock, not only went broke trying to restore the yacht, he also spent over 20 years collecting information about the Ostwind's history. He hunted down newspaper articles, blueprints.",
+      "zh": "Horace Glass，也就是最初把这艘船带到J.J.码头的人，不仅为了修复这艘游艇而倾家荡产，还花了20多年时间收集有关Ostwind号历史的资料。他四处搜寻报纸文章和设计蓝图。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1953,
+      "speaker": "Alix Spiegel",
+      "en": "He even initiated a correspondence with Nazi architect Albert Speer. But the closest he came to proof that the yacht ever felt the weight of Hitler's foot is this.",
+      "zh": "他甚至开始与纳粹建筑师Albert Speer通信。但他能找到的、最接近证明希特勒曾踏足这艘游艇的证据，也仅仅是这样。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1962,
+      "speaker": "Alix Spiegel",
+      "en": "The German shipbuilders who constructed the Ostwind, people who had never met Adolf Hitler themselves, told him that they were told that the boat was very important to the Fuhrer. That's it.",
+      "zh": "建造Ostwind号的德国造船工人们——他们自己从未见过阿道夫·希特勒——告诉他，有人曾对他们说这艘船对元首非常重要。仅此而已。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1974,
+      "speaker": "Alix Spiegel",
+      "en": "And although the Ostwind was built for Olympic yacht racing, almost immediately after its completion, it was painted gray and used in the war effort, mostly hauling stuff back and forth for the German Navy. So it's hard to imagine that it got much use as a pleasure craft.",
+      "zh": "而且尽管Ostwind号是为奥林匹克帆船赛而建，但在完工后几乎立刻就被涂成了灰色，投入了战争，主要是为德国海军来回运送物资。因此很难想象它有多少机会被当作休闲游艇来使用。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1996,
+      "speaker": "Alix Spiegel",
+      "en": "After going through 50 years of newspaper clippings about the Ostwind, I can tell you this. When the boat arrived in America in the 1940s, it was advertised as the yacht of Admiral Karl Donitz, Commander-in-Chief of the German Navy, a claim which was probably also untrue.",
+      "zh": "在翻阅了50年来关于Ostwind号的剪报后，我可以告诉你一件事。当这艘船在20世纪40年代抵达美国时，它被宣传为德国海军总司令Karl Donitz上将的游艇，这一说法恐怕也同样不实。"
+    },
+    {
+      "id": 170,
+      "start_sec": 2011,
+      "speaker": "Alix Spiegel",
+      "en": "Later in the decade, an enterprising Baltimorean dubbed the Ostwind \"the Nazi yacht\" and sold tours to visitors in the Baltimore Harbor. So it wasn't until the 1950s that the Ostwind became known as Hitler's yacht, probably for simple commercial reasons.",
+      "zh": "在那个年代后期，一位很有商业头脑的巴尔的摩人给Ostwind号冠上了“纳粹游艇”的名号，并在巴尔的摩港向游客出售参观门票。所以直到20世纪50年代，Ostwind号才被称为“希特勒的游艇”，这很可能是出于简单的商业原因。"
+    },
+    {
+      "id": 171,
+      "start_sec": 2026,
+      "speaker": "Alix Spiegel",
+      "en": "In light of this evidence that the Ostwind was probably not Hitler's yacht, the events which follow are all the more incredible.",
+      "zh": "考虑到这些证据表明Ostwind号很可能并不是希特勒的游艇，接下来发生的事情就显得更加不可思议了。"
+    },
+    {
+      "id": 172,
+      "start_sec": 2034,
+      "speaker": "Linda",
+      "en": "We started getting inquiries from all over the world. I recall seeing an inquiry from China.",
+      "zh": "我们开始收到来自世界各地的询问。我记得还看到过一封来自中国的询问信。"
+    },
+    {
+      "id": 173,
+      "start_sec": 2041,
+      "speaker": "J.J. Nelson",
+      "en": "Maine, New York, Tallahassee, Alabama, Mexico, New Mexico, Texas. We got big stacks of cards.",
+      "zh": "缅因州、纽约、塔拉哈西、阿拉巴马州、墨西哥、新墨西哥州、得克萨斯州。我们收到了一大摞一大摞的卡片。"
+    },
+    {
+      "id": 174,
+      "start_sec": 2051,
+      "speaker": "Linda",
+      "en": "And it was people who normally, I don't think, had an interest particularly in ships and sailing.",
+      "zh": "而且写信的都是一些平时我觉得对船只和航海并不怎么感兴趣的人。"
+    },
+    {
+      "id": 175,
+      "start_sec": 2061,
+      "speaker": "Alix Spiegel",
+      "en": "Dear Mr. Nelson, I talked with you two weeks ago about the abandoned Ostwind. I'm with a nonprofit group called the Keiki Enrichment Foundation. We put on special programs and events for Hawaii's handicapped children.",
+      "zh": "尊敬的Nelson先生，两周前我曾与您谈起过那艘被遗弃的Ostwind号。我来自一个名为“Keiki Enrichment Foundation”的非营利组织。我们为夏威夷的残障儿童举办特别项目和活动。"
+    },
+    {
+      "id": 176,
+      "start_sec": 2075,
+      "speaker": "Alix Spiegel",
+      "en": "We just had a Christmas event for the Shriners Hospital down the way. There was tons of snow, crushed ice, and a snowman building contest that was really fun.",
+      "zh": "我们刚刚为附近的Shriners医院举办了一场圣诞活动。现场有成吨的雪、碎冰，还有一场特别好玩的堆雪人比赛。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2084,
+      "speaker": "Alix Spiegel",
+      "en": "Anyway, we're a new organization and thought the Ostwind might make an interesting exhibit for the kids. Any idea what you're going to do with the boat? Please advise.",
+      "zh": "总之，我们是一个新成立的组织，觉得Ostwind号或许能成为一个让孩子们感兴趣的展品。您对这艘船有什么打算吗？请告知。"
+    },
+    {
+      "id": 178,
+      "start_sec": 2101,
+      "speaker": "Alix Spiegel",
+      "en": "Dear Mr. Nelson, I realize that my interest in the Ostwind yacht is probably not unique. I'm sure you have plenty of people calling with offers, etc., but please allow me to make a case for myself.",
+      "zh": "尊敬的Nelson先生：我知道我对Ostwind号游艇的兴趣大概算不上独一无二。我敢肯定有很多人打电话给您出价等等，但请允许我为自己争取一下。"
+    },
+    {
+      "id": 179,
+      "start_sec": 2112,
+      "speaker": "Alix Spiegel",
+      "en": "My wish to restore the craft is driven by my need for a project to occupy myself during the long illness I have. I am young, 32, and on Social Security for the rest of my life, so I thought it would be fun to restore a part of history that could otherwise be lost forever.",
+      "zh": "我想修复这艘船，是因为我患了长期疾病，需要找件事来打发时间。我还年轻，今年32岁，余生都要靠社会保障金生活，所以我觉得能修复一段否则就会永远消失的历史，会是一件很有意思的事。"
+    },
+    {
+      "id": 180,
+      "start_sec": 2128,
+      "speaker": "Alix Spiegel",
+      "en": "My funds are low, but regular as clockwork. And I promise I will work very, very hard.",
+      "zh": "我的资金虽然不多，但像钟表一样准时稳定。而且我保证，我会非常非常努力地干活。"
+    },
+    {
+      "id": 181,
+      "start_sec": 2142,
+      "speaker": "Alix Spiegel",
+      "en": "There were other letters, boxes upon boxes of them stored in the mobile home parked behind J.J.'s house. They were from people who couldn't understand what all the fuss was about, or people who thought that the boat should be burned where it stood.",
+      "zh": "还有其他的信件，一箱又一箱地存放在J.J.家后面停着的那辆活动房车里。写信的人有的不明白大家到底在吵什么，有的则认为应该把那艘船就地烧毁。"
+    },
+    {
+      "id": 182,
+      "start_sec": 2154,
+      "speaker": "Alix Spiegel",
+      "en": "Every state, every race, every position and policy was represented. Usually, it was represented emphatically, and the violence of the emotions puzzled J.J.",
+      "zh": "各个州、各个种族、各种立场和主张都有人表达。而且通常都表达得斩钉截铁，那种激烈的情绪让J.J.感到十分困惑。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2164,
+      "speaker": "J.J. Nelson",
+      "en": "I mean, I couldn't see how a rusting relic of a piece of junk boat could mean so much different things to different people. In other words, the Jewish people hated it because it belonged to Adolf Hitler, and they wanted it destroyed and got rid of because of some psychological connection of Hitler.",
+      "zh": "我是说，我实在想不通，一艘生锈的破烂旧船，怎么会对不同的人有这么多不同的意义。换句话说，犹太人恨它，因为它曾经属于Adolf Hitler，因为和Hitler有某种心理上的联系，他们就想把它彻底毁掉。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2185,
+      "speaker": "J.J. Nelson",
+      "en": "And the Nazis and the skinheads looked at it as a shrine, like a holy place. And it was just a, it was just a boat.",
+      "zh": "而纳粹分子和光头党则把它看作圣殿，就像一个圣地一样。可它不过就是，不过就是一艘船而已。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2196,
+      "speaker": "Alix Spiegel",
+      "en": "Then J.J. got another letter, or actually J.J.'s lawyer got another letter. It was from a neo-Nazi group in the Midwest. They wanted to buy the Ostwind.",
+      "zh": "后来J.J.又收到了一封信，或者准确地说，是J.J.的律师收到了一封信。寄信的是中西部的一个新纳粹组织。他们想买下Ostwind号。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2206,
+      "speaker": "J.J. Nelson",
+      "en": "After I had handshook and gave it to Commissioner Resnick on the deck of the boat in front of ABC News, Jackie Judd, they contacted the lawyer and offered a half a million dollars for the boat.",
+      "zh": "在我当着ABC新闻记者Jackie Judd的面，在船甲板上和Resnick专员握手并把船送给他之后，他们联系了我的律师，出价50万美元要买这艘船。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2219,
+      "speaker": "Alix Spiegel",
+      "en": "And what did you think when you heard that?",
+      "zh": "你听到这个消息时是怎么想的？"
+    },
+    {
+      "id": 188,
+      "start_sec": 2221,
+      "speaker": "J.J. Nelson",
+      "en": "Well, a half a million dollars is nice to have, but it wasn't that important. The principle, I think. First of all, I'd already gave the boat to the Jewish people, Resnick, so I couldn't go back on my word.",
+      "zh": "嗯，50万美元固然不错，但没那么重要。我想还是原则问题。首先，我已经把船送给犹太人，送给Resnick了，所以我不能食言。"
+    },
+    {
+      "id": 189,
+      "start_sec": 2236,
+      "speaker": "J.J. Nelson",
+      "en": "And their idea was, 'You didn't sign any papers.' I said, 'No, but I shook hands with the man, and I give him my word.'",
+      "zh": "他们的想法是，“你又没签任何文件。”我说，“是没签，但我跟人家握了手，我向他做出了承诺。”"
+    },
+    {
+      "id": 190,
+      "start_sec": 2248,
+      "speaker": "Alix Spiegel",
+      "en": "But the offer created its own problems. J.J.'s sister Jackie, owner of the original Jackie's restaurant on Trout River, had died a couple summers before when the cigarette she was smoking set fire to her bed.",
+      "zh": "但这个出价也带来了它自己的麻烦。J.J.的姐姐Jackie，也就是特劳特河边最初那家Jackie's餐厅的老板，在几个夏天前去世了，当时她抽的香烟引燃了她的床。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2259,
+      "speaker": "Alix Spiegel",
+      "en": "Her death left the family in debt, a towering mountain of debt, including a sizable bill to the corporate lawyer in charge of her estate. Here's Linda.",
+      "zh": "她的去世让家里债台高筑，欠下了如山一般的债务，其中包括一笔付给负责管理她遗产的公司律师的高额费用。来听听Linda怎么说。"
+    },
+    {
+      "id": 192,
+      "start_sec": 2268,
+      "speaker": "Linda",
+      "en": "The attorney for her estate actually sued him to try to keep him from giving the boat away.",
+      "zh": "管理她遗产的律师居然起诉了他，试图阻止他把船送人。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2278,
+      "speaker": "J.J. Nelson",
+      "en": "Well, he was indignant and mad because I gave away a corporate asset for a half a million dollars for nothing. He said, which was bad business, you know. And I said, 'Well, it's a matter of principle, not so much the money. Of course I could have used the money.'",
+      "zh": "嗯，他很愤慨，也很生气，因为我把一项价值50万美元的公司资产白白送了人。他说这笔买卖太糟糕了。我说，“嗯，这是原则问题，不完全是钱的事。当然，我也用得着这笔钱。”"
+    },
+    {
+      "id": 194,
+      "start_sec": 2293,
+      "speaker": "J.J. Nelson",
+      "en": "But you know, like I said, I'd already gave it to the man, so I couldn't very well, you know, change my mind if I wanted to.",
+      "zh": "但是你知道，就像我说的，我已经把船给人家了，所以就算我想反悔，也不太好改主意了。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2302,
+      "speaker": "Alix Spiegel",
+      "en": "Florida Times-Union, May 31st, 1989. Hitler's yacht was moved by barge from the Trout River to the Intracoastal Waterway during the weekend, and is scheduled to begin its final voyage today.",
+      "zh": "《佛罗里达时报联合报》，1989年5月31日。Hitler的游艇已于周末由驳船从特劳特河移至内陆水道，并定于今日开启它的最后一次航行。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2315,
+      "speaker": "Alix Spiegel",
+      "en": "'Finally,' said Rabbi Gary Perez of Beth Shalom Congregation in Mandarin, 'Hitler's yacht is getting what it deserves.'",
+      "zh": "“终于，”曼达林地区Beth Shalom犹太教会的拉比Gary Perez说，“Hitler的游艇得到了它应有的下场。”"
+    },
+    {
+      "id": 197,
+      "start_sec": 2324,
+      "speaker": "J.J. Nelson",
+      "en": "When the boat was being transported to Miami by barge, they had threats like at St. Augustine, there's a narrow bridge at 210, and some people called and said they were going to blow it up. And people on the boat was watching for it. It never stopped, it just went day and night straight through in the waterway.",
+      "zh": "当驳船把这艘船运往迈阿密时，他们收到了威胁，比如在圣奥古斯丁，210号公路那边有座窄桥，有人打电话说要把船炸掉。船上的人一路都在戒备。船一直没停，日夜兼程地穿过内陆水道。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2349,
+      "speaker": "J.J. Nelson",
+      "en": "My lawyer was calling every 15 minutes when the boat was going down the river telling me I was making a terrible mistake, and I wouldn't have a pot or a window when he got through.",
+      "zh": "船顺流而下的时候，我的律师每隔15分钟就打一次电话，告诉我我犯了个大错，等他跟我算完账，我就会穷得连口锅、连扇窗户都剩不下了。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2365,
+      "speaker": "Alix Spiegel",
+      "en": "On June 4th, 1989, over a hundred people, including 27 survivors of the Voyage of the Damned, boarded a Princess Line cruiser to witness the sinking of the Ostwind yacht. As an airplane passed overhead towing a sign branded with the words 'Never Again,' the cruiser set sail.",
+      "zh": "1989年6月4日，一百多人，其中包括27名“苦海余生”航程的幸存者，登上了公主邮轮公司的一艘游船，见证Ostwind号游艇的沉没。当一架拖着写有“永不重演”字样横幅的飞机从头顶飞过时，游船起航了。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2383,
+      "speaker": "Alix Spiegel",
+      "en": "Rabbi Barry Konovitch of the Aventura Turnberry Jewish Center in Miami was at the sinking of the yacht, was in fact one of the event's organizers. He says that the cruiser trolled back and forth in the harbor for about an hour before the sinking. They wanted to give the survivors time to absorb the meaning of the day.",
+      "zh": "迈阿密Aventura Turnberry犹太中心的拉比Barry Konovitch当时就在沉船现场，事实上他还是这次活动的组织者之一。他说，在沉船前，游船在海港里来回缓行了大约一个小时。他们想给幸存者们留出时间，去体会这一天的意义。"
+    },
+    {
+      "id": 201,
+      "start_sec": 2400,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "Then we came to the point where the yacht hove into view, and there was an announcement on the loudspeaker by the captain what was about to happen, that everybody should go out on deck.",
+      "zh": "接着我们开到了能看见那艘游艇的地方，船长通过广播宣布了即将发生的事情，让大家到甲板上去。"
+    },
+    {
+      "id": 202,
+      "start_sec": 2409,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "And all of a sudden there was a tremendous quiet that settled over the boat. Nobody said a word. And I must tell you that when the moment came for the yacht to be observed and then sunk, one person turned around and then another person turned around, and the entire deck just turned their backs on the ship.",
+      "zh": "突然之间，整艘船陷入了一片极度的寂静，没人说一句话。我必须告诉你，当游艇即将被大家注视并沉没的那一刻，一个人转过身去，接着又一个人转过身去，最后甲板上的所有人全都背对着那艘船。"
+    },
+    {
+      "id": 203,
+      "start_sec": 2428,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "They didn't even want to look at it, as a symbolic gesture.",
+      "zh": "他们甚至都不想看它一眼，以此作为一种象征性的姿态。"
+    },
+    {
+      "id": 204,
+      "start_sec": 2431,
+      "speaker": "Alix Spiegel",
+      "en": "Before the ship went down?",
+      "zh": "在船沉下去之前吗？"
+    },
+    {
+      "id": 205,
+      "start_sec": 2433,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "As it was about to go down. And I don't remember any cheering. I just remember the silence.",
+      "zh": "就在它即将沉没的时候。我不记得有任何欢呼声，我只记得那片寂静。"
+    },
+    {
+      "id": 206,
+      "start_sec": 2451,
+      "speaker": "Alix Spiegel",
+      "en": "And why do you think that they did that?",
+      "zh": "你觉得他们为什么会那样做？"
+    },
+    {
+      "id": 207,
+      "start_sec": 2455,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "Well, they wanted to demonstrate rather graphically their revulsion at the Nazis and at Nazism, and this was the symbol that represented Nazism to them at that moment.",
+      "zh": "嗯，他们想非常直观地表达对纳粹和纳粹主义的厌恶，而这艘船在那一刻就是他们眼中纳粹主义的象征。"
+    },
+    {
+      "id": 208,
+      "start_sec": 2468,
+      "speaker": "Alix Spiegel",
+      "en": "And it wasn't choreographed or anything?",
+      "zh": "这并不是事先排练好的，对吗？"
+    },
+    {
+      "id": 209,
+      "start_sec": 2470,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "Not at all. It was just an amazing thing, spontaneous.",
+      "zh": "完全不是。那真是太令人震撼了，完全是自发的。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2473,
+      "speaker": "Alix Spiegel",
+      "en": "Spontaneous disgust.",
+      "zh": "自发的厌恶。"
+    },
+    {
+      "id": 211,
+      "start_sec": 2474,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "id": 212,
+      "start_sec": 2484,
+      "speaker": "Alix Spiegel",
+      "en": "Abe Resnick died in 1998, but I talked to his son, Jimmy Resnick, who attended the ceremony with his mother.",
+      "zh": "Abe Resnick于1998年去世，但我采访了他的儿子Jimmy Resnick，他当时和母亲一起参加了那场仪式。"
+    },
+    {
+      "id": 213,
+      "start_sec": 2491,
+      "speaker": "Jimmy Resnick",
+      "en": "It sank, and everybody threw flowers or lilies or whatever into the ocean, and everybody started screaming. And I believe then we went into a rendition of, I believe if I'm not mistaken, the Hatikvah and then the national anthem.",
+      "zh": "船沉了下去，每个人都往海里抛撒鲜花、百合花什么的，大家都开始呐喊。我记得接着我们唱起了……如果我没记错的话，是《希望之歌》，然后是国歌。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2506,
+      "speaker": "Jimmy Resnick",
+      "en": "And people started to sing and started to hug each other, and it was very touching, very, very touching.",
+      "zh": "大家开始唱歌，开始互相拥抱，那场面非常感人，真的非常感人。"
+    },
+    {
+      "id": 215,
+      "start_sec": 2512,
+      "speaker": "Alix Spiegel",
+      "en": "J.J., whose travel arrangements and suite at the Fontainebleau Hotel in Miami were provided free of charge, says he enjoyed his afternoon with the survivors. He was the hero, the man who had made the right choice.",
+      "zh": "J.J.在迈阿密的行程安排以及枫丹白露酒店的套房都是免费提供的，他说他和幸存者们度过了一个愉快的下午。他是英雄，是那个做出了正确选择的人。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2524,
+      "speaker": "J.J. Nelson",
+      "en": "They was thanking me and telling me I did the right thing, and there should be more people like me that had put principle before money. Of course, I was crying out of one eye and laughing out of the other, so, you know.",
+      "zh": "他们一直在感谢我，告诉我我做了件正确的事，还说应该有更多像我这样把原则看得比钱重的人。当然了，我是一只眼睛在哭，另一只眼睛在笑，你懂的。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2536,
+      "speaker": "Alix Spiegel",
+      "en": "What do you mean by that?",
+      "zh": "你这话是什么意思？"
+    },
+    {
+      "id": 218,
+      "start_sec": 2537,
+      "speaker": "J.J. Nelson",
+      "en": "Well, you know, there's $500,000 going down the pipe there. And you know, you always have second thoughts even though I wouldn't have took the money, but it was, you know, something to think of when somebody's reminding you every hour.",
+      "zh": "哎呀，你知道，那可是50万美元打了水漂啊。而且你知道，人总会忍不住胡思乱想，虽然我肯定不会拿那笔钱，但每小时都有人在旁边提醒你，你难免还是会琢磨这事儿。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2557,
+      "speaker": "Alix Spiegel",
+      "en": "Abe Resnick also, apparently, enjoyed the day. His son Jimmy says he was elated.",
+      "zh": "Abe Resnick显然也很享受那一天。他的儿子Jimmy说他当时欣喜若狂。"
+    },
+    {
+      "id": 220,
+      "start_sec": 2561,
+      "speaker": "Jimmy Resnick",
+      "en": "I remember vividly what my father had said and what everybody had said was, 'This will finally be the end of it. After this, that's it. Nothing will come back to haunt us.'",
+      "zh": "我清楚地记得我父亲当时说的话，也是大家都在说的话：“这下终于彻底结束了。这之后，就彻底翻篇了。再也不会有什么事回来纠缠我们了。”"
+    },
+    {
+      "id": 221,
+      "start_sec": 2589,
+      "speaker": "Alix Spiegel",
+      "en": "As I said, I went down to Jacksonville to visit J.J., and we spent two days in his truck driving around. There was no particular plan to our driving. I had mentioned that I wanted a tour of the city, and so J.J. gave me one.",
+      "zh": "就像我之前说的，我去了杰克逊维尔拜访J.J.，我们在他的卡车里待了两天，四处兜风。我们开车并没有什么特别的计划。我提过我想逛逛这座城市，于是J.J.就带我转了转。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2602,
+      "speaker": "Alix Spiegel",
+      "en": "He showed me the north side of town, where rich people lived in Spanish mansions with water views. Then he drove me down to the neighborhood where the Ostwind had spent its last days, to the dock he didn't own anymore.",
+      "zh": "他带我看了城北，那里的富人住在能看海景的西班牙式豪宅里。接着他又开车带我去了Ostwind号度过最后时光的那个街区，去了那个他已经不再拥有的码头。"
+    },
+    {
+      "id": 223,
+      "start_sec": 2614,
+      "speaker": "Alix Spiegel",
+      "en": "Over the 12 years since the sinking, a lot had changed. J.J.'s house had burned down, and the popular seafood restaurant his sister had owned was closed and just beginning to crumble.",
+      "zh": "沉船后的12年里，很多事情都变了。J.J.的房子被烧毁了，他姐姐经营的那家备受欢迎的海鲜餐厅也关门了，正开始破败。"
+    },
+    {
+      "id": 224,
+      "start_sec": 2624,
+      "speaker": "Alix Spiegel",
+      "en": "J.J. pulled into the lot next to his old place, a small junkyard filled with rusted cars and boats of all shapes and sizes. There was a little girl playing in the yard, dragging a long jump rope back and forth in the dust.",
+      "zh": "J.J.把车开进了他旧址旁边的空地，那是一个小小的废品场，堆满了生锈的汽车和各种形状尺寸的船只。有个小女孩在院子里玩耍，拖着一根长跳绳在尘土里来回走动。"
+    },
+    {
+      "id": 225,
+      "start_sec": 2636,
+      "speaker": "Alix Spiegel",
+      "en": "There was also a man who looked like her father, 30, maybe 35, with his jeans hanging low on his body and his hands covered in boat grease. J.J. pulled alongside this man and rolled down his window.",
+      "zh": "那里还有一个看起来像是她父亲的男人，大概30到35岁，牛仔裤松松垮垮地挂在身上，双手沾满了船用润滑脂。J.J.把车停在这个男人旁边，摇下了车窗。"
+    },
+    {
+      "id": 226,
+      "start_sec": 2648,
+      "speaker": "J.J. Nelson",
+      "en": "I want to pull over on the other side where the fire station is going to be built, showing the lady some of this stuff.",
+      "zh": "我想把车停到对面那边，就是以后要建消防站的地方，给这位女士看看这儿的一些东西。"
+    },
+    {
+      "id": 227,
+      "start_sec": 2653,
+      "speaker": "Jacksonville Neighbor",
+      "en": "Uh-huh, okay.",
+      "zh": "嗯哼，好啊。"
+    },
+    {
+      "id": 228,
+      "start_sec": 2654,
+      "speaker": "J.J. Nelson",
+      "en": "You don't mind?",
+      "zh": "你不介意吧？"
+    },
+    {
+      "id": 229,
+      "start_sec": 2655,
+      "speaker": "Alix Spiegel",
+      "en": "Soon, J.J. and the man fell to talking, about the weather, about nothing in particular. Then J.J. mentioned that he used to own the next lot, and the man nodded his head. He said he remembered J.J. and mentioned the boat that used to sit in the yard.",
+      "zh": "很快，J.J.和那个男人聊了起来，聊天气，聊些有的没的。接着J.J.提到他以前拥有隔壁那块地，男人点了点头。他说他记得J.J.，还提起了以前停在院子里的那艘船。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2668,
+      "speaker": "Alix Spiegel",
+      "en": "You remember that boat? Hitler's... Hitler's yacht?",
+      "zh": "你记得那艘船？希特勒的……希特勒的游艇？"
+    },
+    {
+      "id": 231,
+      "start_sec": 2672,
+      "speaker": "Jacksonville Neighbor",
+      "en": "Yeah, yeah, I got a piece of wood off of it.",
+      "zh": "对，对，我从上面弄了一块木头下来。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2674,
+      "speaker": "J.J. Nelson",
+      "en": "Oh, you're one of them thieves!",
+      "zh": "哦，原来你也是那些小偷之一啊！"
+    },
+    {
+      "id": 233,
+      "start_sec": 2675,
+      "speaker": "Jacksonville Neighbor",
+      "en": "No, you gave it to me!",
+      "zh": "不是，是你送给我的！"
+    },
+    {
+      "id": 234,
+      "start_sec": 2679,
+      "speaker": "Alix Spiegel",
+      "en": "The man said he took the wood in the Ostwind's last days, when its death was all but certain. He said by the time he got to it, most of the interesting stuff, the portholes for example, had already been stripped away by more enterprising souvenir hunters, and he had grabbed what he could.",
+      "zh": "那个男人说，他是在Ostwind号生命的最后几天里拿走那块木头的，当时这艘船几乎已经注定要沉没了。他说等他过去的时候，大部分有意思的东西——比如舷窗——已经被那些手脚更快的纪念品猎人拆走了，他只能抓到什么拿什么。"
+    },
+    {
+      "id": 235,
+      "start_sec": 2694,
+      "speaker": "Jacksonville Neighbor",
+      "en": "You know, it was just Hitler's boat over there and everybody kind of wanted a piece of it, so I went over and got...",
+      "zh": "你知道，那可是希特勒的船，就停在那边，大家都想弄点纪念品，所以我就过去拿了……"
+    },
+    {
+      "id": 236,
+      "start_sec": 2700,
+      "speaker": "Jacksonville Neighbor",
+      "en": "me my piece of it, a piece of teak off the deck.",
+      "zh": "……拿了属于我的那一块，就是甲板上的一块柚木。"
+    },
+    {
+      "id": 237,
+      "start_sec": 2702,
+      "speaker": "Alix Spiegel",
+      "en": "Where do you keep the little piece of teak now, do you know?",
+      "zh": "那块小柚木你现在放哪儿了，还记得吗？"
+    },
+    {
+      "id": 238,
+      "start_sec": 2705,
+      "speaker": "Jacksonville Neighbor",
+      "en": "I think it's in the trunk of that car right there.",
+      "zh": "我记得就在那辆车的后备箱里。"
+    },
+    {
+      "id": 239,
+      "start_sec": 2708,
+      "speaker": "Alix Spiegel",
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "id": 240,
+      "start_sec": 2709,
+      "speaker": "Jacksonville Neighbor",
+      "en": "Yeah, I think so.",
+      "zh": "对，应该是。"
+    },
+    {
+      "id": 241,
+      "start_sec": 2710,
+      "speaker": "Alix Spiegel",
+      "en": "Can we see it?",
+      "zh": "能给我们看看吗？"
+    },
+    {
+      "id": 242,
+      "start_sec": 2714,
+      "speaker": "Jacksonville Neighbor",
+      "en": "If I can get my trunk open, you can see the, um...",
+      "zh": "要是我能把后备箱打开，你们就能看到那个……"
+    },
+    {
+      "id": 243,
+      "start_sec": 2716,
+      "speaker": "J.J. Nelson",
+      "en": "Which one are you in?",
+      "zh": "你开的是哪辆车？"
+    },
+    {
+      "id": 244,
+      "start_sec": 2717,
+      "speaker": "Jacksonville Neighbor",
+      "en": "I'm in that little Mustang. The lock's broke on it. But it might be lying in the back. Do you want me to look?",
+      "zh": "我开的是那辆小Mustang，车锁坏了。不过它可能就躺在后座上。要我帮你找找看吗？"
+    },
+    {
+      "id": 245,
+      "start_sec": 2722,
+      "speaker": "Alix Spiegel",
+      "en": "Yeah, you will, this is a story, Al.",
+      "zh": "好啊，找找看，这可是个好故事。"
+    },
+    {
+      "id": 246,
+      "start_sec": 2731,
+      "speaker": "Alix Spiegel",
+      "en": "The teak wasn't in the back seat. It was in the trunk and there was no way to get it out, but I didn't mind much.",
+      "zh": "那块柚木不在后座上，而是在后备箱里，根本拿不出来，不过我倒也不怎么介意。"
+    },
+    {
+      "id": 247,
+      "start_sec": 2737,
+      "speaker": "Alix Spiegel",
+      "en": "At the time, I thought this was just a pretty piece of coincidence, some dumb luck without any real significance. Kind of funny, actually. I didn't realize it was the beginning of a pattern.",
+      "zh": "当时我以为这不过是个挺有意思的巧合，纯属瞎猫碰上死耗子，没什么特别的意义，甚至还有点搞笑。我当时还没意识到，这其实是一系列规律的开端。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2747,
+      "speaker": "Alix Spiegel",
+      "en": "That at almost every stop in Jacksonville, we would find some remnant or echo of Hitler's yacht, stored away in car trunks or kitchen cabinets, wrapped in cloth and laid carefully alongside family silver.",
+      "zh": "在杰克逊维尔，几乎我们去的每一站，都能发现希特勒游艇的某种残片或回响——它们被塞在汽车后备箱或厨房橱柜里，用布包着，小心翼翼地和传家银器放在一起。"
+    },
+    {
+      "id": 249,
+      "start_sec": 2760,
+      "speaker": "Alix Spiegel",
+      "en": "After the man in the boat yard, there was Howard, a wrinkled old man who showed me the wood from the deck of the Ostwind he'd stored in one of his outbuildings.",
+      "zh": "见过修船厂的那个人之后，我们又见了Howard。他是个满脸皱纹的老人，给我看了他存放在一间附属小屋里的Ostwind号甲板木料。"
+    },
+    {
+      "id": 250,
+      "start_sec": 2767,
+      "speaker": "Alix Spiegel",
+      "en": "He told me he didn't believe that Hitler was ever on the boat, but had decided to keep the wood anyway. After Howard, there was Walter.",
+      "zh": "他告诉我，他不相信希特勒曾经上过那艘船，但还是决定把木头留下来。见过Howard之后，我们又去见了Walter。"
+    },
+    {
+      "id": 251,
+      "start_sec": 2775,
+      "speaker": "Walter",
+      "en": "Hey, hey. How you doing?",
+      "zh": "嘿，嘿。近来可好？"
+    },
+    {
+      "id": 252,
+      "start_sec": 2778,
+      "speaker": "J.J. Nelson",
+      "en": "Doing all right, how you?",
+      "zh": "挺好的，你呢？"
+    },
+    {
+      "id": 253,
+      "start_sec": 2779,
+      "speaker": "Alix Spiegel",
+      "en": "J.J. and Walter had known each other for a long time, ever since Walter was a kid and worked on J.J.'s dock. When we drove up he was out front, draining the oil from a car parked in his driveway.",
+      "zh": "J.J.和Walter认识很久了，从Walter还是个孩子、在J.J.的码头打工那会儿就认识。我们开车过去时，他正在前院给停在车道上的一辆车放机油。"
+    },
+    {
+      "id": 254,
+      "start_sec": 2789,
+      "speaker": "Alix Spiegel",
+      "en": "But as soon as he spied us, he marched out to the street and asked me what I was doing with a tape recorder in my lap. When I told him I was talking to people about Hitler's yacht, he smiled and said he had a funny story about that.",
+      "zh": "但他一看见我们，就大步走到街上，问我腿上放个录音机是要干嘛。当我告诉他我在找人聊希特勒游艇的事时，他笑了，说自己正好有个关于那艘船的趣事。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2800,
+      "speaker": "Walter",
+      "en": "Yeah, I went to a garage sale, I guess about maybe a month ago, and the strangest thing happened at the garage sale. I noticed this dish sitting up there.",
+      "zh": "对，大概一个月前吧，我去逛了个庭院旧货甩卖，结果遇到了最离奇的事。我注意到上面摆着这么个盘子。"
+    },
+    {
+      "id": 256,
+      "start_sec": 2809,
+      "speaker": "J.J. Nelson",
+      "en": "Oh yeah, you were going to give me that.",
+      "zh": "哦对，你当时还说要送给我来着。"
+    },
+    {
+      "id": 257,
+      "start_sec": 2811,
+      "speaker": "Walter",
+      "en": "And the guy said, 'I cannot tell you who owned the dish, but it came off the Ostwind.' The lady that donated to the church, the particular item, her dad worked on the Ostwind as one of Hitler's servants.",
+      "zh": "那人说：‘我不能告诉你这盘子原先是谁的，但它是从Ostwind号上拿下来的。’把这件东西捐给教堂的那位女士，她爸爸当年就在Ostwind号上给希特勒当仆人。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2825,
+      "speaker": "J.J. Nelson",
+      "en": "Did you get the dish?",
+      "zh": "那你把盘子买下来了吗？"
+    },
+    {
+      "id": 259,
+      "start_sec": 2826,
+      "speaker": "Walter",
+      "en": "I've got the dish, but I'm hanging on to it.",
+      "zh": "买下来了，不过我自己留着呢。"
+    },
+    {
+      "id": 260,
+      "start_sec": 2831,
+      "speaker": "J.J. Nelson",
+      "en": "I forgot he told me about that.",
+      "zh": "我差点忘了他跟我说过这事。"
+    },
+    {
+      "id": 261,
+      "start_sec": 2833,
+      "speaker": "Alix Spiegel",
+      "en": "Walter disappeared into the house and returned carrying a small bowl. It had a top with a decorated handle and a trim of braided metal, a dirty yellowish color.",
+      "zh": "Walter转身进了屋，出来时手里端着一个小碗。碗上有个带装饰提手的盖子，镶着一圈编织金属边，颜色呈一种脏兮兮的微黄色。"
+    },
+    {
+      "id": 262,
+      "start_sec": 2842,
+      "speaker": "Walter",
+      "en": "That's gold and that's gold. To check the authenticity—the, uh, what do you call it?",
+      "zh": "这儿是金的，那儿也是金的。为了验明正身——那个，呃，叫什么来着？"
+    },
+    {
+      "id": 263,
+      "start_sec": 2850,
+      "speaker": "Walter",
+      "en": "I went ahead and put acid, because gold will not deteriorate under acid. If it's fake gold, the acid will eat it up. But this right here, I put acid on that and that, sulfuric acid, nothing happened.",
+      "zh": "我就直接滴了酸上去，因为真金不怕酸腐蚀。如果是假金子，酸就会把它蚀掉。但你看这儿，我在这儿和那儿都滴了硫酸，一点反应都没有。"
+    },
+    {
+      "id": 264,
+      "start_sec": 2864,
+      "speaker": "Alix Spiegel",
+      "en": "Walter held the bowl up with both hands so we could get a good look at it. It twinkled and shimmered a little in the late afternoon light, and it was clear from the proud way he held it high in the air that Walter believed the dish was authentic.",
+      "zh": "Walter用双手把碗举起来，好让我们看个清楚。它在傍晚的阳光下微微闪烁着光芒。从他高高举起它时那副自豪的神情就能看出，Walter坚信这个盘子是真品。"
+    },
+    {
+      "id": 265,
+      "start_sec": 2876,
+      "speaker": "Alix Spiegel",
+      "en": "I, on the other hand, wasn't so sure. Especially after he told me he had only paid $3 for it.",
+      "zh": "而我呢，就没那么确定了。尤其是当他告诉我，他只花了3美元就买下来之后。"
+    },
+    {
+      "id": 266,
+      "start_sec": 2882,
+      "speaker": "Walter",
+      "en": "But I was going to have it checked out to see if it was authentic, but I have all ideas it's authentic.",
+      "zh": "不过我原本还打算找人鉴定一下是不是真品，但我心里觉得它八成是真的。"
+    },
+    {
+      "id": 267,
+      "start_sec": 2886,
+      "speaker": "J.J. Nelson",
+      "en": "Yeah, yeah, that braid is on all his stuff.",
+      "zh": "对，对，他所有东西上都有这种编织花纹。"
+    },
+    {
+      "id": 268,
+      "start_sec": 2888,
+      "speaker": "Walter",
+      "en": "See the, um, thing on the back? I was going to take it to an antique dealer and see what he said about it.",
+      "zh": "看到背面那个，呃，印记了吗？我本来想拿去给古董商看看，听听他怎么说。"
+    },
+    {
+      "id": 269,
+      "start_sec": 2904,
+      "speaker": "Alix Spiegel",
+      "en": "After four months of research, I called Rabbi Konovitch, the man who helped Abe Resnick organize the sinking of the Ostwind, and told him I believed that Hitler's yacht was a fraud.",
+      "zh": "经过四个月的调查，我给Rabbi Konovitch打了电话——就是当年协助Abe Resnick组织击沉Ostwind号的那位拉比——我告诉他，我认为所谓的“希特勒游艇”其实是个骗局。"
+    },
+    {
+      "id": 270,
+      "start_sec": 2914,
+      "speaker": "Alix Spiegel",
+      "en": "I explained the boat's history and made clear I thought that the Ostwind had gotten the name Hitler's Yacht because one of its owners realized the name would add to its mystique and value.",
+      "zh": "我向他解释了这艘船的历史，并明确表示，我认为Ostwind号之所以被称为“希特勒游艇”，是因为它的某一任船主意识到这个名号能增加船的神秘感和价值。"
+    },
+    {
+      "id": 271,
+      "start_sec": 2924,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "I see. Interesting.",
+      "zh": "我明白了。很有意思。"
+    },
+    {
+      "id": 272,
+      "start_sec": 2926,
+      "speaker": "Alix Spiegel",
+      "en": "So my question for you is, does that change your feelings about whether or not the yacht should have been sunk?",
+      "zh": "所以我想问您的是，这会改变您对“这艘游艇该不该被击沉”的看法吗？"
+    },
+    {
+      "id": 273,
+      "start_sec": 2932,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "Not at all, because it was merely a symbol to begin with.",
+      "zh": "完全不会，因为它打一开始就只是一个象征。"
+    },
+    {
+      "id": 274,
+      "start_sec": 2936,
+      "speaker": "Alix Spiegel",
+      "en": "Hmm. Can you expand on that a little bit?",
+      "zh": "嗯，您能稍微展开说说吗？"
+    },
+    {
+      "id": 275,
+      "start_sec": 2938,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "Well, as you know, a symbol is very powerful. It doesn't make any difference whether it's historically valid, as long as it's a symbol. So for the setting, for the moment, that symbolized Hitler's regime and its destruction.",
+      "zh": "嗯，正如你所知，象征的力量是非常强大的。它在历史上是否属实并不重要，只要它是一个象征就够了。因此在那个场合、那个时刻，它象征的就是希特勒政权及其覆灭。"
+    },
+    {
+      "id": 276,
+      "start_sec": 2954,
+      "speaker": "Alix Spiegel",
+      "en": "I'd expected a different reaction. Anger or disbelief, or outrage that the survivors had been duped, perhaps even some kind of remorse.",
+      "zh": "我原本以为他会有不一样的反应——愤怒、难以置信，或者因为大屠杀幸存者被蒙骗而感到义愤，甚至可能会有一丝懊悔。"
+    },
+    {
+      "id": 277,
+      "start_sec": 2962,
+      "speaker": "Alix Spiegel",
+      "en": "I certainly didn't expect amusement and indifference. Didn't expect the rabbi wouldn't care, but he was unequivocal. It didn't make any difference to him that the yacht wasn't real.",
+      "zh": "我万万没想到他会觉得有趣又无所谓，没想到这位拉比根本不在乎。但他的态度非常明确：这艘游艇是不是真的，对他来说毫无区别。"
+    },
+    {
+      "id": 278,
+      "start_sec": 2972,
+      "speaker": "Alix Spiegel",
+      "en": "The point after all, was that the yacht had become a gathering ground for Hitler lovers and misdirected neo-Nazis. Once these people embraced the fantasy of Hitler's yacht, there was no turning back.",
+      "zh": "毕竟关键在于，这艘游艇已经成了希特勒崇拜者和误入歧途的新纳粹分子的聚集地。一旦这些人沉浸在“希特勒游艇”的幻想中，就没有回头路了。"
+    },
+    {
+      "id": 279,
+      "start_sec": 2982,
+      "speaker": "Alix Spiegel",
+      "en": "The Ostwind would be sunk, and its sinking as meaningful as if it were the real thing.",
+      "zh": "Ostwind号注定要被击沉，而它的沉没，其意义与击沉真正的希特勒游艇别无二致。"
+    },
+    {
+      "id": 280,
+      "start_sec": 2987,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "There's a biblical injunction about destroying entirely evil. Because if you don't, it comes back to haunt you.",
+      "zh": "圣经里有一条戒律，说的是要彻底毁灭邪恶。因为如果你不这么做，它就会卷土重来，继续缠绕着你。"
+    },
+    {
+      "id": 281,
+      "start_sec": 2994,
+      "speaker": "Alix Spiegel",
+      "en": "The rabbi told me that he thought that all Nazi materials, real or fake, should meet the same end as Hitler's yacht.",
+      "zh": "拉比告诉我，他认为所有纳粹相关的物品，无论真假，都应该落得和希特勒游艇一样的下场。"
+    },
+    {
+      "id": 282,
+      "start_sec": 3000,
+      "speaker": "Alix Spiegel",
+      "en": "He suggested that I read the biblical story of the Amalekites. He thought it might give me some perspective.",
+      "zh": "他建议我读一读圣经里关于亚玛力人的故事。他觉得这或许能给我带来一些启发。"
+    },
+    {
+      "id": 283,
+      "start_sec": 3006,
+      "speaker": "Alix Spiegel",
+      "en": "Like the Nazis, the Amalekites sought the eradication and enslavement of the Jewish people. They met often in the open desert for battle, and when the Israelites won one of these fights, there was an absolute rule governing their behavior.",
+      "zh": "就像纳粹一样，亚玛力人企图灭绝并奴役犹太民族。双方经常在开阔的沙漠中交战，而每当以色列人打赢一场仗，他们都必须遵守一条绝对的铁律。"
+    },
+    {
+      "id": 284,
+      "start_sec": 3018,
+      "speaker": "Alix Spiegel",
+      "en": "They were instructed to obliterate any and all items which might have been captured in the heat of battle. Everything. Trinkets, jewelry, gold, silver.",
+      "zh": "他们奉命彻底销毁在激战中缴获的一切物品。所有东西——小饰品、珠宝、黄金、白银。"
+    },
+    {
+      "id": 285,
+      "start_sec": 3027,
+      "speaker": "Alix Spiegel",
+      "en": "Anything that the Amalekites revered was to be destroyed, even if its acquisition might profit the Jewish victors or help them in their future battles.",
+      "zh": "凡是亚玛力人所珍视的东西都必须毁掉，哪怕把这些东西留下来能让获胜的犹太人获利，或者在未来的战斗中派上用场，也绝不能留。"
+    },
+    {
+      "id": 286,
+      "start_sec": 3036,
+      "speaker": "Rabbi Barry Konovitch",
+      "en": "I think it's like touching poison. It has to rub off on you, either consciously or unconsciously. That's dangerous.",
+      "zh": "我觉得这就像触碰毒药一样。它总会不知不觉地沾染到你身上，无论你是有意还是无意。这很危险。"
+    },
+    {
+      "id": 287,
+      "start_sec": 3050,
+      "speaker": "Alix Spiegel",
+      "en": "So after I talked to the rabbi, I called Walter back. I wanted to see if he was being poisoned by evil, corrupted by the presence of the $3 bowl he stored on the shelf in his bedroom.",
+      "zh": "于是，在和拉比聊完之后，我又给Walter回了电话。我想看看他是不是正在被邪恶毒害，是不是被他卧室架子上那个3美元买来的碗所腐蚀。"
+    },
+    {
+      "id": 288,
+      "start_sec": 3060,
+      "speaker": "Alix Spiegel",
+      "en": "I asked Walter why he wanted the dish, if it was simply the drama of celebrity which excited him, any celebrity, or if his interest was more specific, if there was something about Hitler in particular.",
+      "zh": "我问Walter为什么想要那个碗，是不是仅仅因为名人效应让他觉得刺激——不管是哪位名人——还是说他的兴趣更有针对性，特别在于希特勒这个人。"
+    },
+    {
+      "id": 289,
+      "start_sec": 3072,
+      "speaker": "Alix Spiegel",
+      "en": "Do you think that you'd rather have a dish from Hitler or from John F. Kennedy?",
+      "zh": "你觉得你更想要希特勒的碗，还是约翰·肯尼迪的碗？"
+    },
+    {
+      "id": 290,
+      "start_sec": 3080,
+      "speaker": "Walter",
+      "en": "Oh boy. Well, I think you'd get more value out of the one that Hitler had, as far as the monetary value.",
+      "zh": "哎呀。嗯，我觉得就经济价值而言，希特勒用过的那个会更值钱。"
+    },
+    {
+      "id": 291,
+      "start_sec": 3087,
+      "speaker": "Alix Spiegel",
+      "en": "How about, um, would you rather have a dish from Hitler or from FDR?",
+      "zh": "那……你更想要希特勒的碗，还是富兰克林·罗斯福的碗？"
+    },
+    {
+      "id": 292,
+      "start_sec": 3093,
+      "speaker": "Walter",
+      "en": "Oh boy. I think I'd rather have it from Hitler, to be honest with you. FDR wasn't all that wise. Hitler was a pretty smart guy. You know, Einstein and him were side by side with intelligence, I believe.",
+      "zh": "哎呀。老实跟你说，我还是更想要希特勒的。罗斯福也没那么英明。希特勒倒是个挺聪明的人。你知道，我觉得他和爱因斯坦在智商上是不相上下的。"
+    },
+    {
+      "id": 293,
+      "start_sec": 3105,
+      "speaker": "Alix Spiegel",
+      "en": "Um, I got one more of these questions. Would you rather have a dish from Churchill or from Hitler?",
+      "zh": "嗯，我还有一个类似的问题。你更想要丘吉尔的碗，还是希特勒的碗？"
+    },
+    {
+      "id": 294,
+      "start_sec": 3110,
+      "speaker": "Walter",
+      "en": "Oh boy. I'll stick with Hitler.",
+      "zh": "哎呀。我还是选希特勒。"
+    },
+    {
+      "id": 295,
+      "start_sec": 3121,
+      "speaker": "Alix Spiegel",
+      "en": "Do you think that Hitler is cooler than FDR?",
+      "zh": "你觉得希特勒比罗斯福更酷吗？"
+    },
+    {
+      "id": 296,
+      "start_sec": 3124,
+      "speaker": "Walter",
+      "en": "He was kind of an outlaw. Maybe that's what I like about him, I don't know. But I think Hitler was cooler.",
+      "zh": "他算是个法外狂徒吧。也许我喜欢他的就是这一点，我也不知道。但我觉得希特勒更酷。"
+    },
+    {
+      "id": 297,
+      "start_sec": 3130,
+      "speaker": "Alix Spiegel",
+      "en": "And do you think that Hitler was cooler than Kennedy?",
+      "zh": "那你觉得希特勒比肯尼迪更酷吗？"
+    },
+    {
+      "id": 298,
+      "start_sec": 3134,
+      "speaker": "Walter",
+      "en": "Well, Kennedy was born with what I call a silver spoon in his mouth. Adolf Hitler wasn't.",
+      "zh": "嗯，肯尼迪生来就是含着金汤匙长大的。阿道夫·希特勒可不是。"
+    },
+    {
+      "id": 299,
+      "start_sec": 3141,
+      "speaker": "Alix Spiegel",
+      "en": "Oh, so you identify with him in that way?",
+      "zh": "哦，所以你在这一点上对他很有共鸣？"
+    },
+    {
+      "id": 300,
+      "start_sec": 3144,
+      "speaker": "Walter",
+      "en": "It could be, yeah.",
+      "zh": "可能是吧，嗯。"
+    },
+    {
+      "id": 301,
+      "start_sec": 3145,
+      "speaker": "Alix Spiegel",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 302,
+      "start_sec": 3146,
+      "speaker": "Walter",
+      "en": "You know, Kennedy never had to work an honest day in his life, you know, whereas Hitler had to work every day of his life. Kennedy did some stuff that I didn't necessarily approve of, you know, like his being an infidel.",
+      "zh": "你知道，肯尼迪一辈子都没正经干过一天活，而希特勒一辈子每天都在拼命工作。肯尼迪还干过一些我不太认同的事，比如他背叛婚姻。"
+    },
+    {
+      "id": 303,
+      "start_sec": 3156,
+      "speaker": "Alix Spiegel",
+      "en": "Mhm.",
+      "zh": "嗯哼。"
+    },
+    {
+      "id": 304,
+      "start_sec": 3157,
+      "speaker": "Walter",
+      "en": "You know, he was not very true to his wife, you know. He just, you know, philandered around. Adolf Hitler didn't philander. You know, he was just a true guy, you know, my kind of guy.",
+      "zh": "你知道，他对妻子很不忠，整天在外面沾花惹草。阿道夫·希特勒就不搞这一套。他就是个很专一的人，是我欣赏的那种人。"
+    },
+    {
+      "id": 305,
+      "start_sec": 3166,
+      "speaker": "Alix Spiegel",
+      "en": "But he killed six million people.",
+      "zh": "但他杀了六百万人。"
+    },
+    {
+      "id": 306,
+      "start_sec": 3168,
+      "speaker": "Walter",
+      "en": "Well, I didn't agree with that part of him. You know, he didn't have to do that. He didn't have to kill them. He could have put them in slave camps and just let them be, but to actually exterminate people, that is wrong.",
+      "zh": "嗯，我并不认同他那一部分的做法。他其实没必要那样做，没必要杀他们。他完全可以把他们关进奴隶营，让他们自生自灭，但真的去灭绝人口，那是不对的。"
+    },
+    {
+      "id": 307,
+      "start_sec": 3188,
+      "speaker": "Alix Spiegel",
+      "en": "Do you think that people are more attracted to evil or more attracted to good?",
+      "zh": "你觉得人们更容易被邪恶吸引，还是更容易被善良吸引？"
+    },
+    {
+      "id": 308,
+      "start_sec": 3193,
+      "speaker": "Walter",
+      "en": "Depends on the person.",
+      "zh": "这得看人。"
+    },
+    {
+      "id": 309,
+      "start_sec": 3196,
+      "speaker": "Alix Spiegel",
+      "en": "Like do you think that evil is more exciting than good?",
+      "zh": "比如你觉得邪恶是不是比善良更让人兴奋？"
+    },
+    {
+      "id": 310,
+      "start_sec": 3199,
+      "speaker": "Walter",
+      "en": "Oh boy, you would have to drag that up. Well, I think the majority of people are good, let's put it that way. I think the majority of people want to do good.",
+      "zh": "哎呀，你非得提这个。这么说吧，我觉得大多数人还是善良的。我觉得大多数人都想做好事。"
+    },
+    {
+      "id": 311,
+      "start_sec": 3211,
+      "speaker": "Walter",
+      "en": "You know, I try to do good. I go out of my way to be good. But I do have, I guess you'd say, a bad part about me.",
+      "zh": "我也努力做好事，甚至会特意去行善。但我身上确实也有，怎么说呢，阴暗的一面吧。"
+    },
+    {
+      "id": 312,
+      "start_sec": 3227,
+      "speaker": "Alix Spiegel",
+      "en": "Walter works full-time as a lineman for the electric company. On weekends, he goes fishing. He also enjoys fixing cars and long visits with his family.",
+      "zh": "Walter在电力公司当全职线路工。周末他会去钓鱼。他还喜欢修车，也喜欢花很长时间和家人聚在一起。"
+    },
+    {
+      "id": 313,
+      "start_sec": 3235,
+      "speaker": "Alix Spiegel",
+      "en": "Now, Walter is not a neo-Nazi, nor is he a fascist. If you ask Walter to explain his fascination with Hitler, he won't talk about Hitler's politics. He'll talk about Hitler's power, that Hitler could, quote, 'do whatever he wanted.'",
+      "zh": "其实，Walter既不是新纳粹，也不是法西斯分子。如果你让Walter解释他为什么对希特勒着迷，他不会谈论希特勒的政治主张。他会谈论希特勒的权力，说希特勒可以，用他的原话来说，‘想干嘛就干嘛’。"
+    },
+    {
+      "id": 314,
+      "start_sec": 3250,
+      "speaker": "Alix Spiegel",
+      "en": "What do you think it is that's so...",
+      "zh": "你觉得他身上到底是什么让你觉得这么……"
+    },
+    {
+      "id": 315,
+      "start_sec": 3252,
+      "speaker": "Walter",
+      "en": "...fascinating about Hitler?",
+      "zh": "……对希特勒着迷吗？"
+    },
+    {
+      "id": 316,
+      "start_sec": 3254,
+      "speaker": "Alix Spiegel",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "id": 317,
+      "start_sec": 3255,
+      "speaker": "Walter",
+      "en": "Well, when you think about what he did, I mean, look at the people that he organized. I mean, just on a whim, he had, you know, a million soldiers, you know, just like that, come up that believed in his views.",
+      "zh": "嗯，你想想他做过的事，看看他组织起来的那些人。仅仅因为一念之间，他就能让一百万士兵，就这么一下子冒出来，而且全都信奉他的观点。"
+    },
+    {
+      "id": 318,
+      "start_sec": 3267,
+      "speaker": "Walter",
+      "en": "You know, and how one man could dictate someone's life like that, you know, and just get all these people to believe in him and go to, you know, actually go fight a war.",
+      "zh": "你想想，一个人怎么能那样主宰别人的命运，让这么多人都相信他，甚至真的去替他打仗。"
+    },
+    {
+      "id": 319,
+      "start_sec": 3275,
+      "speaker": "Alix Spiegel",
+      "en": "Walter keeps the bowl locked in his bedroom, hidden from thieves, but positioned so that each night when he goes to bed, he has a view of it from his pillow. He doesn't show it to people because he says he doesn't want to cause trouble between the races.",
+      "zh": "Walter把那个碗锁在卧室里，防着小偷，但摆放的位置刚好让他每天晚上睡觉时，一躺到枕头上就能看见它。他不给别人看这个碗，因为他说不想在各种族之间挑起事端。"
+    },
+    {
+      "id": 320,
+      "start_sec": 3288,
+      "speaker": "Alix Spiegel",
+      "en": "Walter doesn't want to upset anyone. He just likes being close to the dish he believes is a little piece of history.",
+      "zh": "Walter不想惹任何人烦心。他只是喜欢靠近这个在他看来承载着一小段历史的碗。"
+    },
+    {
+      "id": 321,
+      "start_sec": 3295,
+      "speaker": "Walter",
+      "en": "To me, it's kind of intriguing that I own something that he actually, you know, had in his possession. You know, him...",
+      "zh": "对我来说，拥有一件他曾经真正持有过的东西，感觉挺奇妙的。你知道，他……"
+    },
+    {
+      "id": 322,
+      "start_sec": 3300,
+      "speaker": "Walter",
+      "en": "eating soup out of this stupid bowl. I don't know. It's just something that not everybody has. I mean, do you have a bowl from Hitler?",
+      "zh": "用这个破碗喝汤。我也不知道，反正这东西不是谁都有的。我是说，你有Hitler用过的碗吗？"
+    },
+    {
+      "id": 323,
+      "start_sec": 3314,
+      "speaker": "Alix Spiegel",
+      "en": "I suggested to Walter that the Ostwind wasn't actually Hitler's yacht. Told him I believed that Hitler had never actually set foot on the boat.",
+      "zh": "我向Walter提出，Ostwind号其实并不是Hitler的游艇。我告诉他，我认为Hitler根本从来没有踏上过那艘船。"
+    },
+    {
+      "id": 324,
+      "start_sec": 3322,
+      "speaker": "Walter",
+      "en": "Well, now I heard he was on it. And when I was in history class, I remember seeing pictures of him on the Ostwind.",
+      "zh": "嗯，可我听说他上过那艘船。而且我上历史课的时候，记得见过他在Ostwind号上的照片。"
+    },
+    {
+      "id": 325,
+      "start_sec": 3327,
+      "speaker": "Alix Spiegel",
+      "en": "Oh, really?",
+      "zh": "哦，真的吗？"
+    },
+    {
+      "id": 326,
+      "start_sec": 3328,
+      "speaker": "Walter",
+      "en": "Yeah, I remember seeing the vessel on, you know.",
+      "zh": "对，我记得见过那艘船，你知道的。"
+    },
+    {
+      "id": 327,
+      "start_sec": 3331,
+      "speaker": "Alix Spiegel",
+      "en": "Huh.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 328,
+      "start_sec": 3332,
+      "speaker": "Walter",
+      "en": "You know, I wonder what Hitler would think now if he knew that I had his bowl.",
+      "zh": "你知道吗，我在想如果Hitler现在知道我拿着他的碗，他会怎么想。"
+    },
+    {
+      "id": 329,
+      "start_sec": 3336,
+      "speaker": "Alix Spiegel",
+      "en": "Do you ever think about that?",
+      "zh": "你经常想这个吗？"
+    },
+    {
+      "id": 330,
+      "start_sec": 3337,
+      "speaker": "Walter",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 331,
+      "start_sec": 3338,
+      "speaker": "Alix Spiegel",
+      "en": "And what do you think?",
+      "zh": "那你是怎么想的？"
+    },
+    {
+      "id": 332,
+      "start_sec": 3339,
+      "speaker": "Walter",
+      "en": "How does this grab you, man? You know, you're on the ship, your boat's out in the ocean, sunk in like 250 feet of water, and I've got the bowl off of it from the guy that you gave it to on the boat. I got it from his daughter. I mean, when you think about it, it's really fascinating.",
+      "zh": "你想想这事有多绝？你在船上，你的船沉在250英尺深的大海里，而我手里有船上的碗，是从你在船上送给的那个人手里传下来的，我从他女儿那儿买到的。我是说，仔细想想，这真的太神奇了。"
+    },
+    {
+      "id": 333,
+      "start_sec": 3363,
+      "speaker": "Alix Spiegel",
+      "en": "What's fascinating is at the end of the day, it didn't really matter to anyone involved with the Ostwind whether or not the boat, or any of the material that came off the boat, was real.",
+      "zh": "真正耐人寻味的是，归根结底，对于任何与Ostwind号有关的人来说，这艘船或者船上的任何东西究竟是真是假，其实根本无关紧要。"
+    },
+    {
+      "id": 334,
+      "start_sec": 3373,
+      "speaker": "Alix Spiegel",
+      "en": "Both those who reviled Hitler and those who worshipped him had agreed to play out their passions on this half-rotted sailboat. And in doing that, they made the question of its authenticity obsolete.",
+      "zh": "无论是痛恨Hitler的人还是崇拜他的人，都不约而同地选择在这艘半腐烂的帆船上尽情宣泄自己的情感。而正因如此，关于它真伪的问题也就变得不再重要了。"
+    },
+    {
+      "id": 335,
+      "start_sec": 3384,
+      "speaker": "Alix Spiegel",
+      "en": "They didn't bother, didn't want really, to think about the possibility that the boat in question was a fraud. The battle they felt they were fighting was too important.",
+      "zh": "他们懒得去想，或者说根本不想去考虑这艘船可能是个赝品的可能性。因为他们觉得自己正在打的这场仗太重要了。"
+    },
+    {
+      "id": 336,
+      "start_sec": 3393,
+      "speaker": "Alix Spiegel",
+      "en": "And when confronted with evidence that it was a hoax, one side resolutely denied its reality. The other simply didn't seem to care.",
+      "zh": "而当面对证明这是场骗局的证据时，一方坚决否认其真实性，另一方则似乎根本不在乎。"
+    },
+    {
+      "id": 337,
+      "start_sec": 3409,
+      "speaker": "Alix Spiegel",
+      "en": "And that's where this story ends, this biography of an extended collective fantasy, with one postscript.",
+      "zh": "故事就到这里结束了，这部关于一场持久集体幻想的传记，还有最后一段附记。"
+    },
+    {
+      "id": 338,
+      "start_sec": 3416,
+      "speaker": "Alix Spiegel",
+      "en": "J.J. told me that months after the yacht was scuttled, people continued to write. Many wrote wondering where, precisely, the boat had been sunk. Seems they wanted to fish it out and stage a resurrection.",
+      "zh": "J.J.告诉我，游艇被凿沉几个月后，人们依然不断写信给他。很多人写信询问船到底沉在什么精确位置，看来他们想把它打捞上来，上演一出“死而复生”。"
+    },
+    {
+      "id": 339,
+      "start_sec": 3426,
+      "speaker": "Alix Spiegel",
+      "en": "J.J., of course, wouldn't say. He told all comers that the yacht was nothing but, and here I quote, 'a pain in the ass that made an excellent fishing reef.'",
+      "zh": "J.J.当然不会说。他告诉所有来问的人，那艘游艇不过是——我这里引用他的原话——“一个让人头疼的麻烦，但做成人工鱼礁倒挺不错”。"
+    },
+    {
+      "id": 340,
+      "start_sec": 3436,
+      "speaker": "J.J. Nelson",
+      "en": "Made an excellent fishing reef. It's probably just one big barnacle now.",
+      "zh": "做成人工鱼礁可太棒了。现在它大概已经变成一块长满藤壶的大礁石了吧。"
+    },
+    {
+      "id": 341,
+      "start_sec": 3455,
+      "speaker": "Ira Glass",
+      "en": "Alix Spiegel, she's a mental health reporter for National Public Radio. Her story was part of a series called The America Project, which got funding from the Corporation for Public Broadcasting.",
+      "zh": "Alix Spiegel是NPR的心理健康记者。她的这篇报道是“美国计划”（The America Project）系列的一部分，该项目获得了美国公共广播公司的资助。"
+    },
+    {
+      "id": 342,
+      "start_sec": 3471,
+      "speaker": "Ira Glass",
+      "en": "Our program was produced today by Alex Blumberg and me, with Wendy Dorr, Jonathan Goldstein, and Starlee Kine. Senior producer, Julie Snyder. Production help from Todd Bachmann, Laura Bellis, and Paul McCarthy.",
+      "zh": "本期节目由Alex Blumberg和我共同制作，参与制作的还有Wendy Dorr、Jonathan Goldstein和Starlee Kine。高级制作人：Julie Snyder。Todd Bachmann、Laura Bellis和Paul McCarthy为制作提供了协助。"
+    },
+    {
+      "id": 343,
+      "start_sec": 3480,
+      "speaker": "Ira Glass",
+      "en": "Special thanks today to Jo and Ray Zyla, Harris and Jodi Glass, Mike Conway, Ben and Epstein, Devin Spurgeon, Adriana Pell, Sam Fleming, Deborah Cash, and Marmalade.",
+      "zh": "今天特别鸣谢Jo和Ray Zyla、Harris和Jodi Glass、Mike Conway、Ben和Epstein、Devin Spurgeon、Adriana Pell、Sam Fleming、Deborah Cash以及Marmalade。"
+    },
+    {
+      "id": 344,
+      "start_sec": 3489,
+      "speaker": "Ira Glass",
+      "en": "You can download today's program and our archives at audible.com/thisamericanlife. This American Life is distributed by Public Radio International.",
+      "zh": "您可以在audible.com/thisamericanlife下载本期节目及往期存档。This American Life由Public Radio International发行。"
+    },
+    {
+      "id": 345,
+      "start_sec": 3498,
+      "speaker": "Ira Glass",
+      "en": "WBEZ management oversight for our program by Mr. Torey Malatia, who explains why he can't meet with you.",
+      "zh": "WBEZ方面负责监督我们节目管理的是Torey Malatia先生，他来解释一下为什么没法跟您见面。"
+    },
+    {
+      "id": 346,
+      "start_sec": 3504,
+      "speaker": "Torey Malatia",
+      "en": "My wife is a millionaire, she's a nymphomaniac, and she's an alcoholic, and it's all I can do to handle her. I can't put up with you.",
+      "zh": "我老婆是个百万富翁，还是个色情狂加酒鬼，光应付她我就已经竭尽全力了。我可没法再忍受你了。"
+    },
+    {
+      "id": 347,
+      "start_sec": 3514,
+      "speaker": "Ira Glass",
+      "en": "I'm Ira Glass, back next week with more stories of This American Life.",
+      "zh": "我是Ira Glass，下周同一时间，继续为您带来This American Life的更多故事。"
+    },
+    {
+      "id": 348,
+      "start_sec": 3536,
+      "speaker": "Announcer",
+      "en": "PRI, Public Radio International.",
+      "zh": "PRI，Public Radio International。"
+    }
+  ]
+}

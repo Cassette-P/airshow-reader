@@ -3,8 +3,24 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-02T13:39:10Z",
+  "updated_at": "2026-12-07T05:52:38Z",
   "episodes": [
+    {
+      "guid": "37484 at https://www.thisamericanlife.org",
+      "title": "189: Hitler’s Yacht",
+      "pub_date": "2026-12-07T01:00:00Z",
+      "duration_sec": 3547,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/189/WhJtJIEp2lkONHUiLYLtPYRwsBdBnPOTXBTYNv8byAY/189.mp3",
+      "file": "episodes/37484_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期节目围绕“历史符号与集体幻想”这一母题，追踪了德国帆船“东风号”在美国演变为“希特勒的游艇”的荒诞寓言。Prologue 中，Ira Glass 探访芝加哥博物馆展出的二战德军潜艇，点出馆方淡化纳粹色彩背后的大众猎奇心理。Act One 与 Act Two 里，记者 Alix Spiegel 还原了这艘战利品如何因商业炒作被贴上希特勒标签，历经破产藏家与江湖骗子，最终流落到佛罗里达州码头老板 J.J. Nelson 手中。面对大屠杀幸存者 Abe Resnick 的请求，J.J. 顶住枪击威胁、新纳粹五十万美元重金与官司，信守握手之约将其沉入迈阿密海底。多年后 Alix 不仅发现希特勒可能从未登船，仍在民间遍寻其残片——在憎恨与崇拜共同构筑的象征面前，历史真伪早已无关紧要。",
+      "key_takeaways_zh": [
+        "Prologue（Ira Glass）：通过探访芝加哥科学与工业博物馆展出的二战德国潜艇 U-505，揭示场馆刻意弱化纳粹印记的考量，引出商业利益、媒体炒作与极端情绪撞上纳粹遗物时的现代寓言。",
+        "Act One（Alix Spiegel）：追溯德国赛艇“东风号”如何在美国被包装成“希特勒的游艇”，讲述它历经破产修复者与骗子收藏家后落入佛罗里达州码头老板 J.J. Nelson 之手，并由大屠杀幸存者 Abe Resnick 以握手之约敲定沉船计划的经过。",
+        "Act Two（Alix Spiegel）：记录电视曝光后 J.J. 面对死亡威胁、枪击、新纳粹五十万美元报价与律师起诉仍兑现沉船承诺的风波，并通过重访杰克逊维尔寻获游艇残片与三美元“希特勒之碗”，剖析象征意义如何凌驾于历史真伪之上。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 348
+    },
     {
       "guid": "37194 at https://www.thisamericanlife.org",
       "title": "479: Little War on the Prairie",
