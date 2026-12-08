@@ -1,0 +1,2359 @@
+{
+  "schema_version": "3.0",
+  "show_id": "sinica",
+  "guid": "gid://art19-episode-locator/V0/aMjecnQPlR6-M6RhZXOSEtn95_t4FB5dwhu2zcIZgbw",
+  "title": "What Does China Want from AI? Kristy Loke on the Race That Isn't",
+  "pub_date": "2026-12-07T23:00:00Z",
+  "duration_sec": 4319,
+  "audio_url": "https://rss.art19.com/episodes/0306a290-3334-4678-8407-40da4b5abf06.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+  "summary_zh": "本期节目中，Kaiser Kuo 对话伦敦国王学院刘氏中国研究所博士生、MATS 研究员 Kristy Loke，剖析中国人工智能战略的真实意图及中美AI博弈的认知错位。Kristy 指出，美国政策界与AI安全圈普遍预设中国正投身通用人工智能（AGI）霸权竞赛，但对照《求是》等核心文献及“四个面向”、“人工智能+”等实践可见，北京并未追逐AGI，而是将AI视为服务经济转型、民生改善与技术自主的通用技术，兼顾发展与风险可控。节目进一步拆解有效利他主义如何促使美国AI安全派与闭源阵营对华趋鹰，并审视芯片管制、开放权重模型与中美技术差距之争。Kristy 认为，单靠出口管制难以换取“安全领先”，中美亟需把握当下窗口期，沿“协调阶梯”建立技术交流与事故通报机制，共同应对前沿AI失控风险。",
+  "key_takeaways_zh": [
+    "中国并未与美国展开争夺AGI霸权的零和竞赛，而是依托“四个面向”与“人工智能+”战略，将AI定位为推动产业转型、改善民生与实现技术自主的通用技术。",
+    "研判中国AI政策不能依赖对外表态的媒体话语，而应透过《求是》等内部政策共识平台与关键节点的实际抉择，理解北京在技术发展与风险可控之间的务实权衡。",
+    "除 DeepSeek 这一由梁文锋愿景驱动的特例外，中国绝大多数大模型企业以商业生存与业务协同为核心，且中国政府在风险失衡时具备迅速介入监管的能力。",
+    "美国AI安全界普遍对华趋鹰，源于有效利他主义的功利主义逻辑、民主与威权的意识形态投射，以及与闭源实验室商业护城河高度绑定的路径依赖。",
+    "在中美模型能力差距趋微、递归自我改进风险浮现的背景下，持续加码芯片出口管制无法换取永久的“安全领先”，中美应趁当前窗口期沿“协调阶梯”推进技术对话与事故应急合作。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 286,
+      "title_zh": "走出“AGI竞赛”的西方预设",
+      "summary_zh": "Kristy Loke 回顾自己在2023年启动研究时也曾默认中国会陷入“修昔底德陷阱”、举全国之力抢先研发AGI。但系统梳理中国2018年以来的科技政策后，她发现北京更看重核心技术自主、“人工智能+”产业扩散、开放模型普及以及发展与治理并重，这四点全面证伪了西方单一的权力最大化预设。",
+      "quote_en": "If we keep throwing the great power theory at China, Thucydides' Trap, and have that as the only theoretical lens to understand it, we will always be wrong about predicting what China's going to do next."
+    },
+    {
+      "start_sec": 596,
+      "title_zh": "从中国政策文本中辨别战略重心",
+      "summary_zh": "针对外界质疑官方话语仅为政治修辞，Kristy Loke 借鉴 Sebastian Heilmann 与 Yuen Yuen Ang 的研究方法，主张过滤《环球时报》等对外姿态性发声，重点研读《求是》等凝聚内部共识的平台。她指出，“有效市场和有为政府”与“百年未有之大变局”等提法一以贯之，体现了北京在半导体供应链等关键领域务实调整国家与市场边界的治理逻辑。",
+      "quote_en": "They're extremely pragmatic, and it means that it's all about how to adapt the system and how to organize the bureaucracy around different challenges and different goals."
+    },
+    {
+      "start_sec": 1126,
+      "title_zh": "“四个面向”框架下的AI治理",
+      "summary_zh": "Kristy Loke 指出，北京并未为AI单独设立一套特殊战略，而是将其纳入2020年提出的“四个面向”科技框架，尤其重视面向人民生命健康与民生福祉。例如，在欧美出现AI伴侣引发自杀事件后，中国迅速立法严控青少年沉迷，同时鼓励面向独居老人的陪伴应用；在前沿安全领域，北京既避免过度立法吓退企业，也在积极完善应急基础设施。",
+      "quote_en": "They actually think about AI through four orientations, which means that AI is a different kind of technology, but it's not different enough to get its own."
+    },
+    {
+      "start_sec": 1652,
+      "title_zh": "国家目标与大模型企业的分野",
+      "summary_zh": "谈及国家意志与前沿实验室的温差，Kristy Loke 认为中国AI市场极度内卷，小米、阿里通义千问、字节跳动豆包等绝大多数企业都处于追求盈利、协同主业与维系生存的常态模式，零一万物等团队亦被迫转型。唯有梁文锋创立的 DeepSeek 是凭借理想主义愿景推动开源普及的“异类”，但一旦风险压倒收益，国家完全有能力对其进行约束甚至叫停。",
+      "quote_en": "These are the norms in terms of profit chasing and survival mode operating. Then we have the very abnormal company in the form of DeepSeek."
+    },
+    {
+      "start_sec": 1989,
+      "title_zh": "美国AI安全界何以对华趋鹰",
+      "summary_zh": "Kaiser Kuo 追问为何美国对芯片管制、闭源模型与AI安全的立场高度捆绑。Kristy Loke 剖析称，硅谷AI安全阵营深受有效利他主义（EA）影响，相信“只有拥有善意价值观的自己先造出超级AI才能拯救人类”，这种心态叠加西方自由派对华的善恶二元滤镜以及华盛顿政策圈的同温层效应，使他们本能地敌视中国及开放权重模型。",
+      "quote_en": "Actually, I think the most dangerous people are the ones who think they're doing good, and actually are driven that way."
+    },
+    {
+      "start_sec": 2529,
+      "title_zh": "中美技术差距与商业立场博弈",
+      "summary_zh": "围绕 Jensen Huang 与 Dario Amodei 的路线分歧，Kristy Loke 批评 Dario Amodei 贬低开源模型与中国能力的言论极具商业自利色彩，意在维护 Anthropic 的闭源定价权。她援引 Stanford HAI 的报告以及 Paul Triolo、Nathan Lambert 等人的观察指出，中美模型能力差距已微乎其微，算法效率优化证明“堆砌算力”的缩放定律并非通往前沿AI的唯一路径。",
+      "quote_en": "So there are many ways to get to Rome, and just because Anthropic believes in scaling, the scaling law, which is just throwing as much compute and stuff into building a bigger model to get to AGI, doesn't mean that that's the only way to advance AI capabilities."
+    },
+    {
+      "start_sec": 3086,
+      "title_zh": "芯片管制与“安全领先”的悖论",
+      "summary_zh": "针对“必须先通过芯片管制拉开舒适领先优势，美国实验室才敢放缓研发”的论调，Kristy Loke 反驳称，2022年芯片战已为美国赢得两到三年的领先期，但华盛顿并未因此放慢脚步，反而不断将“小院高墙”层层加码。她认为，将全球地缘稳定押注于彻底压制中国是极其狭隘的幻想，且当前美国民众对AGI已现抵触情绪。",
+      "quote_en": "I think they will never feel like it's a comfortable lead because they got two, three years and they were still not happy with it."
+    },
+    {
+      "start_sec": 3303,
+      "title_zh": "中美AI安全协调阶梯与窗口期",
+      "summary_zh": "Kristy Loke 介绍了她与 Stephen Casper 提出的“协调阶梯”构想，建议中美从统一风险术语、共享最佳实践与建立事故通报渠道逐步建立互信。她指出，随着中国官方在标准文件中日益重视失控与对齐风险，中美正处于极其宝贵的技术与政治窗口期，若不及时推动 Anthropic、OpenAI 与 DeepSeek 等机构开展专家对话，缓和势头恐将被国内政治风波吞噬。",
+      "quote_en": "We're in this really, really precious pocket of time where Anthropic and OpenAI and CAIA and DeepSeek should be sending their best minds to talk to each other every few months."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "open-weight",
+      "meaning_zh": "开放权重的（AI模型）",
+      "note_zh": "指公开发布模型训练参数权重供下载微调、但未必公开全部训练数据与代码的模式，比传统“开源”（open-source）表述更精准，是中美AI路线之争的核心概念。",
+      "start_sec": 119
+    },
+    {
+      "term": "Thucydides' Trap",
+      "meaning_zh": "修昔底德陷阱",
+      "note_zh": "国际关系术语，指新兴大国崛起必然引发守成大国恐惧并导致冲突的结构性宿命论，嘉宾认为以此单一框架套用中国AI战略必然失准。",
+      "start_sec": 344
+    },
+    {
+      "term": "pro forma",
+      "meaning_zh": "走过场的、流于形式的",
+      "note_zh": "源自拉丁语的正式书面语，常用于政治与商业语境，指仅按惯例敷衍了事、不具实质约束力的文件或表态。",
+      "start_sec": 633
+    },
+    {
+      "term": "AGI-pilled",
+      "meaning_zh": "深信AGI叙事的、被AGI理念“洗脑”的",
+      "note_zh": "源自网络流行词“red-pilled”，在硅谷科技圈特指深信通用人工智能即将到来并将彻底改写人类命运与权力格局的狂热信徒。",
+      "start_sec": 945
+    },
+    {
+      "term": "Sisyphean",
+      "meaning_zh": "西西弗斯式的、徒劳而无休止的",
+      "note_zh": "典出希腊神话中永无止境推石上山的西西弗斯，嘉宾以此形容试图向美国AGI安全圈普及中国真实治理逻辑的艰巨努力。",
+      "start_sec": 1026
+    },
+    {
+      "term": "white-boxing",
+      "meaning_zh": "白盒化、使内部逻辑透明化",
+      "note_zh": "与“黑箱”（black box）相对，本为工程与算法术语，嘉宾借此呼吁分析界停止将中国政府视作不可捉摸的黑箱，而应通过文本与实证拆解其决策机制。",
+      "start_sec": 1087
+    },
+    {
+      "term": "effective altruism",
+      "meaning_zh": "有效利他主义",
+      "note_zh": "简称EA，一种结合功利主义与量化思维的社会思潮，深刻影响了 OpenAI、Anthropic 等美国前沿AI安全社区的伦理观与对华政策立场。",
+      "start_sec": 2106
+    },
+    {
+      "term": "hive mind",
+      "meaning_zh": "蜂巢思维、高度同质化的群体思维",
+      "note_zh": "带有贬义的比喻，指某个圈层因信息源单一而形成高度一致、排斥异见的集体共识，嘉宾用以批评华盛顿与硅谷安全圈的对华回声室效应。",
+      "start_sec": 2468
+    },
+    {
+      "term": "recursive self-improvement",
+      "meaning_zh": "递归自我改进",
+      "note_zh": "简称RSI，AI安全领域的专业术语，指人工智能系统在无需人类干预下自主优化升级代码与算法、进而可能引发“智能爆炸”的理论阶段。",
+      "start_sec": 3000
+    },
+    {
+      "term": "small yard, high fence",
+      "meaning_zh": "小院高墙",
+      "note_zh": "拜登政府国家安全顾问 Jake Sullivan 提出的技术出口管制策略，原意是将限制精准锁定在极少数核心技术领域，但嘉宾指出该策略在实际执行中已大幅泛化升级。",
+      "start_sec": 3152
+    }
+  ],
+  "references": [
+    {
+      "title": "Qiushi (《求是》)",
+      "creator": "CPC Central Committee",
+      "category": "media",
+      "note_zh": "Kristy Loke 将其列为研判中国顶层政策共识与真实战略优先级的首选官方刊物，以区别于侧重对外发声的媒体。",
+      "start_sec": 741,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Qiushi"
+        }
+      ]
+    },
+    {
+      "title": "Machines of Loving Grace",
+      "creator": "Dario Amodei",
+      "category": "article",
+      "note_zh": "Kaiser Kuo 提及该长文，指出其中隐含了“中国若率先获得AGI必将恶意使用”的典型美国安全派预设。",
+      "start_sec": 996,
+      "links": []
+    },
+    {
+      "title": "Machine God",
+      "creator": "Steve Hsu, John Greer, Lei Huang",
+      "category": "media",
+      "note_zh": "Kristy Loke 在正片与片尾推荐环节两次提及这部探讨AI生存风险的纪录片，认为它直观呈现了安全派眼中的技术图景。",
+      "start_sec": 2052,
+      "links": []
+    },
+    {
+      "title": "AI Index Report",
+      "creator": "Stanford HAI",
+      "category": "other",
+      "note_zh": "Kristy Loke 援引该年度权威报告的评估结论，佐证中美在AI模型能力上的差距已经微乎其微。",
+      "start_sec": 2615,
+      "links": []
+    },
+    {
+      "title": "Life 3.0",
+      "creator": "Max Tegmark",
+      "category": "book",
+      "note_zh": "Kristy Loke 提及书中勾勒的12种高级AI未来情景，借此解释部分美国科技领袖对威权体制主导AI的深层恐惧。",
+      "start_sec": 2829,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Life_3.0"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/34272565-life-3-0"
+        }
+      ]
+    },
+    {
+      "title": "Meeting China Halfway",
+      "creator": "Lyle Goldstein",
+      "category": "book",
+      "note_zh": "Kaiser Kuo 称自己最早从该书中接触到“合作螺旋”理念，认为它与嘉宾提出的中美AI“协调阶梯”高度呼应。",
+      "start_sec": 3355,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/25318659-meeting-china-halfway"
+        }
+      ]
+    },
+    {
+      "title": "The AI Issue America and China Can Cooperate On Now",
+      "creator": "Kristy Loke, Stephen Casper (The Wire China)",
+      "category": "article",
+      "note_zh": "Kaiser Kuo 在讨论开放权重模型时回顾了嘉宾于6月发表的这篇文章，探讨以开放权重模型作为中美AI安全合作起点的可行性。",
+      "start_sec": 3603,
+      "links": []
+    },
+    {
+      "title": "Three Colours Trilogy: Blue, White, Red (《蓝白红三部曲》)",
+      "creator": "Krzysztof Kieślowski",
+      "category": "media",
+      "note_zh": "Kristy Loke 在节目尾声推荐了波兰导演的这一经典电影三部曲，认为它在AI狂飙的时代深刻诠释了“何以为人”。",
+      "start_sec": 4060,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Three_Colours_trilogy"
+        }
+      ]
+    },
+    {
+      "title": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+      "creator": "Adam Tooze",
+      "category": "book",
+      "note_zh": "Kaiser Kuo 在片尾力荐这部从煤炭、粮食与外汇等物质经济逻辑重新解构第三帝国战略决策的历史著作。",
+      "start_sec": 4115,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Wages_of_Destruction"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/711592.The_Wages_of_Destruction"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 8,
+      "speaker": "Kaiser Kuo",
+      "en": "Welcome to the Sinica Podcast, a weekly discussion of current affairs in China. In this program, we look at books, ideas, new research, intellectual currents, and cultural trends that can help us better understand what's happening in China's politics, foreign relations, economics, and society.",
+      "zh": "欢迎收听《汉学播客》（Sinica Podcast），这是一档每周探讨中国时事的节目。在本节目中，我们关注书籍、思想、最新研究、知识界思潮与文化趋势，帮助大家更好地理解中国的政治、外交、经济与社会动态。"
+    },
+    {
+      "id": 2,
+      "start_sec": 25,
+      "speaker": "Kaiser Kuo",
+      "en": "Join me each week for in-depth conversations that shed more light and bring less heat to how we think and talk about China. I'm Kaiser Kuo, coming to you this week from my home in Beijing.",
+      "zh": "每周与我一同参与深度对话，以更理性、少情绪化的方式思考和谈论中国。我是 Kaiser Kuo，本周我在北京的家中为您主持。"
+    },
+    {
+      "id": 3,
+      "start_sec": 50,
+      "speaker": "Kaiser Kuo",
+      "en": "For most of November, anyone who follows the U.S.-China relationship has been watching a story that none of us saw coming and really none of us can avoid now. Jensen Huang, of course, chief executive of Nvidia, the company whose chips most of the world's advanced AI is built on, admitted to an affair with a woman named Alice Huang, no relation,",
+      "zh": "11月的大部分时间里，所有关注中美关系的人都在关注一个谁也没料到、如今也无人能回避的新闻。当然，这就是英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）承认与一名名叫 Alice Huang（二人并无亲属关系）的女子有染，"
+    },
+    {
+      "id": 4,
+      "start_sec": 70,
+      "speaker": "Kaiser Kuo",
+      "en": "whom some American intelligence officials apparently believe was working in some capacity for Beijing. Jensen Huang resigned, and 11 days later, he was back after President Trump spoke directly with the company's board.",
+      "zh": "而一些美国情报官员显然认为，该女子在某种程度上为北京方面效力。黄仁勋随后辞职，11天后，在特朗普总统直接与公司董事会沟通后，他又重返岗位。"
+    },
+    {
+      "id": 5,
+      "start_sec": 85,
+      "speaker": "Kaiser Kuo",
+      "en": "As I record this on the evening of Wednesday, September 2nd in Beijing, Huang is in the middle of a week of questioning on Capitol Hill, and I have only some idea of what he will have said by the time you hear this. So let me promise you now that this is not going to be an episode about l'affaire Jensen.",
+      "zh": "当我在北京于9月2日周三晚间录制这期节目时，黄仁勋正在国会山接受为期一周的质询，到你们听到这期节目时，我只能大概猜到他会说些什么。所以现在请容我向大家保证，这期节目不会围绕“黄仁勋桃色风波”展开。"
+    },
+    {
+      "id": 6,
+      "start_sec": 105,
+      "speaker": "Kaiser Kuo",
+      "en": "Most of it is pretty tawdry stuff, a good deal of it is unknowable, and you know, whatever I tell you today would probably be stale by the time you hear this anyway. What does interest me is what the affair has actually exposed.",
+      "zh": "这件事的大部分内容都相当庸俗，其中很多细节也无从知晓，而且无论我今天跟你们说什么，等你们听到时恐怕也都成了旧闻。真正让我感兴趣的，是这起事件究竟暴露出了什么问题。"
+    },
+    {
+      "id": 7,
+      "start_sec": 119,
+      "speaker": "Kaiser Kuo",
+      "en": "Jensen Huang was, of course, the most prominent American voice, or one of the most prominent American voices, for continuing to sell advanced chips to China, and he was also one of the loudest champions of open-weight AI models.",
+      "zh": "黄仁勋当然是美国国内支持继续向中国出售先进芯片的最重要声音之一，同时他也是开放权重（open-weight）AI 模型最响亮的拥护者之一。"
+    },
+    {
+      "id": 8,
+      "start_sec": 133,
+      "speaker": "Kaiser Kuo",
+      "en": "The people least sorry to see him in trouble tend to want tighter export controls on advanced semiconductors. They tend to prefer the closed models built by labs like OpenAI and Anthropic, and when the conversation turns to AI safety, they also tend to arrive sooner or later, almost always sooner, at the words, 'but China.'",
+      "zh": "那些最不愿看到他脱困的人，往往主张对先进半导体实施更严格的出口管制。他们倾向于支持 OpenAI 和 Anthropic 等实验室开发的闭源模型，而且每当话题转向 AI 安全时，他们迟早——而且几乎总是很快——就会说出那句：“可是中国呢？”"
+    },
+    {
+      "id": 9,
+      "start_sec": 155,
+      "speaker": "Kaiser Kuo",
+      "en": "Those, you might think, are three separate questions, and I can't see any obvious reason why your view on one should predict completely your view on the other two, but it almost always does. And I've wanted to understand why.",
+      "zh": "你可能会觉得这是三个相互独立的问题，我也看不出有什么明显理由能说明你在其中一个问题上的立场就能完全决定你在另外两个问题上的看法，但现实中几乎总是如此。我一直想弄明白这背后的原因。"
+    },
+    {
+      "id": 10,
+      "start_sec": 169,
+      "speaker": "Kaiser Kuo",
+      "en": "Underneath all three sits an assumption that isn't examined as often as it should be: that China is running the same race that we are, toward the same finish line, and wants from AI what Silicon Valley wants from it.",
+      "zh": "在这三个问题之下，都隐藏着一个未曾得到充分审视的预设：中国正在和我们跑在同一场竞赛中，奔向同一个终点线，并且对 AI 的诉求与硅谷如出一辙。"
+    },
+    {
+      "id": 11,
+      "start_sec": 183,
+      "speaker": "Kaiser Kuo",
+      "en": "My guest today has spent the better part of five years testing that assumption and others against what China's leaders say they want, and against what they've actually done when they've had to choose.",
+      "zh": "我今天的嘉宾花了将近五年时间，对照中国领导人声称的目标以及他们在面临抉择时的实际行动，来检验这一预设以及其他种种假设。"
+    },
+    {
+      "id": 12,
+      "start_sec": 195,
+      "speaker": "Kaiser Kuo",
+      "en": "Kristy Loke is a research fellow at MATS, an AI safety research program based in Berkeley, California, and she's doing her doctorate at the Lau China Institute at King's College London under Kerry Brown, with whom I had the pleasure of a meal just last week when he was in Beijing.",
+      "zh": "Kristy Loke 是位于加州伯克利的 AI 安全研究项目 MATS 的研究员，同时她也在伦敦国王学院刘氏中国研究所攻读博士学位，师从 Kerry Brown——上周他来北京时，我刚荣幸地与他共进晚餐。"
+    },
+    {
+      "id": 13,
+      "start_sec": 212,
+      "speaker": "Kaiser Kuo",
+      "en": "Kristy has a thesis and a book in the works focused on what China wants from AI. She grew up in Hong Kong and studied in Britain and at the University of Hong Kong. She has worked at the Centre for the Governance of AI and with my good friend Matt Sheehan on China's AI lawmaking.",
+      "zh": "Kristy 正在撰写一篇博士论文和一本新书，聚焦于中国想从 AI 中得到什么。她在香港长大，曾在英国和香港大学求学。她曾就职于 AI 治理中心（Centre for the Governance of AI），并与我的好友 Matt Sheehan 合作研究中国的 AI 立法。"
+    },
+    {
+      "id": 14,
+      "start_sec": 229,
+      "speaker": "Kaiser Kuo",
+      "en": "With Stephen Casper of the Harvard Kennedy School, she is finishing a report that proposes what they call a coordination ladder for Washington and Beijing, and we'll talk about that a little bit today. You may have read her in The Wire China or in The Information, or seen her lately in one of her many media appearances or podcasts.",
+      "zh": "她正与哈佛肯尼迪学院的 Stephen Casper 共同完成一份报告，提出了一个他们称之为“协调阶梯”（coordination ladder）的方案，供华盛顿与北京参考，我们今天也会稍微聊到这一点。你或许曾在《连线中国》（The Wire China）或《The Information》上读过她的文章，或者最近在她的众多媒体露面或播客中见过她。"
+    },
+    {
+      "id": 15,
+      "start_sec": 248,
+      "speaker": "Kaiser Kuo",
+      "en": "What I value most in her work is that she does the unglamorous but absolutely necessary things. She reads the documents in Chinese, and then she checks them against what actually happened. She also stands in an unusual spot. She works inside the AI safety world and takes its worries very seriously, and she's one of the sharper critics of how that world tends to think about China.",
+      "zh": "我在她的研究中最看重的一点，是她愿意去做那些枯燥却绝对必要的工作。她阅读中文原始文献，然后将其与实际发生的情况进行比对。她也处于一个独特的位置：她身处 AI 安全领域内部，非常认真地对待该领域的担忧，同时她也是对这一领域惯常的中国认知提出最犀利批评的人之一。"
+    },
+    {
+      "id": 16,
+      "start_sec": 272,
+      "speaker": "Kaiser Kuo",
+      "en": "I learned a great deal getting ready for this conversation, and I expect that you're going to learn a lot listening to what Kristy has to say. She joins us from London. Kristy Loke, welcome to Sinica.",
+      "zh": "在准备这次对话的过程中我学到了很多，我也相信你们在聆听 Kristy 的分享时会收获颇丰。她今天从伦敦连线加入我们。Kristy Loke，欢迎来到《汉学播客》。"
+    },
+    {
+      "id": 17,
+      "start_sec": 283,
+      "speaker": "Kristy Loke",
+      "en": "That is so generous. Thank you so much, Kaiser. Thanks for having me.",
+      "zh": "你太客气了。非常感谢，Kaiser，谢谢你的邀请。"
+    },
+    {
+      "id": 18,
+      "start_sec": 286,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, you're very welcome. And I look forward to this. So I'd like to start with how you came to all this, because you didn't begin where you've ended up, or where you are right now. When you started this research back in 2023, you sort of...",
+      "zh": "不客气。我也非常期待这次对话。我想先从你是如何走上这条研究之路的聊起，因为你最初的起点和你最终得出的结论——或者说你现在的立场——并不相同。当你在2023年开始这项研究时，你当时……"
+    },
+    {
+      "id": 19,
+      "start_sec": 300,
+      "speaker": "Kaiser Kuo",
+      "en": "accepted the idea that a great power will throw anything that it has, everything that it has, at a technology strategy in order to get to, you know, the point, the endpoint first. What were you reading or seeing when that stopped making sense to you, when you no longer saw that China was maybe chasing the same idea that the United States was?",
+      "zh": "接受了这样一种预设：即大国为了率先抵达终点，会不惜一切代价倾尽所有资源去推进某项技术战略。那么，你在阅读或观察到什么之后，开始觉得这种看法不再站得住脚，不再认为中国或许也在追逐与美国相同的目标？"
+    },
+    {
+      "id": 20,
+      "start_sec": 323,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, absolutely. So my initial thesis was that China's going to move very similarly to how some pockets of Washington, let's say the Biden administration's China policy team, thinks about AI and AGI, and also some folks at leading AI companies in the U.S. like Anthropic and, you know, in the past like a lot of folks at OpenAI, think about AGI.",
+      "zh": "是的，确实如此。我最初的论点是，中国的行动方式会非常接近华盛顿某些圈层——比如拜登政府的对华政策团队——对AI和通用人工智能（AGI）的看法，也接近美国领先AI公司（如Anthropic，以及过去OpenAI的许多人士）对AGI的看法。"
+    },
+    {
+      "id": 21,
+      "start_sec": 344,
+      "speaker": "Kristy Loke",
+      "en": "And so I assumed that the Chinese state, because it should be power maximizing, it should be caught up in this Thucydides' Trap where it's always trying to outcompete the U.S., that it would just be very power hungry and very, very keen on being the first to develop the most consequential technology on Earth, and therefore take over power from most of the Earth.",
+      "zh": "因此我当时假设，中国作为一个追求权力最大化的国家，必然会陷入“修昔底德陷阱”，总想着在竞争中胜过美国，所以它会极度渴望权力，非常热衷于成为第一个开发出地球上最具影响力技术的国家，从而接管全球大部分权力。"
+    },
+    {
+      "id": 22,
+      "start_sec": 365,
+      "speaker": "Kristy Loke",
+      "en": "Which is a very simple thesis, but I think backed up by a lot of mainstream thinking in the West about China. Another line of thought that I had was that the state is going to be pretty ideological, it's going to move pretty top-down, it's going to be a little bit stunned by the promises of AI, right?",
+      "zh": "这是一个非常简单的论点，但我认为它得到了西方许多对华主流观点的支持。我当时的另一条思路是，中国政府会非常意识形态化，采取自上而下的推进方式，并且可能会被AI的前景所震撼，对吧？"
+    },
+    {
+      "id": 23,
+      "start_sec": 382,
+      "speaker": "Kristy Loke",
+      "en": "And so perhaps move in a pretty reckless way, but also trying to coordinate all resources and capital behind building the most consequential technology in the world. After all, China's always been very AI-pilled.",
+      "zh": "因此，它可能会以一种相当鲁莽的方式推进，同时试图协调所有资源和资本，去打造世界上最具影响力的技术。毕竟，中国一直对AI深信不疑。"
+    },
+    {
+      "id": 24,
+      "start_sec": 395,
+      "speaker": "Kristy Loke",
+      "en": "And then, through the course of 2023 and 2024, I looked at a lot of what the government has been saying about AI, but also S&T and innovation, political economy, but also a lot of the rethinking that it's done since the first round of export controls of 2018.",
+      "zh": "随后，在2023年和2024年期间，我研究了大量政府关于AI、科技创新、政治经济学的表态，以及自2018年第一轮出口管制以来中国所做的诸多反思。"
+    },
+    {
+      "id": 25,
+      "start_sec": 414,
+      "speaker": "Kristy Loke",
+      "en": "And that's when I realized almost all of these assumptions and these things that we take for granted in the West are not really correct when it comes to at least China and AI. Four things come to mind if we kind of want to quickly summarize what I observed that were really testing the limit of these theories.",
+      "zh": "就在那时，我意识到至少在涉及中国和AI时，我们在西方习以为常的这些假设几乎都是不准确的。如果要快速总结我观察到的那些真正挑战这些理论极限的现象，我有四点体会。"
+    },
+    {
+      "id": 26,
+      "start_sec": 432,
+      "speaker": "Kristy Loke",
+      "en": "The first part is that China will be power maximizing and throwing all the resources against this project of AGI building and frontier approximation. The first part.",
+      "zh": "第一点是关于中国会追求权力最大化，并将所有资源投入到构建AGI和追赶前沿技术的项目中。这是第一点。"
+    },
+    {
+      "id": 27,
+      "start_sec": 442,
+      "speaker": "Kristy Loke",
+      "en": "The second part that also didn't come to be is basically its focus on core tech innovation, right? So they're willing to take the longer horizon view of what the technology needs, which is more about tech sovereignty, which is more about the ability to develop technology tomorrow and the day after, therefore feed its people and continue its developmental project, than again, you know, throwing all resources behind AGI.",
+      "zh": "第二点同样没有应验的是，中国实际上更聚焦于核心技术创新，对吧？他们愿意从更长远的视角看待技术需求，这更多关乎技术主权，关乎明天和后天持续研发技术的能力，从而养活人民并延续其发展议程，而不是把所有资源都押在AGI上。"
+    },
+    {
+      "id": 28,
+      "start_sec": 469,
+      "speaker": "Kristy Loke",
+      "en": "Another thing that is incredibly interesting is also the AI Plus, which is all about diffusion, and it is a policy plan from the top that is all about involving AI to transform various key sectors like manufacturing, like medical, and all sorts of things like that.",
+      "zh": "另一件极其有趣的事是“人工智能+”（AI Plus），其核心在于技术扩散。这是一项自上而下的政策规划，旨在利用AI改造制造业、医疗等各个关键行业。"
+    },
+    {
+      "id": 29,
+      "start_sec": 486,
+      "speaker": "Kristy Loke",
+      "en": "And of course, critically, as a part of this, you need accessible models. And so there's the rise of open models in China in this period of 2024, and the government was really into it, you know, they were really into accessible AI.",
+      "zh": "当然，作为其中的关键一环，你需要易于获取的模型。因此，2024年期间中国出现了开源模型的崛起，政府对此非常热衷，他们非常支持普惠、易得的AI。"
+    },
+    {
+      "id": 30,
+      "start_sec": 500,
+      "speaker": "Kristy Loke",
+      "en": "And the thing about accessible AI is that sometimes you can make AI really efficiently, train them very efficiently, and are able to like build some secret sauces into your model. But when most things about it are in the open, then your competitors can copy from it.",
+      "zh": "而易得AI的特点在于，有时你可以非常高效地制造和训练AI，并在模型中加入一些独门秘籍。但当模型的大部分内容都处于开源状态时，你的竞争对手就可以从中借鉴复制。"
+    },
+    {
+      "id": 31,
+      "start_sec": 515,
+      "speaker": "Kristy Loke",
+      "en": "You know, some researcher in the West, I think, did a chart of how different frontier—not frontier—open models, closed models have actually been building on the architecture and the different innovation upon each other, right? So choosing this open model strategy is also going against this AGI-building worldview and framework.",
+      "zh": "我想西方有位研究人员曾绘制过一张图表，展示不同的开源模型和闭源模型实际上是如何相互借鉴架构和各项创新的，对吧？因此，选择这种开源模型战略，同样与构建AGI的世界观和框架背道而驰。"
+    },
+    {
+      "id": 32,
+      "start_sec": 534,
+      "speaker": "Kristy Loke",
+      "en": "And then of course, the most interesting thing to me, because my full-time job really for the past few years is an AI governance researcher. The Chinese state does not look at governance in a 'let's race to the bottom, let's forget about safety, let's just, you know, let's just get to AGI first.' They don't think about it like that.",
+      "zh": "当然，对我来说最有趣的一点——因为过去几年我的全职工作就是AI治理研究员——是中国政府并不以“让我们竞相降低标准、忘掉安全、先抢到AGI再说”的心态看待治理。他们不是这样想的。"
+    },
+    {
+      "id": 33,
+      "start_sec": 552,
+      "speaker": "Kristy Loke",
+      "en": "They, for many, many times, just say development and governance are two sides of the same coin. And by my assessment, I think they say this because they understand very, very clearly that AI is something that if you want to move fast in it and you don't want to break things, you've got to be very, very, very smart about governing and preparing the governance infrastructure to jump ahead of the risk or to quickly respond to the risk and contain it.",
+      "zh": "他们多次强调，发展和治理是一体之两面。根据我的评估，他们之所以这么说，是因为他们非常清楚，在AI领域如果你想快速发展又不想搞砸事情，就必须极其明智地进行治理，并准备好治理基础设施，以抢在风险之前采取行动，或迅速响应并遏制风险。"
+    },
+    {
+      "id": 34,
+      "start_sec": 579,
+      "speaker": "Kristy Loke",
+      "en": "So those four things just make me realize, okay, so if we keep throwing the great power theory at China, Thucydides' Trap, and have that as the only theoretical lens to understand it, we will always be wrong about predicting what China's going to do next and explaining what it's currently doing and why.",
+      "zh": "所以这四点让我意识到，如果我们继续把大国竞争理论、“修昔底德陷阱”套用在中国身上，并将其作为理解中国的唯一理论视角，那么我们在预测中国下一步的行动以及解释其当前举措和动因时，就永远会出错。"
+    },
+    {
+      "id": 35,
+      "start_sec": 596,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, you've said that most American analysis of Chinese intentions",
+      "zh": "是的，你曾说过美国对中国意图的绝大多数分析"
+    },
+    {
+      "id": 36,
+      "start_sec": 600,
+      "speaker": "Kaiser Kuo",
+      "en": "tends to work from the outside in. It starts with this presupposition, with this theory, in this case sort of power maximization and all that flows from that, and projects it onto, you know, the actual policy.",
+      "zh": "往往是从外向内推演的。它先预设一个前提和理论——在这里就是权力最大化及其衍生的一切——然后将其投射到实际的政策上。"
+    },
+    {
+      "id": 37,
+      "start_sec": 613,
+      "speaker": "Kaiser Kuo",
+      "en": "Projection is what I think is happening here most of the time. It's just like, this is what we would do, therefore this is what anyone would do.",
+      "zh": "我认为大多数时候这里发生的正是这种“投射”。逻辑无非是：我们会这么做，因此换作任何人都会这么做。"
+    },
+    {
+      "id": 38,
+      "start_sec": 620,
+      "speaker": "Kaiser Kuo",
+      "en": "You take a very different approach, as you've said. You start, I think very admirably, with the concepts that the leadership itself uses, and then you compare them with what it did at moments of decision, at critical junctures.",
+      "zh": "正如你所说，你采取了截然不同的方法。你从领导层自身使用的概念入手——我认为这非常值得钦佩——然后将这些概念与他们在关键节点、做出重大决策时的实际行动进行比对。"
+    },
+    {
+      "id": 39,
+      "start_sec": 633,
+      "speaker": "Kaiser Kuo",
+      "en": "But you know, a lot of our listeners can't really be blamed for being a little wary of taking party formulations at face value, and I get that. How do you tell a concept that's actually steering decisions from one that is, you know, just window dressing or decoration or just pro forma?",
+      "zh": "不过，我们的很多听众对按字面意思去理解党的表述心存戒备，这也情有可原，我能理解。你如何区分一个真正引导决策的概念，和那些只是门面装饰、点缀或走过场的表述呢？"
+    },
+    {
+      "id": 40,
+      "start_sec": 654,
+      "speaker": "Kristy Loke",
+      "en": "It depends on where they're published. So I will not really weigh very highly what's published in Global Times, or media from the Chinese state that has to do with talking to the world or responding to what they think are slights, right, responding very strongly in a kind of exaggerated manner.",
+      "zh": "这取决于它们发表在什么平台上。所以，我不会太看重《环球时报》上的内容，或者那些面向国际发声、针对他们认为受到的轻慢而做出强烈甚至略显夸张回应的中国官方媒体。"
+    },
+    {
+      "id": 41,
+      "start_sec": 673,
+      "speaker": "Kristy Loke",
+      "en": "I wouldn't count those places highly or even include them, because those are about posturing. Those are not about policy articulation or communication.",
+      "zh": "我不会把那些渠道的权重放得太高，甚至不会纳入考量，因为那些属于姿态展示，而不是政策阐释或沟通。"
+    },
+    {
+      "id": 42,
+      "start_sec": 683,
+      "speaker": "Kristy Loke",
+      "en": "As I was kind of in this journey of finding the truth about China and AI, I happened upon two scholars that I really love: Sebastian Heilmann, who was at MERICS, and Professor Yuen Yuen Ang, who is currently at Johns Hopkins.",
+      "zh": "在我探寻中国与人工智能真相的过程中，我偶然读到了两位我非常欣赏的学者的研究：曾在MERICS任职的Sebastian Heilmann，以及目前在约翰·霍普金斯大学任教的Yuen Yuen Ang教授。"
+    },
+    {
+      "id": 43,
+      "start_sec": 699,
+      "speaker": "Kristy Loke",
+      "en": "So those two scholars are very capable at understanding that because the Chinese bureaucracy is so big, they've got to be very good at communicating at different junctures—technological, geopolitical—what they want from the country and what they want to prioritize doing.",
+      "zh": "这两位学者非常敏锐地认识到，由于中国的官僚体系极为庞大，决策层必须善于在不同的节点上——无论是技术节点还是地缘政治节点——清晰地传达他们对国家的要求以及优先推进的事项。"
+    },
+    {
+      "id": 44,
+      "start_sec": 715,
+      "speaker": "Kristy Loke",
+      "en": "So in China, do you prioritize the real estate market, or do you prioritize surviving the tech war waged under the Trump administration? So sometimes you really have to do those trade-offs.",
+      "zh": "比如在中国，你是优先保房地产市场，还是优先在特朗普政府发起的科技战中生存下来？因此，有时你确实必须做出这种权衡取舍。"
+    },
+    {
+      "id": 45,
+      "start_sec": 726,
+      "speaker": "Kristy Loke",
+      "en": "And in order to do that, you really need to communicate what your plan is and what the ultimate goals are. Also, China transitioned from a planned economy in the fifties into this reform and opening period, and then what's happening today.",
+      "zh": "为了做到这一点，你确实需要阐明你的计划是什么、最终目标是什么。此外，中国从上世纪50年代的计划经济转型到改革开放时期，再到如今的局面。"
+    },
+    {
+      "id": 46,
+      "start_sec": 741,
+      "speaker": "Kristy Loke",
+      "en": "And so they also have to communicate what is to be expected of the political-economic system, what are the goods and what are the bads. What I was very struck by is if you actually look at the policy-communicating outlets like Qiushi, where they articulate what the elite consensus is, and sometimes they deliberate towards that endpoint,",
+      "zh": "因此，他们也必须明确传达外界对这套政经体制应当抱有怎样的预期，什么是好的，什么是不好的。令我印象非常深刻的是，如果你真正去读像《求是》这样负责政策沟通的刊物——他们在上面阐明精英层的共识，有时也会围绕这一目标展开探讨——"
+    },
+    {
+      "id": 47,
+      "start_sec": 759,
+      "speaker": "Kristy Loke",
+      "en": "or gov.cn, or sometimes Renmin Luntan is also pretty good, people.cn, but mostly I think I like Qiushi the most. And so they're really able to question some of the limits of the system of the past, and sometimes the current system.",
+      "zh": "还有中国政府网（gov.cn），有时《人民论坛》和人民网（people.cn）也相当不错，不过总的来说我最看重的还是《求是》。在这些平台上，他们确实能够去审视和质疑过去体制乃至有时是现行体制的一些局限性。"
+    },
+    {
+      "id": 48,
+      "start_sec": 778,
+      "speaker": "Kristy Loke",
+      "en": "Right, so in particular, one phrase that comes to mind is 'effective markets and conditionally active government.' They use that phrase a lot when it comes to innovation, because they realized coming out of 2018 and the first export control period that,",
+      "zh": "是的，特别是我立刻想到的一个提法：“有效市场和有条件的有为政府”。在谈及创新时他们频繁使用这个说法，因为经历过2018年及第一轮出口管制时期后，他们意识到，"
+    },
+    {
+      "id": 49,
+      "start_sec": 796,
+      "speaker": "Kristy Loke",
+      "en": "'Oh, innovation is really important, but not all innovation—maybe the core technology that defines the livelihood of the people and whether China is able to exit the middle-income trap.' And when it comes to those things, China has to build them.",
+      "zh": "“哦，创新固然非常重要，但并非所有创新都同等关键——真正决定民生以及中国能否跨越中等收入陷阱的，或许是核心技术。”而一旦涉及这些领域，中国就必须自主攻关。"
+    },
+    {
+      "id": 50,
+      "start_sec": 813,
+      "speaker": "Kristy Loke",
+      "en": "And the supply chain of technologies of the semiconductor sort is very, very chopped up into many, many pieces that are distributed globally. And so it's actually quite a headache, and they talk about this very openly: the private sector is very strong, the state has some advantages,",
+      "zh": "而像半导体这类技术的供应链被高度切分，分散在全球各地的无数个环节中。这实际上非常令人头疼，他们对此也谈得很坦诚：私营部门实力很强，国家也有自身的优势，"
+    },
+    {
+      "id": 51,
+      "start_sec": 831,
+      "speaker": "Kristy Loke",
+      "en": "and so in very, very particular areas, the state needs to be stronger and help organize these semiconductor supply chains. In other areas where the state has absolutely no advantage, then it should stay out of it, right? Like when it comes to AI models, or biotechnology to an extent.",
+      "zh": "因此在非常具体的特定领域，国家需要发挥更强的作用，帮助组织和协调这些半导体供应链。而在国家完全没有优势的其他领域，就应该放手退出，对吧？比如在AI大模型，以及在一定程度上在生物技术领域。"
+    },
+    {
+      "id": 52,
+      "start_sec": 849,
+      "speaker": "Kristy Loke",
+      "en": "So it's very interesting, because it means that they're extremely pragmatic, and it means that it's all about how to adapt the system and how to organize the bureaucracy around different challenges and different goals.",
+      "zh": "这非常有意思，因为这意味着他们极其务实，核心在于如何调整体制，以及如何围绕不同的挑战和目标来组织官僚体系。"
+    },
+    {
+      "id": 53,
+      "start_sec": 860,
+      "speaker": "Kristy Loke",
+      "en": "But also just through this process, what I found is that they always use some key terms to communicate: this is the priority, and this is our strategy for the time being.",
+      "zh": "而且在这个过程中我还发现，他们总是会用一些关键词来传递信号：这就是当前的优先事项，这就是我们现阶段的战略。"
+    },
+    {
+      "id": 54,
+      "start_sec": 872,
+      "speaker": "Kristy Loke",
+      "en": "And so some of them are 'unseen changes of a century,' which is still not studied enough despite having been mentioned here and there by some great scholars. 'Unseen changes of a century' is a concept developed by Xi in 2017.",
+      "zh": "其中之一就是“百年未有之大变局”，尽管一些优秀学者零星提及过，但对它的研究依然不够充分。“百年未有之大变局”是习近平在2017年提出的概念。"
+    },
+    {
+      "id": 55,
+      "start_sec": 887,
+      "speaker": "Kristy Loke",
+      "en": "And through it, he talks about how China is increasingly wealthy and it's also increasingly powerful, and with that comes a lot of risk and a lot of opportunities, especially in technology.",
+      "zh": "通过这个概念，他阐述了中国如何变得越来越富裕、越来越强大，而随之而来的是大量的风险与大量的机遇，尤其是在科技领域。"
+    },
+    {
+      "id": 56,
+      "start_sec": 900,
+      "speaker": "Kristy Loke",
+      "en": "And so the focus of the state therefore has to be about taking those opportunities so that they can transition the economy, and through that they can become strong.",
+      "zh": "因此，国家的重心必须放在抓住这些机遇上，以实现经济转型，并借此走向强大。"
+    },
+    {
+      "id": 57,
+      "start_sec": 911,
+      "speaker": "Kristy Loke",
+      "en": "And the strength in that framing is about defending themselves against being chopped off of technological and various supplies and not being able to develop their economy.",
+      "zh": "在这种语境下，“强大”意味着能够抵御在技术和各类物资供应上被“断供”的风险，避免经济发展受阻。"
+    },
+    {
+      "id": 58,
+      "start_sec": 922,
+      "speaker": "Kristy Loke",
+      "en": "So, you know, this consistent framing, we still see it today in the most important documents where they talk to themselves about priorities, like the Five-Year Plans, like various strategic documents on AI.",
+      "zh": "所以，这种一以贯之的叙事框架，我们至今仍能在他们内部讨论优先事项的最重要文件中看到，比如“五年规划”以及各类关于人工智能的战略文件。"
+    },
+    {
+      "id": 59,
+      "start_sec": 934,
+      "speaker": "Kristy Loke",
+      "en": "And so I think once they communicate it so clearly across time and consistently adopt it, I find it hard to think that it's, you know, just propaganda. There are other ones as well.",
+      "zh": "因此我认为，当他们跨越不同时期如此清晰地传达并一贯采纳这一理念时，我很难认为这仅仅是政治宣传。此外还有其他一些概念。"
+    },
+    {
+      "id": 60,
+      "start_sec": 945,
+      "speaker": "Kaiser Kuo",
+      "en": "Your approach to this might work for people who are really familiar with the processes in the Chinese Communist Party's creation of legislation, in the whole political process of it. But I'm imagining you talking to people who are very AGI-pilled in the United States.",
+      "zh": "你的这种研究路径，对于那些非常熟悉中国共产党立法程序以及整个政治运作过程的人来说或许行得通。但我试想了一下，如果你去和美国那些深信通用人工智能（AGI）叙事的人交流。"
+    },
+    {
+      "id": 61,
+      "start_sec": 966,
+      "speaker": "Kaiser Kuo",
+      "en": "I've said there's, I think, projection at work in the way that a lot of American analysis of what China wants when it comes to AI has actually worked. That the need to beat China to RSI, to recursive self-improvement, or to AGI, however you define that, is based on this assumption that were China to get there first, they would certainly do their worst, right?",
+      "zh": "我曾说过，美国在分析中国在人工智能领域的意图时，往往存在一种“心理投射”。无论你如何定义递归自我改进（RSI）或AGI，美国之所以认为必须抢在中国之前实现，正是基于这样一种假设：如果中国率先抵达终点，他们肯定会做最坏的事，对吧？"
+    },
+    {
+      "id": 62,
+      "start_sec": 988,
+      "speaker": "Kaiser Kuo",
+      "en": "They would use it in ways to preemptively take down American critical infrastructure, what have you. I wonder how you deal with that particular argument.",
+      "zh": "他们会利用它先发制人地摧毁美国的关键基础设施等等。我想知道你是如何应对这种特定论调的。"
+    },
+    {
+      "id": 63,
+      "start_sec": 996,
+      "speaker": "Kaiser Kuo",
+      "en": "This idea that is present very much in Dario Amodei's Machines of Loving Grace essay, many of his other writings, just assumes that China will make nefarious first use of RSI or AGI. How do you deal with that?",
+      "zh": "这种观点在Dario Amodei的《爱与恩典的机器》（Machines of Loving Grace）一文以及他的许多其他文章中都非常明显，它直接预设中国会恶意率先使用RSI或AGI。你如何回应这种观点？"
+    },
+    {
+      "id": 64,
+      "start_sec": 1011,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, I don't imagine that you come at them with what you just laid out, that, 'Oh no, you have to ignore what's in Global Times and focus instead on the stuff in Qiushi and...' That's not going to work. What do you say to them, you know, in that moment?",
+      "zh": "我的意思是，我很难想象你会直接用刚才那套话去反驳他们，比如“哦不，你们得忽略《环球时报》的内容，转而关注《求是》杂志上的文章……”这肯定行不通。在那种时刻，你会对他们说什么？"
+    },
+    {
+      "id": 65,
+      "start_sec": 1026,
+      "speaker": "Kristy Loke",
+      "en": "I think it's a Sisyphean struggle, but I believe in almost empowering people with as much knowledge as possible. So I actually do. I actually do talk to my friends or my colleagues and folks in the kind of AGI safety community.",
+      "zh": "我觉得这就像西西弗斯推石上山一样艰难，但我相信尽可能多地为人们提供知识赋能。所以我确实会这么做。我确实会和我的朋友、同事以及AGI安全界的人士交流。"
+    },
+    {
+      "id": 66,
+      "start_sec": 1041,
+      "speaker": "Kristy Loke",
+      "en": "I walk them through this kind of concept and like what actually drives the state and how it operates. And I have a couple of chances to deliver some seminars at MATS, which is an AI safety research organization that I'm with.",
+      "zh": "我会带他们梳理这类概念，讲解真正驱动这个国家的是什么以及它是如何运作的。我也有过几次机会，在我所在的AI安全研究机构MATS举办研讨会。"
+    },
+    {
+      "id": 67,
+      "start_sec": 1056,
+      "speaker": "Kristy Loke",
+      "en": "And the feedback's really interesting. It's usually, 'Huh, I never thought about that.' And when I gave a presentation of this sort in the past in Toronto, also in a safety hub, I think I did get a lot of pushback because people had very, very strong what I sometimes call ideological assumptions—",
+      "zh": "得到的反馈非常有趣，通常是：“咦，我从来没想过这一点。”不过过去我在多伦多的一个AI安全中心做类似演讲时，确实遇到了很多抵触，因为人们抱有非常强烈的、我有时称之为“意识形态预设”的看法——"
+    },
+    {
+      "id": 68,
+      "start_sec": 1077,
+      "speaker": "Kaiser Kuo",
+      "en": "No, they're very much ideological, yeah.",
+      "zh": "没错，那确实非常意识形态化。"
+    },
+    {
+      "id": 69,
+      "start_sec": 1079,
+      "speaker": "Kristy Loke",
+      "en": "—about China. Yeah, ideological because it's really hard to get them to think outside of it.",
+      "zh": "——关于中国的意识形态预设。是的，说它意识形态化，是因为真的很难让他们跳出那个框架去思考。"
+    },
+    {
+      "id": 70,
+      "start_sec": 1087,
+      "speaker": "Kristy Loke",
+      "en": "But I think the first step to a cure, or the first step to a better lens approaching China and understanding China is stop thinking about it as a black box. Think about paths to white-boxing it, to kind of understanding how it behaves, what drives it according to what it says, and then just testing if they keep doing what they say they're going to do, especially pertaining to AI and AGI.",
+      "zh": "但我认为解决之道的第一步，或者说以更好视角接触和理解中国的第一步，是停止把它当作一个“黑箱”。要思考如何将其“白箱化”，去理解它的行为方式、根据它自己的表述去理解其背后的驱动力，然后检验他们是否一直在践行自己说过的话，尤其是在AI和AGI领域。"
+    },
+    {
+      "id": 71,
+      "start_sec": 1114,
+      "speaker": "Kristy Loke",
+      "en": "I think the AGI and AI building thing is very telling, right? So if a state is not prioritizing it in the ways that we think it is, then we really have to rethink how it behaves. Yeah.",
+      "zh": "我认为AGI和AI建设这件事很能说明问题，对吧？如果一个国家并没有按照我们以为的方式去优先发展它，那我们就真的必须重新思考它的行为逻辑了。"
+    },
+    {
+      "id": 72,
+      "start_sec": 1126,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. One concept that you return to often is 'four orientations,' the 四个面向. This idea Xi Jinping set out back in 2020, back before the age of the LLM, before, you know, ChatGPT.",
+      "zh": "是的。你经常提到的一个概念是“四个面向”。这是习近平早在2020年提出的概念，那时还在大语言模型（LLM）时代之前，在ChatGPT出现之前。"
+    },
+    {
+      "id": 73,
+      "start_sec": 1144,
+      "speaker": "Kaiser Kuo",
+      "en": "That science and technology should face the world's technological frontier, the economy, the country's major needs, and the people's lives and health. These are the four facets that he prioritizes.",
+      "zh": "即科学技术要面向世界科技前沿、面向经济主战场、面向国家重大需求、面向人民生命健康。这就是他所强调的四个方面。"
+    },
+    {
+      "id": 74,
+      "start_sec": 1158,
+      "speaker": "Kaiser Kuo",
+      "en": "You've walked through these elsewhere, so let me ask it another way. Which of these four things—the economy, the country's major needs, people's lives, and the tech frontier—which of these has done the most to explain China's behavior since the advent of large language models?",
+      "zh": "你在其他地方已经详细梳理过这些内容了，所以我换个方式问。在这四项当中——经济、国家重大需求、人民生命健康以及科技前沿——自大语言模型问世以来，哪一项最能解释中国的行为？"
+    },
+    {
+      "id": 75,
+      "start_sec": 1178,
+      "speaker": "Kaiser Kuo",
+      "en": "And which would you say outsiders mistakenly pay the least attention to?",
+      "zh": "而你认为外部观察者又错误地对哪一项关注最少？"
+    },
+    {
+      "id": 76,
+      "start_sec": 1186,
+      "speaker": "Kristy Loke",
+      "en": "I'm going to cheat a little bit and say maybe two. So maybe the last two. I'll start with the last one first.",
+      "zh": "我要稍微“作弊”一下，选两个。大概是最后两个。我先从最后一个说起。"
+    },
+    {
+      "id": 77,
+      "start_sec": 1195,
+      "speaker": "Kristy Loke",
+      "en": "The last one is really entirely about governance, right? So the four orientations is about...",
+      "zh": "最后一个其实完全是关于治理的，对吧？“四个面向”关乎的是……"
+    },
+    {
+      "id": 78,
+      "start_sec": 1200,
+      "speaker": "Kristy Loke",
+      "en": "the top leaders like Xi communicating to the rest of the country and its various local leaders about what S&T work is all about, like what sort of S&T goals are to be prioritized.",
+      "zh": "像习近平这样的最高领导人，向全国以及各地领导传达科技工作究竟是什么，以及应该优先考虑哪些科技目标。"
+    },
+    {
+      "id": 79,
+      "start_sec": 1212,
+      "speaker": "Kristy Loke",
+      "en": "I want to add a note here that it's very interesting that they did not say AI deserves its own four orientations. They actually think about AI through four orientations, which means that AI is a different kind of technology, but it's not different enough to get its own.",
+      "zh": "我想在这里补充一点，非常有趣的是，他们并没有说AI值得拥有自己专属的“四个面向”。他们实际上是通过“四个面向”来思考AI的，这意味着AI是一种不同的技术，但还没有特别到需要单独为其制定一套标准的程度。"
+    },
+    {
+      "id": 80,
+      "start_sec": 1229,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, we'll get into that in a bit. I mean, I do have a question for you about that, because that's a major point of distinction. What is AI? Is it a special technology, class of technology, or does it have enough in common with other transformative technologies of the past? But yeah, go on.",
+      "zh": "是的，我们待会儿会深入探讨。我的意思是，我确实想就此问你一个问题，因为这是一个非常关键的区别。AI究竟是什么？它是一种特殊的技术或技术门类，还是与过去的其他变革性技术有足够多的共同点？不过好，你继续说。"
+    },
+    {
+      "id": 81,
+      "start_sec": 1247,
+      "speaker": "Kristy Loke",
+      "en": "Yes. And so about the governance point. So as I was saying, I was tracing it very closely since the beginning of 2023 and really since today or yesterday, right? About how the state thinks about AI governance and whether it is a reckless kind of character or actor.",
+      "zh": "好的。那么关于治理这一点。就像我刚才说的，我从2023年初就开始非常密切地追踪这一领域，一直到今天或昨天，都在关注国家如何看待AI治理，以及它是否是一个鲁莽的角色或行为体。"
+    },
+    {
+      "id": 82,
+      "start_sec": 1266,
+      "speaker": "Kristy Loke",
+      "en": "Does it think about AI primarily through the sense of surveillance and control? Or is it thinking about AI in the sense of how do we, again, feed the people, transition the economy, mature the economy, and then ultimately also make sure that people's lives are actively getting better and that they feel like their lives are getting better through the technology?",
+      "zh": "它是主要从监控和管制的角度来看待AI吗？还是说，它是从我们如何再次解决民众温饱、实现经济转型、使经济走向成熟，并最终确保人们的生活切实变得更好、让他们感受到技术让生活变得更美好的角度来思考AI？"
+    },
+    {
+      "id": 83,
+      "start_sec": 1292,
+      "speaker": "Kristy Loke",
+      "en": "I think this actually has a lot to do with culture. This also has a lot to do with the long-term horizon thinking of the party state. So when you think about things in the long term, just kind of feeding people today is not as good as having people be fed and be happy overall in the long term, and that they can project themselves and be proud of the technology, but also feel happy through the technology.",
+      "zh": "我认为这实际上与文化有很大关系，也与党国体制的长期视野思维密切相关。所以当你从长远角度思考问题时，仅仅让人们今天吃饱，远不如让人们在长期内整体上既吃饱又感到幸福，并且能够将自我投射其中，既为这项技术感到自豪，又能通过这项技术感到快乐。"
+    },
+    {
+      "id": 84,
+      "start_sec": 1317,
+      "speaker": "Kristy Loke",
+      "en": "So one way to kind of like see how this is laid out and implemented in practice is how China's been treating AI companions. So within months of the U.S. having some notable cases of suicides because of prolonged interactions with AI companions from various companies, China basically laid out a draft law and then, I think within weeks or months, it then passed it.",
+      "zh": "因此，观察这一理念在实践中如何布局和实施的一个切入点，就是中国如何对待AI伴侣。在美国发生几起因长期与各公司AI伴侣互动而导致的备受瞩目的自杀事件后，几个月内，中国就出台了一项法律草案，我想在几周或几个月内就获得通过了。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1341,
+      "speaker": "Kristy Loke",
+      "en": "And it basically outlawed many forms of AI companion exploitation. It basically made it really hard for young people to get addicted to it. But it also promotes the use of AI companion amongst people who are older and whose kids have left them to work in, I don't know, big towns and things like that.",
+      "zh": "该法律基本上取缔了多种形式的AI伴侣剥削行为，让年轻人很难对其上瘾。但与此同时，它也推广在老年人群体中使用AI伴侣，尤其是那些子女离家去大城市工作的人。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1362,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure, sure, sure.",
+      "zh": "没错，没错。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1363,
+      "speaker": "Kristy Loke",
+      "en": "That is really interesting because that actively help people feel better and get out of loneliness, which is, you know, worth it.",
+      "zh": "这真的很有趣，因为它积极地帮助人们感觉更好，摆脱孤独，这很有价值。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1371,
+      "speaker": "Kristy Loke",
+      "en": "So I thought that was interesting. And then in terms of China's thought on AI safety. Well, on one hand, when we purely think about comparing U.S. legislations and U.S. labs' self-governance against what China's labs have been doing, that kind of apple-to-apple comparison or apples-to-orange comparison, that doesn't really work.",
+      "zh": "所以我认为这很有意思。至于中国对AI安全的看法。嗯，一方面，如果我们纯粹去比较美国的立法、美国实验室的自我治理与中国实验室的做法，这种“苹果对苹果”或“苹果对橘子”的比较其实并不奏效。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1396,
+      "speaker": "Kristy Loke",
+      "en": "I think a different way of looking at Chinese AI governance is actually how does the governance infrastructure work in China? What is the particular culture there? And have they been working really hard towards being prepared for different kinds of risks? And are they increasingly caught up with the most consequential concerns in the West, but also hoping to contribute in their own ways to those solutions?",
+      "zh": "我认为看待中国AI治理的另一种方式，其实是去探究中国的治理基础设施是如何运作的？那里的特定文化是什么？他们是否在非常努力地为各种风险做好准备？他们是否越来越跟上西方最重大的关切，同时也希望以自己的方式为这些解决方案做出贡献？"
+    },
+    {
+      "id": 90,
+      "start_sec": 1420,
+      "speaker": "Kristy Loke",
+      "en": "In which case, I think they are, and they have been since 2023. It's just that they might not want to legislate or over-legislate because the state is much stronger, and the state can really scare companies if they give a small signal and it's taken as a much bigger signal.",
+      "zh": "从这个角度来看，我认为是的，而且从2023年以来一直如此。只是他们可能不想立法或过度立法，因为国家力量要强大得多，如果国家发出一个小信号，却被解读为一个大得多的信号，真的会吓到企业。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1439,
+      "speaker": "Kristy Loke",
+      "en": "So I think in terms of what they've been doing, in terms of like being really caught up with discussions in the West and moving the infrastructure towards an AI emergency, and being willing to talk to the U.S. about incident reporting and things like that, then I think it's moving in the right direction.",
+      "zh": "所以我认为，就他们一直在做的事情而言——比如真正跟上西方的讨论，将基础设施推向应对AI紧急情况的方向，并且愿意与美国讨论事件报告之类的事情——我认为它正朝着正确的方向发展。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1455,
+      "speaker": "Kaiser Kuo",
+      "en": "You've written before that the \"good enough\" approach, having labs stay close to the frontier without trying to own it, may have started off as mere necessity because, you know, China was short of compute, didn't have the advanced chips and maybe even the capital.",
+      "zh": "你之前写过，这种“够用就好”的策略——让实验室保持在前沿附近，而不试图独占前沿——最初可能只是出于无奈，因为中国缺乏算力，没有先进芯片，甚至可能缺乏资金。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1470,
+      "speaker": "Kaiser Kuo",
+      "en": "But as domestic chipmaking improves, as those sorts of constraints loosen, what do you expect to happen to that strategy? Was that \"good enough\" by design, or was that just sort of a virtue of necessity?",
+      "zh": "但随着国内芯片制造能力的提升，随着这类限制的放松，你预计这一策略会发生什么变化？这种“够用就好”是刻意为之的设计，还是仅仅是无奈之举下的顺水推舟？"
+    },
+    {
+      "id": 94,
+      "start_sec": 1488,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, so my supervisor Kerry Brown likes to say that the party is actually really good at being a risk manager. Like it's something that they have kind of done over a long period of time, and that's something they're good at.",
+      "zh": "是的，我的导师 Kerry Brown 喜欢说，中国共产党实际上非常擅长做风险管理者。这是他们长期以来一直在做的事情，也是他们擅长的领域。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1500,
+      "speaker": "Kristy Loke",
+      "en": "I agree when it comes to AI. I also want to add that as early as 2018, because the organizing principle for how China looks at the world and looks at the state of the world and China's position in it is through unseen changes of a century, right? Which has benefits and risks.",
+      "zh": "在AI问题上我同意这一点。我还想补充的是，早在2018年，中国看待世界、看待世界格局以及中国在其中所处位置的根本原则，就是“百年未有之大变局”，对吧？这其中既有机遇也有风险。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1517,
+      "speaker": "Kristy Loke",
+      "en": "Because of that, they were very, very early in terms of spotting the true nature of AI, which is that there are pros and there are loads of cons. And they call it—by they, I mean Xi himself—actually call it black swan and gray rhinos in terms of unexpected things from various sectors, but particularly this technology.",
+      "zh": "正因如此，他们非常早就洞察到了AI的真实本质，即它有利也有很多弊端。他们——我指的是习近平本人——实际上将各行各业、尤其是这项技术中出现的意外情况，称为“黑天鹅”和“灰犀牛”事件。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1537,
+      "speaker": "Kaiser Kuo",
+      "en": "Gray rhino, for anyone who doesn't know, is something that's obvious, as you know, it's sort of an obvious risk.",
+      "zh": "对于不了解的人来说，“灰犀牛”指的是那些显而易见的、某种程度上可预见的风险。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1543,
+      "speaker": "Kristy Loke",
+      "en": "Mm. And so essentially they have been emphasizing controllability of the technology from 2019. So 2019 was a year or two after export controls in the U.S. started, and they redefined what technological security means.",
+      "zh": "嗯。因此，从2019年起，他们基本上就一直在强调技术的可控性。2019年距离美国开始实施出口管制过去了一两年，他们重新定义了“科技安全”的含义。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1561,
+      "speaker": "Kristy Loke",
+      "en": "And that has a lot to do with—there are two prongs that stand out within it. The first is making sure that the advantages that a foreign country might have will not be used directly to harm China's ability to develop its economy and technology.",
+      "zh": "这其中有两个非常突出的维度。第一是确保外国可能拥有的优势不会被直接用来损害中国发展经济和科技的能力。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1575,
+      "speaker": "Kristy Loke",
+      "en": "So again, phrased very defensively. And then the other part is about the continuous ability to develop science and technology.",
+      "zh": "同样，这种表述非常具有防御性。而另一部分则关乎持续发展科学技术的能力。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1583,
+      "speaker": "Kristy Loke",
+      "en": "And if we look at China's technological security concept, officially defined as recently as 2019 as such, then it's pretty clear that the reason why they're still kind of letting some companies be in the AGI game is because they think the risks and benefits are still—like the side of the benefits are still winning.",
+      "zh": "如果我们审视中国早在2019年就正式界定的这一科技安全观，就会非常清楚：他们之所以目前还允许一些公司参与通用人工智能（AGI）的竞争，是因为在他们看来，风险与收益相比，收益这一方仍然占上风。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1604,
+      "speaker": "Kristy Loke",
+      "en": "But once it tips to the other side, they will switch accordingly, because that's just how it works. A recent example is the export control proposals from China of October.",
+      "zh": "但一旦天平倒向另一边，他们就会相应地调整政策，因为事情就是这样运作的。最近的一个例子就是中国在10月份提出的出口管制建议。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1617,
+      "speaker": "Kristy Loke",
+      "en": "And that's when they were saying, soon, we hope and think that we should prevent the release of really frontier open models above a certain compute threshold and with some cyber risk to be released or to be released without oversight.",
+      "zh": "当时他们表示，希望并认为很快应当阻止超过一定算力阈值且存在一定网络风险的真正前沿开源模型在未经监管的情况下发布。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1632,
+      "speaker": "Kristy Loke",
+      "en": "So willingness to legislate is already there. And because the AI safety awareness is also growing, I'm very, very confident that in time, when the U.S. feels like a pause is needed and China is seeing some of the risks, a pause will be possible, in a political environment check.",
+      "zh": "因此，立法的意愿已经存在。而且由于AI安全意识也在不断增强，我非常非常有信心，假以时日，当美国觉得需要暂停研发，而中国也看到了一些风险时，在政治环境允许的情况下，暂停是完全有可能的。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1652,
+      "speaker": "Kaiser Kuo",
+      "en": "Just now you hinted at a difference, you know, some distance between the Chinese state and the Chinese frontier labs themselves, and you're very careful to separate these things.",
+      "zh": "刚才你暗示了中国政府与中国的前沿实验室之间存在某种差异和距离，而且你非常谨慎地将这两者区分开来。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1664,
+      "speaker": "Kaiser Kuo",
+      "en": "Liang Wenfeng, who of course heads DeepSeek, he does talk about building artificial general intelligence, and you've said he isn't quite alone, you know, this is something that's not uncommon among leaders of these labs. How should we think about the distance between what the state wants and what its most ambitious labs want?",
+      "zh": "DeepSeek的掌门人梁文锋确实谈到过构建通用人工智能（AGI），你也说过他并非孤例，这在这些实验室的负责人中并不罕见。我们该如何理解政府的目标与那些最具野心的实验室的目标之间的距离？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1684,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, and I think just like an additional thing to add within this question is also, if the government wants Liang or DeepSeek to stop, they can, right? That is no question.",
+      "zh": "是的，我想在这个问题上再补充一点：如果政府想让梁文锋或DeepSeek停下来，他们完全做得到，对吧？这一点毫无疑问。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1697,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, that's a given, I think. More easily than the U.S. can stop Anthropic.",
+      "zh": "嗯，我想这是不言而喻的。比美国政府叫停Anthropic要容易得多。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1701,
+      "speaker": "Kristy Loke",
+      "en": "Exactly. I'm not as sure about Anthropic and the Trump administration per se.",
+      "zh": "没错。至于Anthropic和特朗普政府之间，我就没那么确定了。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1706,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, so I think the labs are very kind of normal, right, pretty normal. So except for DeepSeek, everyone else from Xiaomi to Alibaba's Qwen team to Moonshot and Z.ai are just trying to survive. It's hyper-competitive to operate in the Chinese ecosystem, as we know.",
+      "zh": "是的，所以我认为这些实验室其实都非常“正常”。除了DeepSeek之外，其他所有公司——从小米到阿里巴巴的通义千问（Qwen）团队，再到月之暗面（Moonshot）和智谱AI——都只是在努力生存。正如我们所知，在中国的生态系统中运营竞争极其激烈。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1725,
+      "speaker": "Kristy Loke",
+      "en": "And in AI, it's particularly true. Many teams from founders of Meituan or from Kai-Fu Lee, 01.AI, they've all folded into doing something else, non-frontier LLM building or been acquired, because they were just not competitive enough.",
+      "zh": "在AI领域尤其如此。许多团队，比如来自美团创始人的团队，或者李开复的零一万物（01.AI），都已经转型去做其他业务、不再研发前沿大语言模型，或者被收购了，因为它们的竞争力还不够强。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1741,
+      "speaker": "Kristy Loke",
+      "en": "And so if you were, you know, Xiaomi, you would just try to stay in the game and use that AI to empower your other business, like your phone business or your car driving business.",
+      "zh": "所以如果你是小米，你就会努力留在牌桌上，并用AI去赋能你的其他业务，比如手机业务或汽车驾驶业务。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1753,
+      "speaker": "Kristy Loke",
+      "en": "And so I think it's all about profit and survival through delivering really good technology and synergy across other business lines. An example is ByteDance's Doubao, which when I was in Shanghai earlier this year, it was everywhere at the airport.",
+      "zh": "因此我认为，一切都关乎通过提供真正优秀的技术以及跨业务线的协同效应来实现盈利和生存。一个例子就是字节跳动的“豆包”，今年早些时候我在上海时，机场里到处都是它的广告。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1767,
+      "speaker": "Kristy Loke",
+      "en": "They can afford the advertising fees because they are viral, and it just leans into something that ByteDance is very good at, you know, just building viral apps.",
+      "zh": "他们付得起这些广告费，因为产品具有病毒式传播效应，这恰好发挥了字节跳动非常擅长的能力，那就是打造爆款应用。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1778,
+      "speaker": "Kristy Loke",
+      "en": "They are the norms. These are the norms in terms of profit chasing and survival mode operating. Then we have the very abnormal company in the form of DeepSeek.",
+      "zh": "它们才是常态。在追逐利润和生存模式运营方面，这些都是常态。然后我们看到了DeepSeek这样一家非常“反常”的公司。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1790,
+      "speaker": "Kristy Loke",
+      "en": "It didn't need like VC money for a long time. It was driven entirely by the vision of a guy like Liang Wenfeng, who really...",
+      "zh": "它很长一段时间里都不需要风投的资金。它完全是由像梁文锋这样的人的愿景驱动的，他真的……"
+    },
+    {
+      "id": 117,
+      "start_sec": 1800,
+      "speaker": "Kristy Loke",
+      "en": "By his writing, like judging by his writing, I haven't met him, but judging by his writing it seems like he does have a pro-distribution and making sure everyone has access to models and basic intelligence through being one of the frontier labs in the world, and then distributing the technology.",
+      "zh": "从他的文章来看——我没见过他，但仅从他的文字来看——他似乎确实支持技术普惠，希望通过成为全球前沿实验室之一，然后将技术分发出去，确保每个人都能用上这些模型和基础智能。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1817,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "没错。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1818,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I think it's in the blood of the talent they draw as well. So that is an abnormal company. But I have full faith that if the government wants to shut them down, if it really comes to that, right, it has to be a high bar, but if it really comes to that, then that can happen.",
+      "zh": "是的，我认为这也融入了他们所吸引的人才的基因里。所以这确实是一家“反常”的公司。但我完全相信，如果政府想关停他们，如果事情真的走到那一步——当然这需要很高的门槛——但如果真的到了那一步，政府是完全可以做到的。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1833,
+      "speaker": "Kaiser Kuo",
+      "en": "Some folks have argued that Beijing will always choose internal security over technological development. They point to the Minister of State Security's warning in September that AI could threaten political security. You've said yourself that the state could step in quite drastically if it decided that the technology was getting out of hand.",
+      "zh": "有些人认为，北京方面总是会把内部安全置于技术发展之上。他们指出，国家安全部部长在9月份曾警告称，人工智能可能会威胁政治安全。你自己也说过，如果国家认为这项技术正在失控，可能会采取相当严厉的介入措施。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1854,
+      "speaker": "Kaiser Kuo",
+      "en": "How does security sit alongside the four orientations, and what would stepping in look like? Is there precedent so far aside from, you know, the chatbots and things like that, the companion AIs, the AI boyfriends and girlfriends and things like that they've come down heavy-handed on?",
+      "zh": "安全问题是如何与“四个面向”并存的？所谓的“介入”又会是什么样子？除了他们已经重拳整治过的聊天机器人、陪伴型AI、AI男女朋友之类的产品之外，目前还有其他先例吗？"
+    },
+    {
+      "id": 122,
+      "start_sec": 1871,
+      "speaker": "Kristy Loke",
+      "en": "I think the way of modeling Chinese state thinking through whether it's just about control or development, or like security in that sense of like social stability, is quite crass to me. It's quite crude.",
+      "zh": "我认为，把中国政府的思维模式简单归结为“究竟是要控制还是要发展”，或者把安全仅仅理解为社会稳定，这种建模方式在我看来相当粗糙，甚至有些生硬。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1884,
+      "speaker": "Kristy Loke",
+      "en": "The reason for that is because the way that the Chinese state thinks, as far as I can tell, is that if China at this point in time, when it's getting richer, but the distribution of these gains are not happening as fast as they want, and the innovation leading to productivity gains on the scale of industrial revolution is not happening yet, and maybe that's going to take a long time.",
+      "zh": "原因在于，据我观察，中国政府的思考方式是这样的：在当前这个时间节点，中国正在变得更富裕，但这些收益的分配速度并没有达到他们希望的那么快，而能够带来工业革命级别生产力跃升的创新也尚未出现——也许这还需要很长时间。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1907,
+      "speaker": "Kristy Loke",
+      "en": "The thing that's really keeping leaders up at night is not whether people are going to riot tomorrow. No. They're concerned about whether young people and people of the next generation are able to have a higher salary and like sustainably improve quality of life.",
+      "zh": "真正让领导层夜不能寐的，并不是明天老百姓会不会上街闹事。不是的。他们真正关心的是，年轻人和下一代人能否获得更高的收入，以及生活质量能否得到可持续的改善。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1924,
+      "speaker": "Kristy Loke",
+      "en": "And so, in order to do that, they have made a full-on bet, not on AGI, but on technologies that are emerging like biotechnology, various other technologies like EVs and AI to lead them towards that more mature, more advanced economy.",
+      "zh": "因此，为了实现这一目标，他们押下了重注——不是押在通用人工智能（AGI）上，而是押在生物技术、电动汽车以及人工智能等新兴技术上，希望借此引领中国走向更成熟、更发达的经济体。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1942,
+      "speaker": "Kristy Loke",
+      "en": "And through technology and through tech-empowered economy, economic growth, they can then stay happy and healthy and secure in party rule, but also making sure that everyone feels okay over time.",
+      "zh": "通过技术和科技赋能的经济增长，他们既能保持执政的稳固、健康与安全，同时也能确保随着时间的推移，每个人都能感到生活过得去。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1958,
+      "speaker": "Kristy Loke",
+      "en": "So that's really it, right? Like the security that they're concerned about, of course, has to do with like, you know, non-interference from other countries in terms of their development and things like that. But it really has to do with like, how do they keep people fed and continually so as they demand for good quality of life. Does that make sense?",
+      "zh": "所以本质上就是这样，对吧？他们所关心的安全问题，当然也包括不被其他国家干涉自身发展之类的事情。但归根结底，还是在于如何让老百姓吃饱穿暖，并在大家对高品质生活提出更高要求时，持续满足这种需求。这样解释说得通吗？"
+    },
+    {
+      "id": 128,
+      "start_sec": 1978,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, it makes perfectly good sense. I mean, it's a pretty sunny take on capabilities and intentions of governance, but it's one I happen to share.",
+      "zh": "是的，非常说得通。我的意思是，这是一种对治理能力和治理意图的相当乐观的看法，但我恰好也认同这种看法。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1989,
+      "speaker": "Kaiser Kuo",
+      "en": "Let's move back to the United States here. I said at the top that one's position on chips, on open versus closed models, and on safety, these all seem to travel together, right? You've offered an explanation as to why.",
+      "zh": "我们把话题拉回美国这边。我在节目开头说过，一个人在芯片问题、开源与闭源模型问题以及AI安全问题上的立场，似乎总是捆绑在一起的，对吧？你对此给出了一种解释。"
+    },
+    {
+      "id": 130,
+      "start_sec": 2004,
+      "speaker": "Kaiser Kuo",
+      "en": "You've written that what we're watching is actually a contest on the one hand between people for whom building artificial general intelligence is the overriding goal, the AGI-pilled people, and on the other hand, people who see AI as a general-purpose technology whose payoff is economic transformation on the scale of, as you said, an industrial revolution.",
+      "zh": "你曾写道，我们正在目睹的实际上是一场较量：一方是将构建通用人工智能（AGI）视为压倒一切的目标的人——也就是所谓“AGI信徒”；另一方则将AI视为一种通用技术，其回报正如你刚才所说，是工业革命级别的经济转型。"
+    },
+    {
+      "id": 131,
+      "start_sec": 2029,
+      "speaker": "Kaiser Kuo",
+      "en": "So let's go through that. I mean, it obviously has a reflection in China as well. How does a belief about what AI is come to decide where somebody stands on whether or not to sell advanced chips to China? Just take us through the logic really quickly.",
+      "zh": "那我们来梳理一下这个逻辑。当然，这在中国也有所体现。关于“AI是什么”的信念，是如何决定一个人在“是否向中国出售先进芯片”问题上的立场的？请快速带我们走一遍这个逻辑。"
+    },
+    {
+      "id": 132,
+      "start_sec": 2044,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I'm afraid this is going to be quite wonky, so sit tight.",
+      "zh": "好的，恐怕这会有点偏学术和专业，请坐稳了。"
+    },
+    {
+      "id": 133,
+      "start_sec": 2049,
+      "speaker": "Kaiser Kuo",
+      "en": "That's okay.",
+      "zh": "没关系。"
+    },
+    {
+      "id": 134,
+      "start_sec": 2052,
+      "speaker": "Kristy Loke",
+      "en": "So I recently watched a documentary, which I'll re-recommend like towards the end, but Machine God, which is I think hopefully premiering at Sundance by Steve Hsu, who is one of the last students of Richard Feynman.",
+      "zh": "我最近看了一部纪录片，我到节目最后还会再推荐一次，叫《Machine God》，希望它能在圣丹斯电影节首映，导演是Steve Hsu，他是Richard Feynman最后的学生之一。"
+    },
+    {
+      "id": 135,
+      "start_sec": 2066,
+      "speaker": "Kristy Loke",
+      "en": "Machine God is a pretty good documentary in terms of understanding what people who really care about AI risk and existential risk think this technology is. Put simply, it's going to be, you know, omnipresent and omnipotent, and it is going to absorb all value creation on Earth.",
+      "zh": "《Machine God》是一部非常好的纪录片，有助于理解那些真正关心AI风险和生存风险的人是如何看待这项技术的。简单来说，它将会变得无所不在、无所不能，并且会吸收地球上所有的价值创造。"
+    },
+    {
+      "id": 136,
+      "start_sec": 2086,
+      "speaker": "Kristy Loke",
+      "en": "And at the same time, because as it develops, it can suddenly grow and be very capable very quickly, it means that our ability to align it to our values, to make sure that...",
+      "zh": "与此同时，随着它的发展，它可能会在短时间内突然爆发式增长并变得极其强大，这意味着我们将其与人类价值观对齐、确保它……的能力……"
+    },
+    {
+      "id": 137,
+      "start_sec": 2100,
+      "speaker": "Kristy Loke",
+      "en": "we can be in control of it instead of it controlling us, are all like in the open.",
+      "zh": "……我们可以控制它，而不是被它控制，这些都摆在明面上了。"
+    },
+    {
+      "id": 138,
+      "start_sec": 2106,
+      "speaker": "Kristy Loke",
+      "en": "And so people who got attracted by this grand project of aligning, containing, building this kind of technology, um, usually come from an intellectual pocket called effective altruism.",
+      "zh": "因此，被这种对齐、遏制和构建此类技术的宏大工程所吸引的人，通常来自一个被称为“有效利他主义”（EA）的思想圈子。"
+    },
+    {
+      "id": 139,
+      "start_sec": 2121,
+      "speaker": "Kristy Loke",
+      "en": "And so effective altruism are people who mostly are utilitarians who believe that, you know, you can probably count the degree of like the number of people that are happy and make sure that you increase that, and you reduce the number of people or amount of suffering in the world.",
+      "zh": "有效利他主义者大多是功利主义者，他们相信你可以计算快乐的人数并确保增加这一数量，同时减少世界上受苦的人数或痛苦的总量。"
+    },
+    {
+      "id": 140,
+      "start_sec": 2139,
+      "speaker": "Kristy Loke",
+      "en": "It's just that when you try to quantify things like that, and when you mix utilitarianism with the desire to do the most good in the world, and you also care about AI potentially impacting on this project, then you become extremely tunnel-visioned, and you think that there's nothing more important than securing humans' future.",
+      "zh": "只是当你试图量化这类事物，把功利主义与“在世界上行最大之善”的愿望结合起来，同时又担心AI可能对这一工程产生冲击时，你就会变得极其视野狭隘，认为没有什么比确保人类的未来更重要了。"
+    },
+    {
+      "id": 141,
+      "start_sec": 2161,
+      "speaker": "Kristy Loke",
+      "en": "And to secure humans' future, because this technology is going to happen anyways because the components that allow it to happen—like compute being accessible, data being abundant—are there already, so someone's going to build it. So why don't you build it, right? You have good values, and you want good things.",
+      "zh": "为了确保人类的未来，既然这项技术无论如何都会出现——因为实现它的要素，比如可获得的算力、海量的数据，都已经具备了，总会有人去研发它。那为什么不是你来研发呢？你有良好的价值观，也希望看到好的结果。"
+    },
+    {
+      "id": 142,
+      "start_sec": 2178,
+      "speaker": "Kristy Loke",
+      "en": "And another side of EA and utilitarianism is that they're very happy with amassing power and money in order to do good, right? So there are bad apples out of EA like Sam Bankman-Fried, who conned a lot of people of money in order to do good.",
+      "zh": "有效利他主义和功利主义的另一面在于，他们非常乐意为了行善而聚敛权力和金钱，对吧？所以EA圈子里也出过像Sam Bankman-Fried这样的害群之马，为了所谓的“行善”而骗取了无数人的钱财。"
+    },
+    {
+      "id": 143,
+      "start_sec": 2196,
+      "speaker": "Kristy Loke",
+      "en": "So I think there's something that really needs to be investigated within like what perhaps are the blind spots, really big blind spots to this way of thinking.",
+      "zh": "所以我认为，这种思维方式中可能存在一些盲点，甚至是非常大的盲点，这确实需要深入探究。"
+    },
+    {
+      "id": 144,
+      "start_sec": 2206,
+      "speaker": "Kaiser Kuo",
+      "en": "The biggest one being, do they really want to do good? I mean, Sam Bankman-Fried, did he really want to do good in the world? And how do they define good, right?",
+      "zh": "最大的盲点就是，他们真的想行善吗？我是说，Sam Bankman-Fried他真的想为世界做好事吗？而且他们又是如何定义“善”的呢？"
+    },
+    {
+      "id": 145,
+      "start_sec": 2215,
+      "speaker": "Kristy Loke",
+      "en": "Actually, I think the most dangerous people are the ones who think they're doing good, and actually are driven that way.",
+      "zh": "其实，我认为最危险的人，正是那些自以为在行善、并且真正受此驱动的人。"
+    },
+    {
+      "id": 146,
+      "start_sec": 2221,
+      "speaker": "Kaiser Kuo",
+      "en": "The road to hell is paved with good intentions, right?",
+      "zh": "通往地狱之路是由善意铺就的，对吧？"
+    },
+    {
+      "id": 147,
+      "start_sec": 2224,
+      "speaker": "Kristy Loke",
+      "en": "Exactly. It can justify anything as long as it's them building the super AI first. So I think that is what we're trapped in in terms of the Anthropic line of thinking, which I've criticized a lot, because I think it's just very anti-human.",
+      "zh": "没错。只要是他们率先打造出超级AI，这就能为一切行为正名。所以我认为这就是我们在Anthropic那种思维路线中所陷入的困境，我对此批评过很多次，因为我觉得这非常反人类。"
+    },
+    {
+      "id": 148,
+      "start_sec": 2239,
+      "speaker": "Kristy Loke",
+      "en": "And then of course, it's been exposed recently by people like Max Tegmark and others who are, you know, a lot of people who care about safety know each other because it used to be really niche, right? So it's a small group, and so people know each other.",
+      "zh": "当然，最近Max Tegmark等人也揭露了这一点。要知道，关心AI安全的人彼此大多认识，因为这个圈子以前非常小众，是个很小的群体，所以大家都很熟。"
+    },
+    {
+      "id": 149,
+      "start_sec": 2252,
+      "speaker": "Kristy Loke",
+      "en": "And people like Max talk to people at these labs, and Anthropic are very open about basically handing over the future of humanity over to the AI when it's advanced enough. And it's all very anti-human.",
+      "zh": "像Max这样的人会与这些实验室的人交谈，而Anthropic方面非常坦率地表示，当AI足够先进时，基本上要把人类的未来移交给AI。这一切都非常反人类。"
+    },
+    {
+      "id": 150,
+      "start_sec": 2269,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, Chinese are humans too. Why is it that concern for the American population and its well-being takes such precedence over—I mean, to the point where they're overtly quite hostile to China? I mean, this is pretty consistent across all the EA types, right?",
+      "zh": "我的意思是，中国人也是人类。为什么对美国民众及其福祉的关切会占据如此绝对的优先地位——甚至到了公开对中国抱有相当敌意的地步？在所有EA类型的人当中，这一点似乎相当一致，对吧？"
+    },
+    {
+      "id": 151,
+      "start_sec": 2289,
+      "speaker": "Kaiser Kuo",
+      "en": "They have this sort of through line of hostility toward China. What explains that? Is it simply the ideological conviction that political democracy is inherently morally superior to authoritarianism, and that—I mean, is it a belief in something as simple as that?",
+      "zh": "他们似乎都有一条贯穿始终的对华敌意主线。这该如何解释？难道仅仅是因为意识形态上的信念，认为政治民主在道德上天然优越于威权主义？我是说，真的只是基于如此简单的信念吗？"
+    },
+    {
+      "id": 152,
+      "start_sec": 2308,
+      "speaker": "Kristy Loke",
+      "en": "I think there are two things. So one is path dependency. The other one is why is the China AI or China literacy and China scholarship world so bad?",
+      "zh": "我认为有两个原因。一是路径依赖。另一个问题是，为什么关于中国AI的认知、对华素养以及中国研究界会如此糟糕？"
+    },
+    {
+      "id": 153,
+      "start_sec": 2321,
+      "speaker": "Kristy Loke",
+      "en": "So I really have to unlearn so much in order for me to build a framework that has nothing to do with the schools that I paid a lot of money to study in, who trained me to think in the international relations way, or like to project theories onto China, and then to make assumptions about China through the authoritarian economics lens.",
+      "zh": "我真的必须摒弃很多过去学到的东西，才能建立起一套分析框架——它与我花大价钱去上的那些学校毫无关系。那些学校训练我用国际关系的思维方式，或者把各种理论投射到中国身上，然后透过“威权经济学”的棱镜去对中国做出预设。"
+    },
+    {
+      "id": 154,
+      "start_sec": 2341,
+      "speaker": "Kristy Loke",
+      "en": "Those things have failed to answer, predict, and explain so much about China and AI. But I have access to that knowledge to rebuild the ground truth because I speak the language and I'm bicultural.",
+      "zh": "这些方法在回答、预测和解释中国与AI的诸多问题上都失败了。但我有条件获取一手知识来重建客观事实，因为我会说中文，而且拥有双文化背景。"
+    },
+    {
+      "id": 155,
+      "start_sec": 2353,
+      "speaker": "Kristy Loke",
+      "en": "Most people don't have the bicultural background, and most people do not speak the language. You do not go to Qiushi, as you were saying earlier, right? You do not go to Qiushi, the Party journal. Instead, you read certain media, you listen to certain channels of communication.",
+      "zh": "大多数人没有这种双文化背景，也不懂中文。正如你刚才提到的，你不会去读《求是》这样的党刊，而是去读特定的媒体，听取特定的信息渠道。"
+    },
+    {
+      "id": 156,
+      "start_sec": 2368,
+      "speaker": "Kristy Loke",
+      "en": "And I don't know if this is just a curse amongst like liberals, but it's very fascinating to me that during the past year, the Trump administration and the All-In Podcast bros are actually really, really good at separating China from an ideological projection.",
+      "zh": "我不知道这是否只是自由派圈子里的某种魔咒，但令我感到非常耐人寻味的是，在过去一年里，特朗普政府以及《All-In Podcast》的那帮人，其实非常擅长把中国与意识形态投射剥离开来。"
+    },
+    {
+      "id": 157,
+      "start_sec": 2388,
+      "speaker": "Kristy Loke",
+      "en": "Whereas it's really people on the left and people from EA and, you know, the Anthropic crowd are mostly on the left. They really think about China predominantly through the good...",
+      "zh": "而真正从“善恶”……角度来看待中国的，反而是左翼人士，以及EA圈子和Anthropic那帮大多偏向左翼的人。"
+    },
+    {
+      "id": 158,
+      "start_sec": 2400,
+      "speaker": "Kristy Loke",
+      "en": "versus evil, authoritarian versus democracy lens. They write about it, and they believe in it.",
+      "zh": "非黑即白、威权与民主二元对立的视角来看待中国。他们这么写，也真的这么信。"
+    },
+    {
+      "id": 159,
+      "start_sec": 2404,
+      "speaker": "Kristy Loke",
+      "en": "So the other part, which is, you know, a little bit maybe just something that developed through time, maybe it's accidental, is the path dependency part.",
+      "zh": "至于另一部分原因，或许只是随时间推移而逐渐形成的，也可能是偶然的，那就是路径依赖。"
+    },
+    {
+      "id": 160,
+      "start_sec": 2415,
+      "speaker": "Kristy Loke",
+      "en": "So EAs, because they care about money and power for good, they also tend to care about influencing policymakers and making sure that people who are in power listen to them and care about AI safety and things like that.",
+      "zh": "有效利他主义者（EA）因为关注“以金钱和权力行善”，往往也很看重对政策制定者的影响力，确保掌权者能听取他们的意见，重视AI安全之类的议题。"
+    },
+    {
+      "id": 161,
+      "start_sec": 2428,
+      "speaker": "Kristy Loke",
+      "en": "And they found a very ready audience in the Biden administration. And so when you look at the loudest voices of hawks currently, it's all within the pocket of people who kind of believe in AGI, definitely believe AI transforms everything, and that the US has to build it first, although it's unclear how it's to be controlled or controllable.",
+      "zh": "而他们在拜登政府中找到了非常买账的听众。因此，当你观察目前声音最大的对华鹰派时，会发现他们几乎都属于同一批人：某种程度上相信AGI，坚信AI将重塑一切，认为美国必须率先建成，尽管目前尚不清楚这东西该如何控制、甚至是否可控。"
+    },
+    {
+      "id": 162,
+      "start_sec": 2451,
+      "speaker": "Kristy Loke",
+      "en": "They're all in the Biden administration, and, you know, they tend to be the only people that EA or AI safety researchers listen to. Everyone watched the same podcast, and everyone listened to the same podcast, you know, maybe it's ChinaTalk, and Jordan's pretty hawkish.",
+      "zh": "他们都在拜登政府里，而且往往是EA或AI安全研究人员唯一愿意倾听的对象。大家看同样的播客，听同样的节目，比如《ChinaTalk》，而Jordan的立场相当鹰派。"
+    },
+    {
+      "id": 163,
+      "start_sec": 2468,
+      "speaker": "Kristy Loke",
+      "en": "Or it's Dwarkesh, who doesn't really know much about China. And so you basically have this hive mind that is pro-control, pro-safety, pro-power amassing for good, and anti the force that could challenge all of that, which is open models, Jensen Huang, the Trump administration, which is doing a detente with China, and Chinese model companies that are trying to distribute it openly.",
+      "zh": "或者是Dwarkesh的节目，但他其实对中国了解不多。于是，你基本上就看到了这样一个“蜂巢思维”（群体思维）：支持管制、支持安全、支持“为善而集聚权力”，并反对一切可能挑战这一切的力量——也就是开源模型、黄仁勋、正在与中国缓和关系的特朗普政府，以及试图开放分发模型的中国大模型公司。"
+    },
+    {
+      "id": 164,
+      "start_sec": 2495,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, as I've said before, I find myself in a very difficult situation where I'm standing pretty close to where, as you say, the tech bros on All-In and President Trump himself are. We arrived here by very different paths, and yet I think we are going to look back years from now and look back fondly at a moment when at least the president had largely the right approach to China where people on my side of the political fence didn't.",
+      "zh": "是的，正如我之前所说，我发现自己处在一个非常微妙的境地：我的立场与你提到的《All-In》节目里的科技大佬们以及特朗普总统本人相当接近。我们走的是完全不同的路径，但我想多年后回头看，我们会欣慰地发现，至少在这个时刻，总统的对华方针大体上是正确的，而我这一政治阵营的人却并非如此。"
+    },
+    {
+      "id": 165,
+      "start_sec": 2524,
+      "speaker": "Kaiser Kuo",
+      "en": "It's a very frustrating and lonely place to find myself right now. In both camps, though, conviction and commercial interest fit together very comfortably though, right? Like, you got a company that sells chips, that's going to do well when people can build models, you know, irrespective of where they are.",
+      "zh": "我现在觉得自己处在一个既令人沮丧又很孤独的位置。不过在两个阵营中，信念和商业利益都契合得非常融洽，对吧？比如，卖芯片的公司，只要大家都能开发模型，不管他们在世界哪个角落，芯片公司都能赚得盆满钵满。"
+    },
+    {
+      "id": 166,
+      "start_sec": 2540,
+      "speaker": "Kaiser Kuo",
+      "en": "A company that sells access to the most capable model is going to do well when very few people can build models, right? You know, when they have a virtual monopoly, as, you know, it's clear that Anthropic and ChatGPT wish they had.",
+      "zh": "而一家出售最强模型访问权限的公司，只有在极少数人能开发模型时才能大赚一笔，对吧？也就是说，当他们拥有事实上的垄断地位时——很明显，Anthropic和ChatGPT都渴望拥有这种垄断。"
+    },
+    {
+      "id": 167,
+      "start_sec": 2555,
+      "speaker": "Kaiser Kuo",
+      "en": "You've said you think Jensen Huang actually believes what he argues, but you're on record calling Dario Amodei's advocacy disingenuous. When somebody's philosophy matches their business model that neatly, how do you decide what you're actually looking at?",
+      "zh": "你曾说过，你认为黄仁勋确实相信他自己的那套说辞，但你也公开表示过Dario Amodei的倡议是虚伪的。当一个人的理念与他的商业模式如此严丝合缝地匹配时，你该如何判断你看到的究竟是什么？"
+    },
+    {
+      "id": 168,
+      "start_sec": 2573,
+      "speaker": "Kaiser Kuo",
+      "en": "In other words, what is it—yeah, I mean maybe the simple version of that is what makes you so sure that Dario is disingenuous in his stated beliefs?",
+      "zh": "换句话说，是什么……嗯，或者更简单地问：是什么让你如此笃定Dario在公开表达的信念上是虚伪的？"
+    },
+    {
+      "id": 169,
+      "start_sec": 2583,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, he's very funny, like in a bad way. So he came out pretty strongly against open models, and he basically said, you know, open models are very different from open source of the past, and so you shouldn't really think about it like that. I think that's entirely self-serving, because open models of course threaten directly the price-making power of Anthropic, which is why when Jensen, who was an open model advocate, was removed for a few days, Anthropic's share price, you know, like there was a lot of excitement about it.",
+      "zh": "是啊，他挺可笑的，贬义上的那种。他曾非常强烈地反对开源模型，大致意思是，开源模型与过去的开源软件截然不同，所以你不该那样看待它。我认为这完全是出于私利，因为开源模型当然直接威胁到Anthropic的定价权。这就是为什么当开源模型的倡导者黄仁勋（的言论或影响）被暂时排除几天时，Anthropic的股价，或者说市场对此表现出了极大的兴奋。"
+    },
+    {
+      "id": 170,
+      "start_sec": 2615,
+      "speaker": "Kristy Loke",
+      "en": "Where I think he is definitely disingenuous is the assessment of how capable Chinese models are. Because, as I was saying, you know, like if you look at the adoption rate and if you look at the gap between the US and Chinese models, according to Stanford HAI, which is a top institute like doing an AI index every year, they say that, in their words, US and China's AI gap in terms of models is negligible, right?",
+      "zh": "但我认为他最虚伪的地方，在于他对中国模型能力的评估。因为正如我刚才所说，如果你看采用率，看中美模型之间的差距，根据斯坦福大学以人为本人工智能研究院（Stanford HAI）——这是每年发布AI指数报告的顶级机构——他们的原话是，中美在AI模型上的差距“微乎其微”，对吧？"
+    },
+    {
+      "id": 171,
+      "start_sec": 2641,
+      "speaker": "Kristy Loke",
+      "en": "And so that is really the point we're at. Of course, you know, safety folks will say, there are models that Anthropic and OpenAI are not releasing, and the in-house ones are really capable, which I believe. I just don't believe that the gap is so large that China cannot put its mind together—by China I mean the different companies—to make it work, to make the gap so close that it's not important.",
+      "zh": "这就是我们目前所处的真实节点。当然，关注安全的人会说，Anthropic和OpenAI还有一些未发布的内部模型，能力非常强大，这点我相信。我只是不相信这个差距大到中国——我指的是中国的各家公司——无法集中力量迎头赶上，把差距缩小到无关紧要的地步。"
+    },
+    {
+      "id": 172,
+      "start_sec": 2667,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, so I think Dario is very disingenuous about how capable Chinese models are, and that a lot of the capability is not just distribution. And if it's just distribution, then what do you have to fear? Just keep selling the chips to China, or sell more chips to China, because, you know, like they're not that capable anyways. So there is a tension in terms of what he's telling people and what his lobbying and policy advocacy has been doing.",
+      "zh": "是的，所以我认为Dario在评价中国模型能力时非常虚伪，而且很多能力并不仅仅是“分发”问题。如果真的只是分发问题，那你又有什么好怕的呢？大可以继续向中国出售芯片，甚至卖更多芯片，反正他们也没那么强。因此，他对外界说的话，与他一直在进行的游说和政策倡议之间，存在着明显的内在矛盾。"
+    },
+    {
+      "id": 173,
+      "start_sec": 2692,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, a great deal really does turn on how far apart the two countries actually are. I mean, and I've seen so many wildly disparate estimates of",
+      "zh": "确实，很多问题归根结底都取决于两国之间究竟有多大差距。我见过太多大相径庭的评估，关于"
+    },
+    {
+      "id": 174,
+      "start_sec": 2700,
+      "speaker": "Kaiser Kuo",
+      "en": "of the gap, you know, from you're neck and neck to several years, six to twelve months, four months. I mean, you're relying mainly on this Stanford estimate, but I don't know.",
+      "zh": "差距的评估，从“并驾齐驱”到“相差几年”，再到“6到12个月”、“4个月”。你是主要依据斯坦福的这项评估，但我也不太确定。"
+    },
+    {
+      "id": 175,
+      "start_sec": 2711,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, I'm not in a position to really even judge, and so I sort of rely on the people around me to tell me. I mean, I use the Chinese models, and there are things they seem to do well, things that they don't.",
+      "zh": "我的意思是，我其实没有能力做出判断，所以只能听身边的人怎么说。我自己也用中国的模型，有些方面它们表现不错，有些方面则不然。"
+    },
+    {
+      "id": 176,
+      "start_sec": 2725,
+      "speaker": "Kaiser Kuo",
+      "en": "I'm not using it to write code. I'm not using them to do a lot of the really advanced things. I'm not using, you know, multiple agents or anything like that. Anyway.",
+      "zh": "我不用它们来写代码，也不用它们去做很多真正前沿的任务，更没有用什么多智能体之类的功能。总之。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2732,
+      "speaker": "Kristy Loke",
+      "en": "I think the work of Paul Triolo, Nathan Lambert, and Kevin Xu are very good. I think Nathan is very good at open models clearly, and Paul is very good at understanding the hardware and software side.",
+      "zh": "我认为Paul Triolo、Nathan Lambert和Kevin Xu的研究都非常出色。显然，Nathan非常擅长开源模型领域，而Paul则非常擅长理解硬件和软件层面的问题。"
+    },
+    {
+      "id": 178,
+      "start_sec": 2744,
+      "speaker": "Kristy Loke",
+      "en": "And he, as early as 2022 or 2023, predicted that algorithmic efficiency is going to be the kind of cure to China catching up, and very much that's true.",
+      "zh": "早在2022年或2023年，他就预测算法效率将成为中国迎头赶上的关键解药，事实证明确实如此。"
+    },
+    {
+      "id": 179,
+      "start_sec": 2755,
+      "speaker": "Kristy Loke",
+      "en": "So there are many ways to get to Rome, and just because Anthropic believes in scaling, the scaling law, which is just throwing as much compute and stuff into building a bigger model to get to AGI, doesn't mean that that's the only way to advance AI capabilities.",
+      "zh": "所以条条大路通罗马。Anthropic信奉“缩放定律”（scaling law），也就是通过投入尽可能多的算力和资源来构建更大的模型以实现AGI，但这并不意味着这是提升AI能力的唯一途径。"
+    },
+    {
+      "id": 180,
+      "start_sec": 2771,
+      "speaker": "Kaiser Kuo",
+      "en": "So what strikes me though is that the same closeness gets read in completely opposite directions, like if we assume that what you say is true. For you, it's the reason why coordination is so necessary, why sharing best practices actually costs very little, right?",
+      "zh": "但让我感到惊讶的是，假设你说的都是对的，同样的“接近程度”却被解读出了完全相反的结论。对你而言，这正是为什么协调如此必要，为什么分享最佳实践其实成本很低，对吧？"
+    },
+    {
+      "id": 181,
+      "start_sec": 2786,
+      "speaker": "Kaiser Kuo",
+      "en": "It's why, you know, it's okay to let them have the chips. For people who favor tighter controls, it's the reason to tighten controls further, right? What do you think is really being disagreed about there?",
+      "zh": "这也是为什么可以让他们获得芯片。而对于主张加强管制的人来说，这却成了进一步收紧管制的理由。你认为双方真正产生分歧的地方在哪里？"
+    },
+    {
+      "id": 182,
+      "start_sec": 2800,
+      "speaker": "Kaiser Kuo",
+      "en": "It doesn't seem to be in the assessment of the distance. It seems to be rather just a more fundamental orientation toward, you know, your core assumptions and beliefs about China's intentions. That's how I read it.",
+      "zh": "分歧似乎并不在于对差距的评估，而更像是对根本立场的取向，也就是你对中国意图的核心预设与信念。这是我的理解。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2816,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I think intentions and the character of the Chinese state and what China's actually trying to prioritize out of AI. Is it the internal stuff or is it power projection and global domination, right? I think that is a core part of it.",
+      "zh": "是的，我认为关键在于对中国的意图、国家性质以及中国在AI领域真正优先考虑什么的理解。是为了国内事务，还是为了权力投射与全球霸权？我认为这是最核心的分歧之一。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2829,
+      "speaker": "Kristy Loke",
+      "en": "And if we read Life 3.0, Max Tegmark wrote it a few years ago, I think it's very, very good because it laid out 12 different scenarios of very advanced AI and how humans will rein it in, not rein it in, and be authoritarian and like spread authoritarianism around the world.",
+      "zh": "如果我们读过Max Tegmark几年前写的《生命3.0》（Life 3.0），我觉得那本书非常精彩，因为它列出了高度发达的AI可能带来的12种不同情景，以及人类会如何驾驭或无法驾驭它，甚至走向威权并在全球输出威权主义。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2845,
+      "speaker": "Kristy Loke",
+      "en": "And maybe Dario just believes in that authoritarian worldview and wants to stop China from getting there. But I think in trying to do that, he's becoming the so-called benevolent dictator of his own creation.",
+      "zh": "也许Dario就是信奉那种威权主义世界观，想要阻止中国走到那一步。但我认为，在试图这样做的过程中，他自己反而正在变成自己所创造的那个所谓“仁慈的独裁者”。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2857,
+      "speaker": "Kaiser Kuo",
+      "en": "You know, I overlapped with him at Baidu. I worked at Baidu from 2010 to 2016 and he was there. I mean, I was in Beijing mainly, but I spent time at this Silicon Valley AI lab and met a lot of the people.",
+      "zh": "其实我在百度的时候和他有过交集。我2010年到2016年在百度工作，当时他也在。我主要在北京，但也去过硅谷的AI实验室，认识了很多人。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2871,
+      "speaker": "Kaiser Kuo",
+      "en": "This is still in deep learning days. And I met Dario. I don't remember him well. I think he was part of a group of people who were showing me Mandarin speech recognition, something they built called Deep Mandarin, which was truly impressive.",
+      "zh": "那还是深度学习的早期。我见过Dario，但印象不深。我记得他当时在一个团队里，给我演示普通话语音识别，他们做了一个叫Deep Mandarin的系统，确实令人印象深刻。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2884,
+      "speaker": "Kaiser Kuo",
+      "en": "And you know, looking carefully at pictures of him and then thinking about the group of guys standing around during the demo, I'm pretty sure I can place him. I've asked everybody, what was it? Did he have some terrible experience there?",
+      "zh": "仔细看过他的照片，再回想当时演示时站在周围的那群人，我相当确定自己能认出他。我问过所有人，到底是怎么回事？他在那儿有过什么糟糕的经历吗？"
+    },
+    {
+      "id": 189,
+      "start_sec": 2898,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, there's always people who are going to say, oh, you know, he must have chased a Chinese woman and then, you know, gotten rejected and that. I don't know, none of that seems to be the case.",
+      "zh": "我的意思是，总有人会说，哦，他一定是追过中国女生被拒绝了之类的。我不知道，但似乎都不是那么回事。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2909,
+      "speaker": "Kaiser Kuo",
+      "en": "I wasn't able to dig up anything. He didn't, you know, evince any particular hatred for that company. He didn't apparently hate China enough to prevent him from going to work for a Chinese company at that time.",
+      "zh": "我什么也没打听出来。他并没有表现出对那家公司有什么特别的恨意。显然，当时他也没有讨厌中国到不肯为一家中国公司工作的地步。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2923,
+      "speaker": "Kaiser Kuo",
+      "en": "But, you know, within a couple of years, he is extremely hawkish. It's just a big puzzle to me. If any of my former Baidu colleagues wants to come forward with a story, I'm very eager to hear it.",
+      "zh": "但就在短短几年内，他变得极其鹰派。这对我来说真是个大谜团。如果我以前百度的同事中有人愿意站出来讲讲背后的故事，我非常想听听。"
+    },
+    {
+      "id": 192,
+      "start_sec": 2934,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I do want to add two things, right? So I think that when you are so close to power and you are so close to attaining so much power, or you already have so much power, and you now have a trillion-dollar company, and you're a competitive person,",
+      "zh": "是的，我想补充两点。我认为，当你如此接近权力，即将获得巨大的权力，或者已经拥有了如此庞大的权力，而且你现在执掌着一家估值万亿美元的公司，你又是一个好胜心很强的人，"
+    },
+    {
+      "id": 193,
+      "start_sec": 2951,
+      "speaker": "Kristy Loke",
+      "en": "and a lot of your values can be justified away by the want to do good, then I think that is just a very powerful mix for you to keep chasing more power to do good in your own head.",
+      "zh": "再加上你的许多价值观都可以用“想要行善”来合理化，那么我认为这就会形成一种非常强大的驱动力，促使你不断追逐更多的权力，以实现你脑海中的“行善”。"
+    },
+    {
+      "id": 194,
+      "start_sec": 2962,
+      "speaker": "Kristy Loke",
+      "en": "So I think that might just be the scenario of a lot of people at the leadership level, not just Dario at Anthropic. And then something else that we didn't talk about, but you mentioned deep learning, right?",
+      "zh": "所以我认为，这可能不只是Anthropic的Dario一个人的写照，而是很多处于领导层的人的共同处境。另外还有一点我们刚才没聊到，你提到了深度学习，对吧？"
+    },
+    {
+      "id": 195,
+      "start_sec": 2972,
+      "speaker": "Kristy Loke",
+      "en": "Which is why I think, you know, even if we don't buy into like very short AGI timelines, I think the current form of AI is worrying because it is still deep learning, because it is still at its core impossible to understand what's going on inside.",
+      "zh": "这也是为什么我认为，即使我们不相信AGI会在极短时间内到来，当前形态的AI依然令人担忧——因为它本质上仍然是深度学习，因为从核心上讲，我们依然无法理解它内部究竟在发生什么。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2987,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, it's a black box.",
+      "zh": "是的，它是一个黑箱。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2988,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, exactly. So some people like to say you grow AI, you don't really build it, because you don't have the ability to know every step of the way what you're doing.",
+      "zh": "没错。所以有些人喜欢说，AI是“培育”出来的，而不是真正“建造”出来的，因为你根本无法在每一步都清楚自己到底在做什么。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2996,
+      "speaker": "Kristy Loke",
+      "en": "So one thing that makes the hawks",
+      "zh": "所以，让鹰派人士感到"
+    },
+    {
+      "id": 199,
+      "start_sec": 3000,
+      "speaker": "Kristy Loke",
+      "en": "even more hawkish. Although, I mean, they are hawks to begin with, but they're even more hawkish because of this new thing, which is recursive self-improvement, which is the belief that there's some sparks of RSI that we're seeing,",
+      "zh": "更加鹰派的，是……虽说他们本来就是鹰派，但之所以变得更鹰派，是因为出现了一个新概念，也就是递归式自我改进（RSI）。他们认为我们已经看到了RSI的些许苗头，"
+    },
+    {
+      "id": 200,
+      "start_sec": 3013,
+      "speaker": "Kristy Loke",
+      "en": "because I think a lot of the current AI is built by a variety or combination of different agents at Anthropic already. And they think that as AI help build more AI, because there's so many of them, they can replicate, they don't have to sleep, you know, they're smarter than us in some ways, in combination they're smarter.",
+      "zh": "因为我觉得目前Anthropic的很多AI，本身就已经是由各种不同的智能体（agents）组合构建出来的了。他们认为，随着AI帮助构建更多的AI，由于数量极其庞大，它们可以自我复制，不需要睡觉，而且在某些方面比人类更聪明，组合起来就更聪明了。"
+    },
+    {
+      "id": 201,
+      "start_sec": 3032,
+      "speaker": "Kristy Loke",
+      "en": "And so they can just keep building themselves and, you know, like churn out math solutions like every day, and do various breakthroughs in a way that we cannot really control or understand, and we don't have incentive to actually understand.",
+      "zh": "因此它们就能不断自我迭代，每天批量产出数学题解，以一种我们无法真正控制或理解的方式实现各种突破，而我们甚至没有动力去真正理解其中的原理。"
+    },
+    {
+      "id": 202,
+      "start_sec": 3048,
+      "speaker": "Kristy Loke",
+      "en": "And so that is—so the assumption of some safety people is that that will create an intelligence explosion. And this whole thing, this whole wonky thing is going to happen in one to two years.",
+      "zh": "所以，一些AI安全派人士的预设是，这将引发一场“智能爆炸”。而这整套听起来有些玄乎的事情，将在一到两年内发生。"
+    },
+    {
+      "id": 203,
+      "start_sec": 3061,
+      "speaker": "Kristy Loke",
+      "en": "There are a lot of questions that should be thrown their way in terms of like, is it as simple as that? And also, is it worth the risk of upsetting, destroying something that is sure, which is the U.S.-China détente that has been started, for something that is theoretical?",
+      "zh": "我们有很多问题应该抛给他们，比如：事情真的有这么简单吗？此外，为了一个停留在理论层面的东西，去冒险破坏、甚至摧毁一个已经开启的确定成果——也就是美中关系的缓和，这真的值得吗？"
+    },
+    {
+      "id": 204,
+      "start_sec": 3078,
+      "speaker": "Kristy Loke",
+      "en": "And to build something that the labs themselves don't know how to control. Although they do know that keep building it is good for themselves.",
+      "zh": "而且还要去建造一个连实验室自己都不知道该如何控制的东西——尽管他们确实知道，继续建造它对他们自身有利。"
+    },
+    {
+      "id": 205,
+      "start_sec": 3086,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, let's talk about, you know, the possibility of safety without the 'but China' thing that they always invoke. I mean, in September, Dario wrote this very, very well-known essay in which he called on the frontier labs to slow down, you know, to pace the frontier, right?",
+      "zh": "那我们来谈谈，有没有可能在不总是搬出“但是中国……”这套说辞的情况下实现AI安全。去年9月，Dario写了一篇非常著名的文章，呼吁前沿实验室放慢脚步，也就是控制前沿研发的节奏，对吧？"
+    },
+    {
+      "id": 206,
+      "start_sec": 3103,
+      "speaker": "Kaiser Kuo",
+      "en": "In the same essay, he called for tighter chip controls on China. You've argued that advocacy would fail because it was disingenuous, but his defenders, people who agree with him, would say that these two halves fit together. You can only afford to slow down if you are already comfortably ahead.",
+      "zh": "在同一篇文章里，他还呼吁收紧对中国的芯片管制。你曾指出这种呼吁注定会失败，因为它不够真诚；但他的辩护者，也就是认同他的人会说，这两部分是相辅相成的：只有当你已经稳稳领先时，你才承担得起放慢脚步的代价。"
+    },
+    {
+      "id": 207,
+      "start_sec": 3122,
+      "speaker": "Kaiser Kuo",
+      "en": "How do you answer that? That's, you know, it's a hard argument to go up against. You know, it has a superficial appeal. When you're confronted with that argument, how do you counter it?",
+      "zh": "你怎么回应这种说法？这个论点其实很难反驳，表面上看很有说服力。当你面对这种论点时，你会如何反驳？"
+    },
+    {
+      "id": 208,
+      "start_sec": 3133,
+      "speaker": "Kristy Loke",
+      "en": "How much is comfortable? Two things, right. How much is comfortable, and the second thing is at what cost. So if to make you comfortable is two, three years, you got it. By export control, like the chip war of 2022, you already got that in 2023.",
+      "zh": "领先多少才算“稳稳领先”？这里有两个问题：第一，多少才算稳妥；第二，代价是什么。如果领先两三年就能让你感到安心，那你已经做到了。通过2022年芯片战那样的出口管制，你在2023年就已经拿到了这个领先优势。"
+    },
+    {
+      "id": 209,
+      "start_sec": 3152,
+      "speaker": "Kristy Loke",
+      "en": "But it didn't slow them down in terms of wanting more export controls. In fact, it all the way escalated all beyond the 'small yard, high fence' definition of Jake Sullivan by 2024.",
+      "zh": "但这并没有让他们在寻求更多出口管制方面放慢脚步。事实上，到2024年，这种管制一路升级，早已超出了Jake Sullivan最初定义的“小院高墙”范围。"
+    },
+    {
+      "id": 210,
+      "start_sec": 3164,
+      "speaker": "Kristy Loke",
+      "en": "It only kind of started unraveling in terms of this chip thesis to containing China when DeepSeek happened, and Trump kind of got, you know, us into a very difficult situation in Iran,",
+      "zh": "直到DeepSeek出现，再加上特朗普把我们卷入了伊朗的棘手局势，这种靠芯片遏制中国的论调才开始有些站不住脚，"
+    },
+    {
+      "id": 211,
+      "start_sec": 3178,
+      "speaker": "Kristy Loke",
+      "en": "that, you know, it's impossible to not negotiate and come to some sort of power-sharing and, you know, like non-tit-for-tat strategy, tension pushing with China, which is what we saw in May this year, right?",
+      "zh": "使得美方不得不与中国谈判，达成某种权力分享，并采取非针锋相对、不再刻意推高紧张局势的策略——这正是我们在今年5月所看到的，对吧？"
+    },
+    {
+      "id": 212,
+      "start_sec": 3194,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, so I think they will never feel like it's a comfortable lead because they got two, three years and they were still not happy with it.",
+      "zh": "所以，我认为他们永远不会觉得自己的领先足够稳妥，因为他们明明已经领先了两三年，却依然不满足。"
+    },
+    {
+      "id": 213,
+      "start_sec": 3200,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right, right.",
+      "zh": "对，没错。"
+    },
+    {
+      "id": 214,
+      "start_sec": 3202,
+      "speaker": "Kristy Loke",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 215,
+      "start_sec": 3203,
+      "speaker": "Kaiser Kuo",
+      "en": "You've offered a pretty good counterargument. It's like, you were comfortably ahead, that wasn't enough for you, right?",
+      "zh": "你给出了一个很有力的反驳。也就是说，你们明明已经稳稳领先了，但这对你们来说还是不够，对吧？"
+    },
+    {
+      "id": 216,
+      "start_sec": 3209,
+      "speaker": "Kristy Loke",
+      "en": "And the other thing I think is really worth unpacking and really for all those AI policy advisors in D.C. to think through is, I think for the global economy, in terms of stability, the health of it, and in terms of having the U.S. solve global conflicts, sometimes of their own making,",
+      "zh": "另外还有一点我觉得非常值得剖析，也值得华盛顿的所有AI政策顾问好好思考：我认为，为了全球经济的稳定与健康，也为了让美国能够解决全球冲突——其中有些甚至是美国自己制造的冲突——"
+    },
+    {
+      "id": 217,
+      "start_sec": 3230,
+      "speaker": "Kristy Loke",
+      "en": "or to at least not have that put us in a worse situation overall, you need them to work together, right? To bet on the scenario of China being so far behind that they can just be dictated by the U.S. is to take a very narrow view of the world, to assume that AI is going to solve everything.",
+      "zh": "或者至少不让这些冲突把我们整体拖入更糟的境地，你需要美中双方合作，对吧？把赌注押在“中国远远落后、只能任由美国摆布”的情景上，是一种非常狭隘的世界观，等于假设AI能解决一切问题。"
+    },
+    {
+      "id": 218,
+      "start_sec": 3248,
+      "speaker": "Kristy Loke",
+      "en": "But AI is not going to solve everything in geopolitics.",
+      "zh": "但AI并不能解决地缘政治中的所有问题。"
+    },
+    {
+      "id": 219,
+      "start_sec": 3251,
+      "speaker": "Kaiser Kuo",
+      "en": "No, no, no.",
+      "zh": "确实不能。"
+    },
+    {
+      "id": 220,
+      "start_sec": 3252,
+      "speaker": "Kristy Loke",
+      "en": "You know, we don't even know if we want this advanced AI, right? And so I think we're in a scenario where there's a lot of pushback in the public in the U.S. about this AGI thing because it's impacting their lives.",
+      "zh": "而且，我们甚至不知道自己是否真的想要这种高度发达的AI，对吧？所以我认为目前的局面是，美国公众对AGI这件事存在很大的抵触情绪，因为它正在影响他们的生活。"
+    },
+    {
+      "id": 221,
+      "start_sec": 3264,
+      "speaker": "Kristy Loke",
+      "en": "There is this deep kind of lukewarm feeling, you know, just really not being that AGI-pilled in China, at least where the state is concerned. And then there's the company in the U.S. that is like really AGI-pilled. And so that's the situation we're in.",
+      "zh": "而在中国，至少就国家层面而言，人们对AGI的态度相当冷淡，并没有那么迷信AGI叙事。与此同时，美国的一些公司却对AGI深信不疑。这就是我们所处的现状。"
+    },
+    {
+      "id": 222,
+      "start_sec": 3281,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. We haven't really prepared for a scenario in which China and the United States lead together. It's hard for me to understand the argument that a substantial American lead means more stability. That's hard for me to—I mean, parity",
+      "zh": "是的。我们还没有真正为“中国和美国共同领先”的情景做好准备。我很难理解那种认为“美国大幅领先就意味着更稳定”的论点。这对我来说很难……我的意思是，均势"
+    },
+    {
+      "id": 223,
+      "start_sec": 3300,
+      "speaker": "Kaiser Kuo",
+      "en": "in my experience leads to more stability, but hey. Let's talk about your idea of this ladder. You and Stephen Casper describe coordination as a ladder.",
+      "zh": "依我的经验来看会带来更高的稳定性，不过话说回来。我们来聊聊你提出的“阶梯”构想吧。你和 Stephen Casper 将双边协调描述为一个阶梯。"
+    },
+    {
+      "id": 224,
+      "start_sec": 3314,
+      "speaker": "Kaiser Kuo",
+      "en": "The first rungs are a shared vocabulary and a shared picture of the risks. It's arguable whether we're even there yet. Then comes exchanging best practices and a channel for talking after an incident, common standards.",
+      "zh": "最初的几级阶梯是建立共同的术语体系以及对风险的共同认知。我们现在是否已经走到这一步都还不好说。再往上则是交流最佳实践、建立事故后的沟通渠道以及制定共同标准。"
+    },
+    {
+      "id": 225,
+      "start_sec": 3329,
+      "speaker": "Kaiser Kuo",
+      "en": "You know, it's this idea of cooperation spirals, right? Each of you lays out a list of asks. You put them in order of difficulty—the other side puts in order, like, of your asks, which are the easiest, which are the most difficult, let's put them in order.",
+      "zh": "这就是所谓的“合作螺旋”理念，对吧？双方各自列出一份诉求清单，然后按难易程度排序——比如让对方来排序，你们的诉求中哪些最容易做到、哪些最难，大家把它们排个序。"
+    },
+    {
+      "id": 226,
+      "start_sec": 3345,
+      "speaker": "Kaiser Kuo",
+      "en": "And then you sort of go tit for tat, like, you do one thing, we verify that it's been done, we promise to reciprocate with this other thing. And, you know, the idea is that it builds trust.",
+      "zh": "接着你们就采取对等互动的方式，比如你做一件事，我们核实确实完成了，我们就承诺用另一件事作为回报。这个思路的核心就是以此来建立信任。"
+    },
+    {
+      "id": 227,
+      "start_sec": 3355,
+      "speaker": "Kaiser Kuo",
+      "en": "I love the idea. I first encountered it in an excellent book called Meeting China Halfway by Lyle Goldstein, which I recommend to a lot of people. Anyway, Trump and Xi, they've met three times this year.",
+      "zh": "我非常喜欢这个构想。我最早是在 Lyle Goldstein 的一本佳作《与华相向而行》（Meeting China Halfway）中读到这个概念的，我向很多人推荐过这本书。言归正传，特朗普和习近平今年已经会晤了三次。"
+    },
+    {
+      "id": 228,
+      "start_sec": 3368,
+      "speaker": "Kaiser Kuo",
+      "en": "The two sides have agreed in principle to a dialogue and some kind of incident channel. Which rung are we standing on, and which is the next one that is within reach in this ladder?",
+      "zh": "双方原则上已经同意开展对话并建立某种事故沟通渠道。我们目前站在哪一级阶梯上？在这架阶梯中，下一个触手可及的台阶又是什么？"
+    },
+    {
+      "id": 229,
+      "start_sec": 3379,
+      "speaker": "Kristy Loke",
+      "en": "The funny thing about this project is that we started trying to get people excited about the idea of bilateral coordination and thinking about it from a technical perspective and a governance perspective around May.",
+      "zh": "这个项目有意思的地方在于，我们大概是在五月份左右开始尝试让人们对双边协调的构想产生兴趣，并从技术视角和治理视角去思考这个问题。"
+    },
+    {
+      "id": 230,
+      "start_sec": 3393,
+      "speaker": "Kristy Loke",
+      "en": "And since then, they've moved up the ladder faster than anyone could have expected. So they've basically through the first—",
+      "zh": "从那以后，双方沿着阶梯向上迈进的速度比任何人预想的都要快。所以他们基本上已经走完了最初的——"
+    },
+    {
+      "id": 231,
+      "start_sec": 3400,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, that's good to hear.",
+      "zh": "哦，这真是个好消息。"
+    },
+    {
+      "id": 232,
+      "start_sec": 3401,
+      "speaker": "Kristy Loke",
+      "en": "Of course, they're not done-done, because there's no done-done in AI risk, because sometimes with risks you only see as they emerge. Otherwise they're still theoretical. That's just kind of the beast of the AI problem.",
+      "zh": "当然，这并不是彻底大功告成了，因为在AI风险领域不存在所谓的“彻底完成”，有些风险往往只有在真正显现时才看得到，否则它们就还只是理论层面的东西。这就是AI问题的棘手之处。"
+    },
+    {
+      "id": 233,
+      "start_sec": 3417,
+      "speaker": "Kristy Loke",
+      "en": "But they are moving up the ladder very quickly, and we're kind of at the stage where there's some signs that the risks are hard to predict and hard to release, right?",
+      "zh": "不过他们确实在非常迅速地沿着阶梯向上推进，而我们目前正处于这样一个阶段：已有迹象表明这些风险很难预测，也很难放心公开发布，对吧？"
+    },
+    {
+      "id": 234,
+      "start_sec": 3427,
+      "speaker": "Kristy Loke",
+      "en": "Some of the labs are holding onto their models and not releasing them, like OpenAI, because they already, you know, got bitten last time with Hugging Face and OpenAI instances, and these like kind of swarm agents or whatever are still roaming the digital world.",
+      "zh": "一些实验室现在把自己的模型捂在手里不肯发布，比如 OpenAI，因为他们上次已经在 Hugging Face 和 OpenAI 实例上吃过亏了，而那些所谓的集群智能体之类的东西至今仍在数字世界里游荡。"
+    },
+    {
+      "id": 235,
+      "start_sec": 3445,
+      "speaker": "Kristy Loke",
+      "en": "And so they're kind of fearful of the repercussions. And we're kind of at that stage where we need to start figuring out maybe the science of AI safety further and the controllability of the systems before we keep advancing the technology.",
+      "zh": "所以他们对后果有些忌惮。我们也正处于这样一个节点：在继续推进技术之前，我们需要开始进一步弄清楚AI安全的科学原理，以及系统的可控性。"
+    },
+    {
+      "id": 236,
+      "start_sec": 3461,
+      "speaker": "Kristy Loke",
+      "en": "And so this is the golden opportunity, because the Chinese state is already so open to catching up with AI safety technically, in terms of coming to an understanding about, okay, what are loss-of-control risks? What are these wonky takeover scenarios? What is this misalignment thing?",
+      "zh": "因此这是一个黄金契机，因为中国政府在技术层面上已经非常愿意在AI安全领域迎头赶上，比如去深入理解什么是失控风险？什么是那些棘手的AI接管情景？什么又是目标不对齐（misalignment）？"
+    },
+    {
+      "id": 237,
+      "start_sec": 3475,
+      "speaker": "Kristy Loke",
+      "en": "And, you know, they're mentioning all of these in standards guiding documents, which is insane. You wouldn't have been able to think about it two years ago. But they're doing that. They're taking it extremely seriously. Xi is talking about it every time he could.",
+      "zh": "而且他们在标准指导文件中把这些全都提到了，这简直不可思议。两年前你根本无法想象会这样。但他们确实在这么做，而且极其认真。习近平一有机会就会谈到这个问题。"
+    },
+    {
+      "id": 238,
+      "start_sec": 3489,
+      "speaker": "Kristy Loke",
+      "en": "We're in this really, really precious pocket of time where Anthropic and OpenAI and CAIA and DeepSeek should be sending their best minds to talk to each other every few months about: what do you think about the risk?",
+      "zh": "我们正处于一个极其宝贵的时间窗口期，Anthropic、OpenAI、CAIA 以及 DeepSeek 应该每隔几个月就派出最顶尖的人才坐下来交流：你们怎么看待这些风险？"
+    },
+    {
+      "id": 239,
+      "start_sec": 3504,
+      "speaker": "Kristy Loke",
+      "en": "Is it manageable? What is going to happen next week? What are the worst-case scenarios? Should we still be doing this? Is it controllable? What are best practices? So this is where we need it to be. It can be in a third country; it doesn't have to be in the U.S. or China.",
+      "zh": "它是可控的吗？下周会发生什么？最坏的情景是什么？我们是否还应该继续推进？系统是否具备可控性？最佳实践又是什么？这就是我们需要达到的状态。会面地点可以选在第三国，不一定非要在美国或中国。"
+    },
+    {
+      "id": 240,
+      "start_sec": 3518,
+      "speaker": "Kaiser Kuo",
+      "en": "When you talk about us being in this pocket of time, is that delineated basically by, you know, the new Congress coming in in January, where the Democrats, who have traditionally been keener on export controls and keener on safety regulations, come in? Is that what we're talking about?",
+      "zh": "你刚才提到我们正处于这样一个时间窗口期，这主要是由明年一月即将上任的新一届国会所界定的吗？届时传统上更热衷于出口管制和安全监管的民主党人将进入国会。我们说的是这个时间窗口吗？"
+    },
+    {
+      "id": 241,
+      "start_sec": 3536,
+      "speaker": "Kristy Loke",
+      "en": "When I say pocket of time, I think mostly it has to do with, like, I don't know for certain—and a lot of my technical friends don't know for certain—if we are in this baby RSI moment. A lot of people think not; some people really think so.",
+      "zh": "我说的时间窗口期，主要是指——我并不确定，我的很多技术界朋友也不确定——我们是否正处于早期递归自我改进（RSI）的节点上。很多人认为还没有，但也有一些人非常笃定地认为已经到了。"
+    },
+    {
+      "id": 242,
+      "start_sec": 3548,
+      "speaker": "Kristy Loke",
+      "en": "And so if we were, then you don't have a lot of time to figure out if we should still be racing towards whatever the heck this is.",
+      "zh": "所以如果真的已经到了这个节点，那么我们就没有多少时间去弄清楚，我们是否还应该继续向着这个不知究竟为何物的目标狂奔了。"
+    },
+    {
+      "id": 243,
+      "start_sec": 3557,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah.",
+      "zh": "是啊，是啊。"
+    },
+    {
+      "id": 244,
+      "start_sec": 3558,
+      "speaker": "Kristy Loke",
+      "en": "And so we need to build on what we have. And we have a basis for communication, trust building, technical exchanges, goodwill building, agreement building maybe, that we're able to build on.",
+      "zh": "因此我们需要在现有的基础上继续推进。我们已经具备了沟通、建立信任、技术交流、积累善意乃至或许能达成协议的基础，我们完全可以在此之上继续建设。"
+    },
+    {
+      "id": 245,
+      "start_sec": 3574,
+      "speaker": "Kristy Loke",
+      "en": "But like, if, let's say, the politics continue to drag on around 'Jensen is a spy,' 'Jensen's dating,' you know, like things like that, then it will be really hard for Trump and Xi to do things in a productive way.",
+      "zh": "但如果政治层面继续围绕着“黄仁勋是间谍”、“黄仁勋在跟谁约会”之类的无稽之谈扯皮，那么特朗普和习近平就很难取得富有成效的进展。"
+    },
+    {
+      "id": 246,
+      "start_sec": 3588,
+      "speaker": "Kristy Loke",
+      "en": "And there will be no political air left to actually talk constructively, and détente will be dead before it's even stable, you know? So I think in terms of pocket of time, in both—",
+      "zh": "到那时就再也没有政治空间来进行真正具有建设性的对话了，缓和局面还没来得及稳固就会胎死腹中，对吧？所以我认为就时间窗口而言，在两方面——"
+    },
+    {
+      "id": 247,
+      "start_sec": 3600,
+      "speaker": "Kristy Loke",
+      "en": "sense, you know, technically and politically.",
+      "zh": "无论是技术层面还是政治层面，都是如此。"
+    },
+    {
+      "id": 248,
+      "start_sec": 3603,
+      "speaker": "Kaiser Kuo",
+      "en": "Kristy, in June, you argued that actually open-weight models are kind of the natural place to start on this ladder because, you know, anyone can inspect them, there's no trust required, right? There's not a lot to go around.",
+      "zh": "Kristy，你在6月份曾提出，开放权重模型其实是这个阶梯上最自然的起点，因为任何人都可以对其进行审查，不需要建立信任，对吧？毕竟眼下互信本来就稀缺。"
+    },
+    {
+      "id": 249,
+      "start_sec": 3615,
+      "speaker": "Kaiser Kuo",
+      "en": "But since then, a Chinese open-weight model has come, you know, within a few months of the best American systems at finding and exploiting software flaws, right? Which is the big worry in this, you know, in the possibility of cyber attacks and, you know, unearthing zero-day exploits.",
+      "zh": "但自那以后，中国的一款开放权重模型在发现和利用软件漏洞方面，已经追赶到只落后美国最顶尖系统几个月的水平，对吧？而这正是人们最担心的方面，也就是网络攻击以及挖掘零日漏洞的可能性。"
+    },
+    {
+      "id": 250,
+      "start_sec": 3634,
+      "speaker": "Kaiser Kuo",
+      "en": "Beijing has drafted licensing rules for exporting the weights of its most powerful models, right? This is being read in some quarters as a bargaining chip, right? Another chokepoint weapon that they'll be able to use.",
+      "zh": "北京方面已经起草了针对其最强大模型权重出口的许可规定，对吧？一些人将此解读为一种谈判筹码，也就是他们未来可以使用的又一个“卡脖子”武器。"
+    },
+    {
+      "id": 251,
+      "start_sec": 3648,
+      "speaker": "Kaiser Kuo",
+      "en": "You know, we remember a few months ago—I guess it's actually last year—when we heard somebody from Andreessen Horowitz say that like 80% of the new startups that they're looking at are built on Chinese open-weight models. So, you know, obviously that might be another chokepoint.",
+      "zh": "我们记得几个月前——其实应该算去年了——Andreessen Horowitz 有人说，他们考察的新创企业中大约80%都是基于中国的开放权重模型搭建的。所以很显然，这可能会成为另一个“卡脖子”环节。"
+    },
+    {
+      "id": 252,
+      "start_sec": 3666,
+      "speaker": "Kaiser Kuo",
+      "en": "But, you know, you could also see it just as a good-faith security measure. Has any of this changed your view of open-weight as a good place to start?",
+      "zh": "但话又说回来，你也可以把它单纯看作一种善意的安全措施。这些变化有没有改变你认为开放权重模型是个好起点的看法？"
+    },
+    {
+      "id": 253,
+      "start_sec": 3677,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I think unfortunately because of the way that politics went, open-weight—by Anthropic's account, you know, there's a lot of like talks of distillation and like intentional distillation, although distillation by a lot of technical people is just a common practice.",
+      "zh": "是的，我觉得遗憾的是，由于政治局势的发展，开放权重模型——按照 Anthropic 的说法，现在有很多关于“蒸馏”和“故意蒸馏”的讨论，尽管在很多技术人员看来，蒸馏只是一种常规做法。"
+    },
+    {
+      "id": 254,
+      "start_sec": 3693,
+      "speaker": "Kristy Loke",
+      "en": "Um, yeah, so I think the politics make open-model governance as a first step to work on together between the U.S. and China very, very hard right now.",
+      "zh": "嗯，所以我觉得当下的政治环境使得美中双方将开放模型治理作为合作的第一步变得非常非常困难。"
+    },
+    {
+      "id": 255,
+      "start_sec": 3702,
+      "speaker": "Kristy Loke",
+      "en": "That being said, I think open-model development and intentions and strategy by China—I think that's entirely misunderstood, and persistently misunderstood in the West. Because there's always this projection that China would have an off switch.",
+      "zh": "话虽如此，我认为西方对中国在开放模型开发上的意图和战略存在彻头彻尾的误解，而且是长期的误解。因为西方总是投射出一种假设，认为中国会留一个“关闭开关”。"
+    },
+    {
+      "id": 256,
+      "start_sec": 3717,
+      "speaker": "Kristy Loke",
+      "en": "You know, if you use an electric vehicle from China, they will blow it up or they will just control it and switch it off whenever they want.",
+      "zh": "比如，如果你用中国产的电动车，他们就会把它引爆，或者直接控制它，想什么时候关掉就什么时候关掉。"
+    },
+    {
+      "id": 257,
+      "start_sec": 3722,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, right.",
+      "zh": "对，对。"
+    },
+    {
+      "id": 258,
+      "start_sec": 3723,
+      "speaker": "Kristy Loke",
+      "en": "And switch it off whenever they want. I think, because China is primarily concerned about domestic economics and longevity of like particular economic growth models, they are not thinking about switching off and killing their own chances of a good business abroad to help with...",
+      "zh": "想什么时候关就什么时候关。但我认为，由于中国主要关心的是国内经济以及特定经济增长模式的可持续性，他们根本不会去想什么关掉开关、断送自己在海外做好生意的机会……"
+    },
+    {
+      "id": 259,
+      "start_sec": 3741,
+      "speaker": "Kaiser Kuo",
+      "en": "Of course not. Yeah, no, it's silly.",
+      "zh": "当然不会。是的，这太荒谬了。"
+    },
+    {
+      "id": 260,
+      "start_sec": 3744,
+      "speaker": "Kristy Loke",
+      "en": "So it's very silly, and people apply the same framework to thinking about AI, and no, I think they want to do business. And these companies want to do business, and the Chinese state is like, the more business, the merrier. Um, yeah, that's really their line of—their theory of victory, if you want.",
+      "zh": "确实非常荒谬，而人们把同样的思维框架套用在了AI上。其实不然，我觉得他们就是想做生意。这些企业想做生意，中国政府的态度也是“生意越多越好”。没错，这其实就是他们的思路，或者说“制胜之道”吧。"
+    },
+    {
+      "id": 261,
+      "start_sec": 3761,
+      "speaker": "Kaiser Kuo",
+      "en": "So how do you see the next couple of years playing out here before, you know, Trump leaves office? And which rungs of the ladder do you think we can, you know, if not attain to, which ladder rungs will survive until then?",
+      "zh": "那么，在特朗普卸任前的这几年里，你认为局势会如何演变？你觉得这个阶梯上的哪些层级——哪怕达不到，至少能坚持到那个时候？"
+    },
+    {
+      "id": 262,
+      "start_sec": 3777,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I think the technical exchange is really important, and Bessent actually said in late October in the U.S. that they've started on that. And clearly there's this incident channel where they talk to each other. Perhaps we get a Hugging Face–OpenAI 2.0, but much worse, much more consequential.",
+      "zh": "嗯，我认为技术交流非常重要。Bessent 在10月下旬曾在美国表示，他们已经在这方面展开了工作。显然，双方之间已经有了沟通事故的渠道。也许我们会遇到类似 Hugging Face 和 OpenAI 2.0 的事件，但情况会严重得多，后果也深远得多。"
+    },
+    {
+      "id": 263,
+      "start_sec": 3797,
+      "speaker": "Kristy Loke",
+      "en": "It's really important for the two to figure out: did you do it? Or like, should I escalate against you, or is it just genuinely an AI error? Can we contain it together? Those are really important. Who do we talk to when those instances come up? And they will.",
+      "zh": "对双方来说，搞清楚“是你干的吗？”、“我应该对你升级反制，还是这真的只是AI的失误？”、“我们能共同控制住局面吗？”这些问题至关重要。当这类事件发生时——它们肯定会发生——我们该找谁沟通？"
+    },
+    {
+      "id": 264,
+      "start_sec": 3815,
+      "speaker": "Kristy Loke",
+      "en": "Um, and then I think you cannot escape getting the Chinese side even more caught up on what the frontier AI risks are, because the AI safety community have spent decades by now thinking about these wonky risks, some of which are going to come true, some of which will not.",
+      "zh": "此外，我认为你无法回避让中方更深入地了解前沿AI的风险所在，因为AI安全界迄今为止已经花了几十年时间研究这些棘手的技术风险，其中有些会成为现实，有些则不会。"
+    },
+    {
+      "id": 265,
+      "start_sec": 3832,
+      "speaker": "Kristy Loke",
+      "en": "It's important for the Chinese side to know what they are, and then build on them, and have their own understanding of what could happen. I think the Chinese side is like a contribution force to safety, just like they have been a contribution force to frontier AI building through open-model distribution.",
+      "zh": "重要的是让中方了解这些风险，在此基础上进一步研究，并对可能发生的情况形成自己的认知。我认为中方是推动AI安全的一股贡献力量，正如他们通过开放模型分发为前沿AI建设作出了贡献一样。"
+    },
+    {
+      "id": 266,
+      "start_sec": 3849,
+      "speaker": "Kristy Loke",
+      "en": "So if you think about safety in the same way as how useful open models from China have been, then you should really be trying to equip them and include them.",
+      "zh": "所以，如果你以看待中国开放模型实用价值的同样方式来看待安全问题，那么你就真的应该努力去赋能他们，并将他们纳入其中。"
+    },
+    {
+      "id": 267,
+      "start_sec": 3859,
+      "speaker": "Kristy Loke",
+      "en": "So I keep these prongs hopeful, these like rungs hopeful. I think the important thing is to just be careful of the political environment and what we're contributing to through the policies we advocate for.",
+      "zh": "因此，我对这些方向、这些阶梯层级仍抱有希望。我觉得重要的是要警惕政治环境，并注意我们所倡导的政策究竟在助推什么。"
+    },
+    {
+      "id": 268,
+      "start_sec": 3876,
+      "speaker": "Kaiser Kuo",
+      "en": "Amen. Kristy, before we move on, tell me about some of your current work and what we should be on the lookout for. I know you have this ladder thing coming out with Stephen. What else do you have in the works?",
+      "zh": "说得好。Kristy，在我们进入下一个话题之前，聊聊你目前正在做的一些研究吧，有哪些成果值得我们期待？我知道你和 Stephen 合作的那篇关于“阶梯”的文章即将发表，除此之外还有什么在筹备中？"
+    },
+    {
+      "id": 269,
+      "start_sec": 3888,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, I'm very excited about that report. We primarily look at like domestic governance, from the risk awareness side, from the technical governance structure, and also",
+      "zh": "是的，我对那份报告感到非常兴奋。我们主要考察的是国内治理，包括风险意识层面、技术治理结构层面，以及"
+    },
+    {
+      "id": 270,
+      "start_sec": 3900,
+      "speaker": "Kristy Loke",
+      "en": "you know, technical know-how side. So I think it's going to answer a few things for the community, or like the China watching community.",
+      "zh": "技术专长层面。所以我认为这将为整个学界，或者说中国观察界解答不少疑问。"
+    },
+    {
+      "id": 271,
+      "start_sec": 3907,
+      "speaker": "Kristy Loke",
+      "en": "Something else I'm doing is I'm trying to cook up a project at the Lau China Institute alongside the Law School of King's College London. Basically equipping the current generation of China watchers and China-interested diplomats and policymakers to look and understand China better.",
+      "zh": "我还在做的另一件事，是尝试在伦敦国王学院刘氏中国研究院和法学院合作筹划一个项目。基本上就是为当代的中国观察者，以及对中国感兴趣的外交官和政策制定者提供工具，让他们能更深入地观察和理解中国。"
+    },
+    {
+      "id": 272,
+      "start_sec": 3926,
+      "speaker": "Kristy Loke",
+      "en": "So a lot of what I've been talking about, but like kind of open-sourcing the tools and equipping them so we can, you know, be more constructive in the policies we propose and enact. Which I'm very excited about.",
+      "zh": "也就是把我一直在谈论的很多内容，以某种开源工具的形式提供给大家，赋能给他们，这样我们在提出和制定政策时就能更有建设性。对此我感到非常兴奋。"
+    },
+    {
+      "id": 273,
+      "start_sec": 3939,
+      "speaker": "Kristy Loke",
+      "en": "The third thing that I'm excited about is also I'm starting my new Substack. It's delayed a little bit, but I'm waiting to basically finalize my interview with the CEO of Fangcun, which is China's first for-profit AI evaluation company, based around Tsinghua.",
+      "zh": "让我兴奋的第三件事是我即将开设新的 Substack 专栏。进度稍微推迟了一点，因为我正在等最后敲定对“方寸”CEO 的采访，这是中国首家营利性 AI 评估公司，总部位于清华周边。"
+    },
+    {
+      "id": 274,
+      "start_sec": 3956,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, fantastic. Well, I will be looking forward and I will subscribe right away.",
+      "zh": "哦，太棒了。那我拭目以待，到时候一定第一时间订阅。"
+    },
+    {
+      "id": 275,
+      "start_sec": 3962,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, it's been fantastic. I mean, what a wide-ranging conversation on this, and I could talk to you for another hour easily about this. But let's move on now to the section I call Paying It Forward.",
+      "zh": "今天聊得太棒了。这场对话涵盖面非常广，我完全可以就这个话题再跟你聊上一个小时。不过现在让我们进入我称之为“薪火相传”（Paying It Forward）的环节。"
+    },
+    {
+      "id": 276,
+      "start_sec": 3973,
+      "speaker": "Kaiser Kuo",
+      "en": "Would you like to nominate a young colleague or somebody whose work has come to your notice that you think my listeners would be interested in paying some attention to?",
+      "zh": "你愿意推荐一位年轻同事，或者你注意到的某位研究者，你觉得我们的听众会对其研究感兴趣并值得关注的人吗？"
+    },
+    {
+      "id": 277,
+      "start_sec": 3984,
+      "speaker": "Kristy Loke",
+      "en": "So I also do advisory calls and all that, so I love seeing the field of China AI research grow and the safety field grow. And so some folks that I really want to call attention to is Jasmine Li, who I met at MATS, who is now at SaferAI, who is very technical.",
+      "zh": "我平时也会做一些咨询工作，所以我很乐意看到中国 AI 研究领域和 AI 安全领域不断壮大。我想重点推荐几位研究者：首先是 Jasmine Li，我在 MATS 认识的她，她现在在 SaferAI 工作，技术功底非常扎实。"
+    },
+    {
+      "id": 278,
+      "start_sec": 4004,
+      "speaker": "Kristy Loke",
+      "en": "And Zilan Qian, who is at GovAI, who does a lot of China watching as well. There's also Sabrina Shih, who is at the Safe AI Forum. They do a lot of like verification, like hardware verification work.",
+      "zh": "还有 GovAI 的 Zilan Qian，她也做了大量中国观察方面的研究。另外还有 Safe AI Forum 的 Sabrina Shih，他们做了很多验证方面的工作，比如硬件验证。"
+    },
+    {
+      "id": 279,
+      "start_sec": 4017,
+      "speaker": "Kristy Loke",
+      "en": "And then finally, a researcher that I haven't met in person, but I love her reports whenever I see them, Yulu Pi, who was at Warwick, is now somewhere in Europe. I recommend the four of them.",
+      "zh": "最后是一位我还没见过面、但每次看到她的报告都非常喜欢的学者，Yulu Pi，她之前在华威大学，现在在欧洲某地。我推荐这四位。"
+    },
+    {
+      "id": 280,
+      "start_sec": 4029,
+      "speaker": "Kaiser Kuo",
+      "en": "Fantastic. Thank you so much. And what about recommendations? As you know, on the show, we do a recommendation at the end. What you got for us?",
+      "zh": "太棒了，非常感谢。那推荐环节呢？你也知道，我们节目最后都有一个推荐环节。你有什么好东西推荐给我们吗？"
+    },
+    {
+      "id": 281,
+      "start_sec": 4038,
+      "speaker": "Kristy Loke",
+      "en": "I got two fun ones, spicy ones. So one is about what it means to be human. The other one is what it means to be human in the age of crazy AI capabilities.",
+      "zh": "我准备了两个有趣又带点“辣味”的推荐。一个关于“生而为人意味着什么”，另一个关于“在 AI 能力疯狂发展的时代，生而为人意味着什么”。"
+    },
+    {
+      "id": 282,
+      "start_sec": 4049,
+      "speaker": "Kristy Loke",
+      "en": "So the second one is Machine God from Steve Hsu, which I watched in Oxford a few days ago, and it's still in my head. It's very unsettling.",
+      "zh": "第二个推荐是 Steve Hsu 执导的《Machine God》，我几天前在牛津看的，至今还在脑海里挥之不去，非常令人不安。"
+    },
+    {
+      "id": 283,
+      "start_sec": 4060,
+      "speaker": "Kristy Loke",
+      "en": "But the one that I love and would also recommend is called the Three Colours trilogy, which is three movies based around the three colors and themes of the French founding emblems.",
+      "zh": "但我非常喜欢也想推荐的另一部作品是《蓝白红三部曲》（Three Colours trilogy），这是三部围绕法国建国象征的三种颜色和主题展开的电影。"
+    },
+    {
+      "id": 284,
+      "start_sec": 4075,
+      "speaker": "Kristy Loke",
+      "en": "And it's done by a Polish director that I love, and I think it shows a lot about what it means to be human, you know, all the sadness and happiness of all the things, the good and the bad that comes with it.",
+      "zh": "它是由我非常喜欢的一位波兰导演执导的，我认为它深刻展现了生而为人的意义，包括伴随而来的一切悲伤与幸福、美好与残缺。"
+    },
+    {
+      "id": 285,
+      "start_sec": 4085,
+      "speaker": "Kaiser Kuo",
+      "en": "Those movies are from what, the 80s or the 90s, yeah?",
+      "zh": "那些电影是八九十年代的吧，对吗？"
+    },
+    {
+      "id": 286,
+      "start_sec": 4089,
+      "speaker": "Kristy Loke",
+      "en": "Yeah, yeah, yeah. I watched it over three, four weekends.",
+      "zh": "对，是的。我花了三四个周末才看完。"
+    },
+    {
+      "id": 287,
+      "start_sec": 4091,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I remember them. And I cannot remember the names of any of the three films, but yeah, Red, White, and Blue, I think they're simply called, right? Anyway, fantastic, great.",
+      "zh": "对，我记得它们。我记不清这三部电影的具体名字了，不过好像就叫《红》《白》《蓝》，对吧？不管怎样，太棒了，非常好的推荐。"
+    },
+    {
+      "id": 288,
+      "start_sec": 4104,
+      "speaker": "Kaiser Kuo",
+      "en": "I'm always looking for old movies to reconnect with. I never watch movies these days. But my recommendation this week is a book. It's something that I've meant to read forever.",
+      "zh": "我一直在找些老电影重温，最近几乎都不怎么看电影。不过我本周的推荐是一本书，是我一直想读但拖了很久的书。"
+    },
+    {
+      "id": 289,
+      "start_sec": 4115,
+      "speaker": "Kaiser Kuo",
+      "en": "Adam Tooze's The Wages of Destruction: The Making and Breaking of the Nazi Economy. It's a book from 2006. It actually comes at the Third Reich from an angle I had never really considered.",
+      "zh": "Adam Tooze 的《毁灭的代价：纳粹经济的形成与崩溃》（The Wages of Destruction: The Making and Breaking of the Nazi Economy）。这是一本 2006 年出版的书。它实际上是从一个我从未真正思考过的角度来剖析第三帝国。"
+    },
+    {
+      "id": 290,
+      "start_sec": 4128,
+      "speaker": "Kaiser Kuo",
+      "en": "You know, the histories most of us know are organized around, you know, Hitler himself, or the ideology, or the battlefield, or the machinery of terror and of the Holocaust.",
+      "zh": "你知道，我们大多数人了解的历史都是围绕希特勒本人、意识形态、战场，或者恐怖机器和大屠杀来展开的。"
+    },
+    {
+      "id": 291,
+      "start_sec": 4142,
+      "speaker": "Kaiser Kuo",
+      "en": "But Tooze actually follows, you know, coal and grain and steel and foreign exchange and labor and markets. The Germany that he describes was actually a middling economy.",
+      "zh": "但 Adam Tooze 实际上追踪的是煤炭、粮食、钢铁、外汇、劳动力和市场。他所描述的德国其实只是一个中等水平的经济体。"
+    },
+    {
+      "id": 292,
+      "start_sec": 4157,
+      "speaker": "Kaiser Kuo",
+      "en": "It was quite a bit poorer than Britain and far poorer than the US, with millions of people still working very small farms. It was led by a man who understood all that perfectly well and was just fixated on catching his great competitors.",
+      "zh": "它比英国穷得多，更远逊于美国，仍有数百万人耕作着非常小的农场。而领导这个国家的人对此一清二楚，他只是执着于赶超他的强大竞争对手。"
+    },
+    {
+      "id": 293,
+      "start_sec": 4173,
+      "speaker": "Kaiser Kuo",
+      "en": "Read that way, I think decisions that look like pure fanaticism take on this kind of cold, evil material logic that actually runs kind of on a parallel track to the ideology.",
+      "zh": "从这个角度去读，我认为那些看似纯粹狂热的决策，其实背后有着一种冷酷、邪恶的物质逻辑，它与意识形态几乎是平行运转的。"
+    },
+    {
+      "id": 294,
+      "start_sec": 4187,
+      "speaker": "Kaiser Kuo",
+      "en": "So, you know, it's a different take on the timing of the war and of, you know, Barbarossa, the turn against the Soviet Union, the way that the occupied East was treated. It's really a great book.",
+      "zh": "所以，它对战争爆发的时机、对调头进攻苏联的“巴巴罗萨行动”（Barbarossa），以及对东欧占领区的处置方式，都提出了不同的解读。这真是一本非常出色的书。"
+    },
+    {
+      "id": 295,
+      "start_sec": 4200,
+      "speaker": "Kaiser Kuo",
+      "en": "And Tooze is just such a terrific writer. The regime, you know, it doesn't come off any less monstrous for this. It's actually, though, I think maybe a lot more comprehensible, if that's a good thing.",
+      "zh": "而且Tooze的文笔非常出色。这个政权在书中并没有因此显得不那么骇人听闻，但实际上，我认为它变得更容易被理解了——如果这算是一件好事的话。"
+    },
+    {
+      "id": 296,
+      "start_sec": 4212,
+      "speaker": "Kaiser Kuo",
+      "en": "So yeah, it's really great. He goes after kind of the myth of Albert Speer and, you know, the supposed armaments miracle that Speer pulled off. It's really, you know, there's a large literature, but this, as far as I know, is quite a unique book.",
+      "zh": "所以是的，这本书真的很棒。他拆解了关于Albert Speer的神话，以及Speer所谓的“军备奇迹”。关于这段历史的文献虽然很多，但据我所知，这是一本非常独特的书。"
+    },
+    {
+      "id": 297,
+      "start_sec": 4229,
+      "speaker": "Kaiser Kuo",
+      "en": "It really changed how I think about the period quite a bit. I'll plug while I'm at it: I will be doing an event with Adam Tooze at Columbia on December 15th. I'll be back in the States through around Christmas.",
+      "zh": "它确实在很大程度上改变了我对那段时期的看法。顺便宣传一下：12月15日，我将与Adam Tooze在哥伦比亚大学共同举办一场活动。我会在美国一直待到圣诞节前后。"
+    },
+    {
+      "id": 298,
+      "start_sec": 4242,
+      "speaker": "Kaiser Kuo",
+      "en": "So you'll be able to find the details on my Substack at sinicapodcast.com. I'll make some announcements as that approaches, but if you are in New York, do check that out.",
+      "zh": "大家可以在我位于sinicapodcast.com的Substack上找到具体信息。临近活动时我会发布一些通知，如果你正好在纽约，欢迎前来参加。"
+    },
+    {
+      "id": 299,
+      "start_sec": 4252,
+      "speaker": "Kaiser Kuo",
+      "en": "Kristy Loke, thank you so much for taking the time to talk to me, and it's just been such an enlightening conversation.",
+      "zh": "Kristy Loke，非常感谢你抽出时间接受我的采访，这是一场极具启发性的对话。"
+    },
+    {
+      "id": 300,
+      "start_sec": 4259,
+      "speaker": "Kristy Loke",
+      "en": "Likewise, thank you so much for having me.",
+      "zh": "我也是，非常感谢你的邀请。"
+    },
+    {
+      "id": 301,
+      "start_sec": 4261,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, anytime. I look forward to our next one.",
+      "zh": "随时欢迎，期待我们下次再聊。"
+    },
+    {
+      "id": 302,
+      "start_sec": 4264,
+      "speaker": "Kristy Loke",
+      "en": "Same.",
+      "zh": "期待下次。"
+    }
+  ]
+}

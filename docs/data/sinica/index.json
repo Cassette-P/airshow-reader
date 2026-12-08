@@ -3,8 +3,26 @@
   "show_id": "sinica",
   "podcast_title": "Sinica Podcast",
   "rss_url": "https://rss.art19.com/sinica",
-  "updated_at": "2026-12-03T14:33:00Z",
+  "updated_at": "2026-12-08T23:02:31Z",
   "episodes": [
+    {
+      "guid": "gid://art19-episode-locator/V0/aMjecnQPlR6-M6RhZXOSEtn95_t4FB5dwhu2zcIZgbw",
+      "title": "What Does China Want from AI? Kristy Loke on the Race That Isn't",
+      "pub_date": "2026-12-07T23:00:00Z",
+      "duration_sec": 4319,
+      "audio_url": "https://rss.art19.com/episodes/0306a290-3334-4678-8407-40da4b5abf06.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "file": "episodes/gid_art19-episode-locator_V0_aMjecnQPlR6-M6RhZXOSEtn95_t4FB5dwhu2zcIZgbw.json",
+      "summary_zh": "本期节目中，Kaiser Kuo 对话伦敦国王学院刘氏中国研究所博士生、MATS 研究员 Kristy Loke，剖析中国人工智能战略的真实意图及中美AI博弈的认知错位。Kristy 指出，美国政策界与AI安全圈普遍预设中国正投身通用人工智能（AGI）霸权竞赛，但对照《求是》等核心文献及“四个面向”、“人工智能+”等实践可见，北京并未追逐AGI，而是将AI视为服务经济转型、民生改善与技术自主的通用技术，兼顾发展与风险可控。节目进一步拆解有效利他主义如何促使美国AI安全派与闭源阵营对华趋鹰，并审视芯片管制、开放权重模型与中美技术差距之争。Kristy 认为，单靠出口管制难以换取“安全领先”，中美亟需把握当下窗口期，沿“协调阶梯”建立技术交流与事故通报机制，共同应对前沿AI失控风险。",
+      "key_takeaways_zh": [
+        "中国并未与美国展开争夺AGI霸权的零和竞赛，而是依托“四个面向”与“人工智能+”战略，将AI定位为推动产业转型、改善民生与实现技术自主的通用技术。",
+        "研判中国AI政策不能依赖对外表态的媒体话语，而应透过《求是》等内部政策共识平台与关键节点的实际抉择，理解北京在技术发展与风险可控之间的务实权衡。",
+        "除 DeepSeek 这一由梁文锋愿景驱动的特例外，中国绝大多数大模型企业以商业生存与业务协同为核心，且中国政府在风险失衡时具备迅速介入监管的能力。",
+        "美国AI安全界普遍对华趋鹰，源于有效利他主义的功利主义逻辑、民主与威权的意识形态投射，以及与闭源实验室商业护城河高度绑定的路径依赖。",
+        "在中美模型能力差距趋微、递归自我改进风险浮现的背景下，持续加码芯片出口管制无法换取永久的“安全领先”，中美应趁当前窗口期沿“协调阶梯”推进技术对话与事故应急合作。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 302
+    },
     {
       "guid": "gid://art19-episode-locator/V0/D0GTcseyhmU2UqkTl8GGRNkkNhKgwI9nzWar1CqWryc",
       "title": "A Language Built by Committee: Jeffrey Weng on How Mandarin Conquered China",
