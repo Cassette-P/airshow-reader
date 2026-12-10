@@ -2,8 +2,26 @@
   "schema_version": "3.0",
   "podcast_title": "The Air Show",
   "rss_url": "https://feeds.buzzsprout.com/2329718.rss",
-  "updated_at": "2026-12-04T05:25:37Z",
+  "updated_at": "2026-12-10T21:48:55Z",
   "episodes": [
+    {
+      "guid": "Buzzsprout-20252112",
+      "title": "The Holiday Mailbag Spectacular",
+      "pub_date": "2026-12-10T11:00:00Z",
+      "duration_sec": 1939,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/20252112-the-holiday-mailbag-spectacular.mp3",
+      "file": "episodes/Buzzsprout-20252112.json",
+      "summary_zh": "本期为2026年终听众问答特辑，Jon、Brian与Brett围绕客舱产品、机型经济性与航司战略展开深度复盘。针对超级经济舱的成功，Brian归因于旅客逃避拥挤经济舱的心理及企业差旅政策；Brett则借芝加哥至纽约航线票价数据指出，高端收益取决于网络布局、运力纪律与出票地优势，而非单一机上餐食。在飞机制造方面，Jon分析ATR凭低成本称霸涡桨市场、Dash 8停产后难重启，而A321XLR将在2027年迎来实战大考。三人还一致看衰跨大西洋廉航与安克雷奇中转枢纽设想，剖析捷蓝航空在破产重整与自主扭亏间的博弈，并指出前波音高管Greg Smith出任美航董事长正延续过度削本与投资不足的隐忧。",
+      "key_takeaways_zh": [
+        "超级经济舱精准切中休闲旅客避开拥挤经济舱与企业差旅限舱的刚需，凭借小客舱稀缺性成为航司高利润增长点。",
+        "单一机上服务升级难以在短期收益数据中直接显效，航线盈利能力归根结底取决于整体品牌溢价、运力投放纪律与出票地掌控力。",
+        "飞机制造产线一旦关闭便会因供应链萎缩而极难重启，支线涡桨市场已由主打低成本实用主义的ATR牢牢掌控。",
+        "跨大西洋廉航因燃油成本趋同、远程高端需求上升及缺乏运营韧性与备用机队，在商业现实中几乎注定难以持续。",
+        "捷蓝航空虽面临沉重债务与现金流压力，但主动破产重整意味着管理层失权并引发并购争夺，当前仍将优先押注自主扭亏路径。"
+      ],
+      "highlights_count": 9,
+      "transcript_count": 168
+    },
     {
       "guid": "Buzzsprout-20217329",
       "title": "JSX Buys Another Airline",

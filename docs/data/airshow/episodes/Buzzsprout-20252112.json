@@ -1,0 +1,1337 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-20252112",
+  "title": "The Holiday Mailbag Spectacular",
+  "pub_date": "2026-12-10T11:00:00Z",
+  "duration_sec": 1939,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/20252112-the-holiday-mailbag-spectacular.mp3",
+  "summary_zh": "本期为2026年终听众问答特辑，Jon、Brian与Brett围绕客舱产品、机型经济性与航司战略展开深度复盘。针对超级经济舱的成功，Brian归因于旅客逃避拥挤经济舱的心理及企业差旅政策；Brett则借芝加哥至纽约航线票价数据指出，高端收益取决于网络布局、运力纪律与出票地优势，而非单一机上餐食。在飞机制造方面，Jon分析ATR凭低成本称霸涡桨市场、Dash 8停产后难重启，而A321XLR将在2027年迎来实战大考。三人还一致看衰跨大西洋廉航与安克雷奇中转枢纽设想，剖析捷蓝航空在破产重整与自主扭亏间的博弈，并指出前波音高管Greg Smith出任美航董事长正延续过度削本与投资不足的隐忧。",
+  "key_takeaways_zh": [
+    "超级经济舱精准切中休闲旅客避开拥挤经济舱与企业差旅限舱的刚需，凭借小客舱稀缺性成为航司高利润增长点。",
+    "单一机上服务升级难以在短期收益数据中直接显效，航线盈利能力归根结底取决于整体品牌溢价、运力投放纪律与出票地掌控力。",
+    "飞机制造产线一旦关闭便会因供应链萎缩而极难重启，支线涡桨市场已由主打低成本实用主义的ATR牢牢掌控。",
+    "跨大西洋廉航因燃油成本趋同、远程高端需求上升及缺乏运营韧性与备用机队，在商业现实中几乎注定难以持续。",
+    "捷蓝航空虽面临沉重债务与现金流压力，但主动破产重整意味着管理层失权并引发并购争夺，当前仍将优先押注自主扭亏路径。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 95,
+      "title_zh": "超级经济舱为何能大获成功",
+      "summary_zh": "Brian引用Skift首席执行官提出的“逃避式销售”概念指出，远程航线旅客愿为额外腿部与横向空间买单，且提前预订加价有限，同时大量如亚马逊一样的企业仅允许商旅员工预订超级经济舱。Jon补充称，双人并排布局、靠窗进出便利性以及小客舱带来的稀缺性，共同造就了该舱位极高的盈利能力。",
+      "quote_en": "People just want a little bit more space and they're willing to pay for it."
+    },
+    {
+      "start_sec": 368,
+      "title_zh": "芝加哥至纽约航线收益变迁",
+      "summary_zh": "针对美航升级头等舱餐食能否拉升收益率的提问，Brett表示单一细节升级属于无法孤立量化的品牌投入。他调取美国交通部十余年票价数据对比芝加哥奥黑尔至纽约拉瓜迪亚航线发现，达美凭借纽约出票地优势稳居高价位，而美航与美联航近年在芝加哥互相倾泻运力打价格战，反而严重拖累自身票价表现。",
+      "quote_en": "Adding better snacks is not going to result in a bump in yield, right? It's everything together that matters."
+    },
+    {
+      "start_sec": 671,
+      "title_zh": "涡桨支线飞机市场的胜负手",
+      "summary_zh": "Jon指出，百座以下支线喷气机与大型涡桨飞机市场均已从双雄演变为单极垄断，ATR凭借经济实惠的特性完美契合基础设施薄弱及跨水短途市场，而性能过剩的Dash 8-400在关闭多伦多产线后，因供应链与制造能力迅速萎缩而几乎不可能重启，未来除非推出节油30%的混动版本才有望回归。",
+      "quote_en": "Once you stop, it's nearly impossible to restart. There are just innumerable little things that atrophy the moment you close up shop on an aircraft assembly line."
+    },
+    {
+      "start_sec": 1048,
+      "title_zh": "跨大西洋廉航为何屡战屡败",
+      "summary_zh": "Brett分析称，廉航的核心优势在于短途高频与快速过站，跨洋长航线不仅让各航司燃油成本趋同，且旅客对高端舱位的需求随航距拉长而上升。Jon以近期倒闭的Norse和此前的挪威航空为例指出，新技术虽在纸面上能压低单位成本，但新机队缺乏备件与运营韧性，一旦延误停飞便会迅速流失客源。",
+      "quote_en": "Low-cost carriers lose a lot of their cost advantage when they fly over large oceans, in part because all airlines are paying the same amount for fuel."
+    },
+    {
+      "start_sec": 1222,
+      "title_zh": "捷蓝航空是否该主动申请破产",
+      "summary_zh": "听众算账指出捷蓝航空背负超80亿美元债务且2026年预计消耗10亿美元自由现金流，建议其申请第十一章破产重整削减债务。Brett坦言财务压力属实，但主动破产会让管理层丧失控制权，剥离债务后的捷蓝航空将沦为同行疯狂争抢的并购目标，因此仍有现金储备的管理层仍会坚持推进营收改善与自主扭亏。",
+      "quote_en": "Well, the problem is when you do that, you lose control. There will be some sort of feeding frenzy on who can take them over."
+    },
+    {
+      "start_sec": 1426,
+      "title_zh": "A321XLR经济性迎大考",
+      "summary_zh": "Jon强调美国航司是用A321XLR替代老旧的波音757而非对比A321LR，新一代GTF和LEAP发动机带来了跨越两代的单位经济性提升；尽管为满足油箱适航取证要求导致机身结构大幅改动并增重，但整合后的后部中央油箱释放了腹舱行李空间。他认为2027年美航、美联航及加拿大航空的跨大西洋实飞表现将真正检验该机型的航程与载重平衡能力。",
+      "quote_en": "I think 2027 is going to be the year where the rubber meets the road and we really see if it delivers on its promise."
+    },
+    {
+      "start_sec": 1627,
+      "title_zh": "汉莎为何直飞美国中型城市",
+      "summary_zh": "针对汉莎航空新开俄亥俄州哥伦布直飞航线，Brian指出欧洲航司布局美国二线城市通常结合了当地补贴、大型研究型大学以及医药或汽车等特定产业集群需求。更关键的是，借助跨大西洋航线联营机制，汉莎航空能够直接依托合作伙伴美联航在美国本土的强大销售网络支撑客流。",
+      "quote_en": "We're in a world of joint ventures, and so with Lufthansa flying to Columbus, what do they get? They get United selling for them in the United States."
+    },
+    {
+      "start_sec": 1722,
+      "title_zh": "前波音高管对美航的深层影响",
+      "summary_zh": "Jon指出董事会决定了航司管理层的战略方向与推进速度，现任美航董事长Greg Smith曾任波音首席财务官，当年正是他在波音主导了极端的内部与供应链削本文化，掏空了企业韧性并间接导致势必锐航空系统陷入战略困境。如今美航呈现出的系统性投资不足及紧张的劳资关系，很大程度上正是这种治理基因的延续。",
+      "quote_en": "It was hard to see how this wasn't steering the airline in a similar direction in a culture of systemic underinvestment with a focus on cost."
+    },
+    {
+      "start_sec": 1861,
+      "title_zh": "安克雷奇能建剪刀式枢纽吗",
+      "summary_zh": "面对阿拉斯加航空能否依托东京成田至安克雷奇航线打造剪刀式枢纽的提问，Brett给出干脆的否定答案。由于目前美国本土飞往安克雷奇的航班大多夜间抵达并随即执飞红眼航班返程，无法与跨太平洋航班衔接，若强行改为白天执飞将严重拉低飞机日利用率，在商业上得不偿失。",
+      "quote_en": "They would have to completely rebuild their entire schedule up there and do a lot more daytime flying, which is going to hurt your utilization."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "hate selling",
+      "meaning_zh": "逃避式销售 / 嫌弃驱动消费",
+      "note_zh": "由旅游媒体Skift首席执行官Rafat Ali提出，指航司利用旅客对30英寸狭窄经济舱的恐惧心理，倒逼其付费升舱至超级经济舱。",
+      "start_sec": 159
+    },
+    {
+      "term": "leap of faith",
+      "meaning_zh": "信念之跃 / 凭直觉押注",
+      "note_zh": "指在缺乏直接财务归因数据支撑的情况下，航司高管仍须相信升级餐食等细节最终会汇聚合力提升品牌溢价。",
+      "start_sec": 414
+    },
+    {
+      "term": "point of sale",
+      "meaning_zh": "出票地 / 销售发生地（POS）",
+      "note_zh": "航空收益管理核心概念，指机票实际销售的始发客源市场，达美在纽约出票地的强势使其在芝加哥价格战中受损更小。",
+      "start_sec": 541
+    },
+    {
+      "term": "cheap and cheerful",
+      "meaning_zh": "物美价廉 / 经济实用",
+      "note_zh": "英式常见地道表达，Jon用来精准形容ATR涡桨支线飞机不追求喷气机般的高速性能，而是以极致低成本满足基础航空通达需求。",
+      "start_sec": 832
+    },
+    {
+      "term": "put a fork in",
+      "meaning_zh": "彻底终结 / 盖棺定论",
+      "note_zh": "源自用叉子戳肉检验是否熟透的习语，在商业讨论中表示跨大西洋低成本远程航线模式已经彻底失败、无望翻盘。",
+      "start_sec": 1048
+    },
+    {
+      "term": "haircut",
+      "meaning_zh": "债务减记 / 削债",
+      "note_zh": "金融与企业破产重组术语，指在第十一章破产程序中迫使债权人接受本金打折，从而帮高负债航司修复资产负债表。",
+      "start_sec": 1262
+    },
+    {
+      "term": "feeding frenzy",
+      "meaning_zh": "疯狂哄抢 / 群起争夺",
+      "note_zh": "原指鲨鱼群争食的场面，商业语境中比喻一旦捷蓝航空借破产甩掉债务包袱，将立刻引发行业对手竞相收购的混战。",
+      "start_sec": 1348
+    },
+    {
+      "term": "where the rubber meets the road",
+      "meaning_zh": "见真章的时刻 / 实战检验关头",
+      "note_zh": "源自轮胎接触路面的经典习语，指A321XLR告别漫长的纸面宣传与取证阶段，在2027年跨大西洋商业运营中接受真实经济性检验。",
+      "start_sec": 1585
+    },
+    {
+      "term": "chapter and verse",
+      "meaning_zh": "详尽细节 / 如数家珍",
+      "note_zh": "原指精确引述圣经章节，Jon用来强调自己对波音长期糟糕的劳资关系历史了如指掌、可以逐条列举证据。",
+      "start_sec": 1831
+    },
+    {
+      "term": "scissor hub",
+      "meaning_zh": "剪刀式枢纽",
+      "note_zh": "航空网络规划术语，指两股反向远程航班波在中转点交汇衔接、互换旅客后再飞往各自目的地的枢纽运营模式。",
+      "start_sec": 1861
+    }
+  ],
+  "references": [
+    {
+      "title": "Skift",
+      "creator": "Rafat Ali / Skift",
+      "category": "media",
+      "note_zh": "Brian提及前东家Skift及其首席执行官Rafat Ali提出的“hate selling”概念，用来剖析超级经济舱背后的旅客心理。",
+      "start_sec": 159,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skift"
+        }
+      ]
+    },
+    {
+      "title": "DOT Fare Data",
+      "creator": "U.S. Department of Transportation (DOT)",
+      "category": "other",
+      "note_zh": "Brett调取美国交通部跨越十余年的官方票价数据库，用以复盘达美、美联航与美航在芝加哥至纽约航线上的收益演变。",
+      "start_sec": 468,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, Editor-in-Chief of The Air Current.",
+      "zh": "我是《The Air Current》的主编 Jon Ostrower。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers, and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，我撰写《The Airline Observer》。"
+    },
+    {
+      "id": 3,
+      "start_sec": 6,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky.",
+      "zh": "我是《Cranky Flier》的作者 Brett Snyder。您正在收听的是《The Air Show》，一档探讨航空商业动态的播客节目。"
+    },
+    {
+      "id": 4,
+      "start_sec": 21,
+      "speaker": "Brett Snyder",
+      "en": "And guys, we finally made it. It is the last show of 2026. I, for one, am looking forward to the break, actually.",
+      "zh": "伙计们，我们终于熬到头了。这是 2026 年的最后一期节目。说实话，我个人非常期待这次休假。"
+    },
+    {
+      "id": 5,
+      "start_sec": 30,
+      "speaker": "Brett Snyder",
+      "en": "I am desperately just in need of a break because it is time to start ramping up on the Cranky Network Award preparation work, and I just don't have time for you people right now.",
+      "zh": "我迫切需要休息一下，因为是时候开始加紧筹备 Cranky 航线网络奖了，我现在实在没时间理会你们这些人。"
+    },
+    {
+      "id": 6,
+      "start_sec": 40,
+      "speaker": "Jon Ostrower",
+      "en": "What do you mean, you people?",
+      "zh": "你说的“你们这些人”是什么意思？"
+    },
+    {
+      "id": 7,
+      "start_sec": 41,
+      "speaker": "Brett Snyder",
+      "en": "You heard me.",
+      "zh": "你听到了。"
+    },
+    {
+      "id": 8,
+      "start_sec": 42,
+      "speaker": "Brian Sumers",
+      "en": "2026 was a year. It has been an intense one, and I think there's been a lot of interesting challenges. And guys, it's been a great year for the show, and I'm glad we're still here.",
+      "zh": "2026 年真是特别的一年。这一年非常紧张，我认为出现了许多有趣的挑战。伙计们，对我们节目来说这是很棒的一年，我很高兴我们依然在这里。"
+    },
+    {
+      "id": 9,
+      "start_sec": 54,
+      "speaker": "Brett Snyder",
+      "en": "It is our last episode of the year, and we get mail throughout the year. There are always a lot of people here that are asking us to cover this or cover that.",
+      "zh": "这是我们今年的最后一期节目，这一年里我们收到了不少来信。总有很多听众希望我们能聊聊这个或者那个话题。"
+    },
+    {
+      "id": 10,
+      "start_sec": 63,
+      "speaker": "Brett Snyder",
+      "en": "And there's only so much time in the day or weeks in the year for us to do this work. So, it is time for a mailbag!",
+      "zh": "但每天的时间和每年的周数有限，我们能做的也就这么多。所以，现在到了听众来信问答环节！"
+    },
+    {
+      "id": 11,
+      "start_sec": 73,
+      "speaker": "Brian Sumers",
+      "en": "Mailbag!",
+      "zh": "听众来信！"
+    },
+    {
+      "id": 12,
+      "start_sec": 74,
+      "speaker": "Brett Snyder",
+      "en": "Mailbag! No, I love the mailbag episode because we kind of do the quick hits on a lot of things we wanted to cover. And we did ask last week for people to tell us what they wanted us to cover, and they responded.",
+      "zh": "听众来信！我真的很喜欢听众来信特辑，因为我们可以快速过一遍许多我们想聊的话题。上周我们请大家告诉我们想听什么内容，大家也积极回应了。"
+    },
+    {
+      "id": 13,
+      "start_sec": 86,
+      "speaker": "Brett Snyder",
+      "en": "We have questions. They came in. So, let's just get into it. But first, I guess I should apologize to everyone because we can't get to every question, and I feel bad about that.",
+      "zh": "我们收到了很多问题。那我们直接开始吧。不过首先，我得向大家道个歉，因为我们没法回答每一个问题，对此我感到很抱歉。"
+    },
+    {
+      "id": 14,
+      "start_sec": 95,
+      "speaker": "Brett Snyder",
+      "en": "So, if you are listening and you say, hey, you didn't get to my question, send us an email. So Brian, let's start with a question that I think is for you. This one came from Al. We're not giving last names here.",
+      "zh": "所以如果你在收听时发现自己的问题没被选上，请给我们发邮件。Brian，我们先从一个我觉得适合你的问题开始。这个问题来自 Al，我们就不透露姓氏了。"
+    },
+    {
+      "id": 15,
+      "start_sec": 108,
+      "speaker": "Brett Snyder",
+      "en": "But Al asks, quote, \"What's the deal with premium economy? On paper, the product sounds ridiculous. You get four to six inches more legroom, one to two fewer seats across each row for a marginally wider seat, one to two inches more recline.\"",
+      "zh": "Al 问道：“超级经济舱到底是怎么回事？从纸面数据来看，这个产品听起来很荒谬。腿部空间只多了 4 到 6 英寸，每排少一两个座位换来稍微宽一点的座椅，后仰角度只多了 1 到 2 英寸。”"
+    },
+    {
+      "id": 16,
+      "start_sec": 124,
+      "speaker": "Brett Snyder",
+      "en": "\"That same Recaro seat that seems to have a monopoly on premium economy seats the world over, no lounge access, no real fancy benefits, certainly no cheesemonger or pizza oven.\"",
+      "zh": "“用的还是那款似乎垄断了全球超级经济舱的 Recaro 座椅，没有贵宾室使用权，没有真正高级的权益，当然也没有奶酪师或披萨烤炉。”"
+    },
+    {
+      "id": 17,
+      "start_sec": 136,
+      "speaker": "Brett Snyder",
+      "en": "\"And sometimes still even the same economy food, only with a napkin and glassware instead of a paper cup.\"",
+      "zh": "“有时甚至连餐食都和经济舱一模一样，只是把纸杯换成了餐巾和玻璃杯。”"
+    },
+    {
+      "id": 18,
+      "start_sec": 142,
+      "speaker": "Brian Sumers",
+      "en": "How dare they.",
+      "zh": "他们怎么敢这样。"
+    },
+    {
+      "id": 19,
+      "start_sec": 143,
+      "speaker": "Brett Snyder",
+      "en": "How dare they. \"And in exchange for all this, you get to pay what can sometimes be multiples more than an economy fare. So my question is, how did premium economy come to be? Why did it come to be? And why is it the way it is?\"",
+      "zh": "他们怎么敢这样。“而为了这一切，你有时要支付比经济舱票价高出数倍的价格。所以我的问题是，超级经济舱是如何诞生的？为什么会出现？为什么会是现在这个样子？”"
+    },
+    {
+      "id": 20,
+      "start_sec": 155,
+      "speaker": "Brett Snyder",
+      "en": "\"And how has it been able to carve out such a successful niche?\"",
+      "zh": "“它是如何成功开辟出这样一个细分市场的？”"
+    },
+    {
+      "id": 21,
+      "start_sec": 159,
+      "speaker": "Brian Sumers",
+      "en": "Okay, I'm assuming that Al probably spends less time in economy class than I do. I used to work at Skift. The CEO there is a guy named Rafat Ali. I like him very much, but he coined this term, hate selling.",
+      "zh": "好吧，我猜 Al 坐经济舱的时间可能比我少。我以前在 Skift 工作过，那里的 CEO 叫 Rafat Ali。我非常喜欢他，他创造了一个词叫“厌恶式销售”。"
+    },
+    {
+      "id": 22,
+      "start_sec": 173,
+      "speaker": "Brian Sumers",
+      "en": "This idea that people were so scared to fly in economy class with like 30-inch pitch, that they would do absolutely anything to not sit there.",
+      "zh": "这个概念的意思是，人们非常害怕乘坐前后排间距只有 30 英寸左右的经济舱，为了不坐在那里，他们愿意付出任何代价。"
+    },
+    {
+      "id": 23,
+      "start_sec": 184,
+      "speaker": "Brian Sumers",
+      "en": "And we can talk about only four to six more inches of legroom or, you know, you're only missing one seat in the cabin so it's only a little bit wider. But on a 10, 13, 14-hour flight, these things matter to passengers.",
+      "zh": "我们可以说这只是多了 4 到 6 英寸的腿部空间，或者客舱每排只少了一个座位所以只宽了一点点。但在 10、13、14 个小时的航班上，这些细节对旅客来说至关重要。"
+    },
+    {
+      "id": 24,
+      "start_sec": 198,
+      "speaker": "Brian Sumers",
+      "en": "People just want a little bit more space and they're willing to pay for it. And I do notice that Al says that the prices here can be a lot more expensive than economy. That can be true.",
+      "zh": "人们只是想要多一点点空间，并且愿意为此买单。我确实注意到 Al 说这里的价格可能比经济舱贵很多，这确实有可能。"
+    },
+    {
+      "id": 25,
+      "start_sec": 211,
+      "speaker": "Brian Sumers",
+      "en": "But for your average leisure traveler booking months and months out, I find that to be less true. You can fly from LA to London, LA to Tokyo, sometimes for only a few hundred dollars more than economy.",
+      "zh": "但对于提前好几个月预订的普通休闲旅客来说，情况往往并非如此。从洛杉矶飞往伦敦或东京，有时只比经济舱贵几百美元。"
+    },
+    {
+      "id": 26,
+      "start_sec": 223,
+      "speaker": "Brian Sumers",
+      "en": "And so leisure travelers really like to buy up to premium economy, especially since we've seen really high prices for business class and first class. I mean, those can be $7,000, $8,000, $9,000, $10,000. Those are your leisure travelers.",
+      "zh": "因此休闲旅客非常喜欢加钱升级到超级经济舱，尤其是考虑到现在商务舱和头等舱的价格非常高昂，动辄 7000、8000 甚至 1 万美元。这就是休闲旅客的选择。"
+    },
+    {
+      "id": 27,
+      "start_sec": 239,
+      "speaker": "Brian Sumers",
+      "en": "Business travelers are a little bit different. We know that there are a lot of companies—Amazon, Jon, in your area of the world is one of them—that have premium economy-only business travel policies, at least for most of the flights.",
+      "zh": "商旅旅客的情况则有所不同。我们知道有很多公司——比如 Jon 你所在地区的亚马逊就是其中之一——实行只允许预订超级经济舱的差旅政策，至少在大多数航线上是这样。"
+    },
+    {
+      "id": 28,
+      "start_sec": 253,
+      "speaker": "Brian Sumers",
+      "en": "And so airlines have looked at this and they've said, well, we could just sell these customers regular economy class tickets that are expensive, or we can create a new cabin for all these people that can't fly in business class, but they can spend more than economy.",
+      "zh": "于是航司看到了这一点并认为，我们可以直接把昂贵的普通经济舱机票卖给这些客户，或者为这些不能坐商务舱、但预算又高于经济舱的人专门打造一个新的客舱。"
+    },
+    {
+      "id": 29,
+      "start_sec": 269,
+      "speaker": "Brian Sumers",
+      "en": "And airlines have made a lot of money off that group. Jon, I don't think it's just by chance that in Seattle, Alaska has decided to give free upgrades to people who are flying premium economy to business class, space available.",
+      "zh": "航司从这个群体身上赚了不少钱。Jon，我认为在西雅图，阿拉斯加航空决定在有空余座位的情况下，为购买超级经济舱的旅客提供免费升舱至商务舱的服务，这绝非偶然。"
+    },
+    {
+      "id": 30,
+      "start_sec": 283,
+      "speaker": "Brian Sumers",
+      "en": "That's to take care of people who can't otherwise buy business class. So yes, I think that this is one of the more successful things that airlines have done, cabin-wise, in the recent future. There you go, Al.",
+      "zh": "这就是为了照顾那些原本无法购买商务舱的旅客。所以是的，我认为这是近年来航司在客舱产品方面最成功的举措之一。这就是我的回答，Al。"
+    },
+    {
+      "id": 31,
+      "start_sec": 298,
+      "speaker": "Jon Ostrower",
+      "en": "Well, I will add to this from a...",
+      "zh": "好吧，我从……"
+    },
+    {
+      "id": 32,
+      "start_sec": 300,
+      "speaker": "Jon Ostrower",
+      "en": "personal perspective, because I actually like premium economy and it's something that I would pay for.",
+      "zh": "个人角度来看，因为我其实很喜欢超级经济舱，而且是我愿意花钱购买的产品。"
+    },
+    {
+      "id": 33,
+      "start_sec": 305,
+      "speaker": "Brian Sumers",
+      "en": "And you are a very short man as I recall.",
+      "zh": "据我所知，你个子很矮。"
+    },
+    {
+      "id": 34,
+      "start_sec": 307,
+      "speaker": "Jon Ostrower",
+      "en": "I am a short man, it is not legroom. I do not care about the legroom except in one specific case. And that is, I am a window person.",
+      "zh": "我确实个子矮，所以问题不在于腿部空间。我并不在乎腿部空间，除非是在一种特定情况下。那就是，我喜欢坐靠窗座位。"
+    },
+    {
+      "id": 35,
+      "start_sec": 317,
+      "speaker": "Jon Ostrower",
+      "en": "And I want to be able to get out and go to the bathroom without having to make the person next to me get up and completely ruin their day. It's kind of like domestic first class, right?",
+      "zh": "我希望自己能起身去洗手间，而不用让旁边的人也站起来，把人家的一天都毁了。这有点像国内头等舱，对吧？"
+    },
+    {
+      "id": 36,
+      "start_sec": 327,
+      "speaker": "Jon Ostrower",
+      "en": "So you can do that, depending upon the seat, of course, every airline is different. But also, I like it when traveling in pairs or in even numbers, because when you're in coach, for the most part, it's threes everywhere now, which is very frustrating.",
+      "zh": "所以你就能做到这一点，当然这取决于具体座椅，每家航司都不一样。而且，我也喜欢两个人或偶数人数出行时坐超经，因为现在经济舱大多数情况下到处都是三人一排，这让人很抓狂。"
+    },
+    {
+      "id": 37,
+      "start_sec": 345,
+      "speaker": "Jon Ostrower",
+      "en": "He's mentioning here some of the very like big upsell points. That can happen because of scarcity, it's a small cabin, but that's a good problem for the airlines to have. It's a very profitable cabin and I think people like it.",
+      "zh": "他在这里提到了几个非常关键的升舱卖点。这之所以能实现，是因为它的稀缺性——它是一个很小的客舱，但这对航司来说是个甜蜜的烦恼。这是一个利润率很高的客舱，而且我觉得旅客也很喜欢。"
+    },
+    {
+      "id": 38,
+      "start_sec": 360,
+      "speaker": "Jon Ostrower",
+      "en": "I don't know the extent of how much they're willing to pay, I think the airlines are going to find that out as they keep trying to do this, but that's where we're at.",
+      "zh": "我不知道旅客究竟愿意为此多付多少钱，我想航司在不断尝试的过程中会摸清这一点，但目前的情况就是这样。"
+    },
+    {
+      "id": 39,
+      "start_sec": 368,
+      "speaker": "Brian Sumers",
+      "en": "Brett, we have a good question for you. It comes from Gavin. For some reason, Gavin wants numbers and data, not just feel.",
+      "zh": "Brett，我们有一个很棒的问题要问你。这个问题来自 Gavin。不知为何，Gavin 想要看数字和数据，而不只是凭感觉。"
+    },
+    {
+      "id": 40,
+      "start_sec": 376,
+      "speaker": "Brett Snyder",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "id": 41,
+      "start_sec": 377,
+      "speaker": "Brian Sumers",
+      "en": "Let me summarize the first part of Gavin's question. This person says premium is a big deal, airlines are making a lot more money on premium revenue than they have in the past. But this person wants to know what the data actually shows.",
+      "zh": "我先总结一下 Gavin 问题的第一部分。他说高端客舱现在很重要，航司在高端收入上赚的钱比过去多得多。但他想知道，数据实际反映出了什么。"
+    },
+    {
+      "id": 42,
+      "start_sec": 392,
+      "speaker": "Brian Sumers",
+      "en": "So, for example, I'd be curious to look at a route like ORD-LGA, how has yield compared across airlines as they've made investments in this market? What do you got?",
+      "zh": "比如，我很好奇如果看芝加哥奥黑尔到纽约拉瓜迪亚（ORD-LGA）这样的航线，随着各家航司在这个市场上加大投入，它们的收益率对比情况如何？你有什么发现？"
+    },
+    {
+      "id": 43,
+      "start_sec": 405,
+      "speaker": "Brian Sumers",
+      "en": "Specifically, just here in this question, right? The person says American has started serving more substantial snacks in first class. You see anything in the data that shows that's a good idea?",
+      "zh": "具体来说，就这个问题而言，他说美航开始在头等舱提供更丰盛的小食。你在数据中看到任何迹象表明这是个好主意吗？"
+    },
+    {
+      "id": 44,
+      "start_sec": 414,
+      "speaker": "Brett Snyder",
+      "en": "That is a tough one. So, you know, I think the issue with this is that—I hate using this phrase—but it's the leap of faith, right? It's the idea of all of these little things will add up into something that makes us more revenue.",
+      "zh": "这个问题很难回答。我觉得这里面的问题在于——我其实很讨厌用这个词——但这就像是一次“信念之跃”，对吧？也就是认为所有这些小细节加起来，最终会转化为更高的收入。"
+    },
+    {
+      "id": 45,
+      "start_sec": 433,
+      "speaker": "Brian Sumers",
+      "en": "You sound like a brand man, Brett.",
+      "zh": "你听起来像个搞品牌的，Brett。"
+    },
+    {
+      "id": 46,
+      "start_sec": 435,
+      "speaker": "Brett Snyder",
+      "en": "You're still looking at the numbers, but adding better snacks is not going to result in a bump in yield, right? It's everything together that matters. So brand is part of it.",
+      "zh": "你还是得看数据，但提供更好的小食并不会直接带来收益率的提升，对吧？真正起作用的是所有因素的综合效果。所以品牌也是其中的一部分。"
+    },
+    {
+      "id": 47,
+      "start_sec": 447,
+      "speaker": "Brett Snyder",
+      "en": "And we can do this. Like if we go back. Now Brian, I'm not going to challenge you on ORD-LGA. I think you, even you, know that it's Chicago O'Hare to LaGuardia in New York. But this is a good one to look at, right?",
+      "zh": "我们可以这样分析。比如我们往回看。Brian，我就不在 ORD-LGA 这个问题上考你了，我想就连你也知道这是芝加哥奥黑尔到纽约拉瓜迪亚。但这条航线确实很值得研究，对吧？"
+    },
+    {
+      "id": 48,
+      "start_sec": 460,
+      "speaker": "Brett Snyder",
+      "en": "Oh, they can't see the middle finger, Brian. They don't have the video.",
+      "zh": "哦，听众看不到你竖中指，Brian。他们没有视频画面。"
+    },
+    {
+      "id": 49,
+      "start_sec": 464,
+      "speaker": "Brian Sumers",
+      "en": "I saw that.",
+      "zh": "我看到了。"
+    },
+    {
+      "id": 50,
+      "start_sec": 465,
+      "speaker": "Brett Snyder",
+      "en": "I just want to make that clear for our listeners.",
+      "zh": "我只是想向我们的听众说明一下。"
+    },
+    {
+      "id": 51,
+      "start_sec": 468,
+      "speaker": "Brett Snyder",
+      "en": "So I did pull the data on this to take a look at the DOT fare data looking back on this. And it's a good one because all three of the big airlines fly this route and they all have a hub on at least one end.",
+      "zh": "所以我确实调取了相关数据，回顾了美国交通部（DOT）的票价数据。这条航线很有代表性，因为三大航都执飞这条线，而且它们至少在航线的一端拥有枢纽。"
+    },
+    {
+      "id": 52,
+      "start_sec": 483,
+      "speaker": "Brett Snyder",
+      "en": "And JetBlue was briefly in there during the Northeast Alliance, but I'm just ignoring that one. So if we look at this, right? Go back to 2012, was just where I decided to start this, so about 15 years ago.",
+      "zh": "捷蓝航空在东北联盟期间也曾短暂参与过，不过我这里就先忽略它了。如果我们来看一下，我决定从 2012 年开始算起，大概是 15 年前。"
+    },
+    {
+      "id": 53,
+      "start_sec": 494,
+      "speaker": "Brett Snyder",
+      "en": "And there was a clear hierarchy at the time. United had the highest fare, Delta was below that—it was relatively new in the market as part of its growth plan—and then you had American at the bottom.",
+      "zh": "当时有一个非常明显的梯队格局。美联航的票价最高，达美航空排在下面——当时达美作为其扩张计划的一部分，进入这个市场还相对较晚——然后美航垫底。"
+    },
+    {
+      "id": 54,
+      "start_sec": 506,
+      "speaker": "Brett Snyder",
+      "en": "And American is the one with one hub on each end, which is not a great look for them to also have the lowest fare when they had the best position.",
+      "zh": "而美航是在航线两端都有枢纽的航司，占据着最有利的位置，票价却最低，这可不太好看。"
+    },
+    {
+      "id": 55,
+      "start_sec": 516,
+      "speaker": "Brett Snyder",
+      "en": "But when you look at what they were flying at the time, American was running mostly these MD-80s on a pretty high frequency, like 15 plus a day, so more than 140 seats per flight.",
+      "zh": "但如果你看看它们当时执飞的机型，美航主要用 MD-80 飞，而且班次很密，每天 15 班以上，每班超过 140 个座位。"
+    },
+    {
+      "id": 56,
+      "start_sec": 527,
+      "speaker": "Brett Snyder",
+      "en": "United at the time was a motley mix of every different airplane in its fleet. It had even regionals on some, maybe 12 to 13 a day at about 120 seats a flight.",
+      "zh": "美联航当时则是机队里各种机型的大杂烩，甚至有些航班用支线飞机执飞，每天大概 12 到 13 班，平均每班约 120 个座位。"
+    },
+    {
+      "id": 57,
+      "start_sec": 541,
+      "speaker": "Brett Snyder",
+      "en": "And then Delta was new in the market, it was running Embraer 175s, 76 seats a flight the whole time. And American and United would take a lot more of Chicago point of sale, and then Delta took a lot more from New York point of sale.",
+      "zh": "而达美当时刚进入这个市场，全程都在用巴航工业 E175 执飞，每班 76 个座位。美航和美联航在芝加哥出票地（POS）拿到了更多客源，而达美则在纽约出票地拿到了更多份额。"
+    },
+    {
+      "id": 58,
+      "start_sec": 554,
+      "speaker": "Brett Snyder",
+      "en": "All right, so let's skip ahead five years, right? 2017. Delta's been in the market for a while, it now has the highest fares of anyone. Meanwhile, United and American are kind of neck and neck. So what changed? Well, American did.",
+      "zh": "好，我们快进五年，来到 2017 年。达美在这个市场上已经站稳了一段时间，现在它的票价是所有航司里最高的。与此同时，美联航和美航几乎不相上下。那么是什么发生了变化？是美航变了。"
+    },
+    {
+      "id": 59,
+      "start_sec": 567,
+      "speaker": "Brett Snyder",
+      "en": "It's using 737s, 160 seats per flight, a lot more, but it reduced frequency, so now had a similar level of flying as United in terms of that.",
+      "zh": "美航改用 737 执飞，每班 160 个座位，座位数多出不少，但减少了班次，因此在运力投放上与美联航处于相近水平。"
+    },
+    {
+      "id": 60,
+      "start_sec": 579,
+      "speaker": "Brett Snyder",
+      "en": "But it actually was getting a better fare than United in most of the quarters of that time. So, was it the product? Possibly, it was better than the MD-80. Was it that United's reputation was in the toilet then?",
+      "zh": "但实际上，在那段时间的大多数季度里，美航的票价都要高于美联航。那么，是因为产品吗？有可能，737 确实比 MD-80 好。还是因为当时美联航的口碑一落千丈？"
+    },
+    {
+      "id": 61,
+      "start_sec": 593,
+      "speaker": "Brett Snyder",
+      "en": "I don't know, but there are a lot of things that could go into it. I didn't go into like operational performance, maybe United was having trouble there as well.",
+      "zh": "我不知道，但这里面可能有很多因素。我还没有去深究运行表现，也许美联航当时在运行方面也遇到了麻烦。"
+    },
+    {
+      "id": 62,
+      "start_sec": 600,
+      "speaker": "Brett Snyder",
+      "en": "Probably a lot of things. But if we then skip ahead past the pandemic, the market again looks a lot different. And so now United has the most.",
+      "zh": "可能有很多原因。但如果我们跳过疫情，快进到之后，市场看起来又大不一样了。现在美联航的运力是最多的。"
+    },
+    {
+      "id": 63,
+      "start_sec": 608,
+      "speaker": "Brett Snyder",
+      "en": "It has more than 10 daily flights on average in 2023. Delta and American down to seven daily, much smaller.",
+      "zh": "2023 年美联航平均每天有超过 10 个航班。达美航空和美航则降到了每天 7 班，规模小了很多。"
+    },
+    {
+      "id": 64,
+      "start_sec": 616,
+      "speaker": "Brett Snyder",
+      "en": "This is when American was too busy focusing on the southern half of the country, forgot Chicago was a hub, and so United was absolutely just killing it.",
+      "zh": "当时美航正忙着把重心放在美国南部，忘了芝加哥也是个枢纽，所以美联航简直是所向披靡。"
+    },
+    {
+      "id": 65,
+      "start_sec": 625,
+      "speaker": "Brett Snyder",
+      "en": "And it was getting the best fares and Delta was up there too, American was awful. And now, if we look today, Delta is higher again.",
+      "zh": "美联航拿到了最高的票价，达美航空也表现不错，而美航则很糟糕。而现在，如果我们看今天的数据，达美航空的票价又回到了高位。"
+    },
+    {
+      "id": 66,
+      "start_sec": 634,
+      "speaker": "Brett Snyder",
+      "en": "United, you know, has been closing the gap to some extent, but American significantly below.",
+      "zh": "美联航在某种程度上缩小了差距，但美航则远远落后。"
+    },
+    {
+      "id": 67,
+      "start_sec": 641,
+      "speaker": "Brett Snyder",
+      "en": "And I think what we're seeing here is now that American realized Chicago was a hub, it flooded the market, United's flooded the market, now it's this whole game of how do we flood everything.",
+      "zh": "我认为我们现在看到的是，美航意识到芝加哥是个枢纽后，开始向市场大量投放运力，美联航也同样如此，现在这就变成了一场比拼谁能把市场彻底淹没的游戏。"
+    },
+    {
+      "id": 68,
+      "start_sec": 651,
+      "speaker": "Brett Snyder",
+      "en": "And they end up beating each other over the head, but it hurts them more than Delta because Delta gets a lot more New York point of sale. So that's that.",
+      "zh": "结果他们两败俱伤，但这对他们自己的伤害比对达美航空更大，因为达美航空在纽约出票地的份额要高得多。情况就是这样。"
+    },
+    {
+      "id": 69,
+      "start_sec": 660,
+      "speaker": "Brett Snyder",
+      "en": "But yeah, there's so many different things that could go into this. Could you say it's the snacks? No, absolutely not. But could you say that that contributes to it? That's what you have to believe.",
+      "zh": "不过是的，这其中有很多不同的因素。你能说是因为机上零食吗？绝对不是。但你能说零食对此有所贡献吗？你得相信这一点。"
+    },
+    {
+      "id": 70,
+      "start_sec": 671,
+      "speaker": "Brett Snyder",
+      "en": "Let's move on. Chad has a question. It's metal, Jon, it's your turn. So, Chad has a question about metal north of the border, about De Havilland Canada.",
+      "zh": "我们继续下一题。Chad 有个问题。是关于飞机制造的，Jon，轮到你了。Chad 有个关于美国以北的飞机制造商的问题，也就是加拿大德哈维兰公司。"
+    },
+    {
+      "id": 71,
+      "start_sec": 683,
+      "speaker": "Brett Snyder",
+      "en": "Since he was saying earlier this year they broke ground on a facility near Calgary that will eventually house the production lines for their current, if barely relevant, arrangement of turboprops that you and I both may not have realized were still actively in production.",
+      "zh": "他说今年早些时候，他们在卡尔加里附近破土动工了一座新工厂，未来将用于安置他们目前那套几乎没什么存在感的涡桨飞机生产线——说实话，你我可能都没意识到这些机型竟然还在生产。"
+    },
+    {
+      "id": 72,
+      "start_sec": 697,
+      "speaker": "Brett Snyder",
+      "en": "Effectively what he's saying here is that De Havilland Canada ceded the large regional turboprop market to ATR when they kind of gave up on the Dash 8, especially the Q400, which may or may not come back into production.",
+      "zh": "他这里实质上是说，当加拿大德哈维兰放弃 Dash 8，尤其是 Q400 时，就把大型支线涡桨飞机市场让给了 ATR，而 Q400 未来是否会恢复生产还不确定。"
+    },
+    {
+      "id": 73,
+      "start_sec": 712,
+      "speaker": "Brett Snyder",
+      "en": "But it hasn't been there and ATR keeps growing meaningfully, had introduced a second production line in Toulouse.",
+      "zh": "但目前它已经不在市场上了，而 ATR 一直在稳步增长，甚至在图卢兹开设了第二条生产线。"
+    },
+    {
+      "id": 74,
+      "start_sec": 720,
+      "speaker": "Brett Snyder",
+      "en": "There are a lot of questions in here, but I think we can probably sum it up here at the bottom, which is: the global market hasn't given up on turboprops, especially in growing regions and places where airport infrastructure is less than ideal.",
+      "zh": "这里面有很多问题，但我想我们可以用最后这段话来总结：全球市场并没有放弃涡桨飞机，尤其是在新兴增长地区以及机场基础设施不太理想的地方。"
+    },
+    {
+      "id": 75,
+      "start_sec": 734,
+      "speaker": "Brett Snyder",
+      "en": "So what's next for De Havilland Canada? And for regional aviation overall? Will the industry's former leaders even have a seat at the table in 10 or 20 years?",
+      "zh": "那么加拿大德哈维兰的下一步是什么？整个支线航空的未来又将如何？10 年或 20 年后，这些曾经的行业领导者还能在牌桌上占有一席之地吗？"
+    },
+    {
+      "id": 76,
+      "start_sec": 742,
+      "speaker": "Jon Ostrower",
+      "en": "There's a lot to unpack here because I think it hits on a lot of different pieces here about why turboprops are relevant, where they're relevant, and kind of what airlines really need.",
+      "zh": "这里有很多内容值得拆解，因为它触及了几个不同的层面：为什么涡桨飞机仍有价值、它们在哪些市场有价值，以及航空公司真正需要的是什么。"
+    },
+    {
+      "id": 77,
+      "start_sec": 752,
+      "speaker": "Jon Ostrower",
+      "en": "We've effectively gone from two regional jet manufacturers, Embraer and Bombardier, down to just one in Embraer under 100 seats for the E175.",
+      "zh": "实际上，在 100 座以下的支线喷气式客机领域，我们已经从巴航工业和庞巴迪两家制造商，减少到只剩巴航工业的 E175 一家独大。"
+    },
+    {
+      "id": 78,
+      "start_sec": 762,
+      "speaker": "Jon Ostrower",
+      "en": "And on the turboprop side, from two to just one, with Bombardier exiting the market, divesting to De Havilland, and ATR being the sole provider of large turboprops.",
+      "zh": "而在涡桨飞机方面，也从两家变成了只剩一家。随着庞巴迪退出市场并将资产剥离给德哈维兰，ATR 成了大型涡桨飞机的唯一供应商。"
+    },
+    {
+      "id": 79,
+      "start_sec": 775,
+      "speaker": "Jon Ostrower",
+      "en": "But look, the last Dash 8-400, not called the Q400 anymore, was delivered under De Havilland's brand on behalf of Bombardier.",
+      "zh": "不过你看，最后一架 Dash 8-400——现在不再叫 Q400 了——是在德哈维兰的品牌下代表庞巴迪交付的。"
+    },
+    {
+      "id": 80,
+      "start_sec": 787,
+      "speaker": "Jon Ostrower",
+      "en": "And then promptly closed down the assembly line in Toronto in Downsview, and that was the end of that.",
+      "zh": "随后位于多伦多唐斯维尤的总装线就迅速关闭了，事情就此画上了句号。"
+    },
+    {
+      "id": 81,
+      "start_sec": 795,
+      "speaker": "Jon Ostrower",
+      "en": "De Havilland said they're going to look at whether or not it makes sense to bring this back. But primarily De Havilland Canada has cultivated a fairly robust business building newly built Twin Otters and the CL-400 and 500 series water bombers.",
+      "zh": "德哈维兰表示他们会评估恢复生产是否合理。但目前加拿大德哈维兰主要还是培养了一项相当稳健的业务，那就是制造全新的双水獭飞机以及 CL-400 和 500 系列灭火飞机。"
+    },
+    {
+      "id": 82,
+      "start_sec": 809,
+      "speaker": "Jon Ostrower",
+      "en": "As far as the Dash 8-400 goes, it was a fast and incredibly performant aircraft. That has a much more powerful engine than the ATR and could leap off of runways and do all kinds of really fun stuff as far as flying it goes.",
+      "zh": "就 Dash 8-400 而言，它是一款速度极快且性能极其出色的飞机。它的发动机比 ATR 强大得多，能够从跑道上迅速跃起，在飞行操控上能做各种非常棒的动作。"
+    },
+    {
+      "id": 83,
+      "start_sec": 821,
+      "speaker": "Jon Ostrower",
+      "en": "It was notoriously hard to land, but it was really fast, and as quick as a jet effectively. The problem is you don't really need to go as fast as a jet if you're only flying 350 miles.",
+      "zh": "它以着陆难度大而闻名，但速度真的很快，实际上和喷气式飞机一样快。问题在于，如果你只飞 350 英里，你并不需要飞得像喷气机那么快。"
+    },
+    {
+      "id": 84,
+      "start_sec": 832,
+      "speaker": "Jon Ostrower",
+      "en": "Look, the ATR market is designed for cheap and cheerful. These are not airlines that can afford a more expensive aircraft to pay for the performance.",
+      "zh": "你看，ATR 瞄准的是追求经济实惠的市场。这些航空公司负担不起为了追求高性能而购买更昂贵的飞机。"
+    },
+    {
+      "id": 85,
+      "start_sec": 843,
+      "speaker": "Jon Ostrower",
+      "en": "This is an aircraft that's working well in, as you note, less developed airport infrastructure, but also places where there are no trains, there are no roads, there is some large amount of water in between destinations.",
+      "zh": "正如你提到的，这种飞机在机场基础设施欠发达的地区表现出色，同时也适用于那些没有火车、没有公路、目的地之间隔着大片水域的地方。"
+    },
+    {
+      "id": 86,
+      "start_sec": 857,
+      "speaker": "Jon Ostrower",
+      "en": "It works because of geography. But airlines don't want to pay for high performance. They want to pay for getting people back and forth as cheaply and efficiently as humanly possible.",
+      "zh": "它之所以成功是因为地理原因。但航空公司不想为高性能买单，他们只想以尽可能低廉和高效的方式把旅客运送往返。"
+    },
+    {
+      "id": 87,
+      "start_sec": 867,
+      "speaker": "Jon Ostrower",
+      "en": "I think coming back to the Dash 8, one thing I've learned about airplane production is that once you stop, it's nearly impossible to restart.",
+      "zh": "回到 Dash 8 的话题，我对飞机制造的一点体会是，一旦你停产了，就几乎不可能重启。"
+    },
+    {
+      "id": 88,
+      "start_sec": 876,
+      "speaker": "Jon Ostrower",
+      "en": "There are just innumerable little things that atrophy the moment you close up shop on an aircraft assembly line. That includes everything from fabrication and supply chain all the way to final assembly.",
+      "zh": "从你关闭飞机总装线的那一刻起，无数细小的环节就会立刻萎缩。这涵盖了从零部件制造、供应链一直到最终总装的方方面面。"
+    },
+    {
+      "id": 89,
+      "start_sec": 888,
+      "speaker": "Jon Ostrower",
+      "en": "I'll just flag that one of the things to watch for next year will be the return of the former Dornier Fairchild 328. It's slated to fly again with new engines, a new cockpit.",
+      "zh": "我顺便提一句，明年值得关注的事情之一将是前多尼尔·仙童 328 的回归。它计划换装新发动机和新驾驶舱后重新投入飞行。"
+    },
+    {
+      "id": 90,
+      "start_sec": 900,
+      "speaker": "Jon Ostrower",
+      "en": "a fuselage extension in the Deutsche Aircraft 328eco. I would say that's going to be one to watch as far as the embrace of turboprops go, especially where fuel is sitting,",
+      "zh": "以及在 Deutsche Aircraft 328eco 上加长机身。我认为，就涡桨飞机的受欢迎程度而言，这款机型将非常值得关注，尤其是在当前燃油价格的背景下，"
+    },
+    {
+      "id": 91,
+      "start_sec": 912,
+      "speaker": "Jon Ostrower",
+      "en": "but I still think that the jury is very much out on whether or not we see the Dash 8 come back. If it's going to come back, it's got to come back as a hybrid with a 30% improvement in fuel efficiency.",
+      "zh": "但我认为，我们是否能看到冲 8（Dash 8）回归，目前还远无定论。如果它要回归，就必须以混合动力版的形式出现，并将燃油效率提高 30%。"
+    },
+    {
+      "id": 92,
+      "start_sec": 923,
+      "speaker": "Brian Sumers",
+      "en": "Okay, we're going to take more questions, but first, let's take a break.",
+      "zh": "好的，我们接下来会回答更多问题，但首先，我们先休息一下。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1048,
+      "speaker": "Brian Sumers",
+      "en": "And we're back. Let's get to more questions. Brett, let's go back to you. This one is short and sweet. Jack writes, \"You guys could put a fork in the low-cost transatlantic long-haul once and for all.",
+      "zh": "我们回来了。继续回答更多问题。Brett，我们回到你这边。这个问题简短明了。Jack 写道：“你们可以彻底给低成本跨大西洋长途航线盖棺定论了。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1059,
+      "speaker": "Brian Sumers",
+      "en": "Please convince any investment banker or startup guru who might come along in the future to not try flying budget transatlantic. It has never and never will work unless governments on both sides of the ocean decide to change regulatory or antitrust laws.\"",
+      "zh": "请劝劝未来可能出现的任何投资银行家或创业大师，不要再尝试运营跨大西洋廉价航线了。它以前从未成功过，以后也永远不会成功，除非大洋两岸的政府决定修改监管或反垄断法律。”"
+    },
+    {
+      "id": 95,
+      "start_sec": 1075,
+      "speaker": "Brian Sumers",
+      "en": "It's not really a question, but I'm looking for punctuation in there.",
+      "zh": "这其实不算是个问题，不过我得在里面找找标点符号。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1082,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and Jon, you were kind of right with the way that you discussed ATR earlier, and I know ATR is not building a transatlantic airplane, but this idea that if you want a low-cost operation,",
+      "zh": "是的，Jon，你之前讨论 ATR 时的观点某种程度上是对的。我知道 ATR 并不制造跨大西洋飞机，但这种理念是相通的：如果你想要低成本运营，"
+    },
+    {
+      "id": 97,
+      "start_sec": 1094,
+      "speaker": "Brett Snyder",
+      "en": "you really want to be flying over a very small body of water that people can't easily cross, or maybe a mountain range. And that's this idea that low-cost carriers often do best with very short hops that they can charge a fair amount of money for,",
+      "zh": "你真正想飞的是那种人们无法轻易跨越的小片水域，或者是一座山脉。也就是说，低成本航司往往在非常短的航线上表现最好，因为他们可以收取相当可观的票价，"
+    },
+    {
+      "id": 98,
+      "start_sec": 1113,
+      "speaker": "Brett Snyder",
+      "en": "and they can make up time on the ground. And also people don't want premium products on those flights. We've learned in the last several years, and of course we knew this before, low-cost carriers lose a lot of their cost advantage when they fly over large oceans,",
+      "zh": "而且他们可以在地面过站时抢回时间。此外，人们在这些航班上也不需要高端两舱产品。过去几年我们已经学到了——当然我们之前也知道——低成本航司在飞越广阔大洋时会失去很大一部分成本优势，"
+    },
+    {
+      "id": 99,
+      "start_sec": 1130,
+      "speaker": "Brett Snyder",
+      "en": "in part because all airlines are paying the same amount for fuel. We also know that people like premium products the longer the stage length is, and none of these airlines have really worked. And I think Jack's right, we don't see them working in the future.",
+      "zh": "部分原因是所有航司支付的燃油价格都是一样的。我们也知道，平均航距越长，人们就越喜欢高端产品，而这些航司没有一家真正成功过。我认为 Jack 说得对，我们看不到它们在未来有成功的可能。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1146,
+      "speaker": "Jon Ostrower",
+      "en": "I would just say, adding onto this, we just saw the demise of Norse, an airline that was built out of another bankrupt attempt to do the same thing, Norwegian.",
+      "zh": "我想补充一点，我们刚刚见证了北欧大西洋航空（Norse）的倒闭，而这家航司本身就是从另一家同样尝试这么做并破产的航司——挪威航空（Norwegian）的废墟中建立起来的。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1155,
+      "speaker": "Jon Ostrower",
+      "en": "What ends up happening is new technology ends up rekindling this idea every time, that finally the unit costs are low enough that you can make money at volume and being able to do these long-haul flights. In a vacuum, yes, you can.",
+      "zh": "每次最终发生的情况都是，新技术总会重新点燃这个想法，让人觉得单位成本终于低到可以通过薄利多销来赚钱，并能够执飞这些长途航班。在真空环境下，是的，你可以。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1172,
+      "speaker": "Jon Ostrower",
+      "en": "However, the resilience required for an operation, any operation, especially one that's relying on a brand-new airplane, is non-existent. When Norwegian first started flying across the Atlantic, there were no spares.",
+      "zh": "然而，任何运营——尤其是依赖全新机型的运营——所需要的抗风险韧性，在这里是根本不存在的。当挪威航空最初开始飞跨大西洋航线时，他们根本没有备用飞机。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1184,
+      "speaker": "Jon Ostrower",
+      "en": "So in a perfect world, yes, I think low-cost long-haul works in a vacuum. The problem is this industry doesn't operate in a vacuum. Frankly, one of the things that kept recurring when we saw, this goes back to like Laker, when something happens, things go sideways, your customers are",
+      "zh": "所以在完美的世界里，是的，我认为低成本长途航线在真空中是行得通的。问题在于这个行业并不是在真空中运作的。坦白说，我们反复看到的情况之一——这可以追溯到莱克航空（Laker）时期——一旦发生什么意外，情况失控时，你的旅客就会"
+    },
+    {
+      "id": 104,
+      "start_sec": 1200,
+      "speaker": "Jon Ostrower",
+      "en": "going to be angry and they're going to either be stranded or they're going to go book a ticket on someone who has a reliably operating flight. And so I think that, you know, does low-cost long-haul make sense?",
+      "zh": "感到愤怒，他们要么滞留，要么就会去预订其他运营可靠的航司的机票。所以我认为，低成本长途航线真的合理吗？"
+    },
+    {
+      "id": 105,
+      "start_sec": 1210,
+      "speaker": "Brian Sumers",
+      "en": "No.",
+      "zh": "不合理。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1212,
+      "speaker": "Jon Ostrower",
+      "en": "I have no doubt that hopes will spring eternal if we get a new single-aisle or a new mid-market airplane from Boeing or Airbus that can whatever, but we'll see.",
+      "zh": "毫无疑问，如果波音或空客推出一款新的单通道飞机或新的中端市场飞机，无论它能做到什么，人们的希望都会再次燃起，但我们拭目以待吧。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1222,
+      "speaker": "Brian Sumers",
+      "en": "Now we've got one for you, Brett. Joe has a question for us about JetBlue's financials. Joe writes, back during JetBlue's heyday of 2015 and 2016, it was generating 1.6 to 1.7 billion of EBITDA with 600 million of free cash flow. That was worth 8 billion in enterprise value.",
+      "zh": "现在有一个问题给到你，Brett。Joe 向我们提了一个关于捷蓝航空财务状况的问题。Joe 写道，早在 2015 年和 2016 年捷蓝航空的全盛时期，它的息税折旧摊销前利润（EBITDA）达到 16 亿至 17 亿美元，自由现金流为 6 亿美元，企业价值高达 80 亿美元。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1245,
+      "speaker": "Brian Sumers",
+      "en": "Today, Joe says, there's over 8 billion of debt and rising, they're spending a ton of money on CapEx, there is interest costs, and so Joe says, this means we need about 1.5 billion of EBITDA for JetBlue just to break even on generating cash.",
+      "zh": "Joe 说，如今捷蓝航空的债务超过 80 亿美元且还在不断攀升，他们在资本支出上花费巨资，还有利息成本，因此 Joe 表示，这意味着捷蓝航空需要大约 15 亿美元的 EBITDA 才能在现金流上勉强实现收支平衡。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1262,
+      "speaker": "Brian Sumers",
+      "en": "Right now, we're currently at about 200 million with a billion of free cash flow burn in 2026 according to consensus estimates. Joe says the best thing for JetBlue to do is to take the medicine, file for Chapter 11, and haircut the debt. What do you think, Brett?",
+      "zh": "根据市场普遍预期，目前这一数字约为 2 亿美元，而 2026 年的自由现金流消耗将达到 10 亿美元。Joe 认为捷蓝航空最好的办法就是咽下苦果，申请第十一章破产保护并削减债务。你怎么看，Brett？"
+    },
+    {
+      "id": 110,
+      "start_sec": 1283,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, this one was not so much a question as more of a screed. I don't know how we would call it. But he sent this after we did our JetBlue episode talking about it. And look, the math that he is putting out there, it does ring true, and it is hard.",
+      "zh": "是的，这与其说是一个问题，不如说是一篇长篇大论，我都不知道该怎么称呼它了。不过这是他在我们做完关于捷蓝航空的那期节目后发来的。你看，他列出的这些数据确实很有道理，而且处境确实很艰难。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1300,
+      "speaker": "Brett Snyder",
+      "en": "You have an airline that was in better shape 10 years ago than it is now. There's no question about that. So should it file for Chapter 11? This is where I think it's a really hard one because now you're almost involving game theory on this too, right?",
+      "zh": "这家航司十年前的状况比现在好得多，这是毫无疑问的。那么它应该申请第十一章破产保护吗？我觉得这很难决定，因为现在这几乎还涉及博弈论，对吧？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1315,
+      "speaker": "Brett Snyder",
+      "en": "Because as it stands today, they can try and create a better, more profitable airline after years of mismanagement through the pandemic and beyond. But now you've got this management team, this new team or returning team that is making a lot of progress on the revenue side.",
+      "zh": "因为就目前而言，在经历了疫情期间及之后的多年管理不善后，他们可以努力打造一家更好、更赚钱的航司。而且现在他们有了这个管理团队——这个新团队或回归的团队——在收入端取得了很大进展。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1334,
+      "speaker": "Brett Snyder",
+      "en": "They're doing a really good job over there, but they have such an anchor on the cost side that it's hard to make that progress. So should they just give up and file? Well, the problem is when you do that, you lose control.",
+      "zh": "他们在那方面做得非常好，但他们在成本端背负了太重的包袱，导致很难推进这些进展。那么他们应该直接放弃并申请破产吗？问题在于，一旦你那样做，你就会失去控制权。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1348,
+      "speaker": "Brett Snyder",
+      "en": "There will be some sort of feeding frenzy on who can take them over, you know, get rid of a lot of the debt, clean up the balance sheet, all of a sudden it becomes a very attractive acquisition target. And in that case, is it better, or maybe the question is who is it better for if that happens?",
+      "zh": "届时会出现一场关于谁能接手他们的争夺战，甩掉大量债务、清理资产负债表后，它突然就变成了一个极具吸引力的收购目标。在那种情况下，这样会更好吗？或者也许问题是，如果发生这种情况，对谁更有利？"
+    },
+    {
+      "id": 115,
+      "start_sec": 1365,
+      "speaker": "Brett Snyder",
+      "en": "If JetBlue can still keep going, and it has the cash to do that, certainly, there is a bigger uphill climb for them to turn it around than there would have been just a few years ago. But is that better than the chance of, well, there is no turnaround, let's just give up, make the debtors take a big haircut, make the equity worthless, then sell ourselves to someone else?",
+      "zh": "如果捷蓝航空还能继续支撑下去——而且它确实有现金这么做——当然，他们实现扭亏转型的难度比几年前要大得多。但这难道不比“反正没法扭转了，干脆放弃吧，让债权人蒙受巨大损失、让股权一文不值，然后把自己卖给别人”要好吗？"
+    },
+    {
+      "id": 116,
+      "start_sec": 1389,
+      "speaker": "Brett Snyder",
+      "en": "There are just different stakeholders that care about different things. And sure, you can make that argument that we should absolutely just end this now. This is like a euthanasia of sorts because there's no way to recover.",
+      "zh": "不同的利益相关者关心的事情不同。当然，你可以主张我们现在就应该彻底结束这一切，这就像某种安乐死，因为已经没有办法恢复了。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1403,
+      "speaker": "Brett Snyder",
+      "en": "But I know that they firmly believe that there is a path out of this still. It's a narrowing path. But if I'm management, then I'm going to do everything I can to follow that path, and they've been doing that.",
+      "zh": "但我知道他们坚信依然存在一条走出困境的道路。这条路正在变窄，但如果我是管理层，我会竭尽全力沿着这条路走下去，而他们也一直在这样做。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1417,
+      "speaker": "Brett Snyder",
+      "en": "So then the question comes down to debtors and equity holders and what they want to do, and so ultimately that's kind of where that question has to fall.",
+      "zh": "所以问题最终归结为债权人和股东想怎么做，归根结底，这个问题只能由他们来决定。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1426,
+      "speaker": "Brett Snyder",
+      "en": "Okay, Jon, let's go back to you. More metal.",
+      "zh": "好的，Jon，我们回到你这边，再来聊聊飞机硬件。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1429,
+      "speaker": "Jon Ostrower",
+      "en": "Yay.",
+      "zh": "太好了。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1431,
+      "speaker": "Brett Snyder",
+      "en": "This one comes from Mike. Mike says, if the 321XLR is effectively a slightly heavier version of the 321LR with more fuel and therefore even more weight, but without any meaningfully more fuel efficiency, I can't figure out the economics of this airplane.",
+      "zh": "这个问题来自 Mike。Mike 说，如果 A321XLR 实际上只是 A321LR 的一个略重版本，装了更多燃油因此重量也更大，但在燃油效率上并没有实质性的提升，那我实在搞不懂这款飞机的经济性。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1449,
+      "speaker": "Brett Snyder",
+      "en": "He says, the conundrum can be phrased this way: is this jet truly just a niche product that works for flying the nearly rich and aspirationally rich from the US to the smaller, less pedestrian locations in Europe?",
+      "zh": "他说，这个难题可以这样表述：这款飞机真的只是一个小众产品，专门用来把美国那些准富裕阶层和渴望成为富人的人，送到欧洲那些更小众、不那么大众化的目的地吗？"
+    },
+    {
+      "id": 123,
+      "start_sec": 1462,
+      "speaker": "Brett Snyder",
+      "en": "He goes on to say how this was heralded back in the day as, you know, expanding reach as the 757 did, but it is a different airplane today than when it was initially launched, right? So what do you say here about the XLR, Jon?",
+      "zh": "他接着说，当年这款飞机曾被吹捧为像 757 一样能够拓展航程，但如今它与最初推出时相比已经是一款不同的飞机了，对吧？那么关于 XLR，你怎么看，Jon？"
+    },
+    {
+      "id": 124,
+      "start_sec": 1478,
+      "speaker": "Jon Ostrower",
+      "en": "The XLR is a fascinating airplane on so many levels. I think it's really an interesting study in evolution of a product, going from like, you know, your pokey sort of moving European tourists to Las Palmas in Europe to like a fully transatlantic airplane.",
+      "zh": "XLR 在很多层面上都是一款令人着迷的飞机。我认为它确实是产品演进的一个非常有趣的研究案例——从最初那种慢悠悠地把欧洲游客运送到拉斯帕尔马斯的飞机，演变成了一款真正意义上的跨大西洋飞机。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1495,
+      "speaker": "Jon Ostrower",
+      "en": "I would just say I don't think it's necessarily a comparison between the LR and the X",
+      "zh": "我只想说，我认为这并不一定是 LR 和 X"
+    },
+    {
+      "id": 126,
+      "start_sec": 1500,
+      "speaker": "Jon Ostrower",
+      "en": "LR. I think in many ways the airlines, particularly in the US, are looking at it as a comparison between the 757 and the XLR. It's absolutely more fuel efficient, significantly better.",
+      "zh": "……LR 之间的比较。我认为在很多方面，航空公司——尤其是美国的航司——都是把它作为 757 和 XLR 之间的对比来看待的。它的燃油效率绝对更高，好得多。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1510,
+      "speaker": "Jon Ostrower",
+      "en": "Like this is two generations of engine improvements in the GTF and LEAP versus the RB211 and PW2000. There's definitely less weight being hauled across the Atlantic, which means ultimately a demonstrable improvement in generational unit economics.",
+      "zh": "这相当于 GTF 和 LEAP 发动机相比 RB211 和 PW2000 跨越了两代的技术进步。跨大西洋飞行时所承载的重量明显更轻，这最终意味着代际单位经济效益的显著提升。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1525,
+      "speaker": "Jon Ostrower",
+      "en": "Compared to the A321LR, it's a more expensive aircraft to acquire. Like, absolutely, that's why Airbus likes it in a lot of ways. But the XLR is fundamentally a big bag of gas.",
+      "zh": "与 A321LR 相比，它的采购成本更高。确实如此，这也是空客在很多方面青睐它的原因。但从本质上讲，XLR 就是一个大油箱。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1534,
+      "speaker": "Jon Ostrower",
+      "en": "The LR has three additional center tanks, ACTs, and two of those aft center tanks have 824 gallons of fuel in them each. Airbus consolidated that to create the 3,479-gallon rear center tank behind the wing box.",
+      "zh": "LR 配备了三个附加中央油箱（ACT），其中两个后部中央油箱各装有 824 加仑燃油。空客将这些油箱整合起来，在机翼盒后方打造了一个 3,479 加仑的后部中央油箱。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1553,
+      "speaker": "Jon Ostrower",
+      "en": "That buys a lot of belly space back for bags that was previously taken up by these big, bulky, inefficient additional center tanks. But I would say at a macro level, kind of stepping back from this, the airplane is about 80% different in terms of the structure between generations.",
+      "zh": "这为行李腾出了大量原本被那些庞大、笨重且低效的附加中央油箱占用的腹舱空间。但从宏观层面退一步来看，这两代飞机在机身结构上有大约 80% 的差异。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1571,
+      "speaker": "Jon Ostrower",
+      "en": "LR versus XLR, that was to strengthen everything. But it also became a much heavier airplane because of certification requirements that changed in the middle of development to protect that 3,500-gallon tank.",
+      "zh": "LR 与 XLR 的区别在于，后者对整体结构进行了加固。但由于研发中途适航取证要求发生变化，为了保护那个 3,500 加仑的油箱，飞机也变得重了很多。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1585,
+      "speaker": "Jon Ostrower",
+      "en": "We've spilled a lot of ink over the last five years about this airplane. And I think 2027 is going to be the year where the rubber meets the road and we really see if it delivers on its promise.",
+      "zh": "过去五年里，我们在这款飞机上花了不少笔墨。我认为 2027 年将是见真章的一年，我们将真正看到它能否兑现承诺。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1594,
+      "speaker": "Jon Ostrower",
+      "en": "Let's see how American does in Vienna. Let's see how United does in Western Europe and Air Canada across France and elsewhere. Look, I think there are going to be some questions around weight and balance, and the range and the economics of the airplane with these huge, very front-heavy premium cabins.",
+      "zh": "让我们看看美航在维也纳的表现，看看美联航在西欧的表现，以及加拿大航空在法国和其他地区的表现。我认为，在载重平衡、航程以及配备了如此庞大且前部偏重的高端客舱后的飞机经济性方面，将会出现一些疑问。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1608,
+      "speaker": "Jon Ostrower",
+      "en": "But let's just say this is another gigantic wait-and-see item for next year and whether or not that fully materializes.",
+      "zh": "但可以说，这是明年另一个需要拭目以待的重大看点，看看这一切是否能完全实现。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1615,
+      "speaker": "Brett Snyder",
+      "en": "All right guys, let's do a lightning round.",
+      "zh": "好了伙计们，我们来个快问快答环节。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1619,
+      "speaker": "Brian Sumers",
+      "en": "Bring it.",
+      "zh": "放马过来吧。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1619,
+      "speaker": "Brett Snyder",
+      "en": "We can spend an entire episode on each of these questions that we've gone through so far, but let's try and add a little variety here. What do you say?",
+      "zh": "到目前为止，我们讨论的每一个问题其实都能单拎出来做一整期节目，但我们还是试着增加点多样性吧。你们觉得怎么样？"
+    },
+    {
+      "id": 138,
+      "start_sec": 1626,
+      "speaker": "Brian Sumers",
+      "en": "Let's do it.",
+      "zh": "好，开始吧。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1627,
+      "speaker": "Brett Snyder",
+      "en": "First one for you, Brian. This is from James. I am curious about the recently announced Lufthansa service to Columbus, Ohio. Can you talk a little bit about mid-sized US cities that have nonstop service to Europe?",
+      "zh": "第一个问题给 Brian，来自听众 James。我对汉莎航空最近宣布开通飞往俄亥俄州哥伦布市的航线很好奇。你能聊聊拥有直飞欧洲航线的美国中等城市吗？"
+    },
+    {
+      "id": 140,
+      "start_sec": 1638,
+      "speaker": "Brett Snyder",
+      "en": "Do they primarily have one main company that justifies the sale of business class, or are they heavily subsidized across the board?",
+      "zh": "这些航线主要是靠一家大公司来支撑商务舱的销售，还是普遍依赖巨额补贴？"
+    },
+    {
+      "id": 141,
+      "start_sec": 1645,
+      "speaker": "Brian Sumers",
+      "en": "It's a mixture of both of those things, Brett. I look at Columbus, Ohio, and I think to myself, hmm, major research university based there, pretty good-sized medium city.",
+      "zh": "这两方面因素都有，Brett。我看到俄亥俄州哥伦布市时，心里会想：嗯，那里有一所大型研究型大学，也是一座规模相当不错的中等城市。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1658,
+      "speaker": "Brian Sumers",
+      "en": "And just remember, if you live in Columbus and you have to go to a secondary city in Europe, not so easy to reach. Maybe you'll fly to New York first, or fly to Chicago, then you'll fly to Frankfurt, then you'll fly on to where you're going.",
+      "zh": "而且别忘了，如果你住在哥伦布，想去欧洲的二线城市，其实并不容易到达。你可能需要先飞到纽约或芝加哥，再飞到法兰克福，然后再转机前往目的地。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1672,
+      "speaker": "Brian Sumers",
+      "en": "So I do like these college towns. Also, you see these flights often in markets where there's a good concentration of industry. I think Indianapolis has one; they have a pretty robust pharmaceutical industry.",
+      "zh": "所以我很看好这类大学城。此外，这类航班也经常出现在产业高度集中的市场。我想印第安纳波利斯就有一条，那里有非常发达的制药业。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1687,
+      "speaker": "Brian Sumers",
+      "en": "We see them into the Southeast United States sometimes, where you have automotive or other ties to Europe. I think they generally work pretty well, especially when they're flown by a European airline with the right airplane.",
+      "zh": "有时我们也能在美国东南部看到这类航线，那里有汽车制造或其他与欧洲联系紧密的产业。我认为它们通常运营得相当不错，尤其是当欧洲航司使用合适的机型来执飞时。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1701,
+      "speaker": "Brian Sumers",
+      "en": "And don't forget, we're in a world of joint ventures, and so with Lufthansa flying to Columbus, what do they get? They get United selling for them in the United States. Makes a lot of sense to me.",
+      "zh": "而且别忘了，我们正处于航线联营的时代。所以汉莎航空飞往哥伦布能得到什么？他们能让美联航在美国市场帮他们卖票。对我来说这非常合理。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1711,
+      "speaker": "Brett Snyder",
+      "en": "Okay, I don't know that that was lightning, but that was like slow lightning. That's going to be your new nickname, Brian, slow lightning. All right, Jon, your turn. This is from an anonymous listener.",
+      "zh": "好吧，我不确定这算不算“闪电”快答，倒更像是“慢闪电”。这以后就是你的新外号了，Brian，“慢闪电”。好了，Jon，轮到你了。这个问题来自一位匿名听众。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1722,
+      "speaker": "Brett Snyder",
+      "en": "One angle I haven't heard yet on American—we're talking about—the board. Greg Smith has been on American's board since early '22 and chairman since April '23. You may know, but in case not, Greg is the former CFO and EVP of Enterprise Performance and Strategy at Boeing.",
+      "zh": "关于美航，有一个角度我还没怎么听人聊过，那就是董事会。Greg Smith 自 2022 年初起就担任美航董事，并自 2023 年 4 月起担任董事长。你们可能知道，但万一不知道，Greg 曾任波音公司的首席财务官兼企业绩效与战略执行副总裁。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1737,
+      "speaker": "Brett Snyder",
+      "en": "Greg was not a back-office type CFO. He was front and center to the company's culture, major structural decision-making, and a consistent force amidst quite a bit of CEO transition.",
+      "zh": "Greg 并不是那种待在幕后的 CFO。他是公司文化、重大架构决策的核心人物，也是在多次 CEO 更迭中始终保持稳定影响力的人物。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1747,
+      "speaker": "Brett Snyder",
+      "en": "He was one of the loudest voices behind a culture of extreme cost consciousness and schedule pressure, and of rewarding behaviors that delivered on both. I see a lot of the same patterns at American. What say you about this, Jon?",
+      "zh": "他是极端成本意识和进度压力文化背后最响亮的声音之一，并且极力奖励能够同时实现这两点的行为。我在美航身上看到了很多相同的模式。对此你怎么看，Jon？"
+    },
+    {
+      "id": 150,
+      "start_sec": 1759,
+      "speaker": "Jon Ostrower",
+      "en": "We actually touched on this one briefly during our What's Wrong With American Airlines series last year. The board was an important piece of the discussion, and this is fundamentally because it acts as a governor to the speed a CEO and a leadership team is able to go and in what direction.",
+      "zh": "其实我们去年在做“美国航空到底怎么了”系列节目时就简要提到过这一点。董事会是讨论中的重要一环，根本原因在于它就像一个调节器，决定了 CEO 和管理团队能够以多快的速度前进，以及朝哪个方向前进。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1774,
+      "speaker": "Jon Ostrower",
+      "en": "Greg Smith was a huge part of the most deleterious parts of Boeing culture around cost-cutting, not just internally, but within the supply chain. And that hollowed out their resilience and capabilities on both sides of the pandemic, before and after.",
+      "zh": "在波音文化中最具破坏性的部分——即削减成本方面，Greg Smith 曾是核心推手，这不仅体现在公司内部，也体现在供应链上。这在疫情前后都掏空了波音的韧性和能力。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1788,
+      "speaker": "Jon Ostrower",
+      "en": "And we're still living with those consequences. You can draw a straight line between how Greg Smith, alongside CEOs Jim McNerney and Dennis Muilenburg, approached Spirit AeroSystems and its eventual strategic demise.",
+      "zh": "直到今天我们仍在承受这些后果。你可以清晰地看到，Greg Smith 与两任 CEO Jim McNerney 和 Dennis Muilenburg 当初对待势必锐航空系统公司（Spirit AeroSystems）的方式，与它最终在战略上的衰落之间有着直接的因果关系。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1800,
+      "speaker": "Jon Ostrower",
+      "en": "needing to be reabsorbed back into Boeing. That was a very real factor at the company, and I remarked at the time when we did our look at American that it was hard to see how this wasn't steering the airline in a similar direction in a culture of systemic underinvestment with a focus on cost.",
+      "zh": "最终不得不被波音重新吸收回来。这在公司内部曾是一个非常现实的因素。我当时在我们分析美航时就曾指出，很难看出这难道不是在将这家航司引向类似的方向——即一种以削减成本为核心、系统性投资不足的企业文化。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1817,
+      "speaker": "Jon Ostrower",
+      "en": "I think it also extends over to labor relations, too. I think that a lot of how the workforce feels and how it then ultimately delivers that service to its customers, I think, is very much downstream of that.",
+      "zh": "我认为这种影响也延伸到了劳资关系上。员工的感受如何，以及他们最终如何向客户提供服务，在很大程度上都是这种文化传导下来的结果。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1831,
+      "speaker": "Jon Ostrower",
+      "en": "And look, I can give you chapter and verse on Boeing labor relations, but let's just say that it has been anything but a rosy story over the last forever.",
+      "zh": "说实话，关于波音的劳资关系我能给你列举出详尽的细节，但简而言之，这么多年来这绝不是什么皆大欢喜的故事。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1840,
+      "speaker": "Jon Ostrower",
+      "en": "So I think that, yes, this was a big part of it. I think that you cannot overstate the role that this plays within American, just understanding the history of how Greg Smith approached it inside Boeing.",
+      "zh": "所以我觉得，是的，这是其中很关键的一部分。只要了解了 Greg Smith 当初在波音内部的处理方式，你就绝不会低估这种文化在美航内部所起的作用。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1852,
+      "speaker": "Brett Snyder",
+      "en": "All right, I give up on lightning rounds. We're done.",
+      "zh": "好了，快问快答我放弃了。我们就到这吧。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1855,
+      "speaker": "Brian Sumers",
+      "en": "No, Brett, let me ask you one and let's see if you can do the lightning round.",
+      "zh": "别啊，Brett，让我问你一个问题，看看你能不能搞定快问快答。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1859,
+      "speaker": "Brett Snyder",
+      "en": "Okay, let's see if I can.",
+      "zh": "好吧，那我试试看。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1861,
+      "speaker": "Brian Sumers",
+      "en": "All right, this one comes from Kevin. I'll shorten it a little bit. Could Alaska consider trialing a scissor hub in Anchorage?",
+      "zh": "好的，这个问题来自 Kevin，我稍微精简一下：阿拉斯加航空会考虑在安克雷奇试行“剪刀型枢纽”（scissor hub）吗？"
+    },
+    {
+      "id": 161,
+      "start_sec": 1869,
+      "speaker": "Brett Snyder",
+      "en": "No.",
+      "zh": "不会。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1870,
+      "speaker": "Brian Sumers",
+      "en": "But we have Narita to Anchorage. That's not going to do it?",
+      "zh": "但我们有成田飞安克雷奇的航线啊。这还不够吗？"
+    },
+    {
+      "id": 163,
+      "start_sec": 1874,
+      "speaker": "Brett Snyder",
+      "en": "We do, but it's not a hub, because they don't connect. All the continental US up to Alaska flying gets in at night and then turns around and does the red-eye back, outside of the West Coast, and that doesn't connect.",
+      "zh": "是有这条线，但它构不成枢纽，因为航班之间无法衔接。除了西海岸以外，所有从美国本土飞往阿拉斯加的航班都是晚上到达，然后直接掉头执飞红眼航班返回，这根本衔接不上。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1887,
+      "speaker": "Brett Snyder",
+      "en": "And so they would have to completely rebuild their entire schedule up there and do a lot more daytime flying, which is going to hurt your utilization and all this stuff, and it just doesn't make sense.",
+      "zh": "因此，他们必须彻底重构那里的整个航班时刻表，增加大量日间航班，而这会损害飞机利用率等一系列指标，所以这根本行不通。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1899,
+      "speaker": "Brian Sumers",
+      "en": "Sorry, Kevin.",
+      "zh": "抱歉了，Kevin。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1900,
+      "speaker": "Brett Snyder",
+      "en": "I think that's it, guys. Happy holidays to all, and we will look forward to discussing more of this in the new year.",
+      "zh": "我想今天就到这里了，伙计们。祝大家节日快乐，我们期待在新年继续探讨更多这类话题。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1919,
+      "speaker": "Brian Sumers",
+      "en": "If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, email us at info@theairshowpodcast.com to get in touch.",
+      "zh": "如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请发送邮件至 info@theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1930,
+      "speaker": "Jon Ostrower",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back next year. Happy holidays, everyone.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑，主题曲由 Joshua Mosier 创作。感谢您的收听，我们明年再见。祝大家节日快乐。"
+    }
+  ]
+}
