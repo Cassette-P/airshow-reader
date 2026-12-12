@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "site_title": "Podcast Bilingual Reader",
-  "updated_at": "2026-12-10T21:48:55Z",
+  "updated_at": "2026-12-12T03:40:34Z",
   "shows": [
     {
       "id": "airshow",
@@ -9,7 +9,7 @@
       "subtitle": "Aviation Business & Industry Analysis",
       "accent_color": "#0a2540",
       "index_file": "airshow/index.json",
-      "episode_count": 17,
+      "episode_count": 18,
       "latest_pub_date": "2026-12-10T11:00:00Z"
     },
     {

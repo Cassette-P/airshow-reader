@@ -2,7 +2,7 @@
   "schema_version": "3.0",
   "podcast_title": "The Air Show",
   "rss_url": "https://feeds.buzzsprout.com/2329718.rss",
-  "updated_at": "2026-12-10T21:48:55Z",
+  "updated_at": "2026-12-12T03:40:34Z",
   "episodes": [
     {
       "guid": "Buzzsprout-20252112",
@@ -300,6 +300,24 @@
       ],
       "highlights_count": 7,
       "transcript_count": 147
+    },
+    {
+      "guid": "Buzzsprout-19501056",
+      "title": "Mergers Improve Competition",
+      "pub_date": "2026-07-16T10:00:00Z",
+      "duration_sec": 1630,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/19501056-mergers-improve-competition.mp3",
+      "file": "episodes/Buzzsprout-19501056.json",
+      "summary_zh": "本期由Brett与特邀主播Courtney Miller深度剖析美国政府问责局（GAO）最新航空竞争报告。报告称并购虽在短期推高票价、降低服务质量，但过去二十年整体竞争增强且实际票价下降15%。两位主播指出，该报告数据止步于2024年，完全错过了2026年初票价飙升与航司重夺定价权的拐点，且辅助收入统计遗漏选座费、未按航距校准，存在方法论缺陷。更重要的是，过去十余年压低票价的真正推手是规模暴增4.5倍的超低成本航司（ULCC），而非并购本身；弃枢纽与小市场虽见低价，却付出了航线通达性锐减的代价。如今大型航司凭借基础经济舱、高门槛核心枢纽及联名信用卡生态全面压制低成本对手，在精神航空退场、边疆航空承压之际，航空业正面临严峻的竞争隐忧。",
+      "key_takeaways_zh": [
+        "GAO报告数据截止于2024年，未能捕捉2026年初美国国内票价逆油价大幅上涨、航司重获定价权的行业转折点。",
+        "过去二十年美国机票经通胀调整后下降15%，主要归功于规模扩张4.5倍的超低成本航司（ULCC），而非航司并购带来的长期红利。",
+        "报告在测算票价时仅将有限的辅助收入按航班均摊且漏算选座费，导致边疆航空等低成本航司的真实旅客支出被严重低估。",
+        "航司并购加剧了巨头间的“多市场接触”，反而导致重叠航线票价上涨、频次缩减，并令弃枢纽及小城市丧失广泛的网络通达性。",
+        "传统大型航司依托基础经济舱、核心大机场的高昂每登机旅客成本壁垒以及巨额联名信用卡收入，正在结构性地挤压ULCC的生存空间。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 155
     }
   ],
   "show_id": "airshow"

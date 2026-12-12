@@ -1,0 +1,1264 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19501056",
+  "title": "Mergers Improve Competition",
+  "pub_date": "2026-07-16T10:00:00Z",
+  "duration_sec": 1630,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19501056-mergers-improve-competition.mp3",
+  "summary_zh": "本期由Brett与特邀主播Courtney Miller深度剖析美国政府问责局（GAO）最新航空竞争报告。报告称并购虽在短期推高票价、降低服务质量，但过去二十年整体竞争增强且实际票价下降15%。两位主播指出，该报告数据止步于2024年，完全错过了2026年初票价飙升与航司重夺定价权的拐点，且辅助收入统计遗漏选座费、未按航距校准，存在方法论缺陷。更重要的是，过去十余年压低票价的真正推手是规模暴增4.5倍的超低成本航司（ULCC），而非并购本身；弃枢纽与小市场虽见低价，却付出了航线通达性锐减的代价。如今大型航司凭借基础经济舱、高门槛核心枢纽及联名信用卡生态全面压制低成本对手，在精神航空退场、边疆航空承压之际，航空业正面临严峻的竞争隐忧。",
+  "key_takeaways_zh": [
+    "GAO报告数据截止于2024年，未能捕捉2026年初美国国内票价逆油价大幅上涨、航司重获定价权的行业转折点。",
+    "过去二十年美国机票经通胀调整后下降15%，主要归功于规模扩张4.5倍的超低成本航司（ULCC），而非航司并购带来的长期红利。",
+    "报告在测算票价时仅将有限的辅助收入按航班均摊且漏算选座费，导致边疆航空等低成本航司的真实旅客支出被严重低估。",
+    "航司并购加剧了巨头间的“多市场接触”，反而导致重叠航线票价上涨、频次缩减，并令弃枢纽及小城市丧失广泛的网络通达性。",
+    "传统大型航司依托基础经济舱、核心大机场的高昂每登机旅客成本壁垒以及巨额联名信用卡收入，正在结构性地挤压ULCC的生存空间。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 67,
+      "title_zh": "GAO航空竞争报告的核心结论",
+      "summary_zh": "美国政府问责局受2024年FAA再授权法案委托发布97页报告，称并购短期推高票价并拉低服务质量，但近二十年整体竞争反而增强。两位主播调侃，在精神航空倒闭退场后才得出“低成本航司面临挑战”的结论显而易见，但报告背后的分析逻辑仍值得逐一拆解。",
+      "quote_en": "Indicators suggest increased competition in the past two decades, but lower-cost airlines face challenges."
+    },
+    {
+      "start_sec": 189,
+      "title_zh": "2024数据截止点与票价反转",
+      "summary_zh": "报告数据止步于2024年，但Brett调取Cirium的O&D票价数据显示，美国本土均价已从2024年一季度的183美元升至2026年一季度的199美元，仅今年3月就比1月跳涨23美元。尽管油价回落，航司仍牢牢掌握定价权，过去二十年的票价下行趋势几乎在一夜之间逆转。",
+      "quote_en": "Airlines are finally seeing pricing power with fares rising sharply in the past three months."
+    },
+    {
+      "start_sec": 284,
+      "title_zh": "并购票价研究与服务质量悖论",
+      "summary_zh": "报告综述的12项研究中，有8项表明直接竞争对手合并会导致票价上涨1%至8%，但达美航空与西北航空合并分析恰逢大衰退与通缩期，压低了表面涨幅。同时，市场集中度上升虽引发短期延误恶化，但整合阵痛通常在两年内消退，不过更高的客座率和机型大型化意味着一旦延误将波及更多旅客。",
+      "quote_en": "Fewer competitors generally lead to higher fares. Tell us something we don't know."
+    },
+    {
+      "start_sec": 602,
+      "title_zh": "多市场接触推高票价与减频",
+      "summary_zh": "并购大幅扩大了大型航司之间的航线网络重叠，即“多市场接触”，但这非但没有激发竞争，反而促使巨头形成默契。七项研究一致显示，多市场接触度上升会导致最低票价上涨6.5%至14.5%、周均航班频次减少2至2.5班，尽管机型大型化对座位数的影响仍待更严谨的数据佐证。",
+      "quote_en": "There were seven studies that looked at this, and all of them found higher airfares or lower service quality."
+    },
+    {
+      "start_sec": 883,
+      "title_zh": "辅助收入漏算暴露票价误差",
+      "summary_zh": "GAO将美国国内航线按客流分为五个五分位，但仅将联邦统计的改签、订票和行李费直接按航班均摊，既未按航距校准，也完全漏掉了选座费等核心收入。以边疆航空为例，报告测算其2024年人均辅助收入仅38.98美元，而边疆航空自报数据高达70.29美元，口径偏差极大。",
+      "quote_en": "In 2024, it says Frontier had $38.98 in ancillaries per passenger, but Frontier itself said that it had $70.29."
+    },
+    {
+      "start_sec": 1059,
+      "title_zh": "ULCC压低票价与小市场代价",
+      "summary_zh": "美国最近一次大型航司并购早在2013年底已完成，2015年后票价下行真正源于规模扩张4.5倍的超低成本航司。在辛辛那提、克利夫兰等弃枢纽城市，低成本航司虽拉低了票价，却伴随着航班通达性骤降；而在弗雷斯诺至格林斯伯勒这类无法支撑直飞的极小市场，有效竞争者反而从四家减至三家。",
+      "quote_en": "I'm just not sure how you get to the conclusion that mergers are good for competition. ULCCs are good for competition."
+    },
+    {
+      "start_sec": 1364,
+      "title_zh": "信用卡生态与ULCC生存危机",
+      "summary_zh": "大型传统航司学会通过基础经济舱和运力覆盖狙击低成本对手，更凭借联名信用卡攫取数十亿美元利润，形成永久性竞争失衡。受制于纽约、芝加哥、洛杉矶等大机场高昂的每登机旅客成本与稀缺容量，ULCC难以建立信用卡生态，如今精神航空退场、边疆航空陷入困境，低价格局岌岌可危。",
+      "quote_en": "Throw it all together, and the ULCCs are now at a disadvantage, even after being the primary driver for the lower fares in the study."
+    },
+    {
+      "start_sec": 1473,
+      "title_zh": "风暴中称羽毛：报告的现实警示",
+      "summary_zh": "Courtney评价在行业剧烈变迁后去测算2000年代并购的长期影响，好比“在飓风中称一根羽毛的重量”。尽管报告聚焦的指标已经过时，但它客观揭示了低成本航司受阻的严峻现实，随着票价重拾涨势，政府监管机构必须重新把航空竞争问题提上议程。",
+      "quote_en": "Measuring the impact of 2000s mergers over this period is a bit like trying to weigh a feather in a hurricane."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "ringer",
+      "meaning_zh": "强力外援；临时请来的高手",
+      "note_zh": "口语中常指被请来救场或助阵的资深行家，Brett借此幽默介绍长期合作的行业专家Courtney前来代班主持。",
+      "start_sec": 18
+    },
+    {
+      "term": "poke holes in",
+      "meaning_zh": "挑刺；指出论证或方案中的漏洞",
+      "note_zh": "高频英文习语，意为逐一拆解并质疑某项论点或官方报告的薄弱环节，常用于商业分析与政策评论语境。",
+      "start_sec": 116
+    },
+    {
+      "term": "pricing power",
+      "meaning_zh": "定价权",
+      "note_zh": "航空商业分析核心术语，指航司在面对成本波动或市场竞争时能够自主提价而不流失客流的盈利掌控力。",
+      "start_sec": 254
+    },
+    {
+      "term": "Herfindahl-Hirschman Index (HHI)",
+      "meaning_zh": "赫芬达尔-赫希曼指数（市场集中度指标）",
+      "note_zh": "美国司法部等反垄断机构审查航司并购案时的核心量化工具，通过计算各参与者市场份额的平方和来评估垄断程度。",
+      "start_sec": 464
+    },
+    {
+      "term": "multi-market contact",
+      "meaning_zh": "多市场接触",
+      "note_zh": "产业经济学与航空竞争术语，指大型航司在大量航线上相互重叠，反而可能因忌惮彼此报复而形成默契、弱化价格竞争。",
+      "start_sec": 602
+    },
+    {
+      "term": "upgauge",
+      "meaning_zh": "机型大型化；换大机型执飞",
+      "note_zh": "航空网络规划常用动词，指航司在缩减航班频次的同时改用座位数更多的机型执飞，以提升单位经济性或保住枢纽运力。",
+      "start_sec": 693
+    },
+    {
+      "term": "stage length",
+      "meaning_zh": "航距；平均航段长度",
+      "note_zh": "航空运营关键指标，直接影响单位成本与辅助收入结构，短途与长途航线的行李、选座等附加消费差异极大。",
+      "start_sec": 940
+    },
+    {
+      "term": "de-hubbing",
+      "meaning_zh": "去枢纽化；撤销航空枢纽",
+      "note_zh": "指航司在并购整合或战略调整后放弃原有中转枢纽（如辛辛那提、克利夫兰、孟菲斯），常导致当地票价下降但通达性骤减。",
+      "start_sec": 1343
+    },
+    {
+      "term": "no room at the inn",
+      "meaning_zh": "客满无余位；毫无扩张空间",
+      "note_zh": "源自《圣经》典故的常用习语，此处形容纽约、芝加哥、洛杉矶等顶级大机场时刻与登机口高度饱和，新进入者难以立足。",
+      "start_sec": 1417
+    }
+  ],
+  "references": [
+    {
+      "title": "Visual Approach",
+      "creator": "Courtney Miller",
+      "category": "other",
+      "note_zh": "特邀联合主播Courtney Miller创办的航空数据分析与咨询平台，在节目开场与结尾均作为延伸行业资源被介绍。",
+      "start_sec": 18,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://visualapproach.io/"
+        }
+      ]
+    },
+    {
+      "title": "Cranky Network Weekly",
+      "creator": "Brett Snyder & Courtney Miller",
+      "category": "media",
+      "note_zh": "Brett与Courtney每周合作出品的航线网络分析周报，基于Cirium排班数据追踪各大航司的运力与航线调整。",
+      "start_sec": 18,
+      "links": []
+    },
+    {
+      "title": "Cirium（睿思誉）",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "全球航空排班与票价数据平台，Brett在节目中调用其截至2026年一季度的O&D票价数据揭示美国国内机票的强势反弹。",
+      "start_sec": 38,
+      "links": []
+    },
+    {
+      "title": "Airline Competition: Indicators Suggest Increased Competition in the Past Two Decades, but Lower-Cost Airlines Face Challenges",
+      "creator": "U.S. Government Accountability Office (GAO)",
+      "category": "article",
+      "note_zh": "本期节目的核心拆解对象，由2024年FAA再授权法案委托撰写，评估过去二十年美国航司并购对票价与市场竞争的长期影响。",
+      "start_sec": 67,
+      "links": [
+        {
+          "source": "article",
+          "label": "原文",
+          "url": "https://www.gao.gov/assets/gao-26-107740.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Time on Wing",
+      "creator": "Courtney Miller",
+      "category": "media",
+      "note_zh": "Courtney Miller主持的深度长访谈航空播客，常邀华尔街航空分析师、制造专家及飞机租赁商探讨行业动态，片尾被重点推荐。",
+      "start_sec": 1545,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Brett Snyder",
+      "en": "I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky.",
+      "zh": "我是 Brett Snyder，Cranky Flier 的作者。您正在收听《The Air Show》，这是一档探讨航空业商业动态的播客。"
+    },
+    {
+      "id": 2,
+      "start_sec": 9,
+      "speaker": "Brett Snyder",
+      "en": "Now, Jon is getting ready to head off to Farnborough for the air show this week, and Brian is on vacation with family, so that leaves, uh, me?",
+      "zh": "本周 Jon 正准备动身去范堡罗参加航展，而 Brian 正在和家人度假，所以就剩下……我了？"
+    },
+    {
+      "id": 3,
+      "start_sec": 18,
+      "speaker": "Brett Snyder",
+      "en": "I know you don't want to just listen to me. So I brought in a ringer this week. Ladies and gentlemen, please welcome the founder of Visual Approach and my Cranky Network Weekly and Cranky Network Awards partner, Courtney Miller.",
+      "zh": "我知道大家肯定不想只听我一个人聊。所以我本周请来了一位重磅外援。女士们先生们，让我们欢迎 Visual Approach 的创始人，也是我的 Cranky Network Weekly 和 Cranky Network Awards 合作伙伴——Courtney Miller。"
+    },
+    {
+      "id": 4,
+      "start_sec": 32,
+      "speaker": "Courtney Miller",
+      "en": "Uh, wait a minute, you're not Joe Rogan. Did I show up for the wrong podcast again?",
+      "zh": "呃，等一下，你不是 Joe Rogan 啊。我是不是又走错播客片场了？"
+    },
+    {
+      "id": 5,
+      "start_sec": 38,
+      "speaker": "Brett Snyder",
+      "en": "Listen, this is bigger than Joe Rogan. But this is still pretty weird for me because usually we just sit around on a call every Friday night pouring over the weekly Cirium schedule data, talking about whatever we feel like?",
+      "zh": "听着，我们这档节目可比 Joe Rogan 厉害多了。不过对我来说这确实也挺新鲜的，因为平时我们都是每周五晚上打个电话，一起钻研每周的 Cirium 时刻表数据，想到哪聊到哪。"
+    },
+    {
+      "id": 6,
+      "start_sec": 51,
+      "speaker": "Brett Snyder",
+      "en": "So listen, we're going to have to tighten it up this week, all right, man?",
+      "zh": "所以这周我们可得把节奏抓紧点，行吗伙计？"
+    },
+    {
+      "id": 7,
+      "start_sec": 54,
+      "speaker": "Courtney Miller",
+      "en": "I was not given that information in advance. I am out.",
+      "zh": "我可没提前收到这个通知啊。我不干了。"
+    },
+    {
+      "id": 8,
+      "start_sec": 58,
+      "speaker": "Brett Snyder",
+      "en": "I know you can't quit me. You aren't going anywhere. Besides, I need help digging into this week's topic.",
+      "zh": "我知道你舍不得走。你哪儿也去不了。再说了，我还需要你帮忙深挖一下本周的话题呢。"
+    },
+    {
+      "id": 9,
+      "start_sec": 64,
+      "speaker": "Courtney Miller",
+      "en": "Yes, you do. Let's tell the people what we're talking about.",
+      "zh": "那确实。我们快跟大家说说今天要聊什么吧。"
+    },
+    {
+      "id": 10,
+      "start_sec": 67,
+      "speaker": "Brett Snyder",
+      "en": "Well, the U.S. Government Accountability Office, better known and loved by its rabid fans as the GAO, came out with a new report on airline competition that was mandated in the FAA reauthorization bill from 2024.",
+      "zh": "是这样的，美国政府问责局（被其狂热粉丝熟知并爱称为 GAO）最近发布了一份关于航空业竞争的新报告，这是 2024 年 FAA 重新授权法案中要求提交的。"
+    },
+    {
+      "id": 11,
+      "start_sec": 82,
+      "speaker": "Courtney Miller",
+      "en": "You know, I kind of assumed this was going to be bashing the rest of the government for allowing so much consolidation, but, well, it did not do that.",
+      "zh": "你知道吗，我本来以为这份报告会猛烈抨击政府其他部门允许了这么多航司合并，但结果……它并没有这么做。"
+    },
+    {
+      "id": 12,
+      "start_sec": 90,
+      "speaker": "Brett Snyder",
+      "en": "No, it didn't. In fact, the title is, quote, try not to fall asleep, Court, okay. \"Indicators suggest increased competition in the past two decades, but lower-cost airlines face challenges,\" end quote.",
+      "zh": "没错，确实没有。实际上，它的标题是——Court 你可别睡着了啊——《指标显示过去二十年竞争有所加剧，但低成本航空面临挑战》。"
+    },
+    {
+      "id": 13,
+      "start_sec": 105,
+      "speaker": "Courtney Miller",
+      "en": "Listen, this is an act of pure genius to conclude that lower-cost airlines face challenges right after watching Spirit go out of business. But it's an appropriate conclusion nonetheless.",
+      "zh": "听着，在眼睁睁看着精神航空倒闭之后，还能得出“低成本航空面临挑战”的结论，这简直是天才之举。不过无论如何，这个结论倒也没错。"
+    },
+    {
+      "id": 14,
+      "start_sec": 116,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, not a real leap there. But there is data behind the work they did, and we both read all 97 pages, right? So, let's talk about it, or really let's poke holes in why this report isn't all that useful, even if it's not actually a bad report itself.",
+      "zh": "是啊，这并不难猜。但他们的工作背后是有数据支撑的，而且我们俩都读完了整整 97 页，对吧？那我们就来聊聊它，或者更确切地说，来挑挑刺，看看为什么这份报告本身虽然不算差，但却没那么有用。"
+    },
+    {
+      "id": 15,
+      "start_sec": 133,
+      "speaker": "Brett Snyder",
+      "en": "Also, for those of you who want to do the same, we will put a link in the show notes. All right, Court, you want to give us the top line here?",
+      "zh": "另外，如果听众朋友们也想自己看看，我们会在节目简介里放上链接。好了，Court，要不要先给我们介绍一下核心要点？"
+    },
+    {
+      "id": 16,
+      "start_sec": 141,
+      "speaker": "Courtney Miller",
+      "en": "The study was commissioned to look at the impacts of mergers on fares and competition, this going all the way back to 2007, a full two crises ago.",
+      "zh": "这项研究受委托调查航司合并对票价和竞争的影响，时间一直追溯到 2007 年，那可是整整两次危机之前的事了。"
+    },
+    {
+      "id": 17,
+      "start_sec": 150,
+      "speaker": "Courtney Miller",
+      "en": "A few quotes set the stage. First, they say that, quote, \"In the short run, consumers face higher fares and lower service quality on routes where the merger resulted in fewer competitors,\" end quote.",
+      "zh": "有几句原话很能说明基调。首先，他们说：“在短期内，在合并导致竞争对手减少的航线上，消费者面临更高的票价和更低的服务质量。”"
+    },
+    {
+      "id": 18,
+      "start_sec": 161,
+      "speaker": "Courtney Miller",
+      "en": "But then it shifts to say that in the long run, quote, \"There's been increased competition in the past two decades.\"",
+      "zh": "但紧接着话锋一转，称从长远来看，“过去二十年里竞争有所加剧”。"
+    },
+    {
+      "id": 19,
+      "start_sec": 168,
+      "speaker": "Brett Snyder",
+      "en": "Yes. And really, the big lift here is being done by the fare data, as at least how I looked at this. Fares went up in inflation-adjusted terms from 2007 to 2012, but then they dropped below 2007 levels by 2022, kept going lower through 2024, just downhill.",
+      "zh": "是的。而且在我看来，支撑这一结论的主要功臣是票价数据。经通胀调整后，2007 年至 2012 年票价有所上涨，但到 2022 年已跌破 2007 年水平，并在 2024 年前持续走低，一路下滑。"
+    },
+    {
+      "id": 20,
+      "start_sec": 189,
+      "speaker": "Courtney Miller",
+      "en": "Right, so that's a big part of it. But I think there's a pretty important caveat here, and that's that the data used in the study ends in 2024. You know, thinking about it, I wonder if there's anything that's happened since then that may change things.",
+      "zh": "没错，这占了很大一部分原因。但我觉得这里有一个很重要的前提条件，那就是这项研究使用的数据截止到 2024 年。仔细想想，不知道从那以后有没有发生什么可能改变局面的事情呢？"
+    },
+    {
+      "id": 21,
+      "start_sec": 203,
+      "speaker": "Brett Snyder",
+      "en": "Hmm. I don't know. Yeah, well, I looked in Cirium, in case it wasn't obvious here. So we only have O&D fare data through Q1 2026, but for travel within the continental U.S. only, which is what they used in the study, the Q1 2024 average fare was $183.",
+      "zh": "嗯，我可不知道。好吧，我查了一下 Cirium 的数据。我们目前只有截至 2026 年第一季度的 O&D 票价数据，不过仅就美国本土航线而言（这也是他们研究采用的口径），2024 年第一季度的平均票价是 183 美元。"
+    },
+    {
+      "id": 22,
+      "start_sec": 222,
+      "speaker": "Brett Snyder",
+      "en": "In Q1 2025, it crawled higher to $186, which is actually a slight decline using inflation adjustments. But then in Q1 of this year, 2026, it was $199, which in March 2024 dollars is just over $188, so it's up.",
+      "zh": "2025 年第一季度微升至 186 美元，按通胀调整后其实还略有下降。但到了今年即 2026 年第一季度，票价涨到了 199 美元，按 2024 年 3 月的美元价值算也略高于 188 美元，所以确实是上涨了。"
+    },
+    {
+      "id": 23,
+      "start_sec": 242,
+      "speaker": "Brett Snyder",
+      "en": "And by the way, March was $23 higher than January this year. So this is just the beginning of the big increase in fares we've all seen, and it's barely even hit yet.",
+      "zh": "顺便说一句，今年 3 月的票价比 1 月高出 23 美元。所以这只是我们所看到的票价大幅上涨的开端，真正的冲击甚至还没完全显现。"
+    },
+    {
+      "id": 24,
+      "start_sec": 254,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, and those fares haven't budged even as oil has fallen since. Airlines are finally seeing pricing power with fares rising sharply in the past three months, in an almost overnight shift to the two decades-long trend highlighted in the study.",
+      "zh": "是啊，而且即便后来油价下跌，这些票价也丝毫没有松动。过去三个月票价急剧上涨，航司终于重获定价权，这几乎在一夜之间逆转了研究中所强调的长达二十年的趋势。"
+    },
+    {
+      "id": 25,
+      "start_sec": 267,
+      "speaker": "Brett Snyder",
+      "en": "Right. So everybody just keep that in mind who's listening. But there does have to be more to this than the GAO just saying, \"Fares fell, so competition is up, hooray!\"",
+      "zh": "没错。所以各位听众在听的时候请记住这一点。但 GAO 肯定不只是简单地说一句“票价降了，所以竞争加剧了，万岁！”而已吧？"
+    },
+    {
+      "id": 26,
+      "start_sec": 279,
+      "speaker": "Courtney Miller",
+      "en": "No, no, no, that was it.",
+      "zh": "不不不，它就说了这么多。"
+    },
+    {
+      "id": 27,
+      "start_sec": 281,
+      "speaker": "Brett Snyder",
+      "en": "Liar. Good thing I read this, or this would be a very short episode.",
+      "zh": "骗人。幸好我也读了报告，不然这期节目可就太短了。"
+    },
+    {
+      "id": 28,
+      "start_sec": 284,
+      "speaker": "Courtney Miller",
+      "en": "Damn it. I was told this wouldn't require me doing any actual work. All right, fine. So yes, what they did here was look at a bunch of studies that had been done on the effects of mergers starting in 2005.",
+      "zh": "该死，我之前被告知来这儿不用干什么正经活儿的。好吧，行。没错，他们在这里做的是梳理自 2005 年以来关于航司合并影响的大量研究。"
+    },
+    {
+      "id": 29,
+      "start_sec": 295,
+      "speaker": "Courtney Miller",
+      "en": "Then they also did their own work, which focused on 2022 and 2023.",
+      "zh": "然后他们自己也做了一些研究，重点聚焦于 2022 年和 2023 年。"
+    },
+    {
+      "id": 30,
+      "start_sec": 300,
+      "speaker": "Courtney Miller",
+      "en": "Four. And they also talked to stakeholders. So a lot more than just fares, but that's where they started, looking at 12 different studies.",
+      "zh": "年。他们还访谈了利益相关方。所以内容远不止票价，但这是他们的切入点，一共梳理了 12 项不同的研究。"
+    },
+    {
+      "id": 31,
+      "start_sec": 307,
+      "speaker": "Brett Snyder",
+      "en": "Oh, and I love this. They note that they looked at 12, but then they say that three of those were, quote, particularly strong. So, I guess the rest were particularly not strong.",
+      "zh": "哦，我太喜欢这段了。他们提到自己研究了 12 项，但紧接着说其中三项“尤为有力”。所以，我猜剩下的那些就“尤为无力”了。"
+    },
+    {
+      "id": 32,
+      "start_sec": 319,
+      "speaker": "Brett Snyder",
+      "en": "Either way, eight of those studies found that fares increased when a direct competitor was eliminated in a merger from 1% to 8%.",
+      "zh": "不管怎样，其中八项研究发现，当合并消除了一家直接竞争对手时，票价上涨了 1% 到 8%。"
+    },
+    {
+      "id": 33,
+      "start_sec": 330,
+      "speaker": "Courtney Miller",
+      "en": "Look, when it comes to obvious conclusions, that one was, quote, particularly strong. Look, fewer competitors generally lead to higher fares. Tell us something we don't know.",
+      "zh": "听着，要说显而易见的结论，这一个可谓“尤为有力”。竞争对手越少，票价通常就越高。说点我们不知道的吧。"
+    },
+    {
+      "id": 34,
+      "start_sec": 341,
+      "speaker": "Brett Snyder",
+      "en": "I know. One thing I did note here though is that 1% to 8% is a very broad range. And I think the reason is because there's a lot of noise in here thanks to timing issues of the different analyses.",
+      "zh": "我知道。不过我在这里注意到一个点，1% 到 8% 是一个非常宽泛的区间。我认为原因在于，由于不同分析的时间节点问题，这里面存在很多噪音。"
+    },
+    {
+      "id": 35,
+      "start_sec": 353,
+      "speaker": "Brett Snyder",
+      "en": "Like one of these looked at Delta-Northwest merger where the before times were 2006 to early 2008, and then the after was 2009 to 2011. So, pop quiz, what happened in between?",
+      "zh": "比如其中一项研究了达美与西北航空的合并，合并前的时间段是 2006 年至 2008 年初，合并后是 2009 年至 2011 年。那么，突击测验：这中间发生了什么？"
+    },
+    {
+      "id": 36,
+      "start_sec": 366,
+      "speaker": "Courtney Miller",
+      "en": "Ooh, ooh, ooh, I know.",
+      "zh": "哦，哦，哦，我知道。"
+    },
+    {
+      "id": 37,
+      "start_sec": 367,
+      "speaker": "Brett Snyder",
+      "en": "Okay, you. Yes, you, sir.",
+      "zh": "好，你来回答。对，就是你，先生。"
+    },
+    {
+      "id": 38,
+      "start_sec": 369,
+      "speaker": "Courtney Miller",
+      "en": "The obvious answer is that I hung up my wings and stopped being a commercial pilot in 2007.",
+      "zh": "显而易见的答案是，我在 2007 年挂靴退役，不再当商业飞行员了。"
+    },
+    {
+      "id": 39,
+      "start_sec": 375,
+      "speaker": "Brett Snyder",
+      "en": "That is an answer, but I'm pretty sure that did not impact fares.",
+      "zh": "这确实是个答案，但我非常确定这并没有影响票价。"
+    },
+    {
+      "id": 40,
+      "start_sec": 382,
+      "speaker": "Courtney Miller",
+      "en": "Listen, you don't know just how bad of a pilot I was. We used to have to pay people to fly on flights. That pulled down the average fare.",
+      "zh": "听着，你不知道我当时作为飞行员有多糟糕。我们以前甚至得倒贴钱请人来坐飞机。那直接拉低了平均票价。"
+    },
+    {
+      "id": 41,
+      "start_sec": 389,
+      "speaker": "Brett Snyder",
+      "en": "It's a great point. They really should have interviewed you as a stakeholder for this, I think. But no, what I am talking about is the Great Recession.",
+      "zh": "这倒是个很好的观点。我觉得他们真该把你作为利益相关方来访谈一下。不过言归正传，我说的是大衰退。"
+    },
+    {
+      "id": 42,
+      "start_sec": 396,
+      "speaker": "Brett Snyder",
+      "en": "So when they say that fares in the merger only increased 0.2% to 1.8% in this one, I'm going to say that has a very negative built-in impact from that time period because of the Great Recession.",
+      "zh": "所以，当他们说这项研究中的合并仅使票价上涨了 0.2% 到 1.8% 时，我要说，由于大衰退的影响，那个时间段本身就带有非常负面的内置冲击。"
+    },
+    {
+      "id": 43,
+      "start_sec": 409,
+      "speaker": "Brett Snyder",
+      "en": "Probably should have been higher with all else being equal, so the impact's probably actually at the high end of the range in general, that 8%ish range.",
+      "zh": "在其他条件相同的情况下，涨幅本该更高，所以总体而言，实际影响可能处于该区间的上限，也就是 8% 左右。"
+    },
+    {
+      "id": 44,
+      "start_sec": 417,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, and remember, the US dollar actually saw deflation, that's a thing. It saw that a bit during the financial crisis, so to be up 0.2% to 1.8% in fares may sound low, but compared to what was happening in the economy, it was still outpacing other prices.",
+      "zh": "是的，别忘了，美元当时实际上经历了通缩，这确实发生过。金融危机期间出现了一定程度的通缩，所以票价上涨 0.2% 到 1.8% 听起来可能很低，但与当时的整体经济形势相比，它的涨幅仍然跑赢了其他物价。"
+    },
+    {
+      "id": 45,
+      "start_sec": 433,
+      "speaker": "Brett Snyder",
+      "en": "Yeah. So, long story short, competitors down, fares up. Are we done now? No? All right, we'll keep going. There is more than that.",
+      "zh": "没错。长话短说，竞争对手减少，票价上涨。我们这就算讲完了吗？没有？好吧，那我们继续。报告里还有更多内容。"
+    },
+    {
+      "id": 46,
+      "start_sec": 442,
+      "speaker": "Brett Snyder",
+      "en": "For example, there was one study that looked at markets Southwest actually entered after the AirTran merger, and it shows fares in those markets dropped 3% to 9%. Another shocker of a conclusion, I know.",
+      "zh": "例如，有一项研究考察了西南航空在合并穿越航空后实际进入的市场，结果显示这些市场的票价下降了 3% 到 9%。我知道，这又是一个令人震惊的结论。"
+    },
+    {
+      "id": 47,
+      "start_sec": 455,
+      "speaker": "Courtney Miller",
+      "en": "Then beyond fares, there were another seven studies that looked at service quality, which is kind of this hybrid metric of schedule frequency and operational performance.",
+      "zh": "除了票价之外，还有另外七项研究考察了服务质量，这算是一种结合了航班时刻频次与运营表现的混合指标。"
+    },
+    {
+      "id": 48,
+      "start_sec": 464,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, there were some odd takeaways in here. There was one study that used the Herfindahl-Hirschman Index or HHI, which I assume is how you pronounce those.",
+      "zh": "是的，这里面有一些奇怪的结论。有一项研究使用了赫芬达尔-赫希曼指数，也就是 HHI，我想应该是这么发音的。"
+    },
+    {
+      "id": 49,
+      "start_sec": 475,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, it's pronounced HHI. You did a nice job.",
+      "zh": "对，就念作 HHI，你念得不错。"
+    },
+    {
+      "id": 50,
+      "start_sec": 478,
+      "speaker": "Brett Snyder",
+      "en": "Oh, thank you, thank you. Yeah. So that is a measure of market concentration. You see it a lot in the government doing merger analyses on deciding whether to challenge or not.",
+      "zh": "哦，谢谢，谢谢。是的，这是一个衡量市场集中度的指标。政府在做合并分析、决定是否提出异议时经常会用到它。"
+    },
+    {
+      "id": 51,
+      "start_sec": 489,
+      "speaker": "Brett Snyder",
+      "en": "So what they did is look for ones that saw a big increase in concentration, and what happened in those markets is that arrival delays increased by two to five minutes, and then quote, the probability of airline-caused flight delays of at least 15 minutes grew 1.3 to 4.9 percentage points.",
+      "zh": "他们做的是筛选出集中度大幅上升的市场，结果这些市场的到达延误增加了两到五分钟，并且引用原话：“由航司原因导致的至少 15 分钟航班延误的概率增加了 1.3 到 4.9 个百分点。”"
+    },
+    {
+      "id": 52,
+      "start_sec": 510,
+      "speaker": "Brett Snyder",
+      "en": "So you have less competition and presumably fewer flights, but you're delayed more? Yet on the flip side, when a merged airline entered a new market post-merger, operational performance on that route got better. So how does that work? This makes no sense to me.",
+      "zh": "所以竞争减少了，航班大概率也变少了，结果延误反而更严重了？但另一方面，当合并后的航司在合并后进入一个新市场时，该航线的运营表现反而变好了。这到底是什么逻辑？我完全搞不懂。"
+    },
+    {
+      "id": 53,
+      "start_sec": 526,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, on-time performance is kind of funny in this context. Even though the percent of delayed flights ended up decreasing over time after the initial bump, load factor and aircraft size went up.",
+      "zh": "是的，准点率在这种语境下有点意思。尽管在最初的波动之后，延误航班的百分比随时间推移最终有所下降，但客座率和飞机座位数都上升了。"
+    },
+    {
+      "id": 54,
+      "start_sec": 537,
+      "speaker": "Courtney Miller",
+      "en": "So, the chance of a delay may have dropped subtly, but more people are disrupted when there is a delay, and fewer yet fuller flights likely make recovery even more difficult.",
+      "zh": "因此，延误的概率可能略有下降，但一旦发生延误，受影响的旅客人数会更多，而且航班数量更少但满载率更高，这可能会让航班恢复运行变得更加困难。"
+    },
+    {
+      "id": 55,
+      "start_sec": 546,
+      "speaker": "Courtney Miller",
+      "en": "From an operational performance perspective, which is what this study measures, the numbers are better, but whether it's better for passengers probably requires a separate study.",
+      "zh": "从运营表现的角度来看——这也是这项研究衡量的重点——数字确实更好看了，但这对旅客而言是否更好，恐怕需要另做一项研究。"
+    },
+    {
+      "id": 56,
+      "start_sec": 555,
+      "speaker": "Brett Snyder",
+      "en": "You want to offer to do that study?",
+      "zh": "你想主动揽下这项研究吗？"
+    },
+    {
+      "id": 57,
+      "start_sec": 557,
+      "speaker": "Courtney Miller",
+      "en": "No.",
+      "zh": "不想。"
+    },
+    {
+      "id": 58,
+      "start_sec": 558,
+      "speaker": "Brett Snyder",
+      "en": "All right, fine. Like, if I'm looking at these numbers though that they're claiming, my best guess on the performance decline is that because mergers are hard and integration is tough.",
+      "zh": "好吧，行。不过，如果我看他们声称的这些数字，我对运营表现下滑的最佳猜测是，合并本身就很难，整合更是棘手。"
+    },
+    {
+      "id": 59,
+      "start_sec": 569,
+      "speaker": "Brett Snyder",
+      "en": "And they did say later that one of the particularly strong studies said there was a penalty in performance during a merger, but it was gone within two years.",
+      "zh": "他们后来也确实提到，其中一项“尤为有力”的研究表明，合并期间运营表现会受到拖累，但这种影响在两年内就会消失。"
+    },
+    {
+      "id": 60,
+      "start_sec": 578,
+      "speaker": "Brett Snyder",
+      "en": "So if these are looked at in the short to medium term, it probably wasn't great, but in the long term, it should have improved and be a non-issue now.",
+      "zh": "所以，如果从短期到中期来看，情况可能不太理想，但从长期来看，它应该会有所改善，现在已经不是问题了。"
+    },
+    {
+      "id": 61,
+      "start_sec": 587,
+      "speaker": "Brett Snyder",
+      "en": "But the thing that I don't understand is why it improved when a merged airline entered a market. That is a mystery to me. Maybe a listener knows and can tell us about that.",
+      "zh": "但我不明白的是，为什么合并后的航司进入一个市场时，运营表现反而提升了。这对我来说是个谜。也许有听众知道，可以来信告诉我们。"
+    },
+    {
+      "id": 62,
+      "start_sec": 595,
+      "speaker": "Courtney Miller",
+      "en": "Well, all in all, improvements are good news, even if they don't necessarily know why.",
+      "zh": "好吧，总而言之，有所改善总是好消息，哪怕他们未必知道原因。"
+    },
+    {
+      "id": 63,
+      "start_sec": 600,
+      "speaker": "Brett Snyder",
+      "en": "I, um, got any more of that good news?",
+      "zh": "我，呃，还有更多这样的好消息吗？"
+    },
+    {
+      "id": 64,
+      "start_sec": 602,
+      "speaker": "Courtney Miller",
+      "en": "Oh, yes. Let's talk about multi-market contact.",
+      "zh": "哦，有的。我们来聊聊“多市场接触”（multi-market contact）。"
+    },
+    {
+      "id": 65,
+      "start_sec": 608,
+      "speaker": "Brett Snyder",
+      "en": "That, sir, is a stupid name.",
+      "zh": "先生，这名字可真够蠢的。"
+    },
+    {
+      "id": 66,
+      "start_sec": 610,
+      "speaker": "Courtney Miller",
+      "en": "So is Courtney if you're a dude, but I digress. The idea is that there's this network effect of competition.",
+      "zh": "如果你是个大老爷们，叫 Courtney 也挺蠢的，不过我跑题了。这个概念的核心是竞争存在一种网络效应。"
+    },
+    {
+      "id": 67,
+      "start_sec": 617,
+      "speaker": "Courtney Miller",
+      "en": "So let's say, before American and US Airways merged, Delta had overlap with American on 100 routes and with US Airways on 50 routes, not also flown by American.",
+      "zh": "比方说，在美航和全美航空合并之前，达美航空与美航在 100 条航线上存在重叠，与全美航空在 50 条美航未执飞的航线上存在重叠。"
+    },
+    {
+      "id": 68,
+      "start_sec": 627,
+      "speaker": "Courtney Miller",
+      "en": "So after American and US Airways merge, now Delta overlaps on 150 routes with the new airline. So there's greater overlap between the two entities, or multi-market contact, and this creates more competition.",
+      "zh": "因此，在美航和全美航空合并之后，达美航空与新航司的重叠航线就变成了 150 条。这样一来，两家航司之间的重叠度更高了，也就是所谓的“多市场接触”，而这会带来更激烈的竞争。"
+    },
+    {
+      "id": 69,
+      "start_sec": 641,
+      "speaker": "Brett Snyder",
+      "en": "Uh, no, it doesn't.",
+      "zh": "呃，并不会。"
+    },
+    {
+      "id": 70,
+      "start_sec": 643,
+      "speaker": "Courtney Miller",
+      "en": "No, it doesn't. I just wanted to make sure you were still paying attention. There were seven studies that looked at this, and all of them found higher airfares or lower service quality.",
+      "zh": "确实不会。我只是想确认一下你还有没有在认真听。有七项研究探讨过这个问题，结果无一例外都发现这会导致票价上涨或服务质量下降。"
+    },
+    {
+      "id": 71,
+      "start_sec": 655,
+      "speaker": "Courtney Miller",
+      "en": "The example they gave showed a 30 percentage point increase in multi-market contact led to a 6.5 to 14.5% increase in the lowest fare, with highest fares going up 3 to 9.7%.",
+      "zh": "他们给出的例子显示，多市场接触度每增加 30 个百分点，最低票价就会上涨 6.5% 到 14.5%，而最高票价也会上涨 3% 到 9.7%。"
+    },
+    {
+      "id": 72,
+      "start_sec": 671,
+      "speaker": "Courtney Miller",
+      "en": "And then another study found that a 29% increase in multi-market contact led to a reduction of 2 to 2.5 round trips per week.",
+      "zh": "另一项研究则发现，多市场接触度增加 29%，会导致每周往返航班减少 2 到 2.5 班。"
+    },
+    {
+      "id": 73,
+      "start_sec": 679,
+      "speaker": "Brett Snyder",
+      "en": "Okay, but it feels like this is missing something important. There may have been frequency reduction, but as we've already mentioned, the industry has been hugely focused on increasing gauge. I think that number of seats would be a far more important metric.",
+      "zh": "好吧，但感觉这漏掉了一个很重要的因素。航班频次可能确实减少了，但正如我们之前提到的，整个行业一直非常注重机型大型化（increasing gauge）。我认为座位数才是重要得多的指标。"
+    },
+    {
+      "id": 74,
+      "start_sec": 693,
+      "speaker": "Courtney Miller",
+      "en": "I agree, especially since airlines have had no choice but to upgauge in the biggest markets. But apparently another study did say that seats also declined.",
+      "zh": "我同意，尤其是在最大型的市场上，航司别无选择只能换大机型。但显然有另一项研究确实指出，座位数也下降了。"
+    },
+    {
+      "id": 75,
+      "start_sec": 703,
+      "speaker": "Courtney Miller",
+      "en": "The number wasn't given, so it sounds kind of, I don't know, not particularly strong to me. But all right, I want to talk more about fares, but let's do that after the break.",
+      "zh": "研究里没有给出具体数字，所以我总觉得，怎么说呢，说服力没那么强。不过好吧，我想再多聊聊票价，咱们休息一下再继续。"
+    },
+    {
+      "id": 76,
+      "start_sec": 883,
+      "speaker": "Brett Snyder",
+      "en": "And we're back. So, Court, tell me how they analyzed fares in this study.",
+      "zh": "我们回来了。那么，Court，跟我说说他们在这项研究中是如何分析票价的。"
+    },
+    {
+      "id": 77,
+      "start_sec": 889,
+      "speaker": "Courtney Miller",
+      "en": "So what they did, they broke the domestic routes into five different quintiles based on traffic.",
+      "zh": "他们的做法是，根据客流量将美国国内航线划分为五个不同的五分位数（quintiles）。"
+    },
+    {
+      "id": 78,
+      "start_sec": 894,
+      "speaker": "Brett Snyder",
+      "en": "It's a fancy word for parts.",
+      "zh": "这其实就是“五等份”的高级说法。"
+    },
+    {
+      "id": 79,
+      "start_sec": 896,
+      "speaker": "Courtney Miller",
+      "en": "Well, they say it's a fancy word for segments, but, you know, whatever.",
+      "zh": "好吧，他们说这是“细分市场”的高级说法，不过，随便啦。"
+    },
+    {
+      "id": 80,
+      "start_sec": 900,
+      "speaker": "Courtney Miller",
+      "en": "Point is, the most heavily trafficked routes were at the top, least at the bottom, and then the rest in between. There were only 55 markets in the top quintile, but 10,526 in the bottom, because those markets had the same rough number of passengers, which is pretty wild when you think about it.",
+      "zh": "重点是，客流量最大的航线排在最上面，最少的排在最下面，其余的在中间。前五分之一区间只有55个市场，但最末区间却有10,526个市场，因为这些市场的旅客总数大致相同，仔细想想这还挺惊人的。"
+    },
+    {
+      "id": 81,
+      "start_sec": 917,
+      "speaker": "Courtney Miller",
+      "en": "Then they looked at the average fares in each of those segments.",
+      "zh": "然后他们研究了每个细分市场的平均票价。"
+    },
+    {
+      "id": 82,
+      "start_sec": 920,
+      "speaker": "Brett Snyder",
+      "en": "Okay, and I, we have to talk about this, because I take issue with how they looked at fares. So what they did, this includes the base fare.",
+      "zh": "好，我们必须谈谈这个，因为我对他们统计票价的方式有异议。他们的做法是，这其中包括基础票价。"
+    },
+    {
+      "id": 83,
+      "start_sec": 928,
+      "speaker": "Brett Snyder",
+      "en": "And then they took the aggregate ancillaries that get reported to the Feds, which, that's change fees, reservation fees, bag fees, and then they just divided those up by flight for the airlines.",
+      "zh": "然后他们取了上报给联邦政府的辅助收入总额，也就是改签费、预订费、行李费，接着直接按航司的航班数量进行平摊。"
+    },
+    {
+      "id": 84,
+      "start_sec": 940,
+      "speaker": "Brett Snyder",
+      "en": "So, there are two very big problems with that. First, the ancillary revenue generated by Peoria to Chicago is going to vary dramatically compared to New York to LA. You need to adjust at the very least for stage length, and I don't think they did that.",
+      "zh": "这么做有两个很大的问题。首先，皮奥里亚飞芝加哥产生的辅助收入，与纽约飞洛杉矶相比会有巨大差异。你至少需要根据平均航距进行调整，但我认为他们并没有这么做。"
+    },
+    {
+      "id": 85,
+      "start_sec": 955,
+      "speaker": "Brett Snyder",
+      "en": "So short-hauls are likely getting too much ancillary, while long-hauls are getting too little. But even then, this isn't accurate, it's just guessing. And also, this doesn't include all the ancillaries, like seat fees aren't included because they don't request that in the data.",
+      "zh": "所以短途航线可能被分摊了过多的辅助收入，而长途航线则分摊得太少。但即便调整了，这也不准确，只是猜测而已。而且，这也没有包含所有的辅助收入，比如选座费就不在其中，因为数据里没有要求填报这一项。"
+    },
+    {
+      "id": 86,
+      "start_sec": 972,
+      "speaker": "Brett Snyder",
+      "en": "So, if you look in 2024, it says Frontier had $38.98 in ancillaries per passenger, but Frontier itself said that it had $70.29. I'm guessing even this isn't apples to apples between these two numbers, but you get the point, this is not right.",
+      "zh": "所以如果你看2024年的数据，报告显示边疆航空每位旅客的辅助收入为38.98美元，但边疆航空自己公布的数字是70.29美元。我猜这两个数字之间甚至不是同口径对比，但你明白我的意思，这显然是不对的。"
+    },
+    {
+      "id": 87,
+      "start_sec": 989,
+      "speaker": "Courtney Miller",
+      "en": "You're right, and this is some good background. It's something I think, this ancillary fares is something we'll talk a little about later, but we do work with what we have, and what we have has shown that fares have plunged, at least from an inflation-adjusted basis.",
+      "zh": "你说得对，这是一个很好的背景补充。关于辅助收费的问题我们稍后会再聊一点，但我们只能基于现有数据进行分析，而现有数据显示票价大幅下跌了，至少在经通胀调整后是如此。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1003,
+      "speaker": "Courtney Miller",
+      "en": "In 2024, fares were down 15% on average versus 2007, again, adjusting for inflation. The busier routes were off 14%, and small routes were off 18%.",
+      "zh": "2024年，票价较2007年平均下降了15%，同样是经通胀调整后的结果。繁忙航线下降了14%，小航线下降了18%。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1016,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, still just seems like such a tough comparison considering what's happened with ancillaries.",
+      "zh": "是啊，考虑到辅助收入的变化，这依然是一个很难直接对比的数据。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1021,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, look, it's even more pronounced than that because fares spiked between 2007 and 2012, and then they fell after. At that point, it really didn't have much to do with the mergers.",
+      "zh": "没错，其实情况比这更明显，因为票价在2007年至2012年间曾大幅飙升，之后才开始回落。到那个时候，这其实已经和航司合并没什么关系了。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1032,
+      "speaker": "Courtney Miller",
+      "en": "The report shows that seats declined from 2007 to 2012, but then they came back up to 2007 levels by 2017, and stayed flattish until about 2022, from which point seats then rose 14%.",
+      "zh": "报告显示，座位数在2007年至2012年间有所下降，但到2017年回升至2007年的水平，并一直保持平稳直到2022年左右，此后座位数增长了14%。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1047,
+      "speaker": "Courtney Miller",
+      "en": "Fares did the opposite. Look, this is exactly what we would expect with rising capacity.",
+      "zh": "票价的走势则恰恰相反。这正是我们在运力上升时所预料到的情况。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1052,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, but as you just said, a lot of this happened long after mergers. It seems odd to be connecting these two.",
+      "zh": "是的，但正如你刚才所说，很多情况是在合并很久之后才发生的。把这两者联系在一起似乎有些奇怪。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1059,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, there are a lot of reasons why we've seen these moves over the last two decades, but mergers fall pretty far down the list, quite frankly. The last big merger was at the end of 2013, when America West—I mean, US Airways—took over...",
+      "zh": "是的，过去二十年出现这些变化的原因有很多，但坦白说，航司合并在其中排在很靠后的位置。上一次大型合并还是在2013年底，当时美西航空——我是说全美航空——接管了……"
+    },
+    {
+      "id": 95,
+      "start_sec": 1073,
+      "speaker": "Brett Snyder",
+      "en": "No, you can call it America West.",
+      "zh": "没事，你可以叫它美西航空。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1074,
+      "speaker": "Courtney Miller",
+      "en": "Okay. When America West took over American. Sure, Alaska bought Virgin America in 2016, but that had a pretty narrow impact.",
+      "zh": "好吧。当时美西航空接管了美航。当然，阿拉斯加航空在2016年收购了维珍美国航空，但那次收购的影响范围相当有限。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1083,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and this, even that was 10 years ago, but this is the ULCC discussion. Ultra-low-cost carriers, right? Because by 2015, they were having a real impact on fares overall, so fares were coming down from then on, including a dip of 8% from 2022 to 2024 alone.",
+      "zh": "是啊，哪怕那次收购也是10年前的事了，但这里真正要讨论的是超低成本航司（ULCC）。对吧？因为到2015年，它们已经开始对整体票价产生实质性影响，所以票价从那时起就一直在下降，仅2022年至2024年间就下降了8%。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1101,
+      "speaker": "Brett Snyder",
+      "en": "And that really is because the ULCCs, since 2007, they had grown 4.5 times their size. They do also say that from 2017 to 2024, fares fell 12%, and fares fell in 88% of all markets.",
+      "zh": "这确实是因为自2007年以来，超低成本航司的规模增长了4.5倍。报告还提到，从2017年到2024年，票价下降了12%，而且88%的市场都出现了票价下跌。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1119,
+      "speaker": "Brett Snyder",
+      "en": "So that, they're trying to do that to show this is during the time when ULCCs were already really important. But I'm just not sure how you get to the conclusion that mergers are good for competition. ULCCs are good for competition.",
+      "zh": "他们试图以此证明这是在超低成本航司已经变得非常重要的时期发生的。但我实在不明白你是怎么得出“合并有利于竞争”这个结论的。真正有利于竞争的是超低成本航司。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1134,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, look, I just think there's a lot of noise here. I mean, as we discussed earlier with how fares are calculated alongside all the other external shocks.",
+      "zh": "是的，我觉得这里面有很多干扰因素。正如我们之前讨论的，包括票价的计算方式以及所有其他的外部冲击。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1141,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I know. The noise is a real problem. And beyond that, you even have trade-offs, right? So if you want to see where mergers have the biggest impact on pushing fares down, look at those abandoned hubs in Cincinnati, Cleveland, and Memphis.",
+      "zh": "是啊，我知道，干扰因素确实是个大问题。除此之外，还存在权衡取舍，对吧？如果你想看看合并在压低票价方面影响最大的地方，可以看看辛辛那提、克利夫兰和孟菲斯那些被放弃的枢纽。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1155,
+      "speaker": "Brett Snyder",
+      "en": "The hub carrier leaves with the merger, then the high fares disappear as the low-cost operators backfill. So fares plunge, but that comes with a massive loss of service in those cities.",
+      "zh": "枢纽航司因合并而撤离，随后低成本航司填补空缺，高票价随之消失。因此票价暴跌，但代价是这些城市的航班服务大幅减少。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1166,
+      "speaker": "Brett Snyder",
+      "en": "So is that a win? Maybe if you need to go to Florida, maybe not if you are going to Sheboygan, I don't know.",
+      "zh": "那么这算赢吗？如果你要去佛罗里达，也许算；但如果你要去希博伊根，可能就不算了，我不知道。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1174,
+      "speaker": "Courtney Miller",
+      "en": "Does anybody fly to Sheboygan on purpose? Not diversions?",
+      "zh": "会有人专门飞去希博伊根吗？不是备降的话？"
+    },
+    {
+      "id": 105,
+      "start_sec": 1178,
+      "speaker": "Brett Snyder",
+      "en": "No. Toledo, is that better?",
+      "zh": "不会。那托莱多，这样好点吗？"
+    },
+    {
+      "id": 106,
+      "start_sec": 1180,
+      "speaker": "Courtney Miller",
+      "en": "Toledo's the example, right? But look, as someone who flew for Comair in Cincinnati, I can definitely confirm this with firsthand knowledge. But let's not forget that even in the smallest quintile, all 10,526 markets, well, those fares dropped. Is this just an Allegiant thing?",
+      "zh": "托莱多就是个好例子，对吧？不过，作为曾经在辛辛那提为Comair执飞过的飞行员，我完全可以用亲身经历证实这一点。但别忘了，即使在最小的那五分之一区间，也就是全部10,526个市场里，票价也都下降了。这难道只是忠实航空带来的影响吗？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1197,
+      "speaker": "Brett Snyder",
+      "en": "Maybe. So they do say they...",
+      "zh": "也许吧。他们确实提到……"
+    },
+    {
+      "id": 108,
+      "start_sec": 1200,
+      "speaker": "Brett Snyder",
+      "en": "consider total markets to be a route. So like Allegiant flying St. Pete to wherever is considered part of Tampa. Sanford is Orlando, that kind of thing.",
+      "zh": "把整个城市市场算作一条航线。比如忠实航空从圣彼得堡飞往某地的航班，会被算作坦帕市场的一部分；桑福德则算作奥兰多，诸如此类。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1210,
+      "speaker": "Brett Snyder",
+      "en": "So a lot of Allegiant's routes are actually going to fall into a bigger category because of that. But Bismarck to wherever, like those are definitely smaller markets so they probably did keep fares low in that quintile with the growth of Allegiant in some of those.",
+      "zh": "因此，忠实航空的许多航线实际上会被归入更大的市场类别。但像俾斯麦飞往各地的航线，绝对属于更小的市场，所以随着忠实航空在其中部分市场的扩张，他们确实可能压低了那五分之一区间的票价。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1226,
+      "speaker": "Courtney Miller",
+      "en": "The greater Bismarck metropolitan area is what we call that, by the way.",
+      "zh": "顺便说一句，我们一般把那里称为“大俾斯麦都会区”。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1230,
+      "speaker": "Brett Snyder",
+      "en": "Sorry, I was unaware. Okay. We'll have to fix that in a future episode. Next time we talk about Bismarck.",
+      "zh": "抱歉，我之前不知道。好吧，我们得在以后的节目里更正一下，等下次聊到俾斯麦的时候。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1238,
+      "speaker": "Courtney Miller",
+      "en": "So look, the report does go on to say that in big markets, the number of effective competitors, explained as those with at least 5% traffic on a route, those actually increased in big markets, but declined in small markets.",
+      "zh": "你看，报告接着指出，在大市场中，有效竞争者（定义为在一条航线上至少占据5%客流量的航司）的数量实际上有所增加，但在小市场中却减少了。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1250,
+      "speaker": "Brett Snyder",
+      "en": "Right, so ULCCs again. Because look, so I went, I pulled some of the data here. So look at something like Washington, D.C. to Atlanta, right? In 2007, you had AirTran, Delta, United, and US Airways in the market.",
+      "zh": "没错，这又是超低成本航司的作用。我专门调取了一些数据。比如华盛顿特区飞亚特兰大这条线，2007年时市场上有穿越航空、达美、美联航和全美航空。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1265,
+      "speaker": "Brett Snyder",
+      "en": "But by 2024, you had American to step in and take over US Airways, and then Southwest took over AirTran, so that's one for one there. But then you also have both Frontier and Spirit entering the market.",
+      "zh": "但到了2024年，美航接管了全美航空，西南航空收购了穿越航空，这算是一换一。但与此同时，边疆航空和精神航空也双双进入了这个市场。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1277,
+      "speaker": "Brett Snyder",
+      "en": "So then that's obviously growth in effective competitors. But then think about Fresno to Greensboro. That's got to be in the bottom quintile. In 2007, Continental, Delta, United, and US Airways could all carry that traffic.",
+      "zh": "所以这显然是有效竞争者的增长。但再想想弗雷斯诺到格林斯伯勒，这肯定属于最底层的五分之一区间。2007年时，大陆航空、达美、美联航和全美航空都能承运这段客流。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1294,
+      "speaker": "Brett Snyder",
+      "en": "But now it's just American, Delta, and United, so one less competitor.",
+      "zh": "但现在只剩下美航、达美和美联航了，少了一个竞争对手。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1298,
+      "speaker": "Courtney Miller",
+      "en": "Until Breeze enters that market.",
+      "zh": "直到微风航空进入那个市场。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1301,
+      "speaker": "Brett Snyder",
+      "en": "Fresno to Greensboro, huh? That's high on their list, I think.",
+      "zh": "弗雷斯诺飞格林斯伯勒是吧？我想这肯定在他们的优先清单上。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1304,
+      "speaker": "Courtney Miller",
+      "en": "I dare you.",
+      "zh": "我赌他们不敢。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1307,
+      "speaker": "Brett Snyder",
+      "en": "You listening, Breeze? Fresno-Greensboro, do it.",
+      "zh": "微风航空，你们听到了吗？开通弗雷斯诺飞格林斯伯勒吧，干就完了。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1312,
+      "speaker": "Courtney Miller",
+      "en": "So, sure. So look, if a market is big enough for a ULCC to come and fly, then great. And that can include some pretty small routes, but the tiniest routes that can't support anything nonstop, yeah, forget it.",
+      "zh": "好吧，说正经的。如果一个市场大到足以吸引超低成本航司来执飞，那当然很好，这其中也包括一些相当小的航线。但对于那些连直飞航班都支撑不起的极小航线，就别指望了。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1324,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, but overall fares were still down, so do we care?",
+      "zh": "是啊，但整体票价还是下降了，所以我们还在乎这个吗？"
+    },
+    {
+      "id": 123,
+      "start_sec": 1329,
+      "speaker": "Courtney Miller",
+      "en": "Well, yeah, because the nonstops the small markets could support were likely limited to Las Vegas or Florida, not the broad domestic networks more likely to be flown in 2007 with higher fares and network airlines. Fresno-Greensboro, for instance.",
+      "zh": "当然在乎，因为小市场能支撑的直飞航线可能仅限于飞往拉斯维加斯或佛罗里达，而不是像2007年那样，由全服务航司提供高票价但覆盖广泛的国内航线网络——比如弗雷斯诺到格林斯伯勒。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1343,
+      "speaker": "Brett Snyder",
+      "en": "So, okay, so this is back to the de-hubbing question of fares versus schedule quality. And schedule quality really does matter, but if you are in one of these smaller cities, is it better to have low fares if you can only fly to Florida and have no beyond connections? Like that seems like punishment to me, but that's just me.",
+      "zh": "好吧，这又回到了去枢纽化后票价与时刻表质量的权衡问题。时刻表质量确实很重要，但如果你住在这些小城市，只能飞去佛罗里达且没有任何后续中转航班，那低票价真的更好吗？对我来说这简直像一种惩罚，当然这只是我的看法。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1364,
+      "speaker": "Brett Snyder",
+      "en": "But those are the markets that work for the ULCCs, and that's what they'll continue to fly. But in competitive markets, the big airlines figured out they could kill off these lower-cost operators.",
+      "zh": "但这些正是适合超低成本航司的市场，他们也会继续飞这些航线。不过在竞争激烈的市场里，大型航司已经摸索出如何消灭这些低成本运营商的办法。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1374,
+      "speaker": "Brett Snyder",
+      "en": "They introduce basic economy, have more competitive fare, then they get people to buy up and still fly them, then they added capacity to sit on top of the ULCC, then, you know, so they can kind of crush that. And this isn't even counting the biggest change of them all.",
+      "zh": "他们推出基础经济舱，提供更有竞争力的票价，吸引旅客升级购买并继续搭乘他们的航班，然后增加运力直接压制超低成本航司，从而把对手彻底击垮。而这甚至还没算上最大的一个变化。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1389,
+      "speaker": "Courtney Miller",
+      "en": "Aha, credit cards.",
+      "zh": "啊哈，信用卡。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1391,
+      "speaker": "Brett Snyder",
+      "en": "Yes, credit cards are all the rage. I think I might get one someday. It's probably better than me carrying around all those $100 bills.",
+      "zh": "没错，联名信用卡现在风靡一时。我想我哪天也该办一张，总比我整天揣着一叠100美元现钞强。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1398,
+      "speaker": "Courtney Miller",
+      "en": "Welcome to the 21st century, Mr. Snyder.",
+      "zh": "欢迎来到21世纪，Snyder先生。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1400,
+      "speaker": "Brett Snyder",
+      "en": "It's a scary place. But really, credit cards, they can make the big guys billions and billions of dollars, while smaller, lower-cost competitors just don't have the reach, or the appeal for that matter, to attract enough people to take on their cards. So it creates this permanent imbalance.",
+      "zh": "这地方挺吓人的。不过说真的，信用卡能为大型航司赚取数十亿美元，而规模较小、成本较低的竞争对手根本没有足够的覆盖面或吸引力，去说服足够多的人办理他们的信用卡。这就造成了一种永久性的失衡。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1417,
+      "speaker": "Courtney Miller",
+      "en": "On top of that, the biggest credit card money is in the largest cities, and there's no room at the inn in New York, Chicago, or L.A. Technically, there's room for a small operation, but no ULCC can build up something big enough to sway people to get their credit cards in those big cities.",
+      "zh": "更重要的是，信用卡最大的摇钱树都在特大城市，而纽约、芝加哥或洛杉矶早已没有容身之地。严格来说，小规模运营或许还有空间，但没有哪家超低成本航司能在这些大城市建立起足够庞大的网络，去吸引人们办理他们的信用卡。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1433,
+      "speaker": "Brett Snyder",
+      "en": "And it would still be a losing proposition because, remember, those big airports have ever-increasing costs of enplanements, so the little guys can't justify running their bread-and-butter flights from there anyway.",
+      "zh": "而且这依然是个亏本买卖，因为别忘了，那些大型机场的每登机旅客成本正在不断攀升，所以小航司无论如何也无法负担从那里运营赖以生存的主力航班。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1444,
+      "speaker": "Courtney Miller",
+      "en": "Throw it all together, and the ULCCs are now at a disadvantage, even after being the primary driver for the lower fares in the study.",
+      "zh": "综合来看，尽管超低成本航司是这项研究中压低票价的主要推手，但他们现在却处于劣势。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1450,
+      "speaker": "Brett Snyder",
+      "en": "Right. So this grip on low fares, or lower fares, or better competition or whatever, it's tenuous at best.",
+      "zh": "没错。所以这种对低票价、更低票价或更充分竞争的把控，往好了说也是岌岌可危。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1459,
+      "speaker": "Brett Snyder",
+      "en": "Like Allegiant's okay doing its thing, Breeze will be okay if it can make money and probably not fly Fresno-Greensboro, because it's not on competitive routes as much, but Spirit is gone and Frontier's in trouble.",
+      "zh": "比如忠实航空按自己的路子走还过得去，微风航空如果能赚钱并且大概不去飞弗雷斯诺到格林斯伯勒的话也会没事，因为他们没怎么涉足竞争激烈的航线；但精神航空已经完了，边疆航空也陷入了困境。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1473,
+      "speaker": "Courtney Miller",
+      "en": "Yeah, look, I don't think the study is bad by any stretch. It just appears to have been asked to study the wrong metric in an industry that rapidly changed right after the study period.",
+      "zh": "是的，我觉得这份研究本身绝不算差。只是在一个研究期刚结束就发生剧变的行业里，它似乎被要求去研究了错误的指标。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1483,
+      "speaker": "Courtney Miller",
+      "en": "The mergers had their impact from 2007 to maybe 2015, but at that point it's no longer a merger story. This is about the low-cost airlines.",
+      "zh": "航司合并的影响大约持续在2007年到2015年之间，但到那时起，这已经不再是一个关于合并的故事了，而是关于低成本航司的故事。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1491,
+      "speaker": "Courtney Miller",
+      "en": "Measuring the impact of 2000s mergers over this period is a bit like trying to weigh a feather in a hurricane. Sure, the feather weighs something, but...",
+      "zh": "在这段时期里去衡量21世纪初航司合并的影响，有点像试图在飓风中称量一根羽毛的重量。当然，羽毛确实有重量，但是……"
+    },
+    {
+      "id": 139,
+      "start_sec": 1500,
+      "speaker": "Courtney Miller",
+      "en": "does it even matter?",
+      "zh": "这真的重要吗？"
+    },
+    {
+      "id": 140,
+      "start_sec": 1501,
+      "speaker": "Brett Snyder",
+      "en": "You just blew my mind, bro. I don't even know.",
+      "zh": "兄弟，你这番话简直让我大开眼界，我都不知道该说什么了。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1507,
+      "speaker": "Brett Snyder",
+      "en": "But maybe mergers don't matter, but I think one thing the study did highlight is that there is a real problem after the study that everyone should be concerned about.",
+      "zh": "也许航司合并确实没那么重要，但我认为这项研究确实凸显了一个问题，那就是在研究涵盖的时间段之后，出现了一个每个人都应该关注的现实问题。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1518,
+      "speaker": "Brett Snyder",
+      "en": "With fares increasing and ULCCs still unable to get much traction, competition is something that may need to come back to the forefront when the government starts to look at those things.",
+      "zh": "随着票价上涨，而超低成本航司（ULCC）依然难以获得太大起色，当政府开始审视这些问题时，市场竞争或许需要重新成为关注的焦点。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1529,
+      "speaker": "Brett Snyder",
+      "en": "All right, thank you for joining me today, Court. People can find you at the local strip club, right?",
+      "zh": "好了，感谢你今天做客节目，Court。大家可以在当地的脱衣舞俱乐部找到你，对吧？"
+    },
+    {
+      "id": 144,
+      "start_sec": 1536,
+      "speaker": "Courtney Miller",
+      "en": "That's correct.",
+      "zh": "没错。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1537,
+      "speaker": "Brett Snyder",
+      "en": "Or at visualapproach.io.",
+      "zh": "或者访问 visualapproach.io。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1540,
+      "speaker": "Courtney Miller",
+      "en": "That is correct.",
+      "zh": "没错。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1541,
+      "speaker": "Brett Snyder",
+      "en": "Or your telephone number is... Do you have a Friendster profile?",
+      "zh": "或者你的电话号码是……你有 Friendster 账号吗？"
+    },
+    {
+      "id": 148,
+      "start_sec": 1545,
+      "speaker": "Courtney Miller",
+      "en": "It's, uh, my MySpace page is still active. And the Time on Wing podcast too, for those who like to listen to things.",
+      "zh": "呃，我的 MySpace 主页倒是还在用。另外还有 Time on Wing 播客，喜欢听节目的朋友可以去听听。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1554,
+      "speaker": "Brett Snyder",
+      "en": "We should talk about that. If you like to hear Court talk on and on with fascinating guests, who's your most recent guest?",
+      "zh": "我们确实该聊聊这个。如果你喜欢听 Court 和各路精彩嘉宾侃侃而谈，你最近一期的嘉宾是谁？"
+    },
+    {
+      "id": 150,
+      "start_sec": 1563,
+      "speaker": "Courtney Miller",
+      "en": "Oh, we talk to Jamie Baker, Mark Streeter all the time, Richard Aboulafia, Jon's been on, you've been on. We talked to David Rush, a lot of the lessors, those who attend ISTAT.",
+      "zh": "哦，我们经常和 Jamie Baker、Mark Streeter、Richard Aboulafia 聊天，Jon 上过节目，你也上过。我们还采访过 David Rush，以及很多参加国际航空运输交易协会（ISTAT）的飞机租赁商。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1576,
+      "speaker": "Courtney Miller",
+      "en": "It's much longer form, and we just talk about anything and everything.",
+      "zh": "我们的节目时长要长得多，而且什么话题都聊。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1580,
+      "speaker": "Brett Snyder",
+      "en": "So if you miss your weekly dose of metal since Jon isn't here, go back and listen to some of these lessor ones that they've done.",
+      "zh": "所以，如果因为 Jon 不在而想念每周的“飞机金属”话题，不妨回去听听他们做的那些租赁商专访。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1591,
+      "speaker": "Brett Snyder",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, email us at info@theairshowpodcast.com. Leo Duran produced and edited this episode and our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "感谢收听《The Air Show》。如果您有任何建议或问题，请发送邮件至 info@theairshowpodcast.com。本期节目由 Leo Duran 制作并剪辑，主题曲由 Joshua Mosier 创作。感谢您的收听，我们很快再见。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1620,
+      "speaker": "Brett Snyder",
+      "en": "The soothing sound of Courtney Miller. It'll put you right to sleep, so it's a great way to go to bed at night.",
+      "zh": "Courtney Miller 这舒缓的嗓音，能让你立刻进入梦乡，真是夜晚助眠的好方法。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1626,
+      "speaker": "Courtney Miller",
+      "en": "It is. With my voice.",
+      "zh": "确实，全靠我的好嗓音。"
+    }
+  ]
+}
