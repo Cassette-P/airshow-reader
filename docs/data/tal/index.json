@@ -3,8 +3,24 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-07T05:52:38Z",
+  "updated_at": "2026-12-14T12:05:35Z",
   "episodes": [
+    {
+      "guid": "46275 at https://www.thisamericanlife.org",
+      "title": "903: The Big Blob of Compute",
+      "pub_date": "2026-12-14T01:00:00Z",
+      "duration_sec": 3333,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903_0.mp3",
+      "file": "episodes/46275_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期节目以“算力巨团”（The Big Blob of Compute）为母主题，探讨硅谷通往通用人工智能（AGI）的基建狂飙如何剧烈冲击美国基层小镇。在 Prologue 中，代班主持人 Zoe Chace 采访科技记者 Kevin Roose，揭秘 Dario Amodei 2017 年在 OpenAI 写下的内部论文：不断堆叠芯片与算力就能让模型更聪明，由此引爆科技巨头争夺数据中心、冲向“奇点”的竞赛。Act One 将镜头转向密歇根州梅森市，展现数据中心传闻引发的邻里撕裂：牙医 Tamara Bauer 走上抗议前线，而市政经理 Deb Stuart 试图提前立规防范风险，反被愤怒的市民视为与开发商暗通款曲。Act Two 记录基层治理在民怨中的失灵：虽经多轮修订，信任却彻底崩塌，抗议与罢免令市政官员身心俱疲。最终反建力量在选举夜跨党派胜出，甚至逼退了周边百亿美元项目，但在巨额算力资本面前，小镇“小人国”能否真正按住 AI 巨人仍是未知数。",
+      "key_takeaways_zh": [
+        "Prologue（Zoe Chace）：科技记者 Kevin Roose 揭秘 Dario Amodei 2017 年在 OpenAI 撰写的“算力巨团假说”密件，揭示 AI 巨头为冲向技术奇点而在全美疯狂抢建数据中心的由来。",
+        "Act One（Zoe Chace）：巨型数据中心选址传闻席卷密歇根州梅森市，牙医 Tamara Bauer 与邻居、市政经理 Deb Stuart 反目成仇，市政府为规范开发起草的分区条例在听证会上反被民众视作向开发商“铺红毯”。",
+        "Act Two（Zoe Chace）：面对席卷全镇的抗议、罢免与“解雇标语”，精疲力竭的 Deb Stuart 发现多地官员正靠虚晃一枪的禁令安抚民心，最终反建阵营在选举夜跨党派胜出，却仍难掩对抗千亿算力资本的无力感。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 349
+    },
     {
       "guid": "37484 at https://www.thisamericanlife.org",
       "title": "189: Hitler’s Yacht",
