@@ -62,6 +62,24 @@ class ChannelBOutput(BaseModel):
     )
 
 
+class TranslatedSegmentItem(BaseModel):
+    id: int = Field(
+        description="Exact integer segment id copied 1-to-1 from the input batch"
+    )
+    speaker: str = Field(
+        description="Normalized speaker full English name (strip Dr./Mr./Ms. titles; never translate to Chinese)"
+    )
+    zh: str = Field(
+        description="Natural, idiomatic Chinese spoken translation keeping all English person names in English"
+    )
+
+
+class TalTranslateBatchOutput(BaseModel):
+    items: list[TranslatedSegmentItem] = Field(
+        description="1-to-1 Chinese translations for every input segment id in ascending order"
+    )
+
+
 class HighlightItem(BaseModel):
     start_sec: int = Field(
         description="Start time of this highlight in seconds from the start of the episode (0 <= start_sec <= duration_sec)"

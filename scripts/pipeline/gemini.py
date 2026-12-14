@@ -28,12 +28,14 @@ from pipeline.config import (
 from pipeline.models import (
     ChannelAOutput,
     ChannelBOutput,
+    TalTranslateBatchOutput,
     clamp_and_sort_highlights,
     clamp_and_sort_references,
     clamp_and_sort_vocab_notes,
     clamp_key_takeaways,
 )
 from pipeline.prompts import (
+    CHANNEL_B_TAIL_SEGMENTS,
     CHANNEL_B_USER_PROMPT,
     build_channel_a_system_instruction,
     build_channel_a_user_prompt,
@@ -44,6 +46,12 @@ from pipeline.storage import (
     format_sec_to_mmss,
     normalize_speaker,
     parse_mmss_to_sec,
+)
+from pipeline.tal_transcript import (
+    build_tal_translate_batch_user_prompt,
+    build_tal_translate_batches,
+    build_tal_translate_system_prompt,
+    infer_speaker_name_hints,
 )
 
 
@@ -1332,7 +1340,7 @@ def run_channel_b(
             chunk_user_prompt = build_channel_b_user_prompt(
                 chunk_index=idx,
                 total_chunks=len(chunks_to_process),
-                prev_tail_segments=all_raw_segments[-2:] if all_raw_segments else None,
+                prev_tail_segments=all_raw_segments[-CHANNEL_B_TAIL_SEGMENTS:] if all_raw_segments else None,
                 observed_speakers=observed_speakers,
             )
 
@@ -1570,6 +1578,332 @@ def run_channel_b(
             )
         else:
             log("CH-B", f"Channel B completed successfully. Total transcript items: {len(final_transcript)}.", show_id=show_id)
+        return final_transcript
+    finally:
+        for c in (free_client, paid_client):
+            if c is not None and hasattr(c, "close"):
+                try:
+                    c.close()
+                except Exception:
+                    pass
+
+
+def _validate_tal_batch_response(
+    parsed_resp: TalTranslateBatchOutput,
+    expected_ids: list[int],
+    batch_idx: int,
+) -> dict[int, tuple[str, str]]:
+    """Validate 1-to-1 id coverage and non-empty zh for a TAL translation batch response."""
+    expected_set = set(expected_ids)
+    out: dict[int, tuple[str, str]] = {}
+    for item in parsed_resp.items:
+        seg_id = int(item.id)
+        if seg_id not in expected_set:
+            continue
+        zh = str(item.zh or "").strip()
+        if not zh:
+            raise ValueError(f"Batch {batch_idx + 1}: empty 'zh' for segment id={seg_id}")
+        spk = str(item.speaker or "").strip()
+        out[seg_id] = (spk, zh)
+
+    missing = sorted(expected_set - set(out.keys()))
+    if missing:
+        raise ValueError(
+            f"Batch {batch_idx + 1}: missing {len(missing)}/{len(expected_ids)} translated id(s), e.g. {missing[:10]}"
+        )
+    return out
+
+
+def run_channel_b_tal_translate(
+    segments: list[dict],
+    glossary_text: str,
+    duration_sec: int,
+    show_notes: str = "",
+    show_title: str = "",
+    show_subtitle: str = "",
+    show_id: str = "tal",
+    target_words_per_batch: int = 3000,
+    max_batches: int = 5,
+) -> list[dict]:
+    """[5. CHANNEL_B / TAL-TX] Pure-text translation of pre-segmented official TAL transcript via Gemini API.
+
+    Zero audio uploaded to Gemini. Reuses Free-First + Paid-Overflow dual-key routing, 5 RPM guard,
+    and rolling 5-segment (EN + ZH) cross-batch continuity context.
+    """
+    if not segments:
+        return []
+
+    free_key, paid_key = get_ch_b_api_keys()
+    free_mode = bool(free_key)
+    free_rpm = get_ch_b_free_rpm()
+    free_rpd_budget = get_ch_b_free_rpd()
+    overflow_to_paid = get_ch_b_overflow_to_paid()
+
+    free_client: Optional[genai.Client] = create_genai_client(api_key=free_key) if free_mode else None
+    paid_client: Optional[genai.Client] = None if free_mode else create_genai_client(api_key=paid_key)
+
+    def get_paid_client() -> genai.Client:
+        nonlocal paid_client
+        if paid_client is None:
+            paid_client = create_genai_client(api_key=paid_key)
+        return paid_client
+
+    try:
+        model_pool = get_ch_b_model_pool()
+        primary_model = model_pool[0]
+        thinking_level = get_env_stripped("GEMINI_THINKING_CH_B", "low")
+        chunk_sleep_raw = get_env_stripped("CHUNK_SLEEP_SEC", "2.0")
+        try:
+            chunk_sleep_sec = float(chunk_sleep_raw)
+        except ValueError:
+            chunk_sleep_sec = 2.0
+
+        rate_limiter = CH_B_QUOTA_STATE.get_rate_limiter(free_rpm) if free_mode else None
+
+        observed_speakers = [str(s.get("speaker") or "") for s in segments]
+        full_en_text = "\n".join(str(s.get("en") or "") for s in segments)
+        speaker_hints = infer_speaker_name_hints(
+            observed_speakers,
+            show_notes=show_notes,
+            glossary_text=glossary_text,
+            transcript_text=full_en_text,
+        )
+        system_instruction = build_tal_translate_system_prompt(
+            show_title=show_title,
+            show_subtitle=show_subtitle,
+            glossary_text=glossary_text,
+            show_notes=show_notes,
+            speaker_hints=speaker_hints,
+        )
+
+        batches = build_tal_translate_batches(
+            segments,
+            target_words_per_batch=target_words_per_batch,
+            max_batches=max_batches,
+        )
+        log(
+            "CH-B",
+            f"[TAL-TX] Translating {len(segments)} official transcript segments in {len(batches)} pure-text batch(es) "
+            f"(zero audio tokens; model_pool={model_pool}, thinking='{thinking_level}')...",
+            show_id=show_id,
+        )
+
+        translated_by_id: dict[int, tuple[str, str]] = {}
+        rolling_context: list[dict] = []
+        free_batches_ok = 0
+        paid_batches_ok = 0
+
+        def _invoke_batch(user_prompt: str, force_paid: bool = False) -> TalTranslateBatchOutput:
+            nonlocal free_batches_ok, paid_batches_ok
+            if free_mode and not force_paid:
+                can_free, free_reason = CH_B_QUOTA_STATE.can_use_free_for_model(primary_model, free_rpd_budget)
+                if can_free and free_client is not None:
+                    if overflow_to_paid and paid_key:
+                        try:
+                            resp = generate_structured_with_retry(
+                                client=free_client,
+                                model_pool=[primary_model],
+                                contents=[user_prompt],
+                                system_instruction=system_instruction,
+                                response_schema=TalTranslateBatchOutput,
+                                stage="CH-B",
+                                temperature=0.2,
+                                max_retries=3,
+                                thinking_level=thinking_level,
+                                show_id=show_id,
+                                client_factory=lambda: create_genai_client(api_key=free_key),
+                                max_output_tokens=32768,
+                                rate_limiter=rate_limiter,
+                                fail_fast_on_rpd=True,
+                                is_free_tier=True,
+                                usage_tier_tag="free",
+                            )
+                            CH_B_QUOTA_STATE.record_free_success(primary_model)
+                            free_batches_ok += 1
+                            return resp
+                        except QuotaExhaustedRPDError as q_err:
+                            CH_B_QUOTA_STATE.mark_free_rpd_exhausted(primary_model, disable_key=q_err.auth_error)
+                            log(
+                                "WARN",
+                                f"[TAL-TX] Free Tier exhausted/unavailable for '{primary_model}' ({q_err}); "
+                                f"overflowing pure-text batch to Paid Tier...",
+                                show_id=show_id,
+                            )
+                        except Exception as free_err:
+                            if is_service_unavailable_error(free_err):
+                                CH_B_QUOTA_STATE.record_free_503_chunk_failure(primary_model, threshold=2)
+                            else:
+                                CH_B_QUOTA_STATE.reset_consecutive_503(primary_model)
+                            log(
+                                "WARN",
+                                f"[TAL-TX] Free Tier batch failed ({free_err}); falling back to Paid Tier...",
+                                show_id=show_id,
+                            )
+                        resp = generate_structured_with_retry(
+                            client=get_paid_client(),
+                            model_pool=model_pool,
+                            contents=[user_prompt],
+                            system_instruction=system_instruction,
+                            response_schema=TalTranslateBatchOutput,
+                            stage="CH-B",
+                            temperature=0.2,
+                            thinking_level=thinking_level,
+                            show_id=show_id,
+                            client_factory=lambda: create_genai_client(api_key=paid_key),
+                            max_output_tokens=32768,
+                            rate_limiter=None,
+                            fail_fast_on_rpd=False,
+                            is_free_tier=False,
+                            usage_tier_tag="paid",
+                        )
+                        paid_batches_ok += 1
+                        return resp
+                    available_free_pool = [
+                        m for m in model_pool if m not in CH_B_QUOTA_STATE.free_rpd_exhausted_models
+                    ] or list(model_pool)
+                    resp = generate_structured_with_retry(
+                        client=free_client,
+                        model_pool=available_free_pool,
+                        contents=[user_prompt],
+                        system_instruction=system_instruction,
+                        response_schema=TalTranslateBatchOutput,
+                        stage="CH-B",
+                        temperature=0.2,
+                        thinking_level=thinking_level,
+                        show_id=show_id,
+                        client_factory=lambda: create_genai_client(api_key=free_key),
+                        max_output_tokens=32768,
+                        rate_limiter=rate_limiter,
+                        fail_fast_on_rpd=False,
+                        is_free_tier=True,
+                        usage_tier_tag="free",
+                    )
+                    CH_B_QUOTA_STATE.record_free_success(available_free_pool[0])
+                    free_batches_ok += 1
+                    return resp
+                elif overflow_to_paid and paid_key:
+                    log(
+                        "CH-B",
+                        f"[TAL-TX] Skipping Free Tier ({free_reason}); routing pure-text batch to Paid Tier...",
+                        show_id=show_id,
+                    )
+                else:
+                    remaining_pool = [
+                        m for m in model_pool if m not in CH_B_QUOTA_STATE.free_rpd_exhausted_models
+                    ]
+                    if not remaining_pool or free_client is None:
+                        raise QuotaExhaustedRPDError(
+                            primary_model,
+                            f"Free Tier quota exhausted ({free_reason}) and Paid overflow is disabled.",
+                        )
+                    resp = generate_structured_with_retry(
+                        client=free_client,
+                        model_pool=remaining_pool,
+                        contents=[user_prompt],
+                        system_instruction=system_instruction,
+                        response_schema=TalTranslateBatchOutput,
+                        stage="CH-B",
+                        temperature=0.2,
+                        thinking_level=thinking_level,
+                        show_id=show_id,
+                        client_factory=lambda: create_genai_client(api_key=free_key),
+                        max_output_tokens=32768,
+                        rate_limiter=rate_limiter,
+                        fail_fast_on_rpd=False,
+                        is_free_tier=True,
+                        usage_tier_tag="free",
+                    )
+                    CH_B_QUOTA_STATE.record_free_success(remaining_pool[0])
+                    free_batches_ok += 1
+                    return resp
+
+            resp = generate_structured_with_retry(
+                client=get_paid_client(),
+                model_pool=model_pool,
+                contents=[user_prompt],
+                system_instruction=system_instruction,
+                response_schema=TalTranslateBatchOutput,
+                stage="CH-B",
+                temperature=0.2,
+                thinking_level=thinking_level,
+                show_id=show_id,
+                client_factory=lambda: create_genai_client(api_key=paid_key),
+                max_output_tokens=32768,
+                rate_limiter=None,
+                fail_fast_on_rpd=False,
+                is_free_tier=False,
+                usage_tier_tag="paid" if free_mode else "",
+            )
+            paid_batches_ok += 1
+            return resp
+
+        for idx, batch_items in enumerate(batches):
+            expected_ids = [int(it["id"]) for it in batch_items]
+            user_prompt = build_tal_translate_batch_user_prompt(
+                batch_items=batch_items,
+                batch_index=idx,
+                total_batches=len(batches),
+                prev_context_items=rolling_context[-CHANNEL_B_TAIL_SEGMENTS:] if rolling_context else None,
+            )
+            log(
+                "CH-B",
+                f"--- [TAL-TX] Translating batch [{idx + 1}/{len(batches)}] "
+                f"({len(batch_items)} segments, ids {expected_ids[0]}..{expected_ids[-1]}) ---",
+                show_id=show_id,
+            )
+
+            batch_map: Optional[dict[int, tuple[str, str]]] = None
+            last_val_err: Optional[Exception] = None
+            for val_attempt in range(1, 3):
+                resp = _invoke_batch(user_prompt, force_paid=(val_attempt > 1 and bool(paid_key)))
+                try:
+                    batch_map = _validate_tal_batch_response(resp, expected_ids, idx)
+                    break
+                except ValueError as val_err:
+                    last_val_err = val_err
+                    log(
+                        "WARN",
+                        f"[TAL-TX] Validation retry ({val_attempt}/2) for batch {idx + 1}: {val_err}",
+                        show_id=show_id,
+                    )
+            if batch_map is None:
+                raise last_val_err or RuntimeError(f"TAL translation batch {idx + 1} failed validation.")
+
+            translated_by_id.update(batch_map)
+            for it in batch_items:
+                seg_id = int(it["id"])
+                spk_out, zh_out = batch_map[seg_id]
+                rolling_context.append({
+                    "speaker": normalize_speaker(spk_out) if spk_out else normalize_speaker(it["speaker"]),
+                    "en": str(it["en"]).strip(),
+                    "zh": zh_out,
+                })
+
+            if idx < len(batches) - 1 and chunk_sleep_sec > 0:
+                time.sleep(chunk_sleep_sec)
+
+        final_transcript: list[dict] = []
+        prev_start_sec = 0
+        for seg in segments:
+            seg_id = int(seg["id"])
+            spk_override, zh = translated_by_id[seg_id]
+            speaker = normalize_speaker(spk_override) if spk_override else normalize_speaker(seg["speaker"])
+            st = max(prev_start_sec, min(int(seg["start_sec"]), duration_sec))
+            prev_start_sec = st
+            final_transcript.append({
+                "id": seg_id,
+                "start_sec": st,
+                "speaker": speaker,
+                "en": str(seg["en"]).strip(),
+                "zh": zh,
+            })
+
+        log(
+            "CH-B",
+            f"[TAL-TX] Pure-text translation completed: {len(final_transcript)} segments across {len(batches)} batch(es) "
+            f"(free={free_batches_ok}, paid={paid_batches_ok}).",
+            show_id=show_id,
+        )
         return final_transcript
     finally:
         for c in (free_client, paid_client):

@@ -13,6 +13,8 @@ CHANNEL_B_USER_PROMPT = (
     "according to the rules and schema."
 )
 
+CHANNEL_B_TAIL_SEGMENTS = 5
+
 GENERIC_SPEAKER_PLACEHOLDERS = {
     "guest",
     "man",
@@ -67,22 +69,22 @@ def build_channel_b_user_prompt(
             + ", ".join(filtered_speakers[:30])
         )
     if valid_tail:
-        lines.append("- Previous audio chunk ended with these final segment(s):")
-        for seg in valid_tail[-2:]:
+        lines.append("- Previous audio chunk ended with these final segment(s) (most recent context, in chronological order):")
+        for seg in valid_tail[-CHANNEL_B_TAIL_SEGMENTS:]:
             spk = str(seg.get("speaker") or "Guest").strip()
             en_tail = str(seg.get("en") or "").strip()
             zh_tail = str(seg.get("zh") or "").strip()
-            if len(en_tail) > 280:
-                en_tail = "..." + en_tail[-280:]
-            if len(zh_tail) > 200:
-                zh_tail = "……" + zh_tail[-200:]
+            if len(en_tail) > 320:
+                en_tail = "..." + en_tail[-320:]
+            if len(zh_tail) > 240:
+                zh_tail = "……" + zh_tail[-240:]
             lines.append(f"  * [{spk}] EN: {en_tail}")
             if zh_tail:
                 lines.append(f"    ZH: {zh_tail}")
     lines.append(
         "- Continuity rules: (1) Do NOT repeat or re-transcribe words already covered in the previous chunk; "
         "(2) Keep 'timestamp' strictly relative to the beginning of THIS audio chunk (starting near '00:00'); "
-        "(3) If the previous chunk ended mid-sentence or mid-word, use that context to accurately recognize the opening word(s) of this chunk, keep the exact same speaker name if the same voice continues, and make the Chinese translation connect naturally without broken fragments; "
+        "(3) Carry over the active topic, pronoun referents, and ongoing speaker identity seamlessly — if the previous chunk ended mid-sentence or mid-word, use that context to accurately recognize the opening word(s) of this chunk, keep the exact same speaker name if the same voice continues, and make the Chinese translation connect naturally without broken fragments; "
         "(4) Keep proper-noun spellings and Chinese terminology consistent with earlier chunks."
     )
     return "\n".join(lines)

@@ -49,6 +49,11 @@ DEFAULT_CH_B_CHUNK_SEC = 300
 DEFAULT_CH_B_FREE_RPM = 5
 DEFAULT_CH_B_FREE_RPD = 20
 
+# TAL Cloud Transcript-First & ASR defaults
+DEFAULT_TAL_TRANSCRIPT_WAIT_DAYS = 4
+DEFAULT_TAL_ASR_MODEL = "base.en"
+DEFAULT_TAL_ASR_DEVICE = "auto"
+
 
 def get_env_stripped(key: str, default: str = "") -> str:
     """Read environment variable with .strip() and empty-string fallback."""
@@ -115,6 +120,32 @@ def get_ch_b_free_rpd() -> int:
 def get_ch_b_overflow_to_paid() -> bool:
     """Whether Channel B overflows to Paid GEMINI_API_KEY when Free Tier RPD is exhausted."""
     return get_env_bool("CH_B_FREE_OVERFLOW_TO_PAID", default=True)
+
+
+def get_tal_transcript_first_enabled() -> bool:
+    """Whether cloud process.py prefers TAL official transcript translation over audio transcription."""
+    return get_env_bool("TAL_TRANSCRIPT_FIRST", default=True)
+
+
+def get_tal_transcript_wait_days() -> int:
+    """Days to defer a newly published TAL episode while waiting for its official transcript (0 = fallback immediately)."""
+    return get_env_int("TAL_TRANSCRIPT_WAIT_DAYS", DEFAULT_TAL_TRANSCRIPT_WAIT_DAYS, min_val=0)
+
+
+def get_tal_asr_enabled() -> bool:
+    """Whether cloud TAL Transcript-First calibrates timestamps via faster-whisper ASR."""
+    return get_env_bool("TAL_ASR_ALIGN", default=True)
+
+
+def get_tal_asr_model() -> str:
+    """faster-whisper model name for TAL ASR timeline calibration (default: base.en)."""
+    return get_env_stripped("TAL_ASR_MODEL", DEFAULT_TAL_ASR_MODEL)
+
+
+def get_tal_asr_device() -> str:
+    """faster-whisper device for TAL ASR timeline calibration (auto|cuda|cpu, default: auto)."""
+    val = get_env_stripped("TAL_ASR_DEVICE", DEFAULT_TAL_ASR_DEVICE).lower()
+    return val if val in ("auto", "cuda", "cpu") else DEFAULT_TAL_ASR_DEVICE
 
 
 def get_ch_b_model_pool() -> list[str]:

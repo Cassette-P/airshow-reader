@@ -24,6 +24,7 @@ Examples:
 
 import argparse
 import bisect
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -216,10 +217,12 @@ def resolve_asr_python() -> Path:
     for c in candidates:
         if c.exists():
             return c
+    if importlib.util.find_spec("faster_whisper") is not None:
+        return Path(sys.executable)
     raise RuntimeError(
         "ASR python not found. Create it once:\n"
         "  python3.9+ -m venv .cache/asr_venv && .cache/asr_venv/Scripts/python -m pip install faster-whisper\n"
-        "or set ASR_PYTHON to an interpreter that has faster-whisper installed."
+        "or install faster-whisper in the current interpreter, or set ASR_PYTHON."
     )
 
 

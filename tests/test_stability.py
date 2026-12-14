@@ -1748,13 +1748,16 @@ class TestChannelBCrossChunkContextAndPromptTightening(unittest.TestCase):
         )
         self.assertEqual(p0, CHANNEL_B_USER_PROMPT)
 
-        # Chunk 1 filters out generic speaker placeholders and keeps only last 2 tail segments
+        # Chunk 1 filters out generic speaker placeholders and keeps only last CHANNEL_B_TAIL_SEGMENTS (5) tail segments
         p1 = build_channel_b_user_prompt(
             chunk_index=1,
             total_chunks=5,
             prev_tail_segments=[
                 {"speaker": "Ira Glass", "en": "First segment ignored.", "zh": "第一段忽略。"},
                 {"speaker": "Heather Tal Murphy", "en": "Second segment kept.", "zh": "第二段保留。"},
+                {"speaker": "Heather Tal Murphy", "en": "Third segment kept.", "zh": "第三段保留。"},
+                {"speaker": "Ira Glass", "en": "Fourth segment kept.", "zh": "第四段保留。"},
+                {"speaker": "Heather Tal Murphy", "en": "Fifth segment kept.", "zh": "第五段保留。"},
                 {"speaker": "Heather Tal Murphy", "en": "The DNC", "zh": "DNC"},
             ],
             observed_speakers=["Ira Glass", "Guest", "Man", "Heather Tal Murphy", "Ira Glass"],
@@ -1765,6 +1768,9 @@ class TestChannelBCrossChunkContextAndPromptTightening(unittest.TestCase):
         self.assertNotIn("Guest, Man", p1)
         self.assertNotIn("First segment ignored.", p1)
         self.assertIn("Second segment kept.", p1)
+        self.assertIn("Third segment kept.", p1)
+        self.assertIn("Fourth segment kept.", p1)
+        self.assertIn("Fifth segment kept.", p1)
         self.assertIn("[Heather Tal Murphy] EN: The DNC", p1)
         self.assertIn("starting near '00:00'", p1)
 
@@ -1898,6 +1904,95 @@ class TestChannelBCrossChunkContextAndPromptTightening(unittest.TestCase):
         self.assertIn("upgrade.com/flex-pay", analytical_inst)
         self.assertIn("sinicapodcast.com", analytical_inst)
         self.assertIn("directly addressed by name in the second person", analytical_inst)
+
+
+class TestSilenceAwareChunking(unittest.TestCase):
+    """Test ffmpeg silencedetect parsing, silence-snapped split planning, and chunk_audio integration."""
+
+    def test_parse_silencedetect_stderr(self):
+        from pipeline.audio import parse_silencedetect_stderr
+
+        sample = (
+            "[silencedetect @ 0x1] silence_start: 12.500\n"
+            "[silencedetect @ 0x1] silence_end: 13.100 | silence_duration: 0.600\n"
+            "[silencedetect @ 0x1] silence_start: 294.2\n"
+            "[silencedetect @ 0x1] silence_end: 295.4 | silence_duration: 1.2\n"
+            "[silencedetect @ 0x1] silence_start: 599.8\n"  # unclosed trailing silence
+        )
+        intervals = parse_silencedetect_stderr(sample)
+        self.assertEqual(intervals, [(12.5, 13.1), (294.2, 295.4)])
+
+    def test_compute_silence_split_points_snaps_and_avoids_drift_and_tiny_tails(self):
+        from pipeline.audio import compute_silence_split_points
+
+        # 1) Snaps to strongest pause near 300s, falls back cleanly near 600s when no pause in window
+        silences = [
+            (296.0, 296.4),   # 0.4s pause at 296.2
+            (291.0, 292.6),   # 1.6s long pause at 291.8 (clearly stronger pause -> preferred)
+            (550.0, 552.0),   # outside [580, 620] window
+        ]
+        splits, snapped = compute_silence_split_points(
+            duration_sec=900.0,
+            chunk_sec=300,
+            silence_intervals=silences,
+        )
+        self.assertEqual(len(splits), 2)
+        self.assertEqual(snapped, 1)
+        self.assertAlmostEqual(splits[0], 291.8, places=2)
+        self.assertAlmostEqual(splits[1], 600.0, places=2)
+
+        # 2) Tiny trailing tail (<45s) absorbed instead of emitting a 20s final chunk
+        splits_short_tail, _ = compute_silence_split_points(
+            duration_sec=620.0,
+            chunk_sec=300,
+            silence_intervals=[(295.0, 296.0), (595.0, 596.0)],
+        )
+        self.assertEqual(len(splits_short_tail), 1)
+        self.assertAlmostEqual(splits_short_tail[0], 295.5, places=2)
+
+        # 3) Zero cumulative drift on 99-minute (5940s) episode: stays at 19 cuts = 20 chunks
+        early_silences = [(k * 300 - 18.0, k * 300 - 16.0) for k in range(1, 20)]
+        splits_99m, snapped_99m = compute_silence_split_points(
+            duration_sec=5940.0,
+            chunk_sec=300,
+            silence_intervals=early_silences,
+        )
+        self.assertEqual(len(splits_99m), 19)
+        self.assertEqual(snapped_99m, 19)
+
+    def test_chunk_audio_uses_segment_times_and_falls_back_on_scan_error(self):
+        from pipeline.audio import chunk_audio
+
+        tmp_dir = Path(tempfile.mkdtemp(prefix="test_chunk_audio_"))
+        try:
+            fake_in = tmp_dir / "original.mp3"
+            fake_in.write_bytes(b"fake")
+            recorded_cmds: list[list[str]] = []
+
+            def fake_run(cmd, **kwargs):
+                recorded_cmds.append(cmd)
+                (tmp_dir / "chunk_000.mp3").write_bytes(b"a")
+                (tmp_dir / "chunk_001.mp3").write_bytes(b"b")
+                return MagicMock(returncode=0, stdout="", stderr="")
+
+            with patch("pipeline.audio.get_audio_duration_sec", return_value=650), \
+                 patch("pipeline.audio.detect_silence_intervals", return_value=[(294.0, 295.0), (602.0, 603.0)]), \
+                 patch("pipeline.audio.subprocess.run", side_effect=fake_run):
+                out = chunk_audio(fake_in, tmp_dir, chunk_sec=300, show_id="sinica")
+                self.assertEqual(len(out), 2)
+                self.assertIn("-segment_times", recorded_cmds[0])
+                idx = recorded_cmds[0].index("-segment_times")
+                self.assertEqual(recorded_cmds[0][idx + 1], "294.500,602.500")
+
+            # Fallback to fixed -segment_time when duration probe fails
+            recorded_cmds.clear()
+            with patch("pipeline.audio.get_audio_duration_sec", side_effect=RuntimeError("ffprobe unavailable")), \
+                 patch("pipeline.audio.subprocess.run", side_effect=fake_run):
+                chunk_audio(fake_in, tmp_dir, chunk_sec=300, show_id="sinica")
+                self.assertIn("-segment_time", recorded_cmds[0])
+                self.assertNotIn("-segment_times", recorded_cmds[0])
+        finally:
+            shutil.rmtree(tmp_dir, ignore_errors=True)
 
 
 if __name__ == "__main__":

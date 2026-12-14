@@ -1,11 +1,13 @@
 """Main episode processing pipeline and incremental enrichment orchestrator."""
 
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
 import shutil
 import sys
 import tempfile
+from typing import Optional
 
 from pipeline.audio import (
     chunk_audio,
@@ -17,6 +19,11 @@ from pipeline.config import (
     MODEL_USAGE_STATS,
     get_enrich_model_pool,
     get_env_stripped,
+    get_tal_asr_device,
+    get_tal_asr_enabled,
+    get_tal_asr_model,
+    get_tal_transcript_first_enabled,
+    get_tal_transcript_wait_days,
     log,
 )
 from pipeline.gemini import (
@@ -24,6 +31,7 @@ from pipeline.gemini import (
     generate_structured_with_retry,
     run_channel_a,
     run_channel_b,
+    run_channel_b_tal_translate,
 )
 from pipeline.links import resolve_references_links
 from pipeline.models import (
@@ -57,10 +65,33 @@ from pipeline.storage import (
     save_ch_b_cache,
     save_smoke_preview,
 )
+from pipeline.tal_transcript import (
+    align_tal_segments_with_asr,
+    build_tal_segments_from_paragraphs,
+    fetch_tal_transcript_html_optional,
+    parse_tal_transcript_html,
+)
 
 
-def process_episode(entry, args, show: dict, glossary_text: str) -> None:
-    """Process a single podcast episode through the pipeline."""
+def _compute_episode_age_days(pub_date_str: str) -> Optional[float]:
+    """Return episode age in UTC days, or None if pub_date cannot be parsed."""
+    if not pub_date_str:
+        return None
+    try:
+        dt = datetime.fromisoformat(pub_date_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return max(0.0, (datetime.now(timezone.utc) - dt).total_seconds() / 86400.0)
+    except Exception:
+        return None
+
+
+def process_episode(entry, args, show: dict, glossary_text: str) -> Optional[str]:
+    """Process a single podcast episode through the pipeline.
+
+    Returns 'deferred' if a newly published TAL episode is skipped while waiting
+    for its official transcript; returns None otherwise.
+    """
     show_id = show["id"]
     guid = get_entry_guid(entry)
     title = entry.get("title", "Untitled Episode")
@@ -75,6 +106,8 @@ def process_episode(entry, args, show: dict, glossary_text: str) -> None:
     log("SHOW-NOTES", f"Extracted show notes ({len(show_notes)} chars):\n{show_notes[:500]}...", show_id=show_id)
 
     speaker_roster = []
+    tal_parsed_acts: list[dict] = []
+    tal_ep_num: Optional[int] = None
     if show.get("scraper_hook") == "tal":
         from pipeline.hooks_tal import hook_tal_preprocess
         tal_data = hook_tal_preprocess(entry, show)
@@ -83,6 +116,8 @@ def process_episode(entry, args, show: dict, glossary_text: str) -> None:
         if tal_data.get("show_notes"):
             show_notes = tal_data["show_notes"]
         speaker_roster = tal_data.get("speaker_roster", [])
+        tal_parsed_acts = tal_data.get("parsed_acts", [])
+        tal_ep_num = tal_data.get("episode_number")
         log("SHOW-NOTES", f"[TAL-HOOK] Injected clean acts show notes ({len(show_notes)} chars).", show_id=show_id)
         if speaker_roster:
             log("TAL-HOOK", f"Injected {len(speaker_roster)} speaker(s) into dynamic context.", show_id=show_id)
@@ -116,6 +151,39 @@ def process_episode(entry, args, show: dict, glossary_text: str) -> None:
                 log("ERROR", f"[DUPLICATE-GUARD] {msg}", show_id=show_id)
                 raise DuplicateEpisodeContentError(msg)
         else:
+            # [TAL TRANSCRIPT-FIRST PROBE] Prefer official TAL transcript + ASR alignment before audio chunking
+            tal_paragraphs: list[dict] = []
+            use_tal_transcript_first = (
+                show.get("scraper_hook") == "tal"
+                and tal_ep_num is not None
+                and args.max_chunks == 0
+                and get_tal_transcript_first_enabled()
+            )
+            if use_tal_transcript_first:
+                html_bytes = fetch_tal_transcript_html_optional(tal_ep_num, show_id=show_id)
+                if html_bytes:
+                    tal_paragraphs = parse_tal_transcript_html(html_bytes, parsed_acts=tal_parsed_acts)
+                if not tal_paragraphs:
+                    wait_days = get_tal_transcript_wait_days()
+                    age_days = _compute_episode_age_days(pub_date)
+                    if wait_days > 0 and age_days is not None and age_days < wait_days:
+                        log(
+                            "TAL-TX",
+                            f"Official transcript for TAL #{tal_ep_num} ('{title}') is not published yet "
+                            f"(episode age {age_days:.1f}d < wait window {wait_days}d). "
+                            "Deferring episode to wait for official transcript on a future scheduled run.",
+                            show_id=show_id,
+                        )
+                        return "deferred"
+                    age_desc = f"{age_days:.1f}d" if age_days is not None else "unknown"
+                    log(
+                        "TAL-TX",
+                        f"Official transcript for TAL #{tal_ep_num} still unavailable "
+                        f"(episode age {age_desc}, wait window {wait_days}d); "
+                        "falling back to audio-chunking Channel B pipeline.",
+                        show_id=show_id,
+                    )
+
             temp_dir = Path(tempfile.mkdtemp(prefix=f"{show_id}_"))
 
             # [3. DOWNLOAD_AUDIO]
@@ -123,40 +191,94 @@ def process_episode(entry, args, show: dict, glossary_text: str) -> None:
             download_audio_file(audio_url, original_audio, show_id=show_id)
             duration_sec = get_audio_duration_sec(original_audio, show_id=show_id)
 
-            # [4. CHUNK_AUDIO]
-            chunks = chunk_audio(original_audio, temp_dir, args.chunk_sec, show_id=show_id)
+            if tal_paragraphs:
+                segments = build_tal_segments_from_paragraphs(
+                    tal_paragraphs,
+                    duration_sec=duration_sec,
+                )
+                if not segments:
+                    raise RuntimeError(f"TAL #{tal_ep_num} produced 0 segments after official transcript cleaning/splitting.")
 
-            for chunk in chunks:
-                size_bytes = chunk.stat().st_size
-                size_mb = size_bytes / (1024 * 1024)
-                log("FFMPEG", f"  - {chunk.name}: {size_mb:.2f} MB ({size_bytes} bytes)", show_id=show_id)
+                log(
+                    "TAL-TX",
+                    f"[EPISODE_SUMMARY] TAL Transcript-First active for #{tal_ep_num} '{title}' "
+                    f"({duration_sec}s, {len(tal_paragraphs)} paragraphs -> {len(segments)} segments).",
+                    show_id=show_id,
+                )
+                if args.dry_run:
+                    log(
+                        "TAL-TX",
+                        "[DRY-RUN] Dry run enabled. Official transcript verified. Skipping ASR, Gemini translation, and save.",
+                        show_id=show_id,
+                    )
+                    return None
 
-            log("FFMPEG", "[EPISODE_SUMMARY]", show_id=show_id)
-            log("FFMPEG", f"  guid: {guid}", show_id=show_id)
-            log("FFMPEG", f"  title: {title}", show_id=show_id)
-            log("FFMPEG", f"  pub_date: {pub_date}", show_id=show_id)
-            log("FFMPEG", f"  duration_sec: {duration_sec}", show_id=show_id)
-            log("FFMPEG", f"  audio_url: {audio_url}", show_id=show_id)
-            log("FFMPEG", f"  chunks_count: {len(chunks)}", show_id=show_id)
+                # [4. CLOUD ASR TIMELINE CALIBRATION]
+                if get_tal_asr_enabled():
+                    asr_model = get_tal_asr_model()
+                    asr_device = get_tal_asr_device()
+                    align_tal_segments_with_asr(
+                        segments=segments,
+                        guid=guid,
+                        audio_url=audio_url,
+                        duration_sec=duration_sec,
+                        local_audio=original_audio,
+                        asr_model=asr_model,
+                        asr_device=asr_device,
+                    )
+                else:
+                    log(
+                        "TAL-TX",
+                        "TAL_ASR_ALIGN=false; keeping official transcript begin-interpolated timeline.",
+                        show_id=show_id,
+                    )
 
-            if args.dry_run:
-                log("FFMPEG", "[DRY-RUN] Dry run enabled. Slicing verified. Skipping Gemini processing and atomic save.", show_id=show_id)
-                return
+                # [5. CHANNEL_B / PURE-TEXT TRANSLATION]
+                log("CH-B", "[TAL-TX] Calling Channel B pure-text translation (zero audio uploaded)...", show_id=show_id)
+                transcript = run_channel_b_tal_translate(
+                    segments=segments,
+                    glossary_text=glossary_text,
+                    duration_sec=duration_sec,
+                    show_notes=show_notes,
+                    show_title=show.get("title", ""),
+                    show_subtitle=show.get("subtitle", ""),
+                    show_id=show_id,
+                )
+            else:
+                # [4. CHUNK_AUDIO]
+                chunks = chunk_audio(original_audio, temp_dir, args.chunk_sec, show_id=show_id)
 
-            # [5. CHANNEL_B]
-            log("CH-B", "Calling Channel B for transcription and translation...", show_id=show_id)
-            transcript = run_channel_b(
-                chunks=chunks,
-                glossary_text=glossary_text,
-                duration_sec=duration_sec,
-                max_chunks=args.max_chunks,
-                show_notes=show_notes,
-                show_title=show.get("title", ""),
-                show_subtitle=show.get("subtitle", ""),
-                show_id=show_id,
-                content_style=show.get("content_style", "analytical"),
-                speaker_roster=speaker_roster,
-            )
+                for chunk in chunks:
+                    size_bytes = chunk.stat().st_size
+                    size_mb = size_bytes / (1024 * 1024)
+                    log("FFMPEG", f"  - {chunk.name}: {size_mb:.2f} MB ({size_bytes} bytes)", show_id=show_id)
+
+                log("FFMPEG", "[EPISODE_SUMMARY]", show_id=show_id)
+                log("FFMPEG", f"  guid: {guid}", show_id=show_id)
+                log("FFMPEG", f"  title: {title}", show_id=show_id)
+                log("FFMPEG", f"  pub_date: {pub_date}", show_id=show_id)
+                log("FFMPEG", f"  duration_sec: {duration_sec}", show_id=show_id)
+                log("FFMPEG", f"  audio_url: {audio_url}", show_id=show_id)
+                log("FFMPEG", f"  chunks_count: {len(chunks)}", show_id=show_id)
+
+                if args.dry_run:
+                    log("FFMPEG", "[DRY-RUN] Dry run enabled. Slicing verified. Skipping Gemini processing and atomic save.", show_id=show_id)
+                    return None
+
+                # [5. CHANNEL_B]
+                log("CH-B", "Calling Channel B for transcription and translation...", show_id=show_id)
+                transcript = run_channel_b(
+                    chunks=chunks,
+                    glossary_text=glossary_text,
+                    duration_sec=duration_sec,
+                    max_chunks=args.max_chunks,
+                    show_notes=show_notes,
+                    show_title=show.get("title", ""),
+                    show_subtitle=show.get("subtitle", ""),
+                    show_id=show_id,
+                    content_style=show.get("content_style", "analytical"),
+                    speaker_roster=speaker_roster,
+                )
 
             if not transcript:
                 raise RuntimeError(f"Channel B returned empty transcript for episode '{title}' ({guid}).")
@@ -626,7 +748,9 @@ def run_main_pipeline(args, config: dict, target_shows: list[dict]) -> tuple[int
         for entry in episodes_to_process:
             total_episodes_attempted += 1
             try:
-                process_episode(entry, args, show, glossary_text)
+                status = process_episode(entry, args, show, glossary_text)
+                if status == "deferred":
+                    total_episodes_attempted -= 1
             except Exception as e:
                 total_episodes_failed += 1
                 log("ERROR", f"Episode '{entry.get('title', 'Unknown')}' processing failed: {e}", show_id=show_id)

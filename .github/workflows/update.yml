@@ -59,9 +59,15 @@ jobs:
           python-version: '3.11'
           cache: 'pip'
 
-      - name: Install dependencies & ffmpeg
+      - name: Cache faster-whisper ASR model
+        uses: actions/cache@v4
+        with:
+          path: .cache/asr_models
+          key: asr-models-${{ vars.TAL_ASR_MODEL || 'base.en' }}-v1
+
+      - name: Install dependencies, faster-whisper & ffmpeg
         run: |
-          pip install -r requirements.txt
+          pip install -r requirements.txt faster-whisper
           command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
 
       - name: Run processing pipeline
@@ -80,6 +86,11 @@ jobs:
           CH_B_FREE_RPD: ${{ vars.CH_B_FREE_RPD }}
           CH_B_FREE_OVERFLOW_TO_PAID: ${{ vars.CH_B_FREE_OVERFLOW_TO_PAID }}
           CH_A_BG_TIMEOUT_SEC: ${{ vars.CH_A_BG_TIMEOUT_SEC }}
+          TAL_TRANSCRIPT_FIRST: ${{ vars.TAL_TRANSCRIPT_FIRST }}
+          TAL_TRANSCRIPT_WAIT_DAYS: ${{ vars.TAL_TRANSCRIPT_WAIT_DAYS }}
+          TAL_ASR_ALIGN: ${{ vars.TAL_ASR_ALIGN }}
+          TAL_ASR_MODEL: ${{ vars.TAL_ASR_MODEL }}
+          TAL_ASR_DEVICE: ${{ vars.TAL_ASR_DEVICE }}
           EVENT_NAME: ${{ github.event_name }}
           INPUT_SHOW: ${{ inputs.show }}
           INPUT_LIMIT: ${{ inputs.limit }}

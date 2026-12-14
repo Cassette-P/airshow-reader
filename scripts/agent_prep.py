@@ -53,6 +53,7 @@ from pipeline.models import (
     clamp_key_takeaways,
 )
 from pipeline.prompts import (
+    CHANNEL_B_TAIL_SEGMENTS,
     build_channel_a_system_instruction,
     build_channel_a_user_prompt,
     build_channel_b_system_instruction,
@@ -77,6 +78,14 @@ from pipeline.storage import (
     normalize_speaker,
     parse_mmss_to_sec,
     save_ch_b_cache,
+)
+from pipeline.tal_transcript import (
+    align_tal_segments_with_asr,
+    build_tal_segments_from_paragraphs,
+    build_tal_translate_batches,
+    build_tal_translate_system_prompt,
+    infer_speaker_name_hints,
+    parse_tal_transcript_html,
 )
 from validate_data import run_validation
 from realign_timeline import realign_saved_episode
@@ -265,11 +274,13 @@ def scrape_tal_archive_entry_by_number(ep_num: int, show_id: str = "tal") -> dic
     else:
         title = raw_title
 
-    # 3. Extract publication / original air date
+    # 3. Extract publication / original radio air date (prefer official radio air date over CMS draft time)
     pub_date = ""
     meta_pub = (
-        soup.find("meta", property="article:published_time")
+        soup.select_one("header .field-name-field-radio-air-date span.date-display-single")
+        or soup.select_one("article.node-episode .field-name-field-radio-air-date span.date-display-single")
         or soup.select_one(".field-name-field-radio-air-date span.date-display-single")
+        or soup.find("meta", property="article:published_time")
         or soup.select_one(".field-name-field-radio-air-date")
         or soup.find("span", class_="date-display-single")
         or soup.find("time")
@@ -608,7 +619,7 @@ def build_next_ch_b_user_prompt(work_dir: Path, chunk_index: int) -> str:
 
     observed_speakers: list[str] = []
     seen_spk: set[str] = set()
-    prev_tail: list[dict] = []
+    all_prev_segs: list[dict] = []
 
     for i in range(chunk_index):
         out_p = Path(chunks[i]["output_json_path"])
@@ -621,15 +632,13 @@ def build_next_ch_b_user_prompt(work_dir: Path, chunk_index: int) -> str:
             if norm_s and norm_s not in seen_spk:
                 seen_spk.add(norm_s)
                 observed_speakers.append(norm_s)
-        if i == chunk_index - 1 and segs:
-            prev_tail = [
-                {
-                    "speaker": normalize_speaker(s.get("speaker", "")),
-                    "en": str(s.get("en", "")).strip(),
-                    "zh": str(s.get("zh", "")).strip(),
-                }
-                for s in segs[-2:]
-            ]
+            all_prev_segs.append({
+                "speaker": norm_s,
+                "en": str(s.get("en", "")).strip(),
+                "zh": str(s.get("zh", "")).strip(),
+            })
+
+    prev_tail = all_prev_segs[-CHANNEL_B_TAIL_SEGMENTS:] if all_prev_segs else []
 
     return build_channel_b_user_prompt(
         chunk_index=chunk_index,
@@ -812,6 +821,447 @@ def cmd_merge_ch_b(args) -> None:
     merge_ch_b_chunks(work_dir)
 
 
+def fetch_tal_transcript_html(episode_number: int, show_id: str = "tal") -> bytes:
+    """Fetch raw official TAL transcript HTML; raise loudly if unpublished (no silent audio fallback)."""
+    transcript_url = f"https://www.thisamericanlife.org/{episode_number}/transcript"
+    log("TAL-TX", f"Fetching official transcript HTML from {transcript_url}...", show_id=show_id)
+    resp = requests.get(transcript_url, headers=DEFAULT_HEADERS, timeout=25)
+    if resp.status_code != 200:
+        raise RuntimeError(
+            f"TAL #{episode_number} official transcript is not available yet "
+            f"(HTTP {resp.status_code} at {transcript_url}). "
+            "Refusing to fall back to audio transcription; retry later or use GitHub Actions API pipeline."
+        )
+    return resp.content
+
+
+def _align_tal_segments_with_local_asr(
+    segments: list[dict[str, Any]],
+    guid: str,
+    audio_url: str,
+    duration_sec: int,
+    local_audio: Path,
+    asr_model: str = "base.en",
+    asr_device: str = "auto",
+    force_asr: bool = False,
+) -> tuple[bool, str, dict[str, Any]]:
+    """Calibrate split TAL segment timestamps against local faster-whisper word-level ASR."""
+    return align_tal_segments_with_asr(
+        segments=segments,
+        guid=guid,
+        audio_url=audio_url,
+        duration_sec=duration_sec,
+        local_audio=local_audio,
+        asr_model=asr_model,
+        asr_device=asr_device,
+        force_asr=force_asr,
+    )
+
+
+def cmd_prep_tal(args, config: dict) -> Path:
+    """Prepare a TAL episode in Transcript-First Mode (official HTML -> split -> local ASR align -> pure-text batches)."""
+    ensure_tools_in_path()
+    show = get_show_config(config, "tal")
+    show_id = "tal"
+    glossary_text = load_glossary_for_show(show)
+
+    entries: list = []
+    if getattr(args, "tal_ep", None) is not None:
+        try:
+            entries = fetch_rss(show["rss_url"], show_id=show_id).entries
+        except Exception as e:
+            log("WARN", f"[TAL-TX] RSS fetch failed ({e}); scraping archive directly for TAL #{args.tal_ep}.", show_id=show_id)
+    else:
+        entries = fetch_rss(show["rss_url"], show_id=show_id).entries
+
+    entry = select_rss_entry(entries, show=show, args=args)
+
+    guid = get_entry_guid(entry)
+    safe_guid = make_safe_guid(guid)
+    title = entry.get("title", "Untitled Episode")
+    pub_date = get_entry_pub_date(entry)
+    audio_url = get_entry_audio_url(entry)
+    show_notes = get_entry_show_notes(entry, max_chars=3000)
+
+    work_dir = get_work_dir(show_id, guid)
+    manifest_path = work_dir / "manifest.json"
+    batches_dir = work_dir / "batches"
+    batches_out_dir = work_dir / "batches_out"
+
+    if manifest_path.exists() and not args.force:
+        try:
+            existing_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            expected_batches = existing_manifest.get("batches", [])
+            if (
+                existing_manifest.get("mode") == "tal_transcript_first"
+                and expected_batches
+                and all(Path(b["input_json_path"]).exists() for b in expected_batches)
+                and (work_dir / "tal_segments.json").exists()
+            ):
+                log(
+                    "PREP-TAL",
+                    f"Reusing existing TAL Transcript-First workspace at {work_dir} ({len(expected_batches)} batches).",
+                    show_id=show_id,
+                )
+                print(f"WORK_DIR={work_dir}")
+                print(f"BATCH_COUNT={len(expected_batches)}")
+                return work_dir
+        except Exception:
+            pass
+
+    from pipeline.hooks_tal import hook_tal_preprocess
+
+    tal_data = hook_tal_preprocess(entry, show)
+    if tal_data.get("audio_url"):
+        audio_url = tal_data["audio_url"]
+    if tal_data.get("show_notes"):
+        show_notes = tal_data["show_notes"]
+    speaker_roster = tal_data.get("speaker_roster", [])
+    parsed_acts = tal_data.get("parsed_acts", [])
+    tal_ep_num = tal_data.get("episode_number")
+
+    if tal_ep_num is None:
+        raise RuntimeError(f"Could not determine TAL episode number for '{title}' ({guid}).")
+    if not audio_url:
+        raise RuntimeError(f"TAL episode '{title}' ({guid}) has no valid audio URL.")
+
+    # 1. Fetch & parse official transcript HTML (fail loudly if unpublished)
+    html_bytes = fetch_tal_transcript_html(tal_ep_num, show_id=show_id)
+    paragraphs = parse_tal_transcript_html(html_bytes, parsed_acts=parsed_acts)
+    if not paragraphs:
+        raise RuntimeError(
+            f"TAL #{tal_ep_num} official transcript page had 0 usable spoken paragraphs. "
+            "Refusing to fall back to audio transcription; retry later or use GitHub Actions API pipeline."
+        )
+
+    work_dir.mkdir(parents=True, exist_ok=True)
+    if args.force and batches_dir.exists():
+        shutil.rmtree(batches_dir, ignore_errors=True)
+    batches_dir.mkdir(parents=True, exist_ok=True)
+    batches_out_dir.mkdir(parents=True, exist_ok=True)
+
+    # 2. Download ad-free archive MP3 and probe exact duration
+    original_audio = work_dir / "original.mp3"
+    if not original_audio.exists() or original_audio.stat().st_size == 0 or args.force:
+        download_audio_file(audio_url, original_audio, show_id=show_id)
+    duration_sec = get_audio_duration_sec(original_audio, show_id=show_id)
+
+    # 3. Clean & smart-split paragraphs into <= 55-word semantic segments
+    segments = build_tal_segments_from_paragraphs(
+        paragraphs,
+        duration_sec=duration_sec,
+        max_words=args.max_words,
+    )
+    if not segments:
+        raise RuntimeError(f"TAL #{tal_ep_num} produced 0 segments after cleaning/splitting.")
+
+    # 4. Calibrate split segment timestamps locally with faster-whisper (zero cloud API)
+    timeline_aligned = False
+    timeline_source = "tal_official_interp"
+    timeline_stats: dict[str, Any] = {}
+    if not args.skip_asr:
+        timeline_aligned, timeline_source, timeline_stats = _align_tal_segments_with_local_asr(
+            segments=segments,
+            guid=guid,
+            audio_url=audio_url,
+            duration_sec=duration_sec,
+            local_audio=original_audio,
+            asr_model=args.asr_model,
+            asr_device=args.asr_device,
+            force_asr=args.force_asr,
+        )
+
+    # 5. Export authoritative segments + lean translation prompt + pure-text batches + Ch-A prompts/schema
+    tal_segments_path = work_dir / "tal_segments.json"
+    tal_segments_path.write_text(json.dumps(segments, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    observed_speakers = [s["speaker"] for s in segments]
+    full_en_text = "\n".join(s["en"] for s in segments)
+    speaker_hints = infer_speaker_name_hints(
+        observed_speakers,
+        show_notes=show_notes,
+        glossary_text=glossary_text,
+        transcript_text=full_en_text,
+    )
+    translate_sys = build_tal_translate_system_prompt(
+        show_title=show.get("title", ""),
+        show_subtitle=show.get("subtitle", ""),
+        glossary_text=glossary_text,
+        show_notes=show_notes,
+        speaker_hints=speaker_hints,
+    )
+    translate_sys_path = work_dir / "translate_system_prompt.txt"
+    translate_sys_path.write_text(translate_sys, encoding="utf-8")
+
+    ch_a_sys = build_channel_a_system_instruction(
+        show_title=show.get("title", ""),
+        show_subtitle=show.get("subtitle", ""),
+        glossary_text=glossary_text,
+        show_notes=show_notes,
+        content_style=show.get("content_style", "narrative"),
+    )
+    ch_a_sys_path = work_dir / "ch_a_system_prompt.txt"
+    ch_a_sys_path.write_text(ch_a_sys, encoding="utf-8")
+
+    ch_a_schema_path = work_dir / "ch_a_schema.json"
+    ch_a_schema_path.write_text(
+        json.dumps(ChannelAOutput.model_json_schema(), ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    raw_batches = build_tal_translate_batches(
+        segments,
+        target_words_per_batch=args.batch_words,
+        max_batches=args.max_batches,
+    )
+    batches_meta = []
+    for idx, items in enumerate(raw_batches):
+        in_path = batches_dir / f"batch_{idx:03d}.json"
+        out_path = batches_out_dir / f"batch_{idx:03d}.json"
+        in_path.write_text(
+            json.dumps({"batch_index": idx, "items": items}, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        batches_meta.append({
+            "index": idx,
+            "name": in_path.name,
+            "input_json_path": str(in_path.resolve()),
+            "output_json_path": str(out_path.resolve()),
+            "segment_count": len(items),
+            "first_id": items[0]["id"],
+            "last_id": items[-1]["id"],
+            "word_count": sum(len(it["en"].split()) for it in items),
+        })
+
+    manifest = {
+        "schema_version": "2.0",
+        "mode": "tal_transcript_first",
+        "show_id": show_id,
+        "show_title": show.get("title", ""),
+        "show_subtitle": show.get("subtitle", ""),
+        "content_style": show.get("content_style", "narrative"),
+        "episode_number": tal_ep_num,
+        "guid": guid,
+        "safe_guid": safe_guid,
+        "title": title,
+        "pub_date": pub_date,
+        "duration_sec": duration_sec,
+        "audio_url": audio_url,
+        "chunk_sec": 0,
+        "show_notes": show_notes,
+        "speaker_roster": speaker_roster,
+        "speaker_hints": [{"short": s, "full": f} for s, f in speaker_hints],
+        "paragraph_count": len(paragraphs),
+        "segment_count": len(segments),
+        "timeline_aligned": timeline_aligned,
+        "timeline_source": timeline_source,
+        "timeline_stats": timeline_stats,
+        "tal_segments_path": str(tal_segments_path.resolve()),
+        "translate_system_prompt_path": str(translate_sys_path.resolve()),
+        "ch_a_system_prompt_path": str(ch_a_sys_path.resolve()),
+        "ch_a_schema_path": str(ch_a_schema_path.resolve()),
+        "ch_a_output_path": str((work_dir / "ch_a.json").resolve()),
+        "ch_a_user_prompt_path": str((work_dir / "ch_a_user_prompt.txt").resolve()),
+        "batches": batches_meta,
+    }
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    log(
+        "PREP-TAL",
+        f"Prepared TAL #{tal_ep_num} '{title}' ({duration_sec}s, {len(paragraphs)} paras -> {len(segments)} segs, "
+        f"{len(batches_meta)} text batches, timeline={timeline_source}) at {work_dir}",
+        show_id=show_id,
+    )
+    print(f"WORK_DIR={work_dir}")
+    print(f"BATCH_COUNT={len(batches_meta)}")
+    return work_dir
+
+
+def cmd_prep_tal_many(args, config: dict) -> None:
+    """Prepare multiple TAL episodes in Transcript-First Mode."""
+    work_dirs: list[str] = []
+    for idx, raw_spec in enumerate(args.targets, 1):
+        spec = raw_spec.strip()
+        if ":" in spec:
+            prefix, target = spec.split(":", 1)
+            if prefix.strip().lower() != "tal":
+                raise ValueError(f"prep-tal-many only supports 'tal' targets, got '{raw_spec}'.")
+            spec = target.strip()
+        log("PREP-TAL-MANY", f"=== [{idx}/{len(args.targets)}] Preparing TAL target '{spec}' ===", show_id="tal")
+        sub_args = argparse.Namespace(
+            show="tal",
+            guid="",
+            tal_ep=None,
+            latest=False,
+            max_words=args.max_words,
+            batch_words=args.batch_words,
+            max_batches=args.max_batches,
+            skip_asr=args.skip_asr,
+            asr_model=args.asr_model,
+            asr_device=args.asr_device,
+            force_asr=args.force_asr,
+            force=args.force,
+        )
+        if spec.lower() == "latest":
+            sub_args.latest = True
+        elif re.fullmatch(r"(?:ep)?\d+", spec, flags=re.I):
+            sub_args.tal_ep = int(re.sub(r"^ep", "", spec, flags=re.I))
+        else:
+            sub_args.guid = spec
+        wd = cmd_prep_tal(sub_args, config)
+        work_dirs.append(str(wd))
+    print("PREPARED_WORK_DIRS_JSON=" + json.dumps(work_dirs, ensure_ascii=False))
+
+
+def merge_tal_batches(work_dir: Path) -> list[dict]:
+    """Validate and stitch pure-text TAL translation batches onto authoritative tal_segments.json.
+
+    Deterministic hard checks only (missing files, invalid JSON, id mismatch, empty zh).
+    Zero LLM audit and zero noisy soft warnings.
+    """
+    manifest_path = work_dir / "manifest.json"
+    if not manifest_path.exists():
+        raise FileNotFoundError(f"manifest.json not found in {work_dir}")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if manifest.get("mode") != "tal_transcript_first":
+        raise ValueError(f"Workspace {work_dir.name} is not in tal_transcript_first mode (got {manifest.get('mode')!r}).")
+
+    show_id = manifest["show_id"]
+    guid = manifest["guid"]
+    title = manifest["title"]
+    show_title = manifest["show_title"]
+    duration_sec = int(manifest["duration_sec"])
+    chunk_sec = int(manifest.get("chunk_sec", 0))
+    audio_url = manifest["audio_url"]
+    batches = manifest.get("batches", [])
+    seg_path = Path(manifest["tal_segments_path"])
+
+    if not seg_path.exists():
+        raise FileNotFoundError(f"Authoritative tal_segments.json not found at {seg_path}")
+    if not batches:
+        raise RuntimeError(f"No translation batches listed in {manifest_path}")
+
+    missing_files = [b["output_json_path"] for b in batches if not Path(b["output_json_path"]).exists()]
+    if missing_files:
+        raise FileNotFoundError(
+            f"Missing {len(missing_files)}/{len(batches)} TAL translation batch output(s), first missing: {missing_files[0]}"
+        )
+
+    base_segments: list[dict] = json.loads(seg_path.read_text(encoding="utf-8"))
+    translated_by_id: dict[int, tuple[str, str]] = {}
+    hard_errors: list[str] = []
+
+    for b in batches:
+        name = b["name"]
+        in_data = json.loads(Path(b["input_json_path"]).read_text(encoding="utf-8"))
+        expected_ids = [int(it["id"]) for it in in_data.get("items", [])]
+        expected_set = set(expected_ids)
+
+        out_path = Path(b["output_json_path"])
+        try:
+            raw_out = json.loads(out_path.read_text(encoding="utf-8"))
+        except Exception as e:
+            hard_errors.append(f"{name}: invalid JSON ({e})")
+            continue
+
+        if isinstance(raw_out, dict) and isinstance(raw_out.get("items"), list):
+            items = raw_out["items"]
+        elif isinstance(raw_out, list):
+            items = raw_out
+        else:
+            hard_errors.append(f"{name}: expected JSON object with 'items' list")
+            continue
+
+        seen_in_batch: set[int] = set()
+        batch_bad = 0
+        for row_idx, row in enumerate(items):
+            if not isinstance(row, dict):
+                hard_errors.append(f"{name}#{row_idx}: item is not an object")
+                batch_bad += 1
+                continue
+            try:
+                seg_id = int(row["id"])
+            except Exception:
+                hard_errors.append(f"{name}#{row_idx}: missing/invalid integer 'id'")
+                batch_bad += 1
+                continue
+            zh = str(row.get("zh") or "").strip()
+            if not zh:
+                hard_errors.append(f"{name} (id={seg_id}): empty 'zh' translation")
+                batch_bad += 1
+                continue
+            if seg_id in seen_in_batch:
+                hard_errors.append(f"{name} (id={seg_id}): duplicate 'id'")
+                batch_bad += 1
+                continue
+            seen_in_batch.add(seg_id)
+            spk = str(row.get("speaker") or "").strip()
+            translated_by_id[seg_id] = (spk, zh)
+
+        missing_ids = sorted(expected_set - seen_in_batch)
+        extra_ids = sorted(seen_in_batch - expected_set)
+        if missing_ids:
+            hard_errors.append(f"{name}: missing {len(missing_ids)} id(s), e.g. {missing_ids[:10]}")
+        if extra_ids:
+            hard_errors.append(f"{name}: unexpected extra id(s), e.g. {extra_ids[:10]}")
+
+    if hard_errors:
+        raise ValueError("TAL translation merge failed:\n  - " + "\n  - ".join(hard_errors[:20]))
+
+    final_transcript: list[dict] = []
+    prev_start_sec = 0
+    for seg in base_segments:
+        seg_id = int(seg["id"])
+        spk_override, zh = translated_by_id[seg_id]
+        speaker = normalize_speaker(spk_override) if spk_override else normalize_speaker(seg["speaker"])
+        st = max(prev_start_sec, min(int(seg["start_sec"]), duration_sec))
+        prev_start_sec = st
+        final_transcript.append({
+            "id": seg_id,
+            "start_sec": st,
+            "speaker": speaker,
+            "en": str(seg["en"]).strip(),
+            "zh": zh,
+        })
+
+    save_ch_b_cache(
+        show_id=show_id,
+        guid=guid,
+        chunk_sec=chunk_sec,
+        duration_sec=duration_sec,
+        audio_url=audio_url,
+        transcript=final_transcript,
+    )
+
+    tx_lines = [
+        f"[{format_sec_to_mmss(item['start_sec'])}] {item['speaker']}: {item['en']}"
+        for item in final_transcript
+    ]
+    ch_a_user_prompt = build_channel_a_user_prompt(
+        title=title,
+        show_title=show_title,
+        duration_sec=duration_sec,
+        transcript_text="\n".join(tx_lines),
+    )
+    ch_a_prompt_path = Path(manifest["ch_a_user_prompt_path"])
+    ch_a_prompt_path.write_text(ch_a_user_prompt, encoding="utf-8")
+
+    log(
+        "MERGE-TAL",
+        f"Merged {len(batches)} translation batches -> {len(final_transcript)} segments; "
+        f"wrote {ch_a_prompt_path.name} ({len(ch_a_user_prompt)} chars).",
+        show_id=show_id,
+    )
+    return final_transcript
+
+
+def cmd_merge_tal(args) -> None:
+    """CLI handler for merge-tal."""
+    work_dir = resolve_work_dir_from_args(args)
+    merge_tal_batches(work_dir)
+
+
 def finalize_episode(
     work_dir: Path,
     config: dict,
@@ -832,12 +1282,16 @@ def finalize_episode(
     guid = manifest["guid"]
     safe_guid = manifest["safe_guid"]
     duration_sec = int(manifest["duration_sec"])
-    chunk_sec = int(manifest["chunk_sec"])
+    chunk_sec = int(manifest.get("chunk_sec", 0))
     show_notes = manifest.get("show_notes", "")
+    is_tal_tx_first = manifest.get("mode") == "tal_transcript_first"
 
     cached_ch_b = load_ch_b_cache(show_id, guid, chunk_sec)
     if cached_ch_b:
         transcript = cached_ch_b["transcript"]
+    elif is_tal_tx_first:
+        log("FINALIZE", "Channel B cache not found; auto-merging TAL translation batches first...", show_id=show_id)
+        transcript = merge_tal_batches(work_dir)
     else:
         log("FINALIZE", "Channel B cache not found; auto-merging ch_b_chunks first...", show_id=show_id)
         transcript = merge_ch_b_chunks(work_dir)
@@ -879,11 +1333,18 @@ def finalize_episode(
     delete_ch_b_cache(show_id, guid)
 
     if realign:
-        # Inline-audio transcription gets text right but start_sec drifts; re-derive times from the
-        # official TAL transcript or local ASR (reuses the still-present original.mp3; no cloud API).
-        done = realign_saved_episode(show, guid=guid, safe_guid=safe_guid, local_audio=work_dir / "original.mp3")
-        if not done:
-            log("WARN", "Timeline NOT realigned (see warning above); run scripts/realign_timeline.py later.", show_id=show_id)
+        if is_tal_tx_first and manifest.get("timeline_aligned"):
+            log(
+                "FINALIZE",
+                f"Preserving pre-calibrated local ASR timeline ({manifest.get('timeline_source', 'asr')}) from prep-tal.",
+                show_id=show_id,
+            )
+        else:
+            # Inline-audio transcription gets text right but start_sec drifts; re-derive times from the
+            # official TAL transcript or local ASR (reuses the still-present original.mp3; no cloud API).
+            done = realign_saved_episode(show, guid=guid, safe_guid=safe_guid, local_audio=work_dir / "original.mp3")
+            if not done:
+                log("WARN", "Timeline NOT realigned (see warning above); run scripts/realign_timeline.py later.", show_id=show_id)
 
     ep_path = DOCS_DATA_DIR / show_id / "episodes" / f"{safe_guid}.json"
 
@@ -1083,6 +1544,41 @@ def build_parser() -> argparse.ArgumentParser:
     p_rl = sub.add_parser("resolve-links", help="Resolve external verified links in-place for finalized work_dirs")
     p_rl.add_argument("work_dirs", nargs="+", help="Paths to prepared work directories")
 
+    # 9. prep-tal (Transcript-First Mode for This American Life)
+    p_pt = sub.add_parser(
+        "prep-tal",
+        help="TAL Transcript-First prep: scrape official transcript -> split -> local ASR align -> pure-text batches",
+    )
+    p_pt.add_argument("--tal-ep", type=int, default=None, help="TAL episode number (e.g. 585; scrapes archive if not in RSS)")
+    p_pt.add_argument("--guid", type=str, default="", help="TAL episode GUID, safe_guid, or unique title substring")
+    p_pt.add_argument("--latest", action="store_true", default=False, help="Select the newest unhandled TAL episode in RSS")
+    p_pt.add_argument("--max-words", type=int, default=55, help="Max English words per split segment (default: 55)")
+    p_pt.add_argument("--batch-words", type=int, default=3000, help="Target English words per translation batch (default: 3000)")
+    p_pt.add_argument("--max-batches", type=int, default=5, help="Max parallel translation batches per episode (default: 5)")
+    p_pt.add_argument("--skip-asr", action="store_true", default=False, help="Skip local faster-whisper timeline calibration")
+    p_pt.add_argument("--asr-model", type=str, default="base.en", help="Local faster-whisper model name (default: base.en)")
+    p_pt.add_argument("--asr-device", type=str, default="auto", choices=["auto", "cuda", "cpu"], help="Local ASR device (default: auto)")
+    p_pt.add_argument("--force-asr", action="store_true", default=False, help="Ignore cached ASR words and re-run local ASR")
+    p_pt.add_argument("--force", action="store_true", default=False, help="Force re-download and re-build workspace")
+
+    # 10. prep-tal-many
+    p_ptm = sub.add_parser("prep-tal-many", help="Prepare multiple TAL targets (e.g. 585 436 latest) in Transcript-First Mode")
+    p_ptm.add_argument("targets", nargs="+", help="TAL episode numbers, 'latest', or 'tal:<num>' specs")
+    p_ptm.add_argument("--max-words", type=int, default=55, help="Max English words per split segment (default: 55)")
+    p_ptm.add_argument("--batch-words", type=int, default=3000, help="Target English words per translation batch (default: 3000)")
+    p_ptm.add_argument("--max-batches", type=int, default=5, help="Max parallel translation batches per episode (default: 5)")
+    p_ptm.add_argument("--skip-asr", action="store_true", default=False, help="Skip local faster-whisper timeline calibration")
+    p_ptm.add_argument("--asr-model", type=str, default="base.en", help="Local faster-whisper model name (default: base.en)")
+    p_ptm.add_argument("--asr-device", type=str, default="auto", choices=["auto", "cuda", "cpu"], help="Local ASR device (default: auto)")
+    p_ptm.add_argument("--force-asr", action="store_true", default=False, help="Ignore cached ASR words and re-run local ASR")
+    p_ptm.add_argument("--force", action="store_true", default=False, help="Force re-download and re-build workspaces")
+
+    # 11. merge-tal
+    p_mt = sub.add_parser("merge-tal", help="Validate & merge TAL translation batch outputs onto tal_segments.json")
+    p_mt.add_argument("--work-dir", type=str, default="", help="Path to .cache/agent_prep/tal__<guid>")
+    p_mt.add_argument("--show", type=str, default="tal", help="Show ID (default: tal)")
+    p_mt.add_argument("--guid", type=str, default="", help="Episode GUID or substring (if --work-dir omitted)")
+
     return parser
 
 
@@ -1106,6 +1602,12 @@ def main() -> None:
         cmd_prompt_ch_b(args)
     elif args.subcommand == "merge-ch-b":
         cmd_merge_ch_b(args)
+    elif args.subcommand == "prep-tal":
+        cmd_prep_tal(args, config)
+    elif args.subcommand == "prep-tal-many":
+        cmd_prep_tal_many(args, config)
+    elif args.subcommand == "merge-tal":
+        cmd_merge_tal(args)
     elif args.subcommand == "finalize":
         cmd_finalize(args, config)
     elif args.subcommand == "finalize-many":
