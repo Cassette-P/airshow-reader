@@ -516,7 +516,6 @@ def run_enrichment_pipeline(args, config: dict) -> None:
                     system_instruction=system_instruction,
                     response_schema=EnrichmentResponse,
                     stage="ENRICH",
-                    temperature=0.2,
                     thinking_level=enrich_thinking_level,
                     show_id=show_id,
                     client_factory=lambda: create_genai_client(api_key=api_key),

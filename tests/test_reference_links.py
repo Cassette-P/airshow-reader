@@ -50,7 +50,7 @@ class TestChannelBUpgrade(unittest.TestCase):
     def test_ch_b_pool_defaults_to_gemini_4_hydrogen(self):
         self.assertEqual(
             DEFAULT_CH_B_POOL,
-            ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite"],
+            ["gemini-4-hydrogen", "gemini-helium", "gemini-3.8-flash", "gemini-3.5-flash-lite"],
         )
 
 

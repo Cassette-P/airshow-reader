@@ -16,6 +16,7 @@ from pipeline.config import (
     _format_level,
     get_ch_a_model_pool,
     get_ch_b_api_keys,
+    get_ch_b_free_cascade_models,
     get_ch_b_free_rpd,
     get_ch_b_free_rpm,
     get_ch_b_model_pool,
@@ -305,19 +306,59 @@ class ChannelBQuotaState:
     def reset(self) -> None:
         self.rate_limiter: Optional[SlidingWindowRateLimiter] = None
         self.rate_limiter_rpm: int = -1
+        self._model_rate_limiters: dict[str, tuple[int, SlidingWindowRateLimiter]] = {}
         self.free_rpd_used: dict[str, int] = {}
         self.free_rpd_exhausted_models: set[str] = set()
         self.consecutive_503_chunks: dict[str, int] = {}
         self.free_503_tripped_models: set[str] = set()
         self.free_key_disabled: bool = False
 
-    def get_rate_limiter(self, rpm: int) -> Optional[SlidingWindowRateLimiter]:
+    def get_rate_limiter(self, rpm: int, model: str = "") -> Optional[SlidingWindowRateLimiter]:
         if rpm <= 0:
             return None
+        if model:
+            entry = self._model_rate_limiters.get(model)
+            if entry is None or entry[0] != rpm:
+                limiter = SlidingWindowRateLimiter(max_requests=rpm)
+                self._model_rate_limiters[model] = (rpm, limiter)
+                return limiter
+            return entry[1]
         if self.rate_limiter is None or self.rate_limiter_rpm != rpm:
             self.rate_limiter = SlidingWindowRateLimiter(max_requests=rpm)
             self.rate_limiter_rpm = rpm
         return self.rate_limiter
+
+    def get_eligible_free_models(self, models: list[str], rpd_budget: int) -> tuple[list[str], list[str]]:
+        """Return (eligible_models, skipped_reasons) in priority order."""
+        if self.free_key_disabled:
+            return [], ["free_key_disabled"]
+        eligible: list[str] = []
+        reasons: list[str] = []
+        for m in models:
+            ok, reason = self.can_use_free_for_model(m, rpd_budget)
+            if ok:
+                eligible.append(m)
+            else:
+                reasons.append(f"{m}:{reason}")
+        return eligible, reasons
+
+    def format_free_rpd_summary(self, models: list[str], rpd_budget: int) -> str:
+        """Format per-model and combined Free Tier RPD usage summary for logging."""
+        parts: list[str] = []
+        total_used = 0
+        for m in models:
+            used = self.free_rpd_used.get(m, 0)
+            total_used += used
+            if rpd_budget > 0:
+                parts.append(f"{m}={used}/{rpd_budget}")
+            else:
+                parts.append(f"{m}={used}")
+        if len(models) > 1:
+            if rpd_budget > 0:
+                parts.append(f"total={total_used}/{rpd_budget * len(models)}")
+            else:
+                parts.append(f"total={total_used}")
+        return ", ".join(parts)
 
     def can_use_free_for_model(self, model: str, rpd_budget: int) -> tuple[bool, str]:
         if self.free_key_disabled:
@@ -444,7 +485,6 @@ def generate_structured_with_retry(
     system_instruction: str,
     response_schema: type[BaseModel],
     stage: str = "GENAI",
-    temperature: float = 0.2,
     max_retries: int = 5,
     thinking_level: Optional[str] = None,
     thinking_level_resolver: Optional[Callable[[str], Optional[str]]] = None,
@@ -501,7 +541,6 @@ def generate_structured_with_retry(
                         "system_instruction": system_instruction,
                         "response_mime_type": "application/json",
                         "response_schema": response_schema,
-                        "temperature": temperature,
                     }
                     if max_output_tokens is not None:
                         config_kwargs["max_output_tokens"] = max_output_tokens
@@ -710,7 +749,6 @@ def generate_channel_a_structured_with_retry(
     user_prompt: str = "",
     system_instruction: str = "",
     response_schema: Optional[type[BaseModel]] = None,
-    temperature: float = 0.2,
     max_retries: int = 5,
     thinking_level_resolver: Optional[Callable[[str], Optional[str]]] = None,
     show_id: str = "",
@@ -781,7 +819,6 @@ def generate_channel_a_structured_with_retry(
                         )
                         gen_config: dict[str, object] = {
                             "max_output_tokens": 65536,
-                            "temperature": temperature,
                         }
                         if current_thinking_level:
                             gen_config["thinking_level"] = current_thinking_level
@@ -985,7 +1022,6 @@ def generate_channel_a_structured_with_retry(
                             "system_instruction": system_instruction,
                             "response_mime_type": "application/json",
                             "response_schema": response_schema,
-                            "temperature": temperature,
                             "max_output_tokens": 65536,
                         }
                         if current_thinking_level:
@@ -1228,7 +1264,6 @@ def _transcribe_single_chunk(
             system_instruction=system_instruction,
             response_schema=ChannelBOutput,
             stage="CH-B",
-            temperature=0.2,
             max_retries=max_retries,
             thinking_level=thinking_level,
             show_id=show_id,
@@ -1247,6 +1282,157 @@ def _transcribe_single_chunk(
             log("CH-B", f"{tier_prefix}Warning: Failed to delete cloud file {uploaded.name}: {del_err}", show_id=show_id)
 
 
+def _transcribe_single_chunk_free_cascade(
+    client: genai.Client,
+    api_key: str,
+    chunk_path: Path,
+    candidate_models: list[str],
+    system_instruction: str,
+    thinking_level: str,
+    free_rpm: int,
+    free_rpd_budget: int,
+    show_id: str = "",
+    max_retries: int = 3,
+    user_prompt: str = CHANNEL_B_USER_PROMPT,
+) -> tuple[Optional[ChannelBOutput], Optional[str]]:
+    """Upload one audio chunk ONCE to Free Tier File API and cascade across same-tier Free models.
+
+    Reuses the uploaded Free Tier cloud file across candidate models (e.g. gemini-4-hydrogen -> gemini-helium)
+    so RPD exhaustion or 503 fallback inside the Free Tier requires zero duplicate audio uploads.
+    Returns (parsed_resp, model_used) on success, or (None, None) when all Free candidates fail.
+    """
+    log("CH-B", f"[FREE] Uploading {chunk_path.name} to Gemini File API...", show_id=show_id)
+    uploaded = None
+    for up_attempt in range(1, 4):
+        try:
+            uploaded = client.files.upload(file=str(chunk_path))
+            break
+        except Exception as up_err:
+            if is_api_key_auth_error(up_err):
+                CH_B_QUOTA_STATE.mark_free_rpd_exhausted(candidate_models[0], disable_key=True)
+                log(
+                    "WARN",
+                    f"[FREE] Upload authentication/access error ({up_err}). Disabling Free Tier key for this run...",
+                    show_id=show_id,
+                )
+                return None, None
+            if up_attempt == 3:
+                log(
+                    "WARN",
+                    f"[FREE] Upload failed after 3 attempts for {chunk_path.name} ({up_err}). Falling back to Paid Tier...",
+                    show_id=show_id,
+                )
+                return None, None
+            log("CH-B", f"[FREE] Upload attempt {up_attempt} failed: {up_err}. Retrying in 5s...", show_id=show_id)
+            time.sleep(5)
+
+    log("CH-B", f"[FREE] Uploaded cloud file: {uploaded.name}. Polling for ACTIVE state...", show_id=show_id)
+    try:
+        file_info = client.files.get(name=uploaded.name)
+        while not str(file_info.state).endswith("ACTIVE"):
+            if str(file_info.state).endswith("FAILED"):
+                raise RuntimeError(f"Cloud file {uploaded.name} entered FAILED state.")
+            time.sleep(2)
+            file_info = client.files.get(name=uploaded.name)
+        log("CH-B", f"[FREE] Cloud file {uploaded.name} is ACTIVE.", show_id=show_id)
+
+        contents = [file_info, user_prompt]
+
+        for c_idx, candidate_model in enumerate(candidate_models):
+            if CH_B_QUOTA_STATE.free_key_disabled:
+                break
+            has_next_free = c_idx < len(candidate_models) - 1
+            next_target_desc = (
+                f"cascading on same Free upload to '{candidate_models[c_idx + 1]}'"
+                if has_next_free
+                else "overflowing to Paid Tier key"
+            )
+            limiter = CH_B_QUOTA_STATE.get_rate_limiter(free_rpm, model=candidate_model)
+            try:
+                parsed_resp = generate_structured_with_retry(
+                    client=client,
+                    model_pool=[candidate_model],
+                    contents=contents,
+                    system_instruction=system_instruction,
+                    response_schema=ChannelBOutput,
+                    stage="CH-B",
+                    max_retries=max_retries,
+                    thinking_level=thinking_level,
+                    show_id=show_id,
+                    client_factory=lambda: create_genai_client(api_key=api_key),
+                    max_output_tokens=32768,
+                    rate_limiter=limiter,
+                    fail_fast_on_rpd=True,
+                    is_free_tier=True,
+                    usage_tier_tag="free",
+                )
+                used_now = CH_B_QUOTA_STATE.record_free_success(candidate_model)
+                budget_desc = f"{used_now}/{free_rpd_budget}" if free_rpd_budget > 0 else str(used_now)
+                log(
+                    "CH-B",
+                    f"Free Tier chunk succeeded on '{candidate_model}' "
+                    f"(Free RPD used this run for '{candidate_model}': {budget_desc}).",
+                    show_id=show_id,
+                )
+                return parsed_resp, candidate_model
+            except QuotaExhaustedRPDError as q_err:
+                CH_B_QUOTA_STATE.mark_free_rpd_exhausted(candidate_model, disable_key=q_err.auth_error)
+                if q_err.auth_error:
+                    log(
+                        "WARN",
+                        f"Free Tier key auth/access failed on '{candidate_model}' ({q_err}). "
+                        f"Disabling Free Tier key and overflowing to Paid Tier...",
+                        show_id=show_id,
+                    )
+                    break
+                log(
+                    "WARN",
+                    f"Free Tier RPD exhausted/unavailable for '{candidate_model}' ({q_err}); {next_target_desc}...",
+                    show_id=show_id,
+                )
+            except Exception as free_err:
+                if is_service_unavailable_error(free_err):
+                    consec_503, tripped = CH_B_QUOTA_STATE.record_free_503_chunk_failure(
+                        candidate_model, threshold=2
+                    )
+                    if tripped:
+                        log(
+                            "WARN",
+                            f"Free Tier hit {consec_503} consecutive 503 UNAVAILABLE chunk failures on '{candidate_model}'. "
+                            f"Tripping Free Tier 503 circuit breaker for '{candidate_model}'; {next_target_desc}...",
+                            show_id=show_id,
+                        )
+                    else:
+                        log(
+                            "WARN",
+                            f"Free Tier 503 UNAVAILABLE on chunk '{chunk_path.name}' with '{candidate_model}' "
+                            f"(consecutive 503 chunks: {consec_503}/2; {free_err}); {next_target_desc}...",
+                            show_id=show_id,
+                        )
+                else:
+                    CH_B_QUOTA_STATE.reset_consecutive_503(candidate_model)
+                    log(
+                        "WARN",
+                        f"Free Tier failed on chunk '{chunk_path.name}' with '{candidate_model}' ({free_err}); "
+                        f"{next_target_desc}...",
+                        show_id=show_id,
+                    )
+        return None, None
+    except Exception as poll_err:
+        log(
+            "WARN",
+            f"[FREE] File processing failed for {chunk_path.name} ({poll_err}). Falling back to Paid Tier...",
+            show_id=show_id,
+        )
+        return None, None
+    finally:
+        try:
+            client.files.delete(name=uploaded.name)
+            log("CH-B", f"[FREE] Deleted cloud file {uploaded.name}.", show_id=show_id)
+        except Exception as del_err:
+            log("CH-B", f"[FREE] Warning: Failed to delete cloud file {uploaded.name}: {del_err}", show_id=show_id)
+
+
 def run_channel_b(
     chunks: list[Path],
     glossary_text: str,
@@ -1261,11 +1447,12 @@ def run_channel_b(
 ) -> list[dict]:
     """[5. CHANNEL_B] 逐片上传 Gemini File API → 注入术语与 Show Notes 转写+翻译 → 立即删除云端文件.
 
-    Supports Free-First + Paid-Overflow dual-key routing when GEMINI_API_KEY_CH_B is configured:
-    - Uses GEMINI_API_KEY_CH_B (Free Tier) with strict 5 RPM sliding-window + smooth-spacing limiter
-    - Tracks RPD budget & detects 429 PerDay exhaustion immediately (zero wasted retries)
-    - On RPD exhaustion, re-uploads the chunk using Paid GEMINI_API_KEY (project-isolated File API)
-      and seamlessly continues with the primary model (gemini-4-hydrogen)
+    Supports Free-First dual-model cascade + Paid-Overflow dual-key routing when GEMINI_API_KEY_CH_B is configured:
+    - Uses GEMINI_API_KEY_CH_B (Free Tier) with per-model 5 RPM sliding-window + smooth-spacing limiters
+    - Cascades across same-tier Free models (e.g. gemini-4-hydrogen 20 RPD -> gemini-helium 20 RPD = 40 Free RPD/day)
+      reusing the same uploaded Free Tier cloud file on mid-chunk failover
+    - Tracks per-model RPD budgets & 503 circuit breakers; once all Free cascade models are exhausted/tripped,
+      re-uploads the chunk using Paid GEMINI_API_KEY (project-isolated File API) and continues with primary model
     """
     free_key, paid_key = get_ch_b_api_keys()
     free_mode = bool(free_key)
@@ -1285,13 +1472,17 @@ def run_channel_b(
     try:
         model_pool = get_ch_b_model_pool()
         primary_model = model_pool[0]
+        free_cascade_models = get_ch_b_free_cascade_models(model_pool)
         log("CH-B", f"Channel B model pool configured: {model_pool}", show_id=show_id)
 
         if free_mode:
+            total_free_rpd = free_rpd_budget * len(free_cascade_models) if free_rpd_budget > 0 else 0
             log(
                 "CH-B",
                 f"Channel B Free Tier mode enabled (separate GEMINI_API_KEY_CH_B detected; "
-                f"rpm={free_rpm}, rpd_budget={free_rpd_budget}, overflow_to_paid={overflow_to_paid}).",
+                f"free_cascade={free_cascade_models}, rpm_per_model={free_rpm}, "
+                f"rpd_per_model={free_rpd_budget}, combined_rpd={total_free_rpd}, "
+                f"overflow_to_paid={overflow_to_paid}).",
                 show_id=show_id,
             )
             rate_limiter = CH_B_QUOTA_STATE.get_rate_limiter(free_rpm)
@@ -1346,122 +1537,37 @@ def run_channel_b(
 
             parsed_resp: ChannelBOutput
             if free_mode:
-                can_free, free_reason = CH_B_QUOTA_STATE.can_use_free_for_model(primary_model, free_rpd_budget)
-                if can_free and free_client is not None:
-                    if overflow_to_paid and paid_key:
-                        try:
-                            parsed_resp = _transcribe_single_chunk(
-                                client=free_client,
-                                api_key=free_key,
-                                chunk_path=chunk_path,
-                                model_pool=[primary_model],
-                                system_instruction=system_instruction,
-                                thinking_level=thinking_level,
-                                show_id=show_id,
-                                max_retries=3,
-                                rate_limiter=rate_limiter,
-                                fail_fast_on_rpd=True,
-                                is_free_tier=True,
-                                usage_tier_tag="free",
-                                user_prompt=chunk_user_prompt,
-                            )
-                            used_now = CH_B_QUOTA_STATE.record_free_success(primary_model)
-                            free_chunks_ok += 1
-                            budget_desc = f"{used_now}/{free_rpd_budget}" if free_rpd_budget > 0 else str(used_now)
-                            log("CH-B", f"Free Tier chunk succeeded (Free RPD used this run for '{primary_model}': {budget_desc}).", show_id=show_id)
-                        except QuotaExhaustedRPDError as q_err:
-                            CH_B_QUOTA_STATE.mark_free_rpd_exhausted(primary_model, disable_key=q_err.auth_error)
-                            log(
-                                "WARN",
-                                f"Free Tier exhausted/unavailable for '{primary_model}' ({q_err}). "
-                                f"Re-uploading chunk via Paid Tier key to continue with '{primary_model}'...",
-                                show_id=show_id,
-                            )
-                            parsed_resp = _transcribe_single_chunk(
-                                client=get_paid_client(),
-                                api_key=paid_key,
-                                chunk_path=chunk_path,
-                                model_pool=model_pool,
-                                system_instruction=system_instruction,
-                                thinking_level=thinking_level,
-                                show_id=show_id,
-                                rate_limiter=None,
-                                fail_fast_on_rpd=False,
-                                is_free_tier=False,
-                                usage_tier_tag="paid",
-                                user_prompt=chunk_user_prompt,
-                            )
-                            paid_chunks_ok += 1
-                        except Exception as free_err:
-                            if is_service_unavailable_error(free_err):
-                                consec_503, tripped = CH_B_QUOTA_STATE.record_free_503_chunk_failure(
-                                    primary_model, threshold=2
-                                )
-                                if tripped:
-                                    log(
-                                        "WARN",
-                                        f"Free Tier hit {consec_503} consecutive 503 UNAVAILABLE chunk failures on '{primary_model}'. "
-                                        f"Tripping Free Tier 503 circuit breaker for this run; falling back this and remaining chunks to Paid Tier ('{primary_model}')...",
-                                        show_id=show_id,
-                                    )
-                                else:
-                                    log(
-                                        "WARN",
-                                        f"Free Tier 503 UNAVAILABLE on chunk '{chunk_path.name}' (consecutive 503 chunks: {consec_503}/2; {free_err}). "
-                                        f"Falling back this chunk to Paid Tier key ('{primary_model}')...",
-                                        show_id=show_id,
-                                    )
-                            else:
-                                CH_B_QUOTA_STATE.reset_consecutive_503(primary_model)
-                                log(
-                                    "WARN",
-                                    f"Free Tier failed on chunk '{chunk_path.name}' ({free_err}). "
-                                    f"Falling back this chunk to Paid Tier key ('{primary_model}')...",
-                                    show_id=show_id,
-                                )
-                            parsed_resp = _transcribe_single_chunk(
-                                client=get_paid_client(),
-                                api_key=paid_key,
-                                chunk_path=chunk_path,
-                                model_pool=model_pool,
-                                system_instruction=system_instruction,
-                                thinking_level=thinking_level,
-                                show_id=show_id,
-                                rate_limiter=None,
-                                fail_fast_on_rpd=False,
-                                is_free_tier=False,
-                                usage_tier_tag="paid",
-                                user_prompt=chunk_user_prompt,
-                            )
-                            paid_chunks_ok += 1
-                    else:
-                        available_free_pool = [
-                            m for m in model_pool if m not in CH_B_QUOTA_STATE.free_rpd_exhausted_models
-                        ] or list(model_pool)
-                        parsed_resp = _transcribe_single_chunk(
+                if overflow_to_paid and paid_key:
+                    eligible_free, skip_reasons = CH_B_QUOTA_STATE.get_eligible_free_models(
+                        free_cascade_models, free_rpd_budget
+                    )
+                    free_resp: Optional[ChannelBOutput] = None
+                    if eligible_free and free_client is not None:
+                        free_resp, _ = _transcribe_single_chunk_free_cascade(
                             client=free_client,
                             api_key=free_key,
                             chunk_path=chunk_path,
-                            model_pool=available_free_pool,
+                            candidate_models=eligible_free,
                             system_instruction=system_instruction,
                             thinking_level=thinking_level,
+                            free_rpm=free_rpm,
+                            free_rpd_budget=free_rpd_budget,
                             show_id=show_id,
-                            rate_limiter=rate_limiter,
-                            fail_fast_on_rpd=False,
-                            is_free_tier=True,
-                            usage_tier_tag="free",
+                            max_retries=3,
                             user_prompt=chunk_user_prompt,
                         )
-                        CH_B_QUOTA_STATE.record_free_success(available_free_pool[0])
-                        free_chunks_ok += 1
-                else:
-                    if overflow_to_paid and paid_key:
+                    else:
                         log(
                             "CH-B",
-                            f"Skipping Free Tier for chunk [{idx + 1}/{len(chunks_to_process)}] ({free_reason}); "
-                            f"routing directly to Paid Tier ('{primary_model}')...",
+                            f"Skipping Free Tier for chunk [{idx + 1}/{len(chunks_to_process)}] "
+                            f"({'; '.join(skip_reasons)}); routing directly to Paid Tier ('{primary_model}')...",
                             show_id=show_id,
                         )
+
+                    if free_resp is not None:
+                        parsed_resp = free_resp
+                        free_chunks_ok += 1
+                    else:
                         parsed_resp = _transcribe_single_chunk(
                             client=get_paid_client(),
                             api_key=paid_key,
@@ -1477,37 +1583,31 @@ def run_channel_b(
                             user_prompt=chunk_user_prompt,
                         )
                         paid_chunks_ok += 1
-                    else:
-                        remaining_pool = [
-                            m for m in model_pool if m not in CH_B_QUOTA_STATE.free_rpd_exhausted_models
-                        ]
-                        if not remaining_pool or free_client is None:
-                            raise QuotaExhaustedRPDError(
-                                primary_model,
-                                f"Free Tier quota exhausted ({free_reason}) and Paid overflow is disabled.",
-                            )
-                        log(
-                            "CH-B",
-                            f"Free Tier primary model unavailable ({free_reason}); "
-                            f"falling back on Free Tier to remaining pool: {remaining_pool}",
-                            show_id=show_id,
+                else:
+                    eligible_pool, skip_reasons = CH_B_QUOTA_STATE.get_eligible_free_models(
+                        model_pool, free_rpd_budget
+                    )
+                    if not eligible_pool or free_client is None:
+                        raise QuotaExhaustedRPDError(
+                            primary_model,
+                            f"Free Tier quota exhausted ({'; '.join(skip_reasons)}) and Paid overflow is disabled.",
                         )
-                        parsed_resp = _transcribe_single_chunk(
-                            client=free_client,
-                            api_key=free_key,
-                            chunk_path=chunk_path,
-                            model_pool=remaining_pool,
-                            system_instruction=system_instruction,
-                            thinking_level=thinking_level,
-                            show_id=show_id,
-                            rate_limiter=rate_limiter,
-                            fail_fast_on_rpd=False,
-                            is_free_tier=True,
-                            usage_tier_tag="free",
-                            user_prompt=chunk_user_prompt,
-                        )
-                        CH_B_QUOTA_STATE.record_free_success(remaining_pool[0])
-                        free_chunks_ok += 1
+                    parsed_resp = _transcribe_single_chunk(
+                        client=free_client,
+                        api_key=free_key,
+                        chunk_path=chunk_path,
+                        model_pool=eligible_pool,
+                        system_instruction=system_instruction,
+                        thinking_level=thinking_level,
+                        show_id=show_id,
+                        rate_limiter=rate_limiter,
+                        fail_fast_on_rpd=False,
+                        is_free_tier=True,
+                        usage_tier_tag="free",
+                        user_prompt=chunk_user_prompt,
+                    )
+                    CH_B_QUOTA_STATE.record_free_success(eligible_pool[0])
+                    free_chunks_ok += 1
             else:
                 parsed_resp = _transcribe_single_chunk(
                     client=get_paid_client(),
@@ -1567,8 +1667,7 @@ def run_channel_b(
             })
 
         if free_mode:
-            used_total = CH_B_QUOTA_STATE.free_rpd_used.get(primary_model, 0)
-            budget_str = f"{used_total}/{free_rpd_budget}" if free_rpd_budget > 0 else str(used_total)
+            budget_str = CH_B_QUOTA_STATE.format_free_rpd_summary(free_cascade_models, free_rpd_budget)
             log(
                 "CH-B",
                 f"Channel B completed successfully. Total transcript items: {len(final_transcript)} | "
@@ -1651,6 +1750,7 @@ def run_channel_b_tal_translate(
     try:
         model_pool = get_ch_b_model_pool()
         primary_model = model_pool[0]
+        free_cascade_models = get_ch_b_free_cascade_models(model_pool)
         thinking_level = get_env_stripped("GEMINI_THINKING_CH_B", "low")
         chunk_sleep_raw = get_env_stripped("CHUNK_SLEEP_SEC", "2.0")
         try:
@@ -1684,7 +1784,7 @@ def run_channel_b_tal_translate(
         log(
             "CH-B",
             f"[TAL-TX] Translating {len(segments)} official transcript segments in {len(batches)} pure-text batch(es) "
-            f"(zero audio tokens; model_pool={model_pool}, thinking='{thinking_level}')...",
+            f"(zero audio tokens; model_pool={model_pool}, free_cascade={free_cascade_models}, thinking='{thinking_level}')...",
             show_id=show_id,
         )
 
@@ -1696,114 +1796,91 @@ def run_channel_b_tal_translate(
         def _invoke_batch(user_prompt: str, force_paid: bool = False) -> TalTranslateBatchOutput:
             nonlocal free_batches_ok, paid_batches_ok
             if free_mode and not force_paid:
-                can_free, free_reason = CH_B_QUOTA_STATE.can_use_free_for_model(primary_model, free_rpd_budget)
-                if can_free and free_client is not None:
-                    if overflow_to_paid and paid_key:
-                        try:
-                            resp = generate_structured_with_retry(
-                                client=free_client,
-                                model_pool=[primary_model],
-                                contents=[user_prompt],
-                                system_instruction=system_instruction,
-                                response_schema=TalTranslateBatchOutput,
-                                stage="CH-B",
-                                temperature=0.2,
-                                max_retries=3,
-                                thinking_level=thinking_level,
-                                show_id=show_id,
-                                client_factory=lambda: create_genai_client(api_key=free_key),
-                                max_output_tokens=32768,
-                                rate_limiter=rate_limiter,
-                                fail_fast_on_rpd=True,
-                                is_free_tier=True,
-                                usage_tier_tag="free",
+                if overflow_to_paid and paid_key:
+                    eligible_free, skip_reasons = CH_B_QUOTA_STATE.get_eligible_free_models(
+                        free_cascade_models, free_rpd_budget
+                    )
+                    if eligible_free and free_client is not None:
+                        for c_idx, candidate_model in enumerate(eligible_free):
+                            if CH_B_QUOTA_STATE.free_key_disabled:
+                                break
+                            has_next_free = c_idx < len(eligible_free) - 1
+                            next_target_desc = (
+                                f"cascading Free pure-text batch to '{eligible_free[c_idx + 1]}'"
+                                if has_next_free
+                                else "overflowing pure-text batch to Paid Tier"
                             )
-                            CH_B_QUOTA_STATE.record_free_success(primary_model)
-                            free_batches_ok += 1
-                            return resp
-                        except QuotaExhaustedRPDError as q_err:
-                            CH_B_QUOTA_STATE.mark_free_rpd_exhausted(primary_model, disable_key=q_err.auth_error)
-                            log(
-                                "WARN",
-                                f"[TAL-TX] Free Tier exhausted/unavailable for '{primary_model}' ({q_err}); "
-                                f"overflowing pure-text batch to Paid Tier...",
-                                show_id=show_id,
-                            )
-                        except Exception as free_err:
-                            if is_service_unavailable_error(free_err):
-                                CH_B_QUOTA_STATE.record_free_503_chunk_failure(primary_model, threshold=2)
-                            else:
-                                CH_B_QUOTA_STATE.reset_consecutive_503(primary_model)
-                            log(
-                                "WARN",
-                                f"[TAL-TX] Free Tier batch failed ({free_err}); falling back to Paid Tier...",
-                                show_id=show_id,
-                            )
-                        resp = generate_structured_with_retry(
-                            client=get_paid_client(),
-                            model_pool=model_pool,
-                            contents=[user_prompt],
-                            system_instruction=system_instruction,
-                            response_schema=TalTranslateBatchOutput,
-                            stage="CH-B",
-                            temperature=0.2,
-                            thinking_level=thinking_level,
+                            limiter = CH_B_QUOTA_STATE.get_rate_limiter(free_rpm, model=candidate_model)
+                            try:
+                                resp = generate_structured_with_retry(
+                                    client=free_client,
+                                    model_pool=[candidate_model],
+                                    contents=[user_prompt],
+                                    system_instruction=system_instruction,
+                                    response_schema=TalTranslateBatchOutput,
+                                    stage="CH-B",
+                                    max_retries=3,
+                                    thinking_level=thinking_level,
+                                    show_id=show_id,
+                                    client_factory=lambda: create_genai_client(api_key=free_key),
+                                    max_output_tokens=32768,
+                                    rate_limiter=limiter,
+                                    fail_fast_on_rpd=True,
+                                    is_free_tier=True,
+                                    usage_tier_tag="free",
+                                )
+                                CH_B_QUOTA_STATE.record_free_success(candidate_model)
+                                free_batches_ok += 1
+                                return resp
+                            except QuotaExhaustedRPDError as q_err:
+                                CH_B_QUOTA_STATE.mark_free_rpd_exhausted(candidate_model, disable_key=q_err.auth_error)
+                                if q_err.auth_error:
+                                    log(
+                                        "WARN",
+                                        f"[TAL-TX] Free Tier key auth/access failed on '{candidate_model}' ({q_err}); "
+                                        f"disabling Free key and overflowing to Paid Tier...",
+                                        show_id=show_id,
+                                    )
+                                    break
+                                log(
+                                    "WARN",
+                                    f"[TAL-TX] Free Tier exhausted/unavailable for '{candidate_model}' ({q_err}); "
+                                    f"{next_target_desc}...",
+                                    show_id=show_id,
+                                )
+                            except Exception as free_err:
+                                if is_service_unavailable_error(free_err):
+                                    CH_B_QUOTA_STATE.record_free_503_chunk_failure(candidate_model, threshold=2)
+                                else:
+                                    CH_B_QUOTA_STATE.reset_consecutive_503(candidate_model)
+                                log(
+                                    "WARN",
+                                    f"[TAL-TX] Free Tier batch failed on '{candidate_model}' ({free_err}); "
+                                    f"{next_target_desc}...",
+                                    show_id=show_id,
+                                )
+                    else:
+                        log(
+                            "CH-B",
+                            f"[TAL-TX] Skipping Free Tier ({'; '.join(skip_reasons)}); routing pure-text batch to Paid Tier...",
                             show_id=show_id,
-                            client_factory=lambda: create_genai_client(api_key=paid_key),
-                            max_output_tokens=32768,
-                            rate_limiter=None,
-                            fail_fast_on_rpd=False,
-                            is_free_tier=False,
-                            usage_tier_tag="paid",
                         )
-                        paid_batches_ok += 1
-                        return resp
-                    available_free_pool = [
-                        m for m in model_pool if m not in CH_B_QUOTA_STATE.free_rpd_exhausted_models
-                    ] or list(model_pool)
-                    resp = generate_structured_with_retry(
-                        client=free_client,
-                        model_pool=available_free_pool,
-                        contents=[user_prompt],
-                        system_instruction=system_instruction,
-                        response_schema=TalTranslateBatchOutput,
-                        stage="CH-B",
-                        temperature=0.2,
-                        thinking_level=thinking_level,
-                        show_id=show_id,
-                        client_factory=lambda: create_genai_client(api_key=free_key),
-                        max_output_tokens=32768,
-                        rate_limiter=rate_limiter,
-                        fail_fast_on_rpd=False,
-                        is_free_tier=True,
-                        usage_tier_tag="free",
-                    )
-                    CH_B_QUOTA_STATE.record_free_success(available_free_pool[0])
-                    free_batches_ok += 1
-                    return resp
-                elif overflow_to_paid and paid_key:
-                    log(
-                        "CH-B",
-                        f"[TAL-TX] Skipping Free Tier ({free_reason}); routing pure-text batch to Paid Tier...",
-                        show_id=show_id,
-                    )
                 else:
-                    remaining_pool = [
-                        m for m in model_pool if m not in CH_B_QUOTA_STATE.free_rpd_exhausted_models
-                    ]
-                    if not remaining_pool or free_client is None:
+                    eligible_pool, skip_reasons = CH_B_QUOTA_STATE.get_eligible_free_models(
+                        model_pool, free_rpd_budget
+                    )
+                    if not eligible_pool or free_client is None:
                         raise QuotaExhaustedRPDError(
                             primary_model,
-                            f"Free Tier quota exhausted ({free_reason}) and Paid overflow is disabled.",
+                            f"Free Tier quota exhausted ({'; '.join(skip_reasons)}) and Paid overflow is disabled.",
                         )
                     resp = generate_structured_with_retry(
                         client=free_client,
-                        model_pool=remaining_pool,
+                        model_pool=eligible_pool,
                         contents=[user_prompt],
                         system_instruction=system_instruction,
                         response_schema=TalTranslateBatchOutput,
                         stage="CH-B",
-                        temperature=0.2,
                         thinking_level=thinking_level,
                         show_id=show_id,
                         client_factory=lambda: create_genai_client(api_key=free_key),
@@ -1813,7 +1890,7 @@ def run_channel_b_tal_translate(
                         is_free_tier=True,
                         usage_tier_tag="free",
                     )
-                    CH_B_QUOTA_STATE.record_free_success(remaining_pool[0])
+                    CH_B_QUOTA_STATE.record_free_success(eligible_pool[0])
                     free_batches_ok += 1
                     return resp
 
@@ -1824,7 +1901,6 @@ def run_channel_b_tal_translate(
                 system_instruction=system_instruction,
                 response_schema=TalTranslateBatchOutput,
                 stage="CH-B",
-                temperature=0.2,
                 thinking_level=thinking_level,
                 show_id=show_id,
                 client_factory=lambda: create_genai_client(api_key=paid_key),
@@ -1898,10 +1974,15 @@ def run_channel_b_tal_translate(
                 "zh": zh,
             })
 
+        rpd_suffix = (
+            f" | Free RPD used this run: {CH_B_QUOTA_STATE.format_free_rpd_summary(free_cascade_models, free_rpd_budget)}"
+            if free_mode
+            else ""
+        )
         log(
             "CH-B",
             f"[TAL-TX] Pure-text translation completed: {len(final_transcript)} segments across {len(batches)} batch(es) "
-            f"(free={free_batches_ok}, paid={paid_batches_ok}).",
+            f"(free={free_batches_ok}, paid={paid_batches_ok}){rpd_suffix}.",
             show_id=show_id,
         )
         return final_transcript
@@ -1975,7 +2056,6 @@ def run_channel_a(
             contents=[user_prompt],
             system_instruction=system_instruction,
             response_schema=ChannelAOutput,
-            temperature=0.2,
             thinking_level_resolver=lambda m: resolve_ch_a_thinking_level(m, env_thinking_ch_a),
             show_id=show_id,
             client_factory=lambda: create_genai_client(api_key=api_key),

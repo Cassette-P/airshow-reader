@@ -40,7 +40,8 @@ DEFAULT_HEADERS = {
 }
 
 # Default model pools
-DEFAULT_CH_B_POOL = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+DEFAULT_CH_B_POOL = ["gemini-4-hydrogen", "gemini-helium", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+DEFAULT_CH_B_FREE_CASCADE_MODELS = ["gemini-4-hydrogen", "gemini-helium"]
 DEFAULT_CH_A_POOL = ["gemini-4-neon", "gemini-4-carbon", "gemini-3.8-flash"]
 DEFAULT_ENRICH_POOL = ["gemini-3.8-flash", "gemini-4-hydrogen", "gemini-3.5-flash-lite"]
 
@@ -154,6 +155,37 @@ def get_ch_b_model_pool() -> list[str]:
     if env_ch_b:
         return [env_ch_b] + [m for m in DEFAULT_CH_B_POOL if m != env_ch_b]
     return list(DEFAULT_CH_B_POOL)
+
+
+def get_ch_b_free_cascade_models(model_pool: Optional[list[str]] = None) -> list[str]:
+    """Return ordered same-tier Free Tier cascade models tried before Paid overflow.
+
+    Defaults to Gemini-4-grade peers present in model_pool (starting with primary model):
+    ['gemini-4-hydrogen', 'gemini-helium'] -> 20 + 20 = 40 Free RPD/day.
+    Can be overridden via comma-separated CH_B_FREE_MODELS env var.
+    """
+    env_free = get_env_stripped("CH_B_FREE_MODELS")
+    if env_free:
+        out: list[str] = []
+        for item in env_free.split(","):
+            m = item.strip()
+            if m and m not in out:
+                out.append(m)
+        if out:
+            return out
+
+    pool = list(model_pool) if model_pool is not None else get_ch_b_model_pool()
+    if not pool:
+        return list(DEFAULT_CH_B_FREE_CASCADE_MODELS)
+
+    primary = pool[0]
+    cascade_set = set(DEFAULT_CH_B_FREE_CASCADE_MODELS)
+    cascade: list[str] = []
+    for m in pool:
+        if m == primary or m in cascade_set:
+            if m not in cascade:
+                cascade.append(m)
+    return cascade or [primary]
 
 
 def get_ch_a_model_pool() -> list[str]:

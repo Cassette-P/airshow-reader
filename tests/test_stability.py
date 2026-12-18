@@ -556,7 +556,6 @@ class TestChannelADualTransport(unittest.TestCase):
             user_prompt="Summarize this podcast",
             system_instruction="System prompt",
             response_schema=ChannelAOutput,
-            temperature=0.2,
             thinking_level_resolver=lambda m: "high",
             show_id="TEST",
             client_factory=lambda: mock_client,
@@ -574,6 +573,7 @@ class TestChannelADualTransport(unittest.TestCase):
         self.assertNotIn("response_mime_type", create_kwargs)
         self.assertEqual(create_kwargs["generation_config"]["max_output_tokens"], 65536)
         self.assertEqual(create_kwargs["generation_config"]["thinking_level"], "high")
+        self.assertNotIn("temperature", create_kwargs["generation_config"])
         self.assertEqual(create_kwargs["response_format"]["type"], "text")
         self.assertEqual(create_kwargs["response_format"]["mime_type"], "application/json")
         self.assertIn("schema", create_kwargs["response_format"])
@@ -615,7 +615,6 @@ class TestChannelADualTransport(unittest.TestCase):
             user_prompt="Summarize this podcast",
             system_instruction="System prompt",
             response_schema=ChannelAOutput,
-            temperature=0.2,
             thinking_level_resolver=lambda m: "high",
             show_id="TEST",
             client_factory=test_client_factory,
@@ -667,7 +666,6 @@ class TestChannelADualTransport(unittest.TestCase):
             user_prompt="Summarize this podcast",
             system_instruction="System prompt",
             response_schema=ChannelAOutput,
-            temperature=0.2,
             thinking_level_resolver=lambda m: "high",
             show_id="TEST",
             client_factory=lambda: mock_client,
@@ -682,6 +680,7 @@ class TestChannelADualTransport(unittest.TestCase):
         cfg = stream_call_args["config"]
         self.assertTrue(getattr(cfg.thinking_config, "include_thoughts", False))
         self.assertEqual(cfg.max_output_tokens, 65536)
+        self.assertIsNone(getattr(cfg, "temperature", None))
 
     @patch("time.sleep")
     def test_non_thinking_400_triggers_fast_fallback_without_retry(self, mock_sleep):
@@ -708,7 +707,6 @@ class TestChannelADualTransport(unittest.TestCase):
             user_prompt="Summarize this podcast",
             system_instruction="System prompt",
             response_schema=ChannelAOutput,
-            temperature=0.2,
             max_retries=5,
             thinking_level_resolver=lambda m: "high",
             show_id="TEST",
@@ -759,7 +757,6 @@ class TestChannelADualTransport(unittest.TestCase):
             user_prompt="Summarize this podcast",
             system_instruction="System prompt",
             response_schema=ChannelAOutput,
-            temperature=0.2,
             max_retries=1,  # 1 attempt per model for fast test
             thinking_level_resolver=lambda m: "high",
             show_id="TEST",
@@ -1421,9 +1418,11 @@ class TestChannelBFreeTierRouting(unittest.TestCase):
     @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
     def test_run_channel_b_rpd_429_immediately_overflows_to_paid_with_reupload(self, mock_dur, mock_sleep):
         payload = '{"segments": [{"timestamp": "00:10", "speaker": "Kaiser Kuo", "en": "Welcome", "zh": "欢迎"}]}'
+        free_models_called = []
         paid_models_called = []
 
         def free_stream(**kw):
+            free_models_called.append(kw["model"])
             raise Exception(
                 "429 RESOURCE_EXHAUSTED: Quota exceeded for GenerateRequestsPerDayPerProjectPerModel-FreeTier"
             )
@@ -1454,11 +1453,12 @@ class TestChannelBFreeTierRouting(unittest.TestCase):
             transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=600, show_id="sinica")
 
         self.assertEqual(len(transcript), 2)
-        # Chunk 1 tried Free once (0 retries!), deleted Free file, then re-uploaded to Paid;
-        # Chunk 2 saw Free RPD exhausted and went straight to Paid (NO second Free upload!)
+        # Chunk 1 uploaded ONCE to Free, tried Hydrogen (RPD 429, 0 retries) then reused the SAME upload
+        # for Helium (RPD 429, 0 retries), deleted Free file, then re-uploaded to Paid;
+        # Chunk 2 saw BOTH Free models exhausted and went straight to Paid (NO second Free upload!)
         self.assertEqual(free_client.files.upload.call_count, 1)
         self.assertEqual(free_client.files.delete.call_count, 1)
-        self.assertEqual(free_client.models.generate_content_stream.call_count, 1)
+        self.assertEqual(free_models_called, ["gemini-4-hydrogen", "gemini-helium"])
         self.assertEqual(paid_client.files.upload.call_count, 2)
         self.assertEqual(paid_client.files.delete.call_count, 2)
         self.assertEqual(paid_models_called, ["gemini-4-hydrogen", "gemini-4-hydrogen"])
@@ -1468,13 +1468,24 @@ class TestChannelBFreeTierRouting(unittest.TestCase):
     @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
     def test_run_channel_b_proactive_rpd_budget_switches_to_paid(self, mock_dur, mock_sleep):
         payload = '{"segments": [{"timestamp": "00:05", "speaker": "Ira Glass", "en": "Act one", "zh": "第一幕"}]}'
-        free_client = self._make_mock_client("free", lambda **kw: [MagicMock(text=payload)])
-        paid_client = self._make_mock_client("paid", lambda **kw: [MagicMock(text=payload)])
+        free_models_called = []
+        paid_models_called = []
+
+        def free_stream(**kw):
+            free_models_called.append(kw["model"])
+            return [MagicMock(text=payload)]
+
+        def paid_stream(**kw):
+            paid_models_called.append(kw["model"])
+            return [MagicMock(text=payload)]
+
+        free_client = self._make_mock_client("free", free_stream)
+        paid_client = self._make_mock_client("paid", paid_stream)
 
         def fake_factory(api_key=None):
             return free_client if api_key == "free_key" else paid_client
 
-        chunks = [self._make_fake_chunk_file(f"chunk_00{i}.mp3") for i in range(3)]
+        chunks = [self._make_fake_chunk_file(f"chunk_00{i}.mp3") for i in range(5)]
         with patch.dict(
             "os.environ",
             {
@@ -1487,12 +1498,19 @@ class TestChannelBFreeTierRouting(unittest.TestCase):
             },
             clear=True,
         ), patch("pipeline.gemini.create_genai_client", side_effect=fake_factory):
-            transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=900, show_id="tal")
+            transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=1500, show_id="tal")
 
-        self.assertEqual(len(transcript), 3)
-        # First 2 chunks on Free, 3rd chunk routed straight to Paid without Free upload
-        self.assertEqual(free_client.files.upload.call_count, 2)
+        self.assertEqual(len(transcript), 5)
+        # 2 chunks on Hydrogen Free + 2 chunks on Helium Free = 4 Free chunks, 5th chunk straight to Paid
+        self.assertEqual(
+            free_models_called,
+            ["gemini-4-hydrogen", "gemini-4-hydrogen", "gemini-helium", "gemini-helium"],
+        )
+        self.assertEqual(paid_models_called, ["gemini-4-hydrogen"])
+        self.assertEqual(free_client.files.upload.call_count, 4)
         self.assertEqual(paid_client.files.upload.call_count, 1)
+        self.assertEqual(CH_B_QUOTA_STATE.free_rpd_used.get("gemini-4-hydrogen"), 2)
+        self.assertEqual(CH_B_QUOTA_STATE.free_rpd_used.get("gemini-helium"), 2)
 
     @patch("time.sleep")
     @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
@@ -1592,18 +1610,19 @@ class TestChannelBFreeTierRouting(unittest.TestCase):
             transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=900, show_id="airshow")
 
         self.assertEqual(len(transcript), 3)
-        # Chunk 1: 3 Free attempts (15s, 20s) -> Paid
-        # Chunk 2: 3 Free attempts (15s, 20s) -> 2nd consecutive 503 trips circuit breaker -> Paid
+        # Chunk 1: 3 Free attempts on Hydrogen + 3 Free attempts on Helium (reusing 1 upload) -> Paid
+        # Chunk 2: 3 Free attempts on Hydrogen + 3 Free attempts on Helium -> 2nd consecutive 503 trips BOTH -> Paid
         # Chunk 3: skips Free completely -> Paid directly!
         self.assertEqual(free_client.files.upload.call_count, 2)
         self.assertEqual(free_client.files.delete.call_count, 2)
-        self.assertEqual(free_client.models.generate_content_stream.call_count, 6)
+        self.assertEqual(free_client.models.generate_content_stream.call_count, 12)
         self.assertEqual(paid_client.files.upload.call_count, 3)
         self.assertEqual(paid_client.files.delete.call_count, 3)
         self.assertIn("gemini-4-hydrogen", CH_B_QUOTA_STATE.free_503_tripped_models)
-        # Verify fast-retry backoff sequence (only 15.0, 20.0 per chunk, never 25.0 or 30.0)
+        self.assertIn("gemini-helium", CH_B_QUOTA_STATE.free_503_tripped_models)
+        # Verify fast-retry backoff sequence (only 15.0, 20.0 per model attempt, never 25.0 or 30.0)
         sleep_args = [call.args[0] for call in mock_sleep.call_args_list]
-        self.assertEqual(sleep_args, [15.0, 20.0, 15.0, 20.0])
+        self.assertEqual(sleep_args, [15.0, 20.0, 15.0, 20.0, 15.0, 20.0, 15.0, 20.0])
 
     @patch("time.sleep")
     @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
@@ -1648,11 +1667,159 @@ class TestChannelBFreeTierRouting(unittest.TestCase):
             transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=1200, show_id="airshow")
 
         self.assertEqual(len(transcript), 4)
-        # Circuit breaker MUST NOT have tripped because chunk 2 succeeded between chunk 1 and chunk 3 503s
+        # Circuit breaker MUST NOT have tripped for Hydrogen because chunk 2 succeeded between chunk 1 and chunk 3 503s
         self.assertEqual(free_client.files.upload.call_count, 4)
         self.assertEqual(paid_client.files.upload.call_count, 2)
         self.assertNotIn("gemini-4-hydrogen", CH_B_QUOTA_STATE.free_503_tripped_models)
         self.assertEqual(CH_B_QUOTA_STATE.consecutive_503_chunks.get("gemini-4-hydrogen"), 0)
+
+    @patch("time.sleep")
+    @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
+    def test_run_channel_b_free_cascade_hydrogen_rpd_hands_off_to_helium_without_paid(self, mock_dur, mock_sleep):
+        """When Hydrogen hits RPD 429 on Free Tier, Helium Free seamlessly takes over reusing the same upload with 0 Paid calls."""
+        payload = '{"segments": [{"timestamp": "00:05", "speaker": "Kaiser Kuo", "en": "Hello", "zh": "你好"}]}'
+        free_models_called = []
+
+        def free_stream(**kw):
+            model = kw["model"]
+            free_models_called.append(model)
+            if model == "gemini-4-hydrogen" and free_models_called.count("gemini-4-hydrogen") >= 2:
+                raise Exception(
+                    "429 RESOURCE_EXHAUSTED: Quota exceeded for GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+                )
+            return [MagicMock(text=payload)]
+
+        free_client = self._make_mock_client("free", free_stream)
+        paid_client = self._make_mock_client("paid", lambda **kw: [MagicMock(text=payload)])
+
+        def fake_factory(api_key=None):
+            return free_client if api_key == "free_key" else paid_client
+
+        chunks = [self._make_fake_chunk_file(f"chunk_00{i}.mp3") for i in range(3)]
+        with patch.dict(
+            "os.environ",
+            {
+                "GEMINI_API_KEY": "paid_key",
+                "GEMINI_API_KEY_CH_B": "free_key",
+                "CH_B_FREE_RPM": "0",
+                "CH_B_FREE_RPD": "20",
+                "CH_B_FREE_OVERFLOW_TO_PAID": "true",
+                "CHUNK_SLEEP_SEC": "0",
+            },
+            clear=True,
+        ), patch("pipeline.gemini.create_genai_client", side_effect=fake_factory):
+            transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=900, show_id="sinica")
+
+        self.assertEqual(len(transcript), 3)
+        # Chunk 1: Hydrogen Free ok; Chunk 2: Hydrogen RPD 429 -> Helium Free ok on SAME upload;
+        # Chunk 3: skips Hydrogen directly -> Helium Free ok. Paid never touched!
+        self.assertEqual(
+            free_models_called,
+            ["gemini-4-hydrogen", "gemini-4-hydrogen", "gemini-helium", "gemini-helium"],
+        )
+        self.assertEqual(free_client.files.upload.call_count, 3)
+        self.assertEqual(free_client.files.delete.call_count, 3)
+        self.assertEqual(paid_client.files.upload.call_count, 0)
+        self.assertEqual(CH_B_QUOTA_STATE.free_rpd_used.get("gemini-4-hydrogen"), 1)
+        self.assertEqual(CH_B_QUOTA_STATE.free_rpd_used.get("gemini-helium"), 2)
+        self.assertIn("gemini-4-hydrogen", CH_B_QUOTA_STATE.free_rpd_exhausted_models)
+        self.assertNotIn("gemini-helium", CH_B_QUOTA_STATE.free_rpd_exhausted_models)
+
+    @patch("time.sleep")
+    @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
+    def test_run_channel_b_free_cascade_hydrogen_503_hands_off_to_helium_without_paid(self, mock_dur, mock_sleep):
+        """When Hydrogen hits 503 on Free Tier, Helium Free absorbs the chunks with 0 Paid calls; Hydrogen trips after 2 consecutive 503s."""
+        payload = '{"segments": [{"timestamp": "00:05", "speaker": "Kaiser Kuo", "en": "Hi", "zh": "嗨"}]}'
+        err_503 = Exception("503 UNAVAILABLE: This model is currently experiencing high demand.")
+        free_models_called = []
+
+        def free_stream(**kw):
+            model = kw["model"]
+            free_models_called.append(model)
+            if model == "gemini-4-hydrogen":
+                raise err_503
+            return [MagicMock(text=payload)]
+
+        free_client = self._make_mock_client("free", free_stream)
+        paid_client = self._make_mock_client("paid", lambda **kw: [MagicMock(text=payload)])
+
+        def fake_factory(api_key=None):
+            return free_client if api_key == "free_key" else paid_client
+
+        chunks = [self._make_fake_chunk_file(f"chunk_00{i}.mp3") for i in range(3)]
+        with patch.dict(
+            "os.environ",
+            {
+                "GEMINI_API_KEY": "paid_key",
+                "GEMINI_API_KEY_CH_B": "free_key",
+                "CH_B_FREE_RPM": "0",
+                "CH_B_FREE_RPD": "20",
+                "CH_B_FREE_OVERFLOW_TO_PAID": "true",
+                "CHUNK_SLEEP_SEC": "0",
+            },
+            clear=True,
+        ), patch("pipeline.gemini.create_genai_client", side_effect=fake_factory):
+            transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=900, show_id="sinica")
+
+        self.assertEqual(len(transcript), 3)
+        # Chunk 1 & 2: Hydrogen 3x 503 -> Helium succeeds on same upload; Hydrogen tripped after chunk 2
+        # Chunk 3: Hydrogen skipped completely -> Helium succeeds directly! Paid never touched!
+        self.assertEqual(free_models_called.count("gemini-4-hydrogen"), 6)
+        self.assertEqual(free_models_called.count("gemini-helium"), 3)
+        self.assertEqual(free_client.files.upload.call_count, 3)
+        self.assertEqual(paid_client.files.upload.call_count, 0)
+        self.assertIn("gemini-4-hydrogen", CH_B_QUOTA_STATE.free_503_tripped_models)
+        self.assertNotIn("gemini-helium", CH_B_QUOTA_STATE.free_503_tripped_models)
+
+    @patch("time.sleep")
+    @patch("pipeline.gemini.get_audio_duration_sec", return_value=300)
+    def test_run_channel_b_free_auth_error_disables_key_without_trying_helium(self, mock_dur, mock_sleep):
+        """A 403 API key error disables Free Tier key immediately without wasting a call on Helium Free."""
+        payload = '{"segments": [{"timestamp": "00:05", "speaker": "Jon Ostrower", "en": "Hi", "zh": "嗨"}]}'
+        free_models_called = []
+
+        def free_stream(**kw):
+            free_models_called.append(kw["model"])
+            raise Exception("403 PERMISSION_DENIED: API_KEY_INVALID")
+
+        free_client = self._make_mock_client("free", free_stream)
+        paid_client = self._make_mock_client("paid", lambda **kw: [MagicMock(text=payload)])
+
+        def fake_factory(api_key=None):
+            return free_client if api_key == "free_key" else paid_client
+
+        chunks = [self._make_fake_chunk_file("chunk_000.mp3"), self._make_fake_chunk_file("chunk_001.mp3")]
+        with patch.dict(
+            "os.environ",
+            {
+                "GEMINI_API_KEY": "paid_key",
+                "GEMINI_API_KEY_CH_B": "free_key",
+                "CH_B_FREE_RPM": "0",
+                "CH_B_FREE_RPD": "20",
+                "CH_B_FREE_OVERFLOW_TO_PAID": "true",
+                "CHUNK_SLEEP_SEC": "0",
+            },
+            clear=True,
+        ), patch("pipeline.gemini.create_genai_client", side_effect=fake_factory):
+            transcript = run_channel_b(chunks=chunks, glossary_text="", duration_sec=600, show_id="airshow")
+
+        self.assertEqual(len(transcript), 2)
+        self.assertEqual(free_models_called, ["gemini-4-hydrogen"])
+        self.assertTrue(CH_B_QUOTA_STATE.free_key_disabled)
+        self.assertEqual(free_client.files.upload.call_count, 1)
+        self.assertEqual(paid_client.files.upload.call_count, 2)
+
+    def test_get_ch_b_free_cascade_models_defaults_and_overrides(self):
+        from pipeline.config import get_ch_b_free_cascade_models
+
+        with patch.dict("os.environ", {}, clear=True):
+            self.assertEqual(get_ch_b_free_cascade_models(), ["gemini-4-hydrogen", "gemini-helium"])
+
+        with patch.dict("os.environ", {"GEMINI_MODEL_CH_B": "gemini-helium"}, clear=True):
+            self.assertEqual(get_ch_b_free_cascade_models(), ["gemini-helium", "gemini-4-hydrogen"])
+
+        with patch.dict("os.environ", {"CH_B_FREE_MODELS": "gemini-4-hydrogen"}, clear=True):
+            self.assertEqual(get_ch_b_free_cascade_models(), ["gemini-4-hydrogen"])
 
 
 class TestShowsManifestIdempotency(unittest.TestCase):

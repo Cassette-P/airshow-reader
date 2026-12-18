@@ -341,6 +341,7 @@ class TestCloudTalTranscriptFirstPipeline(unittest.TestCase):
         ]
 
         free_prompts: list[str] = []
+        free_models: list[str] = []
         paid_prompts: list[str] = []
 
         b0_json = json.dumps({
@@ -360,6 +361,7 @@ class TestCloudTalTranscriptFirstPipeline(unittest.TestCase):
 
         def free_stream(**kw):
             free_prompts.append(kw["contents"][0])
+            free_models.append(kw["model"])
             if len(free_prompts) == 1:
                 return [MagicMock(text=b0_json)]
             raise Exception("429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier")
@@ -402,14 +404,70 @@ class TestCloudTalTranscriptFirstPipeline(unittest.TestCase):
         # Zero audio File API uploads ever made
         free_client.files.upload.assert_not_called()
         paid_client.files.upload.assert_not_called()
+        # Batch 0 succeeded on Hydrogen Free; Batch 1 cascaded Hydrogen -> Helium Free before overflowing to Paid
+        self.assertEqual(free_models, ["gemini-4-hydrogen", "gemini-4-hydrogen", "gemini-helium"])
         # Speaker normalization & exact timestamp/en preservation
         self.assertEqual(result[1]["speaker"], "Devon Taylor")
         self.assertEqual(result[1]["start_sec"], 20)
         self.assertEqual(result[1]["zh"], "第二句。")
-        # Batch 1 carried Batch 0's EN + ZH context into both Free attempt and Paid overflow
+        # Batch 1 carried Batch 0's EN + ZH context into Free cascade attempts and Paid overflow
         self.assertEqual(free_prompts[1], paid_prompts[0])
+        self.assertEqual(free_prompts[2], paid_prompts[0])
         self.assertIn("Previous Batch Context", paid_prompts[0])
         self.assertIn("第三句。", paid_prompts[0])
+
+    @patch("time.sleep")
+    def test_run_channel_b_tal_translate_free_cascade_hydrogen_to_helium_without_paid(self, mock_sleep):
+        from pipeline.gemini import run_channel_b_tal_translate
+
+        segs = [
+            {"id": i, "start_sec": i * 10, "speaker": "Ira Glass", "en": f"Sentence number {i} with enough words here."}
+            for i in range(1, 7)
+        ]
+        free_models: list[str] = []
+        b0_json = json.dumps({"items": [{"id": i, "speaker": "Ira Glass", "zh": f"第{i}句。"} for i in (1, 2, 3)]})
+        b1_json = json.dumps({"items": [{"id": i, "speaker": "Ira Glass", "zh": f"第{i}句。"} for i in (4, 5, 6)]})
+
+        def free_stream(**kw):
+            model = kw["model"]
+            free_models.append(model)
+            if len(free_models) == 1:
+                return [MagicMock(text=b0_json)]
+            if model == "gemini-4-hydrogen":
+                raise Exception("429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier")
+            return [MagicMock(text=b1_json)]
+
+        free_client = MagicMock()
+        free_client.models.generate_content_stream.side_effect = free_stream
+        paid_client = MagicMock()
+
+        def fake_factory(api_key=None):
+            return free_client if api_key == "free_key" else paid_client
+
+        with patch.dict(
+            "os.environ",
+            {
+                "GEMINI_API_KEY": "paid_key",
+                "GEMINI_API_KEY_CH_B": "free_key",
+                "CH_B_FREE_RPM": "0",
+                "CH_B_FREE_RPD": "20",
+                "CH_B_FREE_OVERFLOW_TO_PAID": "true",
+                "CHUNK_SLEEP_SEC": "0",
+            },
+            clear=True,
+        ), patch("pipeline.gemini.create_genai_client", side_effect=fake_factory):
+            result = run_channel_b_tal_translate(
+                segments=segs,
+                glossary_text="",
+                duration_sec=100,
+                show_title="This American Life",
+                target_words_per_batch=15,
+                max_batches=2,
+            )
+
+        self.assertEqual(len(result), 6)
+        self.assertEqual(free_models, ["gemini-4-hydrogen", "gemini-4-hydrogen", "gemini-helium"])
+        paid_client.models.generate_content_stream.assert_not_called()
 
     @patch("pipeline.runner.atomic_save_episode")
     @patch("pipeline.runner.resolve_references_links", return_value=[])
