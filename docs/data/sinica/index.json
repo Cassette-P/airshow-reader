@@ -3,8 +3,26 @@
   "show_id": "sinica",
   "podcast_title": "Sinica Podcast",
   "rss_url": "https://rss.art19.com/sinica",
-  "updated_at": "2026-12-08T23:02:31Z",
+  "updated_at": "2026-12-18T12:18:06Z",
   "episodes": [
+    {
+      "guid": "gid://art19-episode-locator/V0/DNJrbCppeRNUEkGbFqkmegKsl2YmWohTdKwK_qDRT4w",
+      "title": "Last Globalist Standing: In Conversation with Adam Tooze, Live at Columbia",
+      "pub_date": "2026-12-18T05:00:00Z",
+      "duration_sec": 5705,
+      "audio_url": "https://rss.art19.com/episodes/63fd906a-c3cb-421c-99c5-4889f09892a6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "file": "episodes/gid_art19-episode-locator_V0_DNJrbCppeRNUEkGbFqkmegKsl2YmWohTdKwK_qDRT4w.json",
+      "summary_zh": "本期节目在哥伦比亚大学现场录制，Kaiser Kuo与历史学家Adam Tooze围绕“中国是否是最后的全球化者”展开对谈。针对中国坐拥1.6万亿美元创纪录商品贸易顺差却高举开放贸易旗帜的悖论，Adam Tooze提出，中国正以国家产业政策重塑全球分工，代表了一种脱离自由主义的新型全球化。两人剖析了正猛烈冲击欧洲汽车等高附加值产业的“中国冲击2.0”、美国关税壁垒对本土工薪阶层的反噬，并借历史视角解读“百年未有之大变局”与四大全球倡议。节目后半段还探讨了黄仁勋风波背后的美国“速球资本主义”、美俄中三极核竞争风险、民主与威权的国家信用之争，以及Kaiser的中美双重文化认同与音乐创作。",
+      "key_takeaways_zh": [
+        "中国并非西方自由主义框架下的传统全球化维护者，而是依托国家力量与强力产业政策、向非洲等地区输出制造体系的新型全球化者。",
+        "真正引发西方焦虑的并非贸易顺差本身，而是中国手握全球约三分之一制造业产能并强势切入高附加值产业，且“中国冲击2.0”因美国关税壁垒而主要落在欧洲身上。",
+        "在83%人口从事服务业的美国，靠高关税保护传统汽车业无法解决工薪阶层的医疗、教育与生活成本危机，反倒会令美国车企沦为失去竞争力的“恐龙”。",
+        "“百年未有之大变局”是中共在多重危机叠加的时代构建的新历史观，北京已超越对“G2”的执念，转而通过四大全球倡议在多极世界中多轨布局。",
+        "黄仁勋风波及其引发的英伟达市值腰斩，暴露了美国对华鹰派与硅谷科技派系的激烈内斗，折射出当下美国政商界高度失控的“速球资本主义”特征。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 467
+    },
     {
       "guid": "gid://art19-episode-locator/V0/aMjecnQPlR6-M6RhZXOSEtn95_t4FB5dwhu2zcIZgbw",
       "title": "What Does China Want from AI? Kristy Loke on the Race That Isn't",
