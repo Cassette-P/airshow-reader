@@ -3,14 +3,14 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-14T12:05:35Z",
+  "updated_at": "2026-12-19T05:10:36Z",
   "episodes": [
     {
       "guid": "46275 at https://www.thisamericanlife.org",
       "title": "903: The Big Blob of Compute",
       "pub_date": "2026-12-14T01:00:00Z",
-      "duration_sec": 3333,
-      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903_0.mp3",
+      "duration_sec": 3391,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903.mp3",
       "file": "episodes/46275_at_https_www.thisamericanlife.org.json",
       "summary_zh": "本期节目以“算力巨团”（The Big Blob of Compute）为母主题，探讨硅谷通往通用人工智能（AGI）的基建狂飙如何剧烈冲击美国基层小镇。在 Prologue 中，代班主持人 Zoe Chace 采访科技记者 Kevin Roose，揭秘 Dario Amodei 2017 年在 OpenAI 写下的内部论文：不断堆叠芯片与算力就能让模型更聪明，由此引爆科技巨头争夺数据中心、冲向“奇点”的竞赛。Act One 将镜头转向密歇根州梅森市，展现数据中心传闻引发的邻里撕裂：牙医 Tamara Bauer 走上抗议前线，而市政经理 Deb Stuart 试图提前立规防范风险，反被愤怒的市民视为与开发商暗通款曲。Act Two 记录基层治理在民怨中的失灵：虽经多轮修订，信任却彻底崩塌，抗议与罢免令市政官员身心俱疲。最终反建力量在选举夜跨党派胜出，甚至逼退了周边百亿美元项目，但在巨额算力资本面前，小镇“小人国”能否真正按住 AI 巨人仍是未知数。",
       "key_takeaways_zh": [
@@ -25,8 +25,8 @@
       "guid": "37484 at https://www.thisamericanlife.org",
       "title": "189: Hitler’s Yacht",
       "pub_date": "2026-12-07T01:00:00Z",
-      "duration_sec": 3547,
-      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/189/WhJtJIEp2lkONHUiLYLtPYRwsBdBnPOTXBTYNv8byAY/189.mp3",
+      "duration_sec": 3468,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/189.mp3",
       "file": "episodes/37484_at_https_www.thisamericanlife.org.json",
       "summary_zh": "本期节目围绕“历史符号与集体幻想”这一母题，追踪了德国帆船“东风号”在美国演变为“希特勒的游艇”的荒诞寓言。Prologue 中，Ira Glass 探访芝加哥博物馆展出的二战德军潜艇，点出馆方淡化纳粹色彩背后的大众猎奇心理。Act One 与 Act Two 里，记者 Alix Spiegel 还原了这艘战利品如何因商业炒作被贴上希特勒标签，历经破产藏家与江湖骗子，最终流落到佛罗里达州码头老板 J.J. Nelson 手中。面对大屠杀幸存者 Abe Resnick 的请求，J.J. 顶住枪击威胁、新纳粹五十万美元重金与官司，信守握手之约将其沉入迈阿密海底。多年后 Alix 不仅发现希特勒可能从未登船，仍在民间遍寻其残片——在憎恨与崇拜共同构筑的象征面前，历史真伪早已无关紧要。",
       "key_takeaways_zh": [

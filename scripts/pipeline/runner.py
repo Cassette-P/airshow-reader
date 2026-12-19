@@ -1,5 +1,6 @@
 """Main episode processing pipeline and incremental enrichment orchestrator."""
 
+import argparse
 from datetime import datetime, timezone
 import json
 import os
@@ -713,6 +714,350 @@ def run_enrich_links_pipeline(args, config: dict) -> None:
     log("LINKS", f"Enrich-links process finished. Attempted: {total_attempted}, Failed: {total_failed}, Skipped: {total_skipped}.")
 
 
+def _clamp_episode_timestamps(ep_data: dict, duration_sec: int) -> None:
+    """Clamp all timestamp fields in an episode record into [0, duration_sec] while preserving ordering."""
+    for seg in ep_data.get("transcript", []):
+        if isinstance(seg, dict) and isinstance(seg.get("start_sec"), int):
+            seg["start_sec"] = max(0, min(seg["start_sec"], duration_sec))
+    for key in ("highlights", "vocab_notes"):
+        items = ep_data.get(key, [])
+        for item in items:
+            if isinstance(item, dict) and isinstance(item.get("start_sec"), int):
+                item["start_sec"] = max(0, min(item["start_sec"], duration_sec))
+        items.sort(key=lambda x: x.get("start_sec", 0) if isinstance(x, dict) else 0)
+    refs = ep_data.get("references", [])
+    for ref in refs:
+        if isinstance(ref, dict) and isinstance(ref.get("start_sec"), int):
+            ref["start_sec"] = max(0, min(ref["start_sec"], duration_sec))
+    refs.sort(key=lambda x: (x.get("start_sec") is None, x.get("start_sec") or 0) if isinstance(x, dict) else (True, 0))
+
+
+def _realign_episode_data_with_asr(
+    show_id: str,
+    ep_data: dict,
+    local_audio: Path,
+    new_duration_sec: int,
+) -> tuple[bool, Optional[dict]]:
+    """Run fresh local faster-whisper ASR alignment against a newly downloaded MP3 and mutate ep_data in-place.
+
+    Uses force_asr=True so stale cached .words.json from the previous audio file is never reused.
+    Returns (success, stats_or_None).
+    """
+    import realign_timeline
+
+    asr_args = argparse.Namespace(
+        asr_model=get_tal_asr_model(),
+        asr_device=get_tal_asr_device(),
+        force_asr=True,
+    )
+    asr_data = realign_timeline.get_asr_words(show_id, ep_data, asr_args, local_audio=local_audio)
+    words = asr_data.get("words") or []
+    if not words:
+        log("WARN", f"[AUDIO-REPAIR] ASR produced 0 words for '{ep_data.get('title', '')}'.", show_id=show_id)
+        return False, None
+
+    ref_tokens, ref_times = realign_timeline.reference_from_asr_words(words)
+    new_starts, stats = realign_timeline.compute_new_starts(
+        ep_data.get("transcript", []),
+        ref_tokens,
+        ref_times,
+        new_duration_sec,
+    )
+    log(
+        "AUDIO-REPAIR",
+        f"[asr] {str(ep_data.get('title', ''))[:44]} | seg={stats['segments']} anchors={stats['anchors']} "
+        f"({stats['anchors_per_100_words']}/100w) | shift median={stats['median_shift']}s "
+        f"p90={stats['p90_shift']}s max={stats['max_shift']}s",
+        show_id=show_id,
+    )
+    if stats["anchors_per_100_words"] < realign_timeline.MIN_ANCHORS_PER_100_WORDS:
+        log(
+            "ERROR",
+            f"[AUDIO-REPAIR] Too few ASR anchors ({stats['anchors_per_100_words']}/100w < "
+            f"{realign_timeline.MIN_ANCHORS_PER_100_WORDS}); refusing to apply timeline.",
+            show_id=show_id,
+        )
+        return False, stats
+
+    realign_timeline.apply_new_timeline(ep_data, new_starts)
+    return True, stats
+
+
+def repair_tal_broken_audio_urls(
+    show: dict,
+    feed_entries: Optional[list] = None,
+    dry_run: bool = False,
+    limit: int = 0,
+    duration_realign_tolerance_sec: int = 5,
+) -> tuple[int, int, int]:
+    """Audit existing TAL episodes for broken (404/410/HTML) audio_url and auto-repair them.
+
+    For each dead URL:
+      1. Resolve the latest live ad-free archive MP3 URL from the official TAL episode page.
+      2. Verify the replacement URL responds HTTP 200/206 with non-HTML content.
+      3. Download the replacement MP3, measure exact duration_sec via ffprobe, and realign
+         transcript/highlights/vocab_notes/references via fresh local ASR (force_asr=True).
+      4. Atomically update episodes/<safe_guid>.json, index.json, and shows.json.
+
+    Returns:
+        (repaired_count, broken_found, failed_count)
+    """
+    if show.get("scraper_hook") != "tal":
+        return 0, 0, 0
+
+    from pipeline.hooks_tal import (
+        extract_tal_episode_number,
+        is_audio_url_broken,
+        is_audio_url_healthy,
+        probe_audio_url_status,
+        resolve_live_tal_archive_url,
+    )
+
+    show_id = show["id"]
+    show_dir = DOCS_DATA_DIR / show_id
+    index_file = show_dir / "index.json"
+    if not index_file.exists():
+        log("AUDIO-REPAIR", f"No index.json found at {index_file}. Skipping audio health check.", show_id=show_id)
+        return 0, 0, 0
+
+    try:
+        with open(index_file, "r", encoding="utf-8") as f:
+            index_data = json.load(f)
+    except Exception as e:
+        log("ERROR", f"[AUDIO-REPAIR] Failed to read {index_file}: {e}", show_id=show_id)
+        return 0, 0, 1
+
+    episodes = index_data.get("episodes", [])
+    if not episodes:
+        return 0, 0, 0
+
+    log("AUDIO-REPAIR", f"Checking audio URL health for {len(episodes)} existing TAL episode(s)...", show_id=show_id)
+
+    broken_entries: list[tuple[dict, Optional[int], str]] = []
+    for ep_meta in episodes:
+        audio_url = str(ep_meta.get("audio_url") or "").strip()
+        if not audio_url:
+            continue
+        status, ctype = probe_audio_url_status(audio_url)
+        if is_audio_url_broken(status, ctype):
+            broken_entries.append((ep_meta, status, ctype))
+            log(
+                "WARN",
+                f"[AUDIO-REPAIR] Broken audio detected for '{ep_meta.get('title', 'Unknown')}': "
+                f"HTTP {status} ({ctype or 'unknown'}) at {audio_url}",
+                show_id=show_id,
+            )
+        elif status is None:
+            log(
+                "WARN",
+                f"[AUDIO-REPAIR] Network error probing '{ep_meta.get('title', 'Unknown')}' ({audio_url}); skipping.",
+                show_id=show_id,
+            )
+        elif not is_audio_url_healthy(status, ctype):
+            log(
+                "WARN",
+                f"[AUDIO-REPAIR] Transient HTTP {status} probing '{ep_meta.get('title', 'Unknown')}' ({audio_url}); skipping.",
+                show_id=show_id,
+            )
+
+    broken_found = len(broken_entries)
+    if broken_found == 0:
+        log("AUDIO-REPAIR", f"All {len(episodes)} TAL episode audio URL(s) passed health check.", show_id=show_id)
+        return 0, 0, 0
+
+    # Lazy-build RSS slug link lookup maps only when at least one broken URL is found
+    rss_links_by_guid: dict[str, str] = {}
+    rss_links_by_ep_num: dict[int, str] = {}
+    entries_for_map = feed_entries
+    if entries_for_map is None and show.get("rss_url"):
+        try:
+            feed = fetch_rss(show["rss_url"], show_id=show_id)
+            entries_for_map = feed.entries
+        except Exception as e:
+            log("WARN", f"[AUDIO-REPAIR] Could not fetch RSS for slug lookup ({e}); will use transcript fallback.", show_id=show_id)
+            entries_for_map = []
+
+    for entry in entries_for_map or []:
+        link = str(entry.get("link") or "").strip()
+        if not link.startswith(("http://", "https://")):
+            continue
+        eguid = get_entry_guid(entry)
+        if eguid:
+            rss_links_by_guid[eguid] = link
+        ep_num = extract_tal_episode_number(title=str(entry.get("title") or ""), link=link)
+        if ep_num is not None and ep_num not in rss_links_by_ep_num:
+            rss_links_by_ep_num[ep_num] = link
+
+    target_broken = broken_entries[:limit] if limit > 0 else broken_entries
+    repaired_count = 0
+    failed_count = 0
+
+    for ep_meta, old_status, _ in target_broken:
+        guid = str(ep_meta.get("guid") or "").strip()
+        title = str(ep_meta.get("title") or "Untitled Episode").strip()
+        old_url = str(ep_meta.get("audio_url") or "").strip()
+        safe_guid = make_safe_guid(guid)
+        ep_file_rel = ep_meta.get("file") or f"episodes/{safe_guid}.json"
+        ep_file = show_dir / ep_file_rel
+
+        if not ep_file.exists():
+            log("ERROR", f"[AUDIO-REPAIR] Episode file missing at {ep_file}; cannot repair '{title}'.", show_id=show_id)
+            failed_count += 1
+            continue
+
+        new_url = resolve_live_tal_archive_url(
+            ep_meta,
+            rss_links_by_guid=rss_links_by_guid,
+            rss_links_by_ep_num=rss_links_by_ep_num,
+            show_id=show_id,
+        )
+        if not new_url:
+            log("ERROR", f"[AUDIO-REPAIR] Could not resolve live archive URL for '{title}' ({guid}).", show_id=show_id)
+            failed_count += 1
+            continue
+        if new_url == old_url:
+            log("WARN", f"[AUDIO-REPAIR] Official page still points to dead URL {new_url} for '{title}'; skipping.", show_id=show_id)
+            failed_count += 1
+            continue
+
+        new_status, new_ctype = probe_audio_url_status(new_url)
+        if not is_audio_url_healthy(new_status, new_ctype):
+            log(
+                "ERROR",
+                f"[AUDIO-REPAIR] Replacement URL for '{title}' is not healthy "
+                f"(HTTP {new_status}, {new_ctype or 'unknown'}): {new_url}",
+                show_id=show_id,
+            )
+            failed_count += 1
+            continue
+
+        log(
+            "AUDIO-REPAIR",
+            f"Found healthy replacement for '{title}' (was HTTP {old_status}): {old_url} -> {new_url}",
+            show_id=show_id,
+        )
+        if dry_run:
+            log("AUDIO-REPAIR", f"[DRY-RUN] Would download, probe duration, realign, and save '{title}'.", show_id=show_id)
+            continue
+
+        temp_dir = None
+        try:
+            with open(ep_file, "r", encoding="utf-8") as f:
+                ep_data = json.load(f)
+
+            old_duration_sec = int(ep_data.get("duration_sec") or 0)
+            temp_dir = Path(tempfile.mkdtemp(prefix=f"{show_id}_repair_"))
+            local_audio = temp_dir / "repaired.mp3"
+            download_audio_file(new_url, local_audio, show_id=show_id)
+            new_duration_sec = get_audio_duration_sec(local_audio, show_id=show_id)
+            dur_delta = new_duration_sec - old_duration_sec
+
+            log(
+                "AUDIO-REPAIR",
+                f"Probed replacement audio for '{title}': duration {old_duration_sec}s -> {new_duration_sec}s "
+                f"(delta={dur_delta:+d}s).",
+                show_id=show_id,
+            )
+
+            ep_data["audio_url"] = new_url
+            ep_data["duration_sec"] = new_duration_sec
+
+            aligned = False
+            if get_tal_asr_enabled() and ep_data.get("transcript"):
+                try:
+                    aligned, _ = _realign_episode_data_with_asr(
+                        show_id=show_id,
+                        ep_data=ep_data,
+                        local_audio=local_audio,
+                        new_duration_sec=new_duration_sec,
+                    )
+                except Exception as asr_err:
+                    log("WARN", f"[AUDIO-REPAIR] ASR timeline realignment failed for '{title}': {asr_err}", show_id=show_id)
+                    aligned = False
+
+            if not aligned:
+                if abs(dur_delta) > duration_realign_tolerance_sec:
+                    log(
+                        "ERROR",
+                        f"[AUDIO-REPAIR] Refusing to save '{title}': audio duration changed by {dur_delta:+d}s "
+                        f"(> {duration_realign_tolerance_sec}s) and ASR timeline realignment did not succeed.",
+                        show_id=show_id,
+                    )
+                    failed_count += 1
+                    continue
+                _clamp_episode_timestamps(ep_data, new_duration_sec)
+                log(
+                    "AUDIO-REPAIR",
+                    f"Duration delta ({dur_delta:+d}s) within tolerance; updated audio_url and clamped timestamps for '{title}'.",
+                    show_id=show_id,
+                )
+
+            atomic_save_episode(show, ep_data)
+            repaired_count += 1
+            log(
+                "AUDIO-REPAIR",
+                f"Successfully repaired '{title}' ({guid}) -> {new_url} (duration={new_duration_sec}s, asr_realigned={aligned}).",
+                show_id=show_id,
+            )
+        except Exception as e:
+            failed_count += 1
+            log("ERROR", f"[AUDIO-REPAIR] Failed repairing '{title}' ({guid}): {e}", show_id=show_id)
+        finally:
+            if temp_dir and temp_dir.exists():
+                shutil.rmtree(temp_dir, ignore_errors=True)
+
+    log(
+        "AUDIO-REPAIR",
+        f"TAL audio repair summary: broken={broken_found}, repaired={repaired_count}, failed={failed_count}.",
+        show_id=show_id,
+    )
+    return repaired_count, broken_found, failed_count
+
+
+def run_repair_audio_pipeline(args, config: dict) -> None:
+    """[REPAIR-AUDIO] Zero-API standalone audio URL audit & self-healing for TAL episodes."""
+    all_shows = config.get("shows", [])
+    valid_show_ids = {s["id"] for s in all_shows}
+
+    if args.show != "all" and args.show not in valid_show_ids:
+        log("ERROR", f"Unknown show_id: '{args.show}'. Valid configured shows: {sorted(list(valid_show_ids))}")
+        sys.exit(1)
+
+    if args.show == "all":
+        target_shows = [s for s in all_shows if s.get("enabled", True)]
+    else:
+        target_shows = [s for s in all_shows if s["id"] == args.show]
+
+    tal_shows = [s for s in target_shows if s.get("scraper_hook") == "tal"]
+    if not tal_shows:
+        log("AUDIO-REPAIR", "No TAL-hooked shows selected for audio repair. Exiting cleanly.")
+        return
+
+    total_repaired = 0
+    total_broken = 0
+    total_failed = 0
+    repair_limit = args.limit if getattr(args, "limit", 0) and args.limit > 0 else 0
+
+    for show in tal_shows:
+        repaired, broken, failed = repair_tal_broken_audio_urls(
+            show=show,
+            feed_entries=None,
+            dry_run=bool(getattr(args, "dry_run", False)),
+            limit=repair_limit,
+        )
+        total_repaired += repaired
+        total_broken += broken
+        total_failed += failed
+
+    log(
+        "AUDIO-REPAIR",
+        f"Standalone audio repair finished. Broken: {total_broken}, Repaired: {total_repaired}, Failed: {total_failed}.",
+    )
+    if total_broken > 0 and total_failed == total_broken and not getattr(args, "dry_run", False):
+        log("ERROR", f"All {total_failed} broken audio repair attempt(s) failed.")
+        sys.exit(1)
+
+
 def run_main_pipeline(args, config: dict, target_shows: list[dict]) -> tuple[int, int]:
     """Execute main episode fetching and processing loop across target shows."""
     total_episodes_attempted = 0
@@ -725,6 +1070,20 @@ def run_main_pipeline(args, config: dict, target_shows: list[dict]) -> tuple[int
         try:
             glossary_text = load_glossary_for_show(show)
             feed = fetch_rss(show["rss_url"], show_id=show_id)
+
+            if show.get("scraper_hook") == "tal":
+                try:
+                    repair_tal_broken_audio_urls(
+                        show=show,
+                        feed_entries=feed.entries,
+                        dry_run=bool(getattr(args, "dry_run", False)),
+                    )
+                except Exception as repair_err:
+                    log(
+                        "WARN",
+                        f"[AUDIO-REPAIR] Non-fatal error during TAL audio health check: {repair_err}",
+                        show_id=show_id,
+                    )
 
             episodes_to_process = filter_new_episodes(
                 feed.entries,

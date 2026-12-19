@@ -382,6 +382,137 @@ def hook_tal_preprocess(entry, show: dict) -> dict:
     }
 
 
+def resolve_tal_episode_slug_from_transcript(ep_num: int, show_id: str = "tal") -> str:
+    """Resolve canonical episode URL 'https://www.thisamericanlife.org/<ep_num>/<slug>' via transcript page."""
+    tx_url = f"https://www.thisamericanlife.org/{ep_num}/transcript"
+    try:
+        resp = requests.get(tx_url, headers=DEFAULT_HEADERS, timeout=20, allow_redirects=True)
+        if resp.status_code != 200:
+            return ""
+    except Exception as e:
+        log("WARN", f"[TAL-HOOK] Failed to resolve slug via transcript page {tx_url}: {e}", show_id=show_id)
+        return ""
+
+    soup = BeautifulSoup(resp.content, "html.parser")
+    pattern = re.compile(rf"^(?:https?://(?:www\.)?thisamericanlife\.org)?/{ep_num}/([A-Za-z0-9_-]+)(?:[/?#]|$)")
+    for a_tag in soup.find_all("a", href=True):
+        href = a_tag["href"].strip()
+        m = pattern.match(href)
+        if m and m.group(1).lower() != "transcript":
+            return f"https://www.thisamericanlife.org/{ep_num}/{m.group(1)}"
+    return ""
+
+
+def slugify_tal_title(title: str) -> str:
+    """Best-effort URL slug from TAL episode title (e.g. '189: Hitler’s Yacht' -> 'hitlers-yacht')."""
+    raw = str(title or "").strip()
+    m = TITLE_EP_REGEX.search(raw)
+    if m:
+        raw = m.group(2).strip()
+    # Remove apostrophes/possessive quotes before replacing non-alphanumerics with hyphens
+    raw = re.sub(r"[\u2018\u2019'`]", "", raw)
+    slug = re.sub(r"[^a-z0-9]+", "-", raw.lower()).strip("-")
+    return slug
+
+
+def probe_audio_url_status(url: str, timeout: int = 15) -> tuple[Optional[int], str]:
+    """Probe an audio URL with HEAD (and Range GET fallback on 403/405).
+
+    Returns:
+        (http_status_code_or_None, content_type_lowercase)
+    """
+    if not url or not str(url).startswith(("http://", "https://")):
+        return None, ""
+
+    try:
+        resp = requests.head(url, headers=DEFAULT_HEADERS, allow_redirects=True, timeout=timeout)
+        status = resp.status_code
+        ctype = (resp.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+    except Exception:
+        return None, ""
+
+    if status in (403, 405):
+        try:
+            range_headers = dict(DEFAULT_HEADERS)
+            range_headers["Range"] = "bytes=0-0"
+            with requests.get(url, headers=range_headers, allow_redirects=True, timeout=timeout, stream=True) as r_get:
+                status = r_get.status_code
+                ctype = (r_get.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+        except Exception:
+            return status, ctype
+
+    return status, ctype
+
+
+def is_audio_url_broken(status_code: Optional[int], content_type: str = "") -> bool:
+    """Return True strictly when probe confirms a dead link (404/410 or 200/206 HTML soft-404)."""
+    if status_code in (404, 410):
+        return True
+    if status_code in (200, 206) and content_type.lower().startswith("text/html"):
+        return True
+    return False
+
+
+def is_audio_url_healthy(status_code: Optional[int], content_type: str = "") -> bool:
+    """Return True when probe confirms a live non-HTML audio endpoint."""
+    return status_code in (200, 206) and not content_type.lower().startswith("text/html")
+
+
+def resolve_live_tal_archive_url(
+    ep_meta: dict,
+    rss_links_by_guid: Optional[dict[str, str]] = None,
+    rss_links_by_ep_num: Optional[dict[int, str]] = None,
+    show_id: str = "tal",
+) -> str:
+    """Resolve the current live ad-free archive MP3 URL for an existing TAL episode.
+
+    Tries canonical episode page candidates in priority order:
+    1. RSS entry.link (matched by guid or episode number)
+    2. Canonical slug scraped from https://www.thisamericanlife.org/<ep_num>/transcript
+    3. Best-effort slug constructed from episode title
+    """
+    guid = str(ep_meta.get("guid") or "").strip()
+    title = str(ep_meta.get("title") or "").strip()
+    audio_url = str(ep_meta.get("audio_url") or "").strip()
+    ep_num = extract_tal_episode_number(title=title, link=audio_url)
+
+    candidate_pages: list[str] = []
+    if rss_links_by_guid and guid and rss_links_by_guid.get(guid):
+        candidate_pages.append(rss_links_by_guid[guid])
+    if rss_links_by_ep_num and ep_num is not None and rss_links_by_ep_num.get(ep_num):
+        link = rss_links_by_ep_num[ep_num]
+        if link not in candidate_pages:
+            candidate_pages.append(link)
+
+    tried: set[str] = set()
+    for page_url in candidate_pages:
+        if not page_url or page_url in tried:
+            continue
+        tried.add(page_url)
+        archive_url, _, _ = fetch_tal_episode_page(page_url, show_id=show_id)
+        if archive_url:
+            return archive_url
+
+    if ep_num is not None:
+        tx_slug_url = resolve_tal_episode_slug_from_transcript(ep_num, show_id=show_id)
+        if tx_slug_url and tx_slug_url not in tried:
+            tried.add(tx_slug_url)
+            archive_url, _, _ = fetch_tal_episode_page(tx_slug_url, show_id=show_id)
+            if archive_url:
+                return archive_url
+
+        title_slug = slugify_tal_title(title)
+        if title_slug:
+            guessed_url = f"https://www.thisamericanlife.org/{ep_num}/{title_slug}"
+            if guessed_url not in tried:
+                tried.add(guessed_url)
+                archive_url, _, _ = fetch_tal_episode_page(guessed_url, show_id=show_id)
+                if archive_url:
+                    return archive_url
+
+    return ""
+
+
 def fetch_tal_show_notes_by_episode_meta(
     ep_data: dict,
     show_id: str = "tal",
@@ -398,6 +529,7 @@ def fetch_tal_show_notes_by_episode_meta(
     )
     if ep_num is None:
         return ""
-    ep_url = f"https://www.thisamericanlife.org/{ep_num}"
+    slug_url = resolve_tal_episode_slug_from_transcript(ep_num, show_id=show_id)
+    ep_url = slug_url or f"https://www.thisamericanlife.org/{ep_num}"
     _, notes, _ = fetch_tal_episode_page(ep_url, show_id=show_id)
     return notes

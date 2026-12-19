@@ -28,13 +28,14 @@ from pipeline.runner import (
     run_enrich_links_pipeline,
     run_enrichment_pipeline,
     run_main_pipeline,
+    run_repair_audio_pipeline,
 )
 
 
 def main():
     parser = argparse.ArgumentParser(description="Podcast bilingual reading processor (v3.0).")
     parser.add_argument("--show", type=str, default="all", help="Target show ID to process, or 'all' (default: all)")
-    parser.add_argument("--limit", type=int, default=1, help="单次最多处理的新单集数量 (default: 1)")
+    parser.add_argument("--limit", type=int, default=None, help="单次最多处理的单集数量 (default: 1；--repair-audio 下默认不限)")
     parser.add_argument("--max-age-days", type=int, default=None, help="仅处理发布时间距当前 UTC 不超过 N 天的单集（0 表示不限制；未设置时使用各节目配置的 default_max_age_days）")
     parser.add_argument("--chunk-sec", type=int, default=get_ch_b_chunk_sec(), help="音频切片时长（秒） (default: 300 or CH_B_CHUNK_SEC)")
     parser.add_argument("--dry-run", action="store_true", default=False, help="演习模式，不调用 Gemini API、不修改 JSON")
@@ -43,8 +44,12 @@ def main():
     parser.add_argument("--enrich", action="store_true", default=False, help="增量补跑模式：仅对存量单集补跑知识卡片（vocab_notes 与 references），低成本轻量模型")
     parser.add_argument("--enrich-links", action="store_true", default=False, help="参考资源外链增量补跑模式：仅对存量含 references 但缺失 links 的单集确定性补齐直达外链（无需 GEMINI_API_KEY）")
     parser.add_argument("--force-links", action="store_true", default=False, help="配合 --enrich-links 使用，忽略已有 links 键并强制重新解析刷新")
+    parser.add_argument("--repair-audio", action="store_true", default=False, help="存量 TAL 音频 URL 巡检与自愈模式：检测 404/失效音源、回源官网刷新并按新版 MP3 本地 ASR 重对齐（无需 GEMINI_API_KEY）")
     parser.add_argument("--no-cache", action="store_true", default=False, help="忽略已有 Channel B 缓存并强制重跑")
     args = parser.parse_args()
+
+    if args.limit is None:
+        args.limit = 0 if args.repair_audio else 1
 
     # Load registry
     config = load_podcasts_config()
@@ -64,6 +69,12 @@ def main():
             log("MIGRATE", "Migration completed successfully. Exiting 0 as requested by --migrate-only.")
         else:
             log("MIGRATE", "Data already in v3 format or nothing to migrate. Exiting 0.")
+        sys.exit(0)
+
+    # [REPAIR-AUDIO DETERMINISTIC SELF-HEALING - NO GEMINI API KEY REQUIRED]
+    if args.repair_audio:
+        ensure_tools_in_path()
+        run_repair_audio_pipeline(args, config)
         sys.exit(0)
 
     # [ENRICH-LINKS DETERMINISTIC BACKFILL - NO GEMINI API KEY REQUIRED]

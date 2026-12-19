@@ -456,12 +456,12 @@ def realign_one(show: dict, ep_meta: dict, args, local_audio: Optional[Path] = N
 
 def realign_saved_episode(
     show: dict, guid: str, safe_guid: str, local_audio: Optional[Path] = None, source: str = "auto",
-    asr_model: str = "base.en", asr_device: Optional[str] = None,
+    asr_model: str = "base.en", asr_device: Optional[str] = None, force_asr: bool = False,
 ) -> bool:
-    """Programmatic entry point used by agent_prep.finalize. Never raises on missing optional tooling."""
+    """Programmatic entry point used by agent_prep.finalize and audio repair. Never raises on missing optional tooling."""
     args = argparse.Namespace(
         source=source, asr_model=asr_model, asr_device=asr_device or os.environ.get("ASR_DEVICE", "auto"),
-        force_asr=False, dry_run=False, skip_validate=True,
+        force_asr=force_asr, dry_run=False, skip_validate=True,
     )
     ep_meta = {"guid": guid, "file": f"episodes/{safe_guid}.json"}
     try:

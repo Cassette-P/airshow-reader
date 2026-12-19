@@ -4,8 +4,8 @@
   "guid": "46275 at https://www.thisamericanlife.org",
   "title": "903: The Big Blob of Compute",
   "pub_date": "2026-12-14T01:00:00Z",
-  "duration_sec": 3333,
-  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903_0.mp3",
+  "duration_sec": 3391,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903.mp3",
   "summary_zh": "本期节目以“算力巨团”（The Big Blob of Compute）为母主题，探讨硅谷通往通用人工智能（AGI）的基建狂飙如何剧烈冲击美国基层小镇。在 Prologue 中，代班主持人 Zoe Chace 采访科技记者 Kevin Roose，揭秘 Dario Amodei 2017 年在 OpenAI 写下的内部论文：不断堆叠芯片与算力就能让模型更聪明，由此引爆科技巨头争夺数据中心、冲向“奇点”的竞赛。Act One 将镜头转向密歇根州梅森市，展现数据中心传闻引发的邻里撕裂：牙医 Tamara Bauer 走上抗议前线，而市政经理 Deb Stuart 试图提前立规防范风险，反被愤怒的市民视为与开发商暗通款曲。Act Two 记录基层治理在民怨中的失灵：虽经多轮修订，信任却彻底崩塌，抗议与罢免令市政官员身心俱疲。最终反建力量在选举夜跨党派胜出，甚至逼退了周边百亿美元项目，但在巨额算力资本面前，小镇“小人国”能否真正按住 AI 巨人仍是未知数。",
   "key_takeaways_zh": [
     "Prologue（Zoe Chace）：科技记者 Kevin Roose 揭秘 Dario Amodei 2017 年在 OpenAI 撰写的“算力巨团假说”密件，揭示 AI 巨头为冲向技术奇点而在全美疯狂抢建数据中心的由来。",
@@ -44,19 +44,19 @@
       "quote_en": "I don't understand why we would consider trying to zone something that everywhere else is actively fighting."
     },
     {
-      "start_sec": 2143,
+      "start_sec": 2192,
       "title_zh": "Act Two: 越修越糟的条例战",
       "summary_zh": "尽管市政团队采纳公众意见对条例进行了超过 25 项修改，但信息公开调档曝光的幕后联络、市长与卖地农场主的私交，以及表决时缺乏解释，让民众彻底认定官员在暗箱操作。曾经互相在草坪挥手问好的邻居 Tamara Bauer 与 Deb Stuart 当众决裂，后者更因承受巨大心理压力而在车库崩溃大哭。",
       "quote_en": "I spent a half hour trying to find a way to make your comment feasible. And I don't know what else to do."
     },
     {
-      "start_sec": 2564,
+      "start_sec": 2622,
       "title_zh": "各镇虚晃一枪的无奈之举",
       "summary_zh": "在与其他市政经理的线上交流中，Deb Stuart 惊讶地发现，密歇根州不少根本不具备高压电网条件的乡镇竟通过了毫无约束力的禁令，只为安抚怒气冲冲的选民；更有城镇打算故意违法立规、等着吃官司，好向民众证明地方政府其实毫无实权。",
       "quote_en": "And I think the frustration that we have in our streets is, you think we have more control than we do."
     },
     {
-      "start_sec": 2866,
+      "start_sec": 2923,
       "title_zh": "选举夜跨党派狂欢与隐忧",
       "summary_zh": "选举夜当晚，共和党人与民主党人罕见地在酒吧相拥而泣，庆祝三位前市长大胜入主市议会并成功罢免原议员，两周后附近一项百亿美元的数据中心项目也在抗议声中撤资。然而随着 Anthropic 以 1.5 万亿美元估值上市并承诺投入五千亿美元建设算力，这场“小人国”对阵 AI 巨人的较量远未结束。",
       "quote_en": "I have never been to an election night watch party that wasn't partisan. Republicans and Democrats are embracing, crying over the results."
@@ -67,7 +67,7 @@
       "term": "spread one's bets",
       "meaning_zh": "分散押注；多头布局",
       "note_zh": "源自投资与博弈语境，指在前景尚不明朗时同时布局多个方向以分散风险，此处形容早期 OpenAI 并未笃定大语言模型能成，而是在多条研发路线上同时试水。",
-      "start_sec": 106
+      "start_sec": 107
     },
     {
       "term": "big blob of compute",
@@ -91,7 +91,7 @@
       "term": "ballpark",
       "meaning_zh": "大致估算；粗略范围",
       "note_zh": "源自棒球场（ballpark）的场地隐喻，美式口语和商业对话中常指大致的估计数字，此处形容开发商口风极紧，只肯给出大概的用水量级。",
-      "start_sec": 1233
+      "start_sec": 1234
     },
     {
       "term": "roll out the red carpet",
@@ -115,7 +115,7 @@
       "term": "FOIA",
       "meaning_zh": "依据《信息自由法》申请调档",
       "note_zh": "缩写自 Freedom of Information Act，美国民众和记者常将其直接动词化（如“FOIA'd”），指依法向政府部门索取通信记录与公文以查证幕后往来。",
-      "start_sec": 2284
+      "start_sec": 2341
     }
   ],
   "references": [
@@ -211,7 +211,7 @@
       "creator": "AC/DC",
       "category": "media",
       "note_zh": "选举夜反建阵营的积极分子驱车经过市长家门口鸣笛庆祝时，车里震耳欲聋地播放着这首经典摇滚歌曲。",
-      "start_sec": 3122,
+      "start_sec": 3185,
       "links": [
         {
           "source": "wikipedia",
@@ -225,7 +225,7 @@
       "creator": "John K. Samson",
       "category": "media",
       "note_zh": "本期节目尾声及片尾演职员鸣谢环节选用的配乐歌曲。",
-      "start_sec": 3147,
+      "start_sec": 3205,
       "links": []
     }
   ],
@@ -246,14 +246,14 @@
     },
     {
       "id": 3,
-      "start_sec": 16,
+      "start_sec": 15,
       "speaker": "Zoe Chace",
       "en": "Exciting.",
       "zh": "听起来好刺激。"
     },
     {
       "id": 4,
-      "start_sec": 17,
+      "start_sec": 16,
       "speaker": "Kevin Roose",
       "en": "--of AI secrets.",
       "zh": "——里面全是 AI 的秘密。"
@@ -267,7 +267,7 @@
     },
     {
       "id": 6,
-      "start_sec": 30,
+      "start_sec": 31,
       "speaker": "Zoe Chace",
       "en": "How did you get ahold of the thing?",
       "zh": "你是怎么搞到这东西的？"
@@ -288,21 +288,21 @@
     },
     {
       "id": 9,
-      "start_sec": 38,
+      "start_sec": 37,
       "speaker": "Kevin Roose",
       "en": "I was sent this by several people because I was sort of curious to know, how did this all get started, this era of racing to build these data centers? It's like, what was the idea or the insight that kicked this all off?",
       "zh": "其实是好几个人发给我的，因为我当时有点好奇，这一切到底是怎么开始的——我是说，这种抢着建数据中心的时代？究竟是什么样的想法或洞察拉开了这一切的序幕？"
     },
     {
       "id": 10,
-      "start_sec": 56,
+      "start_sec": 57,
       "speaker": "Kevin Roose",
       "en": "We have never had this much urgency behind a major infrastructure project before. I mean, the national highway system got built over a 20- or 30-year period. We are doing this all in, like, 18 months.",
       "zh": "我们在重大基础设施项目上还从来没有过这么强的紧迫感。我是说，美国国家公路系统建了二三十年。而我们现在干这事儿，大概只用 18 个月。"
     },
     {
       "id": 11,
-      "start_sec": 74,
+      "start_sec": 73,
       "speaker": "Kevin Roose",
       "en": "You know? And it's many times bigger than the federal highway system, in terms of the dollar amounts.",
       "zh": "你懂吧？而且就资金规模而言，这比联邦公路系统大出好几倍。"
@@ -323,7 +323,7 @@
     },
     {
       "id": 14,
-      "start_sec": 106,
+      "start_sec": 107,
       "speaker": "Zoe Chace",
       "en": "And just to set the stage, back then, nine years ago, things were quite different from how they are now. It wasn't at all clear that large language models were going to work. OpenAI was trying lots of different things, spreading its bets.",
       "zh": "先交代一下背景，九年前的情况和现在截然不同。当时根本看不出大语言模型能行得通。OpenAI 在尝试各种不同的方向，到处下注。"
@@ -400,7 +400,7 @@
     },
     {
       "id": 25,
-      "start_sec": 237,
+      "start_sec": 238,
       "speaker": "Kevin Roose",
       "en": "And there's this great moment where he pulls a colleague into a conference room at OpenAI, and he gets a dry erase marker for the whiteboard. And he just starts drawing graphs and equations, like in a kind of manic frenzy of excitement.",
       "zh": "还有一个很精彩的瞬间，他把一位同事拉进 OpenAI 的会议室，拿起白板笔，然后就开始疯狂地画图表和公式，整个人处于一种近乎癫狂的兴奋状态。"
@@ -414,7 +414,7 @@
     },
     {
       "id": 27,
-      "start_sec": 272,
+      "start_sec": 273,
       "speaker": "Zoe Chace",
       "en": "Just make it bigger.",
       "zh": "把它变大就行了。"
@@ -498,7 +498,7 @@
     },
     {
       "id": 39,
-      "start_sec": 442,
+      "start_sec": 443,
       "speaker": "Zoe Chace",
       "en": "The companies seem caught off guard by this very human chaos that the blobs of compute are wreaking in these areas.",
       "zh": "这些公司似乎被“大团算力”在这些地方引发的、非常人性化的混乱打了个措手不及。"
@@ -512,7 +512,7 @@
     },
     {
       "id": 41,
-      "start_sec": 461,
+      "start_sec": 462,
       "speaker": "Kevin Roose",
       "en": "I think if you ask them, why are you building this stuff? they'll say, oh, we think the benefits of this technology are so incredible, and we just think there's so much value to be unlocked here and so much improvement to be had.",
       "zh": "我觉得如果你问他们，你们为什么要建这些东西？他们会说，哦，我们认为这项技术的好处太不可思议了，我们觉得这里有巨大的价值等待释放，还有巨大的提升空间。"
@@ -533,7 +533,7 @@
     },
     {
       "id": 44,
-      "start_sec": 509,
+      "start_sec": 510,
       "speaker": "Zoe Chace",
       "en": "Today on the show, we go to one small city in Michigan where the big blob is rolling into town. You know, I think with all this AI stuff happening around us right now, most of us are living with this vague feeling of churn. Something big is changing.",
       "zh": "今天的节目里，我们要去密歇根州的一座小城，“大团算力”正在开进这座城镇。你知道，我觉得随着现在周围发生这么多 AI 的事情，我们大多数人都带着一种隐约的动荡感生活着。某种巨大的事物正在改变。"
@@ -596,7 +596,7 @@
     },
     {
       "id": 53,
-      "start_sec": 640,
+      "start_sec": 641,
       "speaker": "Zoe Chace",
       "en": "I wanted to see it for myself, this new something that sprang up around the country this year. That's how I ended up in Tamara Bauer's car in Mason, Michigan.",
       "zh": "我想亲眼看看，这个今年在全国各地冒出来的新事物。这就是我为什么会坐在密歇根州梅森市 Tamara Bauer 车里的原因。"
@@ -610,7 +610,7 @@
     },
     {
       "id": 55,
-      "start_sec": 652,
+      "start_sec": 651,
       "speaker": "Tamara Bauer",
       "en": "Well, these are my signs. So I never had political signs in front of my office before, but I've got these things in front of my office and these things. And--",
       "zh": "嗯，这些是我的标语牌。我以前办公室前面从来没放过政治标语，但现在我办公室前面摆了这些，还有这些。而且——"
@@ -645,14 +645,14 @@
     },
     {
       "id": 60,
-      "start_sec": 691,
+      "start_sec": 692,
       "speaker": "Zoe Chace",
       "en": "We start driving out to this enormous farm where she thinks the data center is going to go. It's owned by the Hall family, Pete and Mike Hall. Over a year ago now, it seems these Hall cousins entered into some pending agreement with a developer out of Ohio.",
       "zh": "我们开车前往她认为数据中心将要落户的那片巨大的农场。它归 Hall 家族所有，也就是 Pete Hall 和 Mike Hall。一年多前，这对 Hall 堂兄弟似乎与一家来自俄亥俄州的开发商达成了一项待定协议。"
     },
     {
       "id": 61,
-      "start_sec": 707,
+      "start_sec": 706,
       "speaker": "Tamara Bauer",
       "en": "So the Hall farm begins right here.",
       "zh": "所以 Hall 农场就从这里开始。"
@@ -666,7 +666,7 @@
     },
     {
       "id": 63,
-      "start_sec": 710,
+      "start_sec": 711,
       "speaker": "Tamara Bauer",
       "en": "All right. So this is from that corner, all the way out. So I'm going to keep showing you here. So that's part of the original Hall farm.",
       "zh": "对。从那个角落开始，一直延伸到那边。我接着带你往前看。那是最初 Hall 农场的一部分。"
@@ -680,7 +680,7 @@
     },
     {
       "id": 65,
-      "start_sec": 726,
+      "start_sec": 727,
       "speaker": "Tamara Bauer",
       "en": "Yes.",
       "zh": "是的。"
@@ -757,7 +757,7 @@
     },
     {
       "id": 76,
-      "start_sec": 778,
+      "start_sec": 777,
       "speaker": "Zoe Chace",
       "en": "But her biggest thing is, people may be losing their homes. She has patients who've cried in her dental chair, who live right next door to this farm. They're scared they're going to be forced out.",
       "zh": "但她最担心的是，人们可能会失去家园。她有患者就住在这片农场隔壁，在她的牙科治疗椅上哭过。他们害怕自己会被迫搬走。"
@@ -778,7 +778,7 @@
     },
     {
       "id": 79,
-      "start_sec": 808,
+      "start_sec": 809,
       "speaker": "Zoe Chace",
       "en": "And it becomes their nightmare or fantasy of what can happen when they're built. Tamara has family in the middle of Indiana, so she's driven around the data center construction site there a few times.",
       "zh": "然后那里就成了他们心中关于建成后会发生什么的噩梦或幻想。Tamara 有亲戚住在印第安纳州中部，所以她开车去那里的一个数据中心工地转过几次。"
@@ -806,7 +806,7 @@
     },
     {
       "id": 83,
-      "start_sec": 853,
+      "start_sec": 852,
       "speaker": "Zoe Chace",
       "en": "Now, someone who the data center opponents hoped would lose her job after the election was actually Tamara's neighbor. She lives right across the street-- the city manager, Deb Stuart. When I visited, this Deb Stuart had recently put up two posts on LinkedIn that were making the rounds in Mason social networks.",
       "zh": "话说回来，数据中心反对者希望在选举后丢掉工作的人，其实正是 Tamara 的邻居。她就住在街对面——市政经理 Deb Stuart。我去拜访的时候，这位 Deb Stuart 最近刚在 LinkedIn 上发了两条帖子，正在梅森的社交圈里疯传。"
@@ -820,7 +820,7 @@
     },
     {
       "id": 85,
-      "start_sec": 885,
+      "start_sec": 886,
       "speaker": "Zoe Chace",
       "en": "Tamara hadn't seen it, so I pulled it up on my phone.",
       "zh": "Tamara 还没看过，所以我用手机翻出来给她看。"
@@ -834,7 +834,7 @@
     },
     {
       "id": 87,
-      "start_sec": 889,
+      "start_sec": 890,
       "speaker": "Tamara Bauer",
       "en": "I heard about it. I didn't read it.",
       "zh": "我听说过，没读过。"
@@ -883,21 +883,21 @@
     },
     {
       "id": 94,
-      "start_sec": 926,
+      "start_sec": 927,
       "speaker": "Zoe Chace",
       "en": "And he was like, wow. I went to high school with these people.",
       "zh": "他当时就感叹，哇，这些人都是我高中同学啊。"
     },
     {
       "id": 95,
-      "start_sec": 930,
+      "start_sec": 931,
       "speaker": "Zoe Chace",
       "en": "So how did this begin? Dario Amodei writes his paper in 2017, starts his company in San Francisco to build his own big blob in 2021. The big blob race heats up dramatically in 2024.",
       "zh": "那么这一切是怎么开始的呢？Dario Amodei 在 2017 年写了他的论文，2021 年在旧金山创办公司建造他自己的“大团算力”。2024 年，“大团算力”竞赛急剧升温。"
     },
     {
       "id": 96,
-      "start_sec": 943,
+      "start_sec": 944,
       "speaker": "Zoe Chace",
       "en": "When exactly did the race arrive here in rural Michigan? To find out, I went to talk to the neighbor across the street, Deb Stuart, city manager, in her office at City Hall.",
       "zh": "这场竞赛究竟是什么时候来到密歇根州这片乡村的？为了弄清楚，我去市政厅的办公室采访了住在街对面的邻居——市政经理 Deb Stuart。"
@@ -918,7 +918,7 @@
     },
     {
       "id": 99,
-      "start_sec": 956,
+      "start_sec": 958,
       "speaker": "Deb Stuart",
       "en": "How are you?",
       "zh": "最近怎么样？"
@@ -953,35 +953,35 @@
     },
     {
       "id": 104,
-      "start_sec": 969,
+      "start_sec": 971,
       "speaker": "Zoe Chace",
       "en": "Oh, right, right. Totally, I say. And it is. You can see the leaves changing right outside her window.",
       "zh": "哦，对，对。完全同意，我说。确实如此。从她办公室的窗户望出去，就能看到树叶正在变色。"
     },
     {
       "id": 105,
-      "start_sec": 977,
+      "start_sec": 976,
       "speaker": "Deb Stuart",
       "en": "This is my favorite time of year.",
       "zh": "这是我一年中最喜欢的时候。"
     },
     {
       "id": 106,
-      "start_sec": 978,
+      "start_sec": 977,
       "speaker": "Zoe Chace",
       "en": "Me, too.",
       "zh": "我也是。"
     },
     {
       "id": 107,
-      "start_sec": 980,
+      "start_sec": 979,
       "speaker": "Zoe Chace",
       "en": "Anyway, the data centers that are supposed to destroy all this pastorality, Deb says they did not arrive with a chorus of trumpets. Kind of the opposite.",
       "zh": "总之，Deb 说，这些本应毁掉所有田园风光的数据中心，并不是伴随着号角齐鸣到来的。恰恰相反。"
     },
     {
       "id": 108,
-      "start_sec": 989,
+      "start_sec": 990,
       "speaker": "Deb Stuart",
       "en": "So in the fall of-- would have been 2024, we got an inquiry about whether we could provide utilities to the west side of this-- outside of the west side of the city. We're doing some due diligence on a site.",
       "zh": "大概是在 2024 年秋天，我们收到了一项咨询，问我们能不能给城市西侧——也就是市区西侧外面——提供水电等公用事业服务。说他们正在对一块地做尽职调查。"
@@ -1023,14 +1023,14 @@
     },
     {
       "id": 114,
-      "start_sec": 1028,
+      "start_sec": 1029,
       "speaker": "Deb Stuart",
       "en": "No, because, actually, coming from an economic development side, these are very common calls.",
       "zh": "没有，因为其实从经济发展的角度来看，这类电话非常常见。"
     },
     {
       "id": 115,
-      "start_sec": 1033,
+      "start_sec": 1034,
       "speaker": "Zoe Chace",
       "en": "At the time this was happening, two years ago, fall of 2024, the state was working on a bill to try to attract data centers. States were trying to compete for the big blob at this point.",
       "zh": "就在这件事发生的时候，两年前，也就是 2024 年秋天，密歇根州正在制定一项法案，试图吸引数据中心。当时各州都在竞争这个“大团算力”。"
@@ -1107,7 +1107,7 @@
     },
     {
       "id": 126,
-      "start_sec": 1150,
+      "start_sec": 1151,
       "speaker": "Zoe Chace",
       "en": "People worried the emissions could cause cancer. The turbines were also really loud. The bad water story was from a data center in Oregon that had maybe contaminated the groundwater.",
       "zh": "人们担心排放物会致癌。那些涡轮机的噪音也非常大。至于水源污染的故事，则来自俄勒冈州的一个数据中心，它可能污染了地下水。"
@@ -1149,7 +1149,7 @@
     },
     {
       "id": 132,
-      "start_sec": 1212,
+      "start_sec": 1213,
       "speaker": "Zoe Chace",
       "en": "And if you set up the zoning right beforehand, meaning have in place what you want for your city before a proposal is actually on the table, you can protect your city to deal with water and noise, lights. Whatever people are worried about, you're ahead of the game.",
       "zh": "而且如果你提前把分区规划定好，意思是在开发商真正提交方案之前，就先把你对这座城市的规划要求落实到位，你就能保护你的城市，应对水资源、噪音、灯光等问题。不管人们担心什么，你都能占得先机。"
@@ -1163,7 +1163,7 @@
     },
     {
       "id": 134,
-      "start_sec": 1233,
+      "start_sec": 1234,
       "speaker": "Zoe Chace",
       "en": "Deb's an optimist. In the same way that her neighbor, Tamara, could not wrap her head around a huge building sitting in the middle of a field of soybeans, Deb couldn't picture this development being that much different from other economic developments. Like, OK, they will only share a ballpark amount of potential water usage.",
       "zh": "Deb 是个乐观主义者。就像她的邻居 Tamara 无法想象大豆田中间突然矗立起一座庞然大物一样，Deb 也无法想象这个开发项目会和其他经济发展项目有什么太大不同。比如，好吧，他们只肯透露一个大概的潜在用水量。"
@@ -1191,7 +1191,7 @@
     },
     {
       "id": 138,
-      "start_sec": 1292,
+      "start_sec": 1293,
       "speaker": "Zoe Chace",
       "en": "Did they come in all battered and shirts torn and one shoe on and hobbling in?",
       "zh": "他们进来的时候是不是鼻青脸肿、衬衫撕破、只穿了一只鞋、一瘸一拐的？"
@@ -1247,7 +1247,7 @@
     },
     {
       "id": 146,
-      "start_sec": 1379,
+      "start_sec": 1378,
       "speaker": "Zoe Chace",
       "en": "One person had already stepped down, they told her. People are quitting over this. They can't handle it.",
       "zh": "他们告诉她，已经有一个人辞职了。有人因为这事儿辞职不干了，他们受不了。"
@@ -1345,7 +1345,7 @@
     },
     {
       "id": 160,
-      "start_sec": 1491,
+      "start_sec": 1492,
       "speaker": "Deb Stuart",
       "en": "We had some open houses that maybe had 5, 10 people at them. We actually had really good conversations. I was proud of ourselves in that when things came up, we literally were checking them off.",
       "zh": "我们举办了几次开放日，大概有 5 到 10 个人参加。我们的对话其实非常愉快。我为我们感到骄傲的是，当大家提出问题时，我们真的一条一条地记下来并解决。"
@@ -1373,7 +1373,7 @@
     },
     {
       "id": 164,
-      "start_sec": 1526,
+      "start_sec": 1527,
       "speaker": "Zoe Chace",
       "en": "The head of the planning commission kicks it off by sounding almost threatening.",
       "zh": "规划委员会主席一开场，语气听起来几乎像是在威胁。"
@@ -1464,7 +1464,7 @@
     },
     {
       "id": 177,
-      "start_sec": 1692,
+      "start_sec": 1693,
       "speaker": "Zoe Chace",
       "en": "Instead, people feel like they're being sold out. That for some reason, the mayor and Deb are collaborating with some data center developer against them.",
       "zh": "相反，人们觉得自己被出卖了。觉得出于某种原因，市长和 Deb 正在与某个数据中心开发商勾结，联手对付他们。"
@@ -1667,7 +1667,7 @@
     },
     {
       "id": 206,
-      "start_sec": 1988,
+      "start_sec": 1987,
       "speaker": "Russ Whipple",
       "en": "I guess, I don't understand this complete revulsion for growth. The reason that data centers are considered something to at least be prepared for-- and that's what we're trying to do here-- is they do pay a lot of taxes. And they do not generate a lot of employees.",
       "zh": "我想，我实在无法理解这种对经济增长的彻底厌恶。数据中心之所以被认为至少值得我们提前做好准备——而这正是我们在这里努力做的——是因为它们确实缴纳了大量税款，而且不会产生大量员工。"
@@ -1681,7 +1681,7 @@
     },
     {
       "id": 208,
-      "start_sec": 2018,
+      "start_sec": 2019,
       "speaker": "Russ Whipple",
       "en": "They're what our master plan calls a high-value, low-impact use.",
       "zh": "它们就是我们总体规划中所说的“高价值、低影响”的用地类型。"
@@ -1765,910 +1765,910 @@
     },
     {
       "id": 220,
-      "start_sec": 2143,
+      "start_sec": 2192,
       "speaker": "Deb Stuart",
       "en": "5 square miles. So, I mean, these are the things where these were legitimate amendments that they proposed that we're responding to and saying, that's not legal.",
       "zh": "5 平方英里。所以我的意思是，这些都是他们提出的实实在在的修正案，而我们只能回应说，那是不合法的。"
     },
     {
       "id": 221,
-      "start_sec": 2158,
+      "start_sec": 2216,
       "speaker": "Zoe Chace",
       "en": "She says, for so many suggestions that came in, she'd call experts around the state.",
       "zh": "她说，针对收到的这么多建议，她会打电话给全州各地的专家咨询。"
     },
     {
       "id": 222,
-      "start_sec": 2164,
+      "start_sec": 2221,
       "speaker": "Deb Stuart",
       "en": "Is there any way that you know of how to do this in Michigan? Is there any way-- and when we would get feedback of, no, you can't do it, then we'd come to the meeting, and they'd be like, well, you didn't listen to our comment.",
       "zh": "“据你所知，在密歇根州有什么办法能做到这一点吗？有没有任何办法……”而当我们得到的反馈是“不行，你们不能这么做”时，我们去开会，他们就会说：“好吧，你们根本没听取我们的意见。”"
     },
     {
       "id": 223,
-      "start_sec": 2175,
+      "start_sec": 2233,
       "speaker": "Deb Stuart",
       "en": "And I'm thinking, I spent a half hour trying to find a way to make your comment feasible. And I don't know what else to do.",
       "zh": "而我心想，我花了半个小时试图找到一种方法让你的意见变得可行。我实在不知道还能怎么办了。"
     },
     {
       "id": 224,
-      "start_sec": 2188,
+      "start_sec": 2245,
       "speaker": "Zoe Chace",
       "en": "They did end up making more than 25 amendments to the thing, based on public comment. One of them, for example, was about backup generators. Generators could only be used in an emergency, first of all. The amendment added they also had to meet the strongest of federal emissions standards.",
       "zh": "他们最终确实根据公众意见对这份条例做了超过25处修改。比如其中一条是关于备用发电机的。首先，发电机只能在紧急情况下使用；修正案还补充规定，它们必须达到最严格的联邦排放标准。"
     },
     {
       "id": 225,
-      "start_sec": 2205,
+      "start_sec": 2262,
       "speaker": "Deb Stuart",
       "en": "And so I was, at that time, very hopeful of, if people saw that we really looked into this issue, but they didn't trust that we did.",
       "zh": "所以当时我满怀希望，觉得只要大家看到我们真的在认真研究这个问题，就会信任我们，但他们并没有。"
     },
     {
       "id": 226,
-      "start_sec": 2213,
+      "start_sec": 2271,
       "speaker": "Zoe Chace",
       "en": "One big reason they didn't trust was that when a lot of these amendments came up in the city council, Deb and the other city council members who voted against them didn't say, no, no, we looked into that. Here's a whole explanation for why it's not legal. They were just like, no.",
       "zh": "他们不信任的一个很大原因在于，当很多修正案在市议会提出时，Deb 和其他投反对票的市议员并没有说：“不不，我们研究过这个问题了，这是它不合法的完整解释。”他们只是直接说：“不行。”"
     },
     {
       "id": 227,
-      "start_sec": 2231,
+      "start_sec": 2289,
       "speaker": "Zoe Chace",
       "en": "So to the public, it looked like they weren't being taken seriously at all. Deb's answer to that is, we released so many documents that explained our reasoning behind every single choice that we made during this whole thing.",
       "zh": "所以在公众看来，他们完全没有被认真对待。Deb 对此的回应是：我们公开了那么多文件，解释了整件事中我们所做的每一个决定背后的理由。"
     },
     {
       "id": 228,
-      "start_sec": 2245,
+      "start_sec": 2303,
       "speaker": "Zoe Chace",
       "en": "Because this is America, because this is 2026, everyone had theories as for what was really going on. And a huge reason for that was that people felt important things had been kept secret from them for a year or more.",
       "zh": "因为这里是美国，因为现在是2026年，每个人对背后到底在发生什么都有自己的阴谋论。而一个很大的原因是，人们觉得重要的事情被隐瞒了一年甚至更久。"
     },
     {
       "id": 229,
-      "start_sec": 2258,
+      "start_sec": 2317,
       "speaker": "Zoe Chace",
       "en": "A short list-- the mayor's, quote unquote, \"little boys' trip\" to New Albany, Ohio, where he and two other city council members looked at a data center and were toured around by the self-same developer who was making a request for utilities in Mason.",
       "zh": "简单列举一下：市长所谓的“男生小旅行”，去了俄亥俄州的新奥尔巴尼，他和另外两名市议员去参观了一个数据中心，全程由那位正在梅森申请公用事业接入的开发商陪同。"
     },
     {
       "id": 230,
-      "start_sec": 2275,
+      "start_sec": 2333,
       "speaker": "Zoe Chace",
       "en": "Before and after that trip, Deb was in touch with city management in New Albany with questions about their data centers.",
       "zh": "在那次旅行前后，Deb 也一直与新奥尔巴尼的市政管理部门保持联系，询问有关他们数据中心的问题。"
     },
     {
       "id": 231,
-      "start_sec": 2284,
+      "start_sec": 2341,
       "speaker": "Zoe Chace",
       "en": "Someone FOIA'd the county drain commissioner and found out that Deb had connected the developer to the county drain commissioner about whether or not a drain would have to be moved in the case of a development. The mayor and Pete Hall, the guy selling his farm, they are drinking buddies and grew up together.",
       "zh": "有人通过《信息自由法》向县排水专员调取了记录，发现 Deb 曾把开发商介绍给县排水专员，讨论如果进行开发，是否需要改道排水沟。而市长和卖掉农场的 Pete Hall 是酒友，两人从小一起长大。"
     },
     {
       "id": 232,
-      "start_sec": 2301,
+      "start_sec": 2359,
       "speaker": "Zoe Chace",
       "en": "Mayor Whipple's parents have land across the street from that Hall farm and maybe want to sell. The mayor and Deb say they haven't been hiding anything from the public. The mayor and Pete do indeed drink together.",
       "zh": "Whipple 市长的父母在 Hall 农场街对面有块地，说不定也想卖。市长和 Deb 都表示他们没有向公众隐瞒任何事。市长和 Pete 确实经常一起喝酒。"
     },
     {
       "id": 233,
-      "start_sec": 2314,
+      "start_sec": 2372,
       "speaker": "Zoe Chace",
       "en": "His parents do have land across the street, but that has nothing to do with any of this.",
       "zh": "他父母在街对面也确实有地，但那跟这件事没有任何关系。"
     },
     {
       "id": 234,
-      "start_sec": 2321,
+      "start_sec": 2379,
       "speaker": "Zoe Chace",
       "en": "The city council meetings, which happened every other Monday, they kind of went like that first one every single time. It was like a recurring TV show. I've watched a bunch of them.",
       "zh": "每隔一个星期一举行的市议会会议，每次都跟第一次差不多。就像一部定期播出的电视剧。我看过好几场。"
     },
     {
       "id": 235,
-      "start_sec": 2331,
+      "start_sec": 2389,
       "speaker": "Zoe Chace",
       "en": "It really developed into a thing. Same characters, same programming.",
       "zh": "它真的演变成了一档固定节目。同样的角色，同样的剧情。"
     },
     {
       "id": 236,
-      "start_sec": 2335,
+      "start_sec": 2391,
       "speaker": "Resident 6",
       "en": "Oh, y'all know me.",
       "zh": "哦，你们都认识我。"
     },
     {
       "id": 237,
-      "start_sec": 2337,
+      "start_sec": 2394,
       "speaker": "Zoe Chace",
       "en": "There was this one guy who discovered he had a real talent for going on long rants. Everyone would applaud afterwards.",
       "zh": "有个人发现自己特别擅长发表长篇大论的慷慨陈词，每次讲完大家都会鼓掌。"
     },
     {
       "id": 238,
-      "start_sec": 2344,
+      "start_sec": 2400,
       "speaker": "Resident 7",
       "en": "Can you speak Chinese?",
       "zh": "你会说中文吗？"
     },
     {
       "id": 239,
-      "start_sec": 2344,
+      "start_sec": 2400,
       "speaker": "Resident 7",
       "en": "You've gotta learn it fast because the hole you're in is so deep, you're almost there.",
       "zh": "你得赶紧学了，因为你给自己挖的坑太深，都快穿到地球另一边了。"
     },
     {
       "id": 240,
-      "start_sec": 2352,
+      "start_sec": 2403,
       "speaker": "Zoe Chace",
       "en": "This woman, Paula, starts live-streaming every meeting and heckling. That's her laughing there. She always wears red and red lipstick.",
       "zh": "这位名叫 Paula 的女士开始直播每一场会议并现场起哄。刚才笑的就是她。她总是穿红衣服，涂红唇膏。"
     },
     {
       "id": 241,
-      "start_sec": 2362,
+      "start_sec": 2418,
       "speaker": "Zoe Chace",
       "en": "And you know who else started showing up? Deb's neighbor, Tamara, the dentist.",
       "zh": "你知道还有谁也开始露面了吗？Deb 的邻居，牙医 Tamara。"
     },
     {
       "id": 242,
-      "start_sec": 2368,
+      "start_sec": 2424,
       "speaker": "Tamara Bauer",
       "en": "I tried to come up here and be nice. I'm over it. You guys, you just don't earn it.",
       "zh": "我试过站到这里来客客气气地说话。我受够了。你们这些人，根本不配。"
     },
     {
       "id": 243,
-      "start_sec": 2375,
+      "start_sec": 2432,
       "speaker": "Tamara Bauer",
       "en": "Deb, I've said over and over again, you're my neighbor. Your husband reminded me when he came up and talked to me the other day that we're not friends. OK?",
       "zh": "Deb，我一遍又一遍地说过，你是我的邻居。前几天你丈夫过来跟我说话时提醒我，我们不是朋友，好吗？"
     },
     {
       "id": 244,
-      "start_sec": 2384,
+      "start_sec": 2441,
       "speaker": "Tamara Bauer",
       "en": "I never claimed we were friends. I said, we were neighbors. I wanted to be neighborly.",
       "zh": "我从来没说我们是朋友。我说的是，我们是邻居。我只是想保持邻里和睦。"
     },
     {
       "id": 245,
-      "start_sec": 2388,
+      "start_sec": 2445,
       "speaker": "Tamara Bauer",
       "en": "What you're doing is not what we want.",
       "zh": "你们现在做的事情，不是我们想要的。"
     },
     {
       "id": 246,
-      "start_sec": 2392,
+      "start_sec": 2449,
       "speaker": "Zoe Chace",
       "en": "She told me the whole story. Deb's husband was out mowing their lawn, and she went out to her mailbox. She says she waved.",
       "zh": "她给我讲了整件事的经过。当时 Deb 的丈夫正在外面修剪草坪，她去信箱拿信。她说自己挥了挥手。"
     },
     {
       "id": 247,
-      "start_sec": 2399,
+      "start_sec": 2457,
       "speaker": "Zoe Chace",
       "en": "She says he glared. She heard his lawn mower shut off. He asked for her to cross the street, to his side.",
       "zh": "她说他瞪了她一眼，接着她听到割草机熄火了。他叫她过马路，到他那边去。"
     },
     {
       "id": 248,
-      "start_sec": 2406,
+      "start_sec": 2463,
       "speaker": "Tamara Bauer",
       "en": "Your husband told me we would get 50% off on our taxes. We don't care if we pay 50% less for this kind of project. We'll keep paying those taxes to not have this project. We've told you over and over again, this is not what we want.",
       "zh": "你丈夫告诉我，我们的税会减半。我们才不在乎为了这种项目少交50%的税。我们宁愿继续交那些税，也不要这个项目。我们一遍又一遍地告诉过你，这不是我们想要的。"
     },
     {
       "id": 249,
-      "start_sec": 2424,
+      "start_sec": 2482,
       "speaker": "Tamara Bauer",
       "en": "I was also accused of putting your family at risk.",
       "zh": "我还被指责把你们家置于危险之中。"
     },
     {
       "id": 250,
-      "start_sec": 2428,
+      "start_sec": 2485,
       "speaker": "Zoe Chace",
       "en": "She's talking about this one meeting where she mentioned where Deb lived.",
       "zh": "她指的是有一次开会时，她提到了 Deb 住在哪里。"
     },
     {
       "id": 251,
-      "start_sec": 2431,
+      "start_sec": 2490,
       "speaker": "Tamara Bauer",
       "en": "Listen, I had to stand up here for months, and I could not speak unless I announced my address. I made a comment that we were neighbors. So I think your husband felt I put your family at risk.",
       "zh": "听着，几个月来我站在这里发言，不报出自己的地址就不能开口。我只是提了一句我们是邻居。所以我想你丈夫觉得我把你们家置于危险之中了。"
     },
     {
       "id": 252,
-      "start_sec": 2443,
+      "start_sec": 2500,
       "speaker": "Tamara Bauer",
       "en": "I never wanted to do that. And that's not my intent. If anyone put your family at risk, it's you.",
       "zh": "我从来没想过那样做，那也不是我的本意。如果说有谁把你们家置于危险之中，那也是你自己。"
     },
     {
       "id": 253,
-      "start_sec": 2447,
+      "start_sec": 2506,
       "speaker": "Tamara Bauer",
       "en": "So I don't want your children attacked and ridiculed at school. But think about their friends. Think about their friends' parents.",
       "zh": "我也不希望你的孩子在学校里受到攻击和嘲笑。但想想他们的朋友，想想他们朋友的父母吧。"
     },
     {
       "id": 254,
-      "start_sec": 2461,
+      "start_sec": 2519,
       "speaker": "Deb Stuart",
       "en": "I remember one of the early meetings where there was a lot of anger. I heard a group of people speaking, and they were talking. And they had clearly just met at that meeting.",
       "zh": "我记得早期有一次会议，现场充满愤怒。我听到一群人在说话，他们聊着天，明显是在那次会议上刚认识的。"
     },
     {
       "id": 255,
-      "start_sec": 2474,
+      "start_sec": 2532,
       "speaker": "Deb Stuart",
       "en": "It was very early on. And they were talking about, hey, maybe we could meet up. Maybe we could go to the bar.",
       "zh": "那是在非常早期的时候。他们在说：“嘿，也许我们可以聚一聚，也许我们可以去酒吧。”"
     },
     {
       "id": 256,
-      "start_sec": 2480,
+      "start_sec": 2537,
       "speaker": "Deb Stuart",
       "en": "Maybe we could hang out. Maybe we could talk about these things.",
       "zh": "“也许我们可以一起玩，聊聊这些事。”"
     },
     {
       "id": 257,
-      "start_sec": 2484,
+      "start_sec": 2542,
       "speaker": "Zoe Chace",
       "en": "Nobody was asking Deb to go to a bar. In fact, one of the things that was uniting them all was how mad they were at her and all this. There was this whole community developing.",
       "zh": "没人邀请 Deb 去酒吧。事实上，把他们团结在一起的原因之一，就是他们对她和这一切有多愤怒。一个完整的社群正在形成。"
     },
     {
       "id": 258,
-      "start_sec": 2495,
+      "start_sec": 2552,
       "speaker": "Zoe Chace",
       "en": "They had hats and shirts, new friends. Deb found herself suddenly on the other side of this town she felt very much a part of, alone.",
       "zh": "他们有了定制的帽子和T恤，交了新朋友。Deb 突然发现自己站在了这个她曾深感归属的小镇的对立面，孤立无援。"
     },
     {
       "id": 259,
-      "start_sec": 2504,
+      "start_sec": 2561,
       "speaker": "Deb Stuart",
       "en": "It was a very dark place because I did not see a path of where I would not be the enemy of this issue. And that was when my husband, one night, found me in our garage just bawling.",
       "zh": "那是一段非常黑暗的时期，因为我看不到任何能让我不成为这件事公敌的出路。就在那时，一天晚上，我丈夫在车库里发现我正在放声大哭。"
     },
     {
       "id": 260,
-      "start_sec": 2525,
+      "start_sec": 2582,
       "speaker": "Deb Stuart",
       "en": "And I just don't think I can-- I don't want my kids to see me like this. And that's when he said, you need to start talking to somebody. I can't help you the way I want to.",
       "zh": "我只是觉得我撑不住了——我不想让孩子们看到我这样。就在那时他说：“你得开始找人聊聊了，我没法按我希望的方式帮到你。”"
     },
     {
       "id": 261,
-      "start_sec": 2536,
+      "start_sec": 2593,
       "speaker": "Deb Stuart",
       "en": "And I can't keep seeing you like this. You have to start talking to someone on how to manage this. And that was when I really started talking to a therapist, started talking to other city managers.",
       "zh": "“我也不能一直看着你这样。你必须开始找人谈谈怎么应对这一切。”就在那时，我真正开始看心理治疗师，也开始和其他市政经理交流。"
     },
     {
       "id": 262,
-      "start_sec": 2548,
+      "start_sec": 2605,
       "speaker": "Zoe Chace",
       "en": "Other city managers were also having a hard time, all over the state. She would see them on Zoom calls all the time. They were struggling.",
       "zh": "全州各地的其他市政经理也同样不好过。她经常在 Zoom 视频会议上看到他们，大家都在苦苦挣扎。"
     },
     {
       "id": 263,
-      "start_sec": 2556,
+      "start_sec": 2614,
       "speaker": "Zoe Chace",
       "en": "They didn't look well, she says. They didn't look like themselves. And she found something out in those calls that was really surprising.",
       "zh": "她说他们看起来气色很差，完全不像平时的自己。而且她在那些通话中发现了一件非常令人惊讶的事。"
     },
     {
       "id": 264,
-      "start_sec": 2564,
+      "start_sec": 2622,
       "speaker": "Zoe Chace",
       "en": "Some other cities and townships in Michigan had passed moratoriums on data centers or other regulations that seemed to Deb like, wait, isn't that illegal? How did you do that?",
       "zh": "密歇根州的其他一些城市和乡镇通过了数据中心暂停令或其他法规，在 Deb 看来就像：“等等，那不是违法的吗？你们是怎么做到的？”"
     },
     {
       "id": 265,
-      "start_sec": 2576,
+      "start_sec": 2633,
       "speaker": "Deb Stuart",
       "en": "And so I reached out to them, and they said, we don't have any utility hookup. We don't have any high transmission lines. We're not going to get a data center.",
       "zh": "于是我联系了他们，他们说：“我们没有任何公用事业接入点，也没有高压输电线，我们根本不会有数据中心。”"
     },
     {
       "id": 266,
-      "start_sec": 2585,
+      "start_sec": 2643,
       "speaker": "Deb Stuart",
       "en": "But this made our people happy to put it in. This will never be tested.",
       "zh": "“但把这条写进去能让我们的人民开心。这永远不会被真正检验。”"
     },
     {
       "id": 267,
-      "start_sec": 2590,
+      "start_sec": 2647,
       "speaker": "Zoe Chace",
       "en": "Well, it's like a fake, kind of.",
       "zh": "嗯，有点像是做做样子。"
     },
     {
       "id": 268,
-      "start_sec": 2591,
+      "start_sec": 2649,
       "speaker": "Deb Stuart",
       "en": "Well, I mean, it's in their ordinance. But they'll never get sued because they'll never have a request.",
       "zh": "嗯，我的意思是，它确实写进了他们的条例里。但他们永远不会被告，因为他们永远不会收到申请。"
     },
     {
       "id": 269,
-      "start_sec": 2599,
+      "start_sec": 2657,
       "speaker": "Zoe Chace",
       "en": "They pass something to appease people, not because it was actually addressing anything real.",
       "zh": "他们通过某项规定只是为了安抚民众，而不是因为它真的解决了什么实际问题。"
     },
     {
       "id": 270,
-      "start_sec": 2607,
+      "start_sec": 2665,
       "speaker": "Deb Stuart",
       "en": "Exactly.",
       "zh": "没错。"
     },
     {
       "id": 271,
-      "start_sec": 2609,
+      "start_sec": 2667,
       "speaker": "Zoe Chace",
       "en": "She talked to five townships at least, she says, who've done that. What these other city council members wanted, Deb says, was just to keep their jobs. And she says she's heard of other city councils with a different strategy to end the angry meetings.",
       "zh": "她说她至少和五个这样做的乡镇谈过。Deb 说，其他市议会成员想要的只是保住自己的饭碗。她还听说其他市议会有另一种策略来结束这些充满愤怒的会议。"
     },
     {
       "id": 272,
-      "start_sec": 2624,
+      "start_sec": 2681,
       "speaker": "Deb Stuart",
       "en": "To do a moratorium or do something that's not legal and to get sued, to be able to tell their public that we had no choice.",
       "zh": "颁布暂停令或做一些不合法的事，然后等着被告，这样就能告诉公众：我们别无选择。"
     },
     {
       "id": 273,
-      "start_sec": 2634,
+      "start_sec": 2691,
       "speaker": "Zoe Chace",
       "en": "Oof.",
       "zh": "呃。"
     },
     {
       "id": 274,
-      "start_sec": 2636,
+      "start_sec": 2694,
       "speaker": "Deb Stuart",
       "en": "That is a strategy that some communities in Michigan are taking.",
       "zh": "这就是密歇根州一些社区正在采取的策略。"
     },
     {
       "id": 275,
-      "start_sec": 2638,
+      "start_sec": 2696,
       "speaker": "Zoe Chace",
       "en": "It's just like, let me show you how little power I have.",
       "zh": "简直就像是说：“让我向你们展示一下我的权力有多小。”"
     },
     {
       "id": 276,
-      "start_sec": 2643,
+      "start_sec": 2700,
       "speaker": "Deb Stuart",
       "en": "Right. And I think the frustration that we have in our streets is, you think we have more control than we do.",
       "zh": "对。而且我认为我们在街头巷尾感受到的挫败感在于，你们以为我们拥有的控制权比实际要大得多。"
     },
     {
       "id": 277,
-      "start_sec": 2651,
+      "start_sec": 2709,
       "speaker": "Zoe Chace",
       "en": "That doesn't even feel good, because then who's in control?",
       "zh": "这听起来甚至让人很不好受，因为那到底是谁在掌控局面呢？"
     },
     {
       "id": 278,
-      "start_sec": 2655,
+      "start_sec": 2712,
       "speaker": "Deb Stuart",
       "en": "I know.",
       "zh": "我知道。"
     },
     {
       "id": 279,
-      "start_sec": 2661,
+      "start_sec": 2718,
       "speaker": "Zoe Chace",
       "en": "As it became clear that they were going to move forward with some version of the ordinance, people were so upset they started gathering signatures to repeal it, and also signatures to recall every public official associated with it. Lawn signs bloomed all over the place.",
       "zh": "随着人们越来越清楚他们打算推进某种版本的条例，大家非常愤怒，开始收集签名要求废除该条例，同时收集签名要求罢免所有与之相关的公职人员。草坪标语牌到处冒了出来。"
     },
     {
       "id": 280,
-      "start_sec": 2677,
+      "start_sec": 2735,
       "speaker": "Zoe Chace",
       "en": "\"No data centers in Mason,\" but also in Howell, in Solon, in Wixom, in Macomb.",
       "zh": "“梅森不要数据中心”，但在豪厄尔、索伦、威克瑟姆、马科姆也一样。"
     },
     {
       "id": 281,
-      "start_sec": 2684,
+      "start_sec": 2742,
       "speaker": "Zoe Chace",
       "en": "In Mason, three former mayors came out of retirement to run for city council in the upcoming election. The idea was replace anyone who seemed to be siding with the current mayor that the data center development could possibly be positive for the city.",
       "zh": "在梅森，三位前市长复出，参加即将举行的市议会选举。他们的想法是，换掉任何看起来站在现任市长一边、认为数据中心开发可能对城市有利的人。"
     },
     {
       "id": 282,
-      "start_sec": 2698,
+      "start_sec": 2756,
       "speaker": "Zoe Chace",
       "en": "Replace them with people who promise to do everything they could to stop it. And a new city council would probably lead to a new city manager. That was kind of a campaign promise.",
       "zh": "用承诺竭尽全力阻止它的人取而代之。而新的市议会很可能会换掉市政经理，这几乎成了一种竞选承诺。"
     },
     {
       "id": 283,
-      "start_sec": 2708,
+      "start_sec": 2766,
       "speaker": "Deb Stuart",
       "en": "When the signs went up about firing me, we actually drove our kids by them because we wanted to be with them when they saw them.",
       "zh": "当要求解雇我的标语牌竖起来时，我们其实开车带孩子们经过那里，因为我们想在他们看到那些牌子时陪在他们身边。"
     },
     {
       "id": 284,
-      "start_sec": 2715,
+      "start_sec": 2772,
       "speaker": "Zoe Chace",
       "en": "Her kids were 11 and 15.",
       "zh": "她的孩子一个11岁，一个15岁。"
     },
     {
       "id": 285,
-      "start_sec": 2717,
+      "start_sec": 2774,
       "speaker": "Deb Stuart",
       "en": "We had had a conversation earlier on about the fact that we didn't want to shelter them from things. We wanted them to hear them from us. So if something came up at a meeting, we wanted to talk to them about it so they didn't hear from friends.",
       "zh": "我们早些时候就谈过，我们不想把他们保护在象牙塔里。我们希望他们从我们嘴里听到这些事。所以如果会议上发生了什么，我们想亲自跟他们谈，免得他们从朋友那里听到。"
     },
     {
       "id": 286,
-      "start_sec": 2728,
+      "start_sec": 2785,
       "speaker": "Deb Stuart",
       "en": "They didn't hear from other people. And so when the signs went up, my husband immediately was like, I'm going to take our son by there. And they had a conversation about it.",
       "zh": "免得他们从别人那里听到。所以当标语牌竖起来时，我丈夫立刻说：“我要带儿子过去看看。”然后他们父子俩就此聊了聊。"
     },
     {
       "id": 287,
-      "start_sec": 2739,
+      "start_sec": 2796,
       "speaker": "Deb Stuart",
       "en": "And in true form of a teenage boy, he's like, that's not the best straight sign. And it wasn't that well-written. Like, those are the things he thinks about.",
       "zh": "非常符合十几岁男孩的风格，他说：“这牌子插得不太直，而且写得也不怎么样。”这就是他关注的点。"
     },
     {
       "id": 288,
-      "start_sec": 2749,
+      "start_sec": 2807,
       "speaker": "Zoe Chace",
       "en": "He's critiquing it.",
       "zh": "他在点评那个牌子。"
     },
     {
       "id": 289,
-      "start_sec": 2750,
+      "start_sec": 2808,
       "speaker": "Deb Stuart",
       "en": "He was critiquing the sign. And so there is an emotional toll. I mean, we've had threats made and different things like that.",
       "zh": "他在点评那个牌子。所以这确实带来了情感上的消耗。我的意思是，我们收到过威胁，诸如此类的事。"
     },
     {
       "id": 290,
-      "start_sec": 2764,
+      "start_sec": 2822,
       "speaker": "Deb Stuart",
       "en": "And so that's been probably the biggest impact on my family, is just being more aware of, we need to be careful. We need to make sure that we understand that there are people that are really passionate about this issue and--",
       "zh": "所以这大概是对我家庭最大的影响，就是更加警觉，我们必须小心。我们必须确保自己明白，有些人对这个问题非常激动，而且——"
     },
     {
       "id": 291,
-      "start_sec": 2778,
+      "start_sec": 2835,
       "speaker": "Zoe Chace",
       "en": "And are mad at you.",
       "zh": "而且对你很愤怒。"
     },
     {
       "id": 292,
-      "start_sec": 2779,
+      "start_sec": 2836,
       "speaker": "Deb Stuart",
       "en": "--and really mad, and view my role as the face of the issue here locally. I mean, if someone comes to public comment and really thinks we can stop AI in our roles, we're not in a realistic world, right?",
       "zh": "——而且非常愤怒，把我的职位视为当地这个问题的代言人。我的意思是，如果有人来发表公众意见，真的以为我们在自己的岗位上就能阻止人工智能，那我们就不在现实世界里了，对吧？"
     },
     {
       "id": 293,
-      "start_sec": 2795,
+      "start_sec": 2852,
       "speaker": "Zoe Chace",
       "en": "Right. It means people are putting their AI anxieties on you. And that is really intense to absorb that because people are really freaked out, I think.",
       "zh": "对。这意味着人们把他们对人工智能的焦虑都投射到了你身上。要承受这些真的很沉重，因为我觉得大家真的被吓坏了。"
     },
     {
       "id": 294,
-      "start_sec": 2804,
+      "start_sec": 2861,
       "speaker": "Deb Stuart",
       "en": "Yeah, I do think what people don't understand about those meetings, even people that watch them from home, is that when you are up, and you are spending two hours hearing comments and raised voices and anger directed at you, it is very difficult to get back to normal life.",
       "zh": "是的，我确实觉得人们不理解那些会议——哪怕是在家看直播的人也不理解——当你站在台上，花两个小时听着针对你的评论、提高的嗓门和愤怒，之后是很难回到正常生活的。"
     },
     {
       "id": 295,
-      "start_sec": 2827,
+      "start_sec": 2884,
       "speaker": "Deb Stuart",
       "en": "There is no way to not absorb that. I mean, it's rare that I go to bed before 3 o'clock in the morning after a meeting because I can't calm down from the energy in the room.",
       "zh": "你不可能不把这些情绪吸进去。我的意思是，每次开完会我很少能在凌晨3点之前睡着，因为我无法从房间里的那种能量中平静下来。"
     },
     {
       "id": 296,
-      "start_sec": 2842,
+      "start_sec": 2899,
       "speaker": "Zoe Chace",
       "en": "The ordinance that she hoped to get in place before some data center actually tried to come to town, it was never implemented. The opponents had gathered enough signatures to repeal it if it passed. So the city council was like, fine, that's what you want? They voted it down themselves.",
       "zh": "她原本希望在数据中心真正试图进驻小镇之前出台的那项条例，最终从未实施。反对者已经收集了足够的签名，一旦通过就将其废除。所以市议会干脆说：“好吧，这就是你们想要的吗？”他们自己投票否决了它。"
     },
     {
       "id": 297,
-      "start_sec": 2866,
+      "start_sec": 2923,
       "speaker": "Zoe Chace",
       "en": "A couple weeks after we talked, it was election night-- election night everywhere. I was in Mason at the anti-data center crew election night watch party at a bar called City Limits, on the outskirts of town, obviously. And election results start to come in.",
       "zh": "我们谈话几周后，到了选举夜——全美各地的选举夜。我在梅森参加反数据中心阵营的选举夜观选派对，地点在镇郊一家叫 City Limits 的酒吧。选举结果开始陆续出炉。"
     },
     {
       "id": 298,
-      "start_sec": 2881,
+      "start_sec": 2939,
       "speaker": "Zoe Chace",
       "en": "And across the country, politicians associated with data centers are losing, like Texas Governor Greg Abbott.",
       "zh": "在全美各地，与数据中心有关联的政客纷纷落败，比如得克萨斯州州长 Greg Abbott。"
     },
     {
       "id": 299,
-      "start_sec": 2888,
+      "start_sec": 2946,
       "speaker": "Resident 8",
       "en": "Abbott's out.",
       "zh": "Abbott 下台了。"
     },
     {
       "id": 300,
-      "start_sec": 2889,
+      "start_sec": 2946,
       "speaker": "Resident 9",
       "en": "Criminal.",
       "zh": "罪犯。"
     },
     {
       "id": 301,
-      "start_sec": 2889,
+      "start_sec": 2949,
       "speaker": "Resident 10",
       "en": "Is he going to move to Mason now?",
       "zh": "他现在要搬到梅森来吗？"
     },
     {
       "id": 302,
-      "start_sec": 2893,
+      "start_sec": 2951,
       "speaker": "Zoe Chace",
       "en": "Is he going to move to Mason now? someone asks. Around 9:00 PM, the results for Mason City Council are posted.",
       "zh": "“他现在要搬到梅森来吗？”有人问道。晚上9点左右，梅森市议会的选举结果公布了。"
     },
     {
       "id": 303,
-      "start_sec": 2899,
+      "start_sec": 2957,
       "speaker": "Hairdresser",
       "en": "Oh, my god. Get in here, give your favorite hairdresser a hug.",
       "zh": "天哪，快进来，给你最喜欢的理发师一个拥抱。"
     },
     {
       "id": 304,
-      "start_sec": 2906,
+      "start_sec": 2966,
       "speaker": "Zoe Chace",
       "en": "The anti-data center forces have won-- a decisive mandate. All three former mayors won seats. And one city council member was recalled and replaced.",
       "zh": "反数据中心力量赢得了决定性的胜利。三位前市长全部当选。还有一名市议员被罢免并替换。"
     },
     {
       "id": 305,
-      "start_sec": 2920,
+      "start_sec": 2977,
       "speaker": "Zoe Chace",
       "en": "All these women, crying and back-slapping each other. Someone hugs me.",
       "zh": "这些女士们都在哭泣，互相拍着背庆祝。有人拥抱了我。"
     },
     {
       "id": 306,
-      "start_sec": 2923,
+      "start_sec": 2980,
       "speaker": "Zoe Chace",
       "en": "Oh, well, I'm not celebrating. I'm a reporter.",
       "zh": "哦，那个，我不是在庆祝，我是记者。"
     },
     {
       "id": 307,
-      "start_sec": 2923,
+      "start_sec": 2981,
       "speaker": "Hairdresser",
       "en": "I know.",
       "zh": "我知道。"
     },
     {
       "id": 308,
-      "start_sec": 2923,
+      "start_sec": 2981,
       "speaker": "Zoe Chace",
       "en": "But how are you feeling?",
       "zh": "但你现在感觉怎么样？"
     },
     {
       "id": 309,
-      "start_sec": 2923,
+      "start_sec": 2981,
       "speaker": "Hairdresser",
       "en": "I'm incredible. I am just-- this is incredible.",
       "zh": "我感觉太棒了。我简直——这太不可思议了。"
     },
     {
       "id": 310,
-      "start_sec": 2924,
+      "start_sec": 2992,
       "speaker": "Zoe Chace",
       "en": "I have never been to an election night watch party that wasn't partisan. Republicans and Democrats are embracing, crying over the results. All these people banded together to work on the local election and the recalls.",
       "zh": "我从未参加过一个不分党派的选举夜观选派对。共和党人和民主党人相拥而泣，为结果落泪。所有这些人团结在一起，为地方选举和罢免行动奔走。"
     },
     {
       "id": 311,
-      "start_sec": 2949,
+      "start_sec": 3006,
       "speaker": "Zoe Chace",
       "en": "Tamara the dentist is hopping around, thrilled. She introduces me to one of the liberals in town, a hairdresser. Here's Tamara.",
       "zh": "牙医 Tamara 兴奋得跳来跳去。她把我介绍给镇上一位自由派人士，一位理发师。这是 Tamara。"
     },
     {
       "id": 312,
-      "start_sec": 2956,
+      "start_sec": 3013,
       "speaker": "Tamara Bauer",
       "en": "I told her, I said, I was one of those crazy people in the boat Trump parades.",
       "zh": "我告诉她，我说，我以前可是那些开着船参加 Trump 游行的疯狂支持者之一。"
     },
     {
       "id": 313,
-      "start_sec": 2961,
+      "start_sec": 3019,
       "speaker": "Hairdresser",
       "en": "Yeah. Oh, yeah. Oh, yeah. I mean, you're my dentist, and I know how you think.",
       "zh": "是啊，哦，是啊。我的意思是，你是我的牙医，我知道你怎么想的。"
     },
     {
       "id": 314,
-      "start_sec": 2966,
+      "start_sec": 3024,
       "speaker": "Zoe Chace",
       "en": "Do you think that what happened tonight is going to actually change things? Like, that it could stop a data center, these election results?",
       "zh": "你觉得今晚发生的事情真的会改变局面吗？比如，这些选举结果真的能阻止数据中心吗？"
     },
     {
       "id": 315,
-      "start_sec": 2977,
+      "start_sec": 3035,
       "speaker": "Hairdresser",
       "en": "It is going to be very unpopular for me to say no, isn't it? At our small, little level, probably not.",
       "zh": "我说“不能”的话会很扫兴，对吧？在我们这么小的层面上，大概不能。"
     },
     {
       "id": 316,
-      "start_sec": 2984,
+      "start_sec": 3042,
       "speaker": "Zoe Chace",
       "en": "If they want to be here, they'll figure out a way to be here.",
       "zh": "如果他们想来这里，他们总会想出办法来的。"
     },
     {
       "id": 317,
-      "start_sec": 2986,
+      "start_sec": 3044,
       "speaker": "Hairdresser",
       "en": "Without a doubt. They probably already have.",
       "zh": "毫无疑问。他们可能已经想好了。"
     },
     {
       "id": 318,
-      "start_sec": 2989,
+      "start_sec": 3047,
       "speaker": "Zoe Chace",
       "en": "I'm not sure they have yet. Just two weeks after the election, something surprising happened just down the road from Mason. A new data center proposal popped up, a $10 billion investment. It would generate something like $54 million in tax revenue every year for that town.",
       "zh": "我不确定他们是否已经想好了。就在选举结束两周后，离梅森不远的地方发生了一件令人惊讶的事。一个新的数据中心提案冒了出来，投资额高达100亿美元，每年能为那个小镇带来大约5400万美元的税收。"
     },
     {
       "id": 319,
-      "start_sec": 3007,
+      "start_sec": 3065,
       "speaker": "Zoe Chace",
       "en": "The public meetings about that project went the way these sorts of meetings have been going and featured some of the same people, like Emerson, the guy who shouted, \"do you speak Chinese?\" Anyway, the developer just pulled out. Said there was too much community opposition to the project.",
       "zh": "关于那个项目的公开会议走势和这类会议一贯的样子差不多，也出现了一些熟悉的面孔，比如那个喊“你会说中文吗？”的 Emerson。总之，开发商直接撤出了，说社区对该项目的反对声音太大。"
     },
     {
       "id": 320,
-      "start_sec": 3023,
+      "start_sec": 3081,
       "speaker": "Zoe Chace",
       "en": "It didn't make sense to move forward. They were excited to work on \"non-data center developments there.\" It's a quote.",
       "zh": "继续推进没有意义。他们表示很高兴能在那里开展“非数据中心开发项目”。这是原话。"
     },
     {
       "id": 321,
-      "start_sec": 3030,
+      "start_sec": 3088,
       "speaker": "Zoe Chace",
       "en": "It's a victory for the Lilliputians, for little people trying to stop the big blob.",
       "zh": "这是小人国居民的胜利，是小人物试图阻挡庞然大物的胜利。"
     },
     {
       "id": 322,
-      "start_sec": 3036,
+      "start_sec": 3094,
       "speaker": "Zoe Chace",
       "en": "There is now talk about a statewide moratorium in Michigan-- Texas also, may be other states. All that could have a real impact. Shortly after the election, Dario Amodei, who wrote the big blob paper, his little company, Anthropic, went public at a valuation of around $1.5 trillion.",
       "zh": "现在密歇根州正在讨论全州范围的暂停令——得克萨斯州也是，可能还有其他州。所有这些都可能产生真正的影响。选举后不久，撰写那篇庞然大物论文的 Dario Amodei，他的小公司 Anthropic 上市了，估值约1.5万亿美元。"
     },
     {
       "id": 323,
-      "start_sec": 3057,
+      "start_sec": 3114,
       "speaker": "Zoe Chace",
       "en": "But in their disclosure documents to investors, they mention a few risks facing their business-- one, that their technology might kill us all. Another is people like Tamara in Mason who are slowing down the buildout of the data centers.",
       "zh": "但在给投资者的披露文件中，他们提到了业务面临的几个风险——一个是他们的技术可能会毁灭全人类；另一个就是像梅森的 Tamara 这样的人正在放缓数据中心的建设。"
     },
     {
       "id": 324,
-      "start_sec": 3072,
+      "start_sec": 3130,
       "speaker": "Zoe Chace",
       "en": "Then, again, it seems important to note, Anthropic has committed at least half a trillion dollars to the compute buildout over the next few years.",
       "zh": "不过话说回来，有一点似乎很重要：Anthropic 已经承诺在未来几年内至少投入5000亿美元用于算力建设。"
     },
     {
       "id": 325,
-      "start_sec": 3081,
+      "start_sec": 3137,
       "speaker": "Paula",
       "en": "Come on, Tamara.",
       "zh": "快点，Tamara。"
     },
     {
       "id": 326,
-      "start_sec": 3083,
+      "start_sec": 3139,
       "speaker": "Paula",
       "en": "We gotta pick up Sharon--",
       "zh": "我们得去接 Sharon——"
     },
     {
       "id": 327,
-      "start_sec": 3085,
+      "start_sec": 3143,
       "speaker": "Zoe Chace",
       "en": "Late on election night, Tamara invited me into the car with Paula, the livestreaming activist. Paula's mom's there, too. They want to drive by the mayor's house and honk.",
       "zh": "选举夜很晚的时候，Tamara 邀请我上了她和直播活动家 Paula 的车。Paula 的妈妈也在车上。她们想开车经过市长家门口按喇叭。"
     },
     {
       "id": 328,
-      "start_sec": 3097,
+      "start_sec": 3154,
       "speaker": "Paula",
       "en": "She's got her props in here. Oh, what is this?",
       "zh": "她把道具都带这儿来了。哦，这是什么？"
     },
     {
       "id": 329,
-      "start_sec": 3100,
+      "start_sec": 3158,
       "speaker": "Zoe Chace",
       "en": "Whoa.",
       "zh": "哇。"
     },
     {
       "id": 330,
-      "start_sec": 3100,
+      "start_sec": 3158,
       "speaker": "Paula",
       "en": "The shofar. Do you want me to blow it? Oh, we got to blow the shofar.",
       "zh": "羊角号。你想让我吹一下吗？哦，我们得吹响羊角号。"
     },
     {
       "id": 331,
-      "start_sec": 3103,
+      "start_sec": 3161,
       "speaker": "Mom",
       "en": "Oh, do it.",
       "zh": "哦，吹吧。"
     },
     {
       "id": 332,
-      "start_sec": 3105,
+      "start_sec": 3161,
       "speaker": "Zoe Chace",
       "en": "Wow. Wait, why do you have the shofar?",
       "zh": "哇。等等，你为什么会有羊角号？"
     },
     {
       "id": 333,
-      "start_sec": 3106,
+      "start_sec": 3163,
       "speaker": "Paula",
       "en": "Because it's in-- Mom, I'll let you explain. Do you--",
       "zh": "因为这是在——妈，我让你来解释。你要——"
     },
     {
       "id": 334,
-      "start_sec": 3109,
+      "start_sec": 3167,
       "speaker": "Mom",
       "en": "No.",
       "zh": "不用。"
     },
     {
       "id": 335,
-      "start_sec": 3110,
+      "start_sec": 3167,
       "speaker": "Paula",
       "en": "In the Old Testament, before they would go to war-- it summons the Holy Spirit. It's in the Bible. It's called the shofar.",
       "zh": "在《旧约》里，他们上战场之前——它会召唤圣灵。《圣经》里写了的，它叫羊角号。"
     },
     {
       "id": 336,
-      "start_sec": 3117,
+      "start_sec": 3174,
       "speaker": "Zoe Chace",
       "en": "Yep.",
       "zh": "嗯。"
     },
     {
       "id": 337,
-      "start_sec": 3118,
+      "start_sec": 3176,
       "speaker": "Paula",
       "en": "So that's why I'm going, God, don't take my house away from me.",
       "zh": "所以这就是为什么我要喊：上帝啊，别把我的房子夺走。"
     },
     {
       "id": 338,
-      "start_sec": 3121,
+      "start_sec": 3179,
       "speaker": "Paula",
       "en": "Shofar! Hallelujah!",
       "zh": "羊角号！哈利路亚！"
     },
     {
       "id": 339,
-      "start_sec": 3122,
+      "start_sec": 3185,
       "speaker": "Paula",
       "en": "[AC/DC, \"THUNDERSTRUCK\"]",
       "zh": "（播放 AC/DC 的《THUNDERSTRUCK》）"
     },
     {
       "id": 340,
-      "start_sec": 3132,
+      "start_sec": 3189,
       "speaker": "Zoe Chace",
       "en": "It's hard to hear the honking over the AC/DC. In California, it's like they plan to die next week, Tamara says. In Michigan, we want to keep living. But honestly, do any of us know where this is really going?",
       "zh": "在 AC/DC 的音乐声中，很难听清按喇叭的声音。Tamara 说，在加利福尼亚州，人们活得好像下周就要死了一样；而在密歇根州，我们想继续好好活下去。但老实说，我们中真的有人知道这一切最终会走向何方吗？"
     },
     {
       "id": 341,
-      "start_sec": 3147,
+      "start_sec": 3205,
       "speaker": "Ac",
       "en": "(SINGING) I was caught in the middle of a railroad track",
       "zh": "（演唱）我被困在铁轨中央"
     },
     {
       "id": 342,
-      "start_sec": 3147,
+      "start_sec": 3205,
       "speaker": "Ac",
       "en": "[\"OLDEST OAK AT BROOKSIDE\" BY JOHN K. SAMSON]",
       "zh": "（JOHN K. SAMSON《OLDEST OAK AT BROOKSIDE》）"
     },
     {
       "id": 343,
-      "start_sec": 3201,
+      "start_sec": 3258,
       "speaker": "Zoe Chace",
       "en": "Well, our program today was produced by me and David Kestenbaum. It was also edited by David, along with Ira Glass.",
       "zh": "今天我们的节目由我和 David Kestenbaum 制作，并由 David 和 Ira Glass 共同剪辑。"
     },
     {
       "id": 344,
-      "start_sec": 3208,
+      "start_sec": 3265,
       "speaker": "Zoe Chace",
       "en": "The people who put together today's show include Mike Comite, Emmanuel Dzotsi, Adriene Lily, Seth Lind, Stowe Nelson, Ruthie Pettito, Nadia Reiman, Ryan Rumery, Ruby Schwartz, Christopher Swetala, Marisa Robertson-Textor, Julie Whitaker, and Diane Wu.",
       "zh": "参与制作今天节目的还有 Mike Comite、Emmanuel Dzotsi、Adrienne Lilly、Seth Lind、Stowe Nelson、Ruthie Petitto、Nadia Reiman、Ryan Rumery、Ruby Schwartz、Christopher Swetala、Marisa Robertson-Textor、Julie Whitaker 和 Diane Wu。"
     },
     {
       "id": 345,
-      "start_sec": 3222,
+      "start_sec": 3280,
       "speaker": "Zoe Chace",
       "en": "Our managing editor is Sarah Abdurrahman. Our executive editor is Emanuele Berry. Special thanks to Jon Droscha, Pam Oliver, Jerry Schaffer, John Vercher, Charlene Hyde, Russ Jennings, Amy Loverich, Marjorie Steele, Sarah Mills, Erik Nordman, Jessica Maksimov, Maria Flora, Jasmine Sun, Casey Newton, Sruthi Pinnamaneni, Kelefa Sanneh, and Nancy Updike.",
       "zh": "我们的执行编辑是 Sarah Abdurrahman，执行主编是 Emanuele Berry。特别感谢 Jon Droscha、Pam Oliver、Jerry Schaffer、John Vercher、Charlene Hyde、Russ Jennings、Amy Loverich、Marjorie Steele、Sarah Mills、Erik Nordman、Jessica Maksimov、Maria Flora、Jasmine Sun、Casey Newton、Sruthi Pinnamaneni、Kelefa Sanneh 和 Nancy Updike。"
     },
     {
       "id": 346,
-      "start_sec": 3270,
+      "start_sec": 3327,
       "speaker": "Zoe Chace",
       "en": "This American Life is delivered to public radio stations by PRX, the Public Radio Exchange. Thanks, as always, to our program's co-founder, Mr. Torey Malatia. He sent us this holiday card, uncharacteristically sweet, almost a little sycophantic. I was like, Torey, where did this come from?",
       "zh": "《This American Life》由 PRX（Public Radio Exchange）向公共广播电台分发。一如既往地感谢我们节目的联合创始人 Torey Malatia。他给我们寄了这张节日贺卡，反常地甜蜜，甚至有点谄媚。我当时就想，Torey，这词儿哪儿来的？"
     },
     {
       "id": 347,
-      "start_sec": 3289,
+      "start_sec": 3346,
       "speaker": "Kevin Roose",
       "en": "I found it in a trash can outside the OpenAI headquarters.",
       "zh": "我在 OpenAI 总部外面的垃圾桶里捡到的。"
     },
     {
       "id": 348,
-      "start_sec": 3292,
+      "start_sec": 3350,
       "speaker": "Zoe Chace",
       "en": "I'm Zoe Chace. We're back next week with more stories of This American Life.",
       "zh": "我是 Zoe Chace。我们下周带着更多《This American Life》的故事回来。"
     },
     {
       "id": 349,
-      "start_sec": 3296,
+      "start_sec": 3354,
       "speaker": "Zoe Chace",
       "en": "[\"OLDEST OAK AT BROOKSIDE\" BY JOHN K. SAMSON]",
       "zh": "（JOHN K. SAMSON《OLDEST OAK AT BROOKSIDE》）"

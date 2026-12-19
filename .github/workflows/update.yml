@@ -35,6 +35,11 @@ name: Scheduled Update and Ingestion
         required: false
         default: false
         type: boolean
+      repair_audio_only:
+        description: 'Run --repair-audio self-healing for broken TAL audio URLs only (zero API)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -97,17 +102,26 @@ jobs:
           INPUT_MAX_AGE_DAYS: ${{ inputs.max_age_days }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
           INPUT_ENRICH_ONLY: ${{ inputs.enrich_only }}
+          INPUT_REPAIR_AUDIO_ONLY: ${{ inputs.repair_audio_only }}
         run: |
           SHOW="${INPUT_SHOW:-all}"
           LIMIT="${INPUT_LIMIT:-1}"
-          ARGS=(--show "$SHOW" --limit "$LIMIT")
+          ARGS=(--show "$SHOW")
+          if [ "$INPUT_REPAIR_AUDIO_ONLY" = "true" ]; then
+            ARGS=(--repair-audio "${ARGS[@]}")
+            if [ -n "$INPUT_LIMIT" ]; then
+              ARGS+=(--limit "$INPUT_LIMIT")
+            fi
+          else
+            ARGS+=(--limit "$LIMIT")
+            if [ "$INPUT_ENRICH_ONLY" = "true" ]; then
+              ARGS=(--enrich "${ARGS[@]}")
+            elif [ -n "$INPUT_MAX_AGE_DAYS" ]; then
+              ARGS+=(--max-age-days "$INPUT_MAX_AGE_DAYS")
+            fi
+          fi
           if [ "$INPUT_DRY_RUN" = "true" ]; then
             ARGS+=(--dry-run)
-          fi
-          if [ "$INPUT_ENRICH_ONLY" = "true" ]; then
-            ARGS=(--enrich "${ARGS[@]}")
-          elif [ -n "$INPUT_MAX_AGE_DAYS" ]; then
-            ARGS+=(--max-age-days "$INPUT_MAX_AGE_DAYS")
           fi
           echo "Running process.py with ${ARGS[*]}"
           python scripts/process.py "${ARGS[@]}"
