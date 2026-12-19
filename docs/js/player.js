@@ -10,6 +10,150 @@ import { formatTime, binarySearchActiveIndex, getScrollBehavior } from './utils.
 let updateEpisodeProgressCallback = null;
 let ensureTranscriptTabCallback = null;
 let lastPositionStateSync = 0;
+let stallWatchdogTimer = null;
+let pendingPlayIntent = false;
+let pendingLoadedMetaHandler = null;
+let lastObservedPlayingTime = -1;
+
+const STALL_TIMEOUT_MS = 8000;
+
+export function applyPlaybackRate() {
+  if (!elements.audio) return;
+  const rate = PLAYBACK_RATES[state.currentRateIndex] || 1.0;
+  if (elements.audio.playbackRate !== rate) {
+    elements.audio.playbackRate = rate;
+  }
+}
+
+function clearStallWatchdog() {
+  if (stallWatchdogTimer) {
+    clearTimeout(stallWatchdogTimer);
+    stallWatchdogTimer = null;
+  }
+}
+
+export function setAudioBuffering(isBuffering) {
+  const next = Boolean(isBuffering);
+  state.isAudioBuffering = next;
+  const { btnPlayPause, iconPlay, iconPause, iconBuffering } = elements;
+  if (!btnPlayPause) return;
+
+  btnPlayPause.classList.toggle('is-buffering', next);
+  if (next) {
+    btnPlayPause.setAttribute('aria-busy', 'true');
+    btnPlayPause.setAttribute('aria-label', '正在缓冲');
+    if (iconPlay) iconPlay.style.display = 'none';
+    if (iconPause) iconPause.style.display = 'none';
+    if (iconBuffering) iconBuffering.style.display = 'block';
+  } else {
+    btnPlayPause.removeAttribute('aria-busy');
+    if (iconBuffering) iconBuffering.style.display = 'none';
+    const isPlaying = Boolean(elements.audio && !elements.audio.paused && !elements.audio.ended);
+    updatePlayPauseIcons(isPlaying);
+  }
+}
+
+export function hideAudioError() {
+  if (elements.audioErrorBanner) {
+    elements.audioErrorBanner.style.display = 'none';
+  }
+}
+
+export function showAudioError(message = '音频加载失败，请重试') {
+  clearStallWatchdog();
+  pendingPlayIntent = false;
+  setAudioBuffering(false);
+  if (elements.audioErrorText) {
+    elements.audioErrorText.textContent = message;
+  }
+  if (elements.audioErrorBanner) {
+    elements.audioErrorBanner.style.display = 'flex';
+  }
+}
+
+function getMediaErrorMessage(mediaError) {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return '当前处于离线状态，无法加载在线音频';
+  }
+  if (!mediaError) return '音频加载失败，请重试';
+  switch (mediaError.code) {
+    case 1: // MEDIA_ERR_ABORTED
+      return null;
+    case 2: // MEDIA_ERR_NETWORK
+      return '网络连接中断，音频加载失败';
+    case 3: // MEDIA_ERR_DECODE
+      return '音频解码异常，请重试';
+    case 4: // MEDIA_ERR_SRC_NOT_SUPPORTED
+      return '音频源暂不可用，请检查网络或重试';
+    default:
+      return '音频加载失败，请重试';
+  }
+}
+
+function startStallWatchdog() {
+  if (stallWatchdogTimer) return;
+  stallWatchdogTimer = setTimeout(() => {
+    stallWatchdogTimer = null;
+    if (!elements.audio) return;
+    if ((pendingPlayIntent || !elements.audio.paused) && !elements.audio.ended && state.isAudioBuffering) {
+      const msg = (typeof navigator !== 'undefined' && navigator.onLine === false)
+        ? '当前处于离线状态，音频缓冲中断'
+        : '网络较慢，音频缓冲停滞，请重试';
+      showAudioError(msg);
+    }
+  }, STALL_TIMEOUT_MS);
+}
+
+export function resetAudioStatus() {
+  pendingPlayIntent = false;
+  lastObservedPlayingTime = -1;
+  state.lastKnownAudioTime = 0;
+  clearStallWatchdog();
+  hideAudioError();
+  if (pendingLoadedMetaHandler && elements.audio) {
+    elements.audio.removeEventListener('loadedmetadata', pendingLoadedMetaHandler);
+    pendingLoadedMetaHandler = null;
+  }
+  setAudioBuffering(false);
+}
+
+export function retryAudioPlayback() {
+  const { audio, seekSlider } = elements;
+  if (!audio) return;
+
+  const audioUrl =
+    (state.currentEpisode && state.currentEpisode.audio_url) ||
+    (state.currentActiveEpisodeMeta && state.currentActiveEpisodeMeta.audio_url) ||
+    audio.getAttribute('src') ||
+    '';
+  if (!audioUrl) return;
+
+  const cur = audio.currentTime;
+  const targetSec = (Number.isFinite(cur) && cur > 0)
+    ? cur
+    : (Number.isFinite(state.lastKnownAudioTime) && state.lastKnownAudioTime > 0
+      ? state.lastKnownAudioTime
+      : (seekSlider ? Number(seekSlider.value) || 0 : 0));
+
+  hideAudioError();
+  clearStallWatchdog();
+  pendingPlayIntent = true;
+  setAudioBuffering(true);
+  startStallWatchdog();
+
+  state.isAudioSwitching = true;
+  try {
+    audio.pause();
+    audio.src = audioUrl;
+    audio.load();
+  } finally {
+    setTimeout(() => {
+      state.isAudioSwitching = false;
+    }, 0);
+  }
+
+  seekAndPlay(targetSec);
+}
 
 export function setProgressUpdateCallback(cb) {
   updateEpisodeProgressCallback = cb;
@@ -119,6 +263,9 @@ export function seekAndPlay(targetSec) {
   if (!elements.audio) return;
   targetSec = Math.max(0, Number(targetSec) || 0);
   state.userInteractedSeek = true;
+  state.lastKnownAudioTime = targetSec;
+  pendingPlayIntent = true;
+  hideAudioError();
   if (elements.resumeBanner) elements.resumeBanner.style.display = 'none';
 
   // M8-A: If seeking outside of active sentence loop range, exit loop
@@ -136,22 +283,39 @@ export function seekAndPlay(targetSec) {
     } catch (err) {
       console.warn('[AIRSHOW][UI] Setting currentTime failed:', err);
     }
+    applyPlaybackRate();
+    if (elements.audio.readyState < 3) {
+      setAudioBuffering(true);
+      startStallWatchdog();
+    }
     const playPromise = elements.audio.play();
     if (playPromise !== undefined) {
       playPromise.catch(err => {
         console.warn('[AIRSHOW][UI] Play call rejected/interrupted:', err);
+        if (err && (err.name === 'AbortError' || err.name === 'NotAllowedError')) return;
+        const msg = getMediaErrorMessage(elements.audio.error) || '音频播放失败，请重试';
+        showAudioError(msg);
       });
     }
     updateMediaPositionState();
   };
 
-  if (elements.audio.readyState < 1) {
-    elements.audio.addEventListener('loadedmetadata', function onLoaded() {
-      elements.audio.removeEventListener('loadedmetadata', onLoaded);
-      executeSeekAndPlay();
-    }, { once: true });
+  if (pendingLoadedMetaHandler) {
+    elements.audio.removeEventListener('loadedmetadata', pendingLoadedMetaHandler);
+    pendingLoadedMetaHandler = null;
+  }
 
-    if (elements.audio.networkState === HTMLMediaElement.NETWORK_EMPTY) {
+  if (elements.audio.readyState < 1) {
+    setAudioBuffering(true);
+    startStallWatchdog();
+    pendingLoadedMetaHandler = function onLoaded() {
+      elements.audio.removeEventListener('loadedmetadata', onLoaded);
+      pendingLoadedMetaHandler = null;
+      executeSeekAndPlay();
+    };
+    elements.audio.addEventListener('loadedmetadata', pendingLoadedMetaHandler, { once: true });
+
+    if (elements.audio.networkState === HTMLMediaElement.NETWORK_EMPTY || elements.audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
       elements.audio.load();
     }
   } else {
@@ -371,6 +535,7 @@ export function throttleSaveProgress(force = false) {
 
 export function updatePlayPauseIcons(isPlaying) {
   if (!elements.btnPlayPause) return;
+  if (state.isAudioBuffering) return;
   if (isPlaying) {
     if (elements.iconPlay) elements.iconPlay.style.display = 'none';
     if (elements.iconPause) elements.iconPause.style.display = 'block';
@@ -383,10 +548,40 @@ export function updatePlayPauseIcons(isPlaying) {
 }
 
 export function togglePlayPause() {
-  if (!elements.audio || !elements.audio.src) return;
+  if (!elements.audio) return;
+  const hasUrl = Boolean(
+    elements.audio.getAttribute('src') ||
+    (state.currentEpisode && state.currentEpisode.audio_url) ||
+    (state.currentActiveEpisodeMeta && state.currentActiveEpisodeMeta.audio_url)
+  );
+  if (!hasUrl) return;
+
+  if (elements.audio.error || elements.audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+    retryAudioPlayback();
+    return;
+  }
+
   if (elements.audio.paused) {
-    elements.audio.play().catch(err => console.warn('[AIRSHOW][UI] Play rejected:', err));
+    pendingPlayIntent = true;
+    hideAudioError();
+    applyPlaybackRate();
+    if (elements.audio.readyState < 3) {
+      setAudioBuffering(true);
+      startStallWatchdog();
+    }
+    const p = elements.audio.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(err => {
+        console.warn('[AIRSHOW][UI] Play rejected:', err);
+        if (err && (err.name === 'AbortError' || err.name === 'NotAllowedError')) return;
+        const msg = getMediaErrorMessage(elements.audio.error) || '音频播放失败，请重试';
+        showAudioError(msg);
+      });
+    }
   } else {
+    pendingPlayIntent = false;
+    clearStallWatchdog();
+    setAudioBuffering(false);
     elements.audio.pause();
   }
 }
@@ -448,7 +643,7 @@ export function toggleAutoScroll() {
 }
 
 export function initPlayerEvents() {
-  const { audio, seekSlider, timeCurrent, timeTotal, btnPlayPause, btnRewind, btnForward, btnSpeed, btnAutoscroll, playerChapterBadge, playerChapterTitle, playerSpeakerName, resumeBanner, btnResumePlay, btnResumeRestart, btnResumeClose, btnLoopExit } = elements;
+  const { audio, seekSlider, timeCurrent, timeTotal, btnPlayPause, btnRewind, btnForward, btnSpeed, btnAutoscroll, playerChapterBadge, playerChapterTitle, playerSpeakerName, resumeBanner, btnResumePlay, btnResumeRestart, btnResumeClose, btnLoopExit, btnAudioRetry, btnAudioErrorClose } = elements;
 
   if (!audio) return;
 
@@ -461,9 +656,24 @@ export function initPlayerEvents() {
   if (btnLoopExit) {
     btnLoopExit.addEventListener('click', exitSentenceLoop);
   }
+  if (btnAudioRetry) {
+    btnAudioRetry.addEventListener('click', retryAudioPlayback);
+  }
+  if (btnAudioErrorClose) {
+    btnAudioErrorClose.addEventListener('click', hideAudioError);
+  }
 
   // Audio Engine Events
   audio.addEventListener('play', () => {
+    pendingPlayIntent = true;
+    hideAudioError();
+    applyPlaybackRate();
+    if (audio.readyState < 3) {
+      setAudioBuffering(true);
+      startStallWatchdog();
+    } else {
+      setAudioBuffering(false);
+    }
     updatePlayPauseIcons(true);
     if ('mediaSession' in navigator) {
       navigator.mediaSession.playbackState = 'playing';
@@ -474,7 +684,58 @@ export function initPlayerEvents() {
     updateMediaPositionState();
   });
 
+  audio.addEventListener('playing', () => {
+    pendingPlayIntent = false;
+    clearStallWatchdog();
+    hideAudioError();
+    setAudioBuffering(false);
+    updatePlayPauseIcons(true);
+    updateMediaPositionState();
+  });
+
+  audio.addEventListener('canplay', () => {
+    clearStallWatchdog();
+    if (state.isAudioBuffering) {
+      setAudioBuffering(false);
+    }
+  });
+
+  audio.addEventListener('canplaythrough', () => {
+    clearStallWatchdog();
+    if (state.isAudioBuffering) {
+      setAudioBuffering(false);
+    }
+  });
+
+  audio.addEventListener('waiting', () => {
+    if (!audio.getAttribute('src') || audio.ended) return;
+    if (!audio.paused || pendingPlayIntent) {
+      setAudioBuffering(true);
+      startStallWatchdog();
+    }
+  });
+
+  audio.addEventListener('stalled', () => {
+    if (!audio.getAttribute('src') || audio.ended) return;
+    // Ignore benign battery-saving stalls while intentionally paused
+    if (!audio.paused || pendingPlayIntent) {
+      setAudioBuffering(true);
+      startStallWatchdog();
+    }
+  });
+
+  audio.addEventListener('error', () => {
+    if (state.isAudioSwitching || !audio.getAttribute('src')) return;
+    const msg = getMediaErrorMessage(audio.error);
+    if (!msg) return;
+    console.warn('[AIRSHOW][UI] Audio element error:', audio.error && audio.error.code, msg);
+    showAudioError(msg);
+  });
+
   audio.addEventListener('pause', () => {
+    pendingPlayIntent = false;
+    clearStallWatchdog();
+    setAudioBuffering(false);
     updatePlayPauseIcons(false);
     if ('mediaSession' in navigator) {
       navigator.mediaSession.playbackState = 'paused';
@@ -484,6 +745,9 @@ export function initPlayerEvents() {
   });
 
   audio.addEventListener('ended', () => {
+    pendingPlayIntent = false;
+    clearStallWatchdog();
+    setAudioBuffering(false);
     updatePlayPauseIcons(false);
     if ('mediaSession' in navigator) {
       navigator.mediaSession.playbackState = 'paused';
@@ -502,6 +766,7 @@ export function initPlayerEvents() {
   });
 
   audio.addEventListener('loadedmetadata', () => {
+    applyPlaybackRate();
     const dur = audio.duration || (state.currentEpisode ? state.currentEpisode.duration_sec : 0);
     timeTotal.textContent = formatTime(dur);
     seekSlider.max = dur;
@@ -518,6 +783,15 @@ export function initPlayerEvents() {
     if (!state.currentEpisode) return;
 
     const curTime = audio.currentTime;
+    if (Number.isFinite(curTime) && curTime > 0) {
+      state.lastKnownAudioTime = curTime;
+    }
+    if (state.isAudioBuffering && !audio.paused && curTime !== lastObservedPlayingTime) {
+      clearStallWatchdog();
+      hideAudioError();
+      setAudioBuffering(false);
+    }
+    lastObservedPlayingTime = curTime;
     const totalDur = (Number.isFinite(audio.duration) && audio.duration > 0)
       ? audio.duration
       : (state.currentEpisode.duration_sec || 0);
@@ -646,7 +920,26 @@ export function initPlayerEvents() {
   if (btnResumePlay) {
     btnResumePlay.addEventListener('click', () => {
       if (resumeBanner) resumeBanner.style.display = 'none';
-      audio.play().catch(err => console.warn('[AIRSHOW][UI] Play rejected:', err));
+      if (audio.error || audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+        retryAudioPlayback();
+        return;
+      }
+      pendingPlayIntent = true;
+      hideAudioError();
+      applyPlaybackRate();
+      if (audio.readyState < 3) {
+        setAudioBuffering(true);
+        startStallWatchdog();
+      }
+      const p = audio.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(err => {
+          console.warn('[AIRSHOW][UI] Play rejected:', err);
+          if (err && (err.name === 'AbortError' || err.name === 'NotAllowedError')) return;
+          const msg = getMediaErrorMessage(audio.error) || '音频播放失败，请重试';
+          showAudioError(msg);
+        });
+      }
     });
   }
 
@@ -670,10 +963,19 @@ export function initPlayerEvents() {
     });
   }
 
-  // M7 Progress Persistence Flush Triggers
+  // M7 Progress Persistence Flush & iOS Background Recovery Triggers
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') {
       throttleSaveProgress(true);
+    } else if (document.visibilityState === 'visible') {
+      if (!audio.getAttribute('src')) return;
+      if (audio.error) {
+        const msg = getMediaErrorMessage(audio.error) || '切回前台后音频连接中断，请重试';
+        showAudioError(msg);
+      } else if (!audio.paused && !audio.ended && audio.readyState < 2) {
+        setAudioBuffering(true);
+        startStallWatchdog();
+      }
     }
   });
 

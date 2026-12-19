@@ -476,6 +476,27 @@
       </div>
     </div>
 
+    <!-- Audio Error / Stall Recovery Banner -->
+    <div class="audio-error-banner" id="audio-error-banner" role="alert" aria-live="assertive" style="display: none;">
+      <span class="audio-error-msg">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        <span id="audio-error-text">音频加载失败，请重试</span>
+      </span>
+      <div class="audio-error-actions">
+        <button type="button" class="btn-audio-retry" id="btn-audio-retry">重试播放</button>
+        <button type="button" class="btn-audio-error-dismiss" id="btn-audio-error-close" aria-label="关闭错误提示">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
     <div class="player-container">
       <div class="player-main-btns">
         <button type="button" class="ctrl-btn btn-step" id="btn-rewind" title="后退 15 秒" aria-label="后退 15 秒">
@@ -491,6 +512,10 @@
           <svg id="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="display: none;" aria-hidden="true">
             <rect x="6" y="4" width="4" height="16"></rect>
             <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <svg id="icon-buffering" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="display: none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" opacity="0.28"></circle>
+            <path d="M21 12a9 9 0 0 0-9-9"></path>
           </svg>
         </button>
 
@@ -521,7 +546,7 @@
       </div>
 
       <div class="player-extra-btns">
-        <button type="button" class="btn-speed tnum" id="btn-speed" title="切换播放速度 (1.0x / 1.25x / 1.5x / 2.0x)" aria-label="播放倍速 1.0x">
+        <button type="button" class="btn-speed tnum" id="btn-speed" title="切换播放速度 (0.75x / 1.0x / 1.25x / 1.5x / 1.75x / 2.0x)" aria-label="播放倍速 1.0x">
           1.0x
         </button>
         <button type="button" class="btn-autoscroll" id="btn-autoscroll" title="跟随音频播放自动居中滚动" aria-label="开启跟随滚动" aria-pressed="false">

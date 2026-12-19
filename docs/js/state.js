@@ -2,11 +2,17 @@
  * state.js - Shared runtime state, in-memory caches, anti-race locks & DOM element registry
  */
 
-export const PLAYBACK_RATES = [1.0, 1.25, 1.5, 2.0];
+export const PLAYBACK_RATES = [0.75, 1.0, 1.25, 1.5, 1.75, 2.0];
+export const DEFAULT_RATE_INDEX = PLAYBACK_RATES.indexOf(1.0);
 export const COMPACT_LAYOUT_QUERY = '(max-width: 768px), (max-height: 500px) and (pointer: coarse)';
+export const COARSE_POINTER_QUERY = '(hover: none), (pointer: coarse)';
 
 export function isCompactLayout() {
   return Boolean(window.matchMedia && window.matchMedia(COMPACT_LAYOUT_QUERY).matches);
+}
+
+export function isTouchPrimaryDevice() {
+  return Boolean(window.matchMedia && window.matchMedia(COARSE_POINTER_QUERY).matches);
 }
 
 export const showIndexCache = new Map();
@@ -40,7 +46,10 @@ export const state = {
   isScrubbing: false,
   lastActiveTranscriptIndex: -1,
   lastActiveHighlightIndex: -1,
-  currentRateIndex: 0,
+  currentRateIndex: DEFAULT_RATE_INDEX,
+  isAudioBuffering: false,
+  isAudioSwitching: false,
+  lastKnownAudioTime: 0,
   currentLoadingShowId: null,
   currentLoadingGuid: null,
   currentRequestSeq: 0,
@@ -150,6 +159,7 @@ export function initElements() {
   elements.btnPlayPause = document.getElementById('btn-play-pause');
   elements.iconPlay = document.getElementById('icon-play');
   elements.iconPause = document.getElementById('icon-pause');
+  elements.iconBuffering = document.getElementById('icon-buffering');
   elements.btnRewind = document.getElementById('btn-rewind');
   elements.btnForward = document.getElementById('btn-forward');
   elements.btnSpeed = document.getElementById('btn-speed');
@@ -179,6 +189,10 @@ export function initElements() {
   elements.loopBanner = document.getElementById('loop-banner');
   elements.loopBannerText = document.getElementById('loop-banner-text');
   elements.btnLoopExit = document.getElementById('btn-loop-exit');
+  elements.audioErrorBanner = document.getElementById('audio-error-banner');
+  elements.audioErrorText = document.getElementById('audio-error-text');
+  elements.btnAudioRetry = document.getElementById('btn-audio-retry');
+  elements.btnAudioErrorClose = document.getElementById('btn-audio-error-close');
   elements.btnKeyboardShortcuts = document.getElementById('btn-keyboard-shortcuts');
   elements.shortcutsBackdrop = document.getElementById('shortcuts-backdrop');
   elements.shortcutsModal = document.getElementById('shortcuts-modal');

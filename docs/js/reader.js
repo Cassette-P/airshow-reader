@@ -3,7 +3,7 @@
  *             knowledge cards, bilingual transcript, search filter & blur listening
  */
 
-import { state, elements, isCompactLayout } from './state.js';
+import { state, elements, isCompactLayout, isTouchPrimaryDevice } from './state.js';
 import { getStoredBlurMode, setStoredBlurMode } from './storage.js';
 import { escapeHtml, formatTime, formatDurationZh, formatDateZh, getSpeakerCssClass, binarySearchActiveIndex, prefersReducedMotion, getScrollBehavior } from './utils.js';
 import { seekAndPlay, exitSentenceLoop, toggleSentenceLoop, renderChapterMarkers } from './player.js';
@@ -11,6 +11,21 @@ import { closeReaderPrefs } from './theme.js';
 
 const dirtyTranscriptIndices = new Set();
 const dirtyHighlightIndices = new Set();
+
+let hadSelectionOnPointerDown = false;
+let lastNonEmptySelectionAt = 0;
+let clearSelectionFlagTimer = null;
+
+function hasActiveTextSelection() {
+  const sel = window.getSelection && window.getSelection();
+  if (!sel) return false;
+  if (sel.toString().length > 0) return true;
+  return sel.rangeCount > 0 && !sel.isCollapsed;
+}
+
+function shouldSuppressClickForSelection() {
+  return hasActiveTextSelection() || hadSelectionOnPointerDown;
+}
 
 /* ==========================================================================
    Compact / Mobile 3-Tab View Controller (overview | transcript | notes)
@@ -221,13 +236,17 @@ export function renderHighlights(highlights) {
     const header = document.createElement('div');
     header.className = 'highlight-header';
 
-    const timeBadge = document.createElement('span');
-    timeBadge.className = 'timestamp-badge tnum';
+    const timeLabel = formatTime(hl.start_sec);
+    const timeBadge = document.createElement('button');
+    timeBadge.type = 'button';
+    timeBadge.className = 'timestamp-badge tnum highlight-timestamp-btn';
+    timeBadge.title = `跳播精选原声 ${timeLabel}`;
+    timeBadge.setAttribute('aria-label', `跳播精选原声 ${timeLabel} ${hl.title_zh || ''}`);
     timeBadge.innerHTML = `
       <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <polygon points="6 4 20 12 6 20 6 4"></polygon>
       </svg>
-      ${formatTime(hl.start_sec)}
+      ${timeLabel}
     `;
 
     const playingIndicator = document.createElement('span');
@@ -272,7 +291,22 @@ export function renderHighlights(highlights) {
       seekAndPlay(hl.start_sec);
     };
 
-    card.addEventListener('click', activateCard);
+    timeBadge.addEventListener('click', (e) => {
+      e.stopPropagation();
+      activateCard();
+    });
+    header.addEventListener('click', (e) => {
+      if (shouldSuppressClickForSelection()) return;
+      e.stopPropagation();
+      activateCard();
+    });
+
+    card.addEventListener('click', () => {
+      // On touch devices, keep card prose & margins freely selectable without accidental seeks
+      if (isTouchPrimaryDevice()) return;
+      if (shouldSuppressClickForSelection()) return;
+      activateCard();
+    });
     card.addEventListener('keydown', (e) => {
       if (e.target !== card) return;
       if (e.key === 'Enter' || e.key === ' ') {
@@ -645,6 +679,10 @@ export function handleTranscriptTextClick(e, lang, textEl) {
   }
   const isTargetBlurred = (state.currentBlurMode === 'both') || (state.currentBlurMode === 'zh' && lang === 'zh');
   if (isTargetBlurred) {
+    // Do not re-blur revealed prose when user is selecting/copying or dismissing a selection
+    if (textEl.classList.contains('is-revealed') && shouldSuppressClickForSelection()) {
+      return;
+    }
     e.stopPropagation();
     const isNowRevealed = textEl.classList.toggle('is-revealed');
     textEl.setAttribute('aria-pressed', isNowRevealed ? 'true' : 'false');
@@ -723,6 +761,15 @@ export function renderTranscript(transcript) {
 
     meta.appendChild(metaLeft);
     meta.appendChild(loopBtn);
+    meta.addEventListener('click', (e) => {
+      if (e.target && e.target.closest('.btn-sentence-loop')) return;
+      if (shouldSuppressClickForSelection()) return;
+      e.stopPropagation();
+      if (state.loopState.active && state.loopState.index !== idx) {
+        exitSentenceLoop();
+      }
+      seekAndPlay(item.start_sec);
+    });
     row.appendChild(meta);
 
     const enText = document.createElement('div');
@@ -766,6 +813,9 @@ export function renderTranscript(transcript) {
     }
 
     row.addEventListener('click', () => {
+      // On touch devices (Safari@iOS etc.), only timestamp/meta bar triggers seek so prose is freely selectable
+      if (isTouchPrimaryDevice()) return;
+      if (shouldSuppressClickForSelection()) return;
       if (state.loopState.active && state.loopState.index !== idx) {
         exitSentenceLoop();
       }
@@ -1007,6 +1057,51 @@ export function initReaderEvents() {
     }
   });
 
+  // Track text-selection lifecycle globally so clicks that dismiss/finish a selection
+  // never trigger timeline seeks, and selection changes immediately cancel tab swipes.
+  const SELECTION_COOLDOWN_MS = 350;
+  const LONG_PRESS_SWIPE_GUARD_MS = 260;
+
+  let cancelActiveSwipe = null;
+
+  document.addEventListener('selectionchange', () => {
+    if (hasActiveTextSelection()) {
+      lastNonEmptySelectionAt = Date.now();
+    }
+    if (cancelActiveSwipe) {
+      cancelActiveSwipe(false);
+    }
+  });
+
+  document.addEventListener('pointerdown', (e) => {
+    clearTimeout(clearSelectionFlagTimer);
+    if (e.pointerType === 'touch') {
+      if (hasActiveTextSelection()) {
+        hadSelectionOnPointerDown = true;
+        lastNonEmptySelectionAt = Date.now();
+      }
+    } else {
+      hadSelectionOnPointerDown = hasActiveTextSelection();
+    }
+  }, true);
+
+  document.addEventListener('touchstart', () => {
+    clearTimeout(clearSelectionFlagTimer);
+    hadSelectionOnPointerDown = hasActiveTextSelection();
+    if (hadSelectionOnPointerDown) {
+      lastNonEmptySelectionAt = Date.now();
+    }
+  }, { capture: true, passive: true });
+
+  document.addEventListener('click', () => {
+    if (hadSelectionOnPointerDown) {
+      clearTimeout(clearSelectionFlagTimer);
+      clearSelectionFlagTimer = setTimeout(() => {
+        hadSelectionOnPointerDown = false;
+      }, 0);
+    }
+  });
+
   // Compact/Mobile Horizontal Swipe Gesture for 3-Tab Switching
   // Preserves iOS Safari edge back/forward swipes, vertical scroll & text selection
   const swipeTarget = elements.episodeContent;
@@ -1034,7 +1129,22 @@ export function initReaderEvents() {
       activePanels = [];
     };
 
+    const cancelSwipeTracking = (animateBack = false) => {
+      if (!isTracking && activePanels.length === 0) return;
+      isTracking = false;
+      swipeAxis = null;
+      resetPanelsTransform(animateBack);
+    };
+    cancelActiveSwipe = cancelSwipeTracking;
+
+    const isSelectionBusy = () => {
+      return hasActiveTextSelection() || (Date.now() - lastNonEmptySelectionAt < SELECTION_COOLDOWN_MS);
+    };
+
     swipeTarget.addEventListener('touchstart', (e) => {
+      // Always clear any stale tracking state first (iOS long-press selection may omit touchend/touchcancel)
+      cancelSwipeTracking(false);
+
       if (!isCompactLayout() || !e.touches || e.touches.length !== 1) return;
       if (elements.archiveDrawer && elements.archiveDrawer.classList.contains('open')) return;
       if (elements.readerPrefsPopover && elements.readerPrefsPopover.classList.contains('visible')) return;
@@ -1045,12 +1155,11 @@ export function initReaderEvents() {
       if (touch.clientX < 28 || touch.clientX > vw - 28) return;
 
       const t = e.target;
-      if (t && t.closest('input, textarea, select, .scrub-track-wrap, .audio-player-bar, .app-header, .archive-drawer, .reader-prefs-popover, .podcast-nav-tabs, .archive-show-switcher')) {
+      if (t && t.closest('input, textarea, select, .scrub-track-wrap, .masthead-ruler-track, .audio-player-bar, .app-header, .archive-drawer, .reader-prefs-popover, .podcast-nav-tabs, .archive-show-switcher')) {
         return;
       }
 
-      const sel = window.getSelection && window.getSelection();
-      if (sel && sel.toString().length > 0) return;
+      if (isSelectionBusy()) return;
 
       startX = touch.clientX;
       startY = touch.clientY;
@@ -1063,19 +1172,32 @@ export function initReaderEvents() {
     }, { passive: true });
 
     swipeTarget.addEventListener('touchmove', (e) => {
-      if (!isTracking || !e.touches || e.touches.length !== 1) return;
+      if (!isTracking) return;
+      if (!e.touches || e.touches.length !== 1) {
+        cancelSwipeTracking(true);
+        return;
+      }
+      if (isSelectionBusy()) {
+        cancelSwipeTracking(false);
+        return;
+      }
+
       const touch = e.touches[0];
       const dx = touch.clientX - startX;
       const dy = touch.clientY - startY;
 
       if (!swipeAxis) {
+        // Long-press hold before moving indicates text selection / loupe, never a tab swipe
+        if (Date.now() - startTime > LONG_PRESS_SWIPE_GUARD_MS) {
+          cancelSwipeTracking(false);
+          return;
+        }
         if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
         if (Math.abs(dx) > Math.abs(dy) * 1.35) {
           swipeAxis = 'x';
         } else {
           swipeAxis = 'y';
-          isTracking = false;
-          resetPanelsTransform(false);
+          cancelSwipeTracking(false);
           return;
         }
       }
@@ -1096,9 +1218,11 @@ export function initReaderEvents() {
 
     const finishSwipe = (e) => {
       if (!isTracking) return;
+      const lockedAxis = swipeAxis;
       isTracking = false;
+      swipeAxis = null;
 
-      if (swipeAxis !== 'x') {
+      if (lockedAxis !== 'x' || isSelectionBusy()) {
         resetPanelsTransform(false);
         return;
       }
@@ -1131,9 +1255,18 @@ export function initReaderEvents() {
 
     swipeTarget.addEventListener('touchend', finishSwipe, { passive: true });
     swipeTarget.addEventListener('touchcancel', () => {
-      isTracking = false;
-      swipeAxis = null;
-      resetPanelsTransform(true);
+      cancelSwipeTracking(true);
     }, { passive: true });
+    swipeTarget.addEventListener('contextmenu', () => {
+      cancelSwipeTracking(false);
+    });
+    window.addEventListener('blur', () => {
+      cancelSwipeTracking(false);
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') {
+        cancelSwipeTracking(false);
+      }
+    });
   }
 }

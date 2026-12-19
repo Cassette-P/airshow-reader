@@ -1,17 +1,16 @@
 /* ==========================================================================
-   airshow-reader Service Worker (PWA Shell & Network-Direct Data Engine)
+   airshow-reader Service Worker (PWA Shell & Offline-Resilient Data Engine)
    ========================================================================== */
 
-const CACHE_NAME = 'airshow-reader-v13';
+const CACHE_NAME = 'airshow-reader-v15';
+const DATA_CACHE_NAME = 'airshow-reader-data-v1';
+const KEEP_CACHES = new Set([CACHE_NAME, DATA_CACHE_NAME]);
 
 const SHELL_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './favicon.svg',
-  './artwork-airshow-512.png',
-  './artwork-sinica-512.png',
-  './artwork-tal-512.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './css/tokens.css',
@@ -47,7 +46,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => {
       return Promise.all(
-        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+        keys.filter((key) => !KEEP_CACHES.has(key)).map((key) => caches.delete(key))
       );
     }).then(() => self.clients.claim())
   );
@@ -61,19 +60,56 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
 
-  // 1. STRICT REQUIREMENT: Direct network for data requests & media
-  // NO Cache-First for ./data/** to guarantee latest episodes are immediately visible.
+  // 1. Audio streams & cross-origin requests: let browser handle natively (preserves iOS Range requests)
   if (
-    url.pathname.includes('/data/') ||
-    request.url.includes('/data/') ||
     request.destination === 'audio' ||
-    url.pathname.endsWith('.mp3')
+    url.pathname.endsWith('.mp3') ||
+    url.pathname.endsWith('.m4a') ||
+    url.origin !== self.location.origin
   ) {
-    event.respondWith(fetch(request));
     return;
   }
 
-  // 2. Navigation / Document requests: Network-First with shell fallback
+  // 2. Episode & catalog JSON (/data/**): Network-First with persistent offline cache fallback
+  // Guarantees latest episodes appear immediately online while keeping already-read episodes readable offline
+  if (url.pathname.includes('/data/')) {
+    event.respondWith(
+      fetch(request)
+        .then((networkResponse) => {
+          if (networkResponse && networkResponse.ok && networkResponse.type === 'basic') {
+            const clone = networkResponse.clone();
+            caches.open(DATA_CACHE_NAME).then((cache) => {
+              cache.put(request.url, clone).catch(() => {});
+            });
+            return networkResponse;
+          }
+          if (networkResponse && networkResponse.status >= 500) {
+            return caches.open(DATA_CACHE_NAME)
+              .then((cache) => cache.match(request.url))
+              .then((cached) => cached || networkResponse);
+          }
+          return networkResponse;
+        })
+        .catch(() =>
+          caches.open(DATA_CACHE_NAME)
+            .then((cache) => cache.match(request.url))
+            .then((cached) => {
+              if (cached) return cached;
+              return new Response(
+                JSON.stringify({ error: 'offline_not_cached' }),
+                {
+                  status: 503,
+                  statusText: 'Offline',
+                  headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                }
+              );
+            })
+        )
+    );
+    return;
+  }
+
+  // 3. Navigation / Document requests: Network-First with shell fallback
   if (request.mode === 'navigate' || request.destination === 'document') {
     event.respondWith(
       fetch(request)
@@ -89,7 +125,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 3. Static shell code (CSS/JS/manifest): Network-First with cache fallback
+  // 4. Static shell code (CSS/JS/manifest/svg): Network-First with cache fallback
   // Prevents stale JS/CSS skew on iOS Safari / PWA after deployments while keeping offline resilience
   const isCodeShell =
     url.pathname.endsWith('.js') ||
@@ -113,7 +149,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 4. Static image/icon assets: Cache-First with network fallback
+  // 5. Static image/icon/artwork assets (including any dynamically added show covers): Cache-First with network fallback
   event.respondWith(
     caches.match(request).then((cachedResponse) => {
       if (cachedResponse) {

@@ -13,6 +13,7 @@ import {
   updateMediaSession,
   updatePlayPauseIcons,
   exitSentenceLoop,
+  resetAudioStatus,
   throttleSaveProgress,
   setProgressUpdateCallback,
   setEnsureTranscriptTabCallback,
@@ -203,10 +204,18 @@ export function selectEpisode(show, epMeta) {
   document.title = `${epMeta.title} | ${show.title} · ${(state.currentShowsManifest && state.currentShowsManifest.site_title) || '播客双语精读'}`;
 
   // Reset audio & player bar
+  resetAudioStatus();
   if (audio) {
-    audio.pause();
-    audio.src = epMeta.audio_url || '';
-    audio.load();
+    state.isAudioSwitching = true;
+    try {
+      audio.pause();
+      audio.src = epMeta.audio_url || '';
+      audio.load();
+    } finally {
+      setTimeout(() => {
+        state.isAudioSwitching = false;
+      }, 0);
+    }
   }
   updateMediaSession(show, epMeta);
   state.lastActiveTranscriptIndex = -1;
@@ -397,10 +406,18 @@ export async function switchShow(showId, targetGuid = null) {
     errorMessage
   } = elements;
 
+  resetAudioStatus();
   if (audio) {
-    audio.pause();
-    audio.removeAttribute('src');
-    audio.load();
+    state.isAudioSwitching = true;
+    try {
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
+    } finally {
+      setTimeout(() => {
+        state.isAudioSwitching = false;
+      }, 0);
+    }
   }
   state.lastActiveTranscriptIndex = -1;
   state.lastActiveHighlightIndex = -1;

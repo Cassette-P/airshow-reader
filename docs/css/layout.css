@@ -1299,6 +1299,7 @@ button {
     grid-row: 1;
     width: 100%;
     gap: 6px;
+    z-index: 2;
   }
   .scrub-track-wrap {
     height: 16px;
@@ -1406,8 +1407,12 @@ button {
     padding: 4px 10px;
     border-radius: 999px;
   }
+  .player-main-btns {
+    gap: 12px;
+  }
   .player-extra-btns {
     display: flex;
+    gap: 12px;
   }
   .btn-play-pause,
   #btn-autoscroll,
@@ -1445,19 +1450,55 @@ button {
 }
 
 @media (hover: none), (pointer: coarse) {
+  .player-main-btns {
+    gap: 12px;
+  }
+  .player-extra-btns {
+    gap: 10px;
+  }
   .btn-play-pause,
   .btn-step,
   #btn-autoscroll,
-  #btn-speed {
+  #btn-speed,
+  .btn-resume-play,
+  .btn-resume-dismiss,
+  .btn-loop-exit,
+  .btn-audio-retry,
+  .btn-audio-error-dismiss {
     position: relative;
   }
-  .btn-play-pause::after,
-  .btn-step::after,
-  #btn-autoscroll::after,
-  #btn-speed::after {
+  .btn-play-pause {
+    z-index: 2;
+  }
+  /* Expand touch hit targets to 40–44px without altering compact icon visuals */
+  .btn-play-pause::after {
     content: "";
     position: absolute;
     inset: -6px;
+  }
+  .btn-step::after {
+    content: "";
+    position: absolute;
+    inset: -7px;
+  }
+  #btn-autoscroll::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+  }
+  #btn-speed::after {
+    content: "";
+    position: absolute;
+    inset: -8px -6px;
+  }
+  .btn-resume-play::after,
+  .btn-resume-dismiss::after,
+  .btn-loop-exit::after,
+  .btn-audio-retry::after,
+  .btn-audio-error-dismiss::after {
+    content: "";
+    position: absolute;
+    inset: -8px -6px;
   }
   .scrub-slider {
     height: 23px;
@@ -1469,6 +1510,54 @@ button {
   .shortcuts-backdrop,
   .shortcuts-modal {
     display: none !important;
+  }
+}
+
+/* Portrait touch player (30px play / 26px side buttons -> 42–44px hit targets, 0 overlap) */
+@media (max-width: 640px) and (min-height: 501px) and (hover: none),
+       (max-width: 640px) and (min-height: 501px) and (pointer: coarse) {
+  .player-main-btns {
+    gap: 14px;
+  }
+  .btn-play-pause::after {
+    inset: -6px -7px -8px -7px;
+  }
+  #btn-rewind::after {
+    inset: -6px -7px -10px -9px;
+  }
+  #btn-forward::after {
+    inset: -6px -9px -10px -7px;
+  }
+  #btn-autoscroll::after {
+    inset: -6px -9px -10px -9px;
+  }
+  #btn-speed::after {
+    inset: -6px -8px -10px -8px;
+  }
+}
+
+/* Landscape touch player (26–28px buttons -> 40–42px hit targets, 0 overlap) */
+@media (max-height: 500px) and (pointer: coarse) {
+  .player-main-btns {
+    gap: 12px;
+  }
+  .player-extra-btns {
+    gap: 12px;
+  }
+  .btn-play-pause::after {
+    inset: -8px -7px;
+  }
+  #btn-rewind::after {
+    inset: -7px -5px -7px -9px;
+  }
+  #btn-forward::after {
+    inset: -7px -9px -7px -5px;
+  }
+  #btn-autoscroll::after {
+    inset: -8px -9px -8px -7px;
+  }
+  #btn-speed::after {
+    inset: -8px -5px -8px -8px;
   }
 }
 
