@@ -1,0 +1,2846 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "46276 at https://www.thisamericanlife.org",
+  "title": "904: There’s a Word for That",
+  "pub_date": "2026-12-21T01:00:00Z",
+  "duration_sec": 3528,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/904.mp3",
+  "summary_zh": "本期《This American Life》由客座主持人 Tobin Low 代班主持，以“一词之重（There’s a Word for That）”为母主题，探讨单个词汇乃至海量文本如何在亲密关系、身份认同与前沿科技中引发尴尬、隔阂、救赎或震荡。Prologue 中，制作人 Valerie Kipnis 分享了俄罗斯移民母亲十年来将美发词误说成不雅俚语的爆笑往事，最终却揭晓母亲早已知情并以此逗弄女儿的反转，轻巧引出语言误差的情感张力。Act One 中，华裔喜剧演员 Sabrina Wu 借助专业译员，跨越语言障碍向传统外婆坦白非二元性别身份，在看似未竟的理解中收获了一句饱含深爱的“心疼”。Act Two 里，作家 Hugh Ryan 回溯 1990 年一堂因反同侮辱词引发的荒诞西语课，如何将他推入抑郁深渊，又意外引领他在图书馆发现酷儿历史。Act Three 中，记者 David Kestenbaum 聚焦 OpenAI 发布的 722 篇晦涩数学论文，展现人类数学家面对机器“天书”时的震撼、焦虑与反思。",
+  "key_takeaways_zh": [
+    "Prologue（Tobin Low、Valerie Kipnis）：俄罗斯移民母亲十年来一直把美发“吹造型”误说成尴尬俚语，女儿鼓起勇气纠正后才发现母亲早已将计就计看她们出糗。",
+    "Act One: Grandmother Tongue（Tobin Low）：从小替外婆充当蹩脚翻译的华裔喜剧演员 Sabrina Wu 请来专业口译员，试图向外婆解释自己的非二元性别身份，却在一个中文词里读懂了外婆沉重的爱。",
+    "Act Two: Homo se Dice?（Tobin Low）：1990 年，深柜初中生 Hugh Ryan 惨遭同学羞辱，他敬爱的西语老师却顺势把侮辱性词汇讲成了一整节拉美地理课，这场灾难竟意外成了他探寻酷儿世界的起点。",
+    "Act Three: The Details Are Left Up To The Reader（David Kestenbaum）：OpenAI 一口气放出 722 篇攻克陈年数学难题的论文，但数学家们发现这些机器证明怪诞难懂，甚至必须靠与另一个 AI 对话才能勉强读通。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 11,
+      "title_zh": "Prologue: 妈妈的爆笑口误",
+      "summary_zh": "客座主持人 Tobin Low 邀请制作人 Valerie Kipnis 讲述一段令人脚趾抠地的家族往事。刚移民到纽约的俄罗斯母亲每周去沙龙做十美元的头发吹风造型，却误将 blowout 说成不雅俚语，让十二岁的 Valerie 在同学面前尴尬到无地自容。",
+      "quote_en": "And she actually says, thank you so much. I got a blowjob. It's only $10."
+    },
+    {
+      "start_sec": 223,
+      "title_zh": "惊天反转：妈妈早知真相",
+      "summary_zh": "隐忍整整十年后，Valerie 终于在录节目前两天鼓起勇气向母亲摊牌，试图纠正那个尴尬的词。没想到母亲早已在多年前经人提醒知晓原委，这些年不过是故意继续说错，乐此不疲地欣赏两个女儿窘迫又不敢开口的模样。",
+      "quote_en": "I just had so much fun seeing you and your sister squirm every time I said it, instead of just telling me I was getting it wrong."
+    },
+    {
+      "start_sec": 349,
+      "title_zh": "Act One: 外婆的母语",
+      "summary_zh": "喜剧演员 Sabrina Wu 在密歇根州安娜堡长大，自幼替只讲中文的外婆勉强翻译各种医疗账单与日常事务。外婆遭遇严重车祸后，Sabrina 在病床前鼓起勇气出柜，却因缺乏对应的中文词汇，始终无法向外婆解释自己的非二元性别身份。",
+      "quote_en": "If I had the words and she knew what that meant, I probably would say that."
+    },
+    {
+      "start_sec": 1721,
+      "title_zh": "一词解千结：“心疼”之爱",
+      "summary_zh": "在法庭口译员 Stephanie 的帮助下，Sabrina 终于对外婆讲清了“非二元性别”的含义，但外婆依旧直率地表示希望外孙女过上传统的“正常生活”。然而外婆在谈话尾声说出的“心疼”一词，经译员释义为“在意到发痛的程度”，让这场带着遗憾的对话显露出深沉而复杂的爱意。",
+      "quote_en": "We care for you so much to the point that it's painful."
+    },
+    {
+      "start_sec": 1811,
+      "title_zh": "Act Two: 窒息的西语课",
+      "summary_zh": "1990 年，十二岁的深柜男孩 Hugh Ryan 在西语课上被霸凌者用恐同脏话当众羞辱，他满怀期待地盼着深受喜爱的西语老师 Señora 挺身主持公道。谁料老师灵机一动拉下地图，把那个侮辱性词汇变成了一堂历数拉美各国同类骂人俚语的公开课，让 Hugh 彻底陷入绝望与抑郁。",
+      "quote_en": "And the next thing she said was, como se dice [bleep] in español? It was one moment of just feeling my heart fall out of my chest."
+    },
+    {
+      "start_sec": 2338,
+      "title_zh": "图书馆里的神话启示",
+      "summary_zh": "在痛苦煎熬数月后，Hugh 突然从那堂灾难性的西语课中获得顿悟：既然世界上有这么多骂同性恋的词，说明同类一定广泛存在。他循着这条线索一头扎进当地图书馆检索卡片目录，最终在艺术史教材中读到了宙斯与伽倪墨得斯的故事，开启了自己走向酷儿历史学者的道路。",
+      "quote_en": "Wait a second. We can't have this many words if there aren't a lot of gay people somewhere."
+    },
+    {
+      "start_sec": 2583,
+      "title_zh": "Act Three: AI天书",
+      "summary_zh": "OpenAI 一举发布 722 篇宣称攻克数十年乃至百年未解难题的高阶数学论文，在数学界掀起轩然大波。记者 David Kestenbaum 采访多位学者后发现，这些由人工智能生成的证明充斥着生造术语和跳跃逻辑，怪异到令人几乎无法直接阅读。",
+      "quote_en": "The papers were basically unreadable, and also just weird."
+    },
+    {
+      "start_sec": 2913,
+      "title_zh": "与AI对话破译机器证明",
+      "summary_zh": "得克萨斯大学奥斯汀分校教授 Dana Moshkovitz 苦读 58 页关于“唯一博弈猜想”的 AI 论文却一头雾水，同事提醒她这种论文不是用来读的，而是要借助另一个 AI 对话拆解。在与聊天机器人反复交锋后，她震撼地发现模型并未追求人类偏爱的优雅解法，而是另辟蹊径拼搭出了一座令人意想不到的数学桥梁。",
+      "quote_en": "No, you're not supposed to read this proof. You're supposed to talk to AI about the proof."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "blowout",
+      "meaning_zh": "专业洗吹造型（美发吹干定型）",
+      "note_zh": "不同于字面上的“爆胎”或“大胜”，在美式沙龙语境中指吹风机配合圆梳做出的蓬松顺滑发型，正是 Prologue 中妈妈多年误读的源头。",
+      "start_sec": 32
+    },
+    {
+      "term": "in on the joke",
+      "meaning_zh": "知情并参与其中、心领神会这个玩笑",
+      "note_zh": "地道美式口语表达，形容并非蒙在鼓里的笑柄，而是早已洞悉内情甚至反向配合戏弄他人。",
+      "start_sec": 264
+    },
+    {
+      "term": "butterflies in your stomach",
+      "meaning_zh": "心里小鹿乱撞、既紧张又怦然心动",
+      "note_zh": "经典英语习语，常用以描绘期待、紧张或坠入爱河时腹部发痒悸动的奇妙生理感受。",
+      "start_sec": 319
+    },
+    {
+      "term": "clam up",
+      "meaning_zh": "突然闭口不言、守口如瓶",
+      "note_zh": "源自蛤蜊受惊后紧紧合拢贝壳的意象，口语中生动形容受访者因尴尬、拘谨或戒备而拒绝开口。",
+      "start_sec": 970
+    },
+    {
+      "term": "exit ramp",
+      "meaning_zh": "（对话中的）台阶、脱身出口",
+      "note_zh": "本义为高速公路的出口匝道，此处被巧妙喻指在代际沟通陷入僵局时，人们顺势结束尴尬话题的体面借口。",
+      "start_sec": 1324
+    },
+    {
+      "term": "teachable moment",
+      "meaning_zh": "寓教于乐的绝佳教育契机",
+      "note_zh": "美国校园与教育界高频词，指利用突发状况顺势展开即兴教学，在 Act Two 中却因老师严重误判而极具反讽色彩。",
+      "start_sec": 2115
+    },
+    {
+      "term": "slop",
+      "meaning_zh": "粗制滥造的垃圾内容（尤指 AI 垃圾文本）",
+      "note_zh": "原意为泔水或泥浆，近年在科技与互联网文化中流行开来，专指生成式 AI 批量产出的低质、空洞且难以卒读的注水内容。",
+      "start_sec": 2684
+    },
+    {
+      "term": "got cooked",
+      "meaning_zh": "彻底完蛋了、被碾压淘汰",
+      "note_zh": "源自美国 Z 世代网络俚语 be cooked，九岁儿子用它打趣数学家母亲毕生研究的课题被机器人抢先攻破，充满美式家庭斗嘴感。",
+      "start_sec": 2766
+    },
+    {
+      "term": "ad hoc",
+      "meaning_zh": "临时拼凑的、专为特定问题特设的",
+      "note_zh": "拉丁语借词，数学家在此用来形容 AI 的证明缺乏普适的简洁美感，更像是为跨河而随手拼装出的怪异便桥。",
+      "start_sec": 3030
+    }
+  ],
+  "references": [
+    {
+      "title": "Joy Ride",
+      "creator": "",
+      "category": "media",
+      "note_zh": "Act One 主持人介绍主人公 Sabrina Wu 的喜剧演艺事业时提及他们参演的这部电影，也是他们担心被外婆在网上搜到自己非顺性别身份的契机。",
+      "start_sec": 576,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joy_Ride_(2000_film)"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://movie.douban.com/subject/35897468/"
+        }
+      ]
+    },
+    {
+      "title": "My Bad: A Personal History of the Queer Nineties and Beyond",
+      "creator": "Hugh Ryan",
+      "category": "book",
+      "note_zh": "Act Two 讲述的西语课往事即改编自 Hugh Ryan 的这本新近出版的个人随笔集。",
+      "start_sec": 2566,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://www.hachettebookgroup.com/titles/hugh-ryan/my-bad/9781645030577/"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/241039471-my-bad"
+        }
+      ]
+    },
+    {
+      "title": "Tip of My Tongue",
+      "creator": "The Grass Roots",
+      "category": "media",
+      "note_zh": "本期节目的片尾配乐，歌名“话到嘴边”精准呼应全集围绕语言、词汇与表达困境的主题。",
+      "start_sec": 3389,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Announcer",
+      "en": "A quick warning-- there are curse words that are unbeeped in today's episode of the show. If you prefer a beeped version, you can find that at our website, thisamericanlife.org.",
+      "zh": "温馨提示：本期节目中包含未经消音处理的粗口。如果你更倾向于收听消音版本，可以前往我们的网站 thisamericanlife.org。"
+    },
+    {
+      "id": 2,
+      "start_sec": 11,
+      "speaker": "Tobin Low",
+      "en": "It's This American Life. I'm Tobin Low, sitting in for Ira Glass. And I'm in the studio with my colleague, Valerie Kipniss, a producer on our show.",
+      "zh": "这里是《This American Life》。我是 Tobin Low，今天代班 Ira Glass 主持。我现在和同事 Valerie Kipniss 一起在录音室里，她是我们节目的制作人。"
+    },
+    {
+      "id": 3,
+      "start_sec": 19,
+      "speaker": "Tobin Low",
+      "en": "Hi, Val.",
+      "zh": "嗨，Val。"
+    },
+    {
+      "id": 4,
+      "start_sec": 20,
+      "speaker": "Valerie Kipniss",
+      "en": "Hi, Tobin.",
+      "zh": "嗨，Tobin。"
+    },
+    {
+      "id": 5,
+      "start_sec": 21,
+      "speaker": "Tobin Low",
+      "en": "And you're here to tell me a story about your mom, which we should say might not be the very best for kids. But Val, where does this start?",
+      "zh": "你今天是来给我讲一个关于你妈妈的故事，我们先说好，这故事可能不太适合小孩子听。不过 Val，这事儿是从哪儿开始的？"
+    },
+    {
+      "id": 6,
+      "start_sec": 32,
+      "speaker": "Valerie Kipniss",
+      "en": "It starts at a hair salon with my mom getting a blowout. We had recently immigrated to the States. Her native language is Russian.",
+      "zh": "这事儿始于一家美发沙龙，我妈去那里做头发吹造型（blowout）。我们当时刚移民到美国，她的母语是俄语。"
+    },
+    {
+      "id": 7,
+      "start_sec": 42,
+      "speaker": "Valerie Kipniss",
+      "en": "And she had just started working her very first office job in New York. And as part of this new corporate identity that she had, every week, she would get her hair blown out as a sort of treat to herself to make herself feel good.",
+      "zh": "她刚在纽约开始了她的第一份办公室工作。作为她全新职场形象的一部分，她每周都会去把头发吹出造型，算是犒劳自己，让自己心情好一点。"
+    },
+    {
+      "id": 8,
+      "start_sec": 60,
+      "speaker": "Tobin Low",
+      "en": "New hair, new me.",
+      "zh": "新发型，新气象。"
+    },
+    {
+      "id": 9,
+      "start_sec": 61,
+      "speaker": "Valerie Kipniss",
+      "en": "New hair, new me.",
+      "zh": "对，新发型，新气象。"
+    },
+    {
+      "id": 10,
+      "start_sec": 62,
+      "speaker": "Tobin Low",
+      "en": "Val remembers the first time her mom came home with her new do.",
+      "zh": "Val 还记得她妈妈第一次顶着新发型回家的样子。"
+    },
+    {
+      "id": 11,
+      "start_sec": 66,
+      "speaker": "Valerie Kipniss",
+      "en": "And I just remember being 12 years old, and my two best friends from school were over. My mom came home, and she has this fiery red hair blowing in the wind. Her heels are clacking.",
+      "zh": "我就记得我当时 12 岁，学校里两个最好的朋友来我家玩。我妈回家了，一头火红的头发在风里飘着，高跟鞋哒哒作响。"
+    },
+    {
+      "id": 12,
+      "start_sec": 81,
+      "speaker": "Valerie Kipniss",
+      "en": "She opens the door. And everyone's like, oh, my god, Ms. Natalie, you look so nice.",
+      "zh": "她推开门，大家都说，天哪，Natalie 阿姨，你今天真好看。"
+    },
+    {
+      "id": 13,
+      "start_sec": 87,
+      "speaker": "Valerie Kipniss",
+      "en": "She means to say, look at this blowout I got. It's so nice. It cost $10.",
+      "zh": "她本来想说，看我吹的这个造型，多好看啊，才 10 美元。"
+    },
+    {
+      "id": 14,
+      "start_sec": 93,
+      "speaker": "Valerie Kipniss",
+      "en": "It's such an affordable way to get my hair done. And she actually says, thank you so much. I got a blowjob.",
+      "zh": "做头发这么划算。结果她张口说的是，太谢谢你们了，我刚去做了个口交（blowjob）。"
+    },
+    {
+      "id": 15,
+      "start_sec": 102,
+      "speaker": "Valerie Kipniss",
+      "en": "It's only $10. And she's just going on, and we're 12 years old. We've just learned what a blowjob is, and we're like, oh, my god.",
+      "zh": "只要 10 美元。她还在那儿滔滔不绝，而我们才 12 岁啊，刚知道 blowjob 是什么意思，整个人都懵了，心想，天哪。"
+    },
+    {
+      "id": 16,
+      "start_sec": 111,
+      "speaker": "Valerie Kipniss",
+      "en": "And she's like, yeah, they're super cheap. They're, like, $10. I get them every week.",
+      "zh": "她还说，对啊，超级便宜，大概就 10 美元，我每周都去做。"
+    },
+    {
+      "id": 17,
+      "start_sec": 115,
+      "speaker": "Valerie Kipniss",
+      "en": "I love getting a blowjob. She's going on and on about this. You're just like, red, sweating.",
+      "zh": "我最爱做口交了。她一直在那儿说个不停。你就只能在旁边脸涨得通红，直冒冷汗。"
+    },
+    {
+      "id": 18,
+      "start_sec": 120,
+      "speaker": "Valerie Kipniss",
+      "en": "You're like, this is the worst day of my life.",
+      "zh": "心里想着，这简直是我这辈子最糟糕的一天。"
+    },
+    {
+      "id": 19,
+      "start_sec": 127,
+      "speaker": "Tobin Low",
+      "en": "Val didn't say anything. It was too embarrassing. Her friends, who were also children of immigrant parents, didn't make a big deal out of it.",
+      "zh": "Val 什么都没说，实在太尴尬了。她的朋友们也都是移民家庭的孩子，所以也没把这事儿太当回事。"
+    },
+    {
+      "id": 20,
+      "start_sec": 135,
+      "speaker": "Tobin Low",
+      "en": "The problem was, that wasn't the end of it. Val says the blowouts kept happening every week for years. She thinks at least a decade.",
+      "zh": "问题是，事情并没有就此结束。Val 说她妈妈每周都去吹头发，持续了好几年，她觉得至少有十年。"
+    },
+    {
+      "id": 21,
+      "start_sec": 143,
+      "speaker": "Tobin Low",
+      "en": "And every time, Val would hear her mom make the same mistake. At first, she thought there was a subtle, non-embarrassing way to handle this.",
+      "zh": "而且每一次，Val 都会听到她妈妈犯同样的错误。一开始，她觉得可以找个委婉又不会太尴尬的办法处理。"
+    },
+    {
+      "id": 22,
+      "start_sec": 151,
+      "speaker": "Valerie Kipniss",
+      "en": "I would say, I really like your blowout, Mom. And she'd be like, yeah, thanks so much. She just wouldn't register the fact that--",
+      "zh": "我会说，妈，我真喜欢你的 blowout（吹发造型）。她就会说，是啊，谢谢。她根本就没意识到——"
+    },
+    {
+      "id": 23,
+      "start_sec": 160,
+      "speaker": "Tobin Low",
+      "en": "That it was different.",
+      "zh": "意识到这两个词不一样。"
+    },
+    {
+      "id": 24,
+      "start_sec": 161,
+      "speaker": "Valerie Kipniss",
+      "en": "Yeah, I would try to hopefully correct her so that she wouldn't say it again.",
+      "zh": "对，我就希望这样能纠正她，好让她别再说错了。"
+    },
+    {
+      "id": 25,
+      "start_sec": 165,
+      "speaker": "Tobin Low",
+      "en": "But no such luck. And as years went by, it started to seem like to ever bring this up, it would be more and more mortifying to tell her mom what she'd been saying this whole time. So Val kept it to herself.",
+      "zh": "但没那么走运。随着几年过去，似乎越拖下去，就越难以启齿去告诉她妈妈，她一直都在说什么。所以 Val 就把这事儿一直憋在了心里。"
+    },
+    {
+      "id": 26,
+      "start_sec": 178,
+      "speaker": "Valerie Kipniss",
+      "en": "Also, just, like, OK, just to say, her Russian translation wasn't that crazy. You know what I mean? It's like, yeah, there's a job.",
+      "zh": "而且，平心而论，她的俄式直译其实也没那么离谱，你懂吗？确实有一份工作（job）在里面嘛。"
+    },
+    {
+      "id": 27,
+      "start_sec": 187,
+      "speaker": "Valerie Kipniss",
+      "en": "She paid someone, and they did blow dry her hair. Sorry, I'm really just like-- I just want to say, I want to give her some credit. It makes sense. It makes sense.",
+      "zh": "她付了钱，人家也确实给她吹干了（blow）头发。不好意思，我真不是想——我就是想替她说句公道话，这逻辑说得通的，真的说得通。"
+    },
+    {
+      "id": 28,
+      "start_sec": 196,
+      "speaker": "Tobin Low",
+      "en": "It's an understandable mistake. And yet the difference between those two words--",
+      "zh": "这确实是个可以理解的错误。然而这两个词之间的差别——"
+    },
+    {
+      "id": 29,
+      "start_sec": 201,
+      "speaker": "Valerie Kipniss",
+      "en": "Is so important.",
+      "zh": "实在太大了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 202,
+      "speaker": "Tobin Low",
+      "en": "So important. Could not be more different.",
+      "zh": "太大了，简直天壤之别。"
+    },
+    {
+      "id": 31,
+      "start_sec": 204,
+      "speaker": "Valerie Kipniss",
+      "en": "Could not be more different.",
+      "zh": "简直天壤之别。"
+    },
+    {
+      "id": 32,
+      "start_sec": 206,
+      "speaker": "Tobin Low",
+      "en": "So when did you finally tell your mom she was making this mistake?",
+      "zh": "那你最后是什么时候告诉你妈妈她说错了的？"
+    },
+    {
+      "id": 33,
+      "start_sec": 210,
+      "speaker": "Valerie Kipniss",
+      "en": "I'm embarrassed to admit that I talked to her about it for the first time two days ago.",
+      "zh": "说出来真不好意思，我两天前才第一次跟她聊起这事儿。"
+    },
+    {
+      "id": 34,
+      "start_sec": 217,
+      "speaker": "Tobin Low",
+      "en": "Oh, my god, so recent.",
+      "zh": "天哪，这么近的事啊。"
+    },
+    {
+      "id": 35,
+      "start_sec": 219,
+      "speaker": "Valerie Kipniss",
+      "en": "Yes, like, this week.",
+      "zh": "对，就是这周。"
+    },
+    {
+      "id": 36,
+      "start_sec": 222,
+      "speaker": "Tobin Low",
+      "en": "And what was her reaction?",
+      "zh": "那她是什么反应？"
+    },
+    {
+      "id": 37,
+      "start_sec": 223,
+      "speaker": "Tobin Low",
+      "en": "Val's mom was like, oh, somebody corrected me very early on. I can't remember who. But I just had so much fun seeing you and your sister squirm every time I said it, instead of just telling me I was getting it wrong.",
+      "zh": "Val 的妈妈说，哦，很早以前就有人纠正过我了，不记得是谁了。但我就是觉得看你和你妹妹每次听我说完都坐立不安的样子太好玩了，你们也不直接告诉我我说错了。"
+    },
+    {
+      "id": 38,
+      "start_sec": 243,
+      "speaker": "Valerie Kipniss",
+      "en": "You guys were so uncomfortable, and being little tweens. And I thought it was just funny. And no one corrected her.",
+      "zh": "你们那时候就是个半大不小的孩子，尴尬得不行。我觉得太好笑了，而且也没人纠正她。"
+    },
+    {
+      "id": 39,
+      "start_sec": 251,
+      "speaker": "Tobin Low",
+      "en": "We were talking about the difference between the two words being kind of big and powerful. And it's a little like your mom wielded that in the other direction to make you uncomfortable.",
+      "zh": "我们刚才还说这两个词的差别影响巨大呢。结果倒像是你妈妈反过来利用了这个差别，故意让你难堪。"
+    },
+    {
+      "id": 40,
+      "start_sec": 264,
+      "speaker": "Valerie Kipniss",
+      "en": "Yes. She's in on the damn joke. And I'm the one that's uncomfortable. I'm the prude.",
+      "zh": "没错，她才是那个看破笑话的人。尴尬的反而是我，我倒成了那个古板保守的人。"
+    },
+    {
+      "id": 41,
+      "start_sec": 274,
+      "speaker": "Tobin Low",
+      "en": "All that emotion hinging on one word. This kind of miscommunication happens all the time, right? In families, between friends, in the wider world.",
+      "zh": "所有的情绪都系于一个词上。这种沟通上的误会随时随地都在发生，对吧？在家庭里、朋友间，甚至更广阔的世界里。"
+    },
+    {
+      "id": 42,
+      "start_sec": 285,
+      "speaker": "Tobin Low",
+      "en": "There have been international incidents between countries because something got lost in translation. On a visit to Poland in the late '70s, then-president Jimmy Carter said he wished to get to know the desires of Polish people. The translator used a word that meant the \"sexual desires of men.\" Yowza.",
+      "zh": "甚至有过因为翻译失误而引发的国际事件。70 年代末，当时的美国总统 Jimmy Carter 访问波兰时，说他希望能了解波兰人民的愿望。结果翻译用了一个词，意思是“男人的性欲”。哎哟喂。"
+    },
+    {
+      "id": 43,
+      "start_sec": 304,
+      "speaker": "Tobin Low",
+      "en": "That is what our show is all about today. There's a Word for That-- when one word can have big consequences. In one story, a single word could unlock years of misunderstanding between a grandma and her grandchild, if only they could find it.",
+      "zh": "这就是我们今天节目的主题：“有一个词可以形容”——当一个词可能带来巨大的后果。在一个故事里，只要能找到那一个词，或许就能解开祖母和孙辈之间多年的误会。"
+    },
+    {
+      "id": 44,
+      "start_sec": 319,
+      "speaker": "Tobin Low",
+      "en": "We have another story about a word so harmful, it threatens to destroy a teenager's life. Personally, I just hope that when you hear this show, you'll feel , which is the Norwegian word for that magical \"butterflies in your stomach\" feeling of falling in love. Who wouldn't want that? Stay with us.",
+      "zh": "我们还有另一个故事，讲的是一个极具伤害性的词，它甚至威胁要毁掉一个青少年的生活。就我个人而言，我只希望你听完这期节目后，能感受到那种坠入爱河时心里像小鹿乱撞般的奇妙感觉——挪威语里专门有个词来形容它。谁不想要呢？别走开。"
+    },
+    {
+      "id": 45,
+      "start_sec": 349,
+      "speaker": "Tobin Low",
+      "en": "It's This American Life. Act One, Grandmother Tongue. This first story is about a relationship that was quite literally close from the very beginning.",
+      "zh": "这里是《This American Life》。Act One，Grandmother Tongue。这第一个故事，讲的是一段从一开始在物理距离上就非常亲密的关系。"
+    },
+    {
+      "id": 46,
+      "start_sec": 360,
+      "speaker": "Tobin Low",
+      "en": "It starts when Sabrina was a baby in Ann Arbor, Michigan, and their grandparents moved all the way from China to the US and landed in the bedroom right next door to Sabrina.",
+      "zh": "故事始于 Sabrina 还是个婴儿的时候，住在密歇根州安娜堡。当时他们的外公外婆从中国一路搬到美国，住进了就在 Sabrina 隔壁的卧室。"
+    },
+    {
+      "id": 47,
+      "start_sec": 370,
+      "speaker": "Sabrina Wu",
+      "en": "My grandparents and me shared one bathroom, so--",
+      "zh": "我和外公外婆共用一个卫生间，所以——"
+    },
+    {
+      "id": 48,
+      "start_sec": 375,
+      "speaker": "Tobin Low",
+      "en": "Oh, that's real shit.",
+      "zh": "哦，那可真是太接地气了。"
+    },
+    {
+      "id": 49,
+      "start_sec": 377,
+      "speaker": "Sabrina Wu",
+      "en": "That is real shit, yeah. Yeah, and also, Chinese grandparents, they are hanging their underwear to dry. I really saw them, and the classic kid stuff of, oh, I'm having a nightmare.",
+      "zh": "确实太真实了，对啊。而且中国老人嘛，还会把内衣晾出来。我真是把他们看了个遍。还有那种经典的小孩戏码，比如“哎呀，我做噩梦了”。"
+    },
+    {
+      "id": 50,
+      "start_sec": 391,
+      "speaker": "Sabrina Wu",
+      "en": "I mean, their room is connected to mine. I would just run straight to their room. And before bed, I'm talking to them.",
+      "zh": "我是说，他们的房间跟我的是通着的，我直接就跑进他们屋里。睡前我跟他们聊天。"
+    },
+    {
+      "id": 51,
+      "start_sec": 398,
+      "speaker": "Sabrina Wu",
+      "en": "When I wake up, I'm up with them.",
+      "zh": "一醒来，我就跟他们待在一起。"
+    },
+    {
+      "id": 52,
+      "start_sec": 400,
+      "speaker": "Tobin Low",
+      "en": "Because Sabrina's parents worked a lot, their grandparents were the ones who did school drop-off, picked up Sabrina and their brother at the end of the day, cooked dinners. Sabrina got particularly close with their grandma.",
+      "zh": "因为 Sabrina 的父母工作很忙，接送 Sabrina 和弟弟上下学、做晚饭的都是外公外婆。Sabrina 和外婆尤其亲近。"
+    },
+    {
+      "id": 53,
+      "start_sec": 412,
+      "speaker": "Tobin Low",
+      "en": "They knew some basic things about Grandma's life, that she overcame a childhood working in a factory in Fujian, that she could be sweet, but ruthlessly frank.",
+      "zh": "他们知道外婆人生中的一些基本往事，比如她年轻时在福建一家工厂里吃过苦，知道她虽然温柔，但说话直率得毫不留情。"
+    },
+    {
+      "id": 54,
+      "start_sec": 420,
+      "speaker": "Tobin Low",
+      "en": "Mostly, Sabrina thought of her as the grandmother who spent an entire summer teaching Sabrina how to dance. It was also Grandma who taught Sabrina Mandarin, or at least, did her best to. Like a lot of second-gen kids, Sabrina has always spoken Chinese, but not super well. They say it depends on who's asking.",
+      "zh": "在 Sabrina 印象里，外婆最主要的就是那个花了一整个暑假教自己跳舞的人。也是外婆教 Sabrina 说普通话的——至少她是尽力了。像很多二代移民小孩一样，Sabrina 一直会说中文，但说得不太好。他们说这得看是谁在问。"
+    },
+    {
+      "id": 55,
+      "start_sec": 439,
+      "speaker": "Sabrina Wu",
+      "en": "I probably speak Mandarin at a first grade level.",
+      "zh": "我的普通话大概就是一年级水平吧。"
+    },
+    {
+      "id": 56,
+      "start_sec": 444,
+      "speaker": "Tobin Low",
+      "en": "And if someone on the street asking for directions were to say, do you speak Mandarin? what's the answer then?",
+      "zh": "如果街上有人问路，问你“你会说普通话吗？”，你会怎么回答？"
+    },
+    {
+      "id": 57,
+      "start_sec": 450,
+      "speaker": "Sabrina Wu",
+      "en": "Yeah, I say, really, it's quite bad, but I'm here.",
+      "zh": "我会说，真的很差劲，但我人就在这儿。"
+    },
+    {
+      "id": 58,
+      "start_sec": 464,
+      "speaker": "Tobin Low",
+      "en": "There was a very apologetic hand gesture going along with that, sort of like a pushing the person away.",
+      "zh": "说这话的时候还配着一个特别抱歉的手势，有点像把人往外推。"
+    },
+    {
+      "id": 59,
+      "start_sec": 471,
+      "speaker": "Sabrina Wu",
+      "en": "Oh, that's what you think? In my head, I'm going, don't hit me. Don't hit me.",
+      "zh": "哦，你觉得是那样吗？我心里想的是，别打我，别打我。"
+    },
+    {
+      "id": 60,
+      "start_sec": 477,
+      "speaker": "Tobin Low",
+      "en": "When they were a kid, Sabrina's limited vocabulary was fine enough to navigate the basic ins and outs of daily life with Grandma, who only spoke Mandarin.",
+      "zh": "小时候，Sabrina 有限的词汇量足以应付和只会说普通话的外婆之间的日常交流。"
+    },
+    {
+      "id": 61,
+      "start_sec": 486,
+      "speaker": "Tobin Low",
+      "en": "But it got tricky when Sabrina was called upon to translate something more complicated, which they often were, like one time when Jehovah's Witnesses came to the door, and Sabrina had to figure out how to tell Grandma, in Mandarin, they're asking if you believe in Jesus.",
+      "zh": "但当 Sabrina 被叫去翻译更复杂的东西时，事情就棘手了，而且这种事经常发生。比如有一次耶和华见证会的人敲门，Sabrina 得想办法用普通话告诉外婆，他们在问你相不相信耶稣。"
+    },
+    {
+      "id": 62,
+      "start_sec": 502,
+      "speaker": "Tobin Low",
+      "en": "Or anytime Grandma got mail, Sabrina had to explain it to her. This included hospital bills, letters from the government, complicated stuff that Sabrina, as a little kid, had no idea how to translate. Like, what even is the Mandarin word for \"co-pay\"?",
+      "zh": "或者每次外婆收到信件，Sabrina 都得给她解释。这其中包括医院账单、政府信函，都是些复杂的东西，还是个小孩的 Sabrina 根本不知道怎么翻译。比如，“共付额（co-pay）”用普通话到底怎么说啊？"
+    },
+    {
+      "id": 63,
+      "start_sec": 519,
+      "speaker": "Sabrina Wu",
+      "en": "Tobin, it was really bad. I think I was an extremely angry translator. I would literally just be, at some point, yelling at my grandma-- it's from the government.",
+      "zh": "Tobin，那时候真的太糟了。我觉得自己是个极其暴躁的翻译。到最后我简直是对着外婆大喊大叫——这是政府寄来的！"
+    },
+    {
+      "id": 64,
+      "start_sec": 529,
+      "speaker": "Sabrina Wu",
+      "en": "It's government. It's health. This is health.",
+      "zh": "是政府！是健康！这关乎健康！"
+    },
+    {
+      "id": 65,
+      "start_sec": 534,
+      "speaker": "Sabrina Wu",
+      "en": "This is health. And that's all I know.",
+      "zh": "这是健康！我就知道这么多。"
+    },
+    {
+      "id": 66,
+      "start_sec": 538,
+      "speaker": "Tobin Low",
+      "en": "That's a lot of pressure for a young person.",
+      "zh": "这对一个小孩来说压力太大了。"
+    },
+    {
+      "id": 67,
+      "start_sec": 542,
+      "speaker": "Sabrina Wu",
+      "en": "I did sometimes get really frustrated, raised my voice. And I don't think it's because I hated my grandma. I just was like, I cannot be fucking up your medical bills. I really just don't want to be messing this up.",
+      "zh": "我有时候确实会很崩溃，提高嗓门。我觉得不是因为我讨厌外婆，我只是觉得，我不能他妈的把你的医疗账单搞砸了。我真的不想把这事儿弄砸。"
+    },
+    {
+      "id": 68,
+      "start_sec": 560,
+      "speaker": "Tobin Low",
+      "en": "Sabrina continued in the role of struggling translator, all the way until when they left home. They went to Harvard for psychology, and at the same time, started getting into comedy. After graduation, they moved to New York, went full tilt into standup, and they're actually kind of famous now.",
+      "zh": "Sabrina 就这样一直扮演着磕磕绊绊的翻译角色，直到离开家去上大学。他们去了哈佛读心理学，同时开始接触喜剧。毕业后搬到纽约，全身心投入脱口秀，现在其实已经小有名气了。"
+    },
+    {
+      "id": 69,
+      "start_sec": 576,
+      "speaker": "Tobin Low",
+      "en": "You might have seen them in the movie Joy Ride.",
+      "zh": "你可能会在电影《Joy Ride》里见过他们。"
+    },
+    {
+      "id": 70,
+      "start_sec": 578,
+      "speaker": "Tobin Low",
+      "en": "Fast forward to a couple of years ago, and Sabrina gets a call from their family. There'd been an accident. Grandma had been hit by a car, and she'd almost died. Sabrina flew home immediately, went straight to Grandma's room at the hospital.",
+      "zh": "时间快进到几年前，Sabrina 接到家里的电话。出事了，外婆被车撞了，差点没命。Sabrina 立刻飞回家，直接去了医院外婆的病房。"
+    },
+    {
+      "id": 71,
+      "start_sec": 594,
+      "speaker": "Sabrina Wu",
+      "en": "I did kind of feel, right away-- ah, like, yeah, I think I was-- maybe I did just feel sent back to, oh, yeah, I'm usually the one translating. And she was here for a full day without maybe someone that has been in this position before.",
+      "zh": "我确实立刻就有一种感觉——啊，对，我好像一下子又回到了那种状态，哦，对，平时都是我来翻译的。而且她已经在这里待了一整天了，身边可能没有一个像我这样一直帮她翻译的人。"
+    },
+    {
+      "id": 72,
+      "start_sec": 613,
+      "speaker": "Tobin Low",
+      "en": "But the thing is, for a couple years, at that point, Sabrina had been kind absent from Grandma's life, not just because they were grown-up and they were busy, out there living life in the world, but because they'd been avoiding Grandma. Sabrina is gay and nonbinary.",
+      "zh": "但问题是，在那个时候，Sabrina 已经有一两年没怎么出现在外婆的生活里了，不仅仅是因为长大了、忙于在外闯荡，还因为他们一直在躲着外婆。Sabrina 是同性恋，也是非二元性别者。"
+    },
+    {
+      "id": 73,
+      "start_sec": 628,
+      "speaker": "Tobin Low",
+      "en": "And when they told that to their parents, they were like, you can't tell any of this to Grandma. It would kill her.",
+      "zh": "当他们告诉父母的时候，父母说，这些事你一点也不能告诉外婆，会要了她的命的。"
+    },
+    {
+      "id": 74,
+      "start_sec": 634,
+      "speaker": "Tobin Low",
+      "en": "Sabrina didn't know how that could be true, but they also didn't want to risk it. They felt aware it would be a lot to drop on Grandma. So Sabrina started hiding things, concealing the fact that they were dressing more masculine and gotten a buzzcut. They also stopped picking up every call.",
+      "zh": "Sabrina 不知道这怎么可能，但也不想冒险。他们意识到这对老人家来说可能太冲击了。于是 Sabrina 开始隐瞒，藏起自己穿得越来越中性、剃了寸头的事实。他们也不再接每一通电话了。"
+    },
+    {
+      "id": 75,
+      "start_sec": 651,
+      "speaker": "Tobin Low",
+      "en": "So that previous year, would she call, and you wouldn't return the call? Or what was your communication like?",
+      "zh": "那在前一年，她打电话来你都不回吗？或者你们平时怎么沟通？"
+    },
+    {
+      "id": 76,
+      "start_sec": 657,
+      "speaker": "Sabrina Wu",
+      "en": "Yeah, I would just frequently be like, oh, I can't have her-- I would just only really pick up if I was home, and there was nothing to report, nothing of no-- and I don't know why.",
+      "zh": "对，我经常会觉得，哦，我不能让她——我基本只有在家的时候才会接电话，而且没什么可汇报的，没什么特别的事——我也不知道为什么。"
+    },
+    {
+      "id": 77,
+      "start_sec": 667,
+      "speaker": "Sabrina Wu",
+      "en": "I just was convinced if she got curious and looked up Sabrina, Joy Ride, Sabrina, blah, blah, blah-- because I was doing press, and it was just more available online that I'm not cisgender.",
+      "zh": "我就是认定，万一她好奇去搜“Sabrina”、“Joy Ride”之类的——因为我当时在做宣传，网上越来越容易查到我不是顺性别者了。"
+    },
+    {
+      "id": 78,
+      "start_sec": 685,
+      "speaker": "Tobin Low",
+      "en": "But in the hospital, Sabrina was back in the role of translator. They moved into Grandma's room. They spent hours together, Sabrina translating when the doctors came in for tests or updates. It was a closeness they hadn't had in a long time.",
+      "zh": "但在医院里，Sabrina 又回到了翻译的角色。他们住进了外婆的病房，两人待了好几个小时，医生来做检查或通报情况时就由 Sabrina 翻译。这是他们好久没有过的亲密时光。"
+    },
+    {
+      "id": 79,
+      "start_sec": 699,
+      "speaker": "Tobin Low",
+      "en": "And in those hours together, Sabrina had this thought that I think a lot of us will have at some point-- this person that is so important to me will die, and I won't have shared with them this crucial thing. It just felt wrong to keep this big part of themselves secret.",
+      "zh": "在那些相处的时光里，Sabrina 冒出了一个我觉得我们很多人到某个时候都会有的念头——这个对我如此重要的人终将离去，而我还没跟她分享过这件至关重要的事。把自己的这一大部分当成秘密藏着，感觉实在不对。"
+    },
+    {
+      "id": 80,
+      "start_sec": 715,
+      "speaker": "Tobin Low",
+      "en": "They wanted Grandma to not just know them, but understand them. They didn't make some grand plan for when and how to do it. But one day in the hospital, it just came spilling out.",
+      "zh": "他们希望外婆不仅认识自己，还能理解自己。他们并没有做什么宏大的计划，去安排何时何地开口。但有一天在医院里，话就这么脱口而出了。"
+    },
+    {
+      "id": 81,
+      "start_sec": 725,
+      "speaker": "Sabrina Wu",
+      "en": "There was just this moment, I think, where my grandma said, I miss you. I wish we talked more. And I knew in my head, we probably would talk more if I didn't have to hide so many things.",
+      "zh": "好像就是有那么一个瞬间，外婆说，我想你了，真希望我们能多聊聊天。我心里清楚，如果我不用隐瞒这么多事，我们大概就能多聊聊天了。"
+    },
+    {
+      "id": 82,
+      "start_sec": 736,
+      "speaker": "Sabrina Wu",
+      "en": "I don't know, just all of these things together made me just decide, fuck it, I'm going to do it. And I was like, . Like, I have a thing I'm really scared to tell you. .",
+      "zh": "我不知道，反正所有这些情绪堆在一起，我就决定，去他妈的，我说了。我就说，我有一件事特别害怕告诉你。"
+    },
+    {
+      "id": 83,
+      "start_sec": 757,
+      "speaker": "Sabrina Wu",
+      "en": "And I was like, I'm gay. And my grandma was like, ah. Like, oh.",
+      "zh": "然后我说，我是同性恋。外婆就“啊”了一声，像是“哦”这样。"
+    },
+    {
+      "id": 84,
+      "start_sec": 763,
+      "speaker": "Sabrina Wu",
+      "en": "And I was like, . I was like, I have a girlfriend. She was like, .",
+      "zh": "我说，我有个女朋友。她就问了我一句。"
+    },
+    {
+      "id": 85,
+      "start_sec": 775,
+      "speaker": "Sabrina Wu",
+      "en": "Like, when did you know? And I was like, . I'd knew for a long time.",
+      "zh": "像是“你什么时候知道的？”我说，我知道很久了。"
+    },
+    {
+      "id": 86,
+      "start_sec": 786,
+      "speaker": "Sabrina Wu",
+      "en": "And then she was like, mm, mm. . She was like, you should have told me sooner, . Basically, she was just like, that way, I could have done something, you know? Now it's too late.",
+      "zh": "然后她就嗯嗯了两声。她说，你应该早点告诉我的。基本上意思就是，那样我还能想点办法，你知道吧？现在太晚了。"
+    },
+    {
+      "id": 87,
+      "start_sec": 817,
+      "speaker": "Tobin Low",
+      "en": "Sabrina decided that was enough for one day. And honestly, it was a big win. Sabrina had kept the fact that they were gay from Grandma since the age of 16.",
+      "zh": "Sabrina 觉得那一天说到这就够了。说实话，这已经是一次巨大的胜利。Sabrina 从 16 岁起就一直瞒着外婆自己是同性恋的事实。"
+    },
+    {
+      "id": 88,
+      "start_sec": 826,
+      "speaker": "Tobin Low",
+      "en": "It felt huge to be able to say, I have a girlfriend. What they weren't able to say, though, was anything to do with their gender. Trans, nonbinary-- Sabrina didn't know the words for that, so they just kind of left it.",
+      "zh": "能说出“我有个女朋友”，感觉太重大了。不过，他们还是没能说出任何关于自己性别认同的话。跨性别、非二元性别——Sabrina 不知道这些词怎么说，所以就先搁下了。"
+    },
+    {
+      "id": 89,
+      "start_sec": 840,
+      "speaker": "Tobin Low",
+      "en": "As Grandma recovered and got out of the hospital, things between them once again fell into this outer edge of their limited ability to communicate. And that's what it's been like the last couple of years.",
+      "zh": "随着外婆康复出院，两人之间的关系又回到了他们有限沟通能力的边缘地带。过去这几年一直都是这样。"
+    },
+    {
+      "id": 90,
+      "start_sec": 852,
+      "speaker": "Tobin Low",
+      "en": "They do talk now, but Sabrina says they still dance around the topic of gender, like when it comes up that Sabrina has a short, cropped haircut or wears Grandpa's shirts.",
+      "zh": "他们现在确实会聊天，但 Sabrina 说两人还是会绕开性别这个话题，比如聊到 Sabrina 剪了短发，或者穿着外公的衬衫。"
+    },
+    {
+      "id": 91,
+      "start_sec": 862,
+      "speaker": "Sabrina Wu",
+      "en": "And I think I just kind of end up doing this thing in Chinese where I'm basically being like, I'm giving guy. Wouldn't you say I'm giving guy? And then my grandma's like, you are giving guy.",
+      "zh": "我觉得我最后总是用中文干这种事，基本就是在说，我是不是很像男的？你不觉得我很有男孩子气吗？然后外婆说，你是挺像男的。"
+    },
+    {
+      "id": 92,
+      "start_sec": 875,
+      "speaker": "Sabrina Wu",
+      "en": "And I don't know where we're at with that. It's like, I'm just not very girl. No?",
+      "zh": "我也不知道我们这算聊到哪一步了。我就说，我就是不太像女孩子，对吧？"
+    },
+    {
+      "id": 93,
+      "start_sec": 881,
+      "speaker": "Sabrina Wu",
+      "en": "True, you're not girl. I wish you were more girl. But I'm just not, huh?",
+      "zh": "对，你不像女孩子。真希望你再女孩子气一点。可我就是不嘛，对不对？"
+    },
+    {
+      "id": 94,
+      "start_sec": 886,
+      "speaker": "Sabrina Wu",
+      "en": "No, you're not. And you never have been.",
+      "zh": "对，你不是。你一直都不是。"
+    },
+    {
+      "id": 95,
+      "start_sec": 891,
+      "speaker": "Sabrina Wu",
+      "en": "That's how the conversation goes.",
+      "zh": "对话差不多就是这么进行的。"
+    },
+    {
+      "id": 96,
+      "start_sec": 893,
+      "speaker": "Tobin Low",
+      "en": "Sabrina says, as they've reconnected, and since the first coming out conversation went so well, they can feel this desire to talk openly with their grandma about everything. But quite literally, they don't know how to. Like, there is a word that Sabrina would use if they could.",
+      "zh": "Sabrina 说，随着两人重新亲近起来，再加上第一次出柜谈话进行得那么顺利，他们心里很渴望能跟外婆坦诚地聊所有事。但说白了，他们不知道怎么开口。如果可以的话，Sabrina 很想用上一个词。"
+    },
+    {
+      "id": 97,
+      "start_sec": 911,
+      "speaker": "Sabrina Wu",
+      "en": "I love non-binary as an answer for me. Yeah.",
+      "zh": "我特别喜欢用“非二元性别”来定义我自己，对。"
+    },
+    {
+      "id": 98,
+      "start_sec": 915,
+      "speaker": "Tobin Low",
+      "en": "Is that what you would say to your grandmother if you had the words?",
+      "zh": "如果你知道怎么说，你会对外婆说这个词吗？"
+    },
+    {
+      "id": 99,
+      "start_sec": 920,
+      "speaker": "Sabrina Wu",
+      "en": "Yeah. If I had the words and she knew what that meant, I probably would say that.",
+      "zh": "会的。如果我知道怎么说，而且她也明白那是什么意思，我大概就会这么说。"
+    },
+    {
+      "id": 100,
+      "start_sec": 926,
+      "speaker": "Tobin Low",
+      "en": "But what if Sabrina could say that? I liked that idea. So I said, what if we just bring a translator?",
+      "zh": "那如果 Sabrina 真的能说出来呢？我很喜欢这个主意。所以我说，要不我们干脆带个翻译去吧？"
+    },
+    {
+      "id": 101,
+      "start_sec": 935,
+      "speaker": "Tobin Low",
+      "en": "We'll go. We'll talk to your grandma. You can say everything you want to say.",
+      "zh": "我们过去，跟你外婆好好聊聊。你想说什么都可以说出来。"
+    },
+    {
+      "id": 102,
+      "start_sec": 940,
+      "speaker": "Tobin Low",
+      "en": "And Sabrina was into it. So we found a professional translator, a lovely woman named Stephanie, who translates for federal and state courts in Michigan. And we all met in Ann Arbor, where Sabrina's grandma still lives.",
+      "zh": "Sabrina 也觉得不错。于是我们找了一位专业翻译，一位名叫 Stephanie 的女士，人特别好，平时在密歇根州的联邦和州法院做口译。然后我们都在安娜堡碰了面，Sabrina 的外婆至今还住在那里。"
+    },
+    {
+      "id": 103,
+      "start_sec": 955,
+      "speaker": "Tobin Low",
+      "en": "I meet Stephanie, the translator, outside first. I've prepped her ahead of time for what we're walking into, the questions Sabrina has, but also, with the exact translation for non-binary in Mandarin, which is . Ugh, sorry about my pronunciation.",
+      "zh": "我先在外面见了翻译 Stephanie。我提前跟她沟通了我们即将面对的情况、Sabrina 想问的问题，还有“non-binary”在普通话里的准确译法，也就是“非二元性别”。呃，不好意思，我这发音不太行。"
+    },
+    {
+      "id": 104,
+      "start_sec": 970,
+      "speaker": "Tobin Low",
+      "en": "Sabrina tells me they're worried the recorder, the translator, the topic will scare their grandma, overwhelm her. Or perhaps, she'll clam up and say nothing at all. So Sabrina is also prepared with what they're going to say.",
+      "zh": "Sabrina 跟我说，他们担心录音设备、翻译还有这个话题会吓到外婆，让她不知所措。或者她可能会干脆闭嘴，什么也不说。所以 Sabrina 也提前准备好了要说的话。"
+    },
+    {
+      "id": 105,
+      "start_sec": 984,
+      "speaker": "Tobin Low",
+      "en": "We've strategized how to warm Grandma up into the conversation and where to segue into trickier territory.",
+      "zh": "我们商量好了策略，怎么先帮外婆热热身进入状态，然后再在什么时候切入比较棘手的话题。"
+    },
+    {
+      "id": 106,
+      "start_sec": 991,
+      "speaker": "Tobin Low",
+      "en": "Grandma meets us at the door. She's in a sparkly blouse, her hair neatly combed.",
+      "zh": "外婆在门口迎接我们。她穿了一件亮闪闪的衬衫，头发梳得整整齐齐。"
+    },
+    {
+      "id": 107,
+      "start_sec": 997,
+      "speaker": "Sabrina Wu",
+      "en": "My grandma got dressed up.",
+      "zh": "我外婆还特地打扮了一番。"
+    },
+    {
+      "id": 108,
+      "start_sec": 999,
+      "speaker": "Tobin Low",
+      "en": "Oh, wow. Very beautiful.",
+      "zh": "哦，哇，真漂亮。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1002,
+      "speaker": "Tobin Low",
+      "en": "We set up in their small living room, Sabrina and Grandma on one couch, me and Stephanie, the translator, on the other. And I do not know how to explain this next part, except to say it's extremely Chinese grandpa shit. Sabrina's grandpa is also there.",
+      "zh": "我们在他们的小客厅里坐下，Sabrina 和外婆坐一张沙发，我和翻译 Stephanie 坐另一张。接下来的这一幕我真不知道该怎么解释，只能说太符合中国外公的做派了——Sabrina 的外公也在场。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1017,
+      "speaker": "Tobin Low",
+      "en": "He greets us at the door and then for the entire interview, sits stoically and silently in the corner. Right away, it is all a little formal.",
+      "zh": "他在门口跟我们打了声招呼，然后在整个采访过程中，就那么面无表情、一言不发地坐在角落里。一开始，气氛确实有点正式。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1028,
+      "speaker": "Sabrina Wu",
+      "en": "Grandma, we're going to start the interview. And this format is kind of funny because we've never talked to each other like this before.",
+      "zh": "外婆，我们要开始采访啦。这种形式还挺有趣的，因为我们从来没有这样聊过天。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1037,
+      "speaker": "Tobin Low",
+      "en": "That voice you're hearing is Stephanie, the translator. And here, at last, is Grandma.",
+      "zh": "你现在听到的这个声音是翻译 Stephanie。然后，终于，外婆开口了。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1042,
+      "speaker": "Stephanie Foo",
+      "en": "Welcome. And I welcome you guys here.",
+      "zh": "欢迎，欢迎你们大家来这里。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1050,
+      "speaker": "Sabrina Wu",
+      "en": "I think something very cool can happen because I think since you don't speak English that well, and I don't speak Chinese that well, there are a lot of things that you don't know about my life, and maybe I don't know about yours.",
+      "zh": "我觉得这可能会是一件很酷的事，因为你英文不太好，我中文也不太好，所以我的生活里有很多事你不知道，也许你的生活里也有很多事我不知道。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1069,
+      "speaker": "Stephanie Foo",
+      "en": "Yeah, so through the interpretation, that's better.",
+      "zh": "对啊，所以通过翻译来沟通，这样更好。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1077,
+      "speaker": "Stephanie Foo",
+      "en": "Oh, welcome again. I'm very happy for you guys to be here.",
+      "zh": "哦，再次欢迎你们，我很高兴你们能来。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1082,
+      "speaker": "Sabrina Wu",
+      "en": "Do you think this is kind of interesting?",
+      "zh": "你觉得这样是不是挺有意思的？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1085,
+      "speaker": "Grandma",
+      "en": "Yes, yeah. .",
+      "zh": "是啊，挺好的。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1085,
+      "speaker": "Stephanie Foo",
+      "en": "Yeah, it's good to communicate.",
+      "zh": "对，多沟通很好。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1092,
+      "speaker": "Tobin Low",
+      "en": "Grandma is doing this gracious host move that I recognize from time spent around my own Chinese grandmothers and great-aunts. It's an emphasis on positivity and platitudes. I worry that Sabrina's fears might be right.",
+      "zh": "外婆现在正摆出一副热情好客的架势，我在我自己的中国外婆和姨婆们身上经常见到这种样子——一味强调正能量，说些客套话。我有点担心 Sabrina 的顾虑可能要应验了。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1107,
+      "speaker": "Tobin Low",
+      "en": "But Sabrina goes right into our strategy, turns to talking about their grandma's childhood. Like, what about the factory?",
+      "zh": "但 Sabrina 立刻按我们的策略推进，转而聊起了外婆的童年。比如，说说工厂那段日子吧？"
+    },
+    {
+      "id": 122,
+      "start_sec": 1114,
+      "speaker": "Sabrina Wu",
+      "en": "You were one of four young people in a factory, and that you had to grow up too fast. And every day, you were getting up at 5:00 AM and working until 10:00 PM. And it made your nails-- it fucked up your hands and nails and everything to be working there.",
+      "zh": "你是工厂里四个年轻人之一，不得不早早长大。每天早上 5 点起床，一直干到晚上 10 点。那份工作把你的指甲——把你的手和指甲什么的都搞坏了。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1137,
+      "speaker": "Tobin Low",
+      "en": "Immediately, Grandma is like, no. I wasn't an underage child laborer. I was 17.",
+      "zh": "外婆立刻说，不对，我可不是未成年童工，我当时都 17 岁了。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1144,
+      "speaker": "Tobin Low",
+      "en": "I had a real job. They gave us good housing benefits. I got to hang out with people my age.",
+      "zh": "我有正式工作的，单位分的房子福利也不错，我还能跟同龄人一起玩呢。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1150,
+      "speaker": "Stephanie Foo",
+      "en": "So, no, no, everything is pretty fun. And I was, like, a little group leader. So that was very fun, too, at work.",
+      "zh": "所以，没有没有，其实挺好玩的。而且我当时还是个小组长，工作的时候也挺开心的。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1162,
+      "speaker": "Tobin Low",
+      "en": "She was an organizer amongst the friend group. They'd have dances together.",
+      "zh": "她在朋友圈里还是个组织者，大家会一起办舞会。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1169,
+      "speaker": "Stephanie Foo",
+      "en": "So we danced, social dancing, like .",
+      "zh": "对，我们就跳舞，交谊舞那种。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1175,
+      "speaker": "Sabrina Wu",
+      "en": "Oh.",
+      "zh": "哦。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1177,
+      "speaker": "Stephanie Foo",
+      "en": "So--",
+      "zh": "所以——"
+    },
+    {
+      "id": 130,
+      "start_sec": 1178,
+      "speaker": "Sabrina Wu",
+      "en": "It seems like a party.",
+      "zh": "听起来像开派对一样。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1181,
+      "speaker": "Stephanie Foo",
+      "en": "Nobody supervised us.",
+      "zh": "也没人管着我们。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1183,
+      "speaker": "Sabrina Wu",
+      "en": "Did you know that I didn't know that?",
+      "zh": "你知道我以前完全不知道这些吗？"
+    },
+    {
+      "id": 133,
+      "start_sec": 1185,
+      "speaker": "Stephanie Foo",
+      "en": "Nobody had told you before?",
+      "zh": "以前没人跟你讲过吗？"
+    },
+    {
+      "id": 134,
+      "start_sec": 1189,
+      "speaker": "Stephanie Foo",
+      "en": "So nobody had told you before my life in the factory?",
+      "zh": "所以以前没人跟你说过我在工厂的生活吗？"
+    },
+    {
+      "id": 135,
+      "start_sec": 1197,
+      "speaker": "Sabrina Wu",
+      "en": "No, you would tell me that you were at the factory. But I guess, in America, when you talk about child factory workers in China, you assume it's actually a pretty bad, scary thing.",
+      "zh": "没有，你跟我提过你在工厂干活。但我猜在美国，大家一说到中国的童工，就会觉得那肯定特别惨、特别可怕。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1210,
+      "speaker": "Tobin Low",
+      "en": "They straighten out other details. Like, Sabrina misunderstood what Grandma's dad had done in the army. Sabrina thought he was a pilot.",
+      "zh": "他们还核对清楚了其他一些细节。比如，Sabrina 以前误解了外婆的爸爸在部队里是干什么的，还以为他是飞行员。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1218,
+      "speaker": "Tobin Low",
+      "en": "Turns out he was the head of security at an airport. But anyway, Sabrina and Grandma seemed to be having fun, ironing out all these stories. The presence of a translator is cutting through any misunderstanding.",
+      "zh": "结果原来他是机场的安保负责人。不过不管怎么说，Sabrina 和外婆聊得似乎挺开心的，把这些陈年旧事都理顺了。有翻译在场，之前的误会一下子就打通了。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1230,
+      "speaker": "Tobin Low",
+      "en": "So Sabrina pivots. They bring up that time in the hospital, when they came out, what they thought was a major turning point in the relationship. But Grandma is like, what are you talking about?",
+      "zh": "于是 Sabrina 话锋一转，提起了当年在医院里出柜的那件事——在他们看来，那是两人关系的一个重大转折点。可外婆却一脸懵：你在说什么呢？"
+    },
+    {
+      "id": 139,
+      "start_sec": 1241,
+      "speaker": "Stephanie Foo",
+      "en": "I didn't remember. I'm sorry.",
+      "zh": "我不记得了，抱歉。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1245,
+      "speaker": "Sabrina Wu",
+      "en": "How can you not remember?",
+      "zh": "你怎么会不记得呢？"
+    },
+    {
+      "id": 141,
+      "start_sec": 1247,
+      "speaker": "Stephanie Foo",
+      "en": "So I was wrong.",
+      "zh": "那是我搞错了。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1249,
+      "speaker": "Stephanie Foo",
+      "en": "I didn't remember. I don't remember at all.",
+      "zh": "我不记得了，我完全不记得有这事。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1252,
+      "speaker": "Tobin Low",
+      "en": "Ouch. Sabrina is like, we've talked about me being gay so much since then.",
+      "zh": "哎哟，扎心了。Sabrina 说，从那以后我们聊过那么多次我是同性恋的事。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1258,
+      "speaker": "Sabrina Wu",
+      "en": "How did you know, then, I was gay, if you don't remember?",
+      "zh": "如果你不记得，那你怎么知道我是同性恋的？"
+    },
+    {
+      "id": 145,
+      "start_sec": 1261,
+      "speaker": "Tobin Low",
+      "en": "To which Grandma is like--",
+      "zh": "结果外婆说——"
+    },
+    {
+      "id": 146,
+      "start_sec": 1268,
+      "speaker": "Stephanie Foo",
+      "en": "You brought your girlfriend here.",
+      "zh": "你带过女朋友来家里啊。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1273,
+      "speaker": "Tobin Low",
+      "en": "She's referring to Sabrina's ex-girlfriend, who Sabrina had brought home to Ann Arbor years before the car accident. At the time, Sabrina had introduced her as just a friend.",
+      "zh": "她说的是 Sabrina 的前女友，车祸前好几年 Sabrina 带她回过安娜堡的家。当时 Sabrina 只把她介绍成普通朋友。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1283,
+      "speaker": "Sabrina Wu",
+      "en": "I brought my ex-girlfriend to our home before you were hit by a car. So did you know before you were in the hospital that I was gay?",
+      "zh": "我在你被车撞之前就把前女友带回过家里。所以你在住院前就知道我是同性恋了吗？"
+    },
+    {
+      "id": 149,
+      "start_sec": 1293,
+      "speaker": "Stephanie Foo",
+      "en": "Yes, I knew a little bit already.",
+      "zh": "嗯，我早就知道一点了。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1299,
+      "speaker": "Sabrina Wu",
+      "en": "A little bit?",
+      "zh": "一点？"
+    },
+    {
+      "id": 151,
+      "start_sec": 1299,
+      "speaker": "Stephanie Foo",
+      "en": "But I am not going to mind your business.",
+      "zh": "但我不打算管你的事。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1305,
+      "speaker": "Sabrina Wu",
+      "en": "That's not true. Because you called me all the time being like, hey, you told me to get a boyfriend.",
+      "zh": "才不是呢。你老是打电话给我，说“喂，你得找个男朋友”。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1313,
+      "speaker": "Stephanie Foo",
+      "en": "Of course, you need to find a boyfriend.",
+      "zh": "那当然，你是得找个男朋友啊。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1320,
+      "speaker": "Stephanie Foo",
+      "en": "So I mean, being an old person, that's how I feel.",
+      "zh": "我是说，作为老人家，我就是这么想的。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1324,
+      "speaker": "Tobin Low",
+      "en": "\"Being an old person, that's how I feel.\" In a lot of conversations, a sentence like that is the exit ramp you take to stop talking because you're not getting anywhere. Like, I've taken that exit. But Sabrina is ready to respond with the thing they've never been able to say before.",
+      "zh": "“作为老人家，我就是这么想的。”在很多对话里，这种话就是个“下匝道口”，让你顺势结束话题，因为再聊也聊不出什么结果。我就走过很多次这种匝道口。但 Sabrina 准备好了，要说出他们以前从来没能说出口的那件事。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1341,
+      "speaker": "Sabrina Wu",
+      "en": "There's this concept now called non-binary.",
+      "zh": "现在有个概念叫“非二元性别”。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1349,
+      "speaker": "Tobin Low",
+      "en": "There it is, Mandarin for \"non-binary.\"",
+      "zh": "来了，中文里“non-binary”的表达。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1357,
+      "speaker": "Sabrina Wu",
+      "en": "Have you heard of it?",
+      "zh": "你听说过吗？"
+    },
+    {
+      "id": 159,
+      "start_sec": 1360,
+      "speaker": "Stephanie Foo",
+      "en": "No.",
+      "zh": "没有。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1363,
+      "speaker": "Sabrina Wu",
+      "en": "OK, this is how I understand it. And a lot of young people in America use it, where it's just kind of become more popular as a concept. But the idea is, there are people who kind of feel like neither totally a guy or totally a girl.",
+      "zh": "好，我是这么理解的。美国现在很多年轻人都在用这个词，这个概念慢慢流行起来了。意思是，有些人觉得自己既不完全是男生，也不完全是女生。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1387,
+      "speaker": "Stephanie Foo",
+      "en": "It's the total freedom. So whatever it will be.",
+      "zh": "那是完全的自由嘛，随它去吧。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1391,
+      "speaker": "Sabrina Wu",
+      "en": "Do you feel like I sort of seem like that?",
+      "zh": "你觉得我看起来像那样吗？"
+    },
+    {
+      "id": 163,
+      "start_sec": 1393,
+      "speaker": "Stephanie Foo",
+      "en": "So you have the freedom. So whatever you choose.",
+      "zh": "你有你的自由嘛，你自己选择就好。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1404,
+      "speaker": "Stephanie Foo",
+      "en": "So it's all up to you. You have the freedom.",
+      "zh": "所以全看你自己，你有自由。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1408,
+      "speaker": "Tobin Low",
+      "en": "You could hear this as something supportive, but Sabrina can tell Grandma's not actually getting it. You have to really spell this out.",
+      "zh": "这话听起来好像很支持，但 Sabrina 听得出外婆其实没明白。必须得把话挑明了说。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1417,
+      "speaker": "Sabrina Wu",
+      "en": "When you hear me say like, oh, I'm such a boy, or I'm like a handsome guy, I'm half kidding, but I'm also a little serious. Yeah, do you know that?",
+      "zh": "你听我说“哎呀我真是个男生”或者“我像个帅小伙”的时候，我一半是在开玩笑，但也有一点是认真的。嗯，你知道吗？"
+    },
+    {
+      "id": 167,
+      "start_sec": 1432,
+      "speaker": "Stephanie Foo",
+      "en": "Yes, I knew a little.",
+      "zh": "嗯，我知道一点。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1436,
+      "speaker": "Stephanie Foo",
+      "en": "But I still feel uncomfortable.",
+      "zh": "但我还是觉得不舒服。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1439,
+      "speaker": "Sabrina Wu",
+      "en": "What kind of uncomfortable?",
+      "zh": "什么样的不舒服？"
+    },
+    {
+      "id": 170,
+      "start_sec": 1443,
+      "speaker": "Stephanie Foo",
+      "en": "I would like you to live a normal life.",
+      "zh": "我希望你过正常的生活。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1447,
+      "speaker": "Tobin Low",
+      "en": "Sabrina told me this is a thing that Grandma has said before-- I want you to have a normal life, which Sabrina has always taken to mean just, I want for you what I want for any grandchild-- a normal, easy life.",
+      "zh": "Sabrina 跟我说，外婆以前也说过这话——“我希望你过正常的生活”。Sabrina 一直以为那只是她对每个孙辈的心愿——过一种安稳、顺遂的普通生活。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1459,
+      "speaker": "Tobin Low",
+      "en": "But in this moment, Sabrina wonders if it's just a way for Grandma to not say what she really means. So with the translator, they ask, what exactly does Grandma mean by \"normal life\"?",
+      "zh": "但就在这一刻，Sabrina 开始怀疑，这会不会只是外婆没有把心里话说透的一种方式。于是他们通过翻译问：外婆说的“正常生活”到底是什么意思？"
+    },
+    {
+      "id": 173,
+      "start_sec": 1475,
+      "speaker": "Stephanie Foo",
+      "en": "What is normal means a man and a woman, not two women.",
+      "zh": "所谓正常，就是一男一女，不是两个女的。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1481,
+      "speaker": "Sabrina Wu",
+      "en": "Well, what if I dressed like this, but then I date a guy? Do you like that?",
+      "zh": "那如果我还这么穿，但找个男生谈恋爱呢？你喜欢那样吗？"
+    },
+    {
+      "id": 175,
+      "start_sec": 1496,
+      "speaker": "Stephanie Foo",
+      "en": "Yeah, you can get one. Go. Go ahead and get one.",
+      "zh": "行啊，你可以找一个。去吧，赶紧找一个。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1499,
+      "speaker": "Stephanie Foo",
+      "en": "Yeah, go get one.",
+      "zh": "对，去吧。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1503,
+      "speaker": "Sabrina Wu",
+      "en": "Do you think I could get one like this?",
+      "zh": "你觉得我这样能找着吗？"
+    },
+    {
+      "id": 178,
+      "start_sec": 1511,
+      "speaker": "Stephanie Foo",
+      "en": "So when you try to date, dress up beautifully then, differently.",
+      "zh": "那你去约会的时候，就打扮得漂漂亮亮的，换个样子嘛。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1520,
+      "speaker": "Stephanie Foo",
+      "en": "Whatever. Just go get a normal life.",
+      "zh": "不管怎样，赶紧去过正常生活吧。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1525,
+      "speaker": "Sabrina Wu",
+      "en": "I see.",
+      "zh": "我明白了。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1529,
+      "speaker": "Stephanie Foo",
+      "en": "Understand?",
+      "zh": "明白了吗？"
+    },
+    {
+      "id": 182,
+      "start_sec": 1532,
+      "speaker": "Stephanie Foo",
+      "en": "So your parents might not dare to say it in your face, but me, I can say it.",
+      "zh": "你爸妈可能不敢当面跟你说，但我敢说。"
+    },
+    {
+      "id": 183,
+      "start_sec": 1539,
+      "speaker": "Sabrina Wu",
+      "en": "No, my parents say it to my face, too.",
+      "zh": "没有，我爸妈也当面跟我说。"
+    },
+    {
+      "id": 184,
+      "start_sec": 1541,
+      "speaker": "Stephanie Foo",
+      "en": "Yeah, because they love you so much.",
+      "zh": "对，因为他们太爱你了。"
+    },
+    {
+      "id": 185,
+      "start_sec": 1547,
+      "speaker": "Stephanie Foo",
+      "en": "Yeah, because they love you, they would like you to live a normal life. And that was right, whatever they told you.",
+      "zh": "对，因为他们爱你，所以才希望你过正常的生活。他们不管跟你说什么，都是对的。"
+    },
+    {
+      "id": 186,
+      "start_sec": 1568,
+      "speaker": "Sabrina Wu",
+      "en": "Are you OK with me being non-binary if I end up with-- maybe you feel weird about me being gay, but maybe separate from who I date, are you OK with me being non-binary or presenting more like a guy?",
+      "zh": "如果我最终和——也许你对我是同性恋觉得别扭，但撇开我跟谁谈恋爱不谈，你能接受我是非二元性别，或者打扮得更像男生吗？"
+    },
+    {
+      "id": 187,
+      "start_sec": 1579,
+      "speaker": "Stephanie Foo",
+      "en": "The best is I want you to be a girl and to live a normal life.",
+      "zh": "最好的当然是我希望你做个女孩子，过正常的生活。"
+    },
+    {
+      "id": 188,
+      "start_sec": 1591,
+      "speaker": "Stephanie Foo",
+      "en": "Understood, understood.",
+      "zh": "懂了吗，懂了吗。"
+    },
+    {
+      "id": 189,
+      "start_sec": 1594,
+      "speaker": "Stephanie Foo",
+      "en": "Because Grandma likes that.",
+      "zh": "因为外婆喜欢那样。"
+    },
+    {
+      "id": 190,
+      "start_sec": 1597,
+      "speaker": "Sabrina Wu",
+      "en": "But you love me either way.",
+      "zh": "但不管怎样你都爱我。"
+    },
+    {
+      "id": 191,
+      "start_sec": 1603,
+      "speaker": "Stephanie Foo",
+      "en": "Yes.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 192,
+      "start_sec": 1604,
+      "speaker": "Sabrina Wu",
+      "en": "And you still think I'm kind of handsome guy?",
+      "zh": "而且你还是觉得我挺帅的是吧？"
+    },
+    {
+      "id": 193,
+      "start_sec": 1607,
+      "speaker": "Stephanie Foo",
+      "en": "So whatever you are, I love you.",
+      "zh": "不管你是什么样，我都爱你。"
+    },
+    {
+      "id": 194,
+      "start_sec": 1612,
+      "speaker": "Stephanie Foo",
+      "en": "Yes, handsome.",
+      "zh": "嗯，帅。"
+    },
+    {
+      "id": 195,
+      "start_sec": 1616,
+      "speaker": "Stephanie Foo",
+      "en": "So you are my treasure, my baby. And of course, I love you.",
+      "zh": "你是我的宝贝，我的乖孙。我当然爱你。"
+    },
+    {
+      "id": 196,
+      "start_sec": 1630,
+      "speaker": "Tobin Low",
+      "en": "I asked Sabrina afterwards if this is what they thought Grandma would say to them. They said, yes, kind of, but also--",
+      "zh": "事后我问 Sabrina，外婆的反应和他们预想的一样吗？他们说，嗯，差不多吧，但也有点——"
+    },
+    {
+      "id": 197,
+      "start_sec": 1639,
+      "speaker": "Sabrina Wu",
+      "en": "You know, what I thought would happen was, she would say, I want this for you. I want you to have a husband. I want you to dress like a woman. But--",
+      "zh": "你知道，我原本以为事情会是这样：她会说，我希望你这样，我希望你找个老公，我希望你穿得像个女生。但是——"
+    },
+    {
+      "id": 198,
+      "start_sec": 1650,
+      "speaker": "Tobin Low",
+      "en": "You kind of thought maybe there would be a \"But if this makes you happy, then I can get on board.\" Like, that's sort of the--",
+      "zh": "你大概以为后面会跟着一句“但只要你开心，我也能接受”。就是那种——"
+    },
+    {
+      "id": 199,
+      "start_sec": 1656,
+      "speaker": "Sabrina Wu",
+      "en": "Yeah, one of those things or even just, but I see that you're-- maybe the thing I was really-- God, I mean, I would probably cry if she was like, but I just see that you're so much more yourself and so much happier and so much more alive. You know what I mean?",
+      "zh": "对，类似那种话，或者哪怕只是说“但我看得出来你……”——天哪，如果她能说“但我看得出来你更做自己了，更开心了，更有生气了”，我大概真的会哭出来。你懂我意思吧？"
+    },
+    {
+      "id": 200,
+      "start_sec": 1675,
+      "speaker": "Tobin Low",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 201,
+      "start_sec": 1675,
+      "speaker": "Sabrina Wu",
+      "en": "You're always like, wow, even if I didn't wish these things for you, I think you're on the right path. This is clearly right for you. I do long to hear that, yeah.",
+      "zh": "就是那种“哇，就算我原本不是这么希望的，但我也觉得你走在正确的路上，这明显适合你”。我确实很渴望听到那样的话，嗯。"
+    },
+    {
+      "id": 202,
+      "start_sec": 1697,
+      "speaker": "Tobin Low",
+      "en": "When I think about the conversation Sabrina had with Grandma, there's a funny bit of physical interaction that keeps coming back to me.",
+      "zh": "每当我回想 Sabrina 和外婆的那场对话，总有一个很有意思的肢体小动作浮现在脑海里。"
+    },
+    {
+      "id": 203,
+      "start_sec": 1704,
+      "speaker": "Tobin Low",
+      "en": "Every time Grandma would say, I want you to have a normal life, or the best way is for you to be a girl, stuff that could potentially be deeply painful, she would hug Sabrina and tap their knee, kind of like someone saying through body language, I'm saying what I feel, but I still got you.",
+      "zh": "每当外婆说出“我希望你过正常生活”或者“最好的方式是你做个女孩子”这种其实可能挺伤人的话时，她就会抱抱 Sabrina，拍拍他们的膝盖，好像在用肢体语言说：我说的是我的想法，但我依然在你身边。"
+    },
+    {
+      "id": 204,
+      "start_sec": 1721,
+      "speaker": "Tobin Low",
+      "en": "And maybe that gesture, that feeling, is best captured by a word that came up towards the end of the conversation. It goes by pretty fast, but here it is.",
+      "zh": "也许那个动作、那种感受，用对话快结束时出现的一个词来概括最贴切不过了。它闪得挺快，就是这个词。"
+    },
+    {
+      "id": 205,
+      "start_sec": 1735,
+      "speaker": "Tobin Low",
+      "en": "That may have been hard to hear, but she said the word . Sabrina asked for clarification when she said it.",
+      "zh": "刚才可能不太容易听清，她说的是“心疼”这个词。她说完后，Sabrina 追问了一下是什么意思。"
+    },
+    {
+      "id": 206,
+      "start_sec": 1743,
+      "speaker": "Stephanie Foo",
+      "en": "means we are pain for you. It means we care you so much to the point to be painful.",
+      "zh": "“心疼”的意思就是我们为你感到难受，关心你关心到心都疼了。"
+    },
+    {
+      "id": 207,
+      "start_sec": 1751,
+      "speaker": "Tobin Low",
+      "en": "We care for you so much to the point that it's painful. It occurs to me, we walked in here with one word, thinking it was going to unlock this whole conversation, and instead, we walk out with another, , which literally translates to \"heart hurt.\"",
+      "zh": "关心你关心到心都疼了。我突然意识到，我们带着一个词走进来，以为它能打开整场对话的闸门；结果走出来时，手里却握着另一个词——“心疼”，字面意思就是“心在疼”。"
+    },
+    {
+      "id": 208,
+      "start_sec": 1768,
+      "speaker": "Tobin Low",
+      "en": "The bigness of that, the complexity-- kind of amazing how much is expressed in a single word.",
+      "zh": "那份沉重，那份复杂——一个简简单单的词里竟然能装下这么多东西，真是挺神奇的。"
+    },
+    {
+      "id": 209,
+      "start_sec": 1786,
+      "speaker": "Tobin Low",
+      "en": "By the way, if you want to catch Sabrina's very funny standup live, they're on tour right now. You can go to their website to find out more. sabrina-wu.com. That's Wu spelled W-U. Coming up, the most bleeps I've ever put in a story.",
+      "zh": "顺便说一句，如果你想看 Sabrina 超搞笑的脱口秀现场，他们现在正在巡演，可以去他们的网站了解更多：sabrina-wu.com，Wu 拼作 W-U。接下来这个故事，是我做过节目里消音最多的一次。"
+    },
+    {
+      "id": 210,
+      "start_sec": 1802,
+      "speaker": "Tobin Low",
+      "en": "That's in a minute from Chicago Public Radio, when our program continues.",
+      "zh": "稍后回来，这里是 Chicago Public Radio，节目继续。"
+    },
+    {
+      "id": 211,
+      "start_sec": 1811,
+      "speaker": "Tobin Low",
+      "en": "It's This American Life. Our show today, There's a Word for That-- stories about the influence, the chaos, the magic that can come from a single word. We've arrived at Act Two of our show, Act 2, Homo Se Dice.",
+      "zh": "这里是《This American Life》。我们今天的主题是《There's a Word for That》——关于一个词所带来的影响、混乱与魔力的故事。现在来到我们节目的 Act Two：《Homo Se Dice?》。"
+    },
+    {
+      "id": 212,
+      "start_sec": 1826,
+      "speaker": "Tobin Low",
+      "en": "Our next story is about one particular word, an offensive one, and what happened to one person when they learned more about that word than they ever expected, or maybe even wanted to. It takes place all the way back in what the kids are referring to as the late 1900s-- 1990, to be exact.",
+      "zh": "接下来的故事关于一个特定的词，一个带有冒犯性的词，以及一个人在对这个词有了超出预期、甚至超出自己意愿的了解之后发生的事。故事发生在孩子们口中的“上个世纪末”——准确地说，是 1990 年。"
+    },
+    {
+      "id": 213,
+      "start_sec": 1844,
+      "speaker": "Tobin Low",
+      "en": "Flip on the TV, and you would have seen the launch of the Hubble telescope, Madonna's music video for \"Vogue,\" Germany becoming one again.",
+      "zh": "打开电视，你会看到哈勃望远镜发射升空、Madonna 的《Vogue》MV，还有德国重新统一。"
+    },
+    {
+      "id": 214,
+      "start_sec": 1852,
+      "speaker": "Tobin Low",
+      "en": "Another thing you would have noticed-- I know I would have-- is that there were almost no gay characters to be found in movies or TV, unless it was a capital-V Very special episode. If queer people did show up on the news, it was probably something about the AIDS crisis.",
+      "zh": "你还会注意到另一件事——我肯定注意到了——就是电影和电视里几乎看不到同性恋角色，除非是那种特别标注的“特别篇”。如果酷儿群体出现在新闻里，那多半和艾滋病危机有关。"
+    },
+    {
+      "id": 215,
+      "start_sec": 1867,
+      "speaker": "Tobin Low",
+      "en": "If you were a little closeted kid back then, it could feel pretty lonely.",
+      "zh": "如果你那时候还是个没出柜的小孩，那种感觉会非常孤独。"
+    },
+    {
+      "id": 216,
+      "start_sec": 1871,
+      "speaker": "Tobin Low",
+      "en": "That was the situation Hugh Ryan found himself in. He was 12 years old at the time, growing up in Irvington, New York. He was also gay and a \"total dork\"-- his words.",
+      "zh": "Hugh Ryan 当时就是这种处境。他那年 12 岁，在纽约州欧文顿长大。他是个同性恋，也是个“彻头彻尾的书呆子”——这是他的原话。"
+    },
+    {
+      "id": 217,
+      "start_sec": 1881,
+      "speaker": "Tobin Low",
+      "en": "He got bullied for both. And he was desperate for anyone who might cut him a break, like, for example, his Spanish teacher, a Dominican woman who the students referred to as Señora.",
+      "zh": "他因为这两点都被欺负。他特别渴望能有人对自己网开一面，比如他的西班牙语老师——一位多米尼加女老师，学生们都叫她 Señora。"
+    },
+    {
+      "id": 218,
+      "start_sec": 1892,
+      "speaker": "Hugh Ryan",
+      "en": "The students loved her. All the students felt the same way. She was also a little crazy.",
+      "zh": "学生们都爱她，所有学生都一样。她也有点疯狂。"
+    },
+    {
+      "id": 219,
+      "start_sec": 1897,
+      "speaker": "Hugh Ryan",
+      "en": "She would tell us personal stories from her life. She would dress up a little more fabulously than our other teachers. She would do an incredible Mariah Carey impression.",
+      "zh": "她会跟我们讲她自己的生活故事，穿得比其他老师都更有范儿，还会模仿 Mariah Carey，模仿得绝了。"
+    },
+    {
+      "id": 220,
+      "start_sec": 1907,
+      "speaker": "Hugh Ryan",
+      "en": "She was a fun teacher. Every school has them. She was the fun teacher.",
+      "zh": "她是个特别有趣的老师。每个学校都有那么一个，她就是那个有趣的老师。"
+    },
+    {
+      "id": 221,
+      "start_sec": 1912,
+      "speaker": "Tobin Low",
+      "en": "And you wanted her to like you.",
+      "zh": "而且你很希望她喜欢你。"
+    },
+    {
+      "id": 222,
+      "start_sec": 1913,
+      "speaker": "Hugh Ryan",
+      "en": "Oh, absolutely. I wanted her to like me, even though I was really bad at Spanish. There was never a moment where I was good at Spanish. I want to be clear about that before we go any further.",
+      "zh": "哦，绝对的。我特别希望她喜欢我，尽管我西班牙语烂透了。我从来就没学好过西班牙语，在往下讲之前我得把这一点说清楚。"
+    },
+    {
+      "id": 223,
+      "start_sec": 1922,
+      "speaker": "Tobin Low",
+      "en": "He says his like for her went beyond just her being fun. There was something about her that made her feel like a trusted adult, that even though it would be years before he'd ever come out, even to himself, it was like she was sending him messages.",
+      "zh": "他说，他对她的喜欢不只是因为她有趣。她身上有种特质，让他觉得她是个值得信赖的大人；尽管距离他出柜——甚至向自己承认——还要再过很多年，但他觉得她好像在向自己传递信号。"
+    },
+    {
+      "id": 224,
+      "start_sec": 1935,
+      "speaker": "Tobin Low",
+      "en": "Like, hey, I see you, which I totally get.",
+      "zh": "就好像在说“嘿，我看见你了”。这一点我完全懂。"
+    },
+    {
+      "id": 225,
+      "start_sec": 1937,
+      "speaker": "Tobin Low",
+      "en": "I'm just thinking about my own experience. When I would have teachers that were often the younger woman on staff, who, I didn't necessarily think of them as someone I could come out to, but somebody, like you're saying, the Mariah Carey thing, the vibrant colors, where you're clocking a cultural thing, maybe--",
+      "zh": "我就在想我自己的经历。我以前也有过那种老师，通常是学校里比较年轻的女老师，我不一定觉得自己能跟她们出柜，但就像你说的，Mariah Carey 啊、鲜艳的衣服啊，你会捕捉到某种文化上的暗号——"
+    },
+    {
+      "id": 226,
+      "start_sec": 1960,
+      "speaker": "Hugh Ryan",
+      "en": "Yes.",
+      "zh": "没错。"
+    },
+    {
+      "id": 227,
+      "start_sec": 1960,
+      "speaker": "Tobin Low",
+      "en": "--where you're speaking a language that I think we both maybe speak.",
+      "zh": "——觉得“我们俩说的是同一种语言”。"
+    },
+    {
+      "id": 228,
+      "start_sec": 1965,
+      "speaker": "Hugh Ryan",
+      "en": "Yes, we both speak this language. And also, it's obvious that you care and that you'll protect me or take care of me because you create this classroom that is already so full of care.",
+      "zh": "对，我们俩说同一种语言。而且很明显你在乎我，你会保护我、照顾我，因为你营造的这个课堂本身就充满了关爱。"
+    },
+    {
+      "id": 229,
+      "start_sec": 1977,
+      "speaker": "Tobin Low",
+      "en": "Schools are rife with adults quietly sending out these bat signals to little gay kids-- PE teachers with butch haircuts, for example, also every English teacher I've ever had. Sometimes they don't even know they're doing it, like a lighthouse illuminating the coast, just in case a boat at sea needs the guidance.",
+      "zh": "学校里到处都有这样的大人，默默地向小酷儿们发出“蝙蝠信号”——比如留着短平头的体育老师，还有我遇到过的每一位英语老师。有时候他们自己甚至都没意识到，就像灯塔照亮海岸线，以防海上有小船需要指引。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2001,
+      "speaker": "Tobin Low",
+      "en": "But a teacher can only make their classrooms so safe, which is what led to Señora delivering perhaps her most meaningful lesson to Hugh. Spanish class happened right after lunch, so all the students would come in high energy. On this particular day, Hugh was followed into class by his bully.",
+      "zh": "但老师能把课堂营造得多安全，终究是有限的。这也引出了 Señora 给 Hugh 上的或许最刻骨铭心的一课。西班牙语课排在午饭后，所以所有学生进来时都精力过剩。那天，欺负 Hugh 的同学跟着他一起进了教室。"
+    },
+    {
+      "id": 231,
+      "start_sec": 2017,
+      "speaker": "Tobin Low",
+      "en": "We're going to refer to him as Stevie-- not his real name-- a rowdy kid who liked to taunt Hugh with jokes about his girly shoes, jokes about AIDS. Stevie was in full form, making fun of Hugh all the way until they took their seats in the back of the classroom.",
+      "zh": "我们叫他 Stevie 吧——不是真名——是个嚣张的小子，喜欢拿 Hugh 那双娘娘腔的鞋和艾滋病开玩笑来嘲弄他。Stevie 一路都在变本加厉地取笑 Hugh，直到他们走到教室后排坐下。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2031,
+      "speaker": "Tobin Low",
+      "en": "Then the bell rang to signal the start of class.",
+      "zh": "接着上课铃响了。"
+    },
+    {
+      "id": 233,
+      "start_sec": 2034,
+      "speaker": "Hugh Ryan",
+      "en": "The room hushed, and he was in the middle of telling the joke. Oh, it was a takeoff on the tagline for Trix cereal. And he was like, silly [bleep], dicks are for chicks.",
+      "zh": "教室安静了下来，而他笑话才讲到一半。哦，那是拿 Trix 麦片广告词改的梗。他说，傻（消音），鸡巴是给女孩准备的。"
+    },
+    {
+      "id": 234,
+      "start_sec": 2049,
+      "speaker": "Tobin Low",
+      "en": "The bleeped word here starts with F, rhymes with \"maggot.\"",
+      "zh": "这里消音的词以 F 开头，和“maggot”押韵。"
+    },
+    {
+      "id": 235,
+      "start_sec": 2053,
+      "speaker": "Hugh Ryan",
+      "en": "And then he did this laugh, which is the Woody the Woodpecker-- the cartoon. He would always impersonate that laugh after he told his jokes. It was like, only he would make it really high-pitched and manic. And almost in my memory, it's a very horror movie, sort of, like, killer clown laugh.",
+      "zh": "然后他就发出那种笑声，就是动画片里啄木鸟 Woody the Woodpecker 的那种笑。他每次讲完笑话都要学那个笑声。只不过他会学得特别尖厉、特别癫狂。在我的记忆里，那简直像恐怖片里的杀人小丑在笑一样。"
+    },
+    {
+      "id": 236,
+      "start_sec": 2072,
+      "speaker": "Tobin Low",
+      "en": "And what do you feel as you hear him do that?",
+      "zh": "你听到他那样笑，心里是什么感觉？"
+    },
+    {
+      "id": 237,
+      "start_sec": 2076,
+      "speaker": "Hugh Ryan",
+      "en": "I thought everything was done. That was his sign-off.",
+      "zh": "我觉得一切都完了。那是他的标志性收尾动作。"
+    },
+    {
+      "id": 238,
+      "start_sec": 2081,
+      "speaker": "Tobin Low",
+      "en": "But Stevie's joke was definitely heard by the entire class, including Señora.",
+      "zh": "但 Stevie 的笑话全班肯定都听到了，包括 Señora。"
+    },
+    {
+      "id": 239,
+      "start_sec": 2085,
+      "speaker": "Hugh Ryan",
+      "en": "And he's laughing and laughing, and Señora looks annoyed. And she's at the front of the classroom. And she said, Stevie!",
+      "zh": "他在那儿笑个不停，Señora 看起来很不高兴。她站在教室前面，喊了一声：Stevie！"
+    },
+    {
+      "id": 240,
+      "start_sec": 2094,
+      "speaker": "Hugh Ryan",
+      "en": "And everyone paused. I was just so excited. It just had never felt possible.",
+      "zh": "所有人都愣住了。我当时简直太激动了，因为这事从来没发生过。"
+    },
+    {
+      "id": 241,
+      "start_sec": 2101,
+      "speaker": "Hugh Ryan",
+      "en": "Do you know? It was like something I didn't think was possible was happening right in front of me. I hadn't even thought to want it because I didn't think it could happen.",
+      "zh": "你懂吗？就像一件我以为根本不可能发生的事，此刻就在我眼前发生了。我以前甚至没敢奢望过，因为我觉得根本不可能。"
+    },
+    {
+      "id": 242,
+      "start_sec": 2108,
+      "speaker": "Hugh Ryan",
+      "en": "And so then when it did happen, I was like, oh, my god, she is the best teacher.",
+      "zh": "所以当它真的发生时，我心想，天哪，她真是世界上最好的老师。"
+    },
+    {
+      "id": 243,
+      "start_sec": 2115,
+      "speaker": "Hugh Ryan",
+      "en": "She paused for a long time, and she looked around the room. And then I saw this sort of light dawn on her face. Like, oh, this could be a teachable moment.",
+      "zh": "她停顿了很久，环顾了一下教室。然后我看到她脸上闪过一丝恍然大悟的表情，就像在想：哦，这是个绝佳的教育契机。"
+    },
+    {
+      "id": 244,
+      "start_sec": 2126,
+      "speaker": "Hugh Ryan",
+      "en": "And the next thing she said was, como se dice [bleep] in español? It was one moment of just feeling my heart fall out of my chest. Do you know?",
+      "zh": "接着她说的下一句话是：“como se dice （消音） in español?”那一刻我感觉自己的心都要从胸口掉出来了，你懂吗？"
+    },
+    {
+      "id": 245,
+      "start_sec": 2137,
+      "speaker": "Hugh Ryan",
+      "en": "This absolute, like, oh. Not only is it not going to go the way I thought. It's going to go the exact opposite.",
+      "zh": "彻底傻眼了。不仅事情没有按我想的方向发展，反而朝完全相反的方向狂奔而去。"
+    },
+    {
+      "id": 246,
+      "start_sec": 2147,
+      "speaker": "Tobin Low",
+      "en": "Was it that singsongy?",
+      "zh": "她还真是那种抑扬顿挫的调调吗？"
+    },
+    {
+      "id": 247,
+      "start_sec": 2149,
+      "speaker": "Hugh Ryan",
+      "en": "Yeah, that was a phrase that she always said-- \"como se dice-- whatever-- in español?\" And it was always this sort of sing-songy delivery. And she would often use that to bring us into a lesson.",
+      "zh": "对，那是她的口头禅——“como se dice 某某词 in español？”每次都是那种哼唱一样的调调。她经常用这句话把我们带入课堂。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2159,
+      "speaker": "Tobin Low",
+      "en": "Which is what she did. She launched into an entire lesson all centered around this one hateful word.",
+      "zh": "她也确实这么做了。她直接围绕着这个充满恶意的词，开启了一整堂课。"
+    },
+    {
+      "id": 249,
+      "start_sec": 2166,
+      "speaker": "Hugh Ryan",
+      "en": "OK, well, there are many ways to say [bleep] in Spanish. And she pulled down the big map in front of the class and started to talk about how we were learning textbook American Spanish. And we were going to sound stilted to native speakers around the world.",
+      "zh": "“好吧，在西班牙语里，有很多种方式可以说（消音）。”她拉下教室前面的大地图，开始讲我们平时学的是教科书式的美式西班牙语，跟世界各地的母语者说话听起来会很生硬。"
+    },
+    {
+      "id": 250,
+      "start_sec": 2182,
+      "speaker": "Hugh Ryan",
+      "en": "So she was like, much like that, many words you already know mean [bleep] in other countries. And then we just started to go through a list.",
+      "zh": "所以她就说：“就像这个一样，很多你们已经认识的词，在其他国家其实就是（消音）的意思。”然后我们就开始逐一过清单了。"
+    },
+    {
+      "id": 251,
+      "start_sec": 2191,
+      "speaker": "Tobin Low",
+      "en": "Here now, some of that list she shared that day.",
+      "zh": "下面就是她那天分享的一部分词汇。"
+    },
+    {
+      "id": 252,
+      "start_sec": 2194,
+      "speaker": "Hugh Ryan",
+      "en": "\"Mariposa,\" which means \"butterfly,\" means [bleep]. Or here, \"pato,\" which means \"duck,\" means [bleep]. And it was shocking with the number.",
+      "zh": "“Mariposa”，本来是“蝴蝶”，意思也是（消音）。还有这儿，“pato”，本来是“鸭子”，意思还是（消音）。数量多得让人震惊。"
+    },
+    {
+      "id": 253,
+      "start_sec": 2204,
+      "speaker": "Hugh Ryan",
+      "en": "In this country, you'd be a [bleep] in this way. In this country, you'd be a [bleep] in that way. And then at the end, she was like, also, while we're on the subject, let's talk about [bleep].",
+      "zh": "在这个国家，你会是这种（消音）；在那个国家，你会是那种（消音）。然后到最后，她还说：“对了，既然聊到这儿了，咱们也聊聊（消音）吧。”"
+    },
+    {
+      "id": 254,
+      "start_sec": 2212,
+      "speaker": "Tobin Low",
+      "en": "Here, the beeped word rhymes with \"bike\" and is defined as a wall built to prevent flooding, also a derogatory word for lesbians, who I personally believe hold the entire world together. Señora walked them through a couple of words for them, too.",
+      "zh": "这里消音的词和“bike”押韵，本意是防洪的堤坝，也是对女同性恋者的贬称——不过我个人认为女同性恋者简直撑起了整个世界。Señora 也顺带教了他们几个相关的词。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2228,
+      "speaker": "Hugh Ryan",
+      "en": "Nobody had even been asking for that. That was just, like, a bonus lesson she brought in.",
+      "zh": "根本没人问过那个词啊，纯粹是她自己加的拓展课。"
+    },
+    {
+      "id": 256,
+      "start_sec": 2233,
+      "speaker": "Tobin Low",
+      "en": "And each vocab word came with a geography lesson.",
+      "zh": "而且每个生词还都配了一节地理课。"
+    },
+    {
+      "id": 257,
+      "start_sec": 2236,
+      "speaker": "Hugh Ryan",
+      "en": "She had a pointer. I remember this. She hit the map.",
+      "zh": "她手里拿着一根教鞭，我还记得，她不停地敲打地图。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2239,
+      "speaker": "Hugh Ryan",
+      "en": "And so it felt like I was being, like, thwacked myself. I was just like-- just this shock over and over again. Like, I can't believe she's repeating this word.",
+      "zh": "感觉就像那根鞭子一次次抽在我身上一样。我整个人一遍又一遍地被震住，心里想：我真不敢相信她一直在重复这个词。"
+    },
+    {
+      "id": 259,
+      "start_sec": 2249,
+      "speaker": "Hugh Ryan",
+      "en": "I can't believe there are this many words for it.",
+      "zh": "我真不敢相信竟然有这么多词都是这个意思。"
+    },
+    {
+      "id": 260,
+      "start_sec": 2252,
+      "speaker": "Tobin Low",
+      "en": "Hugh says he felt like the lesson went on the whole class period. His classmates also seemed stunned they were spending this much time on the subject, even Stevie. Everyone stayed deathly quiet, Hugh sinking further and further down in his seat.",
+      "zh": "Hugh 说他觉得这堂课好像上了整整一节课。他的同学们似乎也吓傻了，没想到会花这么多时间讲这个话题，连 Stevie 都安静了。全班死一般寂静，Hugh 在座位上越缩越低。"
+    },
+    {
+      "id": 261,
+      "start_sec": 2267,
+      "speaker": "Tobin Low",
+      "en": "I got a chance to speak to Señora by the way, and she did recall teaching this lesson, but she said her intent was to say, hey, there's a lot of words for that, and they're all offensive. She's horrified that part didn't come through, especially to Hugh.",
+      "zh": "顺便说一下，我后来有机会和 Señora 聊了聊，她确实记得上过这堂课。但她说她的本意是想告诉大家：嘿，这个意思有很多说法，而且全都是冒犯性的。她得知这层意思完全没传达出来——尤其是对 Hugh 而言——感到非常震惊和愧疚。"
+    },
+    {
+      "id": 262,
+      "start_sec": 2282,
+      "speaker": "Tobin Low",
+      "en": "Eventually, the bell rang, and class was mercifully over. After that day, he never thought of her the same way again. The lesson had done irreversible damage.",
+      "zh": "最终，下课铃响了，这堂课总算熬过去了。从那天起，他对她的看法彻底变了。那堂课造成了不可逆的伤害。"
+    },
+    {
+      "id": 263,
+      "start_sec": 2291,
+      "speaker": "Hugh Ryan",
+      "en": "I have to be honest. After this, I think that I fell into a pretty deep depression. I don't remember a lot of the rest of the year.",
+      "zh": "说实话，那件事之后，我觉得自己陷入了相当严重的抑郁。那一年剩下的时间，很多事我都不记得了。"
+    },
+    {
+      "id": 264,
+      "start_sec": 2303,
+      "speaker": "Hugh Ryan",
+      "en": "And I just didn't want to exist, in a lot of ways. And I started doing really badly in school. The next term, I did so badly in my math class that they had to move me down to the next level.",
+      "zh": "在很多方面，我就是不想活了。我的成绩开始一落千丈。下一个学期，我数学考得太差，学校不得不把我降到了低一级的班。"
+    },
+    {
+      "id": 265,
+      "start_sec": 2315,
+      "speaker": "Hugh Ryan",
+      "en": "I just-- I stopped caring about school. I stopped thinking that it was going to protect me in any way.",
+      "zh": "我就是——我对上学彻底无所谓了。我不再相信学校能以任何方式保护我。"
+    },
+    {
+      "id": 266,
+      "start_sec": 2322,
+      "speaker": "Tobin Low",
+      "en": "This only added to a particular kind of loneliness that already surrounded Hugh, even before the Spanish lesson.",
+      "zh": "这只是加深了早在这堂西班牙语课之前就一直笼罩着 Hugh 的那种孤独感。"
+    },
+    {
+      "id": 267,
+      "start_sec": 2328,
+      "speaker": "Hugh Ryan",
+      "en": "I had this kind of idea that there weren't a lot of gay people, or that they were nowhere, or maybe they had once existed, but didn't really anymore. I wasn't sure what was real and what wasn't.",
+      "zh": "我以前有种想法，觉得同性恋根本没几个，或者哪儿都没有，或者他们曾经存在过，但现在已经不复存在了。我搞不清楚什么是真的，什么是假的。"
+    },
+    {
+      "id": 268,
+      "start_sec": 2338,
+      "speaker": "Tobin Low",
+      "en": "But a few months after Señora's slur-riddled lesson, this one part of it kept coming back to him, the part where she kept saying new words for [bleep] from all over Latin America. He kept thinking about that until he had kind of a revelation.",
+      "zh": "但在 Señora 那堂充斥着辱骂词汇的课过去几个月后，其中有一个部分一直萦绕在他脑海里——就是她不断说出拉丁美洲各地对（消音）的不同叫法。他一直在想这件事，直到突然有了一个顿悟。"
+    },
+    {
+      "id": 269,
+      "start_sec": 2353,
+      "speaker": "Hugh Ryan",
+      "en": "Wait a second. We can't have this many words if there aren't a lot of gay people somewhere.",
+      "zh": "等一下。如果某个地方没有很多同性恋的话，怎么可能造出这么多词来呢？"
+    },
+    {
+      "id": 270,
+      "start_sec": 2359,
+      "speaker": "Tobin Low",
+      "en": "Enough to make fun of.",
+      "zh": "多到足以拿来开玩笑的程度。"
+    },
+    {
+      "id": 271,
+      "start_sec": 2360,
+      "speaker": "Hugh Ryan",
+      "en": "Yeah, enough to make fun of, enough for it to be necessary for us to know.",
+      "zh": "对，多到足以拿来开玩笑，多到我们非得知道不可。"
+    },
+    {
+      "id": 272,
+      "start_sec": 2365,
+      "speaker": "Tobin Low",
+      "en": "He did what any dork with an acute awareness of available public resources would do-- he went to the local library to confirm his hypothesis. Walked up to these big wooden cabinets.",
+      "zh": "他做了任何一个对公共资源了如指掌的书呆子都会做的事——去当地图书馆验证自己的假设。他径直走向那些巨大的木头卡片柜。"
+    },
+    {
+      "id": 273,
+      "start_sec": 2376,
+      "speaker": "Hugh Ryan",
+      "en": "I learned how to use the card catalog because I was like, I can figure this out. I learned the card catalog, and I learned the Dewey Decimal system. And I started looking for homosexuals.",
+      "zh": "我学会了怎么用卡片目录，因为我想，我肯定能搞明白的。我学会了查卡片目录，学会了杜威十进制分类法。然后我开始寻找“同性恋”。"
+    },
+    {
+      "id": 274,
+      "start_sec": 2385,
+      "speaker": "Tobin Low",
+      "en": "He started thumbing through card after card. And then, there they were, three college art textbooks under the heading \"Homosexual.\"",
+      "zh": "他一张接一张地翻着卡片。然后，就在那儿，在“Homosexual”（同性恋）的词条下，赫然列着三本大学艺术教材。"
+    },
+    {
+      "id": 275,
+      "start_sec": 2393,
+      "speaker": "Hugh Ryan",
+      "en": "I was so excited. It felt like-- I read a lot of Dungeons & Dragons books, but I never played it because I didn't have the friends to play it with. And this felt like, oh, this is the start of the quest.",
+      "zh": "我兴奋极了。那种感觉就像是——我以前读过很多《龙与地下城》的书，但从来没玩过，因为没有朋友陪我玩。而这一次的感觉就像是，哦，这就是冒险任务的起点啊。"
+    },
+    {
+      "id": 276,
+      "start_sec": 2402,
+      "speaker": "Hugh Ryan",
+      "en": "I found it. This is the essential thing.",
+      "zh": "我找到了。这就是最关键的线索。"
+    },
+    {
+      "id": 277,
+      "start_sec": 2407,
+      "speaker": "Tobin Low",
+      "en": "He finds a secret spot at the back of the library and starts looking for the gays. He does not have to look very far. There, among the pages, are pictures of Greek statues of chiseled men with captions about their affairs.",
+      "zh": "他在图书馆后头找了个隐秘的角落，开始寻找同性恋的踪迹。他没费多大劲就找到了。书页里印着肌肉线条分明的希腊男性雕像照片，旁边的图注还写着他们的风流韵事。"
+    },
+    {
+      "id": 278,
+      "start_sec": 2421,
+      "speaker": "Hugh Ryan",
+      "en": "It was Ganymede and Zeus, the cupbearer, and that there was this effete homosexual figure that Zeus fell in love with.",
+      "zh": "那是 Ganymede 和 Zeus——那个倒酒的侍童，一个柔美的同性恋形象，Zeus 爱上了他。"
+    },
+    {
+      "id": 279,
+      "start_sec": 2431,
+      "speaker": "Tobin Low",
+      "en": "So it didn't point you to, here are gay people still alive and in the world?",
+      "zh": "所以它并没有告诉你，这世上还有哪些活生生的同性恋？"
+    },
+    {
+      "id": 280,
+      "start_sec": 2436,
+      "speaker": "Hugh Ryan",
+      "en": "No, but it did something almost better than that, honestly. It would have been great if it had been like, here are some people you could call right now. But what it did do-- I can remember this sudden feeling-- because I knew who Zeus was.",
+      "zh": "没有，但老实说，它带来的东西几乎比那还要好。如果它能写着“这儿有几个你现在就能打电话联系的人”，那当然太棒了。但它真正做到的是——我还记得那种突然涌上心头的感觉——因为我知道 Zeus 是谁。"
+    },
+    {
+      "id": 281,
+      "start_sec": 2449,
+      "speaker": "Hugh Ryan",
+      "en": "I knew what Greek gods were. I had seen mythology things everywhere. And I was like, wait a second.",
+      "zh": "我知道希腊众神是什么。我到处都看过神话故事。然后我就想，等一下。"
+    },
+    {
+      "id": 282,
+      "start_sec": 2456,
+      "speaker": "Hugh Ryan",
+      "en": "The king of the gods was gay.",
+      "zh": "众神之王竟然是同性恋。"
+    },
+    {
+      "id": 283,
+      "start_sec": 2466,
+      "speaker": "Tobin Low",
+      "en": "As so many people do, Hugh got older. He had first kisses, first boyfriends, became a queer researcher and historian, which was influenced by his trip to the library that day. So much of his life was informed by this moment with Señora, which makes him oddly grateful to her.",
+      "zh": "和许多人一样，Hugh 长大了。他有了初吻，交了第一个男朋友，成了一名酷儿研究者和历史学家，而这一切都受到了那天去图书馆的经历的影响。他人生的很多部分都源于和 Señora 的那一刻，这让他奇怪地对她心怀感激。"
+    },
+    {
+      "id": 284,
+      "start_sec": 2484,
+      "speaker": "Hugh Ryan",
+      "en": "I don't think that's what she intended to do. But if it hadn't happened, I don't know where it would have happened. Not in 1990. There was no one else who was going to give me that information.",
+      "zh": "我觉得她本意并非如此。但如果那件事没发生，我真不知道我会在哪里得知这些。毕竟那可是 1990 年。没有别人会告诉我这些信息。"
+    },
+    {
+      "id": 285,
+      "start_sec": 2497,
+      "speaker": "Tobin Low",
+      "en": "What's your relationship to the word [bleep] now?",
+      "zh": "你现在对（消音）这个词是什么态度？"
+    },
+    {
+      "id": 286,
+      "start_sec": 2499,
+      "speaker": "Hugh Ryan",
+      "en": "I love it.",
+      "zh": "我爱死它了。"
+    },
+    {
+      "id": 287,
+      "start_sec": 2500,
+      "speaker": "Tobin Low",
+      "en": "Me, too. Isn't that weird? I love it.",
+      "zh": "我也是。是不是很奇怪？我也爱它。"
+    },
+    {
+      "id": 288,
+      "start_sec": 2502,
+      "speaker": "Hugh Ryan",
+      "en": "I really do. I like it for a couple of reasons. I think a big one is that it makes people uncomfortable.",
+      "zh": "我真的很喜欢它。有几个原因吧。我觉得很大一个原因是，它会让人感到不自在。"
+    },
+    {
+      "id": 289,
+      "start_sec": 2509,
+      "speaker": "Hugh Ryan",
+      "en": "And I want them to be just as uncomfortable as I was. Isn't that petty?",
+      "zh": "我想让他们也尝尝我当年那种不自在的滋味。是不是挺小气的？"
+    },
+    {
+      "id": 290,
+      "start_sec": 2513,
+      "speaker": "Tobin Low",
+      "en": "As when you heard it as a kid?",
+      "zh": "就像你小时候听到它时的那种感觉？"
+    },
+    {
+      "id": 291,
+      "start_sec": 2514,
+      "speaker": "Hugh Ryan",
+      "en": "Yeah, it's petty. I understand that. But it's a good way to tell who is going to be able to handle me. If you can't handle this word, you're not going to be able to handle me.",
+      "zh": "对，是挺小气的，我知道。但这也不失为一个好办法，能测出谁受得了我。如果你连这个词都受不了，那你肯定也受不了我。"
+    },
+    {
+      "id": 292,
+      "start_sec": 2524,
+      "speaker": "Tobin Low",
+      "en": "I love it for that reason, too. For me, the word has grown and expanded to mean so many things. Especially amongst other gay people, I find it can be an affectionate, sort of bitchy way to say, I see you.",
+      "zh": "我也因为这个原因喜欢它。对我来说，这个词已经不断生长、延展，包含了太多含义。特别是在其他同性恋之间，我觉得它是一种亲切的、带点刻薄幽默的方式，用来表达“我懂你”。"
+    },
+    {
+      "id": 293,
+      "start_sec": 2538,
+      "speaker": "Tobin Low",
+      "en": "It's amazing how the same word can be so hurtful or dangerous coming from one person, but in the hands of another, it can be loving, funny, catty, all depending on who's saying it and who's hearing it.",
+      "zh": "真神奇，同一个词，从一个人嘴里说出来可能如此伤人、如此危险；但到了另一个人手里，却可以充满爱意、风趣又俏皮，全看是谁在说，以及谁在听。"
+    },
+    {
+      "id": 294,
+      "start_sec": 2550,
+      "speaker": "Tobin Low",
+      "en": "So if you're a gay person out there who needs to hear it, here's my message to you-- I see you. [bleep]",
+      "zh": "所以，如果你也是一个需要听到这句话的同性恋，这就是我想对你说的话——我看到你了，（消音）。"
+    },
+    {
+      "id": 295,
+      "start_sec": 2566,
+      "speaker": "Tobin Low",
+      "en": "This piece was edited by Phia Bennin. That story, by the way, comes from Hugh Ryan's new and excellent book of essays, My Bad-- A Personal History of the Queer '90s and Beyond. You can buy it now.",
+      "zh": "这个故事由 Phia Bennin 编辑。顺便说一句，这个故事选自 Hugh Ryan 非常出色的新随笔集《My Bad: A Personal History of the Queer Nineties and Beyond》。现在已经可以买到了。"
+    },
+    {
+      "id": 296,
+      "start_sec": 2583,
+      "speaker": "Tobin Low",
+      "en": "We are at Act 3 of our show-- Act 3, The Details are Left to the Reader. So far, we've talked a bunch about people dealing with the meaning of a singular word.",
+      "zh": "现在来到我们节目的 Act Three——Act Three，《细节留给读者自行推导》。到目前为止，我们聊了不少人们如何面对某一个单词的含义。"
+    },
+    {
+      "id": 297,
+      "start_sec": 2594,
+      "speaker": "Tobin Low",
+      "en": "This last story is about a group of people, a whole profession, really, trying to understand the meaning of thousands of words, all released at once. The group of people are mathematicians.",
+      "zh": "最后一个故事讲的是一群人——实际上是整个行业——试图同时理解一次性涌出的成千上万个词的含义。这群人就是数学家。"
+    },
+    {
+      "id": 298,
+      "start_sec": 2605,
+      "speaker": "Tobin Low",
+      "en": "This fall, the AI company OpenAI announced one of its latest models had apparently solved hundreds of longstanding math problems, problems people had been trying to solve for decades, or even a century. It was all laid out in 722 high-level mathematics papers-- 722.",
+      "zh": "今年秋天，人工智能公司 OpenAI 宣布，它最新的一个模型似乎解决了数百个长期悬而未决的数学难题——这些问题人类已经苦苦钻研了几十年，甚至一个世纪。所有成果都汇总在 722 篇高深莫测的数学论文里——足足 722 篇。"
+    },
+    {
+      "id": 299,
+      "start_sec": 2626,
+      "speaker": "Tobin Low",
+      "en": "This news was shocking to a lot of people. One mathematician wrote that he thought one of the problems was, quote, \"completely out of reach with existing mathematics.\" Apparently, we were wrong. Another said it was possibly the single-most important day in the history of mathematics thus far.",
+      "zh": "这个消息震惊了很多人。一位数学家写道，他原本以为其中一个问题，引用原话，“以现有的数学工具完全遥不可及”。显然，我们错了。另一位数学家则表示，这可能是迄今为止数学史上最最重要的一天。"
+    },
+    {
+      "id": 300,
+      "start_sec": 2645,
+      "speaker": "Tobin Low",
+      "en": "But there was a wrinkle. One of our coworkers, David Kestenbaum, talked to a whole bunch of mathematicians, who told him something surprising. The papers were basically unreadable, and also just weird.",
+      "zh": "但这里面有个问题。我们的同事 David Kestenbaum 采访了一大批数学家，他们告诉了他一件令人惊讶的事：这些论文基本上根本没法读，而且特别怪。"
+    },
+    {
+      "id": 301,
+      "start_sec": 2659,
+      "speaker": "Tobin Low",
+      "en": "It was actually kind of hard to tell from looking at them if the papers and the proofs were right or wrong, and what to make of them. Was AI really kicking the asses of humans, or wasn't it? Here's David.",
+      "zh": "光看纸面内容，其实很难判断这些论文和证明到底是对是错，也不知道该怎么看待它们。AI 真的把人类打得落花流水了吗？还是并没有？下面请听 David 的报道。"
+    },
+    {
+      "id": 302,
+      "start_sec": 2672,
+      "speaker": "David Kestenbaum",
+      "en": "It was almost comic how strange some of the papers were. One mathematician, Indira Chatterjee, told me that it felt like when her students didn't know the answer and were trying to just make something up that sounded good.",
+      "zh": "有些论文奇怪到几乎有些滑稽。一位名叫 Indira Chatterjee 的数学家告诉我，读起来就像是她的学生在不知道答案时，硬要编出点听起来像模像样的东西。"
+    },
+    {
+      "id": 303,
+      "start_sec": 2684,
+      "speaker": "David Kestenbaum",
+      "en": "After the papers came out, she wrote into this one math blog, quote, \"I don't understand the proof, and I still don't believe that this conjecture could be true in general. The paper is 30 pages long and looks like slop.",
+      "zh": "论文发布后，她在某个数学博客上写道，引用原话：“我看不懂这个证明，而且我仍然不相信这个猜想在一般情况下会成立。这篇论文足足有 30 页，看起来像一堆垃圾。”"
+    },
+    {
+      "id": 304,
+      "start_sec": 2696,
+      "speaker": "David Kestenbaum",
+      "en": "I'm looking forward to a small group of colleagues to go through it and either shred it to pieces or understand a stunningly beautiful argument. Who's in?\" She found some people and was assembling a group.",
+      "zh": "“我希望能找一小群同行一起通读一遍，要么把它批得体无完肤，要么真正理解一段惊人优美的论证。谁要加入？”她确实找到了一些人，正在组建一个小组。"
+    },
+    {
+      "id": 305,
+      "start_sec": 2710,
+      "speaker": "David Kestenbaum",
+      "en": "Lots of mathematicians were trying to make sense of these papers that the AI had spit out, which is how I ended up talking with Dana Moshkovitz. This is the conversation I want to play for you.",
+      "zh": "很多数学家都在试图搞明白 AI 吐出来的这些论文，我也是因此联系上了 Dana Moshkovitz。下面就是我想放给你们听的这段对话。"
+    },
+    {
+      "id": 306,
+      "start_sec": 2720,
+      "speaker": "David Kestenbaum",
+      "en": "She had just spent the day going through a paper that claimed to be a solution to a problem she had been working on for many, many years and had not been able to solve. Dana told me to call in the evening.",
+      "zh": "她刚刚花了一整天时间研读一篇论文，那篇论文声称解决了她研究了整整很多很多年、却始终没能攻克的一个难题。Dana 让我晚上给她打电话。"
+    },
+    {
+      "id": 307,
+      "start_sec": 2731,
+      "speaker": "Dana Moshkovitz",
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "id": 308,
+      "start_sec": 2732,
+      "speaker": "David Kestenbaum",
+      "en": "Hi, how are you? You done doing math for the day?",
+      "zh": "嗨，你好吗？今天的数学研究干完了吗？"
+    },
+    {
+      "id": 309,
+      "start_sec": 2737,
+      "speaker": "Dana Moshkovitz",
+      "en": "I should be done. Yeah, I'm not productive anymore. It's a very weird time.",
+      "zh": "应该干完了。嗯，我已经没法高效工作了。这真是个非常诡异的时期。"
+    },
+    {
+      "id": 310,
+      "start_sec": 2745,
+      "speaker": "David Kestenbaum",
+      "en": "It is a very weird time.",
+      "zh": "确实是个非常诡异的时期。"
+    },
+    {
+      "id": 311,
+      "start_sec": 2747,
+      "speaker": "David Kestenbaum",
+      "en": "Dana is a professor at UT Austin. She was on sabbatical at Berkeley when we talked. After the AI math papers came out, she called home to Texas.",
+      "zh": "Dana 是德克萨斯大学奥斯汀分校的教授。我们通话时，她正在伯克利休学术假。那些 AI 数学论文一出来，她就给德克萨斯州的家里打了电话。"
+    },
+    {
+      "id": 312,
+      "start_sec": 2756,
+      "speaker": "David Kestenbaum",
+      "en": "Her whole family is kind of a math family. Her husband is a professor of theoretical computer science. Their daughter's into math, also their son, age nine, who she talked to that night.",
+      "zh": "她全家几乎都是搞数学的。她丈夫是理论计算机科学教授，女儿喜欢数学，九岁的儿子也是——那天晚上她就和儿子聊了天。"
+    },
+    {
+      "id": 313,
+      "start_sec": 2766,
+      "speaker": "David Kestenbaum",
+      "en": "Your husband wrote that he said, \"Mommy, I heard you got cooked. I heard a robot solved the math problem you worked on for your whole career. Oof.\"",
+      "zh": "你丈夫写信说，你儿子说：“妈妈，我听说你被虐惨了。听说一个机器人把你研究了一辈子的数学题给解出来了。哎哟。”"
+    },
+    {
+      "id": 314,
+      "start_sec": 2773,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yes. This is the relationship. We play board games.",
+      "zh": "对，我们就是这种相处模式。我们会一起玩桌游。"
+    },
+    {
+      "id": 315,
+      "start_sec": 2776,
+      "speaker": "Dana Moshkovitz",
+      "en": "He does trash talking. I sometimes do trash talking back.",
+      "zh": "他会说垃圾话，我有时候也会怼回去。"
+    },
+    {
+      "id": 316,
+      "start_sec": 2781,
+      "speaker": "David Kestenbaum",
+      "en": "Dana sat down with the paper by the robot. She texted her husband that it, quote, \"felt like it was written by someone on psychedelics.\"",
+      "zh": "Dana 坐下来读那篇机器人写的论文。她给丈夫发短信说，引用原话，“感觉像是某个磕了迷幻药的人写出来的”。"
+    },
+    {
+      "id": 317,
+      "start_sec": 2788,
+      "speaker": "David Kestenbaum",
+      "en": "Can you read me the first line that didn't make any sense to you?",
+      "zh": "你能给我念一下第一句让你觉得完全摸不着头脑的话吗？"
+    },
+    {
+      "id": 318,
+      "start_sec": 2792,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yeah. Let's see. I have the paper here.",
+      "zh": "行啊，我看看。论文就在我这儿。"
+    },
+    {
+      "id": 319,
+      "start_sec": 2797,
+      "speaker": "Dana Moshkovitz",
+      "en": "No, it just starts from the middle. And you don't know what it's talking about. And it uses, for example, the terminology-- it has its own language. So linear observations--",
+      "zh": "不是，它直接就从中间开始了。你根本不知道它在说什么。而且它用的术语——它有自己的一套语言。比如“线性观测”（linear observations）——"
+    },
+    {
+      "id": 320,
+      "start_sec": 2811,
+      "speaker": "David Kestenbaum",
+      "en": "No one says linear observations? That's not a phrase anybody knows?",
+      "zh": "没人会说“线性观测”这个词吗？根本没人听说过这个短语？"
+    },
+    {
+      "id": 321,
+      "start_sec": 2815,
+      "speaker": "Dana Moshkovitz",
+      "en": "In this area, no. So I have three question marks next to it.",
+      "zh": "在这个领域里，没有。所以我在这个词旁边打了三个问号。"
+    },
+    {
+      "id": 322,
+      "start_sec": 2822,
+      "speaker": "David Kestenbaum",
+      "en": "The puzzle that the paper claimed to be a solution to is something called the Unique Games Conjecture, which is kind of famous. This mathematician, Subash Khot, came up with the problem back in 2002. If you're interested, here's a simple version of it.",
+      "zh": "这篇论文声称解决的难题叫做“唯一博弈猜想”（Unique Games Conjecture），相当有名。一位名叫 Subash Khot 的数学家早在 2002 年就提出了这个问题。如果你感兴趣，这儿有一个简化版的解释。"
+    },
+    {
+      "id": 323,
+      "start_sec": 2836,
+      "speaker": "David Kestenbaum",
+      "en": "Imagine a party, and each person going to the party has to pick a color to wear. But there are rules you have to try to follow. Like, if Anne wears red, Bob must wear blue.",
+      "zh": "想象一个派对，每个去参加派对的人都要选一种颜色的衣服穿。但你得尽量遵守一些规则。比如，如果 Anne 穿红色，Bob 就必须穿蓝色。"
+    },
+    {
+      "id": 324,
+      "start_sec": 2846,
+      "speaker": "David Kestenbaum",
+      "en": "If instead Anne wears green, Bob must wear red. If Bob wears red, Steve has to wear yellow. And what Steve wears also circles back to what Anne can wear, et cetera.",
+      "zh": "如果 Anne 改穿绿色，Bob 就必须穿红色。如果 Bob 穿红色，Steve 就必须穿黄色。而 Steve 穿什么又会反过来限制 Anne 能穿什么，以此类推。"
+    },
+    {
+      "id": 325,
+      "start_sec": 2856,
+      "speaker": "David Kestenbaum",
+      "en": "The Unique Games Conjecture basically says that even if there is some solution that satisfies almost all the rules, there is no fast way to find it, or even to find a solution where a small fraction of the rules are satisfied.",
+      "zh": "“唯一博弈猜想”基本就是说，即使存在某种能满足几乎所有规则的方案，也没有任何快速的方法能找到它——甚至连找到一个只满足一小部分规则的方案都做不到。"
+    },
+    {
+      "id": 326,
+      "start_sec": 2869,
+      "speaker": "David Kestenbaum",
+      "en": "More precisely, finding a solution quickly is at least as hard as it is for this whole other family of well-known problems.",
+      "zh": "更准确地说，快速找到解决方案的难度，至少和另一整类著名的难题一样高。"
+    },
+    {
+      "id": 327,
+      "start_sec": 2876,
+      "speaker": "David Kestenbaum",
+      "en": "If you're wondering what this has to do with anything, I hear you. This is the kind of math that's sort of like basic research. You don't always know how it's going to be useful.",
+      "zh": "如果你在纳闷这跟现实生活有什么关系，我懂你。这种数学有点像基础研究，你并不总是能立刻知道它将来会派上什么用场。"
+    },
+    {
+      "id": 328,
+      "start_sec": 2886,
+      "speaker": "David Kestenbaum",
+      "en": "It turns out that a lot of the encryption that protects financial transactions and stuff online, it depends on esoteric questions about which math problems take a lot of time to solve.",
+      "zh": "但事实证明，很多保护网上金融交易之类的加密技术，恰恰依赖于这些晦涩难懂的问题——也就是哪些数学难题需要耗费极长的时间才能解开。"
+    },
+    {
+      "id": 329,
+      "start_sec": 2896,
+      "speaker": "David Kestenbaum",
+      "en": "The Unique Games Conjecture was a conjecture, meaning someone proposed it might be true. A lot of very smart people had been trying to prove it, or disprove it, for almost 25 years, including Dana. Reading the paper-- 58 pages-- was not getting her anywhere.",
+      "zh": "“唯一博弈猜想”是个猜想，意思是有人提出它可能是对的。近 25 年来，包括 Dana 在内的很多非常聪明的人，一直在试图证明或者推翻它。而读完这篇 58 页的论文，根本没让她取得任何进展。"
+    },
+    {
+      "id": 330,
+      "start_sec": 2913,
+      "speaker": "Dana Moshkovitz",
+      "en": "Then a friend, a colleague, came and said, no, you're not supposed to read this proof. You're supposed to talk to AI about the proof.",
+      "zh": "后来有个朋友，也是同行，过来跟我说，不，你本来就不该自己读这个证明。你应该跟 AI 聊这个证明。"
+    },
+    {
+      "id": 331,
+      "start_sec": 2924,
+      "speaker": "David Kestenbaum",
+      "en": "You're not supposed to read the paper itself.",
+      "zh": "你不该自己读论文原文？"
+    },
+    {
+      "id": 332,
+      "start_sec": 2927,
+      "speaker": "Dana Moshkovitz",
+      "en": "No, you don't read the paper.",
+      "zh": "对，你不要去读论文。"
+    },
+    {
+      "id": 333,
+      "start_sec": 2929,
+      "speaker": "David Kestenbaum",
+      "en": "Dana didn't have access to the AI model that came up with the proof. It's not public. So she asked a different one to read the paper and talk to her about it.",
+      "zh": "Dana 没有权限使用那个想出这个证明的 AI 模型，因为它没有公开。于是她让另一个 AI 读了这篇论文，然后和她讨论。"
+    },
+    {
+      "id": 334,
+      "start_sec": 2937,
+      "speaker": "Dana Moshkovitz",
+      "en": "It's like a conversation you would have with a collaborator. And I asked it, OK, so why do you need to work with matrices? Why not just do that?",
+      "zh": "这就像你和人类合作者之间的对话一样。我问它，好，那你为什么非得用矩阵来算？为什么不直接那样做呢？"
+    },
+    {
+      "id": 335,
+      "start_sec": 2949,
+      "speaker": "Dana Moshkovitz",
+      "en": "And it told me. And then I was like, yeah, but you can start with this. And then this takes care of the problem.",
+      "zh": "它就告诉了我原因。然后我又说，对，但你可以从这里入手，这样就把问题解决了。"
+    },
+    {
+      "id": 336,
+      "start_sec": 2957,
+      "speaker": "Dana Moshkovitz",
+      "en": "And it didn't understand me. And then I explained to him, and then he said, ah, yeah, you're right. Yeah, so it's like conversations with a collaborator.",
+      "zh": "它一开始没听懂我的意思。然后我给它解释了一遍，它就说，啊，对，你说得对。所以，这真的就像是在和一个合作者对话。"
+    },
+    {
+      "id": 337,
+      "start_sec": 2968,
+      "speaker": "David Kestenbaum",
+      "en": "What tone does it strike with you? Is it encouraging and cheerful? Like, good job, Dana, I think you're getting it.",
+      "zh": "它跟你说话是什么语气？是很热情、爱鼓励人的那种吗？比如“干得好，Dana，我觉得你开始理解了”。"
+    },
+    {
+      "id": 338,
+      "start_sec": 2973,
+      "speaker": "Dana Moshkovitz",
+      "en": "No, no, no. It's funny because when my daughter speaks to ChatGPT, it's super flattering and, yeah, compliments her, and this and that. Yeah.",
+      "zh": "不不不。特别好笑，因为我女儿跟 ChatGPT 说话时，它特别会拍马屁，拼命夸她这夸她那的。"
+    },
+    {
+      "id": 339,
+      "start_sec": 2987,
+      "speaker": "Dana Moshkovitz",
+      "en": "So it doesn't encourage me. But also, I don't tell it how impressed I am by the work. Yeah.",
+      "zh": "但它不会鼓励我。不过，我也从来没夸过它这活干得有多漂亮。"
+    },
+    {
+      "id": 340,
+      "start_sec": 2997,
+      "speaker": "David Kestenbaum",
+      "en": "It's a two-way street. Yeah.",
+      "zh": "这是相互的嘛。"
+    },
+    {
+      "id": 341,
+      "start_sec": 2998,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yeah. Ay, ay, ay.",
+      "zh": "对呀。哎呀呀。"
+    },
+    {
+      "id": 342,
+      "start_sec": 3004,
+      "speaker": "David Kestenbaum",
+      "en": "Dana worked on it for a few days, going back and forth with the AI, also working with pencil and paper on a long flight. She got to the hard part that had tripped up all humans before, and she looked at how the AI handled it.",
+      "zh": "Dana 花了几天时间来回和 AI 探讨，还在长途飞行中拿着纸笔推演。她终于触及了那个此前绊倒了所有人类的难点，然后她看了一眼 AI 是怎么处理的。"
+    },
+    {
+      "id": 343,
+      "start_sec": 3016,
+      "speaker": "David Kestenbaum",
+      "en": "If you think of solving the problem as like trying to get across a river, Dana had been trying to find a way to make a simple and elegant bridge. The AI? It had just stormed in and made one out of a bunch of weird parts.",
+      "zh": "如果把解题比作设法渡过一条河，Dana 一直在努力寻找一种简单而优雅的造桥方法。而 AI 呢？它直接冲了进来，用一堆奇形怪状的零件拼出了一座桥。"
+    },
+    {
+      "id": 344,
+      "start_sec": 3030,
+      "speaker": "Dana Moshkovitz",
+      "en": "I feel like it just saw what was needed and just built it artificially. And yeah, it's ad hoc, and it's-- yeah, I don't know.",
+      "zh": "我觉得它就是看需要什么，就直接生硬地造了出来。对，非常临时拼凑（ad hoc），我也不知道怎么说。"
+    },
+    {
+      "id": 345,
+      "start_sec": 3044,
+      "speaker": "David Kestenbaum",
+      "en": "Ad hoc meaning like random, kind out of nowhere.",
+      "zh": "“临时拼凑”的意思是，很随意，有点莫名其妙就冒出来了？"
+    },
+    {
+      "id": 346,
+      "start_sec": 3048,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yeah. Yeah, it's out of nowhere. I mean, I see the rationale in what it did.",
+      "zh": "对，就是凭空冒出来的。我是能看出它这么做的逻辑。"
+    },
+    {
+      "id": 347,
+      "start_sec": 3054,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yeah, it's a cool approach. But yeah, none of us, I think, would have thought about that.",
+      "zh": "嗯，这个思路挺酷的。但我觉得，我们人类里头谁也想不到这一层。"
+    },
+    {
+      "id": 348,
+      "start_sec": 3068,
+      "speaker": "David Kestenbaum",
+      "en": "It was seeming like this proof was probably right, which raised another and deeper question-- how had the AI gotten to the answer? Was the paper the work of a genius, the result of some deep insight, or was it all maybe something much simpler?",
+      "zh": "看起来这个证明很可能真是对的。这就引出了另一个更深层的问题：AI 到底是怎么得出这个答案的？这篇论文是天才之作、某种深刻洞察的结晶，还是说其实要简单得多？"
+    },
+    {
+      "id": 349,
+      "start_sec": 3086,
+      "speaker": "David Kestenbaum",
+      "en": "Do you think it's just trying a million things? Is that its main advantage, that it's just trying a bunch of things that seem hopeless, but it doesn't care? And eventually, it finds the thing that works?",
+      "zh": "你觉得它是不是只是在尝试一百万种可能？它最大的优势是不是就是去试一大堆看起来毫无希望的方法，但它不在乎失败？然后最终，它找到了行得通的那一个？"
+    },
+    {
+      "id": 350,
+      "start_sec": 3094,
+      "speaker": "Dana Moshkovitz",
+      "en": "I don't know. I talked to a colleague in Berkeley today, and he was also asking me all those questions about how they come up with these. I can ask it right now.",
+      "zh": "我不知道。我今天在伯克利跟一个同事聊过，他也在问我所有这些问题，问它们到底是怎么想出来的。我现在就可以问问它。"
+    },
+    {
+      "id": 351,
+      "start_sec": 3108,
+      "speaker": "Dana Moshkovitz",
+      "en": "Just a second. I'll put you on the speaker.",
+      "zh": "等一下，我把你开到免提。"
+    },
+    {
+      "id": 352,
+      "start_sec": 3110,
+      "speaker": "David Kestenbaum",
+      "en": "Just to explain what she's doing here, it's possible to read how the AI puzzled through the problem because there's a record of it, something called the chain of thought, which is sort of like the AI's scratchpad. Dana types to her chatbot collaborator.",
+      "zh": "这里解释一下她在干嘛：我们其实可以读取 AI 是如何琢磨出这个问题的，因为有一份记录，叫做“思维链”（chain of thought），有点像是 AI 的草稿纸。Dana 开始在聊天机器人上打字。"
+    },
+    {
+      "id": 353,
+      "start_sec": 3124,
+      "speaker": "Dana Moshkovitz",
+      "en": "OK, so can you look up the chain of thought for the proof?",
+      "zh": "好，那你能查一下这个证明的思维链吗？"
+    },
+    {
+      "id": 354,
+      "start_sec": 3133,
+      "speaker": "David Kestenbaum",
+      "en": "She asks it how the AI that solved the problem got to its answer. After a minute, she gets a long response. Short version-- it did not get there through brute force.",
+      "zh": "她问它，解决这个问题的那个 AI 是怎么得出答案的。一分钟后，她收到了一长串回复。长话短说：它并不是靠暴力穷举算出来的。"
+    },
+    {
+      "id": 355,
+      "start_sec": 3149,
+      "speaker": "David Kestenbaum",
+      "en": "I talked to mathematicians going through some of the other 722 papers. If I had to summarize, I'd say they felt like the AI solutions were completely stunning, but often came down to applying existing ideas in surprising ways. One Fields medalist told me it's not alien math, meaning it wasn't inventing new approaches.",
+      "zh": "我采访了一些正在研读其余 722 篇论文的数学家。如果让我来总结，我觉得他们普遍认为，AI 给出的解法确实令人惊叹，但归根结底，往往只是用出人意料的方式应用了已有的想法。一位菲尔兹奖得主告诉我，这不是什么“外星数学”，意思是它并没有发明全新的方法。"
+    },
+    {
+      "id": 356,
+      "start_sec": 3170,
+      "speaker": "David Kestenbaum",
+      "en": "Its superpower seemed to be that it had been fed an enormous amount of math papers, more than any human could absorb. As a result, it could make connections people hadn't.",
+      "zh": "它的超能力似乎在于，它被投喂了海量的数学论文，多到任何人类都无法消化。结果就是，它能把人类没想到的东西联系起来。"
+    },
+    {
+      "id": 357,
+      "start_sec": 3180,
+      "speaker": "David Kestenbaum",
+      "en": "Also, it didn't care if someone famous had maybe tried one method and said it wasn't going to work. It tried anyway. In that sense, it wasn't superhuman.",
+      "zh": "而且，它才不在乎某个大人物是不是曾经试过某种方法，然后说那行不通。它照样会去试。从这个意义上说，它并不是“超人类”。"
+    },
+    {
+      "id": 358,
+      "start_sec": 3190,
+      "speaker": "David Kestenbaum",
+      "en": "It was, usefully, not human. I read this one math blog that over 100 PhDs had written into. Plenty of people were just mad about the whole thing.",
+      "zh": "它只是非常有用地“非人类”。我看了一个有超过 100 名博士发帖的数学博客，很多人在那里对整件事气愤不已。"
+    },
+    {
+      "id": 359,
+      "start_sec": 3199,
+      "speaker": "David Kestenbaum",
+      "en": "One professor noted that the AI had used an approach very similar to the one he and his colleagues had been using. Quote, \"So how does that feel?",
+      "zh": "一位教授指出，AI 使用的方法和他以及他的同事一直用的非常相似。引用原话：“所以那是什么感觉？”"
+    },
+    {
+      "id": 360,
+      "start_sec": 3208,
+      "speaker": "David Kestenbaum",
+      "en": "Feels like we've been working on an archaeological dig for four years, gradually discovering more and more of a really cool-looking dinosaur skeleton, and then a $1 trillion company showed up and just blasted the whole thing with TNT, handed us the whole skeleton, and walked away. So I guess I'd say, not great.\"",
+      "zh": "“感觉就像我们在一个考古现场辛苦挖了四年，一点点挖出一具超酷的恐龙骨架，然后一家市值一万亿美元的公司跑过来，直接用炸药把整个地方炸了，把完整的骨架往我们手里一塞，扬长而去。所以我想我只能说，感觉不太好。”"
+    },
+    {
+      "id": 361,
+      "start_sec": 3227,
+      "speaker": "David Kestenbaum",
+      "en": "Someone else wrote that they were quitting, saying they didn't go to grad school to be an interpreter of results produced by machines. But lots of people had complicated feelings because the AI, it had just made all these breakthroughs.",
+      "zh": "还有人写下自己要退出这一行了，说自己当初读研可不是为了给机器生成的结果当翻译的。但很多人心情很复杂，因为 AI 确实取得了所有这些突破。"
+    },
+    {
+      "id": 362,
+      "start_sec": 3241,
+      "speaker": "David Kestenbaum",
+      "en": "How does that part of it feel, that a machine did a thing that you'd been trying to do for so long?",
+      "zh": "这部分让你感觉怎么样——一台机器做出了你钻研了这么久的事？"
+    },
+    {
+      "id": 363,
+      "start_sec": 3248,
+      "speaker": "Dana Moshkovitz",
+      "en": "Well, on one hand, maybe a relief that maybe I invested too much time in it, and it was time to move on.",
+      "zh": "嗯，一方面，也许是一种解脱吧，觉得自己可能在这个问题上投入了太多时间，是时候往前看了。"
+    },
+    {
+      "id": 364,
+      "start_sec": 3260,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yeah, it's like, it happens a lot in math, that there suddenly comes this really talented mathematician who manages to solve something that no one could solve before and does it with a new technique.",
+      "zh": "对，数学界经常发生这种事，突然冒出一个非常有天赋的数学家，用一种新技术解开了一道以前没人解得出来的题。"
+    },
+    {
+      "id": 365,
+      "start_sec": 3275,
+      "speaker": "David Kestenbaum",
+      "en": "Is that how you think about it, as if some new kind of particularly genius mathematician has been born and is helping with all these problems?",
+      "zh": "你就是这么看待它的吗？好像某种新型的、特别天才的数学家诞生了，正在帮忙解决所有这些问题？"
+    },
+    {
+      "id": 366,
+      "start_sec": 3284,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yes. This is exactly how I think about it.",
+      "zh": "对，我完全就是这么想的。"
+    },
+    {
+      "id": 367,
+      "start_sec": 3286,
+      "speaker": "David Kestenbaum",
+      "en": "Huh.",
+      "zh": "呵。"
+    },
+    {
+      "id": 368,
+      "start_sec": 3287,
+      "speaker": "Dana Moshkovitz",
+      "en": "Yeah, but the scale is so extraordinary, that it just can do so much so fast that, I mean, it changes everything.",
+      "zh": "但它的规模实在太惊人了，它能这么快做这么多事，我是说，这改变了一切。"
+    },
+    {
+      "id": 369,
+      "start_sec": 3304,
+      "speaker": "David Kestenbaum",
+      "en": "One small consolation-- the model hadn't been able to solve every problem it was given. Not even close, actually. OpenAI says it gave it 4,000 problems.",
+      "zh": "有一个小小的安慰：这个模型并没能解开交给它的每一道题。其实远没有。OpenAI 说一共给了它 4000 道题。"
+    },
+    {
+      "id": 370,
+      "start_sec": 3315,
+      "speaker": "David Kestenbaum",
+      "en": "Depending on how you count, it solved, like, 10% of them. Some people found that reassuring. But also, it wasn't clear how long that was going to last.",
+      "zh": "看你怎么算吧，它大概解开了 10%。有些人觉得这挺让人安心的。但同样，谁也不清楚这种局面还能维持多久。"
+    },
+    {
+      "id": 371,
+      "start_sec": 3325,
+      "speaker": "David Kestenbaum",
+      "en": "What is math going to be like in a year? Dana said to me. What is the world going to be like in a year?",
+      "zh": "Dana 对我说，一年后的数学会是什么样？一年后的世界又会是什么样？"
+    },
+    {
+      "id": 372,
+      "start_sec": 3332,
+      "speaker": "David Kestenbaum",
+      "en": "On that blog, there was this post, just three sentences long, by one mathematician, wishing this could all just be slowed down. Quote, \"No human being should have to respond this quickly. Maybe AI can inspire a slow math movement.",
+      "zh": "在那个博客上，有一位数学家发了篇只有三句话的帖子，希望能让这一切稍微慢下来。引用原话：“没有任何人类应该被迫做出这么快的反应。也许 AI 能催生一场‘慢数学’运动。”"
+    },
+    {
+      "id": 373,
+      "start_sec": 3347,
+      "speaker": "David Kestenbaum",
+      "en": "If I were cleverer, I would write this as a haiku.\" I noticed there he'd added a footnote. I scrolled down.",
+      "zh": "“如果我再聪明一点，我会把这段话写成一首俳句。”我注意到他还在下面加了个脚注。我往下滑了滑。"
+    },
+    {
+      "id": 374,
+      "start_sec": 3355,
+      "speaker": "David Kestenbaum",
+      "en": "It read, \"I could, of course, ask AI to write this as a haiku, but not today.\"",
+      "zh": "上面写着：“我当然可以让 AI 把它写成俳句，但今天不行。”"
+    },
+    {
+      "id": 375,
+      "start_sec": 3372,
+      "speaker": "Tobin Low",
+      "en": "David Kestenbaum is senior editor of our show. Since that batch of papers was released, a mathematician at Anthropic announced something people found even more shocking. Working with an AI model, he had apparently proved the Riemann hypothesis, widely seen as one of the greatest unsolved problems in math.",
+      "zh": "David Kestenbaum 是我们节目的高级编辑。自从那批论文发布以来，Anthropic 的一位数学家又宣布了一件让人更加震惊的事：通过与 AI 模型合作，他似乎证明了黎曼猜想——这被公认为数学界最伟大的未解难题之一。"
+    },
+    {
+      "id": 376,
+      "start_sec": 3389,
+      "speaker": "Tobin Low",
+      "en": "[\"TIP OF MY TONGUE\" BY THE GRASS ROOTS]",
+      "zh": "［《TIP OF MY TONGUE》，The Grass Roots 演唱］"
+    },
+    {
+      "id": 377,
+      "start_sec": 3427,
+      "speaker": "Tobin Low",
+      "en": "Today's show was produced by myself and Ruby Schwartz. The people who put together today's show include Ben Calhoun, Michael Comite, Emmanuel Dzotsi, Cassie Howley, Adriene Lilly, Seth Lind, Andrea Marks, Katherine Rae Mondo, Stowe Nelson, Nadia Reiman, Anthony Roman, Ryan Rumery, Alissa Shipp, Laura Starecheski, Christopher Swetala, Diane Wu. Our managing editor-- Sarah Abdurrahman. Our executive editor-- Emanuele Berry.",
+      "zh": "今天的节目由我和 Ruby Schwartz 共同制作。参与制作今天节目的人员包括：Ben Calhoun、Michael Comite、Emmanuel Dzotsi、Cassie Howley、Adriene Lilly、Seth Lind、Andrea Marks、Katherine Rae Mondo、Stowe Nelson、Nadia Reiman、Anthony Roman、Ryan Rumery、Alissa Shipp、Laura Starecheski、Christopher Swetala、Diane Wu。我们的执行编辑是 Sarah Abdurrahman。执行主编是 Emanuele Berry。"
+    },
+    {
+      "id": 378,
+      "start_sec": 3485,
+      "speaker": "Tobin Low",
+      "en": "This American Life is delivered to public radio stations by PRX, the Public Radio Exchange. Thanks, as always, to our program's co-founder, Mr. Torey Malatia. He's been trying to dress better lately, but he just doesn't know what he's doing.",
+      "zh": "《This American Life》由公共广播交流平台 PRX 向各大公共广播电台传送。一如既往，感谢我们节目的联合创始人 Torey Malatia 先生。他最近一直想穿得更好看点，但就是完全摸不着门道。"
+    },
+    {
+      "id": 379,
+      "start_sec": 3499,
+      "speaker": "Tobin Low",
+      "en": "But the other day, he was like, wait, I've seen Queer Eye. I know what to do.",
+      "zh": "但前几天他突然说：“等等，我看过《粉雄救兵》（Queer Eye）啊。我知道该怎么做了。”"
+    },
+    {
+      "id": 380,
+      "start_sec": 3504,
+      "speaker": "Hugh Ryan",
+      "en": "And I started looking for homosexuals.",
+      "zh": "“然后我开始寻找同性恋。”"
+    },
+    {
+      "id": 381,
+      "start_sec": 3507,
+      "speaker": "Tobin Low",
+      "en": "I'm Tobin Low. We're back next week with more stories of This American Life.",
+      "zh": "我是 Tobin Low。下周同一时间，继续为您带来《This American Life》的更多故事。"
+    },
+    {
+      "id": 382,
+      "start_sec": 3511,
+      "speaker": "Tobin Low",
+      "en": "[\"TIP OF MY TONGUE\" BY THE GRASS ROOTS]",
+      "zh": "［《TIP OF MY TONGUE》，The Grass Roots 演唱］"
+    }
+  ]
+}

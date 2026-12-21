@@ -3,8 +3,25 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-19T05:10:36Z",
+  "updated_at": "2026-12-21T03:45:23Z",
   "episodes": [
+    {
+      "guid": "46276 at https://www.thisamericanlife.org",
+      "title": "904: There’s a Word for That",
+      "pub_date": "2026-12-21T01:00:00Z",
+      "duration_sec": 3528,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/904.mp3",
+      "file": "episodes/46276_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期《This American Life》由客座主持人 Tobin Low 代班主持，以“一词之重（There’s a Word for That）”为母主题，探讨单个词汇乃至海量文本如何在亲密关系、身份认同与前沿科技中引发尴尬、隔阂、救赎或震荡。Prologue 中，制作人 Valerie Kipnis 分享了俄罗斯移民母亲十年来将美发词误说成不雅俚语的爆笑往事，最终却揭晓母亲早已知情并以此逗弄女儿的反转，轻巧引出语言误差的情感张力。Act One 中，华裔喜剧演员 Sabrina Wu 借助专业译员，跨越语言障碍向传统外婆坦白非二元性别身份，在看似未竟的理解中收获了一句饱含深爱的“心疼”。Act Two 里，作家 Hugh Ryan 回溯 1990 年一堂因反同侮辱词引发的荒诞西语课，如何将他推入抑郁深渊，又意外引领他在图书馆发现酷儿历史。Act Three 中，记者 David Kestenbaum 聚焦 OpenAI 发布的 722 篇晦涩数学论文，展现人类数学家面对机器“天书”时的震撼、焦虑与反思。",
+      "key_takeaways_zh": [
+        "Prologue（Tobin Low、Valerie Kipnis）：俄罗斯移民母亲十年来一直把美发“吹造型”误说成尴尬俚语，女儿鼓起勇气纠正后才发现母亲早已将计就计看她们出糗。",
+        "Act One: Grandmother Tongue（Tobin Low）：从小替外婆充当蹩脚翻译的华裔喜剧演员 Sabrina Wu 请来专业口译员，试图向外婆解释自己的非二元性别身份，却在一个中文词里读懂了外婆沉重的爱。",
+        "Act Two: Homo se Dice?（Tobin Low）：1990 年，深柜初中生 Hugh Ryan 惨遭同学羞辱，他敬爱的西语老师却顺势把侮辱性词汇讲成了一整节拉美地理课，这场灾难竟意外成了他探寻酷儿世界的起点。",
+        "Act Three: The Details Are Left Up To The Reader（David Kestenbaum）：OpenAI 一口气放出 722 篇攻克陈年数学难题的论文，但数学家们发现这些机器证明怪诞难懂，甚至必须靠与另一个 AI 对话才能勉强读通。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 382
+    },
     {
       "guid": "46275 at https://www.thisamericanlife.org",
       "title": "903: The Big Blob of Compute",
