@@ -3,7 +3,7 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-21T03:45:23Z",
+  "updated_at": "2026-12-21T11:17:25Z",
   "episodes": [
     {
       "guid": "46276 at https://www.thisamericanlife.org",
@@ -222,6 +222,23 @@
       ],
       "highlights_count": 10,
       "transcript_count": 293
+    },
+    {
+      "guid": "46148 at https://www.thisamericanlife.org",
+      "title": "Ira (Reluctantly) Gives a Graduation Speech",
+      "pub_date": "2026-05-01T04:00:00Z",
+      "duration_sec": 505,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/extra/goucher_bonus_ep_-_free_sample_bounce.mp3",
+      "file": "episodes/46148_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期是《This American Life》会员番外节目的试听片段，由 Ira Glass 围绕“毕业演讲为何注定令人抗拒”展开叙述。Prologue 中，Ira 吐槽 ChatGPT 让本就充斥空洞鸡汤的毕业演讲雪上加霜，并回忆 2012 年如何被前 NPR 上司、时任巴尔的摩 Goucher College 校长 Sanford Unger 说服登台。进入演讲实录后，Ira 直言自己“原则上反对毕业演讲”，随即以三段私人渊源打破套路：前上司的说服力、1931 届校友祖母 Frieda Friedlander 的荣光，以及自己 20 岁时在女校宿舍失去童贞的青涩往事，最后巧妙扣合典礼主题“跨越边界”抖出包袱，用坦诚与幽默颠覆传统励志陈词。",
+      "key_takeaways_zh": [
+        "Prologue｜Ira Glass：吐槽毕业演讲因固定套路与 ChatGPT 介入而愈发充斥空洞鸡汤，除少数经历非凡的演讲者外，这一体裁几乎注定令人煎熬。",
+        "Background｜Ira Glass：回忆 2012 年受前 NPR 上司、Goucher College 校长 Sanford Unger 之邀登台的缘起，并铺垫典礼主题“跨越边界”及祖母 1932 年偶遇希特勒的伏笔。",
+        "Speech Opening｜Ira Glass：登台伊始便直言“原则上反对毕业演讲”，认为毕业生正处在无需激励的辉煌时刻，空洞的套话只会拖延他们拿到文凭。",
+        "Speech Body｜Ira Glass：揭晓自己与母校的三段私人渊源——擅长说服人的前上司、引以为傲的祖母 Frieda，以及 20 岁在校园宿舍失身的私密往事，并借“跨越边界”完成神转折。"
+      ],
+      "highlights_count": 5,
+      "transcript_count": 36
     },
     {
       "guid": "43997 at https://www.thisamericanlife.org",

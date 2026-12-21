@@ -1,0 +1,3277 @@
+{
+  "schema_version": "3.0",
+  "show_id": "sinica",
+  "guid": "gid://art19-episode-locator/V0/k7p0V-gGln4WDVC0P2KnBHysGCla6FlJbLDE3z5u3n0",
+  "title": "The Future, Made in China: Evan Osnos on America's Reckoning",
+  "pub_date": "2026-08-10T16:00:00Z",
+  "duration_sec": 5680,
+  "audio_url": "https://rss.art19.com/episodes/95b30827-04a1-479b-a53e-b537ecfec475.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+  "summary_zh": "本期节目中，Kaiser Kuo 邀请《纽约客》记者 Evan Osnos，围绕其重返北京后的长文“The Future, Made in China”展开对话。两人从北京高度自动化却更趋严密管控的街头观感谈起，剖析小米超级工厂背后表演性与真实产能并存的现实，以及西方舆论在“崩溃论”与“基建崇拜”间的剧烈摇摆。在政策分歧上，Kaiser Kuo 认为芯片出口管制倒逼了中国AI自主突破，Evan Osnos 则指出反事实难以评估，美方削减科研经费等自我削弱才是更大隐忧。对话的核心洞察在于，中美博弈并非单纯的民主与威权之争，而是人文主义与科学主义的较量，两国正从相反路径走向少数技术或政治寡头主导未来的趋同困境。双方还借 Joseph Levenson 的思想史视角，反思美国的“体用”焦虑与后美国秩序的不确定性。",
+  "key_takeaways_zh": [
+    "中国的科技崛起兼具精心编排的展示成分与每76秒下线一辆汽车的真实产能，将其简化为“波将金村”或“不可阻挡的霸主”均属误判。",
+    "海外社交媒体上的“基建崇拜”与“Chinamaxxing”热潮虽折射出美国软实力的下滑，但高度滤镜化的呈现无法替代独立记者深入追问所带来的真实可知性。",
+    "中美竞争的深层本质已超越传统体制之争，演变为人文主义与科学主义的博弈，两国普通民众均面临被北京技术官僚或硅谷科技寡头剥夺未来主导权的困境。",
+    "美国近年的战略被动不仅源于中国追赶，更源于削减科研投入与政治极化等自我伤害；在旧秩序瓦解而新秩序未立的“怪物时代”，任何单向度的未来预测都充满风险。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 264,
+      "title_zh": "重返北京：技术饱和与失落烟火",
+      "summary_zh": "Evan Osnos 分享重返北京的直观感受，指出从当年充满草根梦想的“农民达芬奇”到如今系统化的技术饱和，城市因电动车普及而格外安静、整洁，甚至“比新加坡更像新加坡”。但这种高度有序也带来某种无菌感，令他对往昔胡同里杂乱却孕育创意与喜悦的市井烟火气产生“幻肢痛”般的怀念。",
+      "quote_en": "To quote a friend from Singapore who was in Beijing recently, he said, you know, Beijing now out-Singapores Singapore."
+    },
+    {
+      "start_sec": 686,
+      "title_zh": "小米超级工厂：表演与真实产能",
+      "summary_zh": "围绕小米超级工厂的参观体验，两人探讨如何分辨中国科技叙事中的编排成分与硬核实力。Evan Osnos 指出，工厂参观虽宛如工业版主题乐园，但每76秒下线一辆车的速度及比亚迪从被 Elon Musk 嘲笑到反超的历程表明，观察者必须同时容纳表演性与真实进步两重现实。",
+      "quote_en": "You have to be able to accept that those two things are both happening, both the presentation and the actual progress."
+    },
+    {
+      "start_sec": 1456,
+      "title_zh": "“薛定谔的中国”与系统不透明",
+      "summary_zh": "两人剖析西方舆论在“中国即将崩溃”与“不可阻挡的巨兽”两极间剧烈摇摆的怪象，Evan Osnos 认为这往往是西方透过自身焦虑折射中国的结果。同时他强调，近年来中国数据获取变难、政商高层神秘消失加剧了“可知性”局限，使外界极易陷入认知盲区。",
+      "quote_en": "If that person just disappears into an investigation without any public description of what happened, you know, that contributes to the kind of Schrödinger's black hole problem."
+    },
+    {
+      "start_sec": 1919,
+      "title_zh": "威胁论、基建崇拜与新闻业价值",
+      "summary_zh": "针对美国社会一边充斥安全威胁论、一边在Z世代社交媒体兴起“Chinamaxxing”与基建崇拜的分裂图景，Evan Osnos 认为中国好感度上升部分源于美国软实力衰落。他警告小红书与网红视频仅呈现了被筛选的窄视角，唯有允许独立记者推开“上锁的门”，才能建立深层国际信任。",
+      "quote_en": "If you go to China and you only visit the places that are open to you, if you can only push on the doors that are unlocked to you, if you can only sort of have the encounters that are accessible, then you're not getting the full picture."
+    },
+    {
+      "start_sec": 2607,
+      "title_zh": "美国自伤与芯片出口管制之争",
+      "summary_zh": "两人盘点特朗普时期削减科研经费与“中国行动计划”导致科学家回流等自我削弱，随后就拜登政府的芯片出口管制展开交锋。Kaiser Kuo 认为管制倒逼出 DeepSeek 等高效开源模型，而 Evan Osnos 坚持反事实难以证伪，且早在贸易战启动时中国便已确立科技自力更生路线。",
+      "quote_en": "There is this persistent capability to make more out of less, and that was not extinguished by export controls."
+    },
+    {
+      "start_sec": 3191,
+      "title_zh": "人文与科学主义：寡头主导趋同",
+      "summary_zh": "借用“人类2000”（Mankind 2000）组织的思想遗产，Evan Osnos 提出当今全球最核心的冲突是人文主义与科学主义之争。无论是北京的技术官僚，还是在2025年总统就职典礼台上与权力结盟的硅谷科技寡头，中美正从相反路径走向权力与技术高度集中、普通人丧失主体性的趋同格局。",
+      "quote_en": "That's where I come to see this as less about the U.S. versus China than it is about humanism and scientism."
+    },
+    {
+      "start_sec": 4043,
+      "title_zh": "美国式“自强”与后美国秩序",
+      "summary_zh": "Kaiser Kuo 援引历史学家 Joseph Levenson 的“体用”与“我真之裂”概念，指出美国急于效仿产业政策与政府入股芯片商，却可能在过程中丢掉法治与问责的立国之本。Evan Osnos 则关注美国本土社区新闻复兴及年轻人对AI寡头的警惕（另一个“斯普特尼克时刻”），坦言世界正处于葛兰西所说的“怪物时代”。",
+      "quote_en": "There's another Sputnik moment going on, which is it's not just the United States waking up to the Chinese technological challenge. There's also Americans waking up to the challenge posed by overweening control from a small group of technology powerhouses."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "phantom limb pain",
+      "meaning_zh": "幻肢痛（喻指对已消逝事物的隐约怀念与失落感）",
+      "note_zh": "原为医学术语，指截肢者仍感觉缺失肢体疼痛；Evan Osnos 借此形容自己面对高度整洁有序的新北京时，对昔日嘈杂胡同烟火气的复杂怀旧。",
+      "start_sec": 636
+    },
+    {
+      "term": "Potemkin village",
+      "meaning_zh": "波将金村（徒有其表的形象工程、面子工程）",
+      "note_zh": "源于18世纪俄国大臣波将金为迎合女皇视察搭建假村庄的典故，国际政经报道中常用于质疑经过粉饰、掩盖真实状况的展示性项目。",
+      "start_sec": 848
+    },
+    {
+      "term": "copium",
+      "meaning_zh": "精神鸦片 / 自我安慰剂",
+      "note_zh": "由 cope（应对）与 opium（鸦片）合成的英文网络俚语，Kaiser Kuo 借此讽刺部分西方人士面对中国科技进步时沉溺于自我麻痹的否认心态。",
+      "start_sec": 1090
+    },
+    {
+      "term": "asabiyyah",
+      "meaning_zh": "社会凝聚力 / 群体团结精神",
+      "note_zh": "阿拉伯史学家伊本·赫勒敦提出的核心概念，常用于文明比较与历史社会学讨论，指维系一个国家或群体兴盛的集体向心力与进取心。",
+      "start_sec": 1435
+    },
+    {
+      "term": "infrastructure porn",
+      "meaning_zh": "基建视觉奇观 / 基建崇拜内容",
+      "note_zh": "英语后缀“-porn”常指带来强烈感官愉悦的展示类内容，此处特指海外社交媒体上令受众惊叹的中国高铁、磁悬浮与无人机配送等炫酷基建视频。",
+      "start_sec": 1935
+    },
+    {
+      "term": "hold someone's feet to the fire",
+      "meaning_zh": "紧逼追问 / 迫使对方直面尖锐问题",
+      "note_zh": "地道政治与新闻访谈习语，意为不让受访者回避争议，要求其就敏感议题给出明确表态。",
+      "start_sec": 2863
+    },
+    {
+      "term": "preference falsification",
+      "meaning_zh": "偏好伪装",
+      "note_zh": "经济学家 Timur Kuran 提出的政治社会学术语，指个体因社会或政治压力而在公开场合隐藏真实想法、附和主流意见的现象。",
+      "start_sec": 3626
+    },
+    {
+      "term": "a mug's game",
+      "meaning_zh": "吃力不讨好的傻事 / 徒劳无功的勾当",
+      "note_zh": "偏英式地道习语，指明知胜算极低或毫无意义却仍去尝试的事；Evan Osnos 用其形容对大国长期未来做出斩钉截铁的预测。",
+      "start_sec": 5179
+    }
+  ],
+  "references": [
+    {
+      "title": "Age of Ambition: Chasing Fortune, Truth, and Faith in the New China（《野心时代》）",
+      "creator": "Evan Osnos",
+      "category": "book",
+      "note_zh": "Evan Osnos 荣获美国国家图书奖的代表作，节目中用以对比十多年前中国草根奔涌的个人野心与当下系统化科技浪潮的演变。",
+      "start_sec": 78,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Age_of_Ambition"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/18490568-age-of-ambition"
+        }
+      ]
+    },
+    {
+      "title": "The Future, Made in China",
+      "creator": "Evan Osnos (The New Yorker发表）",
+      "category": "article",
+      "note_zh": "本期节目围绕展开的核心长篇报道，记录了 Evan Osnos 重返北京考察中国科技发展与社会变迁的见闻及对中美未来的深度反思。",
+      "start_sec": 128,
+      "links": []
+    },
+    {
+      "title": "Wildland: The Making of America's Fury",
+      "creator": "Evan Osnos",
+      "category": "book",
+      "note_zh": "Evan Osnos 剖析美国社会撕裂与政治怒火的著作，节目中用以对照美国公开暴露的政治危机与中国相对隐蔽的社会张力。",
+      "start_sec": 1706,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/56269283-wildland"
+        }
+      ]
+    },
+    {
+      "title": "America Against America（《美国反对美国》）",
+      "creator": "王沪宁",
+      "category": "book",
+      "note_zh": "Evan Osnos 借此书说明跨国观察的盲区：作者虽能精准剖析美国的制度骨架，却难以完全捕捉维系其社会运转的韧带与肌理。",
+      "start_sec": 2566,
+      "links": []
+    },
+    {
+      "title": "The Haves and Have-Yachts",
+      "creator": "Evan Osnos",
+      "category": "book",
+      "note_zh": "Evan Osnos 探讨美国超级富豪阶层崛起的新作，节目中借此分析科技与财富寡头的近主权化权力对美国民主自由的侵蚀。",
+      "start_sec": 3898,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/224003226-the-haves-and-have-yachts"
+        }
+      ]
+    },
+    {
+      "title": "The Rise and Fall of the Artificial State",
+      "creator": "Jill Lepore",
+      "category": "book",
+      "note_zh": "Evan Osnos 援引《纽约客》同事 Jill Lepore 即将出版的新书，探讨人工智能对美国民主政治的冲击以及公众对科技失控的警觉。",
+      "start_sec": 4716,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/246856645-the-rise-and-fall-of-the-artificial-state"
+        }
+      ]
+    },
+    {
+      "title": "The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet",
+      "creator": "Yi-Ling Liu",
+      "category": "book",
+      "note_zh": "Evan Osnos 在“薪火相传”环节推荐了该书作者，赞赏她跨越国界探讨人文主义与科学主义张力的敏锐洞察。",
+      "start_sec": 5252,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/232794938-the-wall-dancers"
+        }
+      ]
+    },
+    {
+      "title": "How to Rule the World: An Education in Power at Stanford University",
+      "creator": "Theo Baker",
+      "category": "book",
+      "note_zh": "Evan Osnos 在片尾推荐的新作，由最年轻的波尔克奖得主撰写，揭示斯坦福新一代精英对科技、权力与寡头政治的认知。",
+      "start_sec": 5393,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/How_to_Rule_the_World"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/244970115-how-to-rule-the-world"
+        }
+      ]
+    },
+    {
+      "title": "Butcher's Crossing（《屠夫十字镇》）",
+      "creator": "John Williams",
+      "category": "book",
+      "note_zh": "Kaiser Kuo 在片尾推荐的经典西部小说，盛赞其具备与《斯通纳》（Stoner）同等精湛的造句功力与史诗张力。",
+      "start_sec": 5492,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Butcher%27s_Crossing"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/457228.Butcher_s_Crossing"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/2445579/"
+        }
+      ]
+    },
+    {
+      "title": "True Grit（《大地惊雷》）",
+      "creator": "Charles Portis",
+      "category": "book",
+      "note_zh": "Evan Osnos 在片尾推荐的西部小说名作，极力称赞作者极具玩味价值的对话写作功底。",
+      "start_sec": 5507,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/True_Grit_(novel)"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/169609789-true-grit"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 9,
+      "speaker": "Kaiser Kuo",
+      "en": "Welcome to the Sinica Podcast, a weekly discussion of current affairs in China. In this program, we look at books, ideas, new research, intellectual currents, and cultural trends that can help us better understand what's happening in China's politics, foreign relations, economics, and society.",
+      "zh": "欢迎收听《汉学播客》（Sinica Podcast），这是一档每周探讨中国时事的节目。在本节目中，我们关注书籍、思想、最新研究、知识界思潮与文化趋势，以帮助我们更好地理解中国在政治、外交、经济与社会领域正在发生的变化。"
+    },
+    {
+      "id": 2,
+      "start_sec": 24,
+      "speaker": "Kaiser Kuo",
+      "en": "Join me each week for in-depth conversations that shed more light and bring less heat to how we think and talk about China. I'm Kaiser Kuo, coming to you from my home in Beijing.",
+      "zh": "欢迎每周收听我们的深度对话，让我们以更理性的视角、更少的情绪化争论来思考和谈论中国。我是 Kaiser Kuo，在北京的家中为您主持节目。"
+    },
+    {
+      "id": 3,
+      "start_sec": 57,
+      "speaker": "Kaiser Kuo",
+      "en": "Today on Sinica, I am delighted to welcome back Evan Osnos of The New Yorker. Evan, as many of you know, was in Beijing for a good stretch during that oft-nostalgized golden age in the capital as a correspondent first for the Chicago Tribune from 2005 and then after 2008 for The New Yorker until he headed back to the States in 2013, I believe.",
+      "zh": "今天做客《汉学播客》的，是我非常高兴再次请到的《纽约客》记者 Evan Osnos。正如许多听众熟知的，Evan 曾在北京常驻了相当长一段时间，经历了人们常怀念的那段“黄金时代”。他先是从2005年起担任《芝加哥论坛报》驻京记者，2008年后转任《纽约客》驻华记者，直到大约2013年才返回美国。"
+    },
+    {
+      "id": 4,
+      "start_sec": 78,
+      "speaker": "Kaiser Kuo",
+      "en": "He's the author of the outstanding Age of Ambition, which won the National Book Award in 2014 and was a Pulitzer Prize finalist the following year. He's since written a couple of books, Wildland: The Making of America's Fury, which is just a fantastic one, and The Haves and Have-Yachts, which I have yet to read, but I'm really looking forward to.",
+      "zh": "他著有杰出的《野心时代》（Age of Ambition），该书于2014年荣获美国国家图书奖，并于次年入围普利策奖决赛。此后他又撰写了几部著作，包括精彩绝伦的《荒野之地：美国愤怒的制造》（Wildland: The Making of America's Fury），以及我虽尚未拜读但非常期待的《富豪与游艇》（The Haves and Have-Yachts）。"
+    },
+    {
+      "id": 5,
+      "start_sec": 98,
+      "speaker": "Kaiser Kuo",
+      "en": "In addition, of course, to dozens and dozens of widely read profiles on important American political figures mostly named Joe—Joe Manchin, Joe Biden.",
+      "zh": "当然，他还撰写了数十篇广为流传的人物特写，聚焦于美国重要政治人物，而且大多都叫 Joe——比如 Joe Manchin 和 Joe Biden。"
+    },
+    {
+      "id": 6,
+      "start_sec": 106,
+      "speaker": "Kaiser Kuo",
+      "en": "Earlier this month, Evan published a marvelous essay chronicling a recent tech-focused trip back to China, his old stomping ground, where he spoke with people ranging from grandees of the Chinese tech scene like Lee Kai-fu to delivery drivers, visited all manner of tech companies, and of course, just sort of pounded the pavement and checked out his old digs.",
+      "zh": "本月早些时候，Evan 发表了一篇精彩的长文，记录了他近期重返中国这片昔日故地的科技主题之行。此行中，他采访了从李开复等中国科技界大佬到外卖骑手在内的各界人士，走访了形形色色的科技公司，当然也少不了走街串巷，重温旧地。"
+    },
+    {
+      "id": 7,
+      "start_sec": 128,
+      "speaker": "Kaiser Kuo",
+      "en": "The essay is called The Future, Made in China, and if you've not had a chance to read it yet, do hit pause and take, you know, 40, 45 minutes to do so, and then come back.",
+      "zh": "这篇文章题为《未来，中国制造》（The Future, Made in China）。如果您还没有机会阅读，不妨先按下暂停键，花个四十五分钟读完它，然后再回来继续收听。"
+    },
+    {
+      "id": 8,
+      "start_sec": 139,
+      "speaker": "Kaiser Kuo",
+      "en": "Anyway, this was, as I hope you'll know now, far more than just another breathless account of China's mind-blowing advances in robotics and electric vehicles and yada yada of the sort that, you know, we're so used to seeing these days.",
+      "zh": "无论如何，正如我希望各位现在已经了解到的，这篇文章绝不仅仅是又一篇令人屏息地赞叹中国在机器人、电动车等领域惊人进步的常规报道——这类报道如今我们已经司空见惯了。"
+    },
+    {
+      "id": 9,
+      "start_sec": 152,
+      "speaker": "Kaiser Kuo",
+      "en": "It's actually a meditation, I think, on what China's technological ascent means for the United States, for the way both societies are organized, and really for the rest of us whose futures increasingly seem to be wagered by two small circles of powerful men in Beijing and Washington.",
+      "zh": "我认为，这实际上是一场深刻的沉思，探讨了中国的技术崛起对美国、对中美两国社会的组织方式，乃至对我们其余所有人意味着什么——我们的未来似乎正越来越多地被北京和华盛顿的两个权贵小圈子当作赌注。"
+    },
+    {
+      "id": 10,
+      "start_sec": 171,
+      "speaker": "Kaiser Kuo",
+      "en": "It's reported with the eye and written with the grace that made Age of Ambition so indispensable. He joins us from D.C., and Evan, welcome back to Sinica.",
+      "zh": "这篇文章兼具《野心时代》当年之所以不可或缺的敏锐洞察与优雅文笔。他此刻正在华盛顿特区与我们连线。Evan，欢迎回到《汉学播客》。"
+    },
+    {
+      "id": 11,
+      "start_sec": 181,
+      "speaker": "Evan Osnos",
+      "en": "Thank you very much, Kaiser. It's always great to be with you.",
+      "zh": "非常感谢，Kaiser。能和你交流总是非常愉快。"
+    },
+    {
+      "id": 12,
+      "start_sec": 184,
+      "speaker": "Kaiser Kuo",
+      "en": "Evan, you lived in Beijing—I think I have those dates right, right? 2005 to 2013? Yeah, yeah, yeah. And Age of Ambition was, I think, in many ways a book about individual aspiration, about, you know, people hurtling themselves at the future with an optimism that kind of bordered on recklessness.",
+      "zh": "Evan，你当年在北京生活——我想我没记错时间吧，2005年到2013年？没错。我觉得《野心时代》在很多方面是一部关于个人抱负的书，讲述了人们如何怀着一种近乎鲁莽的乐观主义，奋不顾身地奔向未来。"
+    },
+    {
+      "id": 13,
+      "start_sec": 204,
+      "speaker": "Kaiser Kuo",
+      "en": "I think it captured the zeitgeist of that time when we were both living in China, the good and the bad of those years, which, again, I mean, we both experienced that very much at firsthand, and it was just such a true account.",
+      "zh": "我认为它精准地捕捉了我们当时共同生活在中国的那个时代精神，记录了那些年里的美好与糟粕。我们俩都曾亲身经历过那一切，而你的记述是如此真实。"
+    },
+    {
+      "id": 14,
+      "start_sec": 220,
+      "speaker": "Kaiser Kuo",
+      "en": "Now you return and you find a city that's quieter, it's richer certainly, it's more convenient and more automated. I'm always sort of impressed at how seamless the whole kind of digital experience is, but it's also more surveilled.",
+      "zh": "如今你重返北京，发现这座城市变得更安静了，无疑也更富裕了，更便利，也更自动化了。我总是惊叹于这里整体的数字化体验是如此无缝衔接，但与此同时，它也处于更严密的监控之下。"
+    },
+    {
+      "id": 15,
+      "start_sec": 236,
+      "speaker": "Evan Osnos",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 16,
+      "start_sec": 237,
+      "speaker": "Kaiser Kuo",
+      "en": "In some sense sadder. I would hesitate to generalize on that sadder bit, but before we get into any of the geopolitics or too much of the tech stuff, I just really want to get a sense from you how it felt just at a personal level, you know, to walk those streets again.",
+      "zh": "在某种意义上也更令人感到一丝忧伤。对于“更忧伤”这一点我不敢贸然以偏概全，但在我们深入探讨地缘政治或过多科技话题之前，我真的很想听听你个人最直观的感受——再次漫步在那些街道上是什么感觉？"
+    },
+    {
+      "id": 17,
+      "start_sec": 253,
+      "speaker": "Kaiser Kuo",
+      "en": "Where did your old instincts as a resident really serve you well, and where did they maybe even mislead you or set up false expectations?",
+      "zh": "你作为老居民的直觉在哪些地方派上了大用场，又在哪些地方可能误导了你，或者让你产生了错误的预期？"
+    },
+    {
+      "id": 18,
+      "start_sec": 264,
+      "speaker": "Evan Osnos",
+      "en": "Well, it's—this is not, you know, certainly not the first time I've been back, and I tend to come back every couple of years and try to get my arms around what the latest mood is like.",
+      "zh": "嗯，这当然不是我第一次回去了，我通常会每隔几年就回去一趟，试图把握当地最新的社会氛围。"
+    },
+    {
+      "id": 19,
+      "start_sec": 277,
+      "speaker": "Evan Osnos",
+      "en": "And I think you captured it well in the sense that one of the things that you are really struck by right now is the fact that there is a feeling of kind of technological saturation. It just is everywhere.",
+      "zh": "我觉得你概括得很准确，因为你现在最直观、最震撼的感受之一，就是一种“技术饱和感”，它简直无处不在。"
+    },
+    {
+      "id": 20,
+      "start_sec": 293,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah.",
+      "zh": "是啊，是啊。"
+    },
+    {
+      "id": 21,
+      "start_sec": 294,
+      "speaker": "Evan Osnos",
+      "en": "And you know, you're kind of—remember Age of Ambition, it's in that book, one of the little tiny",
+      "zh": "而且你知道，你还记得《野心时代》吗？在那本书里，有一个微小的……"
+    },
+    {
+      "id": 22,
+      "start_sec": 301,
+      "speaker": "Evan Osnos",
+      "en": "themes that I think probably a lot of readers read right by, but if you were a China person, if you'd spent a lot of time in China, people often would bring this up, which was this pattern of people out in the countryside building things, sometimes wild things, and they were known as the peasant Da Vincis. That's what",
+      "zh": "……主题，我觉得很多读者可能一扫而过，但如果你是个“中国通”，如果你在中国待过很长时间，人们经常会提起这件事——那就是农村里的人自己造东西，有时甚至是非常狂野的东西，他们被称为“农民达·芬奇”。这就是……"
+    },
+    {
+      "id": 23,
+      "start_sec": 323,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah. The submarine guy, the flying machines guys, or whatever.",
+      "zh": "对对对。造潜艇的那个哥们，还有造飞行器的那些人，诸如此类。"
+    },
+    {
+      "id": 24,
+      "start_sec": 327,
+      "speaker": "Evan Osnos",
+      "en": "Exactly. Yeah, you know, so yeah, it'd be somebody in a village far from the sea who decided that really his life's destiny was to build the world's most perfect wooden submarine or something like that.",
+      "zh": "没错。是的，就是某个住在离海很远的村子里的人，认定自己一生的使命就是造出世界上最完美的木制潜艇之类的东西。"
+    },
+    {
+      "id": 25,
+      "start_sec": 339,
+      "speaker": "Evan Osnos",
+      "en": "And there was something about them that, you know, there's a reason why these became kind of these iconic objects, because they represented this slightly madcap sense of ambition, to use the relevant word.",
+      "zh": "他们身上有一种特质，你知道，这些东西之所以会成为某种标志性的物件，是有原因的，因为它们代表了一种略带狂想的“野心”（用这个贴切的词来说）。"
+    },
+    {
+      "id": 26,
+      "start_sec": 354,
+      "speaker": "Evan Osnos",
+      "en": "But what it really, for me at least, seemed to capture was this idea of this constant upward thrust of getting out of whatever condition one is in at the time.",
+      "zh": "但至少对我来说，它真正捕捉到的，是一种持续向上的冲劲，想要摆脱自己当时所处的任何境遇。"
+    },
+    {
+      "id": 27,
+      "start_sec": 367,
+      "speaker": "Evan Osnos",
+      "en": "And that was interesting on a microscopic level with individual lives, and then you could also scope that outward and say, okay, there's something meaningful there for the country at large.",
+      "zh": "这在个体生命的微观层面上很有意思，同时你也可以把视野放大，发现这对整个国家而言也蕴含着某种深意。"
+    },
+    {
+      "id": 28,
+      "start_sec": 380,
+      "speaker": "Evan Osnos",
+      "en": "And so I've always been kind of interested in the traces of that instinct, because it comes and goes, and it can get choked off or extinguished at times when the mood gets more restrictive and constrictive.",
+      "zh": "所以我一直对这种本能的蛛丝马迹很感兴趣，因为它时隐时现，当社会氛围变得更加严厉和收紧时，它有时会被扼杀或熄灭。"
+    },
+    {
+      "id": 29,
+      "start_sec": 396,
+      "speaker": "Evan Osnos",
+      "en": "And then there are times when it also you can start to see, oh, well, it feels like that instinct is now awakened again.",
+      "zh": "而有时你又会开始看到，哦，感觉那种本能现在又被唤醒了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 404,
+      "speaker": "Evan Osnos",
+      "en": "I think now, the thing that felt different to me on this trip particularly was the sense that these innovative instincts are operating on this kind of systemic level.",
+      "zh": "我觉得这次旅行中让我感到尤为不同的一点是，这些创新本能似乎正在一种系统性的层面上运作。"
+    },
+    {
+      "id": 31,
+      "start_sec": 419,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah.",
+      "zh": "是啊，是啊。"
+    },
+    {
+      "id": 32,
+      "start_sec": 421,
+      "speaker": "Evan Osnos",
+      "en": "And that's both, you know, kind of it can be quite astonishing to see, and we'll talk about some of the kind of ways that I saw it. And then, but it's also a little bit, it's unnerving also, because the power of really extraordinary technology in the hands of any government is very different than in the hands of an individual.",
+      "zh": "这既让人觉得相当震撼——我们待会儿会聊聊我所见到的种种体现——但同时也有点令人不安，因为真正强大的技术掌握在任何政府手中，与掌握在个人手中是截然不同的。"
+    },
+    {
+      "id": 33,
+      "start_sec": 447,
+      "speaker": "Evan Osnos",
+      "en": "And if I've come to know one thing about technology, having sort of now lived in the US during the last 12 years when technology has become this enormous political fact, is that a piece of technology reflects the values of the person at the controls.",
+      "zh": "过去12年我住在美国，见证了科技如何成为一个巨大的政治现实。如果说我对科技有了一点认知，那就是：一项技术折射出的是掌舵者的价值观。"
+    },
+    {
+      "id": 34,
+      "start_sec": 466,
+      "speaker": "Evan Osnos",
+      "en": "And so you have to understand what those values are, what is the moral vision, and so that's where it becomes interesting on a geopolitical level too.",
+      "zh": "因此你必须去理解这些价值观是什么，它的道德愿景是什么，而这也正是它在政治地缘层面上变得耐人寻味的地方。"
+    },
+    {
+      "id": 35,
+      "start_sec": 477,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, so let's leave aside the sort of technology. I mean, you're certainly correct in your observation, it certainly accords with mine. But what about just sort of at the street level, tech aside?",
+      "zh": "好，那我们先暂且撇开技术不谈。我是说，你的观察无疑是准确的，也完全符合我的感受。但如果抛开技术，单就街头巷尾的日常层面而言呢？"
+    },
+    {
+      "id": 36,
+      "start_sec": 491,
+      "speaker": "Kaiser Kuo",
+      "en": "You were again in the familiar old hutongs and seeing the old sites. Just sort of more personally, how did things strike you?",
+      "zh": "你又回到了那些熟悉的胡同，看到了那些老地方。从更私人的角度来说，一切给你留下了怎样的印象？"
+    },
+    {
+      "id": 37,
+      "start_sec": 501,
+      "speaker": "Evan Osnos",
+      "en": "Well, for one thing, it's a much quieter place now, on multiple levels, meaning both literally because of electric vehicles. And I keep waiting for that change to also become visible in places like Ho Chi Minh City, but it hasn't yet, I think.",
+      "zh": "嗯，首先，现在那儿安静多了，是从多个层面上讲的。字面意义上是因为电动汽车的普及。我一直在等这种变化也在胡志明市之类的地方显现，但我想目前还没有。"
+    },
+    {
+      "id": 38,
+      "start_sec": 521,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. I really, really hope they replace all those damn motorcycles with scooters, I mean the electric scooters. Although they present their own dangers. I mean, how often have you been hit by one now just because you don't hear it, right?",
+      "zh": "是啊是啊。我真的非常希望他们能把那些该死的摩托车全都换成电动滑板车或电动车。虽然它们也有自己的安全隐患。我是说，你现在有多少次差点被撞到，纯粹是因为根本听不见声音，对吧？"
+    },
+    {
+      "id": 39,
+      "start_sec": 531,
+      "speaker": "Evan Osnos",
+      "en": "Totally. Well, I had this moment. I mean, so I'd been, just to give you another kind of street-level moment, I'd been having a series of a lot of interviews, kind of, you know, going to factories and, you know, sitting in front of computers with people and that kind of thing.",
+      "zh": "完全同意。我就遇到过这种事。为了再给你举个街头层面的例子，当时我连续做了很多采访，去工厂啊，跟人一起坐在电脑前啊之类的。"
+    },
+    {
+      "id": 40,
+      "start_sec": 546,
+      "speaker": "Evan Osnos",
+      "en": "And so finally I was just like desperate for fresh air, and the weather broke after a kind of overcast few days, and I got on a ride-share bike and just was like having the time of my life just like pedaling in the bike lane.",
+      "zh": "所以最后我简直迫不及待想呼吸点新鲜空气。阴沉了几天后天气终于放晴，我扫了辆共享单车，在自行车道上踩着踏板，感觉简直爽翻了。"
+    },
+    {
+      "id": 41,
+      "start_sec": 561,
+      "speaker": "Evan Osnos",
+      "en": "And sure enough, like nearly shuffled off this mortal coil by colliding with a guy going, you know, he was going probably the right way on a delivery bike and I was going probably the wrong way.",
+      "zh": "结果不出所料，我差点就一命呜呼了——差点撞上一个骑外卖车的小哥，他大概是按正确方向骑的，而我大概是逆行了。"
+    },
+    {
+      "id": 42,
+      "start_sec": 574,
+      "speaker": "Evan Osnos",
+      "en": "But in any event, I decided if there was a way to go out, that might be it. But I think, look, I'm being also kind of elliptical. Here's my feeling was that",
+      "zh": "不过无论如何，我当时心想，如果非要选一种谢幕方式，这倒也算一种。但我觉得，你看，我说话也有点拐弯抹角了。我真实的感受是……"
+    },
+    {
+      "id": 43,
+      "start_sec": 587,
+      "speaker": "Evan Osnos",
+      "en": "To quote a friend from Singapore who was in Beijing recently, he said, you know, Beijing now out-Singapores Singapore. And he means that in all senses of the word.",
+      "zh": "引用一位最近刚去过北京的新加坡朋友的话，他说，你知道，北京现在比新加坡还像新加坡。而且他这话是在所有意义上说的。"
+    },
+    {
+      "id": 44,
+      "start_sec": 599,
+      "speaker": "Evan Osnos",
+      "en": "In many ways it's obviously cleaner and more organized and more systematized. And at the same time it has that slightly sterile feeling, and that feels like a loss at some moments.",
+      "zh": "在很多方面，它显然更干净、更有序、更系统化。但与此同时，它也有那种略显乏味、缺乏生机的感觉，有时让人觉得是一种失落。"
+    },
+    {
+      "id": 45,
+      "start_sec": 614,
+      "speaker": "Evan Osnos",
+      "en": "I don't want to generalize because in a city you've got enormous new excitement when you go into a place. I mean, I had the same experience that a lot of people had.",
+      "zh": "我不想一概而论，因为在这座城市里，当你走进一个地方时，也会有巨大的新鲜感。我的意思是，我和很多人有一样的经历。"
+    },
+    {
+      "id": 46,
+      "start_sec": 627,
+      "speaker": "Evan Osnos",
+      "en": "I went and sat inside a car and wondered if I should buy a car that would project a drive-in movie on the wall in front of me, and I can't buy that in the United States.",
+      "zh": "我坐进一辆车里，琢磨着要不要买一辆能在前面墙上投射露天电影的车，这在美国可买不到。"
+    },
+    {
+      "id": 47,
+      "start_sec": 636,
+      "speaker": "Evan Osnos",
+      "en": "On the other hand, I do feel a little bit like phantom limb pain, feeling the loss of that hutong cacophony and all that came with that.",
+      "zh": "另一方面，我确实感到一点像幻肢痛一样的东西，怀念那种胡同里的喧嚣以及与之伴随的一切。"
+    },
+    {
+      "id": 48,
+      "start_sec": 649,
+      "speaker": "Evan Osnos",
+      "en": "Look, you and I have known each other a very long time and we can go through the reasons why one should not...",
+      "zh": "你看，你我认识很久了，我们可以把所有不应该……的理由都过一遍。"
+    },
+    {
+      "id": 49,
+      "start_sec": 656,
+      "speaker": "Kaiser Kuo",
+      "en": "Nostalgize the grimy, right?",
+      "zh": "怀念脏乱差，对吧？"
+    },
+    {
+      "id": 50,
+      "start_sec": 658,
+      "speaker": "Evan Osnos",
+      "en": "Exactly, nostalgize poverty or the grimy. But it is also true that you need a certain amount of messiness in order to create human combinations and new ideas and the unpredictable quality that we call joy.",
+      "zh": "没错，怀念贫穷或脏乱。但同样真实的是，你需要一定程度的混乱，才能创造出人际碰撞、新想法以及那种我们称之为快乐的不可预测性。"
+    },
+    {
+      "id": 51,
+      "start_sec": 675,
+      "speaker": "Evan Osnos",
+      "en": "And so that's my rough attempt to try to fashion this big giant piece of clay into one or two observations.",
+      "zh": "所以这就是我试图把这块巨大的黏土揉捏成一两个观察的粗略尝试。"
+    },
+    {
+      "id": 52,
+      "start_sec": 686,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. So I mean, you were very admirably candid that your visit to the Xiaomi Hyperfactory was in part a performance staged for you.",
+      "zh": "是啊。我的意思是，你非常值得称赞地坦率指出，你参观小米超级工厂在某种程度上是一场为你上演的表演。"
+    },
+    {
+      "id": 53,
+      "start_sec": 697,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, they do this thing kind of as a business now. The robots were actually installed for adjustments while the guide kept up the whole patter to kind of keep you paying no attention to what's going on back there.",
+      "zh": "我是说，他们现在把这当成一门生意来做。机器人其实是为了调试而安装的，而导游一直在那儿滔滔不绝，好让你不去注意后面到底在发生什么。"
+    },
+    {
+      "id": 54,
+      "start_sec": 708,
+      "speaker": "Kaiser Kuo",
+      "en": "The whole thing is a kind of tech tourist attraction with a Willy Wonka golden ticket lottery thing even going on. You have to actually put in, you get the golden ticket in your chocolate bar or whatever, and then you get to visit the Xiaomi Hyperfactory.",
+      "zh": "整个事情就像一个科技旅游景点，甚至还有类似Willy Wonka金奖券抽奖那样的机制。你得先申请，就像在巧克力棒里抽中金奖券一样，然后才能参观小米超级工厂。"
+    },
+    {
+      "id": 55,
+      "start_sec": 722,
+      "speaker": "Kaiser Kuo",
+      "en": "You quote Rush Doshi, who was a Biden-era NSC China director. He's very hawkish on China, he's not shy about that, especially when it comes to tech.",
+      "zh": "你引用了Biden时期国家安全委员会中国事务主任Rush Doshi的话。他对华非常鹰派，而且毫不掩饰，尤其是在科技问题上。"
+    },
+    {
+      "id": 56,
+      "start_sec": 731,
+      "speaker": "Kaiser Kuo",
+      "en": "He's saying China has two messages to the world: one, we are inevitable, and secondly, don't worry.",
+      "zh": "他说中国向世界传达了两个信息：第一，我们是不可避免的；第二，别担心。"
+    },
+    {
+      "id": 57,
+      "start_sec": 739,
+      "speaker": "Kaiser Kuo",
+      "en": "As a reporter, how do you calibrate between the choreography that you see, which is rather obvious, the kind of Potemkin elements of it, and the reality?",
+      "zh": "作为一名记者，你如何权衡你所看到的明显经过编排的场面——那种“波将金村”式的元素——与现实之间的差异？"
+    },
+    {
+      "id": 58,
+      "start_sec": 748,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, you got Jim Farley of Ford. The guy is not exactly a naive, but he goes there and he comes back saying the whole experience was humbling, they're coming for us, we're doomed.",
+      "zh": "我是说，像福特的Jim Farley，这人可不是什么天真的人，但他去了一趟回来却说整个经历让人感到谦卑，他们冲着我们来了，我们完了。"
+    },
+    {
+      "id": 59,
+      "start_sec": 758,
+      "speaker": "Kaiser Kuo",
+      "en": "How much of the awe and the terror is warranted and how much of it is just sort of we're just hyperventilating?",
+      "zh": "这种敬畏和恐惧有多少是有道理的，有多少只是我们在过度焦虑、大惊小怪？"
+    },
+    {
+      "id": 60,
+      "start_sec": 767,
+      "speaker": "Evan Osnos",
+      "en": "Well, that quote, and you're right to zero in on it—Rush Doshi's observation that in his view China's message is we are inevitable and don't worry—struck me partly because that's also the message in a way that Silicon Valley presents, which is we are inevitable and don't worry.",
+      "zh": "嗯，那句话——你聚焦在这上面非常对——Rush Doshi的观察认为中国的信息是“我们是不可避免的”和“别担心”，这打动了我，部分原因在于这在某种程度上也是硅谷传达的信息：我们是不可避免的，别担心。"
+    },
+    {
+      "id": 61,
+      "start_sec": 789,
+      "speaker": "Evan Osnos",
+      "en": "So that begins to give you a sense of how I saw that idea as important. I think that part of what this article was about for me—and I will address your direct question—was as much about China and the US as it is about humanism and scientism, which exists in both places.",
+      "zh": "所以这开始让你明白我为什么觉得这个想法很重要。我认为这篇文章对我来说——我也会回答你的直接问题——不仅关乎中美，也同样关乎存在于两地的人文主义和唯科学主义。"
+    },
+    {
+      "id": 62,
+      "start_sec": 819,
+      "speaker": "Evan Osnos",
+      "en": "And the proportions of how much do we put faith in our machines and how much do we put faith in our minds. And each country is contending with this.",
+      "zh": "以及我们在多大程度上信任我们的机器，在多大程度上信任我们的头脑。每个国家都在面对这个问题。"
+    },
+    {
+      "id": 63,
+      "start_sec": 833,
+      "speaker": "Evan Osnos",
+      "en": "And then of course on the observational level, yes, you're absolutely right that I was coming in saying, okay, here is my humble mission: to try to identify and sort out how much is hype from what's real.",
+      "zh": "当然，在观察层面上，是的，你说得完全对，我带着一个谦卑的使命去那里：试图识别并理清到底有多少是炒作，有多少是真实的。"
+    },
+    {
+      "id": 64,
+      "start_sec": 848,
+      "speaker": "Evan Osnos",
+      "en": "And what I concluded was these are both present. And the big mistake is when people try to go and say, okay, I'm declaring China to be clearly the superpower of the technological future, or they go and they say it's all bunk, it's a Potemkin village.",
+      "zh": "我的结论是这两者同时存在。最大的错误是人们试图下结论说，好吧，我宣布中国显然是未来科技的超级大国，或者说这全是胡说八道，是个“波将金村”。"
+    },
+    {
+      "id": 65,
+      "start_sec": 867,
+      "speaker": "Evan Osnos",
+      "en": "It's like nonsense. You can't go to the United States and come up with a simple one-liner either. In some ways this is why I'm so lucky to have 10,000 words to be able to tell a story, because I can include a lot of these twists and turns along the way.",
+      "zh": "这简直是无稽之谈。你也不能去美国然后得出一个简单的结论。在某种程度上，这就是为什么我很幸运能有一万字的篇幅来讲述一个故事，因为我可以囊括这一路上的许多曲折。"
+    },
+    {
+      "id": 66,
+      "start_sec": 883,
+      "speaker": "Evan Osnos",
+      "en": "And so it's harder when you're in a more confined format. But when I go to a place like the Xiaomi Hyperfactory, it is, as you say and I describe in the piece, you have this feeling of being...",
+      "zh": "所以在篇幅受限的情况下会更难。但当我去小米超级工厂这样的地方时，正如你所说以及我在文章中描述的那样，你会有一种置身于……的感觉。"
+    },
+    {
+      "id": 67,
+      "start_sec": 896,
+      "speaker": "Evan Osnos",
+      "en": "walked through a kind of industrial Epcot center, and at the same time, it is churning out a car, according to the company, every 76 seconds. So when Jim Farley says, \"This is the most humbling thing I've ever seen,\" talking about China's automotive progress, you have to be able to accept that those two things are both happening, both the presentation and the actual progress.",
+      "zh": "仿佛穿过一个工业版的未来世界（Epcot），但与此同时，据该公司称，它每76秒就能生产出一辆汽车。因此，当Jim Farley谈到中国汽车工业的进步时说“这是我见过的最令人感到谦卑的事情”，你必须能够接受这两件事正在同时发生：既有精心的展示，也有实实在在的进步。"
+    },
+    {
+      "id": 68,
+      "start_sec": 922,
+      "speaker": "Evan Osnos",
+      "en": "And it's worth putting it in context with the fact that there is that immortal clip of Elon Musk back in about 2011 being asked about BYD. And an interviewer said, \"What do you think?\" And he laughed, and he said, you know, \"Have you seen their car?\"",
+      "zh": "值得将其放在这样一个背景下看待：大约在2011年，有一段流传甚广的片段，当时Elon Musk被问及比亚迪。一位采访者问他“你怎么看？”，他笑了，然后说：“你见过他们的车吗？”"
+    },
+    {
+      "id": 69,
+      "start_sec": 941,
+      "speaker": "Kaiser Kuo",
+      "en": "Right.",
+      "zh": "没错。"
+    },
+    {
+      "id": 70,
+      "start_sec": 942,
+      "speaker": "Evan Osnos",
+      "en": "And I went back and I was looking at the car they made in 2011, and it really was this kind of like sad little boxy sedan. It's funny, I had written about electric vehicles in China in sort of around that period, it was like 2010, 2011. I'd started to follow an electric vehicle maker, and that company never succeeded, but BYD was just coming on the scene.",
+      "zh": "我回头去看了看他们2011年造的车，那确实是一辆看起来有点寒酸的方盒子小轿车。有趣的是，我大约在2010年、2011年那段时间写过关于中国电动汽车的文章。我当时开始关注一家电动汽车制造商，那家公司后来没能成功，但比亚迪当时才刚刚崭露头角。"
+    },
+    {
+      "id": 71,
+      "start_sec": 966,
+      "speaker": "Evan Osnos",
+      "en": "And it was easy at the time to say, \"Oh, you know, actually I think Tesla is really going to dominate because they have this enormous head start, this volcanic ambition, they've got this kind of wild character at the helm and all this other stuff.\"",
+      "zh": "当时很容易得出这样的结论：“哦，其实我认为特斯拉真的会占据主导地位，因为他们拥有巨大的先发优势、火山般的雄心壮志，而且掌舵人还是这样一个狂野不羁的人物等等。”"
+    },
+    {
+      "id": 72,
+      "start_sec": 982,
+      "speaker": "Evan Osnos",
+      "en": "But what you have to keep in mind is that the slow, steady boring of holes does ultimately produce things, and over time, it's not as if BYD was holding back. They were continuing to build and to grow, and that gets you to the present.",
+      "zh": "但你必须记住，水滴石穿、稳扎稳打最终是会出成果的，而且随着时间的推移，比亚迪并没有停滞不前。他们在不断建设和成长，这才有了今天的结果。"
+    },
+    {
+      "id": 73,
+      "start_sec": 1001,
+      "speaker": "Evan Osnos",
+      "en": "So, in some ways the big mistake sometimes that I think people can make is they look at China at any moment in time, whether it was the golden age, as you mentioned earlier, or it's now, and say, \"Okay, that's China.\" And the answer is no, no, it's a dynamic condition and it will never be the same place.",
+      "zh": "所以，在某种程度上，我认为人们有时会犯的一个大错误是，他们看着某个特定时刻的中国——无论是你前面提到的“黄金时代”，还是现在——然后说：“好吧，这就是中国。”而答案是，不，不，这是一种动态的状况，它永远不会一成不变。"
+    },
+    {
+      "id": 74,
+      "start_sec": 1024,
+      "speaker": "Kaiser Kuo",
+      "en": "The one thing that never changes is that it changes a lot and very, very fast. Right, right, right.",
+      "zh": "唯一不变的就是它在剧烈且非常迅速地变化着。对，对，对。"
+    },
+    {
+      "id": 75,
+      "start_sec": 1029,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, you were an early proponent of electric vehicles riding around Beijing on your Xiao Guiwang back in the day.",
+      "zh": "是的，你当年骑着你的“小龟王”电动车在北京四处跑，算得上是电动车的早期拥趸了。"
+    },
+    {
+      "id": 76,
+      "start_sec": 1037,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, that's right.",
+      "zh": "是的，没错。"
+    },
+    {
+      "id": 77,
+      "start_sec": 1038,
+      "speaker": "Kaiser Kuo",
+      "en": "I seem to remember this line—I mean, it stuck in my head for some reason—about how arriving at a meeting, you know, on your electric bike with a sort of soupçon of sanctimony having...",
+      "zh": "我好像还记得这句话——不知为什么一直印在我脑海里——说的是骑着电动车去开会，带着一丝自以为是的道德优越感……"
+    },
+    {
+      "id": 78,
+      "start_sec": 1048,
+      "speaker": "Evan Osnos",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 79,
+      "start_sec": 1049,
+      "speaker": "Kaiser Kuo",
+      "en": "Anyway, yeah, I am still riding them, yeah.",
+      "zh": "总之，是的，我现在还在骑，对。"
+    },
+    {
+      "id": 80,
+      "start_sec": 1053,
+      "speaker": "Evan Osnos",
+      "en": "Nice.",
+      "zh": "不错。"
+    },
+    {
+      "id": 81,
+      "start_sec": 1054,
+      "speaker": "Kaiser Kuo",
+      "en": "They've gotten so much better now, my god. I mean, mine will go like 200 kilometers on a charge now and it'll haul at like 58 kilometers an hour, which is very unsafe and I don't tend to do that, but yeah, I mean...",
+      "zh": "天哪，现在的电动车比以前好太多了。我那辆充一次电能跑200公里，最高时速能飙到58公里，当然这很不安全，我一般不这么骑，不过确实……"
+    },
+    {
+      "id": 82,
+      "start_sec": 1066,
+      "speaker": "Evan Osnos",
+      "en": "Well, I mean, when I was doing it, I had these lead-acid batteries. These things literally weighed like, you know, 30 or 40 pounds, and the chances of them blowing up and incinerating me from the groin up was a high probability. I'm not sure why I accepted that risk, but there we are.",
+      "zh": "嗯，我那时候用的还是铅酸电池。那些东西足足有三四十磅重，而且它们爆炸并把我从胯部以上烧成灰烬的概率相当高。我不知道当时为什么会接受这种风险，但事实就是这样。"
+    },
+    {
+      "id": 83,
+      "start_sec": 1086,
+      "speaker": "Kaiser Kuo",
+      "en": "I'm very glad that you got out of it okay.",
+      "zh": "我很高兴你平安无事地过来了。"
+    },
+    {
+      "id": 84,
+      "start_sec": 1089,
+      "speaker": "Evan Osnos",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1090,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, my sense here is that what you've done with this piece represents part of the reckoning with China that Americans, and I think Westerners in general, but especially Americans, are either now starting to grapple with or are frantically in denial of—some with their heads in the sand and some with their lips wrapped pretty tight around the copium pipe.",
+      "zh": "不过，我的感觉是，你在这篇文章中所做的，代表了美国人——我想也包括西方人整体，但尤其是美国人——现在要么开始正视、要么正在拼命否认的“与中国算总账”的一部分——有些人把头埋在沙子里，有些人则紧紧叼着“精神鸦片”（copium）的烟斗不放。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1112,
+      "speaker": "Kaiser Kuo",
+      "en": "I suspect that there was some deeper intent underlying this piece of yours, some takeaway you were hoping to impart without, you know, being too on the nose. So no dodges, Evan: what was your message for the American reader here? What were you trying to shock them into the recognition of?",
+      "zh": "我猜你这篇文章背后有某种更深层的意图，某种你希望传达但又不想显得太直白的启示。所以别回避了，Evan：你在这里想向美国读者传达什么信息？你试图震撼他们，让他们认识到什么？"
+    },
+    {
+      "id": 87,
+      "start_sec": 1130,
+      "speaker": "Evan Osnos",
+      "en": "I guess I would say that what I want to do is to try to bring people along with observation by observation, rather than making a sort of simple declarative announcement...",
+      "zh": "我想说的是，我想要做的是通过一个又一个的观察来引导读者，而不是发表某种简单的宣言式声明……"
+    },
+    {
+      "id": 88,
+      "start_sec": 1148,
+      "speaker": "Kaiser Kuo",
+      "en": "Thundering from the mountaintop, yeah.",
+      "zh": "站在山顶上振聋发聩地宣示，是吧。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1150,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, that one place is beating the other. That doesn't really suit my way of telling stories. I think, here's the heart of the matter. I mean, I think I have believed for a long time that the US and China are in a sense doomed to coexist, meaning that it's not really an option to build a strategy on the idea that one or the other is going to fail.",
+      "zh": "对，比如宣布一个地方正在击败另一个地方。这不太符合我讲故事的方式。我认为，问题的核心在于此。我的意思是，长期以来我一直认为，美国和中国在某种意义上是“注定共存”的，也就是说，把战略建立在“其中一方将会失败”的想法上，并不是一个真正可行的选择。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1185,
+      "speaker": "Evan Osnos",
+      "en": "And I think, look, right now—and there are people in the United States who have been saying for a long time, \"Oh, we think that China is doomed to collapse,\" and then there are people in Beijing who say, \"I think...\"",
+      "zh": "而且我认为，你看，现在——美国一直有人在说“哦，我们认为中国注定要崩溃”，而北京也有人说“我认为……”"
+    },
+    {
+      "id": 91,
+      "start_sec": 1197,
+      "speaker": "Evan Osnos",
+      "en": "that the United States is now doomed to collapse, or to significantly withdraw. And I find each one of those patterns to be self-punishing, because you tend to overreach, you tend to underestimate the other side, and then you have to recalibrate.",
+      "zh": "美国现在注定要崩溃，或者会大幅收缩。我发现这两种思维模式都是自我惩罚，因为你往往会过度扩张、低估对方，然后不得不重新调整。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1218,
+      "speaker": "Evan Osnos",
+      "en": "And so I've watched over the last decade in the US as we've gone through these swings of saying, okay, you know, China is doomed, and then more recently the ascendant view is actually, you know, China is doing us better than we do us.",
+      "zh": "因此，过去十年我在美国目睹了这种摇摆：先是说“好吧，中国注定要完蛋”，而最近占上风的观点又变成了“其实中国比我们自己更擅长做我们所做的事”。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1239,
+      "speaker": "Evan Osnos",
+      "en": "And what I kind of want to say is, I'm not usually in favor of saying to one country or another, 'You need to learn from the other.' That really doesn't suit me.",
+      "zh": "我想说的是，我通常不赞成对一个国家或另一个国家说“你们需要向对方学习”。这真的不符合我的风格。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1252,
+      "speaker": "Evan Osnos",
+      "en": "I think you are more comfortable saying, okay, there are lessons here that you might take if you're the United States, lessons you might take from China. My feel in the US is it's not going to go over well.",
+      "zh": "我觉得你更倾向于说，好吧，如果你是美国，这里面有一些你可以从中国汲取的经验教训。但我在美国的感觉是，这种说法不会太受欢迎。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1265,
+      "speaker": "Evan Osnos",
+      "en": "And so I'd rather say, here's what China is doing, here's what the United States is doing, put these two things on a ledger, and simply ask yourself, follow these lines out.",
+      "zh": "所以我宁愿说：这是中国正在做的，这是美国正在做的，把这两件事放在同一本账簿上，然后简单地问问自己，沿着这些线索推演下去会怎样。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1279,
+      "speaker": "Evan Osnos",
+      "en": "And there's a New Yorker style to this too, which is that our whole thing is that we tend to tell a story right up to the point of telling the reader, okay, here's where I think these points should lead you to conclude that things are headed.",
+      "zh": "这其中也有一种《纽约客》的风格，也就是说，我们的惯常做法是把故事讲到一定程度，让读者自己顺着这些要点去得出结论，看看事情正朝什么方向发展。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1298,
+      "speaker": "Evan Osnos",
+      "en": "And I won't often write that because I don't feel like it's satisfying. And that's not a game. I'm just saying I want the reader to come to their own view.",
+      "zh": "我通常不会把结论直接写出来，因为我觉得那样不够过瘾。这并不是在玩什么把戏，我只是想让读者自己形成观点。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1310,
+      "speaker": "Evan Osnos",
+      "en": "And honestly, that's part of the reason why sometimes people will come to diametrically different perspectives on a long piece of writing in The New Yorker.",
+      "zh": "老实说，这也是为什么有时人们对《纽约客》的一篇长文章会得出截然不同的看法。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1317,
+      "speaker": "Kaiser Kuo",
+      "en": "That's right.",
+      "zh": "没错。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1318,
+      "speaker": "Evan Osnos",
+      "en": "And so there are some people who will say, 'Oh, this story is about China's technological progress,' and there are others who will say, 'It's also about China's underlying constraints.' And I would say it's both.",
+      "zh": "所以有些人会说：“哦，这篇文章讲的是中国的技术进步。”而另一些人则会说：“它也讲了中国潜在的制约因素。”我会说两者皆有。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1330,
+      "speaker": "Evan Osnos",
+      "en": "I mean, if I had to pick a single line in here that probably contains the closest thing to a takeaway, it's this: it's that China's enormous gains over the course of the '80s and '90s and beyond came largely on the basis of the idea of developing what Deng Xiaoping and his peers called the birdcage economy.",
+      "zh": "我的意思是，如果非要我从文章里挑出一句最接近核心启示的话，那就是：中国在八九十年代及之后取得的巨大成就，很大程度上是建立在发展邓小平及其同代人所说的“鸟笼经济”这一理念之上的。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1355,
+      "speaker": "Evan Osnos",
+      "en": "This idea of, you know, can you have this bird thrive with enough ventilation and oxygen and everything else without losing control of it? And that is a very fragile balance.",
+      "zh": "也就是这样一个理念：你能否在提供足够通风、氧气和各种条件让这只鸟茁壮成长的同时，又不失去对它的控制？这是一个非常脆弱的平衡。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1370,
+      "speaker": "Evan Osnos",
+      "en": "And the Party is struggling to figure out how to make that combination of dynamism and control. So you have, for instance, Manus, the AI company that was purchased by Meta, and the fact that Manus was even possible was a sign of China's capabilities.",
+      "zh": "而执政党正在努力摸索如何将活力与控制结合起来。比如被Meta收购的AI公司Manus，Manus能够诞生本身就证明了中国的能力。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1390,
+      "speaker": "Evan Osnos",
+      "en": "And then at a certain point, it hit the limits of what the government would accept, and so then Manus was prevented from leaving China. And so then you have to say, okay, well, what is the outgrowth of that?",
+      "zh": "但到了某个节点，它触及了政府所能接受的底线，于是Manus被阻止离开中国。那么接下来你就要问：这会产生什么后果呢？"
+    },
+    {
+      "id": 105,
+      "start_sec": 1402,
+      "speaker": "Evan Osnos",
+      "en": "What message does that send to young AI researchers who are coming up? Are they going to say, 'Okay, I need to leave the country pre-idea'?",
+      "zh": "这向正在成长的年轻AI研究人员传递了什么信号？他们会说“好吧，我需要在有想法之前就离开这个国家”吗？"
+    },
+    {
+      "id": 106,
+      "start_sec": 1411,
+      "speaker": "Evan Osnos",
+      "en": "Or do they say, 'All right, I need to just plan to spend the rest of my career in China if I come up with something that's big enough that it becomes regarded as a semi-national-level asset'? So those are the kinds of balances I'm trying to work out on the page.",
+      "zh": "还是会说“好吧，如果我做出的东西足够大，以至于被视为半国家级资产，那我就得打算在中国度过我的整个职业生涯”？所以这些就是我试图在文章中梳理的平衡问题。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1427,
+      "speaker": "Kaiser Kuo",
+      "en": "So when I read it, I didn't feel like you were just looking at sort of which system or which, you know, was going to yield technological supremacy.",
+      "zh": "所以当我读这篇文章时，我不觉得你只是在探讨哪种制度或哪一方会赢得技术霸权。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1435,
+      "speaker": "Kaiser Kuo",
+      "en": "I felt like we were almost to read into it something more about ways of social or even political organization, about, you know, national spirit, about that concept that's so familiar to you, about ambition, about asabiyyah, about all these things. I felt like that was latent in the piece as well, which was good.",
+      "zh": "我觉得我们几乎能从中读出更多关于社会乃至政治组织方式、关于民族精神、关于你非常熟悉的那个概念——野心，以及关于“群体凝聚力”（asabiyyah）等等的内容。我觉得这些也潜藏在文章之中，这很好。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1456,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, you were talking just now about this pendular swing between ideas of China about to collapse and the ten-foot-tall China that's eating our lunch.",
+      "zh": "我是说，你刚才谈到在“中国即将崩溃”和“十英尺高的巨人中国正在抢走我们饭碗”这两种观念之间的钟摆式摇摆。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1466,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, I've talked a good bit about what—I can't remember who it was who came up with it, but somebody started calling 'Schrödinger's China.'",
+      "zh": "我之前也经常谈到——我不记得是谁先提出来的了，但有人开始称之为“薛定谔的中国”。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1473,
+      "speaker": "Kaiser Kuo",
+      "en": "It is this sort of Western habit of holding these two ideas in their head at the same time: that it's on the brink of collapse somehow, and that it's this unstoppable juggernaut on the other.",
+      "zh": "这就是西方的一种习惯，同时在脑海里装下这两种截然相反的观念：一方面认为它不知怎的就处于崩溃边缘，另一方面又认为它是一个势不可挡的庞然大物。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1484,
+      "speaker": "Kaiser Kuo",
+      "en": "Your piece documents the American establishment lurching from one pole to the other, you know, from 'Have you seen their car?' to these fears of irreversible defeat.",
+      "zh": "你的文章记录了美国建制派如何从一个极端摇摆到另一个极端，从“你见过他们的车吗？”到对不可逆转的失败的恐惧。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1494,
+      "speaker": "Kaiser Kuo",
+      "en": "What you just referred to, you know, Elon Musk snickering at the BYD, and now you sit in a BYD and snicker at the Tesla driver next to you.",
+      "zh": "就像你刚才提到的，Elon Musk曾经嘲笑比亚迪，而现在你坐在比亚迪里，反过来嘲笑旁边的特斯拉车主。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1503,
+      "speaker": "Kaiser Kuo",
+      "en": "I feel like it's, even within the same institution, you have this dyad, you know, between the collapsing China and the ascendant China. I just wonder, are we incapable of making an honest assessment? I mean, I've watched this happen forever, right? I mean, we've all seen this happen.",
+      "zh": "我觉得，甚至在同一个机构内部，都存在这种二元对立，也就是“崩溃的中国”和“崛起的中国”之间的对立。我只是想知道，我们难道就没有能力做出一个诚实的评估吗？我是说，我一直都在看着这种事发生，对吧？我们都见过这种情况。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1522,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, you were around in the earlier part of the 2000s when it was just the knock is, 'China's only capable of imitation, not of genuine innovation,' and the same people who were chanting that mantra so confidently are now often the ones who are, you know, talking about technological supremacy in China.",
+      "zh": "我是说，2000年代初你就在那儿了，当时主流论调就是“中国只会模仿，没有真正的创新”。而那些曾经如此自信地念叨着这句口头禅的人，现在往往又成了谈论中国技术霸权的人。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1541,
+      "speaker": "Kaiser Kuo",
+      "en": "It's just, it's weird. Is China either to be a joke or a juggernaut and nothing else?",
+      "zh": "这真的很奇怪。中国难道就非得要么是个笑话，要么是个庞然大物，没有中间地带吗？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1546,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, no, I think it's that it is always refracted through how we are seeing ourselves. And—",
+      "zh": "是的，我觉得这是因为我们对中国的看法，总是通过我们如何看待自己折射出来的。而且——"
+    },
+    {
+      "id": 118,
+      "start_sec": 1554,
+      "speaker": "Kaiser Kuo",
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1555,
+      "speaker": "Evan Osnos",
+      "en": "And that applies both ways. I mean, this is one of the insights too, is that, you know, China's sense of what's possible for China at any moment in history is dependent partly on how it imagines that the West will receive that.",
+      "zh": "而且这是双向的。这也是其中的一个洞见：中国在历史上任何时刻对自身可能性的判断，部分取决于它想象西方会如何看待这一点。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1574,
+      "speaker": "Evan Osnos",
+      "en": "And meaning that if the United States is in decline, for instance, as, you know, some would have it in Beijing, then that creates this opportunity, you know, a moment unseen in centuries.",
+      "zh": "也就是说，如果美国处于衰落之中——比如北京的一些人就是这么认为的——那么这就创造了这种机会，也就是所谓的“百年未有之大变局”。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1590,
+      "speaker": "Evan Osnos",
+      "en": "Or is it that, in fact, China has crested a hill in the ability to no longer be subject to those controls and to that encirclement from the West?",
+      "zh": "或者说，事实上，中国是否已经翻越了一座山峰，具备了不再受制于西方那些管制和围堵的能力？"
+    },
+    {
+      "id": 122,
+      "start_sec": 1602,
+      "speaker": "Evan Osnos",
+      "en": "I think that these two are both, in a way, prone to these kind of misreadings.",
+      "zh": "我认为，在某种程度上，这两者都容易产生这种误读。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1611,
+      "speaker": "Evan Osnos",
+      "en": "I mean, I will say, I think China has a more, um, these days it has a feel for the fact that American politics, even up close in Washington where I live, is utterly unpredictable, is kind of wildly chaotic, all of that.",
+      "zh": "我是说，我得承认，我觉得中国如今更能感受到这样一个事实：美国政治——即使在我居住的华盛顿近距离观察也是如此——是完全不可预测的，是极度混乱的，诸如此类。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1632,
+      "speaker": "Kaiser Kuo",
+      "en": "Right. Something with which I would not disagree.",
+      "zh": "对。这一点我完全同意。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1636,
+      "speaker": "Evan Osnos",
+      "en": "Well, it's, you know, it's a hard thing to hide.",
+      "zh": "嗯，这确实是很难掩盖的。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1639,
+      "speaker": "Evan Osnos",
+      "en": "But part of the challenge in analyzing China—and this has actually become more acute over the last few years, and this is an analytical risk—is that it has gotten more difficult to access it.",
+      "zh": "但分析中国的部分挑战在于——而且这在过去几年里实际上变得更加严峻，也构成了一种分析风险——进入中国变得更困难了。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1650,
+      "speaker": "Evan Osnos",
+      "en": "It has gotten more difficult to get reliable numbers. It has gotten more difficult to understand what is really happening when a senior political figure or a senior economic figure just, you know, as one diplomat in the piece puts it to me, vanishes into thin air.",
+      "zh": "获取可靠数据变得更困难了。当一位高级政治人物或高级经济人物——正如我文章中一位外交官向我形容的那样——“凭空消失”时，要理解到底发生了什么也变得更困难了。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1673,
+      "speaker": "Evan Osnos",
+      "en": "And you get kind of used to your associate, your contact, somebody you were in touch with, and you were using that person—let's say a senior business figure who could help you understand something going on in the economy. If that person just disappears into an investigation without any public description of what happened, you know, that contributes to the kind of Schrödinger's black hole problem.",
+      "zh": "你本来已经习惯了你的联系人、你一直保持联系的人——比如说一位能帮你了解经济动态的资深商界人士。如果这个人就这么毫无公开说明地被带走调查、消失了，这就会加剧那种“薛定谔的黑洞”问题。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1695,
+      "speaker": "Evan Osnos",
+      "en": "And so what that causes, I think, is it forces us to acknowledge the limits of what we can see, and meaning that we may be shocked at any moment.",
+      "zh": "因此我认为，这迫使我们承认自己所能看到的局限性，也意味着我们随时可能大吃一惊。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1706,
+      "speaker": "Evan Osnos",
+      "en": "And I think this gets to an underlying contrast in the way we understand these two countries, which is that the United States—and, you know, you were kind to mention my book Wildland at the beginning of the show—is a...",
+      "zh": "我认为这触及了我们理解这两个国家方式上的一个根本对比，那就是美国——你在节目一开始也友好地提到了我的书《Wildland》——是一个……"
+    },
+    {
+      "id": 131,
+      "start_sec": 1720,
+      "speaker": "Evan Osnos",
+      "en": "is a fairly let-it-all-hang-out view of what a political inferno we're sitting on here, and we see it playing out constantly, to the agony of so many of us.",
+      "zh": "是一个相当“毫无保留”地展示我们正坐在怎样的政治地狱之上的国家，我们不断看到它在上演，让许多人感到痛苦。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1734,
+      "speaker": "Evan Osnos",
+      "en": "On the Chinese side, it's much harder to know what the political volcanic energy is below the surface.",
+      "zh": "而在中国这边，要了解地表之下积聚了多少政治火山能量，就困难得多。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1741,
+      "speaker": "Evan Osnos",
+      "en": "Now, we get these little indicators now and then. I mentioned in the piece this survey of public attitudes that was done by Scott Rozelle and colleagues, and you'll know it well.",
+      "zh": "当然，我们时不时会得到一些小指标。我在文章中提到了Scott Rozelle和他的同事们做的一项公众态度调查，你肯定很熟悉。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1751,
+      "speaker": "Evan Osnos",
+      "en": "And it was an important piece of work because it's not often that you get a large, sophisticated survey that can understand public attitudes, and one of the judgments that that survey helped illuminate was the idea, as the title put it, of a shift from optimism to pessimism.",
+      "zh": "这是一项很重要的研究，因为能做到规模庞大、设计精密以了解公众态度的调查并不常见。该调查帮助揭示的判断之一，正如其标题所言，就是“从乐观转向悲观”的转变。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1771,
+      "speaker": "Evan Osnos",
+      "en": "And you mentioned earlier this, you know, this kind of debated question of how sad China is, you know, how should we interpret things like lying flat or the decline in people getting married and having—",
+      "zh": "你早些时候也提到了这个颇具争议的问题：中国到底有多悲观？我们该如何解读“躺平”以及结婚和生育率下降这类现象——"
+    },
+    {
+      "id": 136,
+      "start_sec": 1786,
+      "speaker": "Kaiser Kuo",
+      "en": "Fertility, yeah. Heteropessimism, and yeah.",
+      "zh": "生育率，是的。还有异性恋悲观主义，没错。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1789,
+      "speaker": "Evan Osnos",
+      "en": "Exactly. And so this is where it gets, it's a little bit hard to compare the two systems because on one hand, every piece of evidence is in...",
+      "zh": "没错。所以正是在这一点上，比较这两种体制变得有些困难，因为一方面，所有的证据都在……"
+    },
+    {
+      "id": 138,
+      "start_sec": 1800,
+      "speaker": "Evan Osnos",
+      "en": "flamboyant evidence, God knows, on the American side. And then on the Chinese side, there is a level of concealment, and that's just what it is.",
+      "zh": "美国这边可谓是证据铺天盖地、张扬高调。而中国那边则存在一定程度的隐蔽性，事实就是如此。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1811,
+      "speaker": "Evan Osnos",
+      "en": "And that makes it hard. When you can't conduct the kind of granular understanding of both public mood and also understand how things are moving within the government, this is where one can end up getting shocked.",
+      "zh": "这就让事情变得很难办。当你无法对公众情绪进行细致入微的了解，也无法掌握政府内部的动向时，人们最终就可能会大吃一惊。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1826,
+      "speaker": "Evan Osnos",
+      "en": "And this is where, I think, declarative, single-plane declarations about China are risky, because if you say it's one thing, you may prove to be wrong because of what you don't know.",
+      "zh": "正因如此，我认为对华做出绝对化的、单一维度的论断是有风险的，因为如果你一口咬定是某种情况，往往会因为你所不知道的信息而证明自己是错的。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1843,
+      "speaker": "Kaiser Kuo",
+      "en": "I don't know if it's been your experience, but it certainly has been mine that when I talk to somebody, whether they're close to me or somebody who I've just met, depending on the expression I have on my face or how I word the question, no matter how non-leading I want to make it,",
+      "zh": "我不知道你有没有这种体验，但我自己确实有：每当我跟人交谈时，不管是熟人还是刚认识的人，无论我多么想把问题问得不带引导性，似乎只要看我脸上的表情或者我的措辞方式，"
+    },
+    {
+      "id": 142,
+      "start_sec": 1860,
+      "speaker": "Kaiser Kuo",
+      "en": "I feel like if I wanted to, I could nudge them into exactly the answer that I want. They feel incredibly malleable, I mean on the sort of general pessimism-optimism continuum, whether it's just the economy or anything.",
+      "zh": "我就觉得只要我愿意，就能把他们引导到我想要的那个答案上去。他们显得非常容易被塑造，我的意思是，在整体上是悲观还是乐观这个光谱上，不管是谈经济还是其他什么话题。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1877,
+      "speaker": "Kaiser Kuo",
+      "en": "It just feels like it's kind of arbitrary and depends on what side of bed they got out on or how their stock portfolio did last week. It's kind of strange.",
+      "zh": "感觉这有点随意，全看他们那天心情好不好，或者上周股票投资组合表现怎么样。这还挺奇怪的。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1887,
+      "speaker": "Evan Osnos",
+      "en": "Your observation resonates with me. I think one of the things I've found is that if you go into a conversation in Beijing and you're sort of down on something, then people will respond by being sunnier about it.",
+      "zh": "你的观察让我很有共鸣。我发现一件事：如果你在北京与人交谈时，对某件事流露出悲观情绪，对方就会用更乐观的态度来回应你。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1899,
+      "speaker": "Evan Osnos",
+      "en": "If you come in too sunny, people will say, \"Well, actually, here's the downside of it.\" And that captures the complexity, but—",
+      "zh": "如果你表现得太乐观，大家又会说：“呃，其实这事也有不利的一面。”这确实体现了其中的复杂性，不过——"
+    },
+    {
+      "id": 146,
+      "start_sec": 1907,
+      "speaker": "Kaiser Kuo",
+      "en": "That's just a Chinese thing, right?",
+      "zh": "这就是中国人特有的习惯，对吧？"
+    },
+    {
+      "id": 147,
+      "start_sec": 1909,
+      "speaker": "Evan Osnos",
+      "en": "It is, I think so. There's a certain touch of that.",
+      "zh": "是的，我也这么觉得。确实有那么点这个意思。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1911,
+      "speaker": "Kaiser Kuo",
+      "en": "Let me throw a damp towel on your enthusiasm, which somehow offends me.",
+      "zh": "“让我给你这股热情泼盆冷水，你这么兴奋莫名让我有点不爽。”"
+    },
+    {
+      "id": 149,
+      "start_sec": 1915,
+      "speaker": "Evan Osnos",
+      "en": "Let's not get carried away, yeah.",
+      "zh": "别太得意忘形了，没错。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1917,
+      "speaker": "Kaiser Kuo",
+      "en": "Right, exactly, yeah.",
+      "zh": "对，正是这样。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1919,
+      "speaker": "Kaiser Kuo",
+      "en": "But Evan, you move, as I do, between these two American conversations about China. You have the sort of what China likes to call the \"threat narrative,\" talk about munitions stockpiles and shipbuilding ratios,",
+      "zh": "不过Evan，你和我一样，都在美国关于中国的这两种截然不同的讨论之间来回切换。一种是中方常说的“威胁论”，谈论军火储备、造船比例，"
+    },
+    {
+      "id": 152,
+      "start_sec": 1935,
+      "speaker": "Kaiser Kuo",
+      "en": "and whether China is moving toward mastering EUV lithography and all the export control stuff. But on the other side, on social media, these Gen Z kids, they are, as I once put it, soaking in infrastructure porn all day long, courtesy of the steady stream of influencers who are coming to China,",
+      "zh": "以及中国是否正在掌握EUV光刻技术，还有各种出口管制的话题。但在另一边，在社交媒体上，Z世代的年轻人整天沉浸在我曾称之为“基建狂魔大片”的内容里，这都拜源源不断来华的网红所赐，"
+    },
+    {
+      "id": 153,
+      "start_sec": 1955,
+      "speaker": "Kaiser Kuo",
+      "en": "all this \"Chinamaxxing\" content, the awestruck Instagram videos of maglevs and drone shows and drone-delivered lattes. And it basically says, \"Hey, the future has moved to China. Somehow we're not part of it.\"",
+      "zh": "到处都是这种“Chinamaxxing”的内容，Instagram上那些令人惊叹的磁悬浮列车、无人机表演和无人机送拿铁的视频。这些内容传达的意思基本上就是：“嘿，未来已经搬到中国去了，而我们却不知怎么被排除在外。”"
+    },
+    {
+      "id": 154,
+      "start_sec": 1971,
+      "speaker": "Kaiser Kuo",
+      "en": "Do you get a sense—I mean, 'cause you look at the Pew polling and you see this massive positive shift in attitudes toward China among Gen Z, younger millennials—is there some new synthesis in the making, a kind of conventional wisdom on where China is that's coming out of this?",
+      "zh": "你有没有觉得——你看皮尤民调就能发现，Z世代和年轻千禧一代对中国的态度出现了巨大的积极转变——这当中是否正在形成某种新的综合认知，一种关于中国现状的普遍共识？"
+    },
+    {
+      "id": 155,
+      "start_sec": 1988,
+      "speaker": "Kaiser Kuo",
+      "en": "Or maybe is one narrative prevailing over the other? What do you see here from where you sit in the States?",
+      "zh": "或者说，是不是一种叙事正在压倒另一种叙事？你在美国那边观察到的情况是什么？"
+    },
+    {
+      "id": 156,
+      "start_sec": 1994,
+      "speaker": "Evan Osnos",
+      "en": "Well, I think that part of what's happening is the decline in American soft capital. That's a reality. And so these two giant systems are just often, whether they want to be or not, put as two ends of a seesaw.",
+      "zh": "嗯，我认为正在发生的部分原因，是美国软实力的下降。这是一个现实。因此，无论愿意与否，这两个庞大的体系经常被放在跷跷板的两端。"
+    },
+    {
+      "id": 157,
+      "start_sec": 2011,
+      "speaker": "Evan Osnos",
+      "en": "And so when the United States has suffered the kind of decline in its public standing that it has over the last couple of years especially, but more broadly over the last ten years—and ten years is the right chronology, if we go back to the summer of 2016,",
+      "zh": "所以，当美国在过去几年——尤其是最近几年，但更广泛地说是过去十年里——其公众声望遭受了这样的下滑时，而十年正是恰当的时间跨度，如果我们回到2016年夏天，"
+    },
+    {
+      "id": 158,
+      "start_sec": 2030,
+      "speaker": "Evan Osnos",
+      "en": "it was a fundamentally different world. And, you know, Donald Trump at that point did not appear to be the incoming era that he was. It seemed implausible he would be president.",
+      "zh": "那是一个截然不同的世界。而且，当时特朗普看起来并不像后来那样代表着一个即将到来的新时代。他会当选总统在当时似乎是不可想象的。"
+    },
+    {
+      "id": 159,
+      "start_sec": 2044,
+      "speaker": "Evan Osnos",
+      "en": "And so for that reason, I think China's whole sense of the world was different, and also if you now step outside of these two countries, it too was different. So I think that in some ways, China's gains in these measures has been partly a measure of the US decline in its standing.",
+      "zh": "正因如此，我认为中国对世界的整体认知当时是不同的，而且如果你跳出这两个国家来看，外界的看法也同样不同。所以我觉得在某种程度上，中国在这些指标上的提升，部分反映的是美国自身声望的下降。"
+    },
+    {
+      "id": 160,
+      "start_sec": 2067,
+      "speaker": "Evan Osnos",
+      "en": "And then it is true that it is also part of a new vision of what China has produced over the last decade. But here's the limits of it, and this is where I've always had a feeling that it's very hard for people to grasp China from far away,",
+      "zh": "当然，这也确实反映了过去十年中国所创造的成果带来的新面貌。但这其中也有其局限性，这也是我一直觉得人们很难从远方真正把握中国的原因，"
+    },
+    {
+      "id": 161,
+      "start_sec": 2088,
+      "speaker": "Evan Osnos",
+      "en": "because, as you said—and I think that term \"infrastructure porn\" is right—if your understanding of human relations was refracted entirely through what you saw on the internet, you would have a fairly impoverished understanding of it. And the same applies for China.",
+      "zh": "因为正如你所说——我觉得“基建狂魔大片”这个词用得很准确——如果你对人际关系的理解完全是通过你在网上看到的东西折射出来的，那你的理解就会相当贫乏。对中国也是如此。"
+    },
+    {
+      "id": 162,
+      "start_sec": 2107,
+      "speaker": "Evan Osnos",
+      "en": "If you go to China and you only visit the places that are open to you, if you can only push on the doors that are unlocked to you, if you can only sort of have the encounters that are accessible, then you're not getting the full picture.",
+      "zh": "如果你去中国，只参观对你开放的地方，只推那些没锁的门，只进行那些容易接触到的交流，那你就无法看到全貌。"
+    },
+    {
+      "id": 163,
+      "start_sec": 2124,
+      "speaker": "Evan Osnos",
+      "en": "And this has been, in the end, this is why journalism is necessary, and I think this is why journalism is always going to grate against what the party wants to tell as a story. And they find it frustrating, the party does,",
+      "zh": "归根结底，这就是新闻业之所以必要的原因，也是我认为新闻业总会与党想讲述的故事产生摩擦的原因。党觉得这很令人沮丧，"
+    },
+    {
+      "id": 164,
+      "start_sec": 2141,
+      "speaker": "Evan Osnos",
+      "en": "that journalists say, okay, yes, yes, we see all these advancements, we see these things, but what about this case of somebody who's clearly been abused, whose rights have been violated even under Chinese law? Like, what about that?",
+      "zh": "因为记者们会说，好吧，是的，我们看到了所有这些进步，我们看到了这些东西，但那些明显受到虐待、甚至在中国法律下权利也受到侵犯的人的案子呢？那些怎么说？"
+    },
+    {
+      "id": 165,
+      "start_sec": 2156,
+      "speaker": "Evan Osnos",
+      "en": "And that's not a relativistic observation. I mean, a visiting journalist in Beijing is going to say that, and they're also going to say it if they go to Minnesota and they talk about abuses of government power in the United States.",
+      "zh": "这并不是一种相对主义的观察。我的意思是，一位到访北京的记者会这么说，如果他们去明尼苏达州，谈论美国政府滥用权力的问题，他们也会这么说。"
+    },
+    {
+      "id": 166,
+      "start_sec": 2174,
+      "speaker": "Evan Osnos",
+      "en": "And so, in some ways, I feel like the tools of social media have made China more accessible and glamorous to a younger cohort of Americans, but what they're seeing is also a narrow aperture.",
+      "zh": "所以在某种程度上，我觉得社交媒体工具让年轻一代美国人更容易接触到中国，也觉得中国更有魅力，但他们看到的其实也是一个狭窄的视角。"
+    },
+    {
+      "id": 167,
+      "start_sec": 2198,
+      "speaker": "Evan Osnos",
+      "en": "And I know that's an unfashionable view, because a lot of those young people would say, hold on, I'm doing my own research by finding these accounts and reading online. As we all know, that's a highly curated, full of influence, full of censorship control, yada yada yada.",
+      "zh": "我知道这种观点不太时髦，因为很多年轻人会说，等等，我通过找这些账号、在网上阅读，是在做我自己的研究。但众所周知，那是一个高度筛选、充满影响力操作、充满审查控制的环境等等。"
+    },
+    {
+      "id": 168,
+      "start_sec": 2218,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, as I said during that moment when everyone jumped onto RedNote, Xiaohongshu, I said, you know, this isn't a Potemkin village that you're seeing, but it is only the nicer parts of the real village that you're seeing.",
+      "zh": "我的意思是，正如我在大家都涌向小红书（RedNote）的那一刻所说的那样，你看到的并不是一个波将金村，但你看到的只是真实村庄里比较好看的部分。"
+    },
+    {
+      "id": 169,
+      "start_sec": 2235,
+      "speaker": "Evan Osnos",
+      "en": "Right. I think that's a good way to put it. And in that way, this is part of the reason why the party has always been assertive in taking control of the powers of social media,",
+      "zh": "没错，我觉得这个说法很好。从这个意义上说，这也是党一直强势掌控社交媒体力量的部分原因，"
+    },
+    {
+      "id": 170,
+      "start_sec": 2247,
+      "speaker": "Evan Osnos",
+      "en": "because they recognize how it has the satisfying impression of being autonomous on the part of the user, when in fact there are systems running just out of view that profoundly shape what you see.",
+      "zh": "因为他们认识到，社交媒体能给用户一种令人满意的自主感，而实际上，在视线之外正运行着一些系统，深刻地塑造着你所看到的一切。"
+    },
+    {
+      "id": 171,
+      "start_sec": 2264,
+      "speaker": "Evan Osnos",
+      "en": "So I don't know, this sounds like the least shocking observation, but three cheers for journalism. And I just really believe that there's a reason why you have to have people walking around asking nettlesome questions.",
+      "zh": "所以，这听起来可能是最不令人惊讶的观察，但我还是要为新闻业欢呼。我真的相信，必须有人到处走动，提出那些令人棘手的问题，这是有原因的。"
+    },
+    {
+      "id": 172,
+      "start_sec": 2285,
+      "speaker": "Evan Osnos",
+      "en": "We'll talk later about some of the young journalists who are doing this very well, and I think there's just as much, if not more than ever, a need for really smart, critical thinkers to be rooting around where they can go, pressing on the locked doors.",
+      "zh": "我们稍后会谈到一些在这方面做得非常出色的年轻记者，我认为现在比以往任何时候都更需要真正聪明、有批判性思维的人，去他们能去的地方深挖，去推那些锁着的门。"
+    },
+    {
+      "id": 173,
+      "start_sec": 2302,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, this is something I talk about an awful lot, and it's pretty vexing to try to talk to some of these people, to defend journalism and to try to make them understand that there isn't some gigantic conspiracy among Western journalistic organizations to try to smear China and make it look bad.",
+      "zh": "这也是我经常谈论的事情，试图和其中一些人交流、捍卫新闻业、让他们明白西方新闻机构之间并没有什么巨大的阴谋去抹黑中国、让中国难看，这确实非常令人恼火。"
+    },
+    {
+      "id": 174,
+      "start_sec": 2322,
+      "speaker": "Kaiser Kuo",
+      "en": "This is how the thing works. I mean, it is inherently adversarial, and I'm awfully glad that it was, and it should be.",
+      "zh": "事情本来就是这样运作的。我的意思是，它本质上就是对抗性的，我非常庆幸它过去是这样，而且它本就该如此。"
+    },
+    {
+      "id": 175,
+      "start_sec": 2330,
+      "speaker": "Kaiser Kuo",
+      "en": "Does it necessarily reflect the entirety of truth? Does the accuracy of its adversarial reporting, when it travels abroad, add up to realism? No, not always.",
+      "zh": "它是否一定反映了全部的真相？当这种对抗性报道传到国外时，它的准确性是否就等同于现实主义？不，并不总是如此。"
+    },
+    {
+      "id": 176,
+      "start_sec": 2342,
+      "speaker": "Kaiser Kuo",
+      "en": "And you need to understand the optical properties of that lens and adjust, just as you need to understand the optical properties of the infrastructure porn lens. Anyway, so there is that.",
+      "zh": "你需要了解那个镜头的光学特性并加以调整，就像你需要了解“基建狂魔大片”那个镜头的光学特性一样。不管怎样，情况就是这样。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2355,
+      "speaker": "Evan Osnos",
+      "en": "I think from the Chinese government's perspective, it's tempting to say, you know, we now have all of these tools to tell our own story, as they like to say. So why don't we close the aperture even more to foreign journalists?",
+      "zh": "我认为从中国政府的角度来看，很容易会想，正如他们喜欢说的，我们现在拥有所有这些工具来“讲好自己的故事”。那为什么不对外国记者进一步收紧空间呢？"
+    },
+    {
+      "id": 178,
+      "start_sec": 2367,
+      "speaker": "Evan Osnos",
+      "en": "To which I would counsel them, I think that's a terrible idea, because I think if you do that, the world will not trust China more. You may develop some level of superficial fascination by young social media users.",
+      "zh": "对此我会劝告他们，我认为这是个糟糕的主意，因为如果你们这样做，世界并不会更信任中国。你们可能会在年轻的社交媒体用户中引发某种表面上的着迷。"
+    },
+    {
+      "id": 179,
+      "start_sec": 2386,
+      "speaker": "Evan Osnos",
+      "en": "But when it comes to actually building deep trust and whether people imagine that China is going to be a part of the future that they want to participate in, that comes from a kind of...",
+      "zh": "但当涉及到真正建立深层次的信任，以及人们是否认为中国会成为他们愿意参与的未来的一部分时，这来自于一种……"
+    },
+    {
+      "id": 180,
+      "start_sec": 2405,
+      "speaker": "Evan Osnos",
+      "en": "Accessibility. You have to make the place knowable. And that means letting people come around and just accepting that sometimes you may not like the portrait they produce.",
+      "zh": "可及性。你必须让这个地方是可知的。这意味着要让人们进来走走看看，并且接受有时候你可能并不喜欢他们描绘出的画像。"
+    },
+    {
+      "id": 181,
+      "start_sec": 2416,
+      "speaker": "Evan Osnos",
+      "en": "But if they're going about it in a decent way, then that's something that has to be respected. I worry that they're taking the lesson that actually we don't need journalism, and I think that would be catastrophic.",
+      "zh": "但如果他们是以一种正派的方式在做这件事，那么这就必须受到尊重。我担心他们从中得出的教训是“其实我们不需要新闻业”，我认为那将是灾难性的。"
+    },
+    {
+      "id": 182,
+      "start_sec": 2430,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. Evan, I don't know if you remember, but years ago there was a New Yorker Festival—I think you were on stage—with everyone who'd ever been a New Yorker correspondent in China or writing about China, including Jiayang.",
+      "zh": "是啊，是啊。Evan，不知道你记不记得，多年前有一场《纽约客》文化节——我想你也在台上——所有曾在《纽约客》担任驻华记者或写过中国的人都在，包括Jiayang。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2443,
+      "speaker": "Kaiser Kuo",
+      "en": "And I remember David Remnick asked her what it's like, as a reporter who was born and spent her early life in China, to read Western reporting on China. She said something I thought was so brilliant.",
+      "zh": "我记得David Remnick问她，作为一名出生并早年生活在中国的记者，读到西方关于中国的报道是什么感觉。她说了一句我觉得非常精彩的话。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2455,
+      "speaker": "Kaiser Kuo",
+      "en": "She said it's like looking at a familiar part of my body through an X-ray. It's literally penetrating, right? It shows me something that's anatomically precise, reveals to me things that I wouldn't see with the naked eye for sure.",
+      "zh": "她说这就像透过X光看自己身体上一个熟悉的部位。它确实有穿透力，对吧？它向我展示了一些在解剖学上非常精确的东西，揭示了我用肉眼肯定看不到的东西。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2470,
+      "speaker": "Kaiser Kuo",
+      "en": "It's very good for diagnosing or whatever, but it at the same time doesn't feel like the hand or the foot that I know.",
+      "zh": "它非常适合用来诊断什么的，但与此同时，它感觉并不像我所认识的那只手或那只脚。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2480,
+      "speaker": "Kaiser Kuo",
+      "en": "You know, it doesn't have the soft connective tissues, the sinew and the tendons and the corpuscles and the flesh and all that stuff that makes it feel like my hand. So again, I feel like...",
+      "zh": "你知道，它没有柔软的结缔组织、肌腱、韧带、血球和皮肉，以及所有让它感觉像是“我的手”的东西。所以，我还是觉得……"
+    },
+    {
+      "id": 187,
+      "start_sec": 2491,
+      "speaker": "Evan Osnos",
+      "en": "That's fascinating. You need both.",
+      "zh": "这太有意思了。你需要两者兼备。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2492,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. I've quoted it a million times, yeah.",
+      "zh": "是啊，是啊。我引用过无数次了。"
+    },
+    {
+      "id": 189,
+      "start_sec": 2495,
+      "speaker": "Evan Osnos",
+      "en": "It's a great observation. I mean, I remember that event actually. Jiayang, and also Pete Hessler was there. And, you know, Pete once had an observation—it was not at that event, but he wrote it in a piece—and I think it applies kind of in the other direction.",
+      "zh": "这是一个很棒的观察。我是说，我其实记得那场活动。Jiayang在，Pete Hessler也在。而且Pete曾经有过一个观察——不是在那场活动上，而是他写在一篇文章里的——我觉得反过来也适用。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2510,
+      "speaker": "Evan Osnos",
+      "en": "He was talking about a very funny little detail, describing the outdoor workout facilities that you saw proliferating around China in the first decade of this century. You'll remember, all of a sudden everywhere you went, there was this kind of...",
+      "zh": "他谈到了一个非常有趣的小细节，描述的是本世纪头十年你在全中国随处可见的户外健身器材。你肯定记得，突然之间，你无论走到哪里都有一种……"
+    },
+    {
+      "id": 191,
+      "start_sec": 2527,
+      "speaker": "Evan Osnos",
+      "en": "almost like an elliptical machine. Didn't require any electricity, you just moved your feet and so on. And the way he described it has always stayed with me.",
+      "zh": "几乎像是椭圆机的东西。不需要通电，你只要动脚就行。他对此的描述让我一直印象深刻。"
+    },
+    {
+      "id": 192,
+      "start_sec": 2537,
+      "speaker": "Evan Osnos",
+      "en": "He says it was as if somebody, an engineer, was briefly shown a brochure about American exercise equipment, and then the brochure was taken away and you had to build it from memory. And that's what the result was.",
+      "zh": "他说，这就像是有个工程师被短暂地看了一眼美国健身器材的宣传册，然后宣传册就被拿走了，你必须凭记忆把它造出来。结果就是那个样子。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2552,
+      "speaker": "Evan Osnos",
+      "en": "What I liked about that description was that too captured a sort of slightly off portrait of the reality. And I think that's also what you get.",
+      "zh": "我喜欢这个描述的地方在于，它同样捕捉到了现实中某种略有偏差的画像。我觉得你看到的也是这样。"
+    },
+    {
+      "id": 194,
+      "start_sec": 2566,
+      "speaker": "Evan Osnos",
+      "en": "I feel this when I read Wang Huning's writings about the United States. He was, of course, Xi Jinping's advisor; he wrote his book America Against America, which is often referenced when we try to understand what senior ranks of the Politburo think about the United States.",
+      "zh": "当我读王沪宁写美国的作品时，我也有这种感觉。他当然是习近平的顾问；他写了《美国反对美国》这本书，当我们试图理解中央政治局高层如何看待美国时，这本书经常被引用。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2585,
+      "speaker": "Evan Osnos",
+      "en": "And in some ways, you know, he was getting, call it the bone structure of the United States, but he too was missing some of the ligaments and the tendons that make the place hold together in ways that he couldn't entirely capture.",
+      "zh": "在某些方面，他抓住了可以说叫做美国的“骨骼结构”，但他也漏掉了一些将这个地方维系在一起的韧带和肌腱，这些是他无法完全捕捉到的。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2601,
+      "speaker": "Kaiser Kuo",
+      "en": "That's right.",
+      "zh": "没错。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2607,
+      "speaker": "Kaiser Kuo",
+      "en": "So Evan, just before we took a break, you were talking a little bit about how Trump's election in November of 2016 really changed things, how we entered a very different world.",
+      "zh": "那么Evan，在我们刚才休息之前，你谈到2016年11月特朗普的当选如何真正改变了局势，我们如何进入了一个截然不同的世界。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2617,
+      "speaker": "Kaiser Kuo",
+      "en": "From that Renmin University report that you cited called \"Thank Trump,\" to one of your interviewees, Yi Rao, telling you flatly, \"Trump really helped us,\" to the 40-point collapse in America's global approval that you talked about.",
+      "zh": "从你引用的那份名为“感谢特朗普”的人民大学报告，到你的受访者之一饶毅直言不讳地告诉你“特朗普真的帮了我们”，再到你谈到的美国全球支持率暴跌40个百分点。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2632,
+      "speaker": "Kaiser Kuo",
+      "en": "The piece assembles quite the brutal ledger of self-inflicted wounds. You have the China Initiative scattering thousands of scientists, many of whom have gone back to China, many of whom have founded labs there.",
+      "zh": "你这篇文章列出了相当残酷的“自残”账单。你有“中国行动计划”驱散了数千名科学家，其中许多人回到了中国，许多人在那里建立了实验室。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2646,
+      "speaker": "Kaiser Kuo",
+      "en": "You have the whole gutting of research funding at NIH and in major research institutions in the States. So here's, I guess, the uncomfortable question: how much of China's current position, in your thinking, is China's own achievement, and how much is America's abdication?",
+      "zh": "还有美国国立卫生研究院以及美国主要研究机构的研究经费遭到全面削减。所以，我想这里有一个令人不安的问题：在你看来，中国目前的地位，有多少是出于中国自身的成就，有多少是美国的退缩和放弃？"
+    },
+    {
+      "id": 201,
+      "start_sec": 2665,
+      "speaker": "Kaiser Kuo",
+      "en": "What's a good way of thinking about that? I mean, we all have thought about that, of course. Does it matter which? Or is the lesson that this whole great power competition stuff is decided less by what your rival does than by what you do to yourself?",
+      "zh": "我们该如何看待这个问题？当然，我们都思考过这个问题。哪个更重要？或者说，这给我们的教训是，所谓的大国竞争，与其说取决于你的对手做了什么，不如说取决于你对自己做了什么？"
+    },
+    {
+      "id": 202,
+      "start_sec": 2681,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, I do think it matters. I think you're onto something important, which is that...",
+      "zh": "是的，我确实认为这很重要。我觉得你抓住了很关键的一点，那就是……"
+    },
+    {
+      "id": 203,
+      "start_sec": 2688,
+      "speaker": "Evan Osnos",
+      "en": "In the end, we are not being evaluated in a vacuum and we're not competing in a vacuum. It's all a question of what the alternatives are. And, you know, to quote Joe Biden, don't compare me to the Almighty, compare me to the alternative.",
+      "zh": "归根结底，我们并不是在真空中被评估，也不是在真空中竞争。一切都取决于还有什么替代方案。借用乔·拜登的话来说：“不要拿我和全能的上帝相比，要拿我和替代方案相比。”"
+    },
+    {
+      "id": 204,
+      "start_sec": 2705,
+      "speaker": "Evan Osnos",
+      "en": "And that's, as much as countries would like to be assessed on their own terms, that's the nature of geopolitics.",
+      "zh": "尽管各国都希望按照自己的标准来被评估，但地缘政治的本质就是如此。"
+    },
+    {
+      "id": 205,
+      "start_sec": 2712,
+      "speaker": "Evan Osnos",
+      "en": "I think that part of the reason why I laid out in such detail the way that America's disinvestment in things like basic science has in fact advanced China's ambitions on that score is because I think from most Americans' vantage point, that's a hard thing to connect.",
+      "zh": "我认为我之所以如此详细地阐述美国在基础科学等领域的撤资实际上助长了中国在这方面的雄心，部分原因在于，从大多数美国人的视角来看，这两者很难联系起来。"
+    },
+    {
+      "id": 206,
+      "start_sec": 2735,
+      "speaker": "Evan Osnos",
+      "en": "It seems remote, and they can say, well, you know, we're just going through a political cycle. There are presidents who invest and then there are presidents who say it's time to retract.",
+      "zh": "这听起来很遥远，他们可能会说，好吧，我们只是在经历一个政治周期。有的总统会投资，而有的总统会说是时候收缩了。"
+    },
+    {
+      "id": 207,
+      "start_sec": 2749,
+      "speaker": "Evan Osnos",
+      "en": "And my point is simply, no, actually. Not only is it having an impact on how the rest of the world imagines the future—I lay out the question of, you know, what will it mean if the cure for cancer comes from China, not the United States.",
+      "zh": "而我的观点很简单：其实不是这样的。这不仅正在影响世界其他地方如何想象未来——我提出了这样一个问题：如果癌症的治愈方法来自中国而不是美国，这意味着什么？"
+    },
+    {
+      "id": 208,
+      "start_sec": 2767,
+      "speaker": "Evan Osnos",
+      "en": "That's good for human flourishing, but it is also a real question about America's standing in the world.",
+      "zh": "这对人类的繁荣发展是好事，但对于美国在世界上的地位来说，这也是一个实实在在的问题。"
+    },
+    {
+      "id": 209,
+      "start_sec": 2774,
+      "speaker": "Evan Osnos",
+      "en": "So it's not just about that. It's also about the fact that I think the United States is at the moment so absorbed in our own internal political agonies that we're going to wake up in a few years and look around and realize that the world has moved on in some sense.",
+      "zh": "所以问题不仅在于此。还在于我认为美国目前如此沉溺于自身的内部政治痛苦之中，以至于几年后我们醒来环顾四周时，会意识到世界在某种意义上已经向前走了。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2798,
+      "speaker": "Evan Osnos",
+      "en": "I had this moment, which I didn't put into the piece, but kind of haunts me a little bit. I was in Germany a few months ago and having a conversation with somebody about this question of, hey, the United States right now is challenging the sanctity of NATO, Donald Trump is threatening to take Greenland, how are you experiencing that?",
+      "zh": "我有过这样一个瞬间，我没有把它写进文章里，但它一直萦绕在我心头。几个月前我在德国，和一个人聊起这个问题：嘿，美国现在正在挑战北约的神圣性，唐纳德·特朗普威胁要夺取格陵兰岛，你们对此有什么感受？"
+    },
+    {
+      "id": 211,
+      "start_sec": 2819,
+      "speaker": "Evan Osnos",
+      "en": "And this guy had this very kind of succinct way of putting it. He said, you know, we're not angry, we're just moving on.",
+      "zh": "这个人的回答非常简练。他说：“你知道，我们并没有生气，我们只是翻篇向前看了。”"
+    },
+    {
+      "id": 212,
+      "start_sec": 2826,
+      "speaker": "Evan Osnos",
+      "en": "Which I thought was like the most withering. Anybody who's had a breakup in their romantic history knows that the worst thing you can hear from that other party is, 'I'm not angry, I'm just moving on.'",
+      "zh": "我觉得这句话简直杀伤力极强。任何在感情经历中分过手的人都知道，从对方嘴里听到最糟糕的话就是：“我没有生气，我只是翻篇向前看了。”"
+    },
+    {
+      "id": 213,
+      "start_sec": 2839,
+      "speaker": "Evan Osnos",
+      "en": "And in some ways, I took that on as a sign of how some of the world is experiencing America's 'America First' period.",
+      "zh": "在某种程度上，我把这看作是一个信号，反映出世界上部分地区是如何看待美国的“美国优先”时期的。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2849,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, and it's not just the Trump administration that has inadvertently sort of given China a boost. Many would argue that some of the Biden administration's policies have done the same.",
+      "zh": "我的意思是，无意中给中国助力的不仅仅是特朗普政府。许多人会认为，拜登政府的一些政策也起到了同样的作用。"
+    },
+    {
+      "id": 215,
+      "start_sec": 2863,
+      "speaker": "Kaiser Kuo",
+      "en": "Let me hold your feet to the fire and ask you very directly: where do you come down now on the Sullivan doctrine, that whole set of tech export controls that Biden rolled out beginning in October 2022 and doubled down on in the following year?",
+      "zh": "让我直接拷问你一下：你现在对“沙利文主义”怎么看？就是拜登从2022年10月开始推出、并在次年加码的那一整套科技出口管制措施。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2878,
+      "speaker": "Kaiser Kuo",
+      "en": "They've been layered on and haggled over ever since, through the Nvidia H20 back and forth and beyond. The theory was always 'small yard, high fence,' deny China the most advanced chips, and you buy some time—maybe a decade.",
+      "zh": "从那以后，这些管制措施不断叠加、讨价还价，包括英伟达H20芯片的反复拉锯等等。其背后的理论一直是“小院高墙”，不让中国获得最先进的芯片，从而争取一些时间——也许是十年。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2895,
+      "speaker": "Kaiser Kuo",
+      "en": "But your own reporting seems to complicate that. You note that these Chinese AI labs that you talked to, with much less capital, less compute—owing partly to those controls—focused on different things.",
+      "zh": "但你自己的报道似乎让这个理论变得复杂起来。你指出，你采访过的那些中国AI实验室，在资本更少、算力更低的情况下（部分归因于这些管制），把注意力放在了不同的事情上。"
+    },
+    {
+      "id": 218,
+      "start_sec": 2907,
+      "speaker": "Kaiser Kuo",
+      "en": "They focused on efficiency, they focused on commercial deployment, and out came DeepSeek, and then Moonshot's Kimi K3 model, which came out this July, that on some measures matched the American frontier at a fraction of the cost.",
+      "zh": "他们专注于效率，专注于商业化部署，结果诞生了深度求索（DeepSeek），还有今年7月推出的月之暗面（Moonshot）的Kimi K3模型，在某些指标上以极低的成本达到了美国的前沿水平。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2923,
+      "speaker": "Kaiser Kuo",
+      "en": "And DeepSeek in January 2025 sent American tech stocks tumbling. There have been a lot of knock-on effects to this. Meanwhile, this Yi Rao logic that 'Trump really helped us' has an obvious chip war corollary: that constraint is a catalyst, right?",
+      "zh": "而且深度求索在2025年1月导致美国科技股暴跌。这引发了很多连锁反应。与此同时，饶毅那种“特朗普真的帮了我们”的逻辑，在芯片战中也有一个明显的推论：限制就是催化剂，对吧？"
+    },
+    {
+      "id": 220,
+      "start_sec": 2942,
+      "speaker": "Kaiser Kuo",
+      "en": "So where do you now land on this? Did the controls buy America real time, as was promised, or did they mostly just light a fire to China's posterior, accelerate exactly the same kind of self-reliance that Beijing had been struggling to summon up on its own?",
+      "zh": "那么你现在对此持什么立场？这些管制措施是否像承诺的那样为美国争取到了真正的时间，还是主要只是在中国背后点了一把火，加速了北京原本很难靠自己实现的自立自强？"
+    },
+    {
+      "id": 221,
+      "start_sec": 2966,
+      "speaker": "Evan Osnos",
+      "en": "Well, I think you and I will probably disagree on this. But no, I'm not particularly critical of the export control idea.",
+      "zh": "嗯，我想你我在这个问题上可能会有分歧。不过，我并没有特别批评出口管制的想法。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2973,
+      "speaker": "Evan Osnos",
+      "en": "A, it's hard to play out a counterfactual. We don't know where Chinese AI development would be had there not been export controls.",
+      "zh": "第一，很难进行反事实推演。如果没有出口管制，我们不知道中国的AI发展现在会是什么样子。"
+    },
+    {
+      "id": 223,
+      "start_sec": 2985,
+      "speaker": "Evan Osnos",
+      "en": "I think from an American perspective, and the way the Biden administration was looking at it, was partly these are dual-use technologies and there is a national security imperative to try to make sure that you're not handing these things, quote-unquote, to your adversary. So that's part of it.",
+      "zh": "我认为从美国的角度来看，以及拜登政府看待它的方式，部分原因在于这些都是军民两用技术，从国家安全的角度出发，有必要尽量确保你不会把这些东西“拱手让给”你的对手。这是其中一部分原因。"
+    },
+    {
+      "id": 224,
+      "start_sec": 3004,
+      "speaker": "Evan Osnos",
+      "en": "I also think that there was a genuine belief that these pieces of technology are so powerful that...",
+      "zh": "我还认为，当时确实有一种真诚的信念，认为这些技术非常强大，以至于……"
+    },
+    {
+      "id": 225,
+      "start_sec": 3015,
+      "speaker": "Evan Osnos",
+      "en": "making them equivalent to anything else and just making them available on the open market might not be a prudent strategy.",
+      "zh": "将它们等同于其他普通商品并直接在公开市场上出售，可能并不是一个审慎的策略。"
+    },
+    {
+      "id": 226,
+      "start_sec": 3024,
+      "speaker": "Evan Osnos",
+      "en": "And I also, at the same time, am a big believer in the fact that what Trump did over the course of the last 10 years—not to shift the focus away from Biden, we can talk about that again—",
+      "zh": "同时我也深信，特朗普在过去十年里所做的事情——我不是要把焦点从拜登身上转移开，我们可以再谈那个——"
+    },
+    {
+      "id": 227,
+      "start_sec": 3037,
+      "speaker": "Evan Osnos",
+      "en": "but it was really the beginning of the trade war in the first Trump term that catalyzed the emerging belief in Beijing, something that preceded it, this idea that China would have to become self-reliant, that it could no longer depend on the West, that the West was an unreliable set of technologies and ideas.",
+      "zh": "但真正催化北京那种新兴信念的，其实是特朗普第一任期贸易战的开始。这种想法此前就已存在，即中国必须实现自力更生，不能再依赖西方，认为西方的技术和理念是不可靠的。"
+    },
+    {
+      "id": 228,
+      "start_sec": 3061,
+      "speaker": "Evan Osnos",
+      "en": "That the Trump trade war kind of crystallized that, and then all of a sudden you fast forward and you see the Biden administration continuing to raise pressure on Chinese technology.",
+      "zh": "特朗普的贸易战让这种想法变得清晰起来，然后时间快进，你会看到拜登政府继续加大对中国技术的施压。"
+    },
+    {
+      "id": 229,
+      "start_sec": 3077,
+      "speaker": "Evan Osnos",
+      "en": "And so I do think it empowered people within China who were making the case that you could no longer depend on the West.",
+      "zh": "因此，我确实认为这增强了中国国内那些主张“不能再依赖西方”的人的话语权。"
+    },
+    {
+      "id": 230,
+      "start_sec": 3087,
+      "speaker": "Evan Osnos",
+      "en": "But I think you have to think about it—in the same way that we try to evaluate China's decisions within the context of the pressures and opportunities they were facing—if the Biden administration had not done what it did, I'm not sure I could make a case that the United States would be better off.",
+      "zh": "但我认为你必须这样想——就像我们试图在他们所面临的压力和机遇的背景下评估中国的决定一样——如果拜登政府没有那样做，我不确定我能论证美国现在的处境会更好。"
+    },
+    {
+      "id": 231,
+      "start_sec": 3101,
+      "speaker": "Evan Osnos",
+      "en": "In fact, I think when you saw the Trump second term turn on a dime and all of a sudden you have Howard Lutnick talking about getting China addicted to the tech stack and on and on, that was more a symptom of an absence of policymaking rather than a deliberate...",
+      "zh": "事实上，我认为当你看到特朗普第二任期态度急转弯，突然出现Howard Lutnick谈论要让中国对美国的技术栈上瘾之类的言论时，那更多是政策制定缺失的症状，而不是一种深思熟虑的……"
+    },
+    {
+      "id": 232,
+      "start_sec": 3119,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. But, you know, as time has passed—I mean, I can see your argument from the perspective of October 2022. But in the ensuing years, look, I mean, you couldn't of course have played out the counterfactual back then.",
+      "zh": "是的。不过，随着时间推移——我是说，从2022年10月的角度来看，我能理解你的论点。但在随后的几年里，你看，当时你当然无法进行反事实推演。"
+    },
+    {
+      "id": 233,
+      "start_sec": 3134,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, a lot of us, and I was among them, said, hey, you're really going to light a fire. It's going to concentrate their efforts remarkably, and I wouldn't bet against it, you know, we've seen this play out before.",
+      "zh": "我们很多人——我也包括在内——当时就说过，嘿，你们真的会点燃一把火。这会极大地集中他们的精力，我可不会赌他们失败，你知道，我们以前见过这种情况。"
+    },
+    {
+      "id": 234,
+      "start_sec": 3146,
+      "speaker": "Kaiser Kuo",
+      "en": "But yeah, fair enough, you couldn't have known. But now, seeing what you have seen, you do have a better sense of what's actually happened as a result, no?",
+      "zh": "不过好吧，说得过去，你当时不可能知道。但现在，看到了已经发生的事情，你对实际产生的结果确实有了更清晰的认识，不是吗？"
+    },
+    {
+      "id": 235,
+      "start_sec": 3158,
+      "speaker": "Evan Osnos",
+      "en": "I do think that China's ability—and it goes back to our peasant da Vincis we were talking about before—that there is this persistent capability to make more out of less, and that was not extinguished by export controls.",
+      "zh": "我确实认为中国的能力——这又回到了我们之前谈到的“农民达芬奇”——那种以少做多的持续能力，并没有被出口管制所扼杀。"
+    },
+    {
+      "id": 236,
+      "start_sec": 3176,
+      "speaker": "Evan Osnos",
+      "en": "But I return to the idea that I do think the counterfactual is tough. We don't know where China would be and where the AI race would be had they not introduced those policies. So yeah, I mean, that would be how I think about the policy choice.",
+      "zh": "但我还是回到那个观点，我认为反事实推演很难。如果他们没有出台那些政策，我们不知道中国现在会处于什么位置，也不知道AI竞赛会是什么样子。所以，是的，这就是我对这一政策选择的看法。"
+    },
+    {
+      "id": 237,
+      "start_sec": 3191,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, I appreciate the candid answer. So your piece has sort of what I take to be the philosophical heart of it, and I want to spend some time on this. You invoke Mankind 2000, those European survivors of fascism, wary both of communist determinism and of American hubris,",
+      "zh": "嗯，感谢你坦诚的回答。你的文章有一个我认为是哲学核心的部分，我想花点时间谈谈这个。你提到了“Mankind 2000”，那些经历过法西斯主义的欧洲幸存者，他们既警惕共产主义的决定论，也警惕美国的傲慢，"
+    },
+    {
+      "id": 238,
+      "start_sec": 3207,
+      "speaker": "Kaiser Kuo",
+      "en": "who warned that man could be absorbed by his machine and insisted the future should belong to everyone and not just to these small groups of oligarchs.",
+      "zh": "他们警告说，人可能会被自己的机器所吞噬，并坚持认为未来应该属于每一个人，而不仅仅是属于这一小撮寡头。"
+    },
+    {
+      "id": 239,
+      "start_sec": 3218,
+      "speaker": "Kaiser Kuo",
+      "en": "And then you write that, spend enough time in Beijing and Washington, and as I said in the beginning, the rivalry looks less like a clash of systems than a race between exactly such groups:",
+      "zh": "然后你写道，在北京和华盛顿待得足够久，就像我在开头说的那样，这种竞争看起来不像是制度的冲突，而更像是恰恰在这类群体之间的赛跑："
+    },
+    {
+      "id": 240,
+      "start_sec": 3228,
+      "speaker": "Kaiser Kuo",
+      "en": "these Beijing techno-mandarins bending tech toward obedience on the one hand, and Trump and the Silicon Valley AGI-pilled tech bro types waving off these foolish rules and wanting to accelerate toward this uncertain future.",
+      "zh": "一边是北京的技术官僚，将技术驯服为服从的工具；另一边是特朗普和硅谷那些沉迷于AGI（通用人工智能）的科技兄弟们，他们对这些愚蠢的规则嗤之以鼻，想要加速冲向这个充满不确定性的未来。"
+    },
+    {
+      "id": 241,
+      "start_sec": 3243,
+      "speaker": "Kaiser Kuo",
+      "en": "That strikes me as a very useful reframing. It takes us out of the kind of democracy versus authoritarian story that Americans like to tell themselves. Did you set out to make that argument, or did the reporting kind of force it on you?",
+      "zh": "我觉得这是一个非常有益的重新建构。它让我们跳出了美国人喜欢讲给自己的那种“民主对抗威权”的叙事。你是打算一开始就提出这个论点，还是在采访报道的过程中不得不得出这个结论？"
+    },
+    {
+      "id": 242,
+      "start_sec": 3259,
+      "speaker": "Evan Osnos",
+      "en": "Oh, it came to me in the course of the reporting, definitely. I mean, I think—and part of the, you know, I've been doing this kind of work now for a long time, meaning writing long pieces—and one of the judgments I've really held fast to is the sense that you can't go into it with a hypothesis and then do everything you can to fortify that.",
+      "zh": "哦，那绝对是在采访报道过程中自然浮现的。我做这种工作已经很久了——我是说写长篇报道——我一直坚守的一个判断是，你不能带着一个预设的假设去采访，然后竭尽全力去证实它。"
+    },
+    {
+      "id": 243,
+      "start_sec": 3282,
+      "speaker": "Evan Osnos",
+      "en": "You'll just end up making a different kind of piece. I mean, there's a place for that; that's an opinion piece. No, I actually had this moment where I realized that the language and the sensibility that I was feeling in Zhongguancun, the technology district in Beijing, was similar to how I often felt in Silicon Valley, which was...",
+      "zh": "那样你最终只会写出另一种文章。当然那种文章也有它的价值，那是评论文章。但我确实有过这样一个时刻，我意识到我在北京的科技区中关村感受到的那种语言和氛围，与我经常在硅谷感受到的非常相似，那就是……"
+    },
+    {
+      "id": 244,
+      "start_sec": 3310,
+      "speaker": "Evan Osnos",
+      "en": "To quote Sam Altman himself, some years ago he said about AI and what was coming, this was in a profile in The New Yorker, not by me, it was by Tad Friend.",
+      "zh": "引用Sam Altman自己的话，几年前他谈到AI以及即将到来的变化时——这是发表在《纽约客》上的一篇人物特写，不是我写的，是Tad Friend写的。"
+    },
+    {
+      "id": 245,
+      "start_sec": 3325,
+      "speaker": "Evan Osnos",
+      "en": "Sam Altman's line was, if I weren't a part of this, if I weren't in on it, I think was the phrase he used, I would be asking why it is that this group of people is going to get to make the decisions for all of us.",
+      "zh": "Sam Altman的那句话是：如果我不是其中的一员，如果我没参与其中——我记得他用的大概是这个词——我也会问，凭什么让这一小群人替我们所有人做决定？"
+    },
+    {
+      "id": 246,
+      "start_sec": 3341,
+      "speaker": "Evan Osnos",
+      "en": "And that idea is a huge point that transcends borders. And I think it is true in the United States, and I feel it very distinctly.",
+      "zh": "这个想法是一个跨越国界的重要议题。我认为在美国确实如此，我能非常明显地感受到。"
+    },
+    {
+      "id": 247,
+      "start_sec": 3352,
+      "speaker": "Evan Osnos",
+      "en": "When we're all trying to figure out why it is that college graduates are booing commencement speakers who mention AI, or when we try to understand the resistance to data centers,",
+      "zh": "当我们都在试图弄清楚为什么大学毕业生会对提到AI的毕业典礼演讲者发出嘘声，或者当我们试图理解人们对数据中心的抵制时，"
+    },
+    {
+      "id": 248,
+      "start_sec": 3365,
+      "speaker": "Evan Osnos",
+      "en": "a lot of the answer hinges, or should hinge, on this question of agency, of control, of the feeling that we have a hand in making our own future.",
+      "zh": "很大一部分答案取决于——或者说应该取决于——这种能动性、控制感的问题，也就是我们感觉自己能够参与塑造自己的未来。"
+    },
+    {
+      "id": 249,
+      "start_sec": 3375,
+      "speaker": "Evan Osnos",
+      "en": "In the United States, people don't describe themselves as lying flat, but there is a very similar instinct.",
+      "zh": "在美国，人们不会把自己描述为“躺平”，但存在一种非常相似的本能。"
+    },
+    {
+      "id": 250,
+      "start_sec": 3384,
+      "speaker": "Evan Osnos",
+      "en": "And I think in China, when you talk to young people about why they don't feel confident to settle down and have kids—Dan Wang in my piece used this phrase.",
+      "zh": "我认为在中国，当你和年轻人聊起为什么他们觉得没有信心安顿下来生孩子时——Dan Wang在我的文章里用了这样一个词。"
+    },
+    {
+      "id": 251,
+      "start_sec": 3396,
+      "speaker": "Evan Osnos",
+      "en": "He was just back from a recent trip to China, and he said, I see this all over the place. I describe it as a serene discontent. He was talking about members of his own extended family who are choosing not to get married and have kids.",
+      "zh": "他刚从中国回来，他说我到处都能看到这种现象，我把它描述为一种“平静的疏离与不满”。他谈到自己大家庭里的成员，正选择不结婚、不生孩子。"
+    },
+    {
+      "id": 252,
+      "start_sec": 3409,
+      "speaker": "Evan Osnos",
+      "en": "So there is that. That's where I come to see this as less about the U.S. versus China than it is about humanism and scientism. From my perspective, these are the two contending systems of thought.",
+      "zh": "所以确实存在这种现象。这也是为什么我逐渐认为，这与其说是美国对抗中国，不如说是人文主义与科学主义之间的较量。在我看来，这是两种相互竞争的思想体系。"
+    },
+    {
+      "id": 253,
+      "start_sec": 3429,
+      "speaker": "Kaiser Kuo",
+      "en": "And it's not just the ideologies, but it's the people that wield them, right? I mean, it's these oligarchs versus, well, everyone.",
+      "zh": "而且这不仅仅是意识形态的问题，还有掌握它们的人，对吧？我的意思是，是这些寡头对抗……嗯，对抗所有人。"
+    },
+    {
+      "id": 254,
+      "start_sec": 3436,
+      "speaker": "Kaiser Kuo",
+      "en": "So I would like to see the struggle be that between ordinary citizens of both countries trying to kind of claw back a voice in their technological future.",
+      "zh": "所以我希望看到这场斗争是两国的普通公民在努力夺回自己在技术未来中的话语权。"
+    },
+    {
+      "id": 255,
+      "start_sec": 3447,
+      "speaker": "Kaiser Kuo",
+      "en": "We see the booing at the commencement speeches in the United States. You don't see that as much in China.",
+      "zh": "我们在美国看到毕业典礼上的嘘声，但在中国你看不到那么多。"
+    },
+    {
+      "id": 256,
+      "start_sec": 3454,
+      "speaker": "Kaiser Kuo",
+      "en": "There seems still—I don't want to overplay my hand here, but it's certainly the case that we're seeing more and more people voicing concerns about AI, but it's still not the levels that you see in the United States.",
+      "zh": "似乎仍然……我不想把话说得太满，但确实有越来越多的人表达对AI的担忧，不过程度仍然不及美国。"
+    },
+    {
+      "id": 257,
+      "start_sec": 3471,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, and I think there's a few things going on. For one thing, you can't really boo your commencement speaker in China without suffering consequences. That would be, shall we say, unwise.",
+      "zh": "是的，我觉得背后有几层原因。首先，在中国你不可能对毕业典礼演讲者喝倒彩而不用承担后果，那怎么说呢，不太明智。"
+    },
+    {
+      "id": 258,
+      "start_sec": 3480,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure, sure. But even in private conversations.",
+      "zh": "当然，当然。不过即便是在私下交谈中也是如此。"
+    },
+    {
+      "id": 259,
+      "start_sec": 3484,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, then we get into the question of, okay, what is the public mood around AI? And as I put in the piece, I think people are generally more open to the idea of advents in new computing technology",
+      "zh": "对，那我们就来到了另一个问题：公众对AI的情绪到底是什么样的？正如我在文章里写的，我认为人们总体上对新计算技术的到来持更开放的态度，"
+    },
+    {
+      "id": 260,
+      "start_sec": 3497,
+      "speaker": "Evan Osnos",
+      "en": "because the computing era of the last 50 years has been accompanied by much larger gains in life outcomes.",
+      "zh": "因为过去50年的计算时代伴随着生活质量方面巨大得多的提升。"
+    },
+    {
+      "id": 261,
+      "start_sec": 3508,
+      "speaker": "Kaiser Kuo",
+      "en": "In lockstep. I mean, the more bandwidth you have access to, the more connectivity, the faster and more powerful the device, the better your life has been.",
+      "zh": "完全是同步的。你能接入的带宽越大、连接越广、设备越快越强，你的生活就越好。"
+    },
+    {
+      "id": 262,
+      "start_sec": 3517,
+      "speaker": "Evan Osnos",
+      "en": "But then here's where it collides with both the constraints on speech in China and then the constraints on knowability, meaning what can we truly know.",
+      "zh": "但正是在这里，它与中国对言论的限制以及对“可知性”的限制——也就是我们究竟能真正了解多少——产生了碰撞。"
+    },
+    {
+      "id": 263,
+      "start_sec": 3528,
+      "speaker": "Evan Osnos",
+      "en": "We're having a really useful, analytically candid conversation about what we can know and not know.",
+      "zh": "我们正在进行一场非常有益、在分析上也很坦诚的对话，探讨什么是我们能知道的，什么是我们不能知道的。"
+    },
+    {
+      "id": 264,
+      "start_sec": 3538,
+      "speaker": "Evan Osnos",
+      "en": "What we don't know in China is—I can get these indicators in conversations with people, regular folks on the street, but also eventually even executives in the AI industries.",
+      "zh": "我们在中国不知道的是——我可以通过与人们交谈获得一些信号，比如街头的普通人，甚至最终包括AI行业的高管。"
+    },
+    {
+      "id": 265,
+      "start_sec": 3550,
+      "speaker": "Evan Osnos",
+      "en": "There is uncertainty about the future. They know that, in the same way that there's uncertainty here. It just can't take on the public form that it takes in the United States.",
+      "zh": "人们对未来存在不确定性，他们知道这一点，就像这里存在不确定性一样。只是它无法采取美国那种公开的形式。"
+    },
+    {
+      "id": 266,
+      "start_sec": 3560,
+      "speaker": "Evan Osnos",
+      "en": "And this is curiously enough—I know this may sound counterintuitive, but part of the political agony in America, where everybody is fighting about everything all the time, is also the way that you begin to work your way towards some kind of idea of public input.",
+      "zh": "而且说来也巧，我知道这听起来可能违反直觉，但美国政治中的那种痛苦——每个人无时无刻不在为所有事情争吵——同时也是人们开始摸索出某种公众参与方式的过程。"
+    },
+    {
+      "id": 267,
+      "start_sec": 3581,
+      "speaker": "Evan Osnos",
+      "en": "And China has its own tools. The Party has its ways of extracting the public mood and trying to understand what it is and meeting it, and it has self-preservation instinct to do so.",
+      "zh": "而中国有它自己的工具。执政党有它收集民意、试图理解民意并加以回应的方式，它也有出于自我保存本能这样做的动力。"
+    },
+    {
+      "id": 268,
+      "start_sec": 3594,
+      "speaker": "Evan Osnos",
+      "en": "But it doesn't always get it right. Part of the reason why I spend part of the piece talking about the one-child policy is to capture the ways in which these instruments of detecting the mood and the outcome and the positives and the negatives of a policy—a policy will stay in place a lot longer than it naturally should because it has the political momentum behind it.",
+      "zh": "但它并不总能做对。我在文章中花了一部分篇幅谈论独生子女政策，部分原因就是为了捕捉这些探测民意、结果以及政策利弊的工具是如何运作的——一项政策维持的时间往往会远远超过它自然应有的期限，因为其背后有政治惯性在推动。"
+    },
+    {
+      "id": 269,
+      "start_sec": 3615,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure. I mean, there's path dependency in every system, and it's not like the will of the people can immediately push you out of a rut you're quite stuck in.",
+      "zh": "确实。每个体制中都有路径依赖，民意也不可能立刻把你从深陷的窠臼中推出来。"
+    },
+    {
+      "id": 270,
+      "start_sec": 3626,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I caution that, you know, look, yes, sure, we may have some preference falsification and stuff like that. But I think that for somebody like me who's been here a very, very long time and talks to a lot of people—and every goddamn conversation I have is about AI, right?",
+      "zh": "是的，我提醒一点，诚然，我们可能会遇到一些偏好伪装之类的情况。但对我这样一个在这里待了非常非常久、也和很多人交谈过的人来说——而且我现在的每一次谈话几乎都离不开AI，对吧？"
+    },
+    {
+      "id": 271,
+      "start_sec": 3643,
+      "speaker": "Kaiser Kuo",
+      "en": "And I just do not feel the same misgiving. I still feel like my old frame from a few years ago of we in the West are in this kind of Black Mirror phase whilst China's still in a Star Trek phase still largely holds.",
+      "zh": "我并没有同样的疑虑。我仍然觉得我几年前提出的那个老框架在很大程度上依然成立：我们西方正处于一种《黑镜》阶段，而中国仍处于《星际迷航》阶段。"
+    },
+    {
+      "id": 272,
+      "start_sec": 3661,
+      "speaker": "Kaiser Kuo",
+      "en": "There's a techno-optimism in China that still pervades, and there's still a kind of buoyancy that it lends to—I mean, and it has more to do than just with the economic experience. It has to do with, you know, how does one climb the ladder of social success in China. It leads through STEM, right?",
+      "zh": "中国依然弥漫着一种技术乐观主义，它带来了一种向上的活力。我的意思是，这不仅仅与经济体验有关，还与在中国如何攀登社会成功的阶梯有关——那条路是通过STEM（理工科）走出来的，对吧？"
+    },
+    {
+      "id": 273,
+      "start_sec": 3680,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, the whole political system is so deeply technocratic, you know, as Dan Wang talked about. And that has effects on the way that people view technology and, you know, their posture toward the scientism you describe as a sort of pervasive ideology. It's very much there.",
+      "zh": "整个政治体制具有如此深厚的技术官僚色彩，正如Dan Wang所谈到的那样。这影响了人们看待技术的方式，以及他们对你所描述的那种作为一种普遍意识形态的科学主义的态度。这种态度非常明显地存在于那里。"
+    },
+    {
+      "id": 274,
+      "start_sec": 3700,
+      "speaker": "Evan Osnos",
+      "en": "I agree with that, but I also think, you know, this is where, to return to the study by Scott Rozelle and other researchers, that that feeling of a closing window of opportunity...",
+      "zh": "我同意这一点，但我也认为，这里就要回到Scott Rozelle和其他研究者的那项研究了，那种机会窗口正在关闭的感觉……"
+    },
+    {
+      "id": 275,
+      "start_sec": 3718,
+      "speaker": "Evan Osnos",
+      "en": "...and Dan Wang mentioned this in his comments to me for this piece, that there is some feeling that if you're not on the winning side of the AI revolution, where do you fit in? And that's very much the feeling here in the US.",
+      "zh": "……而且Dan Wang在为我这篇稿子提供的评论中也提到了这一点，有一种感觉是，如果你不在AI革命的胜利一方，你又该如何自处？这正是美国这里非常强烈的感受。"
+    },
+    {
+      "id": 276,
+      "start_sec": 3734,
+      "speaker": "Evan Osnos",
+      "en": "And I think we'll see how much it is in China. But I agree, I think fundamentally part of what's overshadowing this conversation here in the US is the very distinct and vivid impression of oligarchic control of these new technologies. I mean, it's as vivid as the inauguration stage scene.",
+      "zh": "至于中国在多大程度上也是如此，我想我们拭目以待。但我同意，从根本上说，笼罩在美国这场讨论之上的一部分阴影，是寡头控制这些新技术的那种非常鲜明、生动的印象。就像就职典礼舞台上的那一幕一样生动。"
+    },
+    {
+      "id": 277,
+      "start_sec": 3755,
+      "speaker": "Evan Osnos",
+      "en": "So in China you don't have that feeling. But there is a feeling of oligarchic control of a different kind, because you've got a small group of individuals, as I say, who control the dials for many millions and millions of people.",
+      "zh": "所以在中国你没有那种感觉。但那里有另一种形式的寡头控制感，因为正如我所说，有一小群人掌控着数以百万计、千万计人们的旋钮。"
+    },
+    {
+      "id": 278,
+      "start_sec": 3770,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. In your piece, you're careful to note that, you know, America arrives at its own kind of dystopia by a different route than we're seeing maybe in China. It's not facial recognition everywhere, although, you know, I'd like to see how positive my face is. What were you, 77.67%? That was a great little detail.",
+      "zh": "是的。在你的文章中，你谨慎地指出，美国是通过与我们在中国看到的不同的路径，抵达了它自己那种反乌托邦。这里不是到处都有人脸识别，虽然我倒也想看看我的脸有多“积极”。你当时是多少，77.67%？那个小细节非常棒。"
+    },
+    {
+      "id": 279,
+      "start_sec": 3792,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, exactly. A couple of decimal points, very good precision.",
+      "zh": "对，没错。精确到小数点后两位，非常精准。"
+    },
+    {
+      "id": 280,
+      "start_sec": 3796,
+      "speaker": "Kaiser Kuo",
+      "en": "You have these insurance companies using AI to deny people treatment or deny, you know, payment for treatment. The whole surveillance pricing thing. Waymo, as you talked about in your piece, refusing to answer pretty simple questions to Markey, right?",
+      "zh": "你有这些保险公司利用AI拒绝为人们提供治疗或拒付治疗费用；还有整套监控定价的做法；正如你在文章中谈到的，Waymo拒绝回答Markey提出的非常简单的提问，对吧？"
+    },
+    {
+      "id": 281,
+      "start_sec": 3811,
+      "speaker": "Kaiser Kuo",
+      "en": "Tech-focused defense contractors—all of them have weirdly Tolkien-inspired names—they're kind of fusing national security, law enforcement, and immigration into this single very scary apparatus. You make the argument that the distinction is eroding.",
+      "zh": "以技术为导向的国防承包商——它们全都有着古怪的、受Tolkien启发而起的名字——它们正在把国家安全、执法和移民事务融合成一个单一且非常可怕的机器。你提出，这几者之间的界限正在消弭。"
+    },
+    {
+      "id": 282,
+      "start_sec": 3830,
+      "speaker": "Kaiser Kuo",
+      "en": "So I kept thinking, as I often suspect myself, the deep story of your piece is actually about convergence, right? It's not about these two very different systems, but it's about how these two systems are arriving at, you know, concentration of wealth and power and techno-solutionism from, you know, maybe opposite directions.",
+      "zh": "所以我一直在想，正如我自己经常怀疑的那样，你这篇文章的深层主线其实是关于“趋同”，对吧？它不是关于这两个截然不同的体制，而是关于这两个体制如何从或许相反的方向，抵达了财富与权力的集中以及技术万能主义。"
+    },
+    {
+      "id": 283,
+      "start_sec": 3852,
+      "speaker": "Kaiser Kuo",
+      "en": "But I wonder, is the American critique of China's techno-authoritarianism partly a way of not looking squarely in the mirror itself? I mean...",
+      "zh": "但我想知道，美国对中国技术威权主义的批评，是不是在某种程度上逃避了正视自己镜中的模样？我是说……"
+    },
+    {
+      "id": 284,
+      "start_sec": 3863,
+      "speaker": "Evan Osnos",
+      "en": "I do think so. Yeah. Look, I don't gloss over the differences—profound differences in the level of political input that you can have in a big, messy democracy and what you can have in a one-party authoritarian state. Like, I think we have to acknowledge those differences. Those are huge.",
+      "zh": "我确实这么认为。听着，我并不粉饰或回避那些差异——在一个庞大而混乱的民主国家里所能拥有的政治参与程度，与在一个一党制威权国家里所能拥有的之间，存在着深刻的差异。我觉得我们必须承认这些差异，它们是巨大的。"
+    },
+    {
+      "id": 285,
+      "start_sec": 3882,
+      "speaker": "Evan Osnos",
+      "en": "And yet at the same time, we are in a country now in the United States where the accumulation of power in the hands of a very small group of people has reached such levels, really beyond any recognizable...",
+      "zh": "然而与此同时，我们现在的美国正处于这样一种境地：权力在极少数人手中的集聚已经达到了如此高的程度，真的超出了任何我们所熟知的……"
+    },
+    {
+      "id": 286,
+      "start_sec": 3898,
+      "speaker": "Evan Osnos",
+      "en": "...precedent in American history, that these entities and these individuals are becoming nearly sovereign. I mean, this is the thrust of my last book, The Haves and Have-Yachts, is this idea that we...",
+      "zh": "……美国历史上的先例，这些实体和这些个人正变得几乎拥有主权。我的意思是，这就是我上一本书《富豪与游艇》（The Haves and Have-Yachts）的核心主旨，即我们……"
+    },
+    {
+      "id": 287,
+      "start_sec": 3913,
+      "speaker": "Kaiser Kuo",
+      "en": "Best name ever, by the way.",
+      "zh": "顺便说一句，书名起得太棒了。"
+    },
+    {
+      "id": 288,
+      "start_sec": 3914,
+      "speaker": "Evan Osnos",
+      "en": "...in uncharted territory. So it turns out a title is useful. But I think it really was a case where I was trying to conceptualize a perversion of American democracy that was most vivid on that inauguration stage in 2025.",
+      "zh": "……正处于未知领域。所以事实证明，好书名确实管用。但我认为，这确实是我试图去概念化美国民主的一种扭曲，而这种扭曲在2025年的就职典礼舞台上表现得最为生动。"
+    },
+    {
+      "id": 289,
+      "start_sec": 3936,
+      "speaker": "Evan Osnos",
+      "en": "When you saw many of the world's richest people in strange political communion with the leader of the most powerful military in the world.",
+      "zh": "当你看到许多世界上最富有的人，与世界上最强大军队的领导人处于一种奇怪的政治共生状态时。"
+    },
+    {
+      "id": 290,
+      "start_sec": 3946,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 291,
+      "start_sec": 3947,
+      "speaker": "Evan Osnos",
+      "en": "And coming to terms with what that means for individual liberty in a country that is preparing, at that point was preparing to celebrate 250 years of democracy. I mean, that is the heart of the matter.",
+      "zh": "并正视这对一个当时正准备庆祝民主250周年的国家的个人自由意味着什么。我是说，这就是问题的核心。"
+    },
+    {
+      "id": 292,
+      "start_sec": 3960,
+      "speaker": "Evan Osnos",
+      "en": "But I want to be vigilant about the fact that I don't see a simple sameness in the political conditions produced by oligarchy in America and oligarchy in China.",
+      "zh": "但我想保持警惕的一点是，我认为美国的寡头政治和中国的寡头政治所产生的政治状况，并不能简单地画上等号。"
+    },
+    {
+      "id": 293,
+      "start_sec": 3975,
+      "speaker": "Evan Osnos",
+      "en": "I think it is a fact that—and it can seem hard to squint and see it today, given the frailties in American democracy—but it is a fact that we do have these avenues for the public will to make its way onto the front page.",
+      "zh": "我认为这是一个事实——鉴于美国民主的脆弱性，今天可能很难一眼看清这一点——但事实是，我们确实拥有这些渠道，让公众意愿能够登上报纸头版。"
+    },
+    {
+      "id": 294,
+      "start_sec": 3994,
+      "speaker": "Evan Osnos",
+      "en": "And I'm talking to you, in fact, from Michigan, which is where we are as a family this week. And you know, this Michigan has been ground zero for the political conversation in the U.S. around what the Democratic Party will look like.",
+      "zh": "事实上，我此刻正从密歇根州和你连线，我们全家这周都在这里。你知道，密歇根州一直是美国政治讨论的震中，大家都在讨论民主党未来会是什么样子。"
+    },
+    {
+      "id": 295,
+      "start_sec": 4012,
+      "speaker": "Evan Osnos",
+      "en": "How far left will it go? How far, you know, is there a center of the party? And that kind of conversation, to use a very bland word for it, is healthy for a party. It has to happen if you're going to figure out what you stand for and if anybody will support you.",
+      "zh": "它会向左走多远？党内是否还存在中间派？用个非常平淡的词来形容，这种讨论对一个政党来说是健康的。如果你想知道自己代表什么，以及是否会有人支持你，这种讨论就必须发生。"
+    },
+    {
+      "id": 296,
+      "start_sec": 4029,
+      "speaker": "Evan Osnos",
+      "en": "And you can't have that conversation in China, to state the obvious. So, you know, I try to avoid coming up with a simple 'here's who's winning and here's who's losing,' and that's because I see a whole lot of strength and weakness on both sides.",
+      "zh": "显而易见，在中国你无法进行这样的讨论。所以，我尽量避免得出简单的“谁赢谁输”的结论，因为我在双方身上都看到了很多优势和劣势。"
+    },
+    {
+      "id": 297,
+      "start_sec": 4043,
+      "speaker": "Kaiser Kuo",
+      "en": "One of the things that I've really noticed is, across the political spectrum, there is evidence of sort of envy of certain facets of China's system. You see it on the left in what I would describe as maybe one of the more vital pieces of the Democratic Party, the Abundance movement, right?",
+      "zh": "我真正注意到的一个现象是，横跨整个政治光谱，都有迹象表明人们对中国体制的某些方面心存某种羡慕。在左翼，你可以从我称之为民主党中或许最有活力的部分之一——“丰裕运动”（Abundance movement）——中看到这一点，对吧？"
+    },
+    {
+      "id": 298,
+      "start_sec": 4063,
+      "speaker": "Kaiser Kuo",
+      "en": "You see a certain envy for China's ability to continue to manufacture, to provide, you know, consumer surplus. You see it on the right with the envy of the sort of techno-authoritarianism, its ability to surveil and to constrain.",
+      "zh": "你会看到某种对中国持续制造能力、提供消费者剩余能力的羡慕。在右翼，你会看到对那种技术威权主义、对监视和约束能力的羡慕。"
+    },
+    {
+      "id": 299,
+      "start_sec": 4081,
+      "speaker": "Kaiser Kuo",
+      "en": "You've read my 'Great Reckoning' piece, right? Hopefully maybe you remember some of the tangents in intellectual history.",
+      "zh": "你读过我那篇《大清算》（Great Reckoning）的文章，对吧？希望你或许还记得里面关于思想史的一些旁支论述。"
+    },
+    {
+      "id": 300,
+      "start_sec": 4088,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, absolutely.",
+      "zh": "是的，当然记得。"
+    },
+    {
+      "id": 301,
+      "start_sec": 4089,
+      "speaker": "Kaiser Kuo",
+      "en": "Your own piece goes into a bit of it. You quote Li Hongzhang saying 'learn the superior skills of the barbarians in order to control the barbarians.' I wrote in that 'Great Reckoning' piece about the late Joseph Levenson, the Berkeley intellectual historian that I really, really admire kind of immoderately.",
+      "zh": "你自己的文章也涉及了一点。你引用了李鸿章的话，说“师夷长技以制夷”。我在《大清算》那篇文章里写到了已故的Joseph Levenson，他是加州大学伯克利分校的思想史学家，我非常、非常地钦佩他。"
+    },
+    {
+      "id": 302,
+      "start_sec": 4108,
+      "speaker": "Kaiser Kuo",
+      "en": "He described a stable civilization as one where meum—you know, what is ours, inherited, our self-understanding—remains somehow in harmony with verum, you know, what is observably true, kind of dispassionately when you look at the outside world.",
+      "zh": "他将一个稳定的文明描述为：meum——也就是“我们的”、继承而来的、我们的自我认知——与verum——也就是当你冷静地审视外部世界时，客观上可观察到的真实——在某种程度上保持和谐。"
+    },
+    {
+      "id": 303,
+      "start_sec": 4125,
+      "speaker": "Kaiser Kuo",
+      "en": "And China's crisis after the Opium Wars was this agonizing recognition that, you know, things are out of whack, that it had split apart. It took a century and a half of upheaval to kind of close that gap, arguably.",
+      "zh": "而中国在鸦片战争之后的危机，是一种痛苦的认识：事情失衡了，这两者分裂了。可以说，中国花了整整一个半世纪的动荡才弥合了这道鸿沟。"
+    },
+    {
+      "id": 304,
+      "start_sec": 4139,
+      "speaker": "Kaiser Kuo",
+      "en": "I would suggest America is now in the early stages of the same kind of a crisis. It's a nation whose story about itself—you know, that it's permanently ahead, that it's forever exceptional...",
+      "zh": "我想说，美国现在正处于同一种危机的早期阶段。这个国家关于自身的叙事——比如它永远领先、它永远例外……"
+    },
+    {
+      "id": 305,
+      "start_sec": 4154,
+      "speaker": "Kaiser Kuo",
+      "en": "Even, you know, things that you've talked about, that this messy plural system somehow can convey the will of the people to the front page—I have my doubts about that sometimes.",
+      "zh": "甚至包括你刚才提到的，这个混乱的多元体制在某种程度上能够将人民的意愿传递到头版——我有时对此也抱有怀疑。"
+    },
+    {
+      "id": 306,
+      "start_sec": 4164,
+      "speaker": "Kaiser Kuo",
+      "en": "But the default setting of modernity that we've always assumed is ours, it no longer matches what, you know, come on, anyone with eyes can sort of see.",
+      "zh": "但我们一直以为属于我们的现代性默认设置，已经不再符合任何有眼睛的人都能看到的现实了。"
+    },
+    {
+      "id": 307,
+      "start_sec": 4174,
+      "speaker": "Kaiser Kuo",
+      "en": "So do you see your piece, whether you intended it or not, as kind of a document of the American meum-verum gap widening in real time? I mean, I couldn't help but sort of read it that way.",
+      "zh": "那么，无论你是否有意为之，你是否觉得你的文章在某种程度上记录了美国的meum-verum鸿沟正在实时拉大？我是说，我忍不住会这样去解读它。"
+    },
+    {
+      "id": 308,
+      "start_sec": 4189,
+      "speaker": "Kaiser Kuo",
+      "en": "Where do you see Americans doing the really hard work of intellectual reconstruction versus what I might call this kind of desperate defense of comfortable illusions? China is really putting this into very stark relief, is what I would contend.",
+      "zh": "你觉得美国人在哪些地方正在进行真正艰苦的思想重建工作，又在哪些地方是在绝望地捍卫舒适的幻觉？我认为，中国确实把这一点衬托得非常鲜明。"
+    },
+    {
+      "id": 309,
+      "start_sec": 4209,
+      "speaker": "Evan Osnos",
+      "en": "So I would answer it this way, which is that it was almost 10 years ago actually, I wrote a piece again going back to China to take stock of things.",
+      "zh": "所以我会这样回答：其实差不多十年前，我写过一篇文章，也是再次回到中国去审视那里的情况。"
+    },
+    {
+      "id": 310,
+      "start_sec": 4221,
+      "speaker": "Evan Osnos",
+      "en": "And the bottom line on the story when you got to the end was that in Washington at the time there was this ascendant view—this was in the early years of the first Trump term—that you could somehow wrestle China back into the past.",
+      "zh": "那篇文章读到最后的核心结论是，当时的华盛顿——那是特朗普第一任期的头几年——有一种占主导地位的观点，认为你可以通过某种方式把中国强行拉回到过去。"
+    },
+    {
+      "id": 311,
+      "start_sec": 4240,
+      "speaker": "Evan Osnos",
+      "en": "That you could say, all right, we're going to defeat China. And I was making the case in that piece that that's just not realistic, it was not plausible.",
+      "zh": "认为你可以说，好吧，我们要击败中国。而我在那篇文章里论证说，这根本不现实，也不太可能。"
+    },
+    {
+      "id": 312,
+      "start_sec": 4252,
+      "speaker": "Kaiser Kuo",
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "id": 313,
+      "start_sec": 4253,
+      "speaker": "Evan Osnos",
+      "en": "That these two countries were going to be contending with one another in the century ahead. And I said, and the project for the United States then is to contest China's moral vision of the future. That was the last line of that piece.",
+      "zh": "这两个国家在未来的一个世纪里将会相互竞争。我说，那么美国当时的任务就是去抗衡中国对未来的道德愿景。那是那篇文章的最后一句。"
+    },
+    {
+      "id": 314,
+      "start_sec": 4270,
+      "speaker": "Evan Osnos",
+      "en": "And now fast forward to today, and I would say that under the Trump administration, we're flunking the test of contesting a moral vision of the future from China, because we're not providing one that the world is attracted to right now.",
+      "zh": "现在快进到今天，我想说在特朗普政府执政下，我们在抗衡中国对未来的道德愿景这场考验中不及格，因为我们现在并没有提供一个能吸引世界的愿景。"
+    },
+    {
+      "id": 315,
+      "start_sec": 4285,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure.",
+      "zh": "确实。"
+    },
+    {
+      "id": 316,
+      "start_sec": 4288,
+      "speaker": "Evan Osnos",
+      "en": "But here's the thing, is that this is a dynamic condition in the United States, and nothing stays what it is politically for very long.",
+      "zh": "但问题在于，在美国这是一种动态的状况，在政治上没有什么东西会长时间保持原样。"
+    },
+    {
+      "id": 317,
+      "start_sec": 4299,
+      "speaker": "Evan Osnos",
+      "en": "And this is where I am, you know, I know you're skeptical of the idea that the political debate that makes its way from the street to the front page of the newspaper—where newspapers still exist—that that's meaningful.",
+      "zh": "这就是我的看法，我知道你对于那种从街头走向报纸头版——如果报纸还存在的话——的政治辩论是否真有意义持怀疑态度。"
+    },
+    {
+      "id": 318,
+      "start_sec": 4313,
+      "speaker": "Evan Osnos",
+      "en": "I'll tell you why I do think it's meaningful. It's that at the same moment that we're seeing all of these political institutions losing credibility here, you're also seeing things happen.",
+      "zh": "我告诉你为什么我确实认为它有意义。因为在看到所有这些政治机构在这里失去公信力的同时，你也在看到一些新的事情正在发生。"
+    },
+    {
+      "id": 319,
+      "start_sec": 4327,
+      "speaker": "Evan Osnos",
+      "en": "I mean, from a kind of personal perspective, one of the things that I see is the revival of local culture and local community.",
+      "zh": "我是说，从我个人的角度来看，我看到的事情之一是地方文化和地方社区的复兴。"
+    },
+    {
+      "id": 320,
+      "start_sec": 4338,
+      "speaker": "Evan Osnos",
+      "en": "My wife, Sarah Beth, who you know, works for an organization called the American Journalism Project, which is working on rebuilding local news in America.",
+      "zh": "我的妻子Sarah Beth——你认识她——在一家名为American Journalism Project的机构工作，这家机构致力于重建美国的地方新闻。"
+    },
+    {
+      "id": 321,
+      "start_sec": 4349,
+      "speaker": "Evan Osnos",
+      "en": "And it's not doing it by saying, okay, we're going to take the same old newspapers and build them back up. In many cases, it's about seeding or cultivating new nonprofit news organizations, and then they grow in communities that have lost their newspaper.",
+      "zh": "它并不是说，好吧，我们要把原来的老报纸重新扶起来。在很多情况下，它是关于播种或培育新的非营利性新闻机构，然后让它们在失去了本地报纸的社区里成长起来。"
+    },
+    {
+      "id": 322,
+      "start_sec": 4367,
+      "speaker": "Evan Osnos",
+      "en": "Now, I'll tell you why I'm going down this long—it's not as much of a digression as it might sound. You know, Arthur Miller had this idea of a newspaper. He said it was a nation talking to itself.",
+      "zh": "现在我告诉你为什么要扯这么远——这其实并不像听起来那么跑题。Arthur Miller对报纸有一个看法，他说报纸就是一个国家在自言自语。"
+    },
+    {
+      "id": 323,
+      "start_sec": 4379,
+      "speaker": "Kaiser Kuo",
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "id": 324,
+      "start_sec": 4380,
+      "speaker": "Evan Osnos",
+      "en": "And that's true in a local community as well. And I think one of the things that is happening in this country is that as the national conversation gets more frozen and polarized, you do have this desire to rebuild communities from within.",
+      "zh": "在地方社区也是如此。我认为这个国家正在发生的事情之一是，随着全国性的对话变得更加僵化和两极分化，人们确实有一种从内部重建社区的渴望。"
+    },
+    {
+      "id": 325,
+      "start_sec": 4399,
+      "speaker": "Evan Osnos",
+      "en": "And local news organizations are an expression of that, and it's one of the ways that you see it made visible.",
+      "zh": "而地方新闻机构就是这种渴望的一种体现，也是你能够直观看到它的方式之一。"
+    },
+    {
+      "id": 326,
+      "start_sec": 4407,
+      "speaker": "Evan Osnos",
+      "en": "I have a harder time finding that conversation—it's certainly not playing out in the newspapers of China, to be obvious, because those are not domains of genuinely open free expression.",
+      "zh": "我很难在中国找到这种对话——很明显，它肯定不是在中国的报纸上展开的，因为那些地方并不是真正开放、自由表达的领域。"
+    },
+    {
+      "id": 327,
+      "start_sec": 4420,
+      "speaker": "Evan Osnos",
+      "en": "You see it much more in the margins of culture. It's playing out in fiction, it's playing out in other areas where people can make more elliptical arguments for what they want.",
+      "zh": "你更多是在文化的边缘看到它。它发生在小说里，发生在其他人们可以用更委婉的方式表达诉求的领域。"
+    },
+    {
+      "id": 328,
+      "start_sec": 4433,
+      "speaker": "Evan Osnos",
+      "en": "But one of the ways it's also playing out is with this \"serene discontent,\" to borrow Dan Wang's phrase.",
+      "zh": "但它显现出来的另一种方式，借用Dan Wang的话说，就是这种“平静的怨气”。"
+    },
+    {
+      "id": 329,
+      "start_sec": 4437,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure.",
+      "zh": "没错。"
+    },
+    {
+      "id": 330,
+      "start_sec": 4440,
+      "speaker": "Evan Osnos",
+      "en": "And I think we have to kind of account for that. So the reason why I am always wary of sort of saying, okay, China's pulled into the lead or the United States has pulled into the lead, is because this is a competition that will go on in many forms over a long period of time.",
+      "zh": "我认为我们必须把这一点考虑进去。所以我之所以总是对“好吧，中国领先了”或“美国领先了”这类说法保持警惕，是因为这是一场将以多种形式持续很长时间的竞争。"
+    },
+    {
+      "id": 331,
+      "start_sec": 4460,
+      "speaker": "Evan Osnos",
+      "en": "And we don't know exactly what China's health is. Just in the last few days, there's been this recurring conversation about, well, what is the health of the economy?",
+      "zh": "而且我们并不确切知道中国的健康状况如何。就在过去几天里，大家还在反复讨论，中国的经济健康状况到底怎么样？"
+    },
+    {
+      "id": 332,
+      "start_sec": 4470,
+      "speaker": "Evan Osnos",
+      "en": "And we can take the measures that I can describe in this piece, all of the advances I feel and see on the ground when I'm there, and at the same time you can read—in many of the same paragraphs—will then say, and here's why I also question what I'm seeing. So that is the necessarily...",
+      "zh": "我们可以衡量我在文章里描述的那些指标，所有我在当地亲身感受到和看到的进步；但与此同时，你也能读到——甚至就在很多相同的段落里——我为什么也会质疑我所看到的。所以这必然是……"
+    },
+    {
+      "id": 333,
+      "start_sec": 4489,
+      "speaker": "Evan Osnos",
+      "en": "multifaceted judgment that you have to reach in a system in which you can't have total fidelity.",
+      "zh": "在一个无法做到完全保真的系统里，你必须做出多维度的判断。"
+    },
+    {
+      "id": 334,
+      "start_sec": 4497,
+      "speaker": "Kaiser Kuo",
+      "en": "Sure, sure. I am sitting in admiration of your faith in this system. It feels to me like faith, in that it's not necessarily supported by empirical evidence, but I want it to be so.",
+      "zh": "当然，当然。我坐在这一脸钦佩地看着你对这个系统的信心。在我看来这有点像信仰，因为它未必有实证支持，但我希望它是真的。"
+    },
+    {
+      "id": 335,
+      "start_sec": 4514,
+      "speaker": "Kaiser Kuo",
+      "en": "I want to nudge you back to my discussion about the 19th century a bit. We had mentioned Li Hongzhang.",
+      "zh": "我想把你拉回到我之前关于19世纪的讨论。我们提到了李鸿章。"
+    },
+    {
+      "id": 336,
+      "start_sec": 4520,
+      "speaker": "Evan Osnos",
+      "en": "Yeah.",
+      "zh": "对。"
+    },
+    {
+      "id": 337,
+      "start_sec": 4521,
+      "speaker": "Kaiser Kuo",
+      "en": "One thing—I was in this conversation with an old China hand friend of mine, who half-jokingly suggested that we might be in a self-strengthening period. You know, the self-strengthening reformers of the 1860s, they thought China could adopt Western techniques, the yong, the usages of the West, while preserving its Confucian essence, its ti.",
+      "zh": "有一件事——我之前和一位中国通老朋友聊天，他半开玩笑地说我们可能正处于一个“自强运动”时期。你知道，19世纪60年代的自强运动改革者，他们认为中国可以采纳西方的技术，也就是“用”，西方的实用之道，同时保留儒家本质，也就是“体”。"
+    },
+    {
+      "id": 338,
+      "start_sec": 4544,
+      "speaker": "Kaiser Kuo",
+      "en": "It failed, my hero Joseph Levenson argued, because the techniques were not ultimately detachable from the civilization that produced them, right?",
+      "zh": "它失败了，我的偶像Joseph Levenson认为，是因为技术归根结底无法与产生它的文明剥离开来，对吧？"
+    },
+    {
+      "id": 339,
+      "start_sec": 4554,
+      "speaker": "Kaiser Kuo",
+      "en": "I keep looking at America and thinking, look, what, suddenly industrial policy, state-directed AI investment, export controls, a president that's taking government stakes in Intel and other chipmakers? It feels like Chinese yong, right? Adopted kind of in a rush without really having had a proper national conversation about it,",
+      "zh": "我一直看着美国，心想，怎么突然之间就搞起产业政策、国家主导的人工智能投资、出口管制，还有一个让政府入股Intel和其他芯片制造商的总统？这感觉像是中国的“用”，对吧？在没有真正进行过恰当的全国性讨论的情况下，就匆匆采纳了，"
+    },
+    {
+      "id": 340,
+      "start_sec": 4577,
+      "speaker": "Kaiser Kuo",
+      "en": "while insisting that it's all done so that this precious American ti somehow remains intact. And I would add that when David Sacks warns that an FDA for artificial intelligence would mean losing to China,",
+      "zh": "同时却坚称这一切都是为了某种程度上保持宝贵的美国之“体”完好无损。我还要补充一点，当David Sacks警告说为人工智能设立一个类似FDA的机构意味着会输给中国时，"
+    },
+    {
+      "id": 341,
+      "start_sec": 4591,
+      "speaker": "Kaiser Kuo",
+      "en": "one could say that we're not just borrowing Chinese tools, we're in the process shedding precisely the kinds of constraints—law, deliberation, accountability—that were supposed to be that precious American essence, right? I mean, that's what I think the essence is, right?",
+      "zh": "有人可能会说，我们不只是在借用中国的工具，我们在这个过程中恰恰抛弃了那些约束——法律、审议、问责——而这些本应是那宝贵的美国本质，对吧？我是说，我认为本质就在这儿，对吧？"
+    },
+    {
+      "id": 342,
+      "start_sec": 4611,
+      "speaker": "Kaiser Kuo",
+      "en": "So I feel like the US is running the self-strengthening playbook and kind of screwing it up. I wonder if it ends the same way.",
+      "zh": "所以我感觉美国正在照搬自强运动的剧本，而且有点搞砸了。我想知道这会不会以同样的方式收场。"
+    },
+    {
+      "id": 343,
+      "start_sec": 4622,
+      "speaker": "Evan Osnos",
+      "en": "Well, I think that there's another way to look at the history here and say, well, is it possible that the United States is capable of this, you know, all-hands-on-deck dedication to a national goal, right? That's always the dream, is can we rekindle John F. Kennedy setting us out to get to the moon?",
+      "zh": "嗯，我觉得还有另一种看待这段历史的方式，那就是说，美国有没有可能具备这种能力，你知道，就是全体动员、全情投入于一个国家目标？这一直是大家的梦想，我们能否重燃当年John F. Kennedy带领我们奔向月球的那种激情？"
+    },
+    {
+      "id": 344,
+      "start_sec": 4648,
+      "speaker": "Evan Osnos",
+      "en": "And there's a reason why that feels kind of sepia-toned, because it's been a while since we felt that. But it is also true that in the same way that the United States misjudged China's capacity to light a fire under itself over the course of the last 10 years,",
+      "zh": "那种感觉之所以显得有些泛黄怀旧，是有原因的，因为我们已经很久没有那种感觉了。但同样真实的是，正如美国在过去十年里误判了中国自我激励、奋起直追的能力一样，"
+    },
+    {
+      "id": 345,
+      "start_sec": 4667,
+      "speaker": "Evan Osnos",
+      "en": "I think China sometimes runs the risk of underestimating what happens when you wake the dragon in the United States. And but I would also shift the focus to that interesting scientism versus humanism debate,",
+      "zh": "我认为中国有时也冒着低估惊醒美国这条巨龙后会发生什么的风险。不过，我也想把焦点转移到那个有趣的科学主义与人文主义之争上，"
+    },
+    {
+      "id": 346,
+      "start_sec": 4684,
+      "speaker": "Evan Osnos",
+      "en": "because there's another Sputnik moment going on, which is it's not just the United States waking up to the Chinese technological challenge. There's also Americans waking up to the challenge posed by overweening control from a small group of technology powerhouses.",
+      "zh": "因为还有另一个“斯普特尼克时刻”正在发生，那就是不仅美国意识到了中国的技术挑战，美国人也开始意识到一小群科技巨头过度控制所带来的挑战。"
+    },
+    {
+      "id": 347,
+      "start_sec": 4704,
+      "speaker": "Evan Osnos",
+      "en": "And what does that mean? What is the populist response to that? I read a fascinating book recently, which will come out in the fall, from Jill Lepore, my colleague at The New Yorker,",
+      "zh": "这意味着什么？民粹主义对此会有什么反应？我最近读了一本非常精彩的书，将在今年秋天出版，作者是我在《纽约客》的同事Jill Lepore，"
+    },
+    {
+      "id": 348,
+      "start_sec": 4715,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I love her. Yeah.",
+      "zh": "对，我很喜欢她。"
+    },
+    {
+      "id": 349,
+      "start_sec": 4716,
+      "speaker": "Evan Osnos",
+      "en": "And she's brilliant. And she's a historian, of course, of American governance, also teaches at Harvard Law School in addition to the college. And I think one of the insights she brings—this book is called The Rise and Fall of the Artificial State—is that",
+      "zh": "她非常出色。她当然是美国治理史学家，除了在学院任教，也在Harvard Law School授课。我觉得她这本书——书名叫《人造国家的兴衰》（The Rise and Fall of the Artificial State）——带来的洞见之一是，"
+    },
+    {
+      "id": 350,
+      "start_sec": 4733,
+      "speaker": "Evan Osnos",
+      "en": "there are ways in which technology will be naturally absorbed and adopted by Americans, but there are also ways in which it will run up against some fundamental beliefs that Americans have about control and about freedom, about liberty.",
+      "zh": "技术在某些方面会被美国人自然地吸收和采纳，但在另一些方面，它会撞上美国人关于控制、关于自由的一些根本信念。"
+    },
+    {
+      "id": 351,
+      "start_sec": 4749,
+      "speaker": "Evan Osnos",
+      "en": "And we're beginning to see that friction, that tension. And for her, her Sputnik moment was ChatGPT, as she says.",
+      "zh": "我们开始看到这种摩擦和张力了。对她而言，正如她所说，她的“斯普特尼克时刻”就是ChatGPT。"
+    },
+    {
+      "id": 352,
+      "start_sec": 4764,
+      "speaker": "Evan Osnos",
+      "en": "That was when she started to think hard about whether we were going to apply AI wrongly to democratic functions, whether we really do want to have AI crafting every message by every politician.",
+      "zh": "从那时起，她开始认真思考我们是否会把人工智能错误地应用于民主职能，我们是否真的希望让人工智能来撰写每一位政客的每一条信息。"
+    },
+    {
+      "id": 353,
+      "start_sec": 4782,
+      "speaker": "Evan Osnos",
+      "en": "Do we actually really want the profusion of fake imagery and of the gradual...",
+      "zh": "我们真的希望看到虚假图像的泛滥，以及那种渐进式的……"
+    },
+    {
+      "id": 354,
+      "start_sec": 4794,
+      "speaker": "Evan Osnos",
+      "en": "...hollowing out of any credible political discourse because people will just come to believe everything is fake.",
+      "zh": "……任何可信政治话语的空心化，因为人们最终会相信一切都是假的。"
+    },
+    {
+      "id": 355,
+      "start_sec": 4801,
+      "speaker": "Evan Osnos",
+      "en": "And so she's making this case that I think is kind of front-running where the public is moving.",
+      "zh": "因此，她提出的这个论点，我认为某种程度上走在公众动向的前面。"
+    },
+    {
+      "id": 356,
+      "start_sec": 4807,
+      "speaker": "Evan Osnos",
+      "en": "And I've really come to believe that maybe the most interesting political question in the United States is why the kids were booing, why the graduates were booing at the commencements.",
+      "zh": "我真的越来越相信，美国或许最有趣的政治问题是，为什么那些年轻人、那些毕业生会在毕业典礼上发出嘘声。"
+    },
+    {
+      "id": 357,
+      "start_sec": 4817,
+      "speaker": "Evan Osnos",
+      "en": "We've talked a bit about it, but if you could really dig into understanding all the layers of that, I think one would learn not only about where things are going here, but it would also reflect in interesting ways on what is being said and unsaid in China, and how people are thinking about technology.",
+      "zh": "我们之前稍微聊过这个，但如果你能真正深入挖掘并理解其中的所有层面，我认为人们不仅能了解美国局势的走向，还能以有趣的方式折射出中国正在说的和没说的东西，以及人们是如何看待技术的。"
+    },
+    {
+      "id": 358,
+      "start_sec": 4837,
+      "speaker": "Kaiser Kuo",
+      "en": "I would love for you to write on this, and why all the NIMBYism about data centers and what. Yeah, it's fascinating.",
+      "zh": "我非常希望你能写写这个，还有为什么围绕数据中心会出现那么多“邻避主义”之类的现象。是的，这太有意思了。"
+    },
+    {
+      "id": 359,
+      "start_sec": 4844,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, the cynic in me—what's left of it, I'm not a cynic by nature—but I feel like the reaction to this little bunch of oligarchs is: how do I get a hold of the secondary market and buy some Anthropic before they list? It's crazy, but...",
+      "zh": "我是说，我内心残存的那点犬儒主义——我本性并不是犬儒主义者——让我觉得，人们对这一小撮寡头的反应是：我怎么才能在Anthropic上市前通过二级市场买到它的股票？这很疯狂，但是……"
+    },
+    {
+      "id": 360,
+      "start_sec": 4864,
+      "speaker": "Kaiser Kuo",
+      "en": "I want to wrap up here a little bit. Mark Leonard tells you—Mark's a great guy, he's at the European Council on Foreign Relations—tells you the American order is dead and beyond redemption.",
+      "zh": "我想在这里稍微收一下尾。Mark Leonard——Mark人很棒，他在European Council on Foreign Relations——告诉你，美国主导的秩序已经死亡，无可挽救。"
+    },
+    {
+      "id": 361,
+      "start_sec": 4877,
+      "speaker": "Kaiser Kuo",
+      "en": "This cuts quite against the sort of liberal revival that you seem to be hoping for. But what follows is not a Chinese order, in his thinking, but an unorder.",
+      "zh": "这与你似乎希望看到的那种自由主义复兴相当背道而驰。但在他看来，接下来出现的并不是中国主导的秩序，而是一种“无秩序”。"
+    },
+    {
+      "id": 362,
+      "start_sec": 4890,
+      "speaker": "Kaiser Kuo",
+      "en": "And then there are other people you talk to: Suisheng Zhao's Hobbesian scramble, every country just sort of hunting for chokepoints and hedging against the others.",
+      "zh": "还有你采访过的其他人：赵穗生所说的霍布斯式争夺，每个国家都在寻找“卡脖子”的筹码，并对冲其他国家的风险。"
+    },
+    {
+      "id": 363,
+      "start_sec": 4901,
+      "speaker": "Kaiser Kuo",
+      "en": "Patty Kim, who's been on the show, she's at Brookings, describes a kind of \"China first\" posture—that it's all about influence without responsibility, which is the thesis of her new book, which I'll be reading as soon as my self-imposed summer ban on any nonfiction lifts on Labor Day.",
+      "zh": "上过节目的Brookings学者Patty Kim描述了一种“中国优先”的姿态——一切都是为了只要影响力、不担责任。这也是她新书的核心论点，等劳动节我给自己设定的夏季非虚构类禁读令解除后，我马上就会去读。"
+    },
+    {
+      "id": 364,
+      "start_sec": 4920,
+      "speaker": "Kaiser Kuo",
+      "en": "I really look forward to talking to her about that.",
+      "zh": "我真的很期待和她聊聊这本书。"
+    },
+    {
+      "id": 365,
+      "start_sec": 4924,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, I've read that book and it's terrific, actually.",
+      "zh": "是啊，我读过那本书，确实非常精彩。"
+    },
+    {
+      "id": 366,
+      "start_sec": 4927,
+      "speaker": "Kaiser Kuo",
+      "en": "I can't wait. That's first on my list once the ban lifts. But look, Americans and Chinese are not the only people in the damn world. There are six billion others out there who are citizens of neither superpower, and they have a big stake in what this race actually portends.",
+      "zh": "我等不及了，禁令一解除我就先看这本。但你看，这该死的世界不只是有美国人和中国人。还有其他60亿人，他们既不是哪个超级大国的公民，却与这场竞赛究竟预示着什么息息相关。"
+    },
+    {
+      "id": 367,
+      "start_sec": 4945,
+      "speaker": "Kaiser Kuo",
+      "en": "Is there any actor left out there with both the capacity and the inclination to defend what Mankind 2000 called \"everyone's claim on the future\"?",
+      "zh": "世界上还有哪个行为体同时具备能力和意愿，去捍卫Mankind 2000所说的“每个人对未来的权利要求”吗？"
+    },
+    {
+      "id": 368,
+      "start_sec": 4956,
+      "speaker": "Kaiser Kuo",
+      "en": "What's going to do it? Is it what you're hoping for—an American populace that's sick of these tech bro oligarchs? Who's out there who's got an affirmative vision of what the world ought to be looking like?",
+      "zh": "靠什么来实现呢？是靠你所希望的——厌倦了这些科技男寡头的美国民众吗？外面还有谁对世界应有的样子怀有积极的愿景？"
+    },
+    {
+      "id": 369,
+      "start_sec": 4974,
+      "speaker": "Evan Osnos",
+      "en": "Well, the short answer is I don't see who that is at this point. I think right now we're in this primordial soup period of American politics about what is the Democratic Party going to be, what is the Republican Party going to be after Trump, is there something else coming?",
+      "zh": "嗯，简短的回答是，目前我看不出谁能担当这个角色。我觉得现在美国政治正处于一个“原始汤”时期：民主党会变成什么样？特朗普之后的共和党会变成什么样？还会出现其他什么力量吗？"
+    },
+    {
+      "id": 370,
+      "start_sec": 4997,
+      "speaker": "Evan Osnos",
+      "en": "And internationally—and this is partly a reflection of my experiences in Europe earlier this year—there is this real feeling, as I convey in the piece, that the old world is over and that they have to look out for themselves now.",
+      "zh": "而在国际上——这部分也反映了我今年早些时候在欧洲的经历——正如我在文章中所传达的，人们有一种非常真实的感觉：旧世界已经结束了，现在他们必须靠自己。"
+    },
+    {
+      "id": 371,
+      "start_sec": 5017,
+      "speaker": "Evan Osnos",
+      "en": "And that's disconcerting. That does not redound to China's benefit particularly, I think.",
+      "zh": "这令人不安。我认为这并不特别符合中国的利益。"
+    },
+    {
+      "id": 372,
+      "start_sec": 5023,
+      "speaker": "Kaiser Kuo",
+      "en": "Mark Carney's rupture, yeah. It's not an interregnum, it's...",
+      "zh": "Mark Carney所说的“断裂”，是的。这不是什么过渡期，而是……"
+    },
+    {
+      "id": 373,
+      "start_sec": 5028,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, exactly. Right, it is a new normal. And that should be really a bracing realization for people. I think we haven't fully absorbed what that will look like.",
+      "zh": "是的，没错。它是一种新常态。这对人们来说应该是一个真正让人清醒的认识。我觉得我们还没有完全消化它将会是什么样子。"
+    },
+    {
+      "id": 374,
+      "start_sec": 5043,
+      "speaker": "Evan Osnos",
+      "en": "As I quote Bob Kagan in the story saying, there was a Mongol world order, there was an Islamic world order, an Egyptian world order, and then there was an American world order. And we have to come to terms with now what does it look like after that.",
+      "zh": "正如我在文章中引用Bob Kagan的话所说：曾经有过蒙古世界秩序、伊斯兰世界秩序、埃及世界秩序，然后是美国世界秩序。现在我们必须面对一个问题：在那之后，世界会是什么样子。"
+    },
+    {
+      "id": 375,
+      "start_sec": 5059,
+      "speaker": "Evan Osnos",
+      "en": "And I should point out very quickly here, because I really believe this: that does not mean sort of shrugging and giving up on the values that the United States has traditionally aspired to, even when it doesn't achieve them—and of course we've never fully achieved them.",
+      "zh": "我得在这里很快指出一点，因为我真心相信这一点：这并不意味着耸耸肩，放弃美国传统上所追求的价值观，即使它没能实现这些价值观——当然我们从来没有完全实现过。"
+    },
+    {
+      "id": 376,
+      "start_sec": 5075,
+      "speaker": "Evan Osnos",
+      "en": "But it's not the same to say that we're giving up on the idea of them. That's a different thing, and I don't think there is any reason to say we are or should. But I'm quite conscious of the fact...",
+      "zh": "但这与放弃这些理念本身不是一回事。那是两码事，我觉得没有任何理由说我们正在放弃或应该放弃它们。不过我也非常清楚……"
+    },
+    {
+      "id": 377,
+      "start_sec": 5091,
+      "speaker": "Evan Osnos",
+      "en": "...that right now, to use one of the obvious references, this is what Gramsci's line was—the time of monsters, right?",
+      "zh": "……现在，用一个显而易见的典故来说，这就是Gramsci所说的——怪兽的时代，对吧？"
+    },
+    {
+      "id": 378,
+      "start_sec": 5105,
+      "speaker": "Kaiser Kuo",
+      "en": "The old will not die. Right, it's the time of monsters. The old world will not die, the new one refuses to be born, that kind of thing. Yeah.",
+      "zh": "旧的不去。对，怪兽的时代。旧世界不肯死去，新世界拒绝诞生，就是那种意思。是的。"
+    },
+    {
+      "id": 379,
+      "start_sec": 5112,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, and you can't look at the world and disagree with that framing. But I also am conscious of the fact that these periods don't last particularly long. They tend to give way to something, and that doesn't mean something good, you know.",
+      "zh": "是的，你看着这个世界，很难不同意这种表述。但我也意识到，这样的时期通常不会持续太久。它们往往会让位于某种新的东西，但这并不意味着一定是好东西。"
+    },
+    {
+      "id": 380,
+      "start_sec": 5129,
+      "speaker": "Kaiser Kuo",
+      "en": "I can't help but hear, though, in what you're saying, still that the agency is mainly in the American polity. That it's us sorting our own shit out somehow.",
+      "zh": "不过，从你的话里，我还是忍不住听出一种感觉：主动权主要还是在美国的政治体制手里。好像还是得靠我们自己想办法把自己的烂摊子收拾好。"
+    },
+    {
+      "id": 381,
+      "start_sec": 5141,
+      "speaker": "Evan Osnos",
+      "en": "I'm not sure about that. Well, I only say that—here's why I think it's, frankly, just the United States is too big, economically, militarily, strategically, to be rendered just another player on the board right now.",
+      "zh": "这一点我不确定。嗯，我这么说的原因是，坦白讲，美国在经济、军事、战略上都太庞大了，不可能在当下被贬低为棋盘上又一个普通的玩家。"
+    },
+    {
+      "id": 382,
+      "start_sec": 5161,
+      "speaker": "Evan Osnos",
+      "en": "And, you know, Trump's tenure is evidence of how much turbulence the United States can make. So I just don't think any of us can responsibly predict where this comes out.",
+      "zh": "而且，特朗普的任期就证明了美国能制造出多大的动荡。所以我真的不认为我们中有谁能负责任地预测这一切最终会走向何方。"
+    },
+    {
+      "id": 383,
+      "start_sec": 5176,
+      "speaker": "Kaiser Kuo",
+      "en": "No indeed.",
+      "zh": "确实如此。"
+    },
+    {
+      "id": 384,
+      "start_sec": 5179,
+      "speaker": "Evan Osnos",
+      "en": "So that's, you know, part of—and frankly, that's like the perfect place for us to wind around to, because one of my little ideas in this piece is, I'm writing a piece that is ostensibly about 'here's a vision of the future,' and I come around to the idea that predictions are a mug's game.",
+      "zh": "所以这某种程度上也是——坦白说，这正是我们收尾的绝佳切入点，因为我在这篇文章里的一个小想法就是：我表面上在写一篇关于“这是对未来的某种展望”的文章，但最后我得出的结论是，预测纯属徒劳。"
+    },
+    {
+      "id": 385,
+      "start_sec": 5199,
+      "speaker": "Evan Osnos",
+      "en": "It is always folly to try to say 'here's where things are definitively going,' but that doesn't make it any less tempting to want to do it. And each of our systems in our own ways are trying desperately to do that. That's always been the imagined Holy Grail.",
+      "zh": "试图断定“事情肯定会朝这个方向发展”永远是愚蠢的，但这并没有让我们更少想去这么做。而且我们各自的体制都在以自己的方式拼命尝试这么做。这一直是我们想象中的圣杯。"
+    },
+    {
+      "id": 386,
+      "start_sec": 5214,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, Evan, your Letter from China, 'The Future, Made in China,' is absolutely something that I think everyone ought to read. If you haven't already read it, make sure to get out there and read it. It's really a fantastic bit of reporting, written beautifully, as one comes to expect from you.",
+      "zh": "好吧，Evan，你的那篇《中国来信》——《未来，中国制造》，绝对是每个人都应该读一读的文章。如果你还没读过，一定要去读一下。这真的是一篇非常精彩的报道，文笔一如既往地优美，完全符合人们对你的期待。"
+    },
+    {
+      "id": 387,
+      "start_sec": 5233,
+      "speaker": "Kaiser Kuo",
+      "en": "So thanks, man. It's been totally fun. Let's move on to the section of the show I call Paying It Forward. I'm not sure you know this section, but I've been doing this for a couple of years now. I ask guests to name-check somebody.",
+      "zh": "所以谢谢你，老兄。聊得太开心了。让我们进入节目的下一个环节，我称之为“传递下去”（Paying It Forward）。我不确定你知不知道这个环节，但我已经做了好几年了。我会请嘉宾点名推荐一位同行。"
+    },
+    {
+      "id": 388,
+      "start_sec": 5246,
+      "speaker": "Evan Osnos",
+      "en": "Sure.",
+      "zh": "当然。"
+    },
+    {
+      "id": 389,
+      "start_sec": 5247,
+      "speaker": "Kaiser Kuo",
+      "en": "I think you hinted at young reporters who are doing some excellent work. Yeah, let's hear it.",
+      "zh": "我觉得你刚才暗示了一些表现非常出色的年轻记者。来吧，说说看。"
+    },
+    {
+      "id": 390,
+      "start_sec": 5252,
+      "speaker": "Evan Osnos",
+      "en": "Yeah. Well, one person who I think is doing great work is Yi-Ling Liu, the author of The Wall Dancers.",
+      "zh": "好啊。我觉得有一位做得非常出色的人是Yi-Ling Liu，她是《The Wall Dancers》的作者。"
+    },
+    {
+      "id": 391,
+      "start_sec": 5261,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, she's been on the show to talk about her excellent book, yeah.",
+      "zh": "是的，她上过我们的节目，聊过她那本非常棒的书。"
+    },
+    {
+      "id": 392,
+      "start_sec": 5265,
+      "speaker": "Evan Osnos",
+      "en": "Yeah. And I think one of the things that I like about her work is that she is grappling with these questions of—I don't think she uses this sort of terminology, but of scientism and humanism, and how these pieces are competing for resources and support and energy and leadership.",
+      "zh": "是的。我觉得我喜欢她作品的一点是，她正在努力应对这些问题——我想她可能没有使用这类术语，但本质上是科学主义和人文主义，以及这些力量如何争夺资源、支持、精力和领导权。"
+    },
+    {
+      "id": 393,
+      "start_sec": 5291,
+      "speaker": "Evan Osnos",
+      "en": "And that is something that is beyond national borders. So I find her work really interesting. She's done some reviews—I've read one in particular in the New York Review of Books. I just think she's a really interesting person to be reading right now.",
+      "zh": "而且这是超越国界的议题。所以我发现她的作品非常有趣。她写过一些书评——我特别读过一篇发在《纽约书评》上的。我觉得她现在是一个非常值得关注和阅读的作家。"
+    },
+    {
+      "id": 394,
+      "start_sec": 5310,
+      "speaker": "Kaiser Kuo",
+      "en": "She really is. A great voice.",
+      "zh": "她确实是。非常棒的声音。"
+    },
+    {
+      "id": 395,
+      "start_sec": 5312,
+      "speaker": "Evan Osnos",
+      "en": "And can I give you another?",
+      "zh": "我还能再推荐一位吗？"
+    },
+    {
+      "id": 396,
+      "start_sec": 5315,
+      "speaker": "Kaiser Kuo",
+      "en": "Absolutely, please.",
+      "zh": "当然，请讲。"
+    },
+    {
+      "id": 397,
+      "start_sec": 5316,
+      "speaker": "Evan Osnos",
+      "en": "Another writer whose work I appreciate is Chang Che, who writes sometimes for The New Yorker and for The Guardian.",
+      "zh": "另一位我很欣赏其作品的作家是Chang Che，他有时为《纽约客》和《卫报》撰稿。"
+    },
+    {
+      "id": 398,
+      "start_sec": 5322,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, also been on the show.",
+      "zh": "对，他也上过我们的节目。"
+    },
+    {
+      "id": 399,
+      "start_sec": 5325,
+      "speaker": "Evan Osnos",
+      "en": "Yeah, and he's been watching technological developments very closely and has that quality of being up against the coal face, looking at things really closely, and creating history in real time. So it's always fun to read his work.",
+      "zh": "是的，他一直在非常密切地关注技术发展，而且有一种身处一线、近距离观察事物、实时书写历史的特质。所以读他的文章总是很有趣。"
+    },
+    {
+      "id": 400,
+      "start_sec": 5343,
+      "speaker": "Kaiser Kuo",
+      "en": "Let me add a little-known detail about our friend Chang. He's an excellent singer.",
+      "zh": "让我补充一个关于我们朋友Chang鲜为人知的细节。他是个非常棒的歌手。"
+    },
+    {
+      "id": 401,
+      "start_sec": 5350,
+      "speaker": "Evan Osnos",
+      "en": "Oh, really? I didn't know that.",
+      "zh": "哦，真的吗？我不知道。"
+    },
+    {
+      "id": 402,
+      "start_sec": 5351,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, so Jonathan Cheng of the Journal and Chang and I were gathered only the one time, but spent an afternoon just sort of playing guitars, and he has a really, really good singing voice. It's sort of professional quality.",
+      "zh": "是的，《华尔街日报》的Jonathan Cheng、Chang和我只聚过一次，但我们花了一个下午弹吉他，他的嗓音真的非常好听，差不多是专业水准。"
+    },
+    {
+      "id": 403,
+      "start_sec": 5367,
+      "speaker": "Evan Osnos",
+      "en": "Wow. Impressive.",
+      "zh": "哇，真厉害。"
+    },
+    {
+      "id": 404,
+      "start_sec": 5368,
+      "speaker": "Kaiser Kuo",
+      "en": "So we may hit some open mics at some point when he's back in China, and it'll be fun. We've got a little repertoire we're working up.",
+      "zh": "所以等他回中国的时候，我们可能会去一些开放麦演出，那会很有趣。我们正在准备一个小曲目单。"
+    },
+    {
+      "id": 405,
+      "start_sec": 5375,
+      "speaker": "Evan Osnos",
+      "en": "Man, you find them everywhere. You have the ability. That's your—you see the landscape and pull out the good musicians.",
+      "zh": "老兄，你到处都能发掘到他们。你有这个本事。你能一眼扫过全局，把好乐手给挑出来。"
+    },
+    {
+      "id": 406,
+      "start_sec": 5384,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, so I do. But okay, now on to recommendations—a film, some music, a book that you've read recently. What you got for us, Evan?",
+      "zh": "嗯，我确实有。好了，现在进入推荐环节——一部电影、一些音乐，或者你最近读过的一本书。Evan，你给我们准备了什么？"
+    },
+    {
+      "id": 407,
+      "start_sec": 5393,
+      "speaker": "Evan Osnos",
+      "en": "I would recommend a book by a young journalist in the United States, Theo Baker, called How to Rule the World.",
+      "zh": "我想推荐美国一位年轻记者Theo Baker写的书，叫做《How to Rule the World》。"
+    },
+    {
+      "id": 408,
+      "start_sec": 5402,
+      "speaker": "Evan Osnos",
+      "en": "...which is the extraordinary story of his experience at Stanford, where he was a student journalist, a freshman, who investigated the president of the university and led to the president's downfall because of allegations of falsified research.",
+      "zh": "……这本书讲述了他在斯坦福大学的非凡经历。当时他是一名大一学生记者，调查了大学校长，并最终因研究造假指控导致校长下台。"
+    },
+    {
+      "id": 409,
+      "start_sec": 5424,
+      "speaker": "Evan Osnos",
+      "en": "And he won the Polk Award, the youngest reporter ever to do so. And then Theo Baker went on to write a book that really is about how this rising generation of bright students perceives their opportunities and obligations to society and the world they're coming up in in Palo Alto.",
+      "zh": "他还获得了Polk Award，是有史以来最年轻的获奖记者。之后Theo Baker又写了一本书，真正探讨了这新一代聪颖的学生如何看待自己在Palo Alto所处的世界中的机遇以及对社会的责任。"
+    },
+    {
+      "id": 410,
+      "start_sec": 5448,
+      "speaker": "Evan Osnos",
+      "en": "And it's just an extraordinarily eye-opening book about technology, politics, money, oligarchy—many of the themes we've been talking about. And I think reading it from where you sit would also be a fascinating perspective.",
+      "zh": "这是一本非常令人大开眼界的书，涉及科技、政治、金钱、寡头政治——也就是我们一直在讨论的许多主题。我觉得从你的角度去读，也会是一个非常迷人的视角。"
+    },
+    {
+      "id": 411,
+      "start_sec": 5462,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. And another case study in the usages of adversarial journalism. So three more cheers.",
+      "zh": "是啊，是啊。这也是对抗性新闻运用的又一个案例研究。再为它欢呼三声。"
+    },
+    {
+      "id": 412,
+      "start_sec": 5469,
+      "speaker": "Evan Osnos",
+      "en": "Long shall it live. Yeah.",
+      "zh": "愿它长存。没错。"
+    },
+    {
+      "id": 413,
+      "start_sec": 5472,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah. Great, excellent. Theo Baker, I'll definitely check that out.",
+      "zh": "对，对，对。太棒了，非常出色。Theo Baker，我一定会去读一读。"
+    },
+    {
+      "id": 414,
+      "start_sec": 5476,
+      "speaker": "Kaiser Kuo",
+      "en": "My summer of fiction reading continues. I recently finished another couple of wonderful novels that I'd recommend without hesitation. The one that I will recommend today is another novel by John Williams, who's the author of Stoner, which I recommended last episode.",
+      "zh": "我的暑期小说阅读还在继续。我最近又读完了一两本非常棒的小说，可以毫不犹豫地推荐给大家。我今天要推荐的是John Williams的另一部小说，他就是我上一期推荐的《Stoner》的作者。"
+    },
+    {
+      "id": 415,
+      "start_sec": 5492,
+      "speaker": "Kaiser Kuo",
+      "en": "Stoner is just fantastic. If you haven't followed my recommendation and picked that up, just do that—it's just great. This one is a Western called Butcher's Crossing, and it has that same kind of craft at the sentence level that made me love Stoner so much.",
+      "zh": "《Stoner》简直棒极了。如果你还没有听我的推荐去买来读，一定要去读——它太出色了。而这一本是一部西部小说，叫做《Butcher's Crossing》，它在句子层面有着同样精湛的工艺，这也是我如此喜爱《Stoner》的原因。"
+    },
+    {
+      "id": 416,
+      "start_sec": 5507,
+      "speaker": "Evan Osnos",
+      "en": "When you mentioned a Western, it just reminded me, okay, I do have one good fiction recommendation, which is that I recently read True Grit by Charles Portis, which I had never read before.",
+      "zh": "你提到西部小说，这正好提醒了我，好吧，我确实有一本不错的小说推荐。我最近读了Charles Portis的《True Grit》，我以前从来没读过。"
+    },
+    {
+      "id": 417,
+      "start_sec": 5520,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, really?",
+      "zh": "哦，真的吗？"
+    },
+    {
+      "id": 418,
+      "start_sec": 5521,
+      "speaker": "Evan Osnos",
+      "en": "It is splendid. And just as somebody who appreciates sentences, it's impossible not to read that and savor the way he puts dialogue on the page.",
+      "zh": "它写得非常精彩。作为一个欣赏文字句式的人，读这本书时不可能不去细细品味他把对话呈现在纸上的方式。"
+    },
+    {
+      "id": 419,
+      "start_sec": 5531,
+      "speaker": "Kaiser Kuo",
+      "en": "Fantastic. It's a really, really great book. This one too, it's not in first person... if you're a fan of Melville, if you've recently reread Moby-Dick or anything, and if you like Cormac McCarthy, you're going to dig this one.",
+      "zh": "太棒了。那真的是一本非常非常好的书。我推荐的这本也不是第一人称……如果你是Melville的粉丝，如果你最近重读了《Moby-Dick》之类的书，而且如果你喜欢Cormac McCarthy，你会喜欢这本的。"
+    },
+    {
+      "id": 420,
+      "start_sec": 5546,
+      "speaker": "Kaiser Kuo",
+      "en": "The Ishmael-like innocent who is the novel's main character comes from Boston, drops out of Harvard, and goes to this little town in the Midwest called Butcher's Crossing to learn about the trade in buffalo hide, and joins a hunt with an obsessed Ahab-like character...",
+      "zh": "小说的主角是一个像Ishmael那样天真的人，他来自波士顿，从哈佛退学，来到中西部一个叫Butcher's Crossing的小镇学习野牛皮贸易，并跟着一个像Ahab那样执迷的角色去打猎……"
+    },
+    {
+      "id": 421,
+      "start_sec": 5567,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, that's all you need to know for now. It's just some fantastically good writing. I understand there was actually a film adaptation a few years ago starring Nicolas Cage as the Ahab-like character, Miller. I have not seen it yet, but I hadn't read good things about that.",
+      "zh": "我的意思是，目前你知道这些就够了。它的文笔简直精彩绝伦。我听说几年前其实有一部电影改编版，由Nicolas Cage饰演那个像Ahab一样的角色Miller。我还没看过，不过我看到的评价都不太好。"
+    },
+    {
+      "id": 422,
+      "start_sec": 5587,
+      "speaker": "Kaiser Kuo",
+      "en": "The book, though, I would recommend without reservation. It's just great. More along that line—I mean, I've just been doing a lot of novels this summer, so lots more recommendations in the pipeline.",
+      "zh": "不过这本书，我会毫无保留地推荐。它太棒了。接下来还会有更多类似的——我的意思是，我这个夏天读了很多小说，所以还有更多推荐在路上。"
+    },
+    {
+      "id": 423,
+      "start_sec": 5602,
+      "speaker": "Kaiser Kuo",
+      "en": "Evan, what a pleasure, man.",
+      "zh": "Evan，太开心了，老兄。"
+    },
+    {
+      "id": 424,
+      "start_sec": 5604,
+      "speaker": "Evan Osnos",
+      "en": "Likewise. Thanks, Kaiser. Thanks for having me. It's always great to chat.",
+      "zh": "我也是。谢谢你，Kaiser。谢谢邀请我。和你聊天总是很愉快。"
+    },
+    {
+      "id": 425,
+      "start_sec": 5607,
+      "speaker": "Kaiser Kuo",
+      "en": "Thanks for getting up early on a weekend morning. And love to Sarah Beth and Ollie, and the new one... whose name again is?",
+      "zh": "谢谢你周末一大早起床。替我向Sarah Beth、Ollie问好，还有那个小的……她叫什么名字来着？"
+    },
+    {
+      "id": 426,
+      "start_sec": 5613,
+      "speaker": "Evan Osnos",
+      "en": "Rosie.",
+      "zh": "Rosie。"
+    },
+    {
+      "id": 427,
+      "start_sec": 5614,
+      "speaker": "Kaiser Kuo",
+      "en": "Rosie! How old is Rosie now?",
+      "zh": "Rosie！Rosie现在多大了？"
+    },
+    {
+      "id": 428,
+      "start_sec": 5616,
+      "speaker": "Evan Osnos",
+      "en": "She's eight. Yeah, she's a formidable eight. Lucky number eight.",
+      "zh": "她八岁了。是啊，很厉害的八岁。幸运数字八。"
+    },
+    {
+      "id": 429,
+      "start_sec": 5619,
+      "speaker": "Kaiser Kuo",
+      "en": "Time just flies. Oh my god. Nipping at your heels, man. All right, be well. Let's see each other, you know, before too long.",
+      "zh": "时间过得真快。我的天哪。紧追在你后头呢，老兄。好了，保重。希望我们很快能再见面。"
+    },
+    {
+      "id": 430,
+      "start_sec": 5628,
+      "speaker": "Evan Osnos",
+      "en": "We will. All right, take care, man.",
+      "zh": "会的。好了，保重，老兄。"
+    }
+  ]
+}

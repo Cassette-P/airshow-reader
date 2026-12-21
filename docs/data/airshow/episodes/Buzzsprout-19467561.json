@@ -1,0 +1,1362 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19467561",
+  "title": "Is There Room For An All-Premium Airline?",
+  "pub_date": "2026-07-09T10:00:00Z",
+  "duration_sec": 1946,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19467561-is-there-room-for-an-all-premium-airline.mp3",
+  "summary_zh": "本期节目中，Brian 与 Brett 回应听众提问，探讨在当前高端出行热潮下，全高端或全面提升体验的航司能否成功。两人一致认为该模式难以成立。首先，航司盈利核心在于同机舱位细分与升舱加价，经济舱不仅是旺季利润基石，也是培育高端客户的漏斗。其次，拆座扩容会推高单位成本，2000年美航推行全经济舱加宽计划便因成本激增、多数旅客不愿买单而迅速放弃。历史上，Midwest Express 与早期捷蓝航空的成功实则依赖直飞垄断或肯尼迪机场时刻护城河，而 JSX 与美联航 CRJ-550 则是法规与飞行员范围条款的产物。在长途市场，大型航司凭借常旅客黏性与旗舰产品牢牢锁客，全高端模式已得不偿失，仅有两架飞机的 La Compagnie 凭极小体量与错位定价在夹缝中存续。",
+  "key_takeaways_zh": [
+    "现代航司盈利的核心不是单纯高端化，而是在同一架飞机上实现多层次客群细分与升舱加价，并保留经济舱作为旺季收益和客户转化漏斗。",
+    "面向全体旅客的拆座升级会直接推高单位成本，由于大量旅客不愿为此买单，美航2000年全经济舱加宽计划最终因成本失控而迅速叫停。",
+    "历史上看似成功的特色或高端航司（如 Midwest Express、早期捷蓝航空）依靠的并非产品本身，而是缺乏直飞竞争、核心机场起降时刻及低廉的初创成本等结构性护城河。",
+    "JSX 的30座客机与美联航 CRJ-550 均是联邦法规或飞行员范围条款倒逼出的产物，不能作为全高端商业模式可行性的佐证。",
+    "在行业整合、常旅客与联名信用卡高度锁客及大航产品升级的当下，全高端航司在高低两端均无胜算，仅有规模极小、采用错位定价的 La Compagnie 得以在利基市场存活。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 182,
+      "title_zh": "舱位细分与经济舱的利润漏斗",
+      "summary_zh": "Brian 指出，当前高端热潮背后真正支撑盈利的是精细化客群细分，美系宽体机已在一架飞机上切分出多达七种价位产品。经济舱在旅游旺季仍能贡献高票价，更是达美前总裁 Glen Hauenstein 所说的将今日经济舱旅客转化为明日高端客群的关键漏斗。",
+      "quote_en": "Airlines have become very good at offering a product for all price points on the same airplane."
+    },
+    {
+      "start_sec": 400,
+      "title_zh": "美航全舱加宽的成本教训",
+      "summary_zh": "两人回顾2000年美航为应对美联航超级经济舱推出的全经济舱加宽计划，拆掉两排座椅使波音737-800座位数降至134座，单独推高单位成本3.3%。按当时达拉斯至洛杉矶航线数据测算，全机票价需普涨4%才能保本，但由于多数旅客不愿多付钱，该计划最终迅速撤回。",
+      "quote_en": "That year the airline saw its unit cost rise 3.3%, and that was solely due to the More Room Throughout Coach program."
+    },
+    {
+      "start_sec": 811,
+      "title_zh": "特色航司背后的真实护城河",
+      "summary_zh": "Brett 通过历史排班数据拆解 Midwest Express 的怀旧光环，指出其在密尔沃基和奥马哈的航线极少面临竞争，旅客买单的是直飞便利而非宽座椅与现烤曲奇。早期捷蓝航空的崛起同样得益于肯尼迪机场起降时刻与新机维保红利，而非仅凭客舱电视。",
+      "quote_en": "So I still think the reason Midwest Express worked isn't because it had the big seats. It's because people will choose to fly nonstop and they'll pay for that."
+    },
+    {
+      "start_sec": 1051,
+      "title_zh": "拆座支线机背后的法规逻辑",
+      "summary_zh": "针对听众提及的50座支线客机改30座案例，Brett 强调 JSX 拆座并非单纯追求高端，而是为了满足联邦法规上限以规避常规航站楼与安检。Brian 补充道，美联航大肆宣传的宽敞型 CRJ-550 客机同样是受限于飞行员范围条款的无奈之举。",
+      "quote_en": "It can't legally do the flying it's doing with more than 30 seats."
+    },
+    {
+      "start_sec": 1178,
+      "title_zh": "跨大西洋全高端先驱的集体折戟",
+      "summary_zh": "Brett 结合曾在 Eos 前身实习的经历，复盘了 Eos、Silverjet 和 MAXjet 在纽约至伦敦航线上的集体失败。如今叠加行业整合、常旅客联名卡的极高黏性及传统大航套间与贵宾室的全面升级，全高端精品航司在顶层商务客与底层低价客两端皆难以立足。",
+      "quote_en": "So then you lose the top end of the market for all those reasons. But then you also lose the bottom end of the market because you don't have a competitive price on a base product."
+    },
+    {
+      "start_sec": 1500,
+      "title_zh": "法国全商务航司的生存秘诀",
+      "summary_zh": "对于运营长达12年的法国全商务舱航司 La Compagnie，Brian 揭秘其长寿关键在于始终仅保留两架 A321neo，体量小到美联航与法航不愿为之大打价格战。该航司以老一代2-2平躺座椅卖出接近超级经济舱的价格，但其创始人当年将 L'Avion 以逾1亿美元售予英航的退出神话已难再现。",
+      "quote_en": "Why would you dilute your own yields to put a two-aircraft airline out of business?"
+    },
+    {
+      "start_sec": 1808,
+      "title_zh": "Beond闹剧与全高端终局",
+      "summary_zh": "两人调侃总部位于马尔代夫、仅两架飞机的全高端航司 Beond 竟在夏季全面停飞至十月，认为其更像脱离商业现实的玩票之举。两人总结称，全高端模式因单位成本涨幅高于收益且缺乏升舱变现空间，除极个别微小利基市场外整体上得不偿失。",
+      "quote_en": "This is just, unit costs rise more than unit revenues when you try and play this game, and it's all about the upsell."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "buy-up",
+      "meaning_zh": "付费升舱 / 加价升级",
+      "note_zh": "航空商业术语，特指航司向已购基础票价旅客推销付费升级至更宽敞座位或更高舱位的增值转化行为。",
+      "start_sec": 97
+    },
+    {
+      "term": "segmentation",
+      "meaning_zh": "客群细分 / 舱位分层",
+      "note_zh": "航空收益管理核心策略，指在同一架飞机上划分多个价位与权益层级，以精准捕获不同旅客的最高支付意愿。",
+      "start_sec": 182
+    },
+    {
+      "term": "unit cost",
+      "meaning_zh": "单位成本（CASM）",
+      "note_zh": "衡量航司成本效率的关键指标，客舱拆座会减少可用座英里分母，从而直接推高单位成本。",
+      "start_sec": 400
+    },
+    {
+      "term": "yield",
+      "meaning_zh": "收益率（客英里收益）",
+      "note_zh": "指航司每运送一名付费旅客飞行一英里获得的平均票价收入，文中亦提到“dilute yields（稀释收益率）”概念。",
+      "start_sec": 637
+    },
+    {
+      "term": "load factor",
+      "meaning_zh": "客座率",
+      "note_zh": "收入客英里与可用座英里之比，反映航班上座率，2000年前后不到70%的水平与如今普遍高客座率形成鲜明对比。",
+      "start_sec": 651
+    },
+    {
+      "term": "stage length",
+      "meaning_zh": "航距 / 航段距离",
+      "note_zh": "航空网络规划常用术语，指单段航班的飞行距离或时长，Brian 在节目中借此调侃自己仅在一小时短航距内愿坐经济舱。",
+      "start_sec": 947
+    },
+    {
+      "term": "maintenance holiday",
+      "meaning_zh": "新机维保免检红利期",
+      "note_zh": "航空机队财务术语，指初创航司使用全新飞机运营初期大修支出极低的窗口期，常在短期内美化航司成本表现。",
+      "start_sec": 1016
+    },
+    {
+      "term": "defensible moat",
+      "meaning_zh": "可防御的商业护城河",
+      "note_zh": "商业战略术语，在航空业通常指核心机场起降时刻、独家直飞航线或高黏性常旅客体系等难以被竞争对手复制的壁垒。",
+      "start_sec": 1038
+    },
+    {
+      "term": "the juice is not worth the squeeze",
+      "meaning_zh": "得不偿失 / 投入产出比不划算",
+      "note_zh": "地道美式商业俚语，字面指“挤出的果汁不值得费力去榨”，Brian 用它总结全高端航司高成本、低回报的商业现实。",
+      "start_sec": 1903
+    }
+  ],
+  "references": [
+    {
+      "title": "American Airlines 2000 Annual Report",
+      "creator": "AMR Corporation / American Airlines",
+      "category": "other",
+      "note_zh": "Brian 引用该年报数据说明美航2000年推行全经济舱加宽计划单独推高单位成本3.3%，叠加薪资与油价因素后总单位成本大涨10.5%。",
+      "start_sec": 529,
+      "links": []
+    },
+    {
+      "title": "T-100 Air Carrier Statistics Data",
+      "creator": "U.S. Department of Transportation",
+      "category": "other",
+      "note_zh": "Brett 引用美国交通部 T-100 航空运输统计数据库中的客座率数据，量化测算美航在达拉斯至洛杉矶航线拆座后的保本票价涨幅。",
+      "start_sec": 651,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，也是《The Airline Observer》的作者。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》的作者。您正在收听《The Air Show》，一档探讨航空商业动态的播客节目。"
+    },
+    {
+      "id": 3,
+      "start_sec": 30,
+      "speaker": "Brett Snyder",
+      "en": "Now, Jon is out at Boeing Media Day this week. So, Brian and I have decided to follow the airlines and go premium.",
+      "zh": "本周 Jon 去参加波音媒体日了。所以 Brian 和我决定紧跟航司的步伐，走“高端化”路线。"
+    },
+    {
+      "id": 4,
+      "start_sec": 38,
+      "speaker": "Brian Sumers",
+      "en": "Brett, is that English? I don't even know what that means.",
+      "zh": "Brett，你说的是英语吗？我都不知道这什么意思。"
+    },
+    {
+      "id": 5,
+      "start_sec": 42,
+      "speaker": "Brett Snyder",
+      "en": "Nor do I, but does it matter? Cuz premium's hot right now, so if we say we're premium, it's gonna mean big bucks, man.",
+      "zh": "我也不知道，但这重要吗？反正现在“高端”很火，只要我们自称走高端路线，就能赚大钱，伙计。"
+    },
+    {
+      "id": 6,
+      "start_sec": 48,
+      "speaker": "Brian Sumers",
+      "en": "So they say. All right, we'll do a premium show today. Everybody knows I enjoy a premium seat. But what exactly are we going to talk about in this podcast?",
+      "zh": "大家都这么说。好吧，那我们今天就做一期“高端”节目。大家都知道我喜欢坐高端舱位。但我们这期播客到底要聊什么呢？"
+    },
+    {
+      "id": 7,
+      "start_sec": 58,
+      "speaker": "Brett Snyder",
+      "en": "Ah, this is a good question. So, Outer Space Guy,",
+      "zh": "啊，这是个好问题。有位叫 Outer Space Guy 的听众，"
+    },
+    {
+      "id": 8,
+      "start_sec": 62,
+      "speaker": "Brian Sumers",
+      "en": "What a great handle, huh?",
+      "zh": "这网名真不错，是吧？"
+    },
+    {
+      "id": 9,
+      "start_sec": 63,
+      "speaker": "Brett Snyder",
+      "en": "It is. He left a comment on Cranky Flier a couple weeks ago with a topic idea. And despite his name, this one does not seem to come from outer space. I think it's actually something worth revisiting.",
+      "zh": "确实。他几周前在《Cranky Flier》上留言提了个选题。虽然他叫这个名字，但这个想法倒不像来自外太空。我觉得这确实是个值得重新探讨的话题。"
+    },
+    {
+      "id": 10,
+      "start_sec": 76,
+      "speaker": "Brett Snyder",
+      "en": "So let me read what he said. I've edited just a little bit for clarity, but here was his position.",
+      "zh": "我来读一下他的留言。为了表达清晰，我稍微编辑了一下，以下是他的观点。"
+    },
+    {
+      "id": 11,
+      "start_sec": 84,
+      "speaker": "Brett Snyder",
+      "en": "Why can't an airline be successful doing either a premium or at least elevated experience? At a place I have worked, we often say that a company can either be the cheapest option, or they can be the best option. Never try to live in the middle.",
+      "zh": "为什么航司不能靠提供高端或至少是更优质的体验而取得成功呢？在我工作过的地方，我们常说一家公司要么成为最便宜的选择，要么成为最好的选择，千万别试图卡在中间。"
+    },
+    {
+      "id": 12,
+      "start_sec": 97,
+      "speaker": "Brett Snyder",
+      "en": "It seems like most airlines try to make their basic experience so horrible that you will look for ways to buy your way out of it. Credit cards, buy-up offers, et cetera.",
+      "zh": "似乎大多数航司都试图把基础体验做得很糟糕，好让你想方设法花钱摆脱这种体验，比如办联名信用卡、购买升级服务等等。"
+    },
+    {
+      "id": 13,
+      "start_sec": 106,
+      "speaker": "Brett Snyder",
+      "en": "What about an airline's motto being happy to leave the cheapest passengers for someone else, being happy making money, but not Vegas-style monetizing everything they can think up?",
+      "zh": "如果一家航司的宗旨是乐意把只图便宜的旅客让给别人，只求稳稳赚钱，而不是像拉斯维加斯那样把能想到的所有东西都拿来变现，会怎么样呢？"
+    },
+    {
+      "id": 14,
+      "start_sec": 116,
+      "speaker": "Brett Snyder",
+      "en": "Something, perhaps, like a resurrected Midwest Express, or, slightly less, common-man luxury, an airline keeping the seat pitch as is but removing all middle seats from coach?",
+      "zh": "比如像复活的 Midwest Express 那样，或者稍微低调一点的“平民奢华”，也就是航司保持现有的座椅间距，但取消经济舱的所有中间座位？"
+    },
+    {
+      "id": 15,
+      "start_sec": 129,
+      "speaker": "Brett Snyder",
+      "en": "Those middle seats cannot be worth much, right? You see some of this with 30-seat jets on smaller airlines that used to fly as 40 to 50-seat jets.",
+      "zh": "那些中间座位应该值不了多少钱吧？你在一些小型航司的 30 座喷气式飞机上就能看到这种情况，它们以前都是 40 到 50 座的。"
+    },
+    {
+      "id": 16,
+      "start_sec": 138,
+      "speaker": "Brett Snyder",
+      "en": "Put more simply, it seems like Midwest Express lasted for a long time. Why can't that model, or something kind of like it, work today? Why can't I have an airline that I can rave about?",
+      "zh": "说得更简单些，Midwest Express 似乎存续了很长时间。为什么那种模式或类似的模式在今天行不通呢？为什么我就不能有一家让我交口称赞的航司呢？"
+    },
+    {
+      "id": 17,
+      "start_sec": 148,
+      "speaker": "Brett Snyder",
+      "en": "Why won't anyone dare to claim that best-in-class ethos for every passenger, knowing that they will still make money even if some passengers will go elsewhere?",
+      "zh": "为什么没人敢宣称要为每一位旅客提供同级最佳的体验，哪怕知道有些旅客会流失到别处，但自己依然能赚钱？"
+    },
+    {
+      "id": 18,
+      "start_sec": 158,
+      "speaker": "Brett Snyder",
+      "en": "So this is what he had to say, Brian. Now, in the past, I've always been pretty clear this does not work.",
+      "zh": "这就是他的观点，Brian。过去我一直很明确地认为这行不通。"
+    },
+    {
+      "id": 19,
+      "start_sec": 165,
+      "speaker": "Brett Snyder",
+      "en": "But, considering how much the industry has turned toward premium of some sort, I thought we should talk about it. It's worth talking about again. So Brian, is there room for this kind of airline?",
+      "zh": "不过，考虑到整个行业如今都在某种程度上转向高端化，我觉得我们应该聊聊这个话题，它值得再探讨一次。那么 Brian，这种航司有生存空间吗？"
+    },
+    {
+      "id": 20,
+      "start_sec": 175,
+      "speaker": "Brian Sumers",
+      "en": "No, Brett, there is not. So can I go home now?",
+      "zh": "没有，Brett，没有空间。那我现在可以回家了吗？"
+    },
+    {
+      "id": 21,
+      "start_sec": 178,
+      "speaker": "Brett Snyder",
+      "en": "Thanks for listening to this week's episode of The Air Show.",
+      "zh": "感谢收听本周的《The Air Show》。"
+    },
+    {
+      "id": 22,
+      "start_sec": 182,
+      "speaker": "Brian Sumers",
+      "en": "The premium boom is important, and it shows no sign of slowing. That part is great, it gets a lot of attention. But I think there's a lot more going on here than just the premium boom. A big part of this is segmentation.",
+      "zh": "高端化热潮很重要，而且目前没有放缓的迹象。这一点很棒，也备受关注。但我认为这背后的门道远不止高端化热潮，其中很大一部分原因在于市场细分。"
+    },
+    {
+      "id": 23,
+      "start_sec": 198,
+      "speaker": "Brian Sumers",
+      "en": "Airlines have become very good at offering a product for all price points on the same airplane.",
+      "zh": "航司现在非常擅长在同一架飞机上为所有价位的旅客提供相应的产品。"
+    },
+    {
+      "id": 24,
+      "start_sec": 205,
+      "speaker": "Brian Sumers",
+      "en": "So some airplanes now flown by US carriers, these widebodies, they have Business Plus, Business, Premium Economy, Extra Legroom, Preferred Economy, and depending on how you slice it, two versions of Economy: Basic and Regular.",
+      "zh": "所以现在美国航司执飞的一些宽体机上，设有尊享商务舱、商务舱、超级经济舱、加长腿部空间座位、优选经济舱，如果再细分的话，还有基础经济舱和普通经济舱两种经济舱。"
+    },
+    {
+      "id": 25,
+      "start_sec": 220,
+      "speaker": "Brian Sumers",
+      "en": "Also remember that airlines take a very liberal view of premium. It really goes all the way back to Preferred Economy, which we know are just regular seats, you know, in the middle of the airplane.",
+      "zh": "另外别忘了，航司对“高端”的定义非常宽泛。这其实一直可以追溯到优选经济舱，而我们都知道那其实就是飞机中部的普通座位。"
+    },
+    {
+      "id": 26,
+      "start_sec": 232,
+      "speaker": "Brian Sumers",
+      "en": "But remember, even on these very premium airlines, there are a lot of regular, non-premium seats.",
+      "zh": "但要记住，即使在这些非常高端的航司里，也依然有大量的普通非高端座位。"
+    },
+    {
+      "id": 27,
+      "start_sec": 242,
+      "speaker": "Brian Sumers",
+      "en": "And coach, you know, I don't sit there very much, but coach is still an important part of the airline profitability pyramid.",
+      "zh": "至于经济舱，虽然我不太常坐，但它依然是航司盈利金字塔中非常重要的一部分。"
+    },
+    {
+      "id": 28,
+      "start_sec": 253,
+      "speaker": "Brian Sumers",
+      "en": "One reason is that, you know, on certain flights, certain times of the year, coach fares are actually very, very good.",
+      "zh": "其中一个原因是，在某些航班上、一年中的某些时候，经济舱的票价其实非常非常可观。"
+    },
+    {
+      "id": 29,
+      "start_sec": 262,
+      "speaker": "Brian Sumers",
+      "en": "We talk to a lot of our friends, they say, 'Oh, I'm going to Italy this summer, can you believe I'm paying $1,600 for regular economy?'",
+      "zh": "我们和很多朋友聊过，他们会说：“哎呀，我今年夏天要去意大利，你敢信我普通经济舱都要花 1600 美元吗？”"
+    },
+    {
+      "id": 30,
+      "start_sec": 269,
+      "speaker": "Brian Sumers",
+      "en": "I guess what I'm saying is that there are certain times of the year where coach still matters, and you want to have that flexibility on your airplane. You want to have the segmentation.",
+      "zh": "我想说的是，在一年中的某些时候，经济舱依然很重要，你希望飞机上有这种灵活性，你需要这种市场细分。"
+    },
+    {
+      "id": 31,
+      "start_sec": 279,
+      "speaker": "Brian Sumers",
+      "en": "And like, what's the worst that's going to happen? You oversell coach at pretty decent fares, and then you upgrade people either for free to make them very happy, or, you know, you sell the buy-up.",
+      "zh": "而且最坏能怎样呢？你以相当不错的票价超售了经济舱，然后要么免费给旅客升舱让他们开心，要么就向他们推销付费升舱。"
+    },
+    {
+      "id": 32,
+      "start_sec": 293,
+      "speaker": "Brian Sumers",
+      "en": "I just like the idea of having all different price points on the airplane. One other nice thing about having...",
+      "zh": "我就是喜欢飞机上涵盖各种不同价位的做法。拥有这种布局的另一个好处是……"
+    },
+    {
+      "id": 33,
+      "start_sec": 300,
+      "speaker": "Brian Sumers",
+      "en": "...all those segments on the same airplane, as our old friend Glen Hauenstein used to say when he was president of Delta, you know, today's coach passengers are tomorrow's Delta One customers.",
+      "zh": "……在同一架飞机上覆盖所有这些细分市场，正如我们的老朋友 Glen Hauenstein 担任达美航空总裁时常说的那样，今天的经济舱旅客就是明天的 Delta One 客户。"
+    },
+    {
+      "id": 34,
+      "start_sec": 313,
+      "speaker": "Brian Sumers",
+      "en": "And, you know, you don't want to have an all-premium airplane today and say to them, we're done with you, like we're not even going to give you a taste or a feel of the Delta experience, we're not going to get you in our funnel, just go away.",
+      "zh": "而且，你也不想今天就弄一架全高端舱位的飞机，然后对他们说，我们不需要你们了，甚至不给你们体验或感受达美航空服务的机会，不把你们纳入我们的转化漏斗，直接把人拒之门外。"
+    },
+    {
+      "id": 35,
+      "start_sec": 328,
+      "speaker": "Brian Sumers",
+      "en": "And so I think there's a lot of reasons why you want to have all these cabins on your airplane and not just go all premium.",
+      "zh": "所以我认为有很多理由说明，为什么你希望在飞机上保留所有这些舱位等级，而不仅仅是做全高端客舱。"
+    },
+    {
+      "id": 36,
+      "start_sec": 335,
+      "speaker": "Brett Snyder",
+      "en": "I hear what you're saying about coach fares being higher. I think that used to be more of a dynamic back in the day, where in the summer you had higher coach fares and higher coach demand, because the person who flew in business class for work in the winter would then fly in coach in the summer with their families.",
+      "zh": "我理解你说的经济舱票价更高的情况。我觉得以前这种动态更常见，到了夏天经济舱票价和需求都会走高，因为冬天出差坐商务舱的人，夏天就会带着家人一起坐经济舱。"
+    },
+    {
+      "id": 37,
+      "start_sec": 356,
+      "speaker": "Brett Snyder",
+      "en": "But now, because of this premium boom, there's premium demand all the time. And that's kind of why we're revisiting this today, to rethink some of these traditional sentiments that it doesn't really work. Maybe it does now.",
+      "zh": "但现在由于这波高端出行热潮，高端舱位的需求一直都在。这也就是我们今天重新探讨这个话题的原因，重新审视一些认为这种模式行不通的传统观念。也许现在它行得通了。"
+    },
+    {
+      "id": 38,
+      "start_sec": 369,
+      "speaker": "Brett Snyder",
+      "en": "And so with that background, I still don't think there's room for an all-premium airline. The reasons you mentioned are still good, I'm not disagreeing with any of that. It is the upsell that makes a lot of this work.",
+      "zh": "不过在这样的背景下，我仍然认为全高端航司没有生存空间。你提到的那些理由依然成立，我完全同意。正是向上销售（upsell）让这套模式得以运转。"
+    },
+    {
+      "id": 39,
+      "start_sec": 384,
+      "speaker": "Brett Snyder",
+      "en": "And it's also, you have to think about the cost side of the equation here too, right, which I know we love talking about the revenue side, but the costs are important. And let's talk history, as I'm wont to do. I do think it's helpful and instructive here.",
+      "zh": "而且你还得考虑成本端的问题，对吧？我知道我们很喜欢聊收入端，但成本同样重要。让我们像我平时常做的那样聊聊历史吧，我觉得这对理解当下的问题很有帮助也很有启发。"
+    },
+    {
+      "id": 40,
+      "start_sec": 400,
+      "speaker": "Brett Snyder",
+      "en": "So let's go back to the year 2000, when American rolled out More Room Throughout Coach, right? So this was extra legroom for all, and that of course means fewer seats on the airplane, so that's higher unit cost, and it couldn't monetize it in the same way.",
+      "zh": "让我们回到 2000 年，当时美航推出了“经济舱全舱加宽腿部空间”（More Room Throughout Coach）项目，对吧？这意味着所有经济舱旅客都有额外的腿部空间，当然这也意味着飞机上的座位数减少了，单位成本随之上升，而且它无法以同样的方式将其变现。"
+    },
+    {
+      "id": 41,
+      "start_sec": 418,
+      "speaker": "Brian Sumers",
+      "en": "No, it could not, and I think it's important to remind people the industry was very different back then. American was making a competitive response to United, which introduced Economy Plus, and in retrospect that extra legroom section did a lot better over time.",
+      "zh": "没错，它确实没法变现。我觉得有必要提醒大家，当时的行业环境与现在截然不同。美航当时是为了应对美联航推出“舒适经济舱”（Economy Plus）而做出的竞争反应，事后看来，美联航那个额外腿部空间区域随着时间推移表现要好得多。"
+    },
+    {
+      "id": 42,
+      "start_sec": 435,
+      "speaker": "Brian Sumers",
+      "en": "But remember that United didn't sell that initially. It had given it to elite members in MileagePlus and to people who paid full price for coach fares. Paying for access didn't come until later.",
+      "zh": "但别忘了，美联航最初并没有出售这个产品。它是免费提供给 MileagePlus 精英会员以及购买全价经济舱机票的旅客的。直到后来才开始收费。"
+    },
+    {
+      "id": 43,
+      "start_sec": 447,
+      "speaker": "Brian Sumers",
+      "en": "That's when they realized they had stumbled onto something, and that's what made it genius, that's what made it still around today.",
+      "zh": "就在那时，他们意识到自己误打误撞发现了一个宝藏，这也正是它的高明之处，也是它至今依然存在的原因。"
+    },
+    {
+      "id": 44,
+      "start_sec": 454,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, it's pretty incredible. Remember when the Continental management team came in and they were thinking about getting rid of it? I mean, we've come quite a long way since then.",
+      "zh": "是啊，真是不可思议。还记得大陆航空管理团队接手时，他们曾考虑取消这个项目吗？我的意思是，从那时到现在，我们已经走了很长一段路了。"
+    },
+    {
+      "id": 45,
+      "start_sec": 464,
+      "speaker": "Brian Sumers",
+      "en": "Those were changes you would like, Brett, right? What was it that Jeff Smisek said? He had that famous quote about changes you'll like, I think on the safety video.",
+      "zh": "那些都是你会喜欢的改变，Brett，对吧？Jeff Smisek 当时是怎么说的来着？他在安全演示视频里好像有句名言，叫“你会喜欢的改变”。"
+    },
+    {
+      "id": 46,
+      "start_sec": 473,
+      "speaker": "Brett Snyder",
+      "en": "Oh, yeah, right. Things have changed, is the point. But I will say that even though things have changed, it still doesn't make American's effort any smarter at the time.",
+      "zh": "哦，对对对。重点是情况已经变了。但我还是要说，尽管情况变了，但这依然不能说明美航当时的举措有多明智。"
+    },
+    {
+      "id": 47,
+      "start_sec": 484,
+      "speaker": "Brett Snyder",
+      "en": "Because what United had figured out is that having a base product and then something that's above that makes it a much better reward, whether you pay for it or not. You know, that's more of United's problem, but from a consumer standpoint, this is like human psychology we're getting into here now.",
+      "zh": "因为美联航搞明白了一点：先有一个基础产品，再在上面提供一个更高一级的产品，这会成为一种好得多的激励，不管你是否为此付费。当然这更多是美联航自己的考量，但从消费者的角度来看，我们现在聊的其实是人类心理学。"
+    },
+    {
+      "id": 48,
+      "start_sec": 500,
+      "speaker": "Brett Snyder",
+      "en": "But those elite travelers could see this tangible benefit from devoting their flying to United, whereas everyone on American, you got the same coach product. Didn't matter if you paid a dollar or $1,000, or you were Gold or Platinum or Exec Platinum, whatever.",
+      "zh": "那些精英旅客能切实看到把飞行里程集中在美联航所带来的实惠，而在美航这边，所有人拿到的都是同样的经济舱产品。不管你花了 1 美元还是 1000 美元，也不管你是金卡、白金卡还是行政白金卡，都一样。"
+    },
+    {
+      "id": 49,
+      "start_sec": 515,
+      "speaker": "Brett Snyder",
+      "en": "And it's that extra benefit that really makes the difference, and that's what became the extra upsell for those who are willing to pay for that benefit instead of earn it. And this isn't even talking about the cost side of the equation. This is just what people are willing to pay for.",
+      "zh": "正是这种额外福利真正起到了决定性作用，而且对于那些愿意直接花钱购买而不是靠积分兑换这项福利的人来说，它就成了额外的向上销售点。这甚至还没谈到成本端的问题，仅仅是人们愿意为之付费的东西。"
+    },
+    {
+      "id": 50,
+      "start_sec": 529,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, the cost side is important, because we all know that pulling out seats, not very good for unit cost. That's just math. So we took a look at American's annual report for the year 2000.",
+      "zh": "是的，成本端很重要，因为我们都知道拆掉座位对单位成本非常不利，这就是简单的算术。所以我们查阅了美航 2000 年的年度报告。"
+    },
+    {
+      "id": 51,
+      "start_sec": 543,
+      "speaker": "Brian Sumers",
+      "en": "That year the airline saw its unit cost rise 3.3%, and that was solely due to the More Room Throughout Coach program. That doesn't even take into account those big wage increases of that pre-9/11 era, and then there was also higher fuel prices that year.",
+      "zh": "那一年美航的单位成本上升了 3.3%，而这完全是由“经济舱全舱加宽腿部空间”项目导致的。这甚至还没有把 9/11 事件前那个时期大幅上涨的薪酬成本算进去，而且当年燃油价格也更高。"
+    },
+    {
+      "id": 52,
+      "start_sec": 562,
+      "speaker": "Brian Sumers",
+      "en": "So total unit costs in 2000 went up 10.5%. Not ideal.",
+      "zh": "因此，2000 年的总单位成本上升了 10.5%。这可不太理想。"
+    },
+    {
+      "id": 53,
+      "start_sec": 568,
+      "speaker": "Brett Snyder",
+      "en": "Yes, and this was a huge issue back then, when this was considered more of a commodity product anyway. This was still very much a price-and-schedule type of world that we were living in. So let's put this in more human terms.",
+      "zh": "是的，这在当时是个大问题，毕竟那时候航空出行还被视为一种同质化的标准商品。当时我们仍处于一个完全以价格和时刻表为主导的世界。让我们用更通俗的话来解释一下。"
+    },
+    {
+      "id": 54,
+      "start_sec": 583,
+      "speaker": "Brett Snyder",
+      "en": "Brian, once the seats were removed, do you know how many seats American's 737-800s had?",
+      "zh": "Brian，拆掉那些座位之后，你知道美航的 737-800 客机还剩多少个座位吗？"
+    },
+    {
+      "id": 55,
+      "start_sec": 590,
+      "speaker": "Brian Sumers",
+      "en": "I do not, Brett. How many?",
+      "zh": "我不知道，Brett。有多少个？"
+    },
+    {
+      "id": 56,
+      "start_sec": 592,
+      "speaker": "Brett Snyder",
+      "en": "134.",
+      "zh": "134 个。"
+    },
+    {
+      "id": 57,
+      "start_sec": 594,
+      "speaker": "Brian Sumers",
+      "en": "Oh, my goodness.",
+      "zh": "天哪。"
+    },
+    {
+      "id": 58,
+      "start_sec": 596,
+      "speaker": "Brett Snyder",
+      "en": "On a 737-800! They had 146 before the change. They pulled two rows. But today on that same airplane they have 172. But back then, 134 seats with no seat less than 34 inches of pitch.",
+      "zh": "那可是 737-800！改造前他们有 146 个座位，拆掉了两排。而如今同一款飞机上他们有 172 个座位。但当时只有 134 个座位，而且没有一个座位的座椅间距小于 34 英寸。"
+    },
+    {
+      "id": 59,
+      "start_sec": 614,
+      "speaker": "Brian Sumers",
+      "en": "Can I just say something briefly because I know that at the time American reversed itself reasonably quickly. What an era that was at American Airlines when they actually didn't take six years to realize that they had made a mistake and reversed it.",
+      "zh": "我能简单插一句吗，因为我知道当时美航很快就扭转了这个决定。那真是美航的一个黄金时代，他们居然没有花六年时间才意识到自己犯了错并及时掉头。"
+    },
+    {
+      "id": 60,
+      "start_sec": 629,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I know that, uh, math, not my forte, uh, you're a big numbers nerd. Can you put some numbers to American's mistake?",
+      "zh": "Brett，我知道数学不是我的强项，而你是个数据控。你能用具体数字来量化一下美航的这个错误吗？"
+    },
+    {
+      "id": 61,
+      "start_sec": 637,
+      "speaker": "Brett Snyder",
+      "en": "I can. I did pull some numbers over the weekend while I was thinking about this. So, American's system yield in 1999 was 13.12 cents. That's before the program went into place, More Room Throughout Coach.",
+      "zh": "我可以。周末我琢磨这事的时候确实调了一些数据。1999 年美航全系统的收益率是 13.12 美分。那是在“经济舱全舱加宽腿部空间”项目实施之前。"
+    },
+    {
+      "id": 62,
+      "start_sec": 651,
+      "speaker": "Brett Snyder",
+      "en": "So let's just pretend that that was also the yield it got on DFW to LAX. So, at 1,235 miles with a load factor of 67.34% according to T100 data, that means this route generated just shy of $16,000 per flight for an average fare of $162.",
+      "zh": "那我们就假设达拉斯沃思堡飞往洛杉矶航线的收益率也是这个数。按照 1,235 英里的航距，以及 T100 数据显示的 67.34% 客座率来算，这意味着该航线每班收入略低于 16,000 美元，平均票价为 162 美元。"
+    },
+    {
+      "id": 63,
+      "start_sec": 673,
+      "speaker": "Brian Sumers",
+      "en": "I cannot believe that that was the average load factor. That has changed over time.",
+      "zh": "真不敢相信那是当时的平均客座率。这几年变化可太大了。"
+    },
+    {
+      "id": 64,
+      "start_sec": 678,
+      "speaker": "Brett Snyder",
+      "en": "Oh, it absolutely has. But let's run this, assume that we now have 134 seats on board. In 2000, on the route, American's load factor was 70.59%, still shockingly low, but we'll use that number.",
+      "zh": "哦，确实变化很大。不过我们来算一下，假设现在机上有 134 个座位。2000 年美航在这条航线上的客座率是 70.59%，虽然低得惊人，但我们就用这个数字。"
+    },
+    {
+      "id": 65,
+      "start_sec": 694,
+      "speaker": "Brett Snyder",
+      "en": "I'll spare you the math, but basically you need fares to rise 4% just to break even on that airplane from pulling those two rows. And this is at a time when low load factors were the norm, so it would be very different today when you would be impacting seats that are taken if you were to pull them out.",
+      "zh": "我就不给你展开算了，但基本上，拆掉那两排座位后，票价需要上涨 4% 才能在这架飞机上实现盈亏平衡。而且当时低客座率是常态，如果放到今天，拆掉的都是本来能坐满的座位，情况就会截然不同。"
+    },
+    {
+      "id": 66,
+      "start_sec": 712,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, this is kind of interesting. I will point out that in the initial question, Outer Space Guy did ask us if the recent premium boom has changed the game for all premium.",
+      "zh": "是的，Brett，这挺有意思的。我要指出的是，在最初的问题里，Outer Space Guy 确实问过我们，最近的高端舱位热潮是否改变了全高端航司的游戏规则。"
+    },
+    {
+      "id": 67,
+      "start_sec": 727,
+      "speaker": "Brian Sumers",
+      "en": "Maybe over time it has changed things a little bit, but a lot of this goes back to human behavior, which probably hasn't changed all that much. The reality of the situation both in 2000 and I think in 2026 is that not everyone on the airplane is willing to pay more to get more legroom.",
+      "zh": "也许随着时间推移情况有一点变化，但很多问题还是得归结到人类行为上，而人类行为可能并没有太大改变。无论是在 2000 年还是在 2026 年，现实情况都是，并非飞机上的每个人都愿意为了更大的腿部空间而多花钱。"
+    },
+    {
+      "id": 68,
+      "start_sec": 748,
+      "speaker": "Brian Sumers",
+      "en": "I mean, heck, some of them don't even know what they're buying. They don't even know they're getting more legroom, it's just a bonus.",
+      "zh": "我是说，有些人甚至根本不知道自己买的是什么。他们甚至不知道自己得到了更大的腿部空间，那对他们来说只是个意外之喜。"
+    },
+    {
+      "id": 69,
+      "start_sec": 753,
+      "speaker": "Brett Snyder",
+      "en": "Yeah.",
+      "zh": "没错。"
+    },
+    {
+      "id": 70,
+      "start_sec": 754,
+      "speaker": "Brian Sumers",
+      "en": "There are short people out there, there are just people that aren't paying attention. It's really the people who actually care who need to subsidize the extra legroom, and the price that they pay needs to go up a lot more than 4%.",
+      "zh": "有身材娇小的乘客，也有根本不在意这些的人。真正需要为额外腿部空间买单的，是那些真正在乎这件事的人，而他们需要支付的溢价可远不止 4%。"
+    },
+    {
+      "id": 71,
+      "start_sec": 769,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, absolutely. So that was the case on American, you had 120 coach seats maybe? How many of those people are willing to pay more for extra legroom? Well, they have to be willing to pay a lot more to get the same product as everyone else on the airplane. It just doesn't work that way.",
+      "zh": "是的，绝对如此。美航当时就是这样，经济舱大概有 120 个座位吧？其中有多少人愿意为额外的腿部空间多付钱呢？他们必须愿意多付很多钱，才能买到和飞机上其他人一样的产品。商业逻辑根本不是这样运作的。"
+    },
+    {
+      "id": 72,
+      "start_sec": 784,
+      "speaker": "Brett Snyder",
+      "en": "But back to that point, it's segmentation. That's what really makes this work. It cobbles together all these different types of travelers to fill the airplanes. Though, I should say maybe this example isn't perfect because Outer Space Guy wasn't suggesting something that was just add a little extra legroom.",
+      "zh": "但回到刚才那一点，关键在于客群细分。这才是真正让模式跑通的原因，它把各种不同类型的旅客拼凑在一起以填满飞机。不过我得说，这个例子也许并不完美，因为 Outer Space Guy 提议的并不仅仅是增加一点点腿部空间。"
+    },
+    {
+      "id": 73,
+      "start_sec": 802,
+      "speaker": "Brett Snyder",
+      "en": "Remember, he was suggesting something more extreme like Midwest Express, where you're actually pulling out middle seats and having a more premium experience.",
+      "zh": "记住，他提议的是像 Midwest Express 那样更极端的做法，也就是直接拆掉中间座位，提供更高端的体验。"
+    },
+    {
+      "id": 74,
+      "start_sec": 811,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I don't know how we became the grizzled old veterans of the airline industry. I still feel new on the beat, but Midwest Express has not been around for a long time. Should we explain to our younger listeners what that airline was?",
+      "zh": "Brett，我真不知道我们怎么就成了航空业的老资历了。我还觉得自己是刚入行的新人呢，但 Midwest Express 确实已经消失很久了。我们要不要给年轻听众解释一下那是一家什么样的航司？"
+    },
+    {
+      "id": 75,
+      "start_sec": 829,
+      "speaker": "Brett Snyder",
+      "en": "Back in my day!",
+      "zh": "想当年啊！"
+    },
+    {
+      "id": 76,
+      "start_sec": 832,
+      "speaker": "Brian Sumers",
+      "en": "So Midwest Express was a Milwaukee-based airline that started out as the Kimberly-Clark corporate shuttle.",
+      "zh": "Midwest Express 是一家总部位于密尔沃基的航司，最初是金佰利公司的企业专机。"
+    },
+    {
+      "id": 77,
+      "start_sec": 840,
+      "speaker": "Brian Sumers",
+      "en": "They make toilet paper, right?",
+      "zh": "他们是做卫生纸的，对吧？"
+    },
+    {
+      "id": 78,
+      "start_sec": 842,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, among other things.",
+      "zh": "是的，还有其他日用品。"
+    },
+    {
+      "id": 79,
+      "start_sec": 843,
+      "speaker": "Brian Sumers",
+      "en": "So it was the company shuttle and then it became a real airline. It had DC-9s and MD-80s. Those are airplanes that used to have five seats across on pretty much every airline.",
+      "zh": "所以它一开始是公司班机，后来发展成了一家真正的航空公司。他们运营 DC-9 和 MD-80 机型。在几乎所有其他航司，这些飞机每排都有五个座位。"
+    },
+    {
+      "id": 80,
+      "start_sec": 856,
+      "speaker": "Brian Sumers",
+      "en": "They went with four seats abreast, and the airline had fancy meals as well. Didn't they have cookies or something like that? People love the airline, they just didn't want to pay for it.",
+      "zh": "而他们改成了每排四个座位，而且这家航司还提供精致的餐食。他们是不是还提供曲奇饼干之类的？大家都很喜欢这家航司，只是不愿意为此买单。"
+    },
+    {
+      "id": 81,
+      "start_sec": 866,
+      "speaker": "Brett Snyder",
+      "en": "That's right. They had the fresh baked cookies on the airplane. That was legit.",
+      "zh": "没错。他们在飞机上提供现烤曲奇饼干，那真是太赞了。"
+    },
+    {
+      "id": 82,
+      "start_sec": 872,
+      "speaker": "Brian Sumers",
+      "en": "There's nothing like that smell.",
+      "zh": "那香味真是绝了。"
+    },
+    {
+      "id": 83,
+      "start_sec": 873,
+      "speaker": "Brett Snyder",
+      "en": "No, it's true. But I would actually suggest that the premium model is not why Midwest Express worked. First of all, Midwest Express was small.",
+      "zh": "确实如此。但我想说，高端模式其实并不是 Midwest Express 当初能成功的原因。首先，Midwest Express 规模很小。"
+    },
+    {
+      "id": 84,
+      "start_sec": 885,
+      "speaker": "Brett Snyder",
+      "en": "I looked at 1995 schedules using SkyGo here, and excluding tag flights like they did LA to San Diego and Vegas or something, the Midwest Express jets regularly flew 24 routes from Milwaukee and 5 from Omaha. So not that big.",
+      "zh": "我用 SkyGo 查了 1995 年的航班时刻表，剔除掉像洛杉矶飞圣迭戈、拉斯维加斯之类的延伸航段后，Midwest Express 的喷气式飞机定期执飞从密尔沃基出发的 24 条航线，以及从奥马哈出发的 5 条航线。所以规模并不大。"
+    },
+    {
+      "id": 85,
+      "start_sec": 900,
+      "speaker": "Brett Snyder",
+      "en": "But second, and most importantly, it didn't have much competition. On those 24 routes from Milwaukee, there was competition on 10 of them, mostly on other airlines to their own hubs. And from Omaha, only Vegas had competition.",
+      "zh": "但第二点，也是最重要的一点，是它当时没有太多竞争对手。在从密尔沃基出发的这 24 条航线中，只有 10 条存在竞争，而且大多是其他航司飞往各自枢纽的航线。而在奥马哈，只有飞往拉斯维加斯的航线有竞争。"
+    },
+    {
+      "id": 86,
+      "start_sec": 914,
+      "speaker": "Brett Snyder",
+      "en": "So I still think the reason Midwest Express worked isn't because it had the big seats. It's because people will choose to fly nonstop and they'll pay for that.",
+      "zh": "所以我仍然认为，Midwest Express 当初能成功并不是因为它有宽大的座椅，而是因为人们会选择直飞，并且愿意为此买单。"
+    },
+    {
+      "id": 87,
+      "start_sec": 922,
+      "speaker": "Brian Sumers",
+      "en": "Ah, it's all about network, isn't it?",
+      "zh": "啊，说到底还是航线网络的问题，对吧？"
+    },
+    {
+      "id": 88,
+      "start_sec": 924,
+      "speaker": "Brett Snyder",
+      "en": "Well, that's... I mean, it's not all about network. I feel like we're going in the face of some of the trends, but it used to be price and schedule, price and schedule.",
+      "zh": "嗯，这个……我的意思是，也不全是航线网络。我觉得我们现在讨论的有点违背某些行业趋势，但过去确实是看价格和时刻，价格和时刻。"
+    },
+    {
+      "id": 89,
+      "start_sec": 934,
+      "speaker": "Brett Snyder",
+      "en": "There are more elements to it now, but the network matters. That's still hugely important. Even you would probably fly coach on some airline if they only had coach and were the only nonstop option where you were going.",
+      "zh": "现在确实多了很多考量因素，但航线网络依然至关重要，这一点还是极其关键。就连你，如果去某个地方只有一家航司提供直飞，而且他们只有经济舱，你大概也会坐经济舱吧。"
+    },
+    {
+      "id": 90,
+      "start_sec": 947,
+      "speaker": "Brian Sumers",
+      "en": "A one-hour stage length or less. Maybe I'll push it to Phoenix.",
+      "zh": "航距一小时以内还可以。最多也就勉强飞到菲尼克斯吧。"
+    },
+    {
+      "id": 91,
+      "start_sec": 952,
+      "speaker": "Brett Snyder",
+      "en": "Okay, all right.",
+      "zh": "好吧，行。"
+    },
+    {
+      "id": 92,
+      "start_sec": 953,
+      "speaker": "Brian Sumers",
+      "en": "But there have been some other attempts at giving people a better experience throughout coach and kind of hoping that they will pay for it. One of them was JetBlue at the turn of the century.",
+      "zh": "不过，业内也确实有过其他尝试，试图在经济舱全面提供更好的体验，并指望旅客愿意为此买单。其中之一就是世纪之交时的捷蓝航空。"
+    },
+    {
+      "id": 93,
+      "start_sec": 967,
+      "speaker": "Brian Sumers",
+      "en": "That was an airline that, especially at the very beginning, had a premium brand and product. It had the onboard TVs, people really liked it.",
+      "zh": "那家航司尤其是在创立初期，拥有高端的品牌和产品。机上配备了电视，大家都很喜欢。"
+    },
+    {
+      "id": 94,
+      "start_sec": 977,
+      "speaker": "Brian Sumers",
+      "en": "But I think a lot of us insiders believe that what really helped that airline was a bunch of slots at JFK that Chuck Schumer helped them get, and then they had limited domestic competition from that airport.",
+      "zh": "但我认为很多业内人士都相信，真正帮到那家航司的，是查克·舒默帮他们在肯尼迪机场拿到的一大批起降时刻，而且他们在那个机场面临的国内竞争也很有限。"
+    },
+    {
+      "id": 95,
+      "start_sec": 991,
+      "speaker": "Brian Sumers",
+      "en": "I think the brand did help, but I don't know that the premium aura was going to make that airline a success without those slots. Also, let's be honest about any new airline: labor costs are pretty good in the very beginning, aren't they?",
+      "zh": "我觉得品牌确实起了作用，但如果没有那些起降时刻，我不确定单靠高端光环能否让那家航司获得成功。另外，坦白说，对于任何一家新航司而言，创立初期的人力成本都相当低，不是吗？"
+    },
+    {
+      "id": 96,
+      "start_sec": 1005,
+      "speaker": "Brett Snyder",
+      "en": "Oh, sure. It's that juniority that Ed Bastian wishes he had more of at Delta. But yeah, of course, when you start out, especially with brand new airplanes, everything is great.",
+      "zh": "那当然。这就是达美航空的 Ed Bastian 巴不得能多拥有一点的“低资历红利”。不过确实，当你刚起步时，尤其是用全新飞机，一切都很美好。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1016,
+      "speaker": "Brett Snyder",
+      "en": "You got the maintenance holiday, you got the cheap crew members who are willing to work hard to make it succeed, and there's all that. But it was the slots at JFK. That's what it was.",
+      "zh": "你有新飞机的维修免检期，有成本低廉且愿意努力拼搏让公司成功的机组人员，诸如此类。但关键还是肯尼迪机场的起降时刻，就是这么回事。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1027,
+      "speaker": "Brett Snyder",
+      "en": "JetBlue, you try and start that at some other random city, it doesn't work the same way. It's probably more like Virgin America, which was never a financial success.",
+      "zh": "捷蓝航空要是换到其他随便哪个城市起步，根本不会有同样的效果。它可能就会更像维珍美国，后者在财务上就从未成功过。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1036,
+      "speaker": "Brian Sumers",
+      "en": "Except when they sold it.",
+      "zh": "除了他们把公司卖掉的那次。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1038,
+      "speaker": "Brett Snyder",
+      "en": "I was going to say, it was a financial success as an asset, but not as an operating company. So yeah, I mean, I think that's the key. You got to have some defensible moat here, which we have talked about before.",
+      "zh": "我正想说，作为一项资产它在财务上是成功的，但作为一家运营中的航司则不然。所以是的，我认为这就是关键所在。你必须拥有某种可防守的护城河，我们之前也讨论过这一点。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1051,
+      "speaker": "Brett Snyder",
+      "en": "And it's not necessarily the premium that creates a defensible moat. Now, OuterspaceGuy did mention the part about 30 seats on 50-seat jets. It's something different, so I do want to mention that just to clear the air on that.",
+      "zh": "而且能构筑可防守护城河的，未必就是高端定位。另外，OuterspaceGuy 确实提到了 50 座喷气机只装 30 个座位的情况。这属于另一回事，所以我想提一下，把这个问题说清楚。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1066,
+      "speaker": "Brett Snyder",
+      "en": "That's primarily JSX trying to use these federal regulations to create a structural advantage for itself. And of course, it pitches this as a premium play, but it's really structural. It can't legally do the flying it's doing with more than 30 seats.",
+      "zh": "这主要是 JSX 试图利用联邦法规为自己创造结构性优势。当然，它对外宣传这是一种高端策略，但本质上其实是结构性的。在法律上，如果超过 30 个座位，它就无法以目前的模式执飞。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1085,
+      "speaker": "Brett Snyder",
+      "en": "And so for this premium model to work, it needs to avoid using airport terminals, and no TSA—I mean, it has its own security, I don't want to get angry grams here.",
+      "zh": "因此，为了让这种高端模式跑通，它必须避开机场航站楼，也不用过 TSA 安检——我是说，它有自己的安检流程，我可不想因此收到抗议邮件。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1095,
+      "speaker": "Brett Snyder",
+      "en": "But I bet you anything that if the FAA tomorrow said, \"Oh, you can now have 40 seats instead of 30,\" JSX would put 40 seats on that airplane. It would still be premium. It would just find better ways to be premium than pulling seats out, because even in a premium world, unit costs matter.",
+      "zh": "但我敢打赌，如果 FAA 明天说“哦，你们现在可以装 40 个座位而不是 30 个了”，JSX 绝对会在那架飞机上装 40 个座位。它依然会保持高端，只是会寻找比拆座椅更好的高端化方式，因为即便在高端市场里，单位成本也同样重要。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1111,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I'll point out one more thing about JSX. JSX is not an airline. We're always reminded that JSX is an air carrier, except oddly when they put themselves up for awards in major magazines, then they want to be an airline.",
+      "zh": "是的，关于 JSX 我还要指出一点：JSX 严格来说不是一家航空公司。我们总是被提醒 JSX 是一家“航空承运人”，但奇怪的是，当他们去参加主流杂志的评选奖项时，又想把自己算作航空公司了。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1126,
+      "speaker": "Brian Sumers",
+      "en": "All right. There are other instances of airlines having a more premium experience, but as you say, a lot of them have to do with various regulations that most passengers may not understand, rather than a revenue play.",
+      "zh": "好吧。还有其他航司提供更高端体验的例子，但正如你所说，其中很多都与大多数旅客可能并不了解的各种法规限制有关，而并非纯粹的创收策略。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1142,
+      "speaker": "Brian Sumers",
+      "en": "So United loves to show off its CRJ-550s and CRJ-450s. That airplane has very few seats on it, lots of extra legroom, lots of first class. This is a different thing.",
+      "zh": "比如美联航就很喜欢展示它的 CRJ-550 和 CRJ-450。那种飞机上的座位数很少，有大量额外腿部空间，还有许多头等舱座位。但这完全是另一回事。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1157,
+      "speaker": "Brian Sumers",
+      "en": "The idea is they have contractual obligations to their pilots, they can only put a certain number of seats on some airplanes. As my favorite cliche goes, you go to war with the army you've got.",
+      "zh": "背后的原因是他们对飞行员有合同义务限制，在某些飞机上只能安装特定数量的座位。就像我最喜欢的那句老话说的：你只能用你手头现有的部队去打仗。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1172,
+      "speaker": "Brett Snyder",
+      "en": "Yes.",
+      "zh": "没错。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1173,
+      "speaker": "Brian Sumers",
+      "en": "Brett, we've talked a lot about short-haul airplanes. Let's talk about long-haul.",
+      "zh": "Brett，我们已经聊了很多短途飞机。我们来聊聊长途航线吧。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1178,
+      "speaker": "Brett Snyder",
+      "en": "Let me tell you a little story then, Brian. Cuddle up for story time. In between my two years of grad school, I did an internship with Atlantic Express.",
+      "zh": "那我给你讲个小故事吧，Brian。准备好听故事了。在我读研的两年之间，我曾在 Atlantic Express 做过实习。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1189,
+      "speaker": "Brian Sumers",
+      "en": "I have no idea what that is.",
+      "zh": "我完全不知道那是什么。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1192,
+      "speaker": "Brett Snyder",
+      "en": "Fair point. It actually was not an operating airline, it was just a working name. It was me and the founder.",
+      "zh": "有道理。它其实并不是一家真正运营中的航司，只是一个暂定名称。当时公司里就只有我和创始人。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1200,
+      "speaker": "Brett Snyder",
+      "en": "actually, but it became Eos, which flew New York to London with an all-premium fleet of 757s.",
+      "zh": "实际上，它后来变成了 Eos 航空，用全高端舱位配置的波音 757 机队执飞纽约至伦敦航线。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1207,
+      "speaker": "Brett Snyder",
+      "en": "I decided not to stay on after school, but the pitch at the time was that this was a superior product, and we didn't need that many people to choose us for it to work.",
+      "zh": "我毕业后决定不留下来，但当时的商业说辞是：这是一款更优质的产品，我们不需要太多乘客选择我们就能跑通。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1215,
+      "speaker": "Brian Sumers",
+      "en": "A tale as old as time.",
+      "zh": "老掉牙的故事了。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1217,
+      "speaker": "Brett Snyder",
+      "en": "It really is. All those pitches are like, \"We just need this tiny little sliver and it's going to work.\" And it made sense on paper. I liked it, I was excited about the idea, and I was hopeful that it would work, but it did not work.",
+      "zh": "确实如此。所有这类商业计划书都是这套说辞：“我们只需要抢占这么一丁点市场份额就能行。”纸面上看确实很合理。我当时很喜欢也很看好这个点子，还指望它能成功，但结果并没有。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1231,
+      "speaker": "Brett Snyder",
+      "en": "And yes, there was the issue here of not being able to get into Heathrow, so that's always an issue when you're saying, \"Hey, how about Stansted?\" But it was just so hard to penetrate the markets for the premium cabin.",
+      "zh": "没错，这里面确实存在拿不到希思罗机场时刻的问题，所以当你跟乘客说“嘿，飞斯坦斯特德机场怎么样”时，这永远是个硬伤。但最难的还是打入高端客舱市场。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1246,
+      "speaker": "Brett Snyder",
+      "en": "You had sales agreements, of course, with the big airlines, which made it hard for these business travelers who are under contract to choose you. Especially on a route like New York-London, it's so premium and so important that airlines are not willing to give you an inch on that if they can avoid it.",
+      "zh": "大型航司当然都签有企业大客户销售协议，这让签了合同的商旅客户很难选择你。尤其是在纽约—伦敦这样的航线上，它的高端属性太强、太重要了，大型航司只要能守住，就绝不会让出哪怕一寸市场。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1263,
+      "speaker": "Brett Snyder",
+      "en": "And even though this had a lower price, it just didn't work. There were other airlines that tried to do the same thing, by the way, we had Silverjet and MAXjet. MAXjet was a more down-market version, but still premium. They are all long dead. These airlines, there was no question they would do what they had to do to eliminate this type of threat to their premium business.",
+      "zh": "即便价格更低，它还是行不通。顺便说一句，还有其他航司也尝试过同样的路子，比如 Silverjet 和 MAXjet。MAXjet 定位稍微偏低端一点，但依然属于高端全商务舱航司。它们早就全军覆没了。毫无疑问，传统大型航司会不惜一切代价消除这种对其高端业务的威胁。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1285,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, and all of this has become tougher with consolidation. Because now you have these mega airlines and mega airline groups on both sides of the Atlantic, especially in the United States, people have their credit cards.",
+      "zh": "是的，随着行业整合，这一切变得更难了。因为现在大西洋两岸都出现了超级航司和超级航空集团，尤其是在美国，大家手里都有航司联名信用卡。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1299,
+      "speaker": "Brian Sumers",
+      "en": "They don't want to cheat on their favorite airline. If you live in a big city where a premium airline might work, you already have the option to fly one of the big carriers. So why would you fly a premium airline for one route, but then fly your main airline for something else?",
+      "zh": "他们不想背叛自己最常坐的航司。如果你住在一个高端航司或许能跑通的大城市，你本来就已经有大航司可以选了。那你为什么要为了一条航线去坐一家独立高端航司，而飞其他地方时又坐回主力航司呢？"
+    },
+    {
+      "id": 123,
+      "start_sec": 1317,
+      "speaker": "Brett Snyder",
+      "en": "Because... is that not a good excuse? All right.",
+      "zh": "因为……这理由不够充分吗？好吧。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1322,
+      "speaker": "Brett Snyder",
+      "en": "No, I think the thought is, if we can get a price advantage, we can get a few people to fly us and that's all we need. It just doesn't work because the other airlines will match prices if need be, or find a way to make inroads, or do whatever they have to do.",
+      "zh": "不，我觉得当时的想法是：只要我们能拿到价格优势，就能吸引一部分人来坐我们的航班，这就够了。但这行不通，因为其他航司必要时会直接跟进降价，或者想办法抢占市场，总之会采取一切必要手段。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1338,
+      "speaker": "Brett Snyder",
+      "en": "And look, this doesn't even talk about the whole loyalty program angle, because that is what's completely different now is just how much more powerful those programs are. And so it's just really hard to find a place for a premium-only airline to roll in, and I don't know how that works.",
+      "zh": "而且你看，这还没算上常旅客计划这一层，因为现在情况完全不同了，常旅客计划的威力比以前大得多。所以纯高端航司真的很难找到切入空间，我不知道这要怎么玩得转。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1358,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, the loyalty angle is a little bit insane, if you think about it. Over the years, a lot of these airlines have watered down the benefits that they give to loyalty customers, and yet people like are so sticky to these programs. They just absolutely love them. I think that that is a big deal.",
+      "zh": "是啊，仔细想想，常旅客这块确实有点疯狂。这些年来，很多航司其实稀释了给常旅客的权益，但大家对这些计划的粘性依然高得惊人，简直爱不释手。我觉得这是个很关键的因素。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1377,
+      "speaker": "Brian Sumers",
+      "en": "But I'll also point out that airlines on both sides of the Atlantic have gotten a lot better. Many of them have made big investments in their onboard and airport experiences. We look at something like the Delta One Lounge, it is very hard for a boutique operator to match that.",
+      "zh": "但我也想指出，大西洋两岸的航司自身都进步了很多。许多航司在机上和地面机场体验上投入了巨资。看看像达美航空的 Delta One 贵宾室，精品小航司根本很难与之匹敌。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1396,
+      "speaker": "Brian Sumers",
+      "en": "And then on the big airlines, the suites these days, some of them that have doors, they're pretty good as well. So unfortunately, quarter in the jar here, but Scott Kirby talks about building an airline where people will choose United. That was something that we didn't necessarily see 20 years ago. Forget the loyalty aspect for a moment, people actually want to choose many of these airlines.",
+      "zh": "而且大航司现在的商务舱套间，有些带推拉门的，体验也相当不错。所以虽然又要往“老生常谈罐”里投两毛五分钱了，但 Scott Kirby 一直说要打造一家让乘客主动选择美联航的航空公司。这在 20 年前可未必看得到。先抛开常旅客因素不谈，现在乘客是真的愿意主动选择这些大航司。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1422,
+      "speaker": "Brett Snyder",
+      "en": "Right, so then you lose the top end of the market for all those reasons. But then you also lose the bottom end of the market because you don't have a competitive price on a base product. So you're just fighting for a very narrow group of people here.",
+      "zh": "没错，由于所有这些原因，你失去了高端市场。同时你又失去了低端市场，因为你在基础产品上没有价格竞争力。所以你实际上只是在争夺非常窄的一小撮客群。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1435,
+      "speaker": "Brian Sumers",
+      "en": "Perhaps the only thing that has changed for the better for one of these niche airlines is that there are a lot of premium leisure travelers now. I mean, I guess maybe it could work now. That's kind of the thought. What do you think?",
+      "zh": "对于这类小众航司来说，唯一往好的方向变化的，或许是现在高端休闲旅客变多了。我的意思是，也许现在能行得通？大概就是这么个思路。你怎么看？"
+    },
+    {
+      "id": 131,
+      "start_sec": 1450,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and that's why I wanted to revisit this week anyway, because there is a broader market for something like this than there used to be. I just don't think there's enough there for it to work. But then again, maybe that's why La Compagnie still exists flying people between New York and France and Italy, but honestly, I'm not sure why that still exists.",
+      "zh": "是的，这也是我这周想重新聊这个话题的原因，因为这类产品的市场确实比以前更宽广了。我只是觉得市场体量还不足以支撑它成功。不过话又说回来，也许这就是为什么 La Compagnie 至今还在运营纽约往返法国和意大利的航线，但老实说，我也不太明白它怎么还能活到现在。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1471,
+      "speaker": "Brett Snyder",
+      "en": "That's maybe a different issue. But who else is even trying this? There just aren't that many even trying it, though maybe Beond still counts.",
+      "zh": "这也许是另一个话题了。但现在还有谁在尝试这种模式呢？尝试的人本来就不多，不过也许 Beond 还算一个。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1478,
+      "speaker": "Brian Sumers",
+      "en": "Is Beond still around? The airline with the most ridiculous name that isn't spelled like you would expect it to be spelled, and then has a capital O midway through the fake word? Is that the one we mean?",
+      "zh": "Beond 还在运营吗？就是那个名字最离谱、拼写完全不按常理出牌，还在自造词中间硬塞了个大写字母 O 的航司？我们说的是同一家吗？"
+    },
+    {
+      "id": 134,
+      "start_sec": 1491,
+      "speaker": "Brett Snyder",
+      "en": "That is the one we are talking about.",
+      "zh": "我们说的就是那家。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1494,
+      "speaker": "Brian Sumers",
+      "en": "I am not going to take that one seriously, Brett. But, and my French pronunc-",
+      "zh": "Brett，我可没法把那家航司当回事。不过，而且我的法语发音……"
+    },
+    {
+      "id": 136,
+      "start_sec": 1500,
+      "speaker": "Brian Sumers",
+      "en": "...iation is perhaps worse than Mike Rousseau's, so bear with me here. La Compagnie, as you say, it does some seasonal stuff and charters, but the bread and butter route of that airline is Orly to Newark.",
+      "zh": "……可能比 Mike Rousseau 的还要差，所以请多多包涵。正如你所说，La Compagnie 会运营一些季节性航线和包机业务，但这家航司的核心支柱航线是巴黎奥利飞往纽瓦克。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1515,
+      "speaker": "Brian Sumers",
+      "en": "And remarkably, La Compagnie has been doing this for 12 years. Do you know the secret to its longevity, Brett?",
+      "zh": "而且令人惊讶的是，La Compagnie 已经这样运营了 12 年。Brett，你知道它长寿的秘诀是什么吗？"
+    },
+    {
+      "id": 138,
+      "start_sec": 1523,
+      "speaker": "Brett Snyder",
+      "en": "Well, we're talking about a French airline, right? So I'm going to say it's either drinking wine or learning how to overreact when a player on the pitch gently grazes you during the World Cup. See? It's very hip and cool that I know these things about the football.",
+      "zh": "嗯，我们说的是一家法国航司，对吧？所以我猜要么是喝葡萄酒，要么是学会在世界杯赛场上被对手轻轻擦到时如何夸张地倒地反应。看吧，我对足球这么了解，是不是特别潮、特别酷？"
+    },
+    {
+      "id": 139,
+      "start_sec": 1543,
+      "speaker": "Brian Sumers",
+      "en": "No, Brett, the secret to its longevity is it has two airplanes, both A321neos. That is not much of a growth rate over more than a decade. So if you are United or you're Air France, I think you just let that one go.",
+      "zh": "不，Brett，它长寿的秘诀在于它只有两架飞机，都是 A321neo。十多年来这几乎谈不上什么增长率。所以如果你是美联航或法航，我觉得你根本不会去管它。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1562,
+      "speaker": "Brian Sumers",
+      "en": "Why would you dilute your own yields to put a two-aircraft airline out of business? Also, though, the La Compagnie business model confuses me. I do understand that it is a perfectly rational idea to run a niche operation like this.",
+      "zh": "你为什么要稀释自己的收益率，去把一家只有两架飞机的航司挤垮呢？不过，La Compagnie 的商业模式也让我有些困惑。我确实理解，运营这样一个小众细分市场是一个完全合理的想法。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1580,
+      "speaker": "Brian Sumers",
+      "en": "It probably even makes some money because it avoids the big guys. But typically, when you start any company, you do it for one of two reasons. One, you know, you need to grow, you need to grow your revenue every year. Grow or die, as they say.",
+      "zh": "它甚至可能还赚了点钱，因为它避开了大型航司的正面竞争。但通常来说，创办任何一家公司无非是出于两个原因之一。第一，你需要增长，你需要每年都实现营收增长。俗话说，不增长就灭亡。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1597,
+      "speaker": "Brian Sumers",
+      "en": "And two, that big Silicon Valley word, but it's beyond that, you go for an exit. Maybe your customer base, or your assets, or your brand could be useful to a big airline group. Or maybe just a big airline group wants to put you out of business.",
+      "zh": "第二，就是硅谷常说的那个词，当然不仅限于硅谷，那就是寻求退出。也许你的客户群、资产或品牌对大型航空集团有价值。又或者，大型航空集团只是想把你挤出市场。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1613,
+      "speaker": "Brian Sumers",
+      "en": "And in that era of almost 20 years ago, that did sometimes work. So by that standard, arguably, the most successful all-premium transatlantic airline was L'Avion.",
+      "zh": "在将近 20 年前的那个年代，这种策略有时确实奏效。按照这个标准，可以说最成功的全高端跨大西洋航司就是 L'Avion。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1628,
+      "speaker": "Brett Snyder",
+      "en": "Nope.",
+      "zh": "不对。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1629,
+      "speaker": "Brian Sumers",
+      "en": "No, did I mispronounce that one?",
+      "zh": "不对吗，我又念错了？"
+    },
+    {
+      "id": 146,
+      "start_sec": 1631,
+      "speaker": "Brett Snyder",
+      "en": "Just call it L'Avion.",
+      "zh": "就念作 L'Avion。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1633,
+      "speaker": "Brian Sumers",
+      "en": "L'Avion. All right. So not coincidentally, that airline was started by the same guy as La Compagnie. But this earlier French airline, it sold itself to British Airways in July 2008, which was an interesting time, for 54 million pounds.",
+      "zh": "L'Avion。好吧。毫不意外，那家航司和 La Compagnie 是同一个人创办的。但那家早期的法国航司在 2008 年 7 月以 5400 万英镑的价格卖给了英航，那个时间点很微妙。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1652,
+      "speaker": "Brian Sumers",
+      "en": "And the pound was worth a lot more then, so this was more than 100 million US dollars for a two-aircraft operation. But that's what happens when you sell roughly two months before the worst of the Great Financial Crisis.",
+      "zh": "而且当时英镑汇率高得多，所以这相当于为一家只有两架飞机的航司支付了超过 1 亿美元。不过，当你赶在金融危机最严重的时刻到来前大约两个月卖掉公司时，就会发生这种好事。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1667,
+      "speaker": "Brian Sumers",
+      "en": "That airline became OpenSkies. OpenSkies no longer exists. But that was a different time. I don't see any other airline paying that much for an operation like that today. Do you?",
+      "zh": "那家航司后来变成了 OpenSkies，而 OpenSkies 如今也已不复存在。但那是一个不同的时代。我不认为今天还会有其他航司愿意花那么多钱收购这样的业务，你觉得呢？"
+    },
+    {
+      "id": 150,
+      "start_sec": 1681,
+      "speaker": "Brett Snyder",
+      "en": "I had forgotten about L'Avion. I mean, I'm pulling out some real just random airlines from that era and that one didn't even make my list. But you're right, it might be the most successful, because this is when BA wanted to take advantage of the new Open Skies Agreement between Europe and the US, right?",
+      "zh": "我都快忘了 L'Avion 了。我刚才随口列举了一堆那个年代的冷门航司，结果它甚至没进我的名单。但你说得对，它或许是最成功的，因为当时英航正想利用欧美之间新签署的开放天空协议，对吧？"
+    },
+    {
+      "id": 151,
+      "start_sec": 1699,
+      "speaker": "Brett Snyder",
+      "en": "And well, I guess this shows how long ago it was when the UK was still part of Europe. But it started OpenSkies to fly from the continent to the US. And then it bought L'Avion because that was its main competitor, I guess. It all failed.",
+      "zh": "嗯，这也说明那是很久以前的事了，当时英国还属于欧洲的一部分。英航创办了 OpenSkies 来飞欧洲大陆到美国的航线，然后收购了 L'Avion，大概因为它是主要竞争对手吧。不过最后都失败了。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1718,
+      "speaker": "Brett Snyder",
+      "en": "But at the time, yeah, this was a strategic investment. I can't imagine anyone making that strategic investment at all today, let alone for 100 million dollars. But look, even if La Compagnie isn't going to get that exit, it's apparently still a viable enterprise.",
+      "zh": "但在当时，这确实是一笔战略投资。我无法想象今天还有人会做这样的战略投资，更别提花 1 亿美元了。但你看，即使 La Compagnie 没法实现那样的退出，它显然依然是一家能够维持运营的企业。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1732,
+      "speaker": "Brett Snyder",
+      "en": "And we said that all-premium didn't work, so if not for wine and overreacting, why does this work?",
+      "zh": "我们之前说过全高端模式行不通，那么如果不是因为喝葡萄酒和夸张倒地，它为什么能行得通呢？"
+    },
+    {
+      "id": 154,
+      "start_sec": 1740,
+      "speaker": "Brian Sumers",
+      "en": "Well, part of it works, Brett, because it's a crappy passenger experience. And I don't mean that as a knock on them. It is a niche. I talked earlier about how the big airlines have upped their games with the suites and the all-aisle access.",
+      "zh": "Brett，它之所以能行得通，部分原因在于它的旅客体验其实很一般。我并不是在贬低他们，这就是一个细分市场。我之前提到过，大型航司已经通过套间和全过道直达设计提升了产品水准。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1757,
+      "speaker": "Brian Sumers",
+      "en": "You do not get that on La Compagnie. The seats on their A321s are actually a couple of generations behind. They're the same ones that Continental installed on its long-haul fleet in 2008 and later the ones that United had.",
+      "zh": "你在 La Compagnie 上是享受不到这些的。他们 A321 上的座椅实际上落后了好几代。那是美国大陆航空在 2008 年为其远程机队安装的同款座椅，后来美联航也用过。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1773,
+      "speaker": "Brian Sumers",
+      "en": "They're flat beds, but two by two on the airplane, very little storage space, not particularly wide. So I don't think that the big airlines find them particularly threatening.",
+      "zh": "它们虽然是平躺座椅，但在机舱内采用 2-2 布局，储物空间非常有限，宽度也不算宽裕。因此，我不认为大型航司会觉得他们有多大威胁。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1785,
+      "speaker": "Brian Sumers",
+      "en": "What La Compagnie is doing is essentially offering a business class product for what are often premium economy...",
+      "zh": "La Compagnie 所做的，本质上是以通常相当于超级经济舱的价格，提供商务舱产品……"
+    },
+    {
+      "id": 158,
+      "start_sec": 1794,
+      "speaker": "Brian Sumers",
+      "en": "prices. I do think if La Compagnie went four times a day across the Atlantic, we'd probably see some competitive response, but at this point, I think the major airlines believe that they're selling a completely different product than La Compagnie.",
+      "zh": "价格。我确实认为，如果 La Compagnie 每天飞四班跨大西洋航线，我们可能会看到一些竞争性反应，但目前来看，大型航司认为自己销售的产品与 La Compagnie 完全不同。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1808,
+      "speaker": "Brian Sumers",
+      "en": "Now Brett, should we circle back to that ridiculous airline in the Middle East with the big capital O in the middle of its made-up name?",
+      "zh": "好了 Brett，我们要不要回头聊聊那家位于中东、自造名字中间还有个大号字母 O 的荒唐航司？"
+    },
+    {
+      "id": 160,
+      "start_sec": 1816,
+      "speaker": "Brett Snyder",
+      "en": "Beond.",
+      "zh": "Beond 航空。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1817,
+      "speaker": "Brian Sumers",
+      "en": "You do this thing at the end of the year with the graveyard on crankyflier.com about airlines that we lost the previous year. I mean, maybe Beond is going to show up there. Is it worth talking about? What do they do?",
+      "zh": "你每年年底都会在 crankyflier.com 上搞一个“航司墓地”盘点，回顾前一年倒闭的航空公司。我是说，说不定 Beond 以后也会出现在那里。这家公司值得聊聊吗？他们到底是干嘛的？"
+    },
+    {
+      "id": 162,
+      "start_sec": 1831,
+      "speaker": "Brett Snyder",
+      "en": "No, it's not.",
+      "zh": "不，不值得。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1831,
+      "speaker": "Brian Sumers",
+      "en": "What do they try to do? What do they pretend to do?",
+      "zh": "那他们想干嘛？或者说他们假装在干嘛？"
+    },
+    {
+      "id": 164,
+      "start_sec": 1833,
+      "speaker": "Brett Snyder",
+      "en": "Well, they're based in the Maldives, and they're trying to fly these premium-only airplanes to the Middle East and then on to Europe. They only have two airplanes.",
+      "zh": "嗯，他们总部设在马尔代夫，试图用全高端客机飞往中东，然后再延伸至欧洲。他们一共只有两架飞机。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1843,
+      "speaker": "Brett Snyder",
+      "en": "But this is a joke, man. They're taking the summer off. Did you know that?",
+      "zh": "但这简直是个笑话，老兄。他们整个夏天都停飞休假。你知道吗？"
+    },
+    {
+      "id": 166,
+      "start_sec": 1847,
+      "speaker": "Brian Sumers",
+      "en": "That's usually a bad sign, yeah.",
+      "zh": "这通常不是什么好兆头，没错。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1848,
+      "speaker": "Brett Snyder",
+      "en": "It's usually a bad sign. They're not even going to be flying again until October. They're just like, \"Forget it, we're good right now.\"",
+      "zh": "确实通常不是好兆头。他们甚至要到十月份才会复飞。他们就好像在说：“算了，我们现在这样挺好。”"
+    },
+    {
+      "id": 168,
+      "start_sec": 1856,
+      "speaker": "Brett Snyder",
+      "en": "This to me feels like one of those like, \"Well, I don't like my options flying premium to the Maldives, and neither do a lot of my friends, so we should totally start an airline.\" It just feels like that. But this is not even worth talking about.",
+      "zh": "在我看来，这就像是那种“呃，我不喜欢飞马尔代夫的现有高端舱位选择，我的很多朋友也不喜欢，所以我们干脆自己开一家航空公司吧”的想法。给人的感觉就是这样。不过这事儿根本不值一提。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1869,
+      "speaker": "Brett Snyder",
+      "en": "I think the point is, maybe there's a niche or two around the world to support something small like La Compagnie. But if not for regulatory aircraft requirements, it's just not a model that works more broadly.",
+      "zh": "我觉得重点在于，全球范围内或许有一两个细分市场能支撑起像 La Compagnie 这样的小众航司。但如果没有监管层面的机型要求，这种模式根本无法在更大范围内行得通。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1882,
+      "speaker": "Brett Snyder",
+      "en": "And it wouldn't work for a bigger airline either, because it needs that upsell opportunity. This is just, unit costs rise more than unit revenues when you try and play this game, and it's all about the upsell. This model just doesn't have it.",
+      "zh": "而且这对大型航司也同样行不通，因为它们需要向上销售的机会。当你试图这么做时，单位成本的上升幅度会超过单位收入，而核心恰恰在于向上销售。这种模式根本不具备这一点。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1897,
+      "speaker": "Brian Sumers",
+      "en": "Brett, can I add one more of my famous clichés before we finish here?",
+      "zh": "Brett，在我们结束之前，我能再补充一句我最爱用的老生常谈吗？"
+    },
+    {
+      "id": 172,
+      "start_sec": 1902,
+      "speaker": "Brett Snyder",
+      "en": "Go on.",
+      "zh": "请讲。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1903,
+      "speaker": "Brian Sumers",
+      "en": "The juice is not worth the squeeze.",
+      "zh": "这事儿投入产出比太低，实在不划算。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1907,
+      "speaker": "Brett Snyder",
+      "en": "You've been listening to The Air Show. Thank you to this week's sponsor, SkyGo. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, email us at info@theairshowpodcast.com or visit theairshowpodcast.com to get in touch.",
+      "zh": "感谢收听《The Air Show》。感谢本周赞助商 SkyGo。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请发送邮件至 info@theairshowpodcast.com，或访问 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1922,
+      "speaker": "Brian Sumers",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作和剪辑，主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "show_id": "sinica",
   "podcast_title": "Sinica Podcast",
   "rss_url": "https://rss.art19.com/sinica",
-  "updated_at": "2026-12-18T12:18:06Z",
+  "updated_at": "2026-12-21T11:15:11Z",
   "episodes": [
     {
       "guid": "gid://art19-episode-locator/V0/DNJrbCppeRNUEkGbFqkmegKsl2YmWohTdKwK_qDRT4w",
@@ -236,6 +236,23 @@
       ],
       "highlights_count": 9,
       "transcript_count": 316
+    },
+    {
+      "guid": "gid://art19-episode-locator/V0/k7p0V-gGln4WDVC0P2KnBHysGCla6FlJbLDE3z5u3n0",
+      "title": "The Future, Made in China: Evan Osnos on America's Reckoning",
+      "pub_date": "2026-08-10T16:00:00Z",
+      "duration_sec": 5680,
+      "audio_url": "https://rss.art19.com/episodes/95b30827-04a1-479b-a53e-b537ecfec475.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "file": "episodes/gid_art19-episode-locator_V0_k7p0V-gGln4WDVC0P2KnBHysGCla6FlJbLDE3z5u3n0.json",
+      "summary_zh": "本期节目中，Kaiser Kuo 邀请《纽约客》记者 Evan Osnos，围绕其重返北京后的长文“The Future, Made in China”展开对话。两人从北京高度自动化却更趋严密管控的街头观感谈起，剖析小米超级工厂背后表演性与真实产能并存的现实，以及西方舆论在“崩溃论”与“基建崇拜”间的剧烈摇摆。在政策分歧上，Kaiser Kuo 认为芯片出口管制倒逼了中国AI自主突破，Evan Osnos 则指出反事实难以评估，美方削减科研经费等自我削弱才是更大隐忧。对话的核心洞察在于，中美博弈并非单纯的民主与威权之争，而是人文主义与科学主义的较量，两国正从相反路径走向少数技术或政治寡头主导未来的趋同困境。双方还借 Joseph Levenson 的思想史视角，反思美国的“体用”焦虑与后美国秩序的不确定性。",
+      "key_takeaways_zh": [
+        "中国的科技崛起兼具精心编排的展示成分与每76秒下线一辆汽车的真实产能，将其简化为“波将金村”或“不可阻挡的霸主”均属误判。",
+        "海外社交媒体上的“基建崇拜”与“Chinamaxxing”热潮虽折射出美国软实力的下滑，但高度滤镜化的呈现无法替代独立记者深入追问所带来的真实可知性。",
+        "中美竞争的深层本质已超越传统体制之争，演变为人文主义与科学主义的博弈，两国普通民众均面临被北京技术官僚或硅谷科技寡头剥夺未来主导权的困境。",
+        "美国近年的战略被动不仅源于中国追赶，更源于削减科研投入与政治极化等自我伤害；在旧秩序瓦解而新秩序未立的“怪物时代”，任何单向度的未来预测都充满风险。"
+      ],
+      "highlights_count": 7,
+      "transcript_count": 430
     }
   ]
 }

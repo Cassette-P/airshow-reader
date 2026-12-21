@@ -1,0 +1,382 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "46148 at https://www.thisamericanlife.org",
+  "title": "Ira (Reluctantly) Gives a Graduation Speech",
+  "pub_date": "2026-05-01T04:00:00Z",
+  "duration_sec": 505,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/extra/goucher_bonus_ep_-_free_sample_bounce.mp3",
+  "summary_zh": "本期是《This American Life》会员番外节目的试听片段，由 Ira Glass 围绕“毕业演讲为何注定令人抗拒”展开叙述。Prologue 中，Ira 吐槽 ChatGPT 让本就充斥空洞鸡汤的毕业演讲雪上加霜，并回忆 2012 年如何被前 NPR 上司、时任巴尔的摩 Goucher College 校长 Sanford Unger 说服登台。进入演讲实录后，Ira 直言自己“原则上反对毕业演讲”，随即以三段私人渊源打破套路：前上司的说服力、1931 届校友祖母 Frieda Friedlander 的荣光，以及自己 20 岁时在女校宿舍失去童贞的青涩往事，最后巧妙扣合典礼主题“跨越边界”抖出包袱，用坦诚与幽默颠覆传统励志陈词。",
+  "key_takeaways_zh": [
+    "Prologue｜Ira Glass：吐槽毕业演讲因固定套路与 ChatGPT 介入而愈发充斥空洞鸡汤，除少数经历非凡的演讲者外，这一体裁几乎注定令人煎熬。",
+    "Background｜Ira Glass：回忆 2012 年受前 NPR 上司、Goucher College 校长 Sanford Unger 之邀登台的缘起，并铺垫典礼主题“跨越边界”及祖母 1932 年偶遇希特勒的伏笔。",
+    "Speech Opening｜Ira Glass：登台伊始便直言“原则上反对毕业演讲”，认为毕业生正处在无需激励的辉煌时刻，空洞的套话只会拖延他们拿到文凭。",
+    "Speech Body｜Ira Glass：揭晓自己与母校的三段私人渊源——擅长说服人的前上司、引以为傲的祖母 Frieda，以及 20 岁在校园宿舍失身的私密往事，并借“跨越边界”完成神转折。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 0,
+      "title_zh": "Prologue: 毕业演讲为何难听",
+      "summary_zh": "Ira Glass 以去年参加高中毕业典礼的经历切入，吐槽 ChatGPT 让毕业演讲变得更糟，但本质上这一体裁天生自带“回顾校园、致谢师长、展望未来”的刻板公式。除非像 Steve Jobs 或 Michael Lewis 那样拥有非同寻常的人生故事与见解，否则极易沦为空洞浮夸的陈词滥调。",
+      "quote_en": "ChatGPT has not been good for graduation speeches. Though honestly, most graduation speeches were pretty bad before AI, right?"
+    },
+    {
+      "start_sec": 121,
+      "title_zh": "旧日上司发出演讲邀约",
+      "summary_zh": "Ira 回忆 2012 年接到前上司 Sanford Unger 邀请的过程，两人早年曾在 NPR 每日新闻节目 NPR Dateline 紧密共事，后来 Sanford 出任巴尔的摩 Goucher College 校长。Ira 交代了自己勉强接下这项棘手任务的背景，并点明当年露天毕业典礼的主题是“跨越边界”。",
+      "quote_en": "The theme of the graduation that year was \"Transcending Boundaries.\" So that was a phrase that was being repeated now and then during the day."
+    },
+    {
+      "start_sec": 253,
+      "title_zh": "演讲开场: 原则上反对毕业演讲",
+      "summary_zh": "2012 年毕业典礼实录正式开始，Ira 站上讲台便出人意料地宣告自己从原则上反对任何毕业演讲，直指它是一种“注定失败、甜腻矫情且不可能完成”的形式。他真诚地告诉毕业生，此刻整个世界正向他们敞开，无需任何言语强行鼓舞，演讲反而只是在耽误大家领文凭。",
+      "quote_en": "I still oppose on principle the idea of any commencement speech. I believe that it is a doomed form, cloying and impossible."
+    },
+    {
+      "start_sec": 325,
+      "title_zh": "前上司与骄傲的祖母",
+      "summary_zh": "Ira 解释自己破例登台的前两个私人理由：一是前上司 Sandy Unger 总有办法让人答应不想做的事，二是已故的祖母 Frieda Friedlander 曾是该校 1931 届毕业生。他在台上戴着祖母生前每逢重要场合必戴的 Phi Beta Kappa 荣誉钥匙，深情追忆这位机智通透的老人。",
+      "quote_en": "Grandma Frieda wore her key to any special dinner or occasion until she died, and was not shy about talking about being a member of Phi Beta Kappa."
+    },
+    {
+      "start_sec": 415,
+      "title_zh": "宿舍往事与“跨越边界”神梗",
+      "summary_zh": "在妻子和朋友的坚持下，Ira 说出了第三个原本打算隐瞒的渊源：20 岁那年，他在当时还是女子学院的 Goucher 宿舍里失去了童贞。他自嘲当年青涩胆怯、绝非主动挑头的一方，随后话锋一转，称那位大四学姐早已习惯“跨越边界”，将全场气氛推向高潮。",
+      "quote_en": "I had some good qualities at that age, but I was kind of immature and scared. She, however, was used to transcending boundaries."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "puffy platitudes",
+      "meaning_zh": "空洞浮夸的陈词滥调",
+      "note_zh": "platitude 指老生常谈的套话，搭配形容词 puffy（膨胀浮肿的），形象讽刺毕业演讲中华而不实的励志鸡汤。",
+      "start_sec": 72
+    },
+    {
+      "term": "dread",
+      "meaning_zh": "极度畏惧、一想到就发怵",
+      "note_zh": "比 fear 更强调面对即将发生的煎熬或乏味事件时那种“心里发憷、头皮发麻”的抵触感，如 dreading the speeches。",
+      "start_sec": 101
+    },
+    {
+      "term": "tape cutter",
+      "meaning_zh": "磁带剪辑助理、音频剪辑员",
+      "note_zh": "传统广播新闻业术语，在数字剪辑普及前助理需手工裁剪并拼接录音磁带，Ira Glass 早年在 NPR 正是从这一基层岗位起步。",
+      "start_sec": 136
+    },
+    {
+      "term": "wear lightly",
+      "meaning_zh": "毫不张扬地展现、举重若轻地拥有",
+      "note_zh": "原文“immense self-confidence, which he wore lightly”意指某人极度自信却表现得自然从容、毫不傲慢，是非常地道的书面与口语褒义表达。",
+      "start_sec": 150
+    },
+    {
+      "term": "commencement speech",
+      "meaning_zh": "毕业典礼演讲",
+      "note_zh": "美国高校毕业典礼称作 commencement（本义“开始”），寓意毕业并非终点而是人生新征程的起点，比 graduation speech 更正式。",
+      "start_sec": 253
+    },
+    {
+      "term": "cloying",
+      "meaning_zh": "甜腻发齁的、过度矫情的",
+      "note_zh": "原指食物过甜令人反胃，常引申形容文字或演讲过度煽情、虚伪肉麻，Ira 用该词犀利批评传统毕业演讲的矫揉造作。",
+      "start_sec": 266
+    },
+    {
+      "term": "stock advice",
+      "meaning_zh": "千篇一律的套话建议",
+      "note_zh": "stock 作形容词表示“现成的、常备的、陈套的”（类似 stock photo 图库照片），精准概括演讲嘉宾爱抛出的万金油人生忠告。",
+      "start_sec": 266
+    },
+    {
+      "term": "Phi Beta Kappa",
+      "meaning_zh": "美国大学优等生荣誉学会",
+      "note_zh": "创立于 1776 年的美国历史最悠久、声望最高的文理学院本科生荣誉学会，入选者会获颁标志性的金钥匙徽章（Phi Beta Kappa key）。",
+      "start_sec": 371
+    },
+    {
+      "term": "instigator",
+      "meaning_zh": "发起者、主动挑头的人",
+      "note_zh": "源自 instigate（鼓动、促成），常带一丝调皮或略显“挑事”的戏谑意味，Ira 借“I was not the instigator”幽默自嘲年轻时的青涩被动。",
+      "start_sec": 453
+    }
+  ],
+  "references": [
+    {
+      "title": "NPR Dateline",
+      "creator": "NPR",
+      "category": "media",
+      "note_zh": "Ira Glass 20 岁出头时在 NPR 担任磁带剪辑员的每日新闻广播节目，由当时担任主持人的 Sanford Unger 领衔。",
+      "start_sec": 121,
+      "links": []
+    },
+    {
+      "title": "All Things Considered",
+      "creator": "NPR",
+      "category": "media",
+      "note_zh": "美国国家公共电台（NPR）旗舰新闻杂志节目，Ira 在介绍前上司 Sanford Unger 履历时提及他曾担任该节目主持人。",
+      "start_sec": 150,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/All_Things_Considered"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Ira Glass",
+      "en": "Hey, it's Ira Glass. Here's a free sample of the newest bonus episode that we made for our This American Life Partners. It starts this way.",
+      "zh": "嗨，我是 Ira Glass。下面为大家带来我们为 This American Life Partners 会员制作的最新一期特别节目的免费试听。它是这样开始的。"
+    },
+    {
+      "id": 2,
+      "start_sec": 11,
+      "speaker": "Ira Glass",
+      "en": "Hey everybody, Ira here. I went to a high school graduation last year around this time, and can I say, ChatGPT has not been good for graduation speeches. Though honestly, most graduation speeches were pretty bad before AI, right?",
+      "zh": "大家好，我是 Ira。去年这个时候我去参加了一场高中毕业典礼，我真得说一句，ChatGPT 可没给毕业演讲带来什么好影响。不过说实话，在 AI 出现之前，大多数毕业演讲就已经挺糟糕的了，对吧？"
+    },
+    {
+      "id": 3,
+      "start_sec": 30,
+      "speaker": "Ira Glass",
+      "en": "Like, I don't know, that's been my experience going to graduations. Maybe it's been yours, too. Though I think graduation speeches are bad for reasons that are really built in and nobody's fault.",
+      "zh": "我也不知道，反正我参加毕业典礼的体验一直都是这样。也许你也有同感。不过我觉得毕业演讲之所以不好，其实是它自带的毛病，谁也怪不着。"
+    },
+    {
+      "id": 4,
+      "start_sec": 41,
+      "speaker": "Ira Glass",
+      "en": "When students give them, understandably, they feel like they have to say something about the experience that they just went through, being in school. And unless something very unusual and dramatic happened that year in school with that particular class, those stories all kind of, you know, just sound the same.",
+      "zh": "轮到学生演讲时，可以理解，他们会觉得自己必须谈谈刚刚经历的校园生活。除非那一年学校里或者这一届学生身上发生了什么极其反常、极具戏剧性的大事，否则这些故事听起来，你懂的，基本都大同小异。"
+    },
+    {
+      "id": 5,
+      "start_sec": 56,
+      "speaker": "Ira Glass",
+      "en": "Then there's a section acknowledging and thanking teachers and parents, and there should be a section like that, no question, of course there's a section like that. But that's another section that you can kind of predict how it's going to go from the moment it begins.",
+      "zh": "接着会有一段用来致谢老师和家长——当然应该有这一段，毫无疑问，肯定得有。但这又是另一个你从它一开始就能大概猜到会怎么发展的部分。"
+    },
+    {
+      "id": 6,
+      "start_sec": 72,
+      "speaker": "Ira Glass",
+      "en": "And then there's a section, always, about the future and the promise of the journey that we're heading out on today, taking our first steps, the grand adventure the graduates are heading out on. Which is really hard to do without falling into a lot of puffy platitudes.",
+      "zh": "然后，总会有一段关于未来，关于我们今天即将踏上的充满希望的旅程、迈出的第一步，以及毕业生们即将开启的伟大冒险。要讲这部分而不落入一堆空洞浮夸的陈词滥调，实在是太难了。"
+    },
+    {
+      "id": 7,
+      "start_sec": 87,
+      "speaker": "Ira Glass",
+      "en": "It's just a very difficult kind of speech to make interesting and alive and fun to hear. And when somebody does a good one—and there are some really great ones out there—it's usually somebody like Steve Jobs or Michael Lewis.",
+      "zh": "这种演讲就是很难让人觉得有趣、生动、爱听。如果有人能讲出一场好演讲——确实也有一些非常精彩的——那通常得是 Steve Jobs 或者 Michael Lewis 那样的人物。"
+    },
+    {
+      "id": 8,
+      "start_sec": 101,
+      "speaker": "Ira Glass",
+      "en": "People with surprising lives, telling surprising stories from their lives, and having surprising thoughts that go with those stories. It's hard to do well. And when we get to graduation season, like we are entering right now in May, I don't think I'm the only person who goes to those things dreading the speeches.",
+      "zh": "他们的人生充满意外，讲着自己生活中令人意想不到的故事，并伴随令人耳目一新的思考。这真的很难做好。一到毕业季，比如像现在这样刚进入五月，我觉得去参加典礼时一想到演讲就发怵的，肯定不止我一个人。"
+    },
+    {
+      "id": 9,
+      "start_sec": 121,
+      "speaker": "Ira Glass",
+      "en": "In 2012, a guy named Sanford Unger asked me to give the graduation speech at Goucher College in Baltimore. I knew Sanford Unger. Sandy had been my boss when I was in my early 20s at NPR on a daily news show called NPR Dateline.",
+      "zh": "2012年，一个叫 Sanford Unger 的人邀请我去巴尔的摩的古彻学院（Goucher College）做毕业演讲。我认识他。我二十出头在 NPR 做一档叫《NPR Dateline》的每日新闻节目时，Sandy 就是我的上司。"
+    },
+    {
+      "id": 10,
+      "start_sec": 136,
+      "speaker": "Ira Glass",
+      "en": "And Sandy was the host, I was his tape cutter. It was a tiny staff, I think it was just like three or four or five people was the entire staff for this daily show. And Sandy and I worked very closely together, and I always really liked him.",
+      "zh": "Sandy 是主持人，我是他的磁带剪辑师。团队特别小，这档日播节目全部加起来好像也就三四五个人。我和 Sandy 合作得非常紧密，我一直都很喜欢他。"
+    },
+    {
+      "id": 11,
+      "start_sec": 150,
+      "speaker": "Ira Glass",
+      "en": "He was a smart guy with immense self-confidence, which he wore lightly, charmingly, I thought. He'd been a foreign correspondent, he'd been a reporter for The Washington Post, he'd been the host of All Things Considered, all before we did Dateline.",
+      "zh": "他是个聪明人，非常自信，但我觉得他的自信表现得很轻松、很有魅力。在我们做《Dateline》之前，他当过驻外记者，当过《华盛顿邮报》的记者，还主持过《All Things Considered》。"
+    },
+    {
+      "id": 12,
+      "start_sec": 164,
+      "speaker": "Ira Glass",
+      "en": "And when Dateline was canceled, he went on to a series of very fancy-sounding jobs. He was the Dean of the School of Communication at American University, then he was the head of Voice of America, then he was President of Goucher College, which is how this call happened.",
+      "zh": "后来《Dateline》停播了，他接连干了一系列听起来非常厉害的工作。他先是当了美利坚大学传播学院的院长，接着成了美国之音的负责人，然后又成了古彻学院的校长，也就是这样才有了那通电话。"
+    },
+    {
+      "id": 13,
+      "start_sec": 178,
+      "speaker": "Ira Glass",
+      "en": "I'm from Baltimore. I have some personal connections to Goucher College. But I did not want the job of graduation speaker for all the reasons that I've already told you. It just seemed like a hard assignment. But I decided to do it.",
+      "zh": "我是巴尔的摩人，和古彻学院也有点私人渊源。但出于我刚才说的那些原因，我并不想接毕业演讲这个活儿。这任务听起来就很难。不过，我还是决定去了。"
+    },
+    {
+      "id": 14,
+      "start_sec": 194,
+      "speaker": "Ira Glass",
+      "en": "For reasons that I ended up putting into the speech and telling the audience about. I also included in the speech one very personal story about me and Goucher College that I remember I was not sure I should include in the speech, but I did, and it got a response. Like, it turns out it was the right move.",
+      "zh": "原因我后来也写进了演讲里，讲给了现场观众听。我还在演讲里加了一段关于我和古彻学院的非常私人的故事，我记得当时还不确定该不该讲，但最后还是讲了，而且反响很不错。事实证明那步棋走对了。"
+    },
+    {
+      "id": 15,
+      "start_sec": 213,
+      "speaker": "Ira Glass",
+      "en": "And then I also got to tell them about the day my grandma Frieda met Adolf Hitler back in 1932.",
+      "zh": "另外，我还在演讲里跟他们讲了我外婆 Frieda 在1932年偶遇阿道夫·希特勒的那一天。"
+    },
+    {
+      "id": 16,
+      "start_sec": 222,
+      "speaker": "Ira Glass",
+      "en": "And so I'm saying all this because, with graduation season upon us, I'm going to play the speech for you right now. And just to set the scene, this was a sunny day in 2012. It's outdoors.",
+      "zh": "我之所以说这些，是因为眼下毕业季又到了，我现在就把那场演讲放给大家听。先交代一下背景，那是2012年一个阳光明媚的日子，在户外举行。"
+    },
+    {
+      "id": 17,
+      "start_sec": 235,
+      "speaker": "Ira Glass",
+      "en": "The theme of the graduation that year was \"Transcending Boundaries.\" So that was a phrase that was being repeated now and then during the day. That's the kind of day this was. Okay, here's the speech.",
+      "zh": "那年毕业典礼的主题是“跨越界限”（Transcending Boundaries）。所以这一天里时不时就会有人重复这句话。那天就是这么个氛围。好了，下面就是那场演讲。"
+    },
+    {
+      "id": 18,
+      "start_sec": 253,
+      "speaker": "Ira Glass",
+      "en": "Graduates, parents, faculty, guests, President Unger. I'm honored to be asked to be your commencement speaker. I still oppose on principle the idea of any commencement speech.",
+      "zh": "各位毕业生、家长、教职员工、来宾以及 Unger 校长。很荣幸受邀担任你们的毕业演讲嘉宾。但我在原则上依然反对任何形式的毕业演讲。"
+    },
+    {
+      "id": 19,
+      "start_sec": 266,
+      "speaker": "Ira Glass",
+      "en": "I believe that it is a doomed form, cloying and impossible. Commencement speakers give stock advice which is then promptly ignored. The central mission of the commencement speech...",
+      "zh": "我认为这是一种注定失败的文体，肉麻又不可能做好。演讲者给出千篇一律的建议，而这些建议随后就会被立刻抛诸脑后。毕业演讲的核心使命……"
+    },
+    {
+      "id": 20,
+      "start_sec": 282,
+      "speaker": "Ira Glass",
+      "en": "is in itself ridiculous, to inspire at a moment which needs no inspiration. Look at yourselves at this moment. Something incredible is happening to you right now.",
+      "zh": "本身就是件荒唐事——在一个根本不需要激励的时刻去激励别人。看看此刻的你们吧。一件不可思议的事情正在你们身上发生。"
+    },
+    {
+      "id": 21,
+      "start_sec": 292,
+      "speaker": "Ira Glass",
+      "en": "The whole world is opening to you. You guys have been in school your entire lives, and you have completed something difficult that took persistence and willfulness.",
+      "zh": "整个世界都在向你们敞开大门。你们这辈子几乎都在学校里度过，如今终于完成了一件需要毅力和决心才能办到的难事。"
+    },
+    {
+      "id": 22,
+      "start_sec": 302,
+      "speaker": "Ira Glass",
+      "en": "Probably you questioned yourselves again and again, and now you're off to face the world and do everything you have been dreaming. What can words add to that except delay the moment you get your diploma?",
+      "zh": "你们大概一次又一次地怀疑过自己，而现在，你们即将去面对世界，去实现一直以来的所有梦想。除了推迟你们拿到毕业证的那一刻，言语还能为这一切增添什么呢？"
+    },
+    {
+      "id": 23,
+      "start_sec": 325,
+      "speaker": "Ira Glass",
+      "en": "I oppose the form of the commencement speech, and I continue to oppose it even as I do one now. And I said yes only because of my personal connections to this school.",
+      "zh": "我反对毕业演讲这种形式，哪怕我现在正在做一场毕业演讲，我依然反对。我之所以答应过来，完全是因为我和这所学校有着私交。"
+    },
+    {
+      "id": 24,
+      "start_sec": 336,
+      "speaker": "Ira Glass",
+      "en": "One is your president, Sandy Unger, who I worked closely with at NPR years ago, who as many of you know has a special gift for convincing people to do things they do not necessarily want to do.",
+      "zh": "其中一位是你们的校长 Sandy Unger，多年前我在 NPR 时曾与他密切共事。在座的很多人大概都知道，他有种特别的天赋，能说服别人去做他们未必想做的事。"
+    },
+    {
+      "id": 25,
+      "start_sec": 354,
+      "speaker": "Ira Glass",
+      "en": "Which worked out great in this case, because I have a special gift for saying yes to people like that.",
+      "zh": "这回正好一拍即合，因为我也有种特别的天赋，就是对这种人说“好”。"
+    },
+    {
+      "id": 26,
+      "start_sec": 359,
+      "speaker": "Ira Glass",
+      "en": "Um, as was said, another personal connection I have to Goucher is my grandma Frieda. It's my dad's mom, Frieda Friedlander, Goucher class of '31, a very defiantly proud Goucher grad.",
+      "zh": "嗯，正如刚才提到的，我和 Goucher 的另一层私人关系是我的外婆 Frieda。她是我爸爸的妈妈，Frieda Friedlander，Goucher 1931届毕业生，一位非常骄傲、甚至有点傲娇的 Goucher 校友。"
+    },
+    {
+      "id": 27,
+      "start_sec": 371,
+      "speaker": "Ira Glass",
+      "en": "Are there members of Phi Beta Kappa here? Can I hear Phi Beta Kappa?",
+      "zh": "在座有 Phi Beta Kappa 荣誉学会的成员吗？能让我听到你们的声音吗？"
+    },
+    {
+      "id": 28,
+      "start_sec": 377,
+      "speaker": "Ira Glass",
+      "en": "You are my grandma's sisters in that organization. I'm wearing her Phi Beta Kappa key.",
+      "zh": "你们都是我外婆在那个学会里的姐妹。我今天身上就戴着她的 Phi Beta Kappa 纪念章。"
+    },
+    {
+      "id": 29,
+      "start_sec": 382,
+      "speaker": "Ira Glass",
+      "en": "Grandma Frieda wore her key to any special dinner or occasion until she died, and was not shy about talking about being a member of Phi Beta Kappa with anyone who would listen,",
+      "zh": "直到去世前，Frieda 外婆参加任何重要晚宴或场合都会戴着这枚徽章，而且只要有人愿意听，她就毫不掩饰地跟人聊起自己是 Phi Beta Kappa 的成员，"
+    },
+    {
+      "id": 30,
+      "start_sec": 394,
+      "speaker": "Ira Glass",
+      "en": "which makes her seem like some wacky, crank grandma old lady. But she was actually anything but. She was smart and funny and awake to the world.",
+      "zh": "这听起来好像她是个古怪又爱炫耀的老太太。但其实她完全不是那样。她聪明、风趣，对这个世界充满敏锐的洞察力。"
+    },
+    {
+      "id": 31,
+      "start_sec": 406,
+      "speaker": "Ira Glass",
+      "en": "And I loved her enough that although I oppose the form of a graduation speech, I am standing here in front of you because I know it would please her a great deal.",
+      "zh": "我非常爱她，所以尽管我反对毕业演讲这种形式，我还是站到了你们面前，因为我知道这会让她非常开心。"
+    },
+    {
+      "id": 32,
+      "start_sec": 415,
+      "speaker": "Ira Glass",
+      "en": "My third connection to Goucher, I really was not going to talk about at all. And this week my wife and some friends insisted that you graduates would find it relevant.",
+      "zh": "我和 Goucher 的第三层关系，我原本根本没打算提。但这个星期，我太太和几个朋友非说你们这些毕业生会觉得这事挺贴切的。"
+    },
+    {
+      "id": 33,
+      "start_sec": 426,
+      "speaker": "Ira Glass",
+      "en": "And that is that I lost my virginity in one of the dorms here.",
+      "zh": "那就是，我是在这儿的某间宿舍里失去童贞的。"
+    },
+    {
+      "id": 34,
+      "start_sec": 445,
+      "speaker": "Ira Glass",
+      "en": "Not recently. I was 20. It was still an all-girls school.",
+      "zh": "不是最近的事啦。那会儿我20岁。当时这儿还是一所女子学院。"
+    },
+    {
+      "id": 35,
+      "start_sec": 453,
+      "speaker": "Ira Glass",
+      "en": "The Goucher senior who did this was very much—she made this happen. I was not the instigator. I had some good qualities at that age, but I was kind of immature and scared.",
+      "zh": "那位 Goucher 的大四学姐非常主动——是她促成了这件事。我可不是主动的那一方。我在那个年纪也有不少优点，但当时确实有点不成熟，还挺胆怯的。"
+    },
+    {
+      "id": 36,
+      "start_sec": 465,
+      "speaker": "Ira Glass",
+      "en": "She, however, was used to transcending boundaries.",
+      "zh": "不过她嘛，向来习惯了“跨越界限”。"
+    }
+  ]
+}

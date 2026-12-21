@@ -2,7 +2,7 @@
   "schema_version": "3.0",
   "podcast_title": "The Air Show",
   "rss_url": "https://feeds.buzzsprout.com/2329718.rss",
-  "updated_at": "2026-12-12T03:40:34Z",
+  "updated_at": "2026-12-21T10:56:05Z",
   "episodes": [
     {
       "guid": "Buzzsprout-20252112",
@@ -318,6 +318,24 @@
       ],
       "highlights_count": 8,
       "transcript_count": 155
+    },
+    {
+      "guid": "Buzzsprout-19467561",
+      "title": "Is There Room For An All-Premium Airline?",
+      "pub_date": "2026-07-09T10:00:00Z",
+      "duration_sec": 1946,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/19467561-is-there-room-for-an-all-premium-airline.mp3",
+      "file": "episodes/Buzzsprout-19467561.json",
+      "summary_zh": "本期节目中，Brian 与 Brett 回应听众提问，探讨在当前高端出行热潮下，全高端或全面提升体验的航司能否成功。两人一致认为该模式难以成立。首先，航司盈利核心在于同机舱位细分与升舱加价，经济舱不仅是旺季利润基石，也是培育高端客户的漏斗。其次，拆座扩容会推高单位成本，2000年美航推行全经济舱加宽计划便因成本激增、多数旅客不愿买单而迅速放弃。历史上，Midwest Express 与早期捷蓝航空的成功实则依赖直飞垄断或肯尼迪机场时刻护城河，而 JSX 与美联航 CRJ-550 则是法规与飞行员范围条款的产物。在长途市场，大型航司凭借常旅客黏性与旗舰产品牢牢锁客，全高端模式已得不偿失，仅有两架飞机的 La Compagnie 凭极小体量与错位定价在夹缝中存续。",
+      "key_takeaways_zh": [
+        "现代航司盈利的核心不是单纯高端化，而是在同一架飞机上实现多层次客群细分与升舱加价，并保留经济舱作为旺季收益和客户转化漏斗。",
+        "面向全体旅客的拆座升级会直接推高单位成本，由于大量旅客不愿为此买单，美航2000年全经济舱加宽计划最终因成本失控而迅速叫停。",
+        "历史上看似成功的特色或高端航司（如 Midwest Express、早期捷蓝航空）依靠的并非产品本身，而是缺乏直飞竞争、核心机场起降时刻及低廉的初创成本等结构性护城河。",
+        "JSX 的30座客机与美联航 CRJ-550 均是联邦法规或飞行员范围条款倒逼出的产物，不能作为全高端商业模式可行性的佐证。",
+        "在行业整合、常旅客与联名信用卡高度锁客及大航产品升级的当下，全高端航司在高低两端均无胜算，仅有规模极小、采用错位定价的 La Compagnie 得以在利基市场存活。"
+      ],
+      "highlights_count": 7,
+      "transcript_count": 175
     }
   ],
   "show_id": "airshow"
