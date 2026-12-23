@@ -3,8 +3,25 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-21T11:17:25Z",
+  "updated_at": "2026-12-23T22:38:28Z",
   "episodes": [
+    {
+      "guid": "46286 at https://www.thisamericanlife.org",
+      "title": "Lights, Camera, Christmas!",
+      "pub_date": "2026-12-23T05:00:00Z",
+      "duration_sec": 3495,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/728/s6OKmVQEQVZtC9RwJR28lEvUSTli3y7cCEKSJUFypus/728.mp3",
+      "file": "episodes/46286_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期节目以“Lights, Camera, Christmas!”为母主题，探讨人们为给所爱之人营造完美圣诞节所付出的巨大甚至荒诞的努力，以及这份炽热爱意背后的惊喜、代价与释怀。Prologue中，Ira Glass借WBEZ记者Linda Lutton与女儿Pirecua的经历破题：女孩如愿收到圣诞豚鼠却严重过敏，仍全副武装坚持陪伴，展现了超越不便的纯真挚爱。Act One里，Maya Gurantz讲述新泽西州Mutchler夫妇倾注十年心血打造暗黑写实版圣诞神话的故事，极致的“魔法”虽带来震撼童年，却让次子Adam在骗局戳穿后陷入长久的信任危机。Act Two中，Ira Glass采访犹他州牧场长大的Connie Rex，回忆童年抱回野生小鹿并让它主演校园圣诞剧的往事，折射出童话幻想与自然法则的残酷碰撞。Act Three由Jonathan Goldstein带来一则温情而诙谐的虚构故事：丧偶的Santa Claus在重新约会的波折中，终于明白接受不完美馈赠与人生妥协的真谛。",
+      "key_takeaways_zh": [
+        "Prologue（Ira Glass）：WBEZ记者Linda Lutton与11岁女儿Pirecua讲述女孩向“东方三博士”许愿得到活体豚鼠却突发严重过敏，仍戴着蒙面头套与冬日手套坚持爱护宠物的暖心往事。",
+        "Act One（Maya Gurantz）：Glenn与Laurie Mutchler夫妇为三个孩子策划长达多年的硬核暗黑版圣诞老人与小精灵奇遇，却在真相大白后给执着相信一切的儿子Adam留下深重的情感背叛与信任创伤。",
+        "Act Two（Ira Glass）：在犹他州伍德拉夫牧场长大的Connie Rex回忆童年和姐妹截走野生幼鹿、将其打扮成红鼻子驯鹿主演小学圣诞剧并轰动全镇，却最终因小鹿失去野外警觉而酿成悲剧的经历。",
+        "Act Three（Jonathan Goldstein）：丧偶五年的Santa Claus在小精灵撮合下重返情场，在善良女巫与叛逆女巫之间摇摆后，终于学会放下执念、接纳他人的馈赠与生活的不完美。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 383
+    },
     {
       "guid": "46276 at https://www.thisamericanlife.org",
       "title": "904: There’s a Word for That",

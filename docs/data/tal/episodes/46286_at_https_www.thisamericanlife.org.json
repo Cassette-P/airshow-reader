@@ -1,0 +1,2859 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "46286 at https://www.thisamericanlife.org",
+  "title": "Lights, Camera, Christmas!",
+  "pub_date": "2026-12-23T05:00:00Z",
+  "duration_sec": 3495,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/728/s6OKmVQEQVZtC9RwJR28lEvUSTli3y7cCEKSJUFypus/728.mp3",
+  "summary_zh": "本期节目以“Lights, Camera, Christmas!”为母主题，探讨人们为给所爱之人营造完美圣诞节所付出的巨大甚至荒诞的努力，以及这份炽热爱意背后的惊喜、代价与释怀。Prologue中，Ira Glass借WBEZ记者Linda Lutton与女儿Pirecua的经历破题：女孩如愿收到圣诞豚鼠却严重过敏，仍全副武装坚持陪伴，展现了超越不便的纯真挚爱。Act One里，Maya Gurantz讲述新泽西州Mutchler夫妇倾注十年心血打造暗黑写实版圣诞神话的故事，极致的“魔法”虽带来震撼童年，却让次子Adam在骗局戳穿后陷入长久的信任危机。Act Two中，Ira Glass采访犹他州牧场长大的Connie Rex，回忆童年抱回野生小鹿并让它主演校园圣诞剧的往事，折射出童话幻想与自然法则的残酷碰撞。Act Three由Jonathan Goldstein带来一则温情而诙谐的虚构故事：丧偶的Santa Claus在重新约会的波折中，终于明白接受不完美馈赠与人生妥协的真谛。",
+  "key_takeaways_zh": [
+    "Prologue（Ira Glass）：WBEZ记者Linda Lutton与11岁女儿Pirecua讲述女孩向“东方三博士”许愿得到活体豚鼠却突发严重过敏，仍戴着蒙面头套与冬日手套坚持爱护宠物的暖心往事。",
+    "Act One（Maya Gurantz）：Glenn与Laurie Mutchler夫妇为三个孩子策划长达多年的硬核暗黑版圣诞老人与小精灵奇遇，却在真相大白后给执着相信一切的儿子Adam留下深重的情感背叛与信任创伤。",
+    "Act Two（Ira Glass）：在犹他州伍德拉夫牧场长大的Connie Rex回忆童年和姐妹截走野生幼鹿、将其打扮成红鼻子驯鹿主演小学圣诞剧并轰动全镇，却最终因小鹿失去野外警觉而酿成悲剧的经历。",
+    "Act Three（Jonathan Goldstein）：丧偶五年的Santa Claus在小精灵撮合下重返情场，在善良女巫与叛逆女巫之间摇摆后，终于学会放下执念、接纳他人的馈赠与生活的不完美。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 0,
+      "title_zh": "Prologue: 过敏也要爱的豚鼠",
+      "summary_zh": "按照墨西哥圣诞传统，九岁的Pirecua写信向“东方三博士”求来一只真豚鼠，却在拥抱一小时后浑身起满荨麻疹。为了不被妈妈送走宠物，她戴上芝加哥严冬用的黑色蒙面头套、手套并塞满纸巾，像“劫持人质”般继续照顾心爱的Luna。",
+      "quote_en": "Well, they would probably also know that I would love her even if I did have allergies."
+    },
+    {
+      "start_sec": 349,
+      "title_zh": "Act One: 暗黑写实3D圣诞",
+      "summary_zh": "与粉饰完美的传统圣诞不同，新泽西州的Mutchler夫妇为孩子构建了一套粗粝逼真的圣诞神话：不仅有住在阁楼里的坏脾气精灵Jeko，还有浑身风霜、患有雪盲症的底层打工版圣诞老人轮番在雪夜树林里现身。",
+      "quote_en": "This wasn't an airbrushed 'ho, ho, ho' Christmas but a darker, grittier one."
+    },
+    {
+      "start_sec": 980,
+      "title_zh": "真相大白与信任崩塌",
+      "summary_zh": "次子Adam一直深信自家圣诞奇遇是真实事件，甚至在五年级课堂上为此险些与同学大打出手。直到六年级听闻姨婆无意间说漏嘴，他才惊觉父母编造了长达十年的精密骗局，羞辱感与背叛感让他成年后依然难以彻底信任他人。",
+      "quote_en": "What are you, insane? This is diabolical."
+    },
+    {
+      "start_sec": 1383,
+      "title_zh": "卧室里的母子摊牌",
+      "summary_zh": "面对记者采访，父亲Glenn至今拒绝承认圣诞奇遇是人为策划，坚称揭秘会毁掉魔法。母亲Laurie则打破丈夫定下的规矩，含泪回忆当年在初中生儿子Adam直视双眼的追问下，她终于承认一切皆非真实，母子俩在卧室相拥而泣。",
+      "quote_en": "And I don't even know what I exactly said, but I did let him know that it wasn't real. And we just cried, the two of us."
+    },
+    {
+      "start_sec": 1653,
+      "title_zh": "Act Two: 圣诞舞台上的小鹿",
+      "summary_zh": "在犹他州人口不足250人的小镇伍德拉夫，童年时的Connie Rex与姐妹骑马赶走母鹿、抱回刚出生的小鹿“Bambi”抚养。当年小学圣诞剧演出时，大家给小鹿鼻尖戴上红色气球扮演红鼻子驯鹿，他在舞台上镇定站立两小时，成为全镇津津乐道的传奇。",
+      "quote_en": "Everybody knew that deer was going to be in there, and so everybody come to watch it."
+    },
+    {
+      "start_sec": 2076,
+      "title_zh": "悲剧尾声与圣诞“重拍”",
+      "summary_zh": "尽管姐妹俩在狩猎季给Bambi系上红围巾和红铃铛，失去防备心的他还是被一名熟知内情的年轻人近距离射杀，印证了父亲“不要干预大自然”的告诫。面对令人心碎的结局，Connie提议在圣诞节不妨“让孩子们赢一次”，与Ira Glass合作补录了一个只停留在圣诞清晨的温馨结局。",
+      "quote_en": "Well, I think at Christmastime, maybe we should win."
+    },
+    {
+      "start_sec": 2330,
+      "title_zh": "Act Three: 丧偶圣诞老人相亲",
+      "summary_zh": "Jonathan Goldstein虚构了一则充满黑色幽默与孤独感的故事：妻子Martha去世五年后，暴饮暴食的Santa Claus独自生活在挤满精灵的屋子里。在精灵Jingles的强行撮合下，他鼓起勇气去与居住在北极的善良女巫Glenda约会。",
+      "quote_en": "His wife, Martha, had been dead five years now, and he was alone-- alone in a house full of elves."
+    },
+    {
+      "start_sec": 3248,
+      "title_zh": "学会接受馈赠与妥协",
+      "summary_zh": "在狂野的邪恶女巫Sheila与精灵Jingles双双离场后，Glenda执意送给圣诞老人一张他平生最讨厌的摇滚圣诞唱片。一向只送不收的圣诞老人忽然醒悟：拒绝馈赠剥夺了他人给予的快乐，人生无法总是得偿所愿，唯有张开双臂接纳这份妥协。",
+      "quote_en": "We don't always receive what we want, nor even what we deserve. We receive what life brings us."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "Zapatista rebel",
+      "meaning_zh": "萨帕塔反叛军（成员）",
+      "note_zh": "指墨西哥恰帕斯州以佩戴黑色蒙面头套著称的原住民反抗武装，Linda用来幽默调侃女儿为防豚鼠过敏而浑身蒙得严严实实的滑稽造型。",
+      "start_sec": 192
+    },
+    {
+      "term": "airbrushed",
+      "meaning_zh": "过度美化的、粉饰得毫无瑕疵的",
+      "note_zh": "原指摄影中用喷枪修图去除瑕疵，此处形容商业广告里那种千篇一律、甜腻失真的传统圣诞节形象。",
+      "start_sec": 404
+    },
+    {
+      "term": "power of suggestion",
+      "meaning_zh": "心理暗示的力量",
+      "note_zh": "心理学与叙事常用短语，指家长在事后不断诱导和添油加醋，竟让孩子们在记忆中“生成”了原本从未发生过的北极邀请。",
+      "start_sec": 879
+    },
+    {
+      "term": "the whole nine yards",
+      "meaning_zh": "全套、彻头彻尾、做到极致",
+      "note_zh": "地道美式习语，表示毫无保留地投入全部，文中用于说明父亲Glenn在1970年代西海岸彻头彻尾地当过一回嬉皮士。",
+      "start_sec": 1159
+    },
+    {
+      "term": "rope someone into",
+      "meaning_zh": "把某人拉下水、劝说某人卷入某事",
+      "note_zh": "常见口语短语，带有“半推半就、被拖进麻烦”的意味，记者用这个词询问Laurie如何参与圣诞策划，直接引发了Glenn的反感。",
+      "start_sec": 1175
+    },
+    {
+      "term": "typecast",
+      "meaning_zh": "（演员）被定型、只能演固定类型角色",
+      "note_zh": "影视戏剧行业术语，Ira Glass在过场中借此双关调侃一只野生小鹿在校园圣诞剧里被迫“本色出演”驯鹿的遭遇。",
+      "start_sec": 1624
+    },
+    {
+      "term": "lit into",
+      "meaning_zh": "狠狠训斥、猛烈责骂",
+      "note_zh": "源自短语动词“light into”，是极具画面感的美式乡村口语，生动再现了父亲发现女儿偷抱野生小鹿回家时的暴怒反应。",
+      "start_sec": 1768
+    },
+    {
+      "term": "oxymoron",
+      "meaning_zh": "矛盾修辞法、自相矛盾的组合",
+      "note_zh": "英语文学与日常犀利吐槽常用词，邪恶女巫Sheila借此讽刺“善良女巫”和“快乐的胖子”就像“袖珍大钢琴”一样自相矛盾。",
+      "start_sec": 2801
+    },
+    {
+      "term": "kick up a fuss",
+      "meaning_zh": "大闹一场、大惊小怪地反对",
+      "note_zh": "生动形象的口语习语，描写圣诞老人原本打算坚决推辞Glenda送出的礼物，却被对方突然流露的女巫眼神瞬间震住。",
+      "start_sec": 3223
+    }
+  ],
+  "references": [
+    {
+      "title": "The Sauce",
+      "creator": "Maya Gurantz",
+      "category": "media",
+      "note_zh": "Act One记者Maya Gurantz共同主持的文化与政治播客节目，在第一幕结尾由Ira Glass介绍。",
+      "start_sec": 1624,
+      "links": [
+        {
+          "source": "apple_podcasts",
+          "label": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/the-sauce-with-maya-gurantz-and-rebecca-cohen/id1241859034"
+        },
+        {
+          "source": "podcast_site",
+          "label": "播客官网",
+          "url": "http://www.saucepodcast.com/"
+        }
+      ]
+    },
+    {
+      "title": "Run, Rudolph, Run",
+      "creator": "Chuck Berry",
+      "category": "media",
+      "note_zh": "Act Three高潮与节目片尾播放的经典摇滚圣诞歌曲，标志着圣诞老人终于学会妥协并与Glenda翩翩起舞。",
+      "start_sec": 3358,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Run_Rudolph_Run"
+        }
+      ]
+    },
+    {
+      "title": "Heavyweight",
+      "creator": "Jonathan Goldstein",
+      "category": "media",
+      "note_zh": "Act Three作者Jonathan Goldstein主持的真实故事类播客节目，Ira Glass在片尾特别向听众推荐。",
+      "start_sec": 3380,
+      "links": [
+        {
+          "source": "podcast_site",
+          "label": "播客官网",
+          "url": "https://gimletmedia.com/shows/heavyweight"
+        },
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heavyweight_(podcast)"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Ira Glass",
+      "en": "OK, everybody. Ready? Ready? Lights, camera, Christmas.",
+      "zh": "好了，各位。准备好了吗？准备好了吗？灯光，摄影，圣诞节开始。"
+    },
+    {
+      "id": 2,
+      "start_sec": 7,
+      "speaker": "Pirecua",
+      "en": "Well, my parents say that I can't have a dog.",
+      "zh": "嗯，我爸妈说我不能养狗。"
+    },
+    {
+      "id": 3,
+      "start_sec": 14,
+      "speaker": "Ira Glass",
+      "en": "This is Pirecua, age 11.",
+      "zh": "这是 Pirecua，今年11岁。"
+    },
+    {
+      "id": 4,
+      "start_sec": 16,
+      "speaker": "Pirecua",
+      "en": "So I wanted like another animal that is fuzzy and it walks around.",
+      "zh": "所以我想要另一种毛茸茸的、会到处走的小动物。"
+    },
+    {
+      "id": 5,
+      "start_sec": 24,
+      "speaker": "Linda Lutton",
+      "en": "I'm not really a pet sort of person. I think she knew she couldn't get a dog, basically.",
+      "zh": "我其实不太喜欢养宠物。我觉得她基本上也知道自己养不了狗。"
+    },
+    {
+      "id": 6,
+      "start_sec": 29,
+      "speaker": "Ira Glass",
+      "en": "This is Linda, her mom. Linda is a reporter at WBEZ, the public radio station that's our home.",
+      "zh": "这是她妈妈 Linda。Linda 是 WBEZ 的记者，也就是我们节目的大本营公共广播电台。"
+    },
+    {
+      "id": 7,
+      "start_sec": 35,
+      "speaker": "Linda Lutton",
+      "en": "So a guinea pig was, I think, something she felt she could actually ask for. You know, this is second place, I guess. It's still fuzzy and walks around.",
+      "zh": "所以我觉得，豚鼠是她觉得自己真能开口要的东西。你知道，这算是个退而求其次的选择吧。它也是毛茸茸的，而且会到处走。"
+    },
+    {
+      "id": 8,
+      "start_sec": 46,
+      "speaker": "Ira Glass",
+      "en": "Linda's husband is Mexican. And the kids lived in Mexico when they were smaller, so they don't write to Santa to ask for what they want. The Mexican tradition at Christmas is to write to the Three Kings.",
+      "zh": "Linda 的丈夫是墨西哥人。孩子们小的时候在墨西哥住过，所以他们圣诞节不给圣诞老人写信要礼物。墨西哥的圣诞传统是给东方三博士写信。"
+    },
+    {
+      "id": 9,
+      "start_sec": 54,
+      "speaker": "Linda Lutton",
+      "en": "So she wrote this letter to the three kings. And do you want me to read it?",
+      "zh": "于是她就给东方三博士写了这封信。你想听我读一下吗？"
+    },
+    {
+      "id": 10,
+      "start_sec": 61,
+      "speaker": "Ira Glass",
+      "en": "Yeah, yeah. Yeah, could you read it?",
+      "zh": "好啊，好啊。你能读一下吗？"
+    },
+    {
+      "id": 11,
+      "start_sec": 63,
+      "speaker": "Linda Lutton",
+      "en": "All right. It says,",
+      "zh": "好。信上写着："
+    },
+    {
+      "id": 12,
+      "start_sec": 67,
+      "speaker": "Linda Lutton",
+      "en": "She says, like, dear Three Kings, I hope you're doing very well. I hope you're well.",
+      "zh": "她写的是，亲爱的东方三博士，希望你们一切都好。希望你们安好。"
+    },
+    {
+      "id": 13,
+      "start_sec": 72,
+      "speaker": "Ira Glass",
+      "en": "I thought that was a nice touch.",
+      "zh": "我觉得这开场挺贴心的。"
+    },
+    {
+      "id": 14,
+      "start_sec": 74,
+      "speaker": "Linda Lutton",
+      "en": "That is a nice touch.",
+      "zh": "确实挺贴心的。"
+    },
+    {
+      "id": 15,
+      "start_sec": 80,
+      "speaker": "Ira Glass",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "id": 16,
+      "start_sec": 81,
+      "speaker": "Linda Lutton",
+      "en": "She says, this year, I was thinking of asking for a guinea pig. And then she writes-- she has, like, an arrow. She's like, it's like an afterthought.",
+      "zh": "她写着，今年我在想，要不要一只豚鼠。然后她还写了——她画了个箭头。就像临时想起来补充的一样。"
+    },
+    {
+      "id": 17,
+      "start_sec": 90,
+      "speaker": "Linda Lutton",
+      "en": "She wrote, a real one, Then she goes on and asks for some other things. But what she really wanted, and she has this whole list of things. But honestly, I don't ever remember her talking about anything else except the guinea pig.",
+      "zh": "她写的是“要一只真的”，接着她又继续要了些别的东西。但她真正想要的——虽然她列了一长串清单，但说实话，我压根不记得她提过豚鼠以外的任何东西。"
+    },
+    {
+      "id": 18,
+      "start_sec": 115,
+      "speaker": "Ira Glass",
+      "en": "So comes the big morning. This was two years ago. Pirecua was just nine.",
+      "zh": "于是，那个大日子早晨终于来了。这是两年前的事了，当时 Pirecua 才九岁。"
+    },
+    {
+      "id": 19,
+      "start_sec": 120,
+      "speaker": "Ira Glass",
+      "en": "The Three Kings did, in fact, bring her a guinea pig. And, of course, she was thrilled. She named it Luna.",
+      "zh": "东方三博士真的给她带来了一只豚鼠。她当然高兴坏了，给它取名叫 Luna。"
+    },
+    {
+      "id": 20,
+      "start_sec": 125,
+      "speaker": "Linda Lutton",
+      "en": "The guinea pig was like in her arms, and it was running around her bed. And she was just in love. Well, that lasted about an hour before I just noticed she was scratching her forearms a lot.",
+      "zh": "豚鼠就在她怀里，在她的床上跑来跑去。她简直爱不释手。嗯，这大概持续了一个小时，然后我就注意到她一直在抓自己的小臂。"
+    },
+    {
+      "id": 21,
+      "start_sec": 142,
+      "speaker": "Pirecua",
+      "en": "And she said that they were hives. I was allergic to my guinea pig.",
+      "zh": "然后她说那是荨麻疹。我对我的豚鼠过敏。"
+    },
+    {
+      "id": 22,
+      "start_sec": 151,
+      "speaker": "Linda Lutton",
+      "en": "She was completely scared that I would give the guinea pig away immediately. And I think her one goal was to keep the guinea pig. So she definitely did not complain about the hives.",
+      "zh": "她非常害怕我会立刻把豚鼠送走。我觉得她唯一的目标就是留住这只豚鼠。所以她绝对不会抱怨起荨麻疹的事。"
+    },
+    {
+      "id": 23,
+      "start_sec": 165,
+      "speaker": "Ira Glass",
+      "en": "They were big, red blotches the size of silver dollars. Pirecua, however, would not be deterred.",
+      "zh": "那是一片片又大又红的斑块，有银元那么大。不过，Pirecua 可不会被吓倒。"
+    },
+    {
+      "id": 24,
+      "start_sec": 170,
+      "speaker": "Linda Lutton",
+      "en": "She still held it. She tried for a while. I was like, maybe if you cover yourself up. So what she started doing was she would put on this full face mask that she usually used on the coldest days in Chicago.",
+      "zh": "她还是抱着它。她试了一阵子。我当时就想，也许你把自己裹严实点行不行。于是她就开始戴上那种全罩式面罩，就是她平时在芝加哥最冷的日子里戴的那种。"
+    },
+    {
+      "id": 25,
+      "start_sec": 186,
+      "speaker": "Ira Glass",
+      "en": "It was black. All you could see were her eyes. Linda showed me a photo of the full getup. You can see it on our website.",
+      "zh": "黑色的，只能看到她的眼睛。Linda 给我看了一张她全副武装的照片。你们可以在我们的网站上看到。"
+    },
+    {
+      "id": 26,
+      "start_sec": 192,
+      "speaker": "Linda Lutton",
+      "en": "She basically looks like a Zapatista rebel.",
+      "zh": "她看起来简直就像个萨帕塔反叛军。"
+    },
+    {
+      "id": 27,
+      "start_sec": 195,
+      "speaker": "Linda Lutton",
+      "en": "She's got a long-sleeve shirt. She's got her winter gloves on. And in the winter gloves is the little guinea pig peeking out from her hands.",
+      "zh": "她穿着长袖衬衫，戴着冬天的厚手套。而那只小豚鼠就从她戴着手套的手里探出头来。"
+    },
+    {
+      "id": 28,
+      "start_sec": 207,
+      "speaker": "Ira Glass",
+      "en": "Meanwhile, paper towels stick out several inches from the gloves.",
+      "zh": "与此同时，手套里还伸出好几英寸长的纸巾。"
+    },
+    {
+      "id": 29,
+      "start_sec": 210,
+      "speaker": "Linda Lutton",
+      "en": "So that there's absolutely no gap between her long-sleeve shirt and the gloves.",
+      "zh": "这样她的长袖衬衫和手套之间就绝对不会有任何缝隙了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 216,
+      "speaker": "Ira Glass",
+      "en": "She looks like a young terrorist.",
+      "zh": "她看起来像个年轻的恐怖分子。"
+    },
+    {
+      "id": 31,
+      "start_sec": 220,
+      "speaker": "Linda Lutton",
+      "en": "With a cute guinea pig.",
+      "zh": "手里还抱着一只可爱的豚鼠。"
+    },
+    {
+      "id": 32,
+      "start_sec": 222,
+      "speaker": "Ira Glass",
+      "en": "With a cute guinea pig. Exactly. It looks like she's taken the guinea pig hostage or something.",
+      "zh": "抱着一只可爱的豚鼠。没错。看起来就像她把豚鼠当成了人质一样。"
+    },
+    {
+      "id": 33,
+      "start_sec": 236,
+      "speaker": "Ira Glass",
+      "en": "Pirecua is devoted to Luna still-- lets it run around her room, makes sure it's fed.",
+      "zh": "Pirecua 至今依然很疼爱 Luna——让它在房间里跑来跑去，确保它吃得饱饱的。"
+    },
+    {
+      "id": 34,
+      "start_sec": 241,
+      "speaker": "Ira Glass",
+      "en": "In third grade, she had a photo of Luna that she pasted onto a little hand-drawn cardboard frame with a little cardboard leg that she would prop up on her desk at the beginning of every school day facing her.",
+      "zh": "三年级的时候，她把 Luna 的一张照片贴在一个手绘的小硬纸板相框上，相框后面还有个小纸板支架，每天早上在学校一坐下，她就会把相框立在课桌上对着自己。"
+    },
+    {
+      "id": 35,
+      "start_sec": 252,
+      "speaker": "Linda Lutton",
+      "en": "But it just feels a little weird, because she can't pick it up or hold it or even really pet it. So it's kind of like, all the things-- all the reasons you'd want a guinea pig-- she can't have those.",
+      "zh": "但这感觉还是有点怪，因为她不能把它抱起来，也不能搂着它，甚至没法真正抚摸它。所以就好像，所有你想要一只豚鼠的理由——她全都没法享受。"
+    },
+    {
+      "id": 36,
+      "start_sec": 268,
+      "speaker": "Ira Glass",
+      "en": "All a parent wants to do this time of year is make a nice Christmas for their kids. Linda does not even like pets, isn't crazy about having animals in the house. But the Three Kings brought a guinea pig.",
+      "zh": "每年的这个时候，父母唯一想做的就是给孩子过一个美好的圣诞节。Linda 甚至根本不喜欢宠物，对家里养动物也不太感冒。但东方三博士还是带来了一只豚鼠。"
+    },
+    {
+      "id": 37,
+      "start_sec": 278,
+      "speaker": "Linda Lutton",
+      "en": "The Three Kings is-- they do test. They have tested me. They test parents, I think.",
+      "zh": "东方三博士就是——他们确实会考验人。他们考验过我。我觉得他们就是在考验父母。"
+    },
+    {
+      "id": 38,
+      "start_sec": 285,
+      "speaker": "Ira Glass",
+      "en": "And not just parents. Linda asked Pirecua on tape, did the Three Kings know she was allergic when they brought her that gift? Pirecua told her she had never even considered the question.",
+      "zh": "而且不只是父母。Linda 在录音里问 Pirecua，东方三博士给她送这份礼物的时候，知不知道她会过敏？Pirecua 告诉她，自己甚至从来没想过这个问题。"
+    },
+    {
+      "id": 39,
+      "start_sec": 297,
+      "speaker": "Linda Lutton",
+      "en": "But aren't they supposed to be , like, wise men? If they did know that you were going to be allergic to Luna, why do you think they still brought her for you?",
+      "zh": "但他们不是应该很聪明、是“智者”吗？如果他们真的知道你会对 Luna 过敏，你觉得他们为什么还要把它带给你呢？"
+    },
+    {
+      "id": 40,
+      "start_sec": 310,
+      "speaker": "Pirecua",
+      "en": "Well, they would probably also know that I would love her even if I did have allergies.",
+      "zh": "嗯，他们大概也知道，就算我过敏，我还是会爱它的。"
+    },
+    {
+      "id": 41,
+      "start_sec": 318,
+      "speaker": "Ira Glass",
+      "en": "And the Three Wise Men made the right call.",
+      "zh": "而东方三博士做出了正确的决定。"
+    },
+    {
+      "id": 42,
+      "start_sec": 323,
+      "speaker": "Ira Glass",
+      "en": "Today on our radio program, this Christmas holiday weekend, we have stories of parents and others trying to make the holiday incredible for the people that they love, going to great and ridiculous lengths involving live animals, a deer, a sled, ancient reindeer bones, which lead only, sometimes, to the most magical Christmases.",
+      "zh": "今天在这个圣诞假期的周末广播节目里，我们要讲几个故事，关于父母和其他人如何竭尽全力，只为给他们所爱的人打造一个不可思议的节日——他们为此大费周章、甚至做出荒唐的举动，涉及到活生生的动物、一头鹿、一架雪橇、古老的驯鹿骨头，而这些，有时偏偏能带来最神奇的圣诞节。"
+    },
+    {
+      "id": 43,
+      "start_sec": 345,
+      "speaker": "Ira Glass",
+      "en": "From WBEZ Chicago, it's This American Life. Stay with us.",
+      "zh": "这里是 WBEZ Chicago 的《This American Life》。请继续收听。"
+    },
+    {
+      "id": 44,
+      "start_sec": 349,
+      "speaker": "Ira Glass",
+      "en": "Act One, Christmas in 3D. We all learn, at some point, that our parents make mistakes, and that can even-- and I know this will be a shock-- make them when they are trying their hardest at Christmas. Maya Gurantz tells the story.",
+      "zh": "Act One，3D 版圣诞节。我们总会在某个时候发现，父母也会犯错，而且——我知道这会让你很震惊——他们甚至会在圣诞节最竭尽全力的时候犯错。Maya Gurantz 为我们讲述这个故事。"
+    },
+    {
+      "id": 45,
+      "start_sec": 375,
+      "speaker": "Ira Glass",
+      "en": "A quick warning for people listening with young children, this is a story about one family's Santa Claus traditions which may not be the same as yours. Also, I should say, today's show is a rerun from a few years back, so everybody who you're hearing in the story is just a bit older now. Anyway, here's Maya.",
+      "zh": "给带着小孩一起收听的听众一个简短的提醒，这个故事讲的是一个家庭的圣诞老人传统，可能和你们家的不太一样。另外，我还要说明一下，今天的节目是几年前的重播，所以你在故事里听到的每个人现在都稍微大了一点。好了，下面有请 Maya。"
+    },
+    {
+      "id": 46,
+      "start_sec": 391,
+      "speaker": "Maya Gurantz",
+      "en": "My friend Colin Mutchler is 36. And to this day, he talks about his Christmases as a kid. That's because his parents were determined to make the magic of Christmas come alive for their three kids-- Colin, Adam, and Erica.",
+      "zh": "我的朋友 Colin Mutchler 今年36岁了。直到今天，他还会聊起自己小时候过的圣诞节。那是因为他的父母下定决心，要让圣诞节的魔力在他们的三个孩子——Colin、Adam 和 Erica——面前真实上演。"
+    },
+    {
+      "id": 47,
+      "start_sec": 404,
+      "speaker": "Maya Gurantz",
+      "en": "But they went further than any parents I know. They wanted it to be real-- really real. This wasn't an airbrushed \"ho, ho, ho\" Christmas but a darker, grittier one, like that one year when Colin was seven and his dad sent him to the garage for some firewood.",
+      "zh": "但他们做得比我认识的任何父母都要绝。他们希望这一切是真的——彻头彻尾的真。这不是那种经过美化的“呵呵呵”式圣诞节，而是一个更阴暗、更粗粝的版本，就像 Colin 七岁那年，他爸爸让他去车库拿点柴火。"
+    },
+    {
+      "id": 48,
+      "start_sec": 419,
+      "speaker": "Colin Mutchler",
+      "en": "And I heard some bells, and it freaked me out. And so I ran inside. And I was like, oh, my god, you guys, like I swear, I heard some bells.",
+      "zh": "然后我听到了铃铛声，把我吓坏了。于是我跑进屋里。我就说，天哪，你们快看，我发誓，我听到铃铛声了。"
+    },
+    {
+      "id": 49,
+      "start_sec": 429,
+      "speaker": "Colin Mutchler",
+      "en": "And my dad was like, no way. Really? And so I went-- we went back slowly outside.",
+      "zh": "我爸爸就说，不可能吧。真的吗？于是我——我们慢慢地走回外面。"
+    },
+    {
+      "id": 50,
+      "start_sec": 433,
+      "speaker": "Colin Mutchler",
+      "en": "And basically, we found this older man.",
+      "zh": "结果，我们发现了这个老头。"
+    },
+    {
+      "id": 51,
+      "start_sec": 437,
+      "speaker": "Maya Gurantz",
+      "en": "Colin's younger brother Adam was there, too.",
+      "zh": "Colin 的弟弟 Adam 当时也在场。"
+    },
+    {
+      "id": 52,
+      "start_sec": 440,
+      "speaker": "Adam Mutchler",
+      "en": "This man had fallen in the backyard and slipped on the ice. But I was so young that it was like, who was this crazy man in our backyard? And I sort of-- are you OK?",
+      "zh": "这个男人在后院冰面上滑倒了。但我当时太小了，心里就想，我们家后院这个疯子是谁啊？我就有点——你还好吗？"
+    },
+    {
+      "id": 53,
+      "start_sec": 449,
+      "speaker": "Adam Mutchler",
+      "en": "Are you OK? And they brought him inside.",
+      "zh": "你还好吗？然后他们就把他带进了屋。"
+    },
+    {
+      "id": 54,
+      "start_sec": 452,
+      "speaker": "Colin Mutchler",
+      "en": "He was wearing a very old, rundown, weathered jacket. He said he had windburn.",
+      "zh": "他穿着一件非常破旧、饱经风霜的夹克。他说他被风吹伤了。"
+    },
+    {
+      "id": 55,
+      "start_sec": 461,
+      "speaker": "Adam Mutchler",
+      "en": "And could you dim the lights? I've got snow blindness from the time in the North Pole, and there's a certain amount of glare that I can't deal with. So we dimmed the lights.",
+      "zh": "还说，能把灯调暗点吗？我在北极待久了得了雪盲症，有些强光我受不了。于是我们就把灯调暗了。"
+    },
+    {
+      "id": 56,
+      "start_sec": 478,
+      "speaker": "Adam Mutchler",
+      "en": "He talked in a very soft-spoken-- not a whisper, but where he talked quietly enough that the whole room was silent, and you had to lean in. And it was that weird, intimate-- you're just immersed in whatever he was saying. And he basically said, I'm Kris Kringle.",
+      "zh": "他说话声音很轻柔——不是耳语，但声音小到整个房间都安静下来，你必须凑过去听。那种感觉很奇特、很亲密——你会完全沉浸在他说的每一个字里。他基本上就是说，我是 Kris Kringle。"
+    },
+    {
+      "id": 57,
+      "start_sec": 505,
+      "speaker": "Maya Gurantz",
+      "en": "Adam was four, and he says this is his earliest memory of Christmas. All the Mutchler kids have memories like this, probably because they talked about it all the time when they were little. Colin and Adam didn't think there was just one Santa Claus living at the North Pole.",
+      "zh": "Adam 当时四岁，他说这是他关于圣诞节最早的记忆。Mutchler 家的所有孩子都有这样的记忆，大概是因为他们小时候天天都在聊这些事。Colin 和 Adam 并不认为北极只住着一个圣诞老人。"
+    },
+    {
+      "id": 58,
+      "start_sec": 519,
+      "speaker": "Maya Gurantz",
+      "en": "The Mutchler family had their own mythology with its own logic. There wasn't just one Santa, but a network of Santas all working together as Christmas helpers. Kris Kringle was just one of them-- a working-man Santa.",
+      "zh": "Mutchler 一家有他们自己的一套神话体系和逻辑。圣诞老人不止一个，而是一个共同协作、担任圣诞帮手的圣诞老人网络。Kris Kringle 只是其中之一——一个打工人圣诞老人。"
+    },
+    {
+      "id": 59,
+      "start_sec": 533,
+      "speaker": "Maya Gurantz",
+      "en": "And just like a guy on a night shift from hell, he was exhausted.",
+      "zh": "就像一个刚熬完地狱般夜班的家伙一样，他筋疲力尽。"
+    },
+    {
+      "id": 60,
+      "start_sec": 536,
+      "speaker": "Colin Mutchler",
+      "en": "We were almost helping him. The dynamic was such that it was like, he was in a rough place, and we were trying to help him. And so I think we talked with him for a bit and then put him on his way.",
+      "zh": "我们几乎是在帮他。当时的氛围就是，他正处在一个艰难的境地，而我们在试着帮他。所以我想我们和他聊了一会儿，然后就送他上路了。"
+    },
+    {
+      "id": 61,
+      "start_sec": 552,
+      "speaker": "Maya Gurantz",
+      "en": "Visitors like Kris appeared every couple of years or so in the band of woods dividing their house in Harrington Park, New Jersey, from a nearby golf course. Never the same guy, never in exactly the same place.",
+      "zh": "像 Kris 这样的访客每隔一两年就会出现在他们位于新泽西州哈灵顿帕克的房子和附近高尔夫球场之间的那片树林里。每次都不是同一个人，也从来不在完全相同的地方。"
+    },
+    {
+      "id": 62,
+      "start_sec": 564,
+      "speaker": "Maya Gurantz",
+      "en": "They'd be disheveled, bearded, and hoarse-voiced, abandoned by their skittish and surprisingly losable reindeer, and searching for the Mutchlers, whose home address they never quite figured out.",
+      "zh": "他们总是衣衫不整、满脸胡茬、声音嘶哑，被那些胆小又出奇容易走丢的驯鹿抛弃，到处寻找 Mutchler 一家，却老是搞不清他们家的具体地址。"
+    },
+    {
+      "id": 63,
+      "start_sec": 575,
+      "speaker": "Maya Gurantz",
+      "en": "The Mutchlers also had a family elf, Jeko, who the kids never saw but who apparently lived in the attic for a few weeks before Christmas. The kids would hear noises coming from upstairs-- hammering, walking.",
+      "zh": "Mutchler 家还有个家庭小精灵，叫 Jeko，孩子们从没见过他，但显然在圣诞节前几周，他就住在阁楼里。孩子们会听到楼上传来的声音——敲锤子声、走路声。"
+    },
+    {
+      "id": 64,
+      "start_sec": 588,
+      "speaker": "Maya Gurantz",
+      "en": "And when Christmas was over, they'd find wood scraps in the attic from the gifts he'd made for them, proof that Jeko had been there.",
+      "zh": "等圣诞节过去，他们会在阁楼里发现他给他们做礼物剩下的碎木屑，这就是 Jeko 来过的证据。"
+    },
+    {
+      "id": 65,
+      "start_sec": 595,
+      "speaker": "Maya Gurantz",
+      "en": "Both their father and grandfather grew up with Jeko. Their grandfather especially loved to tell scary stories about how mean Jeko could be. And so every Christmas, the family spent hours combing over the details of Jeko and their visitors, comparing them to previous Christmases, anticipating the next.",
+      "zh": "他们的爸爸和爷爷都是听着 Jeko 的故事长大的。尤其是他们的爷爷，特别喜欢讲 Jeko 有多刻薄的恐怖故事。所以每年圣诞节，全家人都会花好几个小时仔细梳理 Jeko 和那些访客的细节，把他们和往年的圣诞节作比较，并期待着下一次。"
+    },
+    {
+      "id": 66,
+      "start_sec": 619,
+      "speaker": "Maya Gurantz",
+      "en": "When you ask the Mutchler kids which Christmas visitor was the one who outdid the rest, there's no question-- Christmas Eve, 1984. Colin was eight. Adam was five.",
+      "zh": "如果你问 Mutchler 家的孩子，哪位圣诞访客最让人难忘，那毫无疑问是1984年的平安夜。当时 Colin 八岁，Adam 五岁。"
+    },
+    {
+      "id": 67,
+      "start_sec": 630,
+      "speaker": "Maya Gurantz",
+      "en": "Erica was two. The family was out taking their usual walk. And on this night, they went down to the golf course.",
+      "zh": "Erica 两岁。一家人像往常一样出门散步。那天晚上，他们走到了高尔夫球场。"
+    },
+    {
+      "id": 68,
+      "start_sec": 636,
+      "speaker": "Maya Gurantz",
+      "en": "It was foggy and dark. Here's Adam.",
+      "zh": "当时又起雾又黑。下面来听听 Adam 的回忆。"
+    },
+    {
+      "id": 69,
+      "start_sec": 639,
+      "speaker": "Adam Mutchler",
+      "en": "And then in the distance, we see this silhouette of a shadow scampering from tree to tree-- and it's a golf course. It's an open, wide spaces-- and looking like it doesn't-- they don't want us to know that they're there. And my dad says, look, let's go find out who that is.",
+      "zh": "然后在远处，我们看到一个黑影在一棵树和另一棵树之间窜来窜去——那是个高尔夫球场，是一片开阔的大空地——而且看起来他好像不想让我们发现他在那儿。我爸爸就说，看，我们去看看那是谁。"
+    },
+    {
+      "id": 70,
+      "start_sec": 657,
+      "speaker": "Adam Mutchler",
+      "en": "And so we start walking faster to try to catch up with this guy.",
+      "zh": "于是我们开始加快脚步，想追上那个家伙。"
+    },
+    {
+      "id": 71,
+      "start_sec": 661,
+      "speaker": "Adam Mutchler",
+      "en": "When we come upon him, he's in this very worn, dirty Santa Claus suit that's this greenish-brown tint. And he introduces himself as Klaus Hoffer. And he's one of many-- the Santa Claus incarnations.",
+      "zh": "等我们走近他，发现他穿着一件非常破旧、脏兮兮的圣诞老人服，泛着一种绿褐色的光泽。他自我介绍说他叫 Klaus Hoffer。他是众多圣诞老人化身之一。"
+    },
+    {
+      "id": 72,
+      "start_sec": 680,
+      "speaker": "Adam Mutchler",
+      "en": "Then he goes into a full explanation, but he definitely explains that-- I think we mentioned Kris Kringle. And it's like, oh, yeah. I know Kris.",
+      "zh": "然后他详细解释了一番，但他肯定解释了——我想我们提到了 Kris Kringle。他就说，哦，对，我认识 Kris。"
+    },
+    {
+      "id": 73,
+      "start_sec": 692,
+      "speaker": "Maya Gurantz",
+      "en": "Klaus had a worn sack and began pulling out presents.",
+      "zh": "Klaus 拿着一个破旧的袋子，开始往外掏礼物。"
+    },
+    {
+      "id": 74,
+      "start_sec": 696,
+      "speaker": "Adam Mutchler",
+      "en": "But the presents were very odd. There was vegetables, a head of broccoli, an onion. And then he also, I think, gave us some bones.",
+      "zh": "但那些礼物非常奇怪。有蔬菜、一颗西兰花、一个洋葱。然后我想，他还给了我们几根骨头。"
+    },
+    {
+      "id": 75,
+      "start_sec": 707,
+      "speaker": "Adam Mutchler",
+      "en": "And that comes to the most important thing, is he broke out one bone in particular. And he said, this is one of the bones from the original Rudolph. I use it to call the reindeer.",
+      "zh": "接着就到了最关键的部分，他专门拿出了其中一根骨头。他说，这是最初那只 Rudolph 身上的骨头之一。我用它来召唤驯鹿。"
+    },
+    {
+      "id": 76,
+      "start_sec": 721,
+      "speaker": "Maya Gurantz",
+      "en": "Again, here's Colin and their sister Erica.",
+      "zh": "下面再来听听 Colin 和他们妹妹 Erica 的回忆。"
+    },
+    {
+      "id": 77,
+      "start_sec": 723,
+      "speaker": "Colin Mutchler",
+      "en": "And literally, when he broke out bones and started blowing on them, we were like, oh my god. This is crazy.",
+      "zh": "说真的，当他拿出骨头并开始吹的时候，我们都惊呆了，心想天哪，这也太疯狂了。"
+    },
+    {
+      "id": 78,
+      "start_sec": 730,
+      "speaker": "Erica Mutchler",
+      "en": "It made no noise. We couldn't hear it. But he said it was a pitch that only the reindeer could hear.",
+      "zh": "它没有发出任何声音。我们听不见。但他说那是一种只有驯鹿才能听到的音调。"
+    },
+    {
+      "id": 79,
+      "start_sec": 737,
+      "speaker": "Colin Mutchler",
+      "en": "And when he talked about Rudolph, it wasn't like (SINGING) Rudolph, the Red-Nosed Reindeer. It was like he was honoring the history of Rudolph as some reindeer that they all honored.",
+      "zh": "而且当他谈到 Rudolph 的时候，不像唱《红鼻子驯鹿 Rudolph》那样。他就像是在致敬 Rudolph 的历史，把它当成一头他们所有人都敬仰的驯鹿。"
+    },
+    {
+      "id": 80,
+      "start_sec": 753,
+      "speaker": "Colin Mutchler",
+      "en": "And the fact that he had some of these bones of Rudolph and was using them to call to the reindeer just-- it made sense to us. It was like, that makes sense.",
+      "zh": "而且他手里有几根 Rudolph 的骨头，还用它们来召唤驯鹿，这在我们看来——太合理了。我们当时就觉得，这完全说得通。"
+    },
+    {
+      "id": 81,
+      "start_sec": 764,
+      "speaker": "Maya Gurantz",
+      "en": "The details were perfectly calibrated, as only people who know you as well as your parents can get just right. Here's Adam.",
+      "zh": "这些细节拿捏得恰到好处，只有像父母那样了解你的人才能做到如此精准。下面听听 Adam 怎么说。"
+    },
+    {
+      "id": 82,
+      "start_sec": 771,
+      "speaker": "Adam Mutchler",
+      "en": "And that's when it got scary. He offered all the kids. And he said, I can only invite the kids, but do you guys want to come on the sleigh?",
+      "zh": "然后事情就变得吓人了。他邀请了所有的孩子。他说，我只能邀请孩子们，你们想上雪橇吗？"
+    },
+    {
+      "id": 83,
+      "start_sec": 783,
+      "speaker": "Adam Mutchler",
+      "en": "Do you want to come to the North Pole with me? And we just sat there frozen. Wow. I could say, yes.",
+      "zh": "你们想跟我去北极吗？我们就僵在那里。哇。我差点就说“好”了。"
+    },
+    {
+      "id": 84,
+      "start_sec": 799,
+      "speaker": "Colin Mutchler",
+      "en": "The answer is no.",
+      "zh": "答案是不。"
+    },
+    {
+      "id": 85,
+      "start_sec": 800,
+      "speaker": "Colin Mutchler",
+      "en": "The truth is, when some old man that you just met in the dark golf course on Christmas Eve actually asks me and my brother and my sister if we want to go with him somewhere that we have no idea-- while that might be the coolest thing of all time, it might also be the end of life as I know it.",
+      "zh": "说实话，当一个你在平安夜漆黑的高尔夫球场上刚遇到的老头，真的问我和我弟弟妹妹要不要跟他去一个我们一无所知的地方——虽然这可能是史上最酷的事情，但也可能是我所知道的人生的终点。"
+    },
+    {
+      "id": 86,
+      "start_sec": 823,
+      "speaker": "Maya Gurantz",
+      "en": "Again, Erica, who, remember, was two at the time.",
+      "zh": "再听听 Erica，记住，她当时才两岁。"
+    },
+    {
+      "id": 87,
+      "start_sec": 826,
+      "speaker": "Erica Mutchler",
+      "en": "And I remember screaming and not wanting to go. I was just terrified.",
+      "zh": "我记得我当时尖叫起来，不想去。我简直吓坏了。"
+    },
+    {
+      "id": 88,
+      "start_sec": 832,
+      "speaker": "Maya Gurantz",
+      "en": "Actually, that invitation to the North Pole? That never happened, at least not the way they remember it.",
+      "zh": "其实，去北极的邀请？那根本没发生过，至少不是他们记忆中的那样。"
+    },
+    {
+      "id": 89,
+      "start_sec": 837,
+      "speaker": "Grandfather",
+      "en": "It's \"Klus\" not \"Klaus\"",
+      "zh": "是“Klus”，不是“Klaus”。"
+    },
+    {
+      "id": 90,
+      "start_sec": 837,
+      "speaker": "Child",
+      "en": "Yeah, yeah, \"Klas.\"",
+      "zh": "对，对，“Klas”。"
+    },
+    {
+      "id": 91,
+      "start_sec": 837,
+      "speaker": "Grandfather",
+      "en": "\"Klaus.\"",
+      "zh": "“Klaus”。"
+    },
+    {
+      "id": 92,
+      "start_sec": 837,
+      "speaker": "Child",
+      "en": "\"Klas\"",
+      "zh": "“Klas”。"
+    },
+    {
+      "id": 93,
+      "start_sec": 842,
+      "speaker": "Grandfather",
+      "en": "\"Klus.\"",
+      "zh": "“Klus”。"
+    },
+    {
+      "id": 94,
+      "start_sec": 842,
+      "speaker": "Maya Gurantz",
+      "en": "This is a recording from that Christmas Eve in 1984. Erica, Adam, and Colin had just come back from meeting Klaus. On the recording, the kids seem happy and hopped up on adrenaline.",
+      "zh": "这是1984年那个平安夜的录音。Erica、Adam 和 Colin 刚见完 Klaus 回来。在录音里，孩子们听起来很开心，肾上腺素飙升。"
+    },
+    {
+      "id": 95,
+      "start_sec": 853,
+      "speaker": "Maya Gurantz",
+      "en": "They talk about Klaus, but in the entire recording, never mention any invitation to the North Pole. What you hear instead is the grandfather suggesting, how would you like it if he had asked you to the North Pole? Then their father Glenn jumps in.",
+      "zh": "他们聊起了 Klaus，但在整段录音里，从未提过任何去北极的邀请。相反，你听到的是爷爷在诱导他们：如果他邀请你们去北极，你们会喜欢吗？然后他们的爸爸 Glenn 插话了。"
+    },
+    {
+      "id": 96,
+      "start_sec": 867,
+      "speaker": "Glenn Mutchler",
+      "en": "Well, look. You guys could have asked, and he would've taken you. I had a feeling he was going to-- he would be willing to take somebody for a short trip.",
+      "zh": "好吧，听着。你们当时要是问了，他就会带你们去的。我有种感觉，他当时正打算——他会愿意带一个人去兜一小圈的。"
+    },
+    {
+      "id": 97,
+      "start_sec": 869,
+      "speaker": "Grandfather",
+      "en": "They were scared. That's--",
+      "zh": "他们当时害怕了。那是——"
+    },
+    {
+      "id": 98,
+      "start_sec": 869,
+      "speaker": "Woman",
+      "en": "They were scared--",
+      "zh": "他们害怕了——"
+    },
+    {
+      "id": 99,
+      "start_sec": 869,
+      "speaker": "Child",
+      "en": "I was scared, too.",
+      "zh": "我也害怕了。"
+    },
+    {
+      "id": 100,
+      "start_sec": 879,
+      "speaker": "Grandfather",
+      "en": "I was--",
+      "zh": "我当时——"
+    },
+    {
+      "id": 101,
+      "start_sec": 879,
+      "speaker": "Maya Gurantz",
+      "en": "Behold, the power of suggestion.",
+      "zh": "瞧瞧，这就是暗示的力量。"
+    },
+    {
+      "id": 102,
+      "start_sec": 881,
+      "speaker": "Child",
+      "en": "Grandma.",
+      "zh": "奶奶。"
+    },
+    {
+      "id": 103,
+      "start_sec": 882,
+      "speaker": "Maya Gurantz",
+      "en": "That's how it seemed like a lot of it worked-- the Mutchler parents making suggestions and adding details, and then retelling it all year after year.",
+      "zh": "很多事情似乎就是这样运作的——Mutchler 夫妇给出暗示、增添细节，然后年复一年地不断重述。"
+    },
+    {
+      "id": 104,
+      "start_sec": 891,
+      "speaker": "Maya Gurantz",
+      "en": "Christmas was a big topic of conversation, and the Mutchler parents encouraged their kids with the most exciting versions of what happened on those nights, to the point where the stories gained an unstoppable momentum.",
+      "zh": "圣诞节是一个大话题，Mutchler 夫妇用那些夜晚发生的最刺激的版本来鼓励孩子们，以至于这些故事获得了一种势不可挡的生命力。"
+    },
+    {
+      "id": 105,
+      "start_sec": 910,
+      "speaker": "Maya Gurantz",
+      "en": "As the Mutchler kids got older, things, as they do, changed. Each of the kids dealt with it differently. Both Colin and Erica say they knew, at a certain point, to not talk about Jeko and the others to people outside their closest circles.",
+      "zh": "随着 Mutchler 家的孩子渐渐长大，事情一如既往地发生了变化。每个孩子的处理方式都不一样。Colin 和 Erica 都说，到了一定年纪，他们就知道不要对最亲近圈子以外的人提起 Jeko 和其他人。"
+    },
+    {
+      "id": 106,
+      "start_sec": 924,
+      "speaker": "Maya Gurantz",
+      "en": "But Adam didn't get that at all. Adam loved to tell a good story. He couldn't not tell this one.",
+      "zh": "但 Adam 完全没领会到这一点。Adam 喜欢讲好听的故事。他忍不住不讲这个。"
+    },
+    {
+      "id": 107,
+      "start_sec": 931,
+      "speaker": "Maya Gurantz",
+      "en": "And he believed wholeheartedly in his experiences, even as a teenager in public school in New Jersey. And it had consequences.",
+      "zh": "而且他全心全意地相信自己的经历，甚至在新泽西州上公立中学、成为青少年后也是如此。而这带来了后果。"
+    },
+    {
+      "id": 108,
+      "start_sec": 942,
+      "speaker": "Maya Gurantz",
+      "en": "When Adam was in fifth grade, he defended his stories about Klaus and Kris and the rest in front of his whole class.",
+      "zh": "Adam 五年级的时候，他在全班同学面前为自己关于 Klaus、Kris 和其他人的故事辩护。"
+    },
+    {
+      "id": 109,
+      "start_sec": 949,
+      "speaker": "Maya Gurantz",
+      "en": "It got so confrontational, with Adam telling the whole group how wrong they were, that the teacher ended up calling Adam's parents, telling them it had almost started a fight, and asking them to please tell Adam to stop talking about it. Adam remembers many arguments like this well into middle school.",
+      "zh": "场面变得非常具有对抗性，Adam 告诉全班同学他们有多错，最后老师不得不给 Adam 的父母打电话，说这差点引发一场打架，请他们务必告诉 Adam 别再说这些了。Adam 记得直到初中，这样的争论还发生过很多次。"
+    },
+    {
+      "id": 110,
+      "start_sec": 966,
+      "speaker": "Maya Gurantz",
+      "en": "People would call him an idiot or weird, and he would insist that these events were true. He was there. It was real.",
+      "zh": "大家会叫他白痴或怪胎，而他会坚持说这些事都是真的。他就在现场。那是真实的。"
+    },
+    {
+      "id": 111,
+      "start_sec": 972,
+      "speaker": "Maya Gurantz",
+      "en": "You guys are crazy, not me.",
+      "zh": "你们才疯了，不是我。"
+    },
+    {
+      "id": 112,
+      "start_sec": 980,
+      "speaker": "Maya Gurantz",
+      "en": "The next year, sixth grade, Adam was at his grandparents' house at Christmastime when his great aunt Blanche made some offhanded comment about which uncle played what part what year back when they were kids. Adam walked himself through the logic of what she was saying.",
+      "zh": "第二年，六年级的时候，Adam 圣诞节期间在爷爷奶奶家，当时他的姑婆 Blanche 随口说了句，当年他们还是孩子的时候，哪个叔叔在哪一年扮演了哪个角色。Adam 顺着她的话把逻辑理了一遍。"
+    },
+    {
+      "id": 113,
+      "start_sec": 996,
+      "speaker": "Maya Gurantz",
+      "en": "And he knew right then that his parents had lied to him.",
+      "zh": "就在那一刻，他知道父母骗了他。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1001,
+      "speaker": "Adam Mutchler",
+      "en": "Not only did they lie to me, it was-- 13 years old, I had to deal with that as a social thing that I had done. I had defended myself and told these stories.",
+      "zh": "他们不仅骗了我，而且——13岁那年，我必须去面对我自己在社交场合做过的那些事。我曾经为自己辩护，讲过那些故事。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1013,
+      "speaker": "Maya Gurantz",
+      "en": "In front of lots of people.",
+      "zh": "在很多人面前。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1015,
+      "speaker": "Adam Mutchler",
+      "en": "Lots of people. And to know that my parents were responsible for allowing me to perpetuate something that made me a liar and a laughingstock.",
+      "zh": "很多人。而且一想到是我的父母任由我去延续一个让我变成骗子和笑柄的谎言。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1024,
+      "speaker": "Maya Gurantz",
+      "en": "You were embarrassed.",
+      "zh": "你觉得很尴尬。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1026,
+      "speaker": "Adam Mutchler",
+      "en": "I was very embarrassed.",
+      "zh": "我非常尴尬。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1027,
+      "speaker": "Maya Gurantz",
+      "en": "Adam felt betrayed and was angry about it for years.",
+      "zh": "Adam 觉得遭到了背叛，为此气了好几年。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1031,
+      "speaker": "Maya Gurantz",
+      "en": "One year, he came home from college and accused his parents for being the reason he couldn't trust anyone enough to have a serious girlfriend-- not too different from the sorts of speeches lots of kids make to their parents at that age, except it was about Santa. Even he admits it was pretty extreme.",
+      "zh": "有一年，他从大学回家，指责父母说，就是因为他们，他才无法信任任何人，以至于交不到认真的女朋友——这和很多孩子在那个年纪对父母发的牢骚没什么两样，只不过这次是关于圣诞老人的。连他自己也承认这有点太极端了。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1045,
+      "speaker": "Adam Mutchler",
+      "en": "I think it was--",
+      "zh": "我觉得那是——"
+    },
+    {
+      "id": 122,
+      "start_sec": 1047,
+      "speaker": "Maya Gurantz",
+      "en": "So this one thing made you feel like you couldn't trust your parents even though they were trustworthy parents.",
+      "zh": "所以就因为这一件事，让你觉得尽管父母平时很值得信赖，你还是没法信任他们了。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1052,
+      "speaker": "Adam Mutchler",
+      "en": "Well, for me, it was the intricacy and the planning of, like, you spent seven years, or 10 years, perpetrating a lie that was so deep and complex, whether it was hiring people, vintage suits, hunting people through the golf course and through the woods. What are you, insane? This is diabolical.",
+      "zh": "嗯，对我来说，问题在于整件事的错综复杂和精心策划，比如，你们花了七年还是十年时间，去编造一个如此深奥复杂的谎言，又是雇人、又是找复古服装、又是在高尔夫球场和树林里追着人跑。你们疯了吗？这简直太邪恶了。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1078,
+      "speaker": "Adam Mutchler",
+      "en": "For me, there was a big breakdown in the way I trusted people in my life that actually-- I think it carried on into my adult life. And even to this day, I don't 100% trust anyone anymore.",
+      "zh": "对我来说，我生活中信任他人的方式出现了很大的裂痕，实际上——我想这延续到了我的成年生活中。甚至直到今天，我也不会再百分之百信任任何人了。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1089,
+      "speaker": "Maya Gurantz",
+      "en": "Do you feel like it made you cynical?",
+      "zh": "你觉得这让你变得愤世嫉俗了吗？"
+    },
+    {
+      "id": 126,
+      "start_sec": 1092,
+      "speaker": "Adam Mutchler",
+      "en": "A little bit. Yeah, a little bit.",
+      "zh": "有一点吧。是的，有一点。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1100,
+      "speaker": "Ira Glass",
+      "en": "Adam is 33 and can laugh about most of this now. He sees what was great about what his parents did at Christmas. But he won't be doing anything like it, he says, when he has his own kids.",
+      "zh": "Adam 今年33岁了，现在对这些事大多能一笑了之。他能看到父母在圣诞节所做事情的美好之处。但他表示，等自己有了孩子，他绝不会做任何类似的事。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1110,
+      "speaker": "Ira Glass",
+      "en": "And because of the way he reacted as a teenager, these childhood Christmases are still a touchy subject in his family. When they talk about it, everybody's careful to keep things upbeat. I wondered if the parents had any regrets for how they handled it, so I went to meet the Mutchlers.",
+      "zh": "而且因为他在青少年时期的反应，这些童年的圣诞节至今在他们家仍是一个敏感话题。当他们聊起这件事时，每个人都小心翼翼地保持着愉快的气氛。我想知道父母对他们当时的做法有没有什么遗憾，所以我去拜访了 Mutchler 夫妇。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1126,
+      "speaker": "Laurie Mutchler",
+      "en": "Oh, you know my two boys--",
+      "zh": "哦，你认识我那两个儿子——"
+    },
+    {
+      "id": 130,
+      "start_sec": 1129,
+      "speaker": "Maya Gurantz",
+      "en": "I do.",
+      "zh": "我认识。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1129,
+      "speaker": "Laurie Mutchler",
+      "en": "--huh?",
+      "zh": "——是吗？"
+    },
+    {
+      "id": 132,
+      "start_sec": 1130,
+      "speaker": "Maya Gurantz",
+      "en": "I do. And--",
+      "zh": "我认识。而且——"
+    },
+    {
+      "id": 133,
+      "start_sec": 1132,
+      "speaker": "Ira Glass",
+      "en": "Glenn and Laurie Mutchler live on a beautiful, quiet street. It's the kind of place where deer wander through the yards. A giant wreath hangs off the top of the Mutchler's beige clapboard house. Christmas lights twinkle inside and outside.",
+      "zh": "Glenn 和 Laurie Mutchler 住在一条美丽安静的街道上。那种鹿会在院子里漫步的地方。Mutchler 家米色护墙板房子的屋顶上挂着一个巨大的花环。圣诞彩灯在屋里屋外闪烁着。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1145,
+      "speaker": "Ira Glass",
+      "en": "We sit in the living room, where the mantle has been turned into an altar crowded with an assortment of spiritual icons-- Buddhas, Vishnu, a ceramic bust of Jesus, and two different portraits of Jerry Garcia.",
+      "zh": "我们坐在客厅里，壁炉台被改造成了一个祭坛，上面挤满了各种各样的精神偶像——佛像、Vishnu、Jesus 的陶瓷半身像，还有两幅不同的 Jerry Garcia 肖像。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1159,
+      "speaker": "Ira Glass",
+      "en": "I was a hippie and did the whole nine yards, Glenn told me, on the West Coast in the '70s, though he doesn't like the word \"hippie\"-- thinks it's come to connote laziness, and he's anything but.",
+      "zh": "Glenn 告诉我，70 年代他在西海岸是个嬉皮士，什么都经历过，不过他不喜欢“嬉皮士”这个词——觉得它现在有了懒惰的含义，而他一点也不懒。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1167,
+      "speaker": "Glenn Mutchler",
+      "en": "And who knows--",
+      "zh": "而且谁知道呢——"
+    },
+    {
+      "id": 137,
+      "start_sec": 1169,
+      "speaker": "Maya Gurantz",
+      "en": "We started talking about the elaborate Christmases the Mutchlers used to have for their kids, and I asked Laurie.",
+      "zh": "我们开始聊起 Mutchler 家过去为孩子们准备的那些精心策划的圣诞节，然后我问 Laurie。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1175,
+      "speaker": "Maya Gurantz",
+      "en": "How did you get roped into all of this, Laurie?",
+      "zh": "Laurie，你是怎么被拉进这些事里的？"
+    },
+    {
+      "id": 139,
+      "start_sec": 1177,
+      "speaker": "Laurie Mutchler",
+      "en": "Well, I-- as we were talking about this--",
+      "zh": "嗯，我——正当我们聊起这个的时候——"
+    },
+    {
+      "id": 140,
+      "start_sec": 1177,
+      "speaker": "Glenn Mutchler",
+      "en": "That's a cynic.",
+      "zh": "这可真是个愤世嫉俗者。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1181,
+      "speaker": "Laurie Mutchler",
+      "en": "I'm going to talk--",
+      "zh": "我要说说——"
+    },
+    {
+      "id": 142,
+      "start_sec": 1181,
+      "speaker": "Glenn Mutchler",
+      "en": "Listen to this.",
+      "zh": "听听这话。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1181,
+      "speaker": "Laurie Mutchler",
+      "en": "No, no, no. I want to talk--",
+      "zh": "不，不，不。我想说说——"
+    },
+    {
+      "id": 144,
+      "start_sec": 1181,
+      "speaker": "Glenn Mutchler",
+      "en": "Roped in.",
+      "zh": "“被拉进来”？"
+    },
+    {
+      "id": 145,
+      "start_sec": 1181,
+      "speaker": "Laurie Mutchler",
+      "en": "No, no, no--",
+      "zh": "不，不，不——"
+    },
+    {
+      "id": 146,
+      "start_sec": 1181,
+      "speaker": "Maya Gurantz",
+      "en": "I don't know if you caught that, but he called me a cynic.",
+      "zh": "不知道你们听没听出来，他说我愤世嫉俗。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1190,
+      "speaker": "Maya Gurantz",
+      "en": "I'm not a cynic. We're just so excited about how you pulled this off.",
+      "zh": "我不是愤世嫉俗。我们只是对你们怎么把这一切办成的太兴奋了。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1198,
+      "speaker": "Glenn Mutchler",
+      "en": "There is no pulling off. Something happened. People had an experience. And then you have this thought called \"somebody pulled something off.\"",
+      "zh": "没有什么“办成”。事情就是发生了。人们有了某种体验。然后你们就有了这种想法，叫做“有人把什么事给办成了”。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1216,
+      "speaker": "Maya Gurantz",
+      "en": "I wasn't prepared for this. Decades after these Christmases, Glenn was refusing to admit he had anything to do with creating them.",
+      "zh": "我对此毫无准备。在这些圣诞节过去几十年后，Glenn 仍然拒绝承认自己和创造这些圣诞节有任何关系。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1226,
+      "speaker": "Glenn Mutchler",
+      "en": "So the conjecture and all that stuff would really undermine the magic. In fact, all the details-- the, as you call them, the mechanics or as called, how'd you pull it off? It happened. That's the magic, and that's the secret.",
+      "zh": "所以，猜测和所有那些东西真的会破坏魔法。事实上，所有的细节——就是你们所说的机制，或者说“你们是怎么办成的？”事情就是发生了。这就是魔法，这就是秘密。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1253,
+      "speaker": "Maya Gurantz",
+      "en": "We went back and forth about this for more than 10 minutes. Here's my producer Robin having a go at it.",
+      "zh": "我们为这事来回拉锯了十多分钟。这是我的制作人 Robyn 在尝试问他。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1258,
+      "speaker": "Robyn Semien",
+      "en": "It would help to know if that's just an impossible thing for us to ask, because we have some questions about how it works, and I just would-- I'm wondering if we could--",
+      "zh": "如果能知道这是否根本不可能问，会对我们很有帮助，因为我们有一些关于它是怎么运作的问题，我只是想——我在想我们能不能——"
+    },
+    {
+      "id": 153,
+      "start_sec": 1268,
+      "speaker": "Glenn Mutchler",
+      "en": "Well, you could make something up. You could hypothesize. But that's you, because the magic is too powerful. And you want to go--",
+      "zh": "嗯，你可以编点什么。你可以假设。但那是你，因为魔法太强大了。你想去——"
+    },
+    {
+      "id": 154,
+      "start_sec": 1288,
+      "speaker": "Maya Gurantz",
+      "en": "And did they have any regrets about when their kids learned the truth? I asked Glenn and Laurie about the time that Adam fought with his fifth grade class about the Mutchler Christmas stories. It seemed like it would have been a perfect moment to come clean.",
+      "zh": "那当孩子们得知真相时，他们有没有任何后悔？我问 Glenn 和 Laurie，有一次 Adam 在五年级课堂上因为 Mutchler 家的圣诞故事跟同学吵起来了。那似乎是个坦白的绝佳时机。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1301,
+      "speaker": "Maya Gurantz",
+      "en": "They said after the school called them, they did talk to Adam, but they didn't tell him he was wrong. They didn't tell him the truth. If anything, they encouraged him to believe the stories were real, saying, I was there.",
+      "zh": "他们说学校打电话给他们后，他们确实跟 Adam 谈了，但没有告诉他他错了。他们没有告诉他真相。相反，他们还鼓励他相信那些故事是真的，说“我当时就在场”。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1312,
+      "speaker": "Maya Gurantz",
+      "en": "You were there. Their only parental advice was, be more private about it. Stop talking about it at school.",
+      "zh": "“你当时就在场。”他们作为父母唯一的建议是，低调一点，别在学校里再提这事了。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1320,
+      "speaker": "Maya Gurantz",
+      "en": "Though, Laurie did come to worry that they should have handled it differently.",
+      "zh": "不过，Laurie 确实开始担心他们当初应该用不同的方式处理。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1324,
+      "speaker": "Laurie Mutchler",
+      "en": "I think, for me, I did really start to question whether we should be making such a big deal about it. And I wanted to stop doing it. It definitely happened, in my mind.",
+      "zh": "我觉得，对我来说，我确实开始质疑我们是不是应该把这事搞得这么大。而且我想停下来。在我心里，这事肯定发生过。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1337,
+      "speaker": "Laurie Mutchler",
+      "en": "I did. And as you can tell, Glenn's a very powerful force in our family. And he's a very powerful for it.",
+      "zh": "我确实这么想过。而且你也看得出来，Glenn 在我们家是个非常有影响力的人。他非常坚持这么做。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1345,
+      "speaker": "Laurie Mutchler",
+      "en": "Yeah, he is. And even before this interview, it was like, you set up the ground rules about how we were going to have the interview. They're going to ask us, and we're not going to tell, right?",
+      "zh": "是的，他就是那样。甚至在这次采访之前，他就定好了规矩，规定我们该怎么接受采访。“他们会问我们，但我们不会说，对吧？”"
+    },
+    {
+      "id": 161,
+      "start_sec": 1356,
+      "speaker": "Maya Gurantz",
+      "en": "Both Glenn and Laurie say they tried to make it right for Adam. They had no idea how betrayed he felt until later. Laurie says for a while, she didn't know what to do.",
+      "zh": "Glenn 和 Laurie 都说他们试着为 Adam 弥补。他们直到后来才知道他感到多么被背叛。Laurie 说有一段时间，她不知道该怎么办。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1364,
+      "speaker": "Laurie Mutchler",
+      "en": "We talked about it a lot. We talked about the magic and the wanting it to-- Adam, can you see-- can you find a place where you see where it all came from-- it all came from good. It didn't come from lying.",
+      "zh": "我们谈过很多次。我们谈到魔法，谈到那种想要——Adam，你能不能看到——你能不能试着理解这一切的出发点——一切都是出于好意。不是出于撒谎。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1378,
+      "speaker": "Laurie Mutchler",
+      "en": "It didn't come from tricking. We are not bad parents because we did that.",
+      "zh": "不是出于欺骗。我们不是因为做了那件事就是坏父母。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1383,
+      "speaker": "Maya Gurantz",
+      "en": "Finally, Laurie tells me this story. It's an important one for her. And before she starts, she says she knows Glenn doesn't want her to tell it.",
+      "zh": "最后，Laurie 给我讲了这个故事。这对她来说很重要。在她开始之前，她说她知道 Glenn 不想让她讲。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1390,
+      "speaker": "Maya Gurantz",
+      "en": "But that's not going to stop her. One Christmas Eve when Adam was in junior high school, Laurie went to his bedroom.",
+      "zh": "但这阻止不了她。在 Adam 上初中时的一个平安夜，Laurie 去了他的卧室。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1397,
+      "speaker": "Laurie Mutchler",
+      "en": "And I was giving him a goodnight kiss and hug and Merry Christmas. And he looked me straight in the eyes, and he said, you've got to tell me the truth. Your son is looking you right in the eyes, saying, you've got to tell me the truth.",
+      "zh": "我当时正给他晚安吻和拥抱，跟他说圣诞快乐。他直视着我的眼睛说，你必须告诉我真相。你的儿子直视着你的眼睛说，你必须告诉我真相。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1410,
+      "speaker": "Laurie Mutchler",
+      "en": "Were those rea-- did Santa really visit us? And in the back of my mind, it was Glenn's voice going, you never tell. You never tell.",
+      "zh": "“那些是真的——圣诞老人真的来过我们家吗？”而在我脑海深处，响起的是 Glenn 的声音：“永远别说。永远别说。”"
+    },
+    {
+      "id": 168,
+      "start_sec": 1423,
+      "speaker": "Laurie Mutchler",
+      "en": "The magic. The magic. And I spewed all this magic.",
+      "zh": "“魔法。魔法。”然后我就脱口而出了一大堆关于魔法的话。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1426,
+      "speaker": "Laurie Mutchler",
+      "en": "And it's the magic, and it's the spirit. And I went on and on.",
+      "zh": "说什么这就是魔法，这就是圣诞精神。我就这么不停地说下去。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1431,
+      "speaker": "Laurie Mutchler",
+      "en": "And he would not let it down. He just said, stop it. Don't talk about that stuff.",
+      "zh": "但他不肯罢休。他只是说，别说了。别说那些东西。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1436,
+      "speaker": "Laurie Mutchler",
+      "en": "Glenn talks about that stuff. You'll tell me the truth. Tell me the truth.",
+      "zh": "“Glenn 才会说那些东西。你要告诉我真相。告诉我真相。”"
+    },
+    {
+      "id": 172,
+      "start_sec": 1441,
+      "speaker": "Laurie Mutchler",
+      "en": "And I don't even know what I exactly said, but I did let him know that it wasn't real. And we just cried, the two of us.",
+      "zh": "我甚至不记得我确切说了什么，但我确实让他知道了那不是真的。然后我们俩就哭了。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1452,
+      "speaker": "Laurie Mutchler",
+      "en": "And it was really sad. Because then, over the years, he would-- when he did say, later-- when he said, I can't believe that that was a parenting decision that you made, that you went to that extreme, he just-- it just hurt him.",
+      "zh": "那真的很难过。因为后来这些年，他会——后来他说，“我不敢相信那是你们作为父母做出的决定，你们居然走到了那个极端”，他只是——那真的伤害了他。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1471,
+      "speaker": "Laurie Mutchler",
+      "en": "And it was so weird because Colin and Erica had taken the same wonderful experience and held it as a wonderful experience, no matter what happened or what was real. They could hold it as just a magical, wonderful moment. And he, somehow, couldn't.",
+      "zh": "这真的很奇怪，因为 Colin 和 Erica 同样经历了这些美好的体验，无论发生了什么或什么是真的，他们都把它当作一段美好的经历珍藏着。他们能把它当作一个神奇而美好的时刻。但他不知怎么的，就是做不到。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1487,
+      "speaker": "Laurie Mutchler",
+      "en": "And it made me really sad.",
+      "zh": "这让我非常难过。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1497,
+      "speaker": "Maya Gurantz",
+      "en": "Glenn understands that something went wrong with Adam.",
+      "zh": "Glenn 明白在 Adam 身上出了点问题。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1500,
+      "speaker": "Glenn Mutchler",
+      "en": "My experiences like this with kids-- you do the best you can. And sometimes, you do the right thing, and maybe you do the wrong thing when you thought you did the right thing. There's a time when the kids are young, and you experience the magic through them.",
+      "zh": "我和孩子们的这些经历——你已经尽力了。有时候，你做了正确的事，有时候你以为自己做了正确的事，结果可能做错了。孩子小的时候，有一段时间你会通过他们来体验魔法。"
+    },
+    {
+      "id": 178,
+      "start_sec": 1520,
+      "speaker": "Glenn Mutchler",
+      "en": "And it's just so special to be around young kids and to be in that-- maybe you cheat a little bit, and you become-- you're living through them.",
+      "zh": "和小孩子在一起，身处其中，那种感觉太特别了——也许你稍微作弊了一点，你变得——你是通过他们活着。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1542,
+      "speaker": "Maya Gurantz",
+      "en": "Glenn had been eager, from the moment we arrived at his house, to take us on a tour of Christmas past. And after our interview, Glenn and Laurie head out with us for a walk. We go up the street, passed through some trees, and onto the golf course.",
+      "zh": "从我们到他家的那一刻起，Glenn 就迫不及待地想带我们重温过去的圣诞节。采访结束后，Glenn 和 Laurie 和我们一起出门散步。我们沿着街道往上走，穿过一些树林，走上了高尔夫球场。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1556,
+      "speaker": "Maya Gurantz",
+      "en": "It was darker than I had imagined it would be, barely illuminated by the ambient orange of nearby street lights. Mist clung to the rolling expanse of grass. Then Glenn does what he's clearly been itching to do all night-- gives us the play-by-play from his finest hour, the night Klaus Hoffer came to visit.",
+      "zh": "那里比我想象的要黑得多，只有附近路灯微弱的橙色光芒勉强照亮。薄雾笼罩着起伏的草坪。然后 Glenn 做了他显然整个晚上都跃跃欲试的事——给我们现场重演了他最辉煌的时刻，Klaus Hoffer 来访的那个夜晚。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1573,
+      "speaker": "Glenn Mutchler",
+      "en": "Get away! Stay away! Who is it?",
+      "zh": "走开！别过来！是谁？"
+    },
+    {
+      "id": 182,
+      "start_sec": 1581,
+      "speaker": "Glenn Mutchler",
+      "en": "I'm looking for the Mucklers. And then the kids would say, no, the Mutchlers?",
+      "zh": "我在找 Muckler 一家。然后孩子们就会说，不，是 Mutchler 一家？"
+    },
+    {
+      "id": 183,
+      "start_sec": 1587,
+      "speaker": "Maya Gurantz",
+      "en": "Glenn hunches down and reenacts Klaus Hoffer's disappearance into the distance.",
+      "zh": "Glenn 弓下身子，重演了 Klaus Hoffer 消失在远处的样子。"
+    },
+    {
+      "id": 184,
+      "start_sec": 1592,
+      "speaker": "Glenn Mutchler",
+      "en": "It's kind of like this and like this and like this and like this.",
+      "zh": "就像这样，这样，这样，这样。"
+    },
+    {
+      "id": 185,
+      "start_sec": 1596,
+      "speaker": "Maya Gurantz",
+      "en": "He lopes along. He's happy. Magic is Glenn's strength--",
+      "zh": "他大步跑着。他很开心。魔法是 Glenn 的强项——"
+    },
+    {
+      "id": 186,
+      "start_sec": 1601,
+      "speaker": "Glenn Mutchler",
+      "en": "--into the darkness--",
+      "zh": "——消失在黑暗中——"
+    },
+    {
+      "id": 187,
+      "start_sec": 1601,
+      "speaker": "Maya Gurantz",
+      "en": "--and his blind spot.",
+      "zh": "——也是他的盲点。"
+    },
+    {
+      "id": 188,
+      "start_sec": 1603,
+      "speaker": "Glenn Mutchler",
+      "en": "And we're all standing there going, like, oh, my god. Did that really happen? It was like that.",
+      "zh": "我们都站在那里想，哦，我的天哪。那真的发生了吗？就是那样。"
+    },
+    {
+      "id": 189,
+      "start_sec": 1614,
+      "speaker": "Glenn Mutchler",
+      "en": "It was perfect. It was perfect.",
+      "zh": "太完美了。太完美了。"
+    },
+    {
+      "id": 190,
+      "start_sec": 1624,
+      "speaker": "Ira Glass",
+      "en": "Maya Gurantz. She's the co-host of the culture and politics podcast The Sauce. Coming up, typecast.",
+      "zh": "Maya Gurantz。她是文化与政治播客《The Sauce》的联合主持人。接下来，被定型。"
+    },
+    {
+      "id": 191,
+      "start_sec": 1636,
+      "speaker": "Ira Glass",
+      "en": "Typecast-- do you hear me-- as a reindeer in a Christmas pageant, the tail-twitching injustice of it. That's in a minute, from Chicago Public Radio, when our program continues",
+      "zh": "被定型——你听到了吗——在圣诞剧里演一头驯鹿，那种尾巴直抽搐的不公。稍后为您带来，来自 Chicago Public Radio，节目继续。"
+    },
+    {
+      "id": 192,
+      "start_sec": 1645,
+      "speaker": "Ira Glass",
+      "en": "It's This American Life. I'm Ira Glass. Each week, on our program, of course, we choose a theme, bring you different kinds of stories on that theme.",
+      "zh": "这里是《This American Life》。我是 Ira Glass。当然，每周我们的节目都会选择一个主题，围绕这个主题为您带来不同类型的故事。"
+    },
+    {
+      "id": 193,
+      "start_sec": 1653,
+      "speaker": "Ira Glass",
+      "en": "Today's show for the holidays, \"Lights, Camera, Christmas\"-- stories of people trying to throw a nice Christmas for those they love. We've arrived at Act Two of our program, Act Two, Deer in the Footlights. So Connie grew up on this ranch outside of a little town in Utah called Woodruff.",
+      "zh": "今天的节日特辑，“灯光，摄影，圣诞节”——关于人们努力为所爱之人举办一个美好圣诞节的故事。我们来到了节目的 Act Two，《聚光灯下的鹿》。Connie 在犹他州一个叫 Woodruff 的小镇外的牧场长大。"
+    },
+    {
+      "id": 194,
+      "start_sec": 1671,
+      "speaker": "Ira Glass",
+      "en": "And maybe you've never been to Woodruff.",
+      "zh": "也许你从未去过 Woodruff。"
+    },
+    {
+      "id": 195,
+      "start_sec": 1673,
+      "speaker": "Connie Rex",
+      "en": "It's-- let me tell you about it. You'll have to edit this now, because I'm going to say it like I always say it.",
+      "zh": "让我给你说说那儿。你待会儿得剪辑一下，因为我要像平时一样说。"
+    },
+    {
+      "id": 196,
+      "start_sec": 1678,
+      "speaker": "Ira Glass",
+      "en": "OK.",
+      "zh": "好的。"
+    },
+    {
+      "id": 197,
+      "start_sec": 1678,
+      "speaker": "Connie Rex",
+      "en": "You go through town. There's a church on the right. There's an old school on the left. You get down to the crossroads, and there's a half-assed store on one side and the post office on the other side.",
+      "zh": "你穿过镇子。右边有座教堂。左边有座旧学校。走到十字路口，一边是个破破烂烂的杂货店，另一边是邮局。"
+    },
+    {
+      "id": 198,
+      "start_sec": 1693,
+      "speaker": "Ira Glass",
+      "en": "That's it-- the whole town. Maybe 250 people, she says. Maybe fewer.",
+      "zh": "就这些——整个镇子。她说大概 250 人，也许更少。"
+    },
+    {
+      "id": 199,
+      "start_sec": 1699,
+      "speaker": "Ira Glass",
+      "en": "And the basic facts of her childhood are the kinds of things that lots of little girls only read about in storybooks. During the summer, Connie and her two sisters, they would get up. They'd have some food.",
+      "zh": "她童年的基本情况，是很多小女孩只有在故事书里才能读到的那种。夏天的时候，Connie 和她的两个姐妹会起床，吃点东西。"
+    },
+    {
+      "id": 200,
+      "start_sec": 1709,
+      "speaker": "Ira Glass",
+      "en": "And they would spend the whole day, she says, on their own horses, riding far and wide together.",
+      "zh": "她说，她们会一整天骑着自己的马，一起到处跑。"
+    },
+    {
+      "id": 201,
+      "start_sec": 1715,
+      "speaker": "Ira Glass",
+      "en": "And when they were little, they got a baby deer-- a baby deer of their very own-- who ended up a part of Christmas at their elementary school in a way that, I think, probably very rarely happens with deers and elementary schools and Christmases.",
+      "zh": "她们小的时候，得到了一头小鹿——一头完全属于她们自己的小鹿——它最后成了她们小学圣诞节的一部分，我认为，这种方式在鹿、小学和圣诞节之间大概很少发生。"
+    },
+    {
+      "id": 202,
+      "start_sec": 1729,
+      "speaker": "Ira Glass",
+      "en": "So the story that I want you to tell is, I want to know how a deer ended up on the stage as part of your school's Christmas pageant when you were a kid. And I guess you should explain how you even ended up with a deer in the first place.",
+      "zh": "所以我想让你讲的故事是，我想知道你小时候，一头鹿是怎么作为学校圣诞剧的一部分走上舞台的。我想你应该先解释一下你们最初是怎么弄到一头鹿的。"
+    },
+    {
+      "id": 203,
+      "start_sec": 1741,
+      "speaker": "Ira Glass",
+      "en": "Do you remember when you first saw the deer?",
+      "zh": "你还记得你第一次见到那头鹿是什么时候吗？"
+    },
+    {
+      "id": 204,
+      "start_sec": 1743,
+      "speaker": "Connie Rex",
+      "en": "Oh, yeah. Yeah. We were all on our horses, and there was a doe that had just had a baby.",
+      "zh": "哦，记得。记得。我们当时都在马上，有一头母鹿刚生了小鹿。"
+    },
+    {
+      "id": 205,
+      "start_sec": 1750,
+      "speaker": "Connie Rex",
+      "en": "It was, I'd say, maybe two or three days old. Well, we chased the doe off and took the deer-- took the fawn.",
+      "zh": "我想它大概也就两三天大。嗯，我们把母鹿赶跑了，把小鹿——把小鹿带走了。"
+    },
+    {
+      "id": 206,
+      "start_sec": 1758,
+      "speaker": "Ira Glass",
+      "en": "Did you run off the mom hoping to get the baby?",
+      "zh": "你们是为了得到小鹿才赶跑母鹿的吗？"
+    },
+    {
+      "id": 207,
+      "start_sec": 1762,
+      "speaker": "Connie Rex",
+      "en": "Oh, yeah.",
+      "zh": "哦，是的。"
+    },
+    {
+      "id": 208,
+      "start_sec": 1763,
+      "speaker": "Ira Glass",
+      "en": "You did?",
+      "zh": "真的？"
+    },
+    {
+      "id": 209,
+      "start_sec": 1764,
+      "speaker": "Connie Rex",
+      "en": "Yeah. Oh, yeah, and brought it home. Let me tell you what.",
+      "zh": "是的。哦，是的，把它带回了家。我告诉你吧。"
+    },
+    {
+      "id": 210,
+      "start_sec": 1768,
+      "speaker": "Connie Rex",
+      "en": "We never done it again, because my dad was really pissed-- just livid. He lit into us like you can't believe.",
+      "zh": "我们再也没干过这种事了，因为我爸气疯了——简直暴跳如雷。他把我们狠狠训了一顿，你都无法想象。"
+    },
+    {
+      "id": 211,
+      "start_sec": 1778,
+      "speaker": "Ira Glass",
+      "en": "And what was his argument? What was the problem with bringing in this deer?",
+      "zh": "他的理由是什么？把这头鹿带回家有什么问题？"
+    },
+    {
+      "id": 212,
+      "start_sec": 1784,
+      "speaker": "Connie Rex",
+      "en": "Nature should be left to nature. Why did we want to run that deer off-- that mother-- when she was perfectly capable of raising this fawn and taking care of it? Why did we-- what give us the right to do with it, to take Mother Nature's course away from her.",
+      "zh": "自然应该归于自然。为什么我们要赶走那头鹿——那位母亲——她完全有能力抚养和照顾这头小鹿？为什么我们——谁给了我们权利这样做，去剥夺大自然母亲的安排？"
+    },
+    {
+      "id": 213,
+      "start_sec": 1800,
+      "speaker": "Ira Glass",
+      "en": "How big is a fawn when it's that little? Is it the size of a big dog?",
+      "zh": "小鹿那么小的时候有多大？有大狗那么大吗？"
+    },
+    {
+      "id": 214,
+      "start_sec": 1803,
+      "speaker": "Connie Rex",
+      "en": "Oh--",
+      "zh": "哦——"
+    },
+    {
+      "id": 215,
+      "start_sec": 1804,
+      "speaker": "Ira Glass",
+      "en": "I'm trying to picture.",
+      "zh": "我在试着想象。"
+    },
+    {
+      "id": 216,
+      "start_sec": 1804,
+      "speaker": "Connie Rex",
+      "en": "Yeah, it'd be about the size of a big dog-- maybe not a real big dog. And they're light. It couldn't have weighed any more than, I'm going to say, 25, 35 pounds.",
+      "zh": "嗯，大概有一条大狗那么大——也许不是特别大的狗。而且它们很轻。我想它最多也就 25、35 磅重。"
+    },
+    {
+      "id": 217,
+      "start_sec": 1815,
+      "speaker": "Connie Rex",
+      "en": "And we put it on our horses-- put it across the saddle and packed it back to the house. Oh, we was tickled. We really thought we'd done something good.",
+      "zh": "我们把它放到马上——横放在马鞍上，驮回了家。哦，我们乐坏了。我们真觉得自己干了件好事。"
+    },
+    {
+      "id": 218,
+      "start_sec": 1825,
+      "speaker": "Ira Glass",
+      "en": "And so you raised it. How do you feed it?",
+      "zh": "于是你们就养了它。怎么喂它呢？"
+    },
+    {
+      "id": 219,
+      "start_sec": 1828,
+      "speaker": "Connie Rex",
+      "en": "You put a nipple-- a lamb nipple-- on a pop bottle-- on the end of a pop bottle. And they suck it. And so we raised him that summer. And then, of course, he lost his spots.",
+      "zh": "你在汽水瓶嘴上套一个奶嘴——羊羔用的奶嘴。它们就会吮吸。那个夏天我们就这么把它养大了。后来，当然了，它身上的斑点就褪了。"
+    },
+    {
+      "id": 220,
+      "start_sec": 1839,
+      "speaker": "Ira Glass",
+      "en": "Did you give it a name?",
+      "zh": "你们给它起名字了吗？"
+    },
+    {
+      "id": 221,
+      "start_sec": 1841,
+      "speaker": "Connie Rex",
+      "en": "Well, we called him Bambi.",
+      "zh": "嗯，我们叫它 Bambi。"
+    },
+    {
+      "id": 222,
+      "start_sec": 1843,
+      "speaker": "Ira Glass",
+      "en": "Very original. OK.",
+      "zh": "很有创意。好吧。"
+    },
+    {
+      "id": 223,
+      "start_sec": 1845,
+      "speaker": "Connie Rex",
+      "en": "Yeah, very original.",
+      "zh": "是啊，很有创意。"
+    },
+    {
+      "id": 224,
+      "start_sec": 1847,
+      "speaker": "Ira Glass",
+      "en": "So was he a good pet?",
+      "zh": "那它是个好宠物吗？"
+    },
+    {
+      "id": 225,
+      "start_sec": 1849,
+      "speaker": "Connie Rex",
+      "en": "Oh, yeah. Yeah. He was a lot of fun.",
+      "zh": "哦，是的。是的。它特别好玩。"
+    },
+    {
+      "id": 226,
+      "start_sec": 1853,
+      "speaker": "Connie Rex",
+      "en": "We never had a collar or anything on him, never did break him to lead. We just put our hands on his-- what we call their withers, where their neck goes right into their shoulders. And he'd walk by you.",
+      "zh": "我们从来没给它戴过项圈之类的东西，也从没训练过它牵绳。我们只是把手放在它——我们叫马肩隆的地方，就是脖子和肩膀连接的地方。它就会跟着你走。"
+    },
+    {
+      "id": 227,
+      "start_sec": 1866,
+      "speaker": "Connie Rex",
+      "en": "So we could walk him-- damn near any place we wanted to go, he'd go.",
+      "zh": "所以我们几乎可以带它去任何我们想去的地方，它都会去。"
+    },
+    {
+      "id": 228,
+      "start_sec": 1871,
+      "speaker": "Connie Rex",
+      "en": "So that year, the year we got him-- that was the year that they done the play. And they took a balloon, and blowed it up about the size of a golf ball, and put it on his nose. And he stood there with this red thing on his nose all during the play.",
+      "zh": "就在那一年，我们得到它的那一年——就是他们演那出戏的那一年。他们拿了一个气球，吹到高尔夫球那么大，套在它的鼻子上。它在整场演出中都顶着那个红色的东西站在那里。"
+    },
+    {
+      "id": 229,
+      "start_sec": 1890,
+      "speaker": "Ira Glass",
+      "en": "Hmm.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 230,
+      "start_sec": 1891,
+      "speaker": "Connie Rex",
+      "en": "And if I remember right, the story just, more or less, centered around Santa Claus being sad because he couldn't get around.",
+      "zh": "如果我没记错的话，故事大概就是围绕着圣诞老人因为没办法四处走动而伤心。"
+    },
+    {
+      "id": 231,
+      "start_sec": 1898,
+      "speaker": "Ira Glass",
+      "en": "Well, it sounds like \"Rudolph the Red-Nosed Reindeer,\" where his nose is what guides them. The light from his nose is what guides them to where they need to go.",
+      "zh": "听起来像是《红鼻子驯鹿鲁道夫》，它的鼻子就是指引他们的东西。它鼻子发出的光指引他们去需要去的地方。"
+    },
+    {
+      "id": 232,
+      "start_sec": 1906,
+      "speaker": "Connie Rex",
+      "en": "I think so. I think that's what it was. And I can remember that the hall was just crowded. Everybody knew that deer was going to be in there, and so everybody come to watch it.",
+      "zh": "我想是的。我想就是那个。我记得礼堂里挤满了人。每个人都知道那头鹿会在那儿，所以大家都来看它。"
+    },
+    {
+      "id": 233,
+      "start_sec": 1921,
+      "speaker": "Ira Glass",
+      "en": "Oh, really? He was the star attraction of the show? He brought the crowd?",
+      "zh": "哦，真的吗？它是演出的头号明星？它吸引了观众？"
+    },
+    {
+      "id": 234,
+      "start_sec": 1924,
+      "speaker": "Connie Rex",
+      "en": "Oh, yeah. Oh, yeah. They still talk about that play.",
+      "zh": "哦，是的。哦，是的。他们现在还在谈论那出戏。"
+    },
+    {
+      "id": 235,
+      "start_sec": 1929,
+      "speaker": "Connie Rex",
+      "en": "I don't think they ever did top that play. How could you?",
+      "zh": "我觉得他们再也没超过那出戏。怎么可能呢？"
+    },
+    {
+      "id": 236,
+      "start_sec": 1933,
+      "speaker": "Ira Glass",
+      "en": "Was he on stage for most of the show?",
+      "zh": "它大部分时间都在台上吗？"
+    },
+    {
+      "id": 237,
+      "start_sec": 1936,
+      "speaker": "Connie Rex",
+      "en": "Oh, he was on stage for the whole show. He probably stood there for a good two hours. So we spent the whole night standing there by the deer.",
+      "zh": "哦，它整场演出都在台上。大概站了足足两个小时。所以我们整个晚上都站在鹿旁边。"
+    },
+    {
+      "id": 238,
+      "start_sec": 1948,
+      "speaker": "Connie Rex",
+      "en": "He'd look out in the crowd and look everybody over. You could see his ears moving back and forth. But we'd pet him or scratch him on the neck.",
+      "zh": "它会看着人群，把每个人都打量一遍。你能看到它的耳朵前后转动。我们会摸摸它，或者挠挠它的脖子。"
+    },
+    {
+      "id": 239,
+      "start_sec": 1958,
+      "speaker": "Ira Glass",
+      "en": "What did he do when they applauded? I would think that for an animal that must have been so strange-- the noise that would come from that.",
+      "zh": "大家鼓掌的时候它有什么反应？我想对一只动物来说，那种掌声一定很奇怪。"
+    },
+    {
+      "id": 240,
+      "start_sec": 1966,
+      "speaker": "Connie Rex",
+      "en": "Nothing. He stood there. That's when he'd wiggle his tail. And his ears would go back and forth.",
+      "zh": "没什么反应。它就站在那儿。那时候它会摇尾巴。耳朵会前后动。"
+    },
+    {
+      "id": 241,
+      "start_sec": 1972,
+      "speaker": "Ira Glass",
+      "en": "Now, your dad, who had been against bringing in a wild animal the whole time, do you remember what his reaction was to the play?",
+      "zh": "那一直反对带野生动物回家的爸爸，你还记得他对这出戏有什么反应吗？"
+    },
+    {
+      "id": 242,
+      "start_sec": 1980,
+      "speaker": "Connie Rex",
+      "en": "I can remember him saying that it was really a nice play and he was glad that the deer had a part in it. But I remember when we started to brand, we just begged Dad to let us castrate him, and he wouldn't do it.",
+      "zh": "我记得他说这出戏真不错，他很高兴那头鹿能参与其中。但我记得当我们开始给牲畜打烙印时，我们哀求爸爸让我们阉了它，他不肯。"
+    },
+    {
+      "id": 243,
+      "start_sec": 1997,
+      "speaker": "Connie Rex",
+      "en": "And as a kid, I just-- oh, I was upset.",
+      "zh": "作为一个小孩，我当时——哦，我很伤心。"
+    },
+    {
+      "id": 244,
+      "start_sec": 2000,
+      "speaker": "Ira Glass",
+      "en": "Wait, why did you want your dad to castrate him?",
+      "zh": "等等，你们为什么要爸爸阉了它？"
+    },
+    {
+      "id": 245,
+      "start_sec": 2003,
+      "speaker": "Connie Rex",
+      "en": "So he'd stay home. It's just like a dog. You take a dog, and if you've got a male dog, and you don't want that dog to go-- I call it tramping-- all over the countryside, you castrate him.",
+      "zh": "为了让它待在家里。就像狗一样。如果你有条公狗，你不想让它到处——我叫“流浪”——满乡下乱跑，你就会阉了它。"
+    },
+    {
+      "id": 246,
+      "start_sec": 2016,
+      "speaker": "Connie Rex",
+      "en": "We knew that if Dad had let us castrate him, we would have had him forever. But no. So he wouldn't let us castrate him.",
+      "zh": "我们知道如果爸爸让我们阉了它，我们就能永远拥有它了。但是不行。他不让我们阉了它。"
+    },
+    {
+      "id": 247,
+      "start_sec": 2027,
+      "speaker": "Ira Glass",
+      "en": "Over the next year, Bambi grew up, developed antlers. Connie and her sisters liked to touch the velvet on his antlers, she says. And Bambi started acting differently.",
+      "zh": "接下来的一年，Bambi 长大了，长出了鹿角。Connie 和她的姐妹们说，她们喜欢摸鹿角上的鹿茸。Bambi 的行为也开始变得不一样了。"
+    },
+    {
+      "id": 248,
+      "start_sec": 2036,
+      "speaker": "Ira Glass",
+      "en": "Sometimes, he'd just wander away for days. And when hunting season rolled around, the girls begged their dad to lock up Bambi somewhere on their property. But their dad said, no, that wasn't right.",
+      "zh": "有时候，它会自己跑出去好几天。打猎季节来临时，女孩们哀求爸爸把 Bambi 关在自家地里的某个地方。但爸爸说，不行，那样不对。"
+    },
+    {
+      "id": 249,
+      "start_sec": 2046,
+      "speaker": "Ira Glass",
+      "en": "And they didn't ask twice, she says.",
+      "zh": "她说，她们也没再问第二次。"
+    },
+    {
+      "id": 250,
+      "start_sec": 2049,
+      "speaker": "Ira Glass",
+      "en": "Fortunately, because it was a small town, and especially after the Christmas play, everybody in the valley there knew about Bambi. The girls would take him into town sometimes in a car. And people would come up to them on the street and pet him.",
+      "zh": "幸运的是，因为这是个小镇，而且特别是在那场圣诞剧之后，山谷里的每个人都知道 Bambi。女孩们有时会开车带它进城。人们会在街上走过来摸它。"
+    },
+    {
+      "id": 251,
+      "start_sec": 2060,
+      "speaker": "Ira Glass",
+      "en": "And they took special precautions during hunting season so everybody would recognize him.",
+      "zh": "而且她们在打猎季节采取了特别的预防措施，让每个人都能认出它。"
+    },
+    {
+      "id": 252,
+      "start_sec": 2064,
+      "speaker": "Connie Rex",
+      "en": "We had a big red scarf on him. And then we had a sheep bell, which is just a little smaller than a cow bell. And we'd painted this sheep bell red.",
+      "zh": "我们给它围了一条大红围巾。还给它挂了一个羊铃，比牛铃稍微小一点。我们把羊铃漆成了红色。"
+    },
+    {
+      "id": 253,
+      "start_sec": 2076,
+      "speaker": "Connie Rex",
+      "en": "And then, of course, when fall came-- late fall-- why, he took off. And about 10 miles away, some guy, I guess they said-- I never did ever talk to the guy, but they said he drove right up to him and shot him.",
+      "zh": "然后，当然了，秋天来了——深秋——嗯，它跑掉了。在大约 10 英里外，有个家伙，我猜他们是这么说的——我从来没跟那个家伙说过话，但他们说他直接开车靠近它，开枪把它打死了。"
+    },
+    {
+      "id": 254,
+      "start_sec": 2089,
+      "speaker": "Ira Glass",
+      "en": "Oh, the deer didn't even run away.",
+      "zh": "哦，那头鹿甚至没有跑开。"
+    },
+    {
+      "id": 255,
+      "start_sec": 2092,
+      "speaker": "Connie Rex",
+      "en": "No, no. No, he wouldn't run because he was desensitized. He wasn't afraid of people.",
+      "zh": "没有，没有。不，它不会跑，因为它已经脱敏了。它不怕人。"
+    },
+    {
+      "id": 256,
+      "start_sec": 2100,
+      "speaker": "Ira Glass",
+      "en": "When the deer was killed, what did your dad say?",
+      "zh": "那头鹿被打死后，你爸爸说了什么？"
+    },
+    {
+      "id": 257,
+      "start_sec": 2103,
+      "speaker": "Connie Rex",
+      "en": "Just told us that that's just the way it was, and that's what we got for bringing him home. He told us then-- he said, that's what happens when you mess with Mother Nature.",
+      "zh": "只是告诉我们事情就是这样，这就是我们把它带回家的下场。他当时告诉我们——他说，这就是你干涉大自然母亲的下场。"
+    },
+    {
+      "id": 258,
+      "start_sec": 2113,
+      "speaker": "Ira Glass",
+      "en": "Hmm.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 259,
+      "start_sec": 2115,
+      "speaker": "Connie Rex",
+      "en": "So I guess, you know, if there's a moral to the story, is you don't mess with something that's wild. You just leave it be.",
+      "zh": "所以我想，你知道，如果这个故事有什么寓意的话，那就是不要去招惹野生的东西。让它顺其自然吧。"
+    },
+    {
+      "id": 260,
+      "start_sec": 2124,
+      "speaker": "Ira Glass",
+      "en": "Oh, really? Do you think your dad was right?",
+      "zh": "哦，真的吗？你觉得你爸爸是对的吗？"
+    },
+    {
+      "id": 261,
+      "start_sec": 2127,
+      "speaker": "Connie Rex",
+      "en": "I think he was right. At the time, I didn't. But looking back on it now-- I'm still pissed at that guy that shot him.",
+      "zh": "我觉得他是对的。当时我不这么认为。但现在回想起来——我还是对那个开枪打死它的家伙很生气。"
+    },
+    {
+      "id": 262,
+      "start_sec": 2135,
+      "speaker": "Ira Glass",
+      "en": "Because you're sure that he knew him?",
+      "zh": "因为你确定他认识它？"
+    },
+    {
+      "id": 263,
+      "start_sec": 2138,
+      "speaker": "Connie Rex",
+      "en": "Oh, sure, he did. He'd a had to have known. Well, in fact, I heard that he did-- that he knew.",
+      "zh": "哦，他肯定认识。他不可能不知道。事实上，我听说他确实——他确实知道。"
+    },
+    {
+      "id": 264,
+      "start_sec": 2147,
+      "speaker": "Connie Rex",
+      "en": "I hope he enjoyed eating him, the son of a bitch. You better edit that out.",
+      "zh": "我希望他吃得挺香，那个混蛋。你最好把这句剪掉。"
+    },
+    {
+      "id": 265,
+      "start_sec": 2153,
+      "speaker": "Ira Glass",
+      "en": "No, I'd like to leave that in. Is that OK?",
+      "zh": "不，我想留着这句。可以吗？"
+    },
+    {
+      "id": 266,
+      "start_sec": 2156,
+      "speaker": "Connie Rex",
+      "en": "That's fine.",
+      "zh": "行吧。"
+    },
+    {
+      "id": 267,
+      "start_sec": 2157,
+      "speaker": "Ira Glass",
+      "en": "OK.",
+      "zh": "好的。"
+    },
+    {
+      "id": 268,
+      "start_sec": 2158,
+      "speaker": "Connie Rex",
+      "en": "No, that's fine.",
+      "zh": "不，没关系。"
+    },
+    {
+      "id": 269,
+      "start_sec": 2161,
+      "speaker": "Ira Glass",
+      "en": "I just don't understand how he could shoot him knowing that he was your pet. Like he knew you guys, right?",
+      "zh": "我只是不明白他明知道那是你们的宠物，怎么还能开枪打死它。他认识你们，对吧？"
+    },
+    {
+      "id": 270,
+      "start_sec": 2165,
+      "speaker": "Connie Rex",
+      "en": "Yeah, yeah. And thinking back, I would imagine he'd probably-- what, 19 years old? Smart-ass teenager is what he was.",
+      "zh": "是的，是的。回想起来，我想他大概——也就 19 岁吧？就是个自作聪明的青少年。"
+    },
+    {
+      "id": 271,
+      "start_sec": 2176,
+      "speaker": "Connie Rex",
+      "en": "I can remember we cried. Mother cried. And Dad was pissed.",
+      "zh": "我记得我们哭了。妈妈哭了。爸爸气坏了。"
+    },
+    {
+      "id": 272,
+      "start_sec": 2183,
+      "speaker": "Connie Rex",
+      "en": "He thought that was pretty low for somebody to do that to an animal, especially when he knew that it was ours.",
+      "zh": "他觉得对一只动物做这种事太卑鄙了，尤其是明知道那是我们的。"
+    },
+    {
+      "id": 273,
+      "start_sec": 2195,
+      "speaker": "Ira Glass",
+      "en": "Did you blame yourselves?",
+      "zh": "你们怪自己吗？"
+    },
+    {
+      "id": 274,
+      "start_sec": 2197,
+      "speaker": "Connie Rex",
+      "en": "Yes, I did. Yes. The end result would have probably been the same, but he probably would have lived-- he'd have probably got another year or two before he'd have got shot.",
+      "zh": "是的，我怪过。是的。最终结果可能还是一样，但它也许能多活——也许能多活一两年才会被打死。"
+    },
+    {
+      "id": 275,
+      "start_sec": 2212,
+      "speaker": "Ira Glass",
+      "en": "You mean if you had left him with his mom?",
+      "zh": "你是说如果你们当时把它留在它妈妈身边的话？"
+    },
+    {
+      "id": 276,
+      "start_sec": 2214,
+      "speaker": "Connie Rex",
+      "en": "Yeah. Oh, yeah. Yeah.",
+      "zh": "是的。哦，是的。是的。"
+    },
+    {
+      "id": 277,
+      "start_sec": 2217,
+      "speaker": "Ira Glass",
+      "en": "It's funny. I thought we were going to have a sweet little sentimental Christmas story here, but now I feel so sad.",
+      "zh": "真有意思。我本来以为我们这里会有一个甜蜜、温情的小圣诞故事，但现在我觉得好难过。"
+    },
+    {
+      "id": 278,
+      "start_sec": 2223,
+      "speaker": "Connie Rex",
+      "en": "Yeah, it did end up sad. And you know, if I was you, and you was doing the story, I think maybe I'd take a little liberty with it and not burden kids with what happened to him.",
+      "zh": "是啊，结局确实很难过。而且你知道，如果我是你，如果由你来做这个故事，我想也许我会稍微发挥一下，别让孩子们知道它后来的遭遇。"
+    },
+    {
+      "id": 279,
+      "start_sec": 2234,
+      "speaker": "Ira Glass",
+      "en": "Really? How would you want it to end?",
+      "zh": "真的吗？你希望它怎么结尾？"
+    },
+    {
+      "id": 280,
+      "start_sec": 2237,
+      "speaker": "Connie Rex",
+      "en": "Oh, like it was just a really nice play.",
+      "zh": "哦，就像它只是一场非常棒的演出。"
+    },
+    {
+      "id": 281,
+      "start_sec": 2241,
+      "speaker": "Ira Glass",
+      "en": "And not tell anything that happens afterwards.",
+      "zh": "而且不提之后发生的任何事。"
+    },
+    {
+      "id": 282,
+      "start_sec": 2243,
+      "speaker": "Connie Rex",
+      "en": "Yeah, yeah.",
+      "zh": "对，对。"
+    },
+    {
+      "id": 283,
+      "start_sec": 2245,
+      "speaker": "Ira Glass",
+      "en": "But then if you do that version of the story, then in the argument between you guys and your dad, you win, because everything works out happily ever after.",
+      "zh": "但如果你那样讲这个故事，那在你们和爸爸的争论里，就是你们赢了，因为一切都皆大欢喜。"
+    },
+    {
+      "id": 284,
+      "start_sec": 2255,
+      "speaker": "Connie Rex",
+      "en": "Well, I think at Christmastime, maybe we should win.",
+      "zh": "嗯，我觉得在圣诞节的时候，也许我们是该赢一次。"
+    },
+    {
+      "id": 285,
+      "start_sec": 2259,
+      "speaker": "Ira Glass",
+      "en": "All right. Well, let's do take two. So after the play, what happened to the deer?",
+      "zh": "好吧。那我们来拍第二条。演出结束之后，那只鹿怎么样了？"
+    },
+    {
+      "id": 286,
+      "start_sec": 2265,
+      "speaker": "Connie Rex",
+      "en": "Oh, we took him home. The play was always put on on Christmas Eve. So we went home, 'cause it would have been, like, 10 o'clock. And of course, Santa Claus was going to come, and we was all excited.",
+      "zh": "哦，我们把它带回家了。那场演出总是在平安夜上演。所以我们回了家，当时大概已经十点钟了。当然，圣诞老人马上就要来了，我们都兴奋极了。"
+    },
+    {
+      "id": 287,
+      "start_sec": 2278,
+      "speaker": "Ira Glass",
+      "en": "And so in this version of the story, you guys live happily ever after, right?",
+      "zh": "所以在这个版本的故事里，你们从此过上了幸福快乐的生活，对吧？"
+    },
+    {
+      "id": 288,
+      "start_sec": 2282,
+      "speaker": "Connie Rex",
+      "en": "Yeah, right. Yeah. And then I vividly remember the next morning after.",
+      "zh": "对，没错。是啊。然后我清清楚楚地记得第二天早上的事。"
+    },
+    {
+      "id": 289,
+      "start_sec": 2288,
+      "speaker": "Connie Rex",
+      "en": "We asked if we could bring him in. And they-- Mother and Dad-- both said yes. So we put a lot of Christmas bows on him, and we let him stay in the house until he wandered into Mother's plants.",
+      "zh": "我们问能不能把它带进屋里。他们——妈妈和爸爸——都同意了。于是我们在它身上绑了好多圣诞蝴蝶结，让它在屋里待着，直到它溜达进了妈妈的盆栽区。"
+    },
+    {
+      "id": 290,
+      "start_sec": 2301,
+      "speaker": "Connie Rex",
+      "en": "And then he had to go out.",
+      "zh": "然后它就必须出去了。"
+    },
+    {
+      "id": 291,
+      "start_sec": 2310,
+      "speaker": "Ira Glass",
+      "en": "Connie Rex talking to me from the ranch where she grew up outside Woodruff, Utah. That interview was recorded back in 2012. I am really sad to say right here that Connie Rex died last year.",
+      "zh": "Connie Rex 在她长大的牧场接受了我的采访，那里位于犹他州伍德拉夫郊外。那次采访录制于 2012 年。我在这里非常难过地告诉大家，Connie Rex 去年去世了。"
+    },
+    {
+      "id": 292,
+      "start_sec": 2330,
+      "speaker": "Ira Glass",
+      "en": "Act Three, Replacement Claus. So we end today's show about people who go above and beyond to make Christmas special with the man who does that more than anybody, the gift givingest person there is. He operates on a global scale.",
+      "zh": "Act Three，Replacement Claus。今天这期节目讲的都是那些为了过个特别的圣诞节而全力以赴的人，在节目的最后，我们要讲的是做得比任何人都多、最爱送礼物的人。他的业务遍及全球。"
+    },
+    {
+      "id": 293,
+      "start_sec": 2344,
+      "speaker": "Ira Glass",
+      "en": "I'm talking, of course, about Santa Claus. He is a man who wants for nothing. That is, until things change for him. Jonathan Goldstein explains.",
+      "zh": "我说的当然是圣诞老人。他是一个无欲无求的人。直到事情对他来说发生了变化。下面请听 Jonathan Goldstein 的讲述。"
+    },
+    {
+      "id": 294,
+      "start_sec": 2354,
+      "speaker": "Jonathan Goldstein",
+      "en": "Each life was a lonely tumble down a cold, dark chimney, falling, falling, then blackness. These were Santa's thoughts as he prepared snicker doodles in the kitchen. In the other room, the elves performed Christmas tunes and do-si-doed.",
+      "zh": "每一段人生都像是在冰冷漆黑的烟囱里孤独地坠落，坠落，坠落，然后陷入一片黑暗。圣诞老人在厨房里准备肉桂糖饼干时，心里就是这么想的。在另一个房间里，小精灵们正演奏着圣诞曲调，跳着对舞。"
+    },
+    {
+      "id": 295,
+      "start_sec": 2373,
+      "speaker": "Jonathan Goldstein",
+      "en": "Carefully, he carried the tray of sweets into the living room. His wife, Martha, had been dead five years now, and he was alone-- alone in a house full of elves. Jesus had dignity, apostles.",
+      "zh": "他小心翼翼地把装满甜点的托盘端进客厅。他的妻子 Martha 已经去世五年了，他孤身一人——孤零零地待在满屋子小精灵中间。耶稣有尊严，有使徒。"
+    },
+    {
+      "id": 296,
+      "start_sec": 2389,
+      "speaker": "Jonathan Goldstein",
+      "en": "All he had was high blood pressure and a communal toilet the size of a cereal bowl.",
+      "zh": "而他只有高血压，和一个麦片碗大小的公用马桶。"
+    },
+    {
+      "id": 297,
+      "start_sec": 2395,
+      "speaker": "Jonathan Goldstein",
+      "en": "He sat down on the couch and watched the elves dance to \"Feliz Navidad.\" Jingles broke from the group of dancing elves and approached him. You're killing yourself with the doodles, Jingles said, slamming down his gin rickey.",
+      "zh": "他在沙发上坐下，看着小精灵们伴着《Feliz Navidad》起舞。Jingles 从跳舞的小精灵群中走出来，朝他走近。“你吃这些饼干迟早会要了自己的命，”Jingles 说着，重重放下了他的金菲士鸡尾酒。"
+    },
+    {
+      "id": 298,
+      "start_sec": 2410,
+      "speaker": "Jonathan Goldstein",
+      "en": "And lately, he'd been on Santa's case to stop overeating, to get out of the house, and to get himself a girlfriend.",
+      "zh": "最近，他一直在督促圣诞老人别再暴饮暴食，多出门走走，给自己找个女朋友。"
+    },
+    {
+      "id": 299,
+      "start_sec": 2422,
+      "speaker": "Jonathan Goldstein",
+      "en": "Glenda, the good witch of the North, lived only a few miles away and had just been left by her boyfriend, a walrus hunter who looked somewhat like a walrus himself. Glenda's into the Wilford Brimley type, said Jingles, so you've totally got a chance. Glenda?",
+      "zh": "北方善良女巫 Glenda 就住在几英里外，她刚被男朋友甩了，那人是个海象猎人，长得也有点像海象。“Glenda 就喜欢 Wilford Brimley 那一款的，”Jingles 说，“所以你完全有机会。”“Glenda？”"
+    },
+    {
+      "id": 300,
+      "start_sec": 2437,
+      "speaker": "Jonathan Goldstein",
+      "en": "Said Santa. But she's so sparkly.",
+      "zh": "圣诞老人说。“可她那么闪耀。”"
+    },
+    {
+      "id": 301,
+      "start_sec": 2448,
+      "speaker": "Jonathan Goldstein",
+      "en": "I miss Martha, Santa said quietly. He knew this was true, though not the entire truth. There was missing, of course, but there was also fear.",
+      "zh": "“我想念 Martha，”圣诞老人轻声说。他知道这是真的，但并非全部真相。当然有思念，但也有恐惧。"
+    },
+    {
+      "id": 302,
+      "start_sec": 2460,
+      "speaker": "Jonathan Goldstein",
+      "en": "Look, I miss Martha, too, said Jingles, but it's time to move on. She was the only gal for me, said Santa. Jingles put his tiny hand on Santa's knee.",
+      "zh": "“听着，我也想念 Martha，”Jingles 说，“但该往前看了。”“她是我唯一爱的姑娘，”圣诞老人说。Jingles 把他小小的手放在圣诞老人的膝盖上。"
+    },
+    {
+      "id": 303,
+      "start_sec": 2472,
+      "speaker": "Jonathan Goldstein",
+      "en": "To be frank, Jingles said, I always thought your relationship a little narcissistic. Mrs. Claus was like your twin but with bosoms. Did you plan your outfits together?",
+      "zh": "“坦白说，”Jingles 说，“我一直觉得你们的感情有点自恋。Mrs. Claus 就像你的双胞胎，只不过长了胸部。你们是不是还一起搭配衣服？”"
+    },
+    {
+      "id": 304,
+      "start_sec": 2485,
+      "speaker": "Jonathan Goldstein",
+      "en": "We just had the same taste, Santa sobbed.",
+      "zh": "“我们只是品味相同，”圣诞老人抽泣着说。"
+    },
+    {
+      "id": 305,
+      "start_sec": 2490,
+      "speaker": "Jonathan Goldstein",
+      "en": "\"Jingle Bell Rock\" started up on the squeezebox, and Santa took that as his cue to head to bed. He never could stand rock-and-roll Christmas songs. He liked Christmas songs, and he liked rock and roll.",
+      "zh": "手风琴响起了《Jingle Bell Rock》，圣诞老人以此为信号，准备上床睡觉。他向来受不了摇滚风格的圣诞歌曲。他喜欢圣诞歌曲，也喜欢摇滚乐。"
+    },
+    {
+      "id": 306,
+      "start_sec": 2502,
+      "speaker": "Jonathan Goldstein",
+      "en": "He just didn't like them together. Martha had felt the exact same way.",
+      "zh": "他只是不喜欢把它们混在一起。Martha 以前也有完全相同的感受。"
+    },
+    {
+      "id": 307,
+      "start_sec": 2514,
+      "speaker": "Jonathan Goldstein",
+      "en": "On their first-year anniversary, Martha had presented him with a pen-- the fancy kind that came in a box. Oh, for the love of Saint Nicholas, Santa had said, what good is a pen? I'll just end up losing it.",
+      "zh": "在他们结婚一周年纪念日时，Martha 送给他一支钢笔——那种装在礼盒里的高档货。“哦，看在圣尼古拉斯的份上，”圣诞老人当时说，“一支钢笔有什么用？我最后肯定会弄丢的。”"
+    },
+    {
+      "id": 308,
+      "start_sec": 2529,
+      "speaker": "Jonathan Goldstein",
+      "en": "Save your money, and buy yourself something nice, or let me buy for you. That would make me most happy of all.",
+      "zh": "“省着点钱，给自己买点好东西，或者让我给你买。那样我才是最开心的。”"
+    },
+    {
+      "id": 309,
+      "start_sec": 2536,
+      "speaker": "Jonathan Goldstein",
+      "en": "For a man famous for his giving, Santa was terrible at receiving. Martha took the pen back and apologized, and that was the end of the gifts.",
+      "zh": "作为一个以送礼闻名的人，圣诞老人却极不擅长收礼。Martha 收回了钢笔并道了歉，从此两人再也没有互送过礼物。"
+    },
+    {
+      "id": 310,
+      "start_sec": 2547,
+      "speaker": "Jonathan Goldstein",
+      "en": "After she had died, and Santa was cleaning out her stuff, in a jewelry box filled with the old love letters he'd sent during their courtship, he found the pen. He clutched it on the edge of the bed and wept.",
+      "zh": "她去世后，圣诞老人清理她的遗物时，在一个装满两人恋爱期间旧情书的首饰盒里，发现了那支钢笔。他坐在床边紧紧攥着它，失声痛哭。"
+    },
+    {
+      "id": 311,
+      "start_sec": 2570,
+      "speaker": "Jonathan Goldstein",
+      "en": "Jingles took it upon himself to just go ahead and arrange a date for Santa unbidden. Glenda's expecting you at 8:00, said Jingles, sidling up to him in the reindeer stable one morning. And do me a favor. Trim your whiskers and put on your Spanx.",
+      "zh": "Jingles 擅自做主，直接替圣诞老人安排了一场约会。“Glenda 今晚八点等你，”一天早上，Jingles 在驯鹿马厩里悄悄凑到他身边说，“帮个忙，修修你的胡子，穿上你的塑身衣。”"
+    },
+    {
+      "id": 312,
+      "start_sec": 2596,
+      "speaker": "Jonathan Goldstein",
+      "en": "As instructed, Santa appeared at Glenda's doorstep that evening, a paper bag of roasted chestnuts in his hand. Come on in, Mr. Claus, said Glenda, with a sweep of her arm. She was dressed all in white, and the house smelled of fresh gingerbread.",
+      "zh": "按照指示，圣诞老人当晚出现在 Glenda 家门口，手里拿着一纸袋烤栗子。“请进，Mr. Claus，”Glenda 说着，优雅地一挥手臂。她浑身上下穿着白色衣服，屋子里飘着新鲜姜饼的香气。"
+    },
+    {
+      "id": 313,
+      "start_sec": 2612,
+      "speaker": "Jonathan Goldstein",
+      "en": "Santa observed, with a smile, that there were several magic wands, gold and sparkly, in the umbrella rack.",
+      "zh": "圣诞老人微笑着注意到，伞架里插着好几根金色、闪闪发光的魔杖。"
+    },
+    {
+      "id": 314,
+      "start_sec": 2619,
+      "speaker": "Jonathan Goldstein",
+      "en": "For most of the evening, they sat by the hearth and made clumsy conversation about the loneliness of living at the North Pole, mostly. Unless I absolutely have to, I don't even bother going outside, said Glenda. And when the cable goes out, it is out, said Santa.",
+      "zh": "那天晚上的大部分时间里，他们都坐在壁炉旁，笨拙地聊着天，主要是在说住在北极有多孤独。“除非万不得已，我甚至懒得去外面，”Glenda 说。“而且有线电视一断，就彻底没戏了，”圣诞老人说。"
+    },
+    {
+      "id": 315,
+      "start_sec": 2638,
+      "speaker": "Jonathan Goldstein",
+      "en": "After a beat of silence, Glenda looked at him, a smile across her face. Is this a good conversation? she asked. Santa laughed and assured her it was.",
+      "zh": "沉默了片刻后，Glenda 看着他，脸上露出微笑。“这算是一次愉快的谈话吗？”她问。圣诞老人笑了起来，向她保证是的。"
+    },
+    {
+      "id": 316,
+      "start_sec": 2651,
+      "speaker": "Jonathan Goldstein",
+      "en": "They played cribbage, drank eggnog, and watched the snow outside the window fall. And in the vestibule before leaving, Glenda placed her hand on Santa's shoulder and kissed him right beneath his eye. As she did, Santa felt as though his chest were a chimney. And inside, a sleeping dove was stirring awake.",
+      "zh": "他们玩了克里比奇纸牌，喝了蛋奶酒，看着窗外飘落的雪花。临走前在门厅里，Glenda 把手搭在圣诞老人的肩膀上，亲吻了他的眼下。就在那一刻，圣诞老人觉得自己的胸膛仿佛变成了一座烟囱，里面有一只沉睡的鸽子正在苏醒。"
+    },
+    {
+      "id": 317,
+      "start_sec": 2675,
+      "speaker": "Jonathan Goldstein",
+      "en": "They made a date for the following weekend. And just before he left, Glenda gave him a container of cranberry mini muffins she'd baked. Santa told her he could not accept such a gift, at which point, she thrust it into his chest with surprising force.",
+      "zh": "他们约好下周末再见面。就在他离开前，Glenda 送给他一盒自己烤的蔓越莓迷你松饼。圣诞老人说他不能接受这样的礼物，话音刚落，她就以惊人的力气把盒子塞进了他的怀里。"
+    },
+    {
+      "id": 318,
+      "start_sec": 2691,
+      "speaker": "Jonathan Goldstein",
+      "en": "Take it, she said. On the sleigh ride home, Santa realized, with mixed feelings, that he'd hardly thought of Martha the whole night.",
+      "zh": "“拿着，”她说。在乘雪橇回家的路上，圣诞老人百感交集地意识到，自己一整晚几乎都没有想起 Martha。"
+    },
+    {
+      "id": 319,
+      "start_sec": 2708,
+      "speaker": "Jonathan Goldstein",
+      "en": "When he showed up the following Saturday, Glenda was all apologies. Change of plans, she said, stopping him in the vestibule. Sheila's here-- flew in this afternoon from Tampa.",
+      "zh": "当他在接下来的周六准时出现时，Glenda 满口都是歉意。“计划有变，”她在门厅拦住他说，“Sheila 来了——今天下午刚从坦帕飞过来。”"
+    },
+    {
+      "id": 320,
+      "start_sec": 2721,
+      "speaker": "Jonathan Goldstein",
+      "en": "Sheila? Asked Santa. A.k.a. The Wicked Witch of the East, she said quickly-- my old college roommate.",
+      "zh": "“Sheila？”圣诞老人问。“也就是东方邪恶女巫，”她飞快地说，“我以前的大学室友。”"
+    },
+    {
+      "id": 321,
+      "start_sec": 2730,
+      "speaker": "Jonathan Goldstein",
+      "en": "College? asked Santa. For witches? She's always showing up like this, Glenda went on.",
+      "zh": "“大学？”圣诞老人问，“专门学女巫的？”“她老是这样不请自来，”Glenda 继续说道。"
+    },
+    {
+      "id": 322,
+      "start_sec": 2737,
+      "speaker": "Jonathan Goldstein",
+      "en": "Every time there's trouble in Tampa, I get a knock at the door.",
+      "zh": "“每次坦帕那边出了什么事，我家门就会被敲响。”"
+    },
+    {
+      "id": 323,
+      "start_sec": 2741,
+      "speaker": "Jonathan Goldstein",
+      "en": "In the den, Sheila was lying on the couch in a kittenish tangle, all in black and smoking what smelled like European cigarettes. She studied Santa while playing with her hair. Hey, Chubs, she said.",
+      "zh": "在起居室里，Sheila 像只小猫一样蜷缩在沙发上，浑身上下穿着黑衣，抽着闻起来像欧洲香烟的烟。她一边玩弄着头发，一边打量着圣诞老人。“嗨，小胖，”她说。"
+    },
+    {
+      "id": 324,
+      "start_sec": 2755,
+      "speaker": "Jonathan Goldstein",
+      "en": "I told you to smoke outside, said Glenda, with exasperation. She went into the kitchen to get some fruitcake as Santa made his way over to the couch. Sheila didn't move.",
+      "zh": "“我告诉过你去外面抽烟，”Glenda 恼火地说。她走进厨房去拿水果蛋糕，圣诞老人则朝沙发走去。Sheila 一动不动。"
+    },
+    {
+      "id": 325,
+      "start_sec": 2767,
+      "speaker": "Jonathan Goldstein",
+      "en": "So he squeezed into the corner, her black stocking toes touching his thigh.",
+      "zh": "于是他挤进了角落里，她穿着黑丝袜的脚趾碰到了他的大腿。"
+    },
+    {
+      "id": 326,
+      "start_sec": 2771,
+      "speaker": "Jonathan Goldstein",
+      "en": "So what do you do, fatso? Santa began to stammer. Oh, I-- relax, [bleep] hole.",
+      "zh": "“那你是做什么的，胖子？”圣诞老人开始结巴起来。“哦，我——”“放轻松，混（消音）蛋。”"
+    },
+    {
+      "id": 327,
+      "start_sec": 2778,
+      "speaker": "Jonathan Goldstein",
+      "en": "I know who you are. You're famous, she said, taking the last cookie from the serving tray. So how do you know Glenda?",
+      "zh": "“我知道你是谁。你很出名，”她说着，从托盘里拿走了最后一块饼干，“那你是怎么认识 Glenda 的？”"
+    },
+    {
+      "id": 328,
+      "start_sec": 2787,
+      "speaker": "Jonathan Goldstein",
+      "en": "Oh, we're neighbors, said Santa. And you buy this good witch bull [bleep]? she asked in a whisper. A downward turn in the black arts, and all of a sudden, she's moved to the North Pole and rebranded herself a good witch.",
+      "zh": "“哦，我们是邻居，”圣诞老人说。“你就信她那套善良女巫的鬼（消音）话？”她压低声音问道，“黑魔法界行情一落千丈，她就突然搬到北极，把自己重新包装成善良女巫了。”"
+    },
+    {
+      "id": 329,
+      "start_sec": 2801,
+      "speaker": "Jonathan Goldstein",
+      "en": "Whoever heard of a good witch? Am I right? It's an oxymoron, like baby grand or jolly fat man.",
+      "zh": "“谁听说过善良女巫啊？我说得对吧？这简直自相矛盾，就像‘小型三角钢琴’或者‘快乐的胖男人’一样。”"
+    },
+    {
+      "id": 330,
+      "start_sec": 2807,
+      "speaker": "Jonathan Goldstein",
+      "en": "Everyone knows fat men are sad. Look at you-- totally depressed. Am I right?",
+      "zh": "“大家都知道胖男人很悲伤。看看你——完全就是抑郁了。我说得对吧？”"
+    },
+    {
+      "id": 331,
+      "start_sec": 2815,
+      "speaker": "Jonathan Goldstein",
+      "en": "I mean, maybe a little, Santa said. My wife recently died. And what's with this Glenda [bleep]? interrupted Sheila.",
+      "zh": "“我是说，也许有一点吧，”圣诞老人说，“我妻子最近去世了。”“还有，Glenda 这个名字是怎么（消音）回事？”Sheila 打断了他。"
+    },
+    {
+      "id": 332,
+      "start_sec": 2824,
+      "speaker": "Jonathan Goldstein",
+      "en": "Her name's Linda. Often, when Santa didn't know what else to say, he'd break into a jolly-sounding chuckle. He tried it just then, but the chuckle got caught in his throat and came out sounding sweaty and choked. Sheila stared at him.",
+      "zh": "“她本名叫 Linda。”通常情况下，当圣诞老人不知道该说什么时，他就会发出那种听起来很欢快的笑声。他刚才试着笑了一下，但笑声卡在了喉咙里，听起来既费劲又哽咽。Sheila 盯着他。"
+    },
+    {
+      "id": 333,
+      "start_sec": 2842,
+      "speaker": "Jonathan Goldstein",
+      "en": "You have this weird crap in your beard, she said. She reached in to pull it out. And as she did, she brought her face in close enough for Santa to smell her.",
+      "zh": "“你胡子里有这种奇怪的脏东西，”她说。她伸手去把它拔出来。就在她这么做的时候，她的脸凑得很近，近到圣诞老人能闻到她身上的气味。"
+    },
+    {
+      "id": 334,
+      "start_sec": 2851,
+      "speaker": "Jonathan Goldstein",
+      "en": "Whereas, Glenda smelled like baby powder and cinnamon, Sheila smelled of something he couldn't quite put his finger on. Cigarettes, of course, but something else, too. It set the chimney in his chest ablaze, ashy black doves trying to flap out their flaming wings.",
+      "zh": "Glenda 闻起来像婴儿爽身粉和肉桂，而 Sheila 身上有一种他说不上来的味道。当然有烟味，但还有别的什么。这味道点燃了他胸膛里的烟囱，灰黑色的鸽子拍打着燃烧的翅膀想要飞出来。"
+    },
+    {
+      "id": 335,
+      "start_sec": 2869,
+      "speaker": "Jonathan Goldstein",
+      "en": "As Sheila rummaged through his beard, the look on her face was all little-girl concentration. You have nice bone structure, she said. You should try wearing black.",
+      "zh": "当 Sheila 在他胡子里翻找时，她脸上的表情完全像个专注的小女孩。“你的骨骼结构很好看，”她说，“你应该试试穿黑色。”"
+    },
+    {
+      "id": 336,
+      "start_sec": 2879,
+      "speaker": "Jonathan Goldstein",
+      "en": "It would have a slimming effect. Withdrawing a tiny, shriveled raisin from Santa's beard, Sheila crinkled up her face and flicked it onto the carpet. Ew, gross, she said.",
+      "zh": "“那样会显得瘦一点。”Sheila 从圣诞老人的胡子里揪出一颗干瘪的小葡萄干，皱起脸，把它弹到了地毯上。“呃，好恶心，”她说。"
+    },
+    {
+      "id": 337,
+      "start_sec": 2892,
+      "speaker": "Jonathan Goldstein",
+      "en": "Glenda walked back into the room with drinks. And when Santa reached for one, he realized his hand was shaking. He excused himself to use the bathroom, where he thought he might hum a few carols to calm himself down.",
+      "zh": "Glenda 端着饮料走回房间。当圣诞老人伸手去拿时，他意识到自己的手在抖。他起身告辞去洗手间，心想也许可以哼几首圣诞颂歌让自己冷静下来。"
+    },
+    {
+      "id": 338,
+      "start_sec": 2913,
+      "speaker": "Jonathan Goldstein",
+      "en": "Everything inside the bathroom was glittery and white-- white glittery soaps, shampoos, curtains. But there, hanging from the white shower curtain rod was something black. Strung there for all the world to see were a pair of silky black stockings-- Sheila's black stockings.",
+      "zh": "洗手间里的一切都是闪闪发光的白色——白色的闪亮香皂、洗发水、窗帘。但是在白色的浴帘杆上，挂着某种黑色的东西。就那样明晃晃地挂在那里，是一双丝滑的黑丝袜——Sheila 的黑丝袜。"
+    },
+    {
+      "id": 339,
+      "start_sec": 2933,
+      "speaker": "Jonathan Goldstein",
+      "en": "For years, Santa had dealt intimately with stockings, stuffing them with coal or presents, and never thought about it twice. But just then, seeing those black stockings of hers, being alone with them, something came over him.",
+      "zh": "多年来，圣诞老人一直和袜子打交道，往里面塞满煤炭或礼物，从来没多想过。但就在那一刻，看着她的那双黑丝袜，独自和它们待在一起，某种冲动涌上了他的心头。"
+    },
+    {
+      "id": 340,
+      "start_sec": 2948,
+      "speaker": "Jonathan Goldstein",
+      "en": "And suddenly, he was on his toes, biting the tips like a playful pup-- like a fat, old, playful pup. Returning to the living room, Santa sat back down on the couch and listened, enraptured, as Sheila encouraged him to revise his policy on naughtiness.",
+      "zh": "突然间，他踮起脚尖，像一只顽皮的小狗一样咬住了袜尖——像一只又胖又老的顽皮小狗。回到客厅，圣诞老人重新在沙发上坐下，着迷地听着 Sheila 鼓励他修改自己关于“淘气”的评判标准。"
+    },
+    {
+      "id": 341,
+      "start_sec": 2965,
+      "speaker": "Jonathan Goldstein",
+      "en": "Santa nodded his head, as though giving her suggestion some thought.",
+      "zh": "圣诞老人点点头，仿佛在认真考虑她的建议。"
+    },
+    {
+      "id": 342,
+      "start_sec": 2975,
+      "speaker": "Jonathan Goldstein",
+      "en": "In bed that night, Santa replayed each of Sheila's words and gestures. Sheila said whatever she felt like, touching and smelling everything like an animal. She was not afraid to take, avail herself of the world-- drinks, cigarettes, hospitality.",
+      "zh": "那天晚上躺在床上，圣诞老人脑海里回放着 Sheila 的每一句话和每一个动作。Sheila 想说什么就说什么，像动物一样去触碰和嗅闻一切。她不害怕索取，尽情享用着这个世界——饮料、香烟、别人的款待。"
+    },
+    {
+      "id": 343,
+      "start_sec": 2991,
+      "speaker": "Jonathan Goldstein",
+      "en": "Without so much as asking, she'd even plunged her hand into Santa's Shirley Temple, plucking the maraschino cherry right out and using his hat to wipe her hands.",
+      "zh": "她甚至连问都不问一声，就把手伸进圣诞老人的雪莉酒鸡尾酒里，直接捞出那颗马拉斯奇诺樱桃，然后用他的帽子擦手。"
+    },
+    {
+      "id": 344,
+      "start_sec": 3001,
+      "speaker": "Jonathan Goldstein",
+      "en": "For Santa, one so in love with giving, he could not help but see before him a kind of black hole-- a sexy and sublime black hole, into which he could deliver forth his greatest gifts. In Sheila, he saw an insatiable hunger for life.",
+      "zh": "对于圣诞老人这样一个如此热爱给予的人来说，他不禁觉得眼前出现了一个黑洞——一个性感而崇高的黑洞，他可以把自己最棒的礼物源源不断地送进去。在 Sheila 身上，他看到了对生活永不满足的渴望。"
+    },
+    {
+      "id": 345,
+      "start_sec": 3018,
+      "speaker": "Jonathan Goldstein",
+      "en": "With such a woman to give to, to give himself to, it would feel as though every day was Christmas.",
+      "zh": "有这样一个女人可以去给予，去奉献自己，感觉就像每一天都是圣诞节。"
+    },
+    {
+      "id": 346,
+      "start_sec": 3033,
+      "speaker": "Jonathan Goldstein",
+      "en": "When they had made plans for the following weekend, Glenda had asked if Santa could bring along a friend for Sheila. And so he showed up with Jingles. Anything to help a brother out, Jingles had said.",
+      "zh": "当他们约好下周末再聚时，Glenda 问圣诞老人能不能带个朋友来陪 Sheila。于是他带上了 Jingles。“只要能帮兄弟一把，什么都好说，”Jingles 当时这么说道。"
+    },
+    {
+      "id": 347,
+      "start_sec": 3045,
+      "speaker": "Jonathan Goldstein",
+      "en": "Strolling into Glenda's living room, Jingles did that thing where he jumped onto the couch while crossing his legs in midair. He landed right beside Sheila.",
+      "zh": "走进 Glenda 的客厅，Jingles 来了这么一招：他跳上沙发，同时在半空中翘起二郎腿。他正好落在 Sheila 旁边。"
+    },
+    {
+      "id": 348,
+      "start_sec": 3055,
+      "speaker": "Jonathan Goldstein",
+      "en": "You are just too cute for words, exclaimed Sheila. Try anyways, said Jingles, snipping the tip of his cigar. It was the length of his forearm.",
+      "zh": "“你简直可爱到没法用语言形容，”Sheila 惊呼道。“那也试试看嘛，”Jingles 说着，剪掉了雪茄的头。那根雪茄有他的前臂那么长。"
+    },
+    {
+      "id": 349,
+      "start_sec": 3066,
+      "speaker": "Jonathan Goldstein",
+      "en": "I'd prefer to keep the house smoke free, said Glenda. More like fun free, said Sheila. Say, what do you call people who live around here, anyway?",
+      "zh": "“我更希望屋里保持无烟环境，”Glenda 说。“我看是无趣环境吧，”Sheila 说，“对了，你们管住在这儿附近的人叫什么来着？”"
+    },
+    {
+      "id": 350,
+      "start_sec": 3076,
+      "speaker": "Jonathan Goldstein",
+      "en": "North Pollacks? We call ourselves Cold Poles, said Jingles. Ever put your tongue on a cold pole, honey?",
+      "zh": "“北极佬吗？”“我们叫自己‘冷杆子’，”Jingles 说，“你把舌头舔过冰冷的铁杆子吗，甜心？”"
+    },
+    {
+      "id": 351,
+      "start_sec": 3084,
+      "speaker": "Jonathan Goldstein",
+      "en": "Tends to get stuck there. Sheila slapped him on the head. Dork, she said, laughing.",
+      "zh": "“很容易粘在上面的。”Sheila 拍了一下他的头。“呆子，”她笑着说。"
+    },
+    {
+      "id": 352,
+      "start_sec": 3090,
+      "speaker": "Jonathan Goldstein",
+      "en": "Sheila and Jingles had a million things to talk about. All the while, Glenda and Santa just sort of sat there, smiling awkwardly and watching the snow fall. It's an uninhabitable wasteland, Santa heard Sheila say.",
+      "zh": "Sheila 和 Jingles 有说不完的话。自始至终，Glenda 和圣诞老人就只是坐在那里，尴尬地笑着，看着窗外飘雪。“这简直是不适合人类居住的荒原，”圣诞老人听见 Sheila 说。"
+    },
+    {
+      "id": 353,
+      "start_sec": 3104,
+      "speaker": "Jonathan Goldstein",
+      "en": "Tampa sounds awesome, said Jingles. If only I could convince El Jefe over there to move the operation south.",
+      "zh": "“坦帕听起来棒极了，”Jingles 说，“要是我能说服那边的老大把业务搬到南方去就好了。”"
+    },
+    {
+      "id": 354,
+      "start_sec": 3112,
+      "speaker": "Jonathan Goldstein",
+      "en": "Jingles looked over at Santa and, seeing his bro struggling with his date, decided to kick things into gear. Come on, y'all, said the elf, addressing the group. Gather around for a little spin 'o the bottle.",
+      "zh": "Jingles 看了一眼圣诞老人，见他的好兄弟在约会上陷入僵局，决定把气氛推向高潮。“来吧，各位，”小精灵对着大家说道，“围过来玩会儿转酒瓶吧。”"
+    },
+    {
+      "id": 355,
+      "start_sec": 3125,
+      "speaker": "Jonathan Goldstein",
+      "en": "I've got just the one, said Sheila, downing the last of the red wine straight from the bottle. Spin the what? asked Glenda. Sheila rolled her eyes, placed the bottle down on the carpet, and spun.",
+      "zh": "“我这儿正好有一个，”Sheila 说着，直接对着瓶口喝完了最后一点红酒。“转什么？”Glenda 问。Sheila 翻了个白眼，把酒瓶放在地毯上，转了起来。"
+    },
+    {
+      "id": 356,
+      "start_sec": 3140,
+      "speaker": "Jonathan Goldstein",
+      "en": "Santa watched the bottle spin with an anxiety that bordered on mania. What if the bottle dictated that he was to kiss Sheila? He would almost certainly die.",
+      "zh": "圣诞老人看着酒瓶旋转，心里焦虑得近乎狂躁。如果酒瓶指明他要亲吻 Sheila 怎么办？他几乎肯定会当场死掉。"
+    },
+    {
+      "id": 357,
+      "start_sec": 3150,
+      "speaker": "Jonathan Goldstein",
+      "en": "But he did not have to ponder such a kiss for very long. For soon, the bottle slowed to a halt, pointing directly at Jingles. And when Sheila licked her lips and leaned her face downward, Jingles grabbed her head in his small hands and planted his tiny mouth on hers.",
+      "zh": "但他并没有为此纠结太久。因为很快，酒瓶慢了下来，停下时正对着 Jingles。当 Sheila 舔了舔嘴唇、把脸凑下来时，Jingles 用他小小的双手捧住她的头，把小嘴印在了她的嘴唇上。"
+    },
+    {
+      "id": 358,
+      "start_sec": 3170,
+      "speaker": "Jonathan Goldstein",
+      "en": "Santa felt the chimney fire in his chest snuff out.",
+      "zh": "圣诞老人觉得胸膛里烟囱的火熄灭了。"
+    },
+    {
+      "id": 359,
+      "start_sec": 3175,
+      "speaker": "Jonathan Goldstein",
+      "en": "He and Glenda watched them kiss. Then, after a while, they watched the snow fall. Then they went back to watching them kiss. Eventually, Jingles led Sheila into the vestibule, where he said he wanted to show her the secret to getting the tips of his shoes so curly.",
+      "zh": "他和 Glenda 看着他们接吻。过了一会儿，他们又去看雪花飘落。接着他们又回去看他们接吻。最后，Jingles 把 Sheila 领进了门厅，说他想给她展示一下把鞋子尖弄得这么卷的秘诀。"
+    },
+    {
+      "id": 360,
+      "start_sec": 3199,
+      "speaker": "Jonathan Goldstein",
+      "en": "Left alone and at somewhat of a loss, Glenda got up and fished around in a cabinet drawer beside the couch. Santa thought she might be looking for a game of some sort. But then she said, I have something for you.",
+      "zh": "屋里只剩下他们俩，有些不知所措，Glenda 站起身，在沙发旁的柜子抽屉里翻找起来。圣诞老人以为她可能在找某种游戏。但接着她说：“我有样东西要送给你。”"
+    },
+    {
+      "id": 361,
+      "start_sec": 3213,
+      "speaker": "Jonathan Goldstein",
+      "en": "She held out a glistening package. No way, José, Santa said. I'm the gift giver around here.",
+      "zh": "她递出一个闪闪发光的包裹。“绝对不行，José，”圣诞老人说，“这里送礼物的人是我。”"
+    },
+    {
+      "id": 362,
+      "start_sec": 3221,
+      "speaker": "Jonathan Goldstein",
+      "en": "And it's not even Christmas yet.",
+      "zh": "“而且现在甚至都还没到圣诞节呢。”"
+    },
+    {
+      "id": 363,
+      "start_sec": 3223,
+      "speaker": "Jonathan Goldstein",
+      "en": "Santa was about to really kick up a fuss. But then, as a downright witchy look fell across Glenda's face, he trailed off. It's nothing that big, she insisted, thrusting the present at his chest.",
+      "zh": "圣诞老人正准备大闹一场。但就在这时，Glenda 脸上露出一种十足女巫般的神情，他的话戛然而止。“没什么大不了的，”她坚持道，把礼物塞到他胸前。"
+    },
+    {
+      "id": 364,
+      "start_sec": 3236,
+      "speaker": "Jonathan Goldstein",
+      "en": "Besides, it was fun trying to find the perfect something for you. And then to actually find it-- there's no greater feeling in the world. But look who I'm telling this to.",
+      "zh": "“再说了，试着为你寻找一份完美礼物的过程很有趣。而真正找到它的那一刻——世上没有比这更棒的感觉了。不过你看我在跟谁说这些呢。”"
+    },
+    {
+      "id": 365,
+      "start_sec": 3248,
+      "speaker": "Jonathan Goldstein",
+      "en": "Hearing her words and seeing the look of excitement on her face, Santa had a puzzling thought. Perhaps he'd somehow misjudged things. Perhaps he'd somehow gotten it wrong.",
+      "zh": "听着她的话，看着她脸上兴奋的神情，圣诞老人有了一个令人困惑的想法。也许他一直以来的判断都错了。也许他一直都搞错了。"
+    },
+    {
+      "id": 366,
+      "start_sec": 3260,
+      "speaker": "Jonathan Goldstein",
+      "en": "By refusing the gifts people wished to bestow on him, he'd consistently failed to give the experience of giving. He'd hogged that particular pleasure all to himself. And so he took the package.",
+      "zh": "通过拒绝别人想送给他的礼物，他一直在剥夺别人体验给予的机会。他把那种独特的快乐全盘霸占了。于是他接过了那个包裹。"
+    },
+    {
+      "id": 367,
+      "start_sec": 3274,
+      "speaker": "Jonathan Goldstein",
+      "en": "It was flat and square. Tearing the wrapping paper open, he saw it was a record-- Rockin' Christmas Party Songs, Volume 1.",
+      "zh": "它扁扁的，呈正方形。撕开包装纸，他看到那是一张唱片——《Rockin' Christmas Party Songs, Volume 1》。"
+    },
+    {
+      "id": 368,
+      "start_sec": 3285,
+      "speaker": "Jonathan Goldstein",
+      "en": "He absolutely hated it, not just because the thought of listening to it made him feel like one of those old, white-haired hippies who had to make everything from getting their prostate checked to celebrating Christmas not just a good time, but a rockin' good time.",
+      "zh": "他简直讨厌透了，不仅仅是因为一想到要听它，就让他觉得自己像那些白发苍苍的老嬉皮士——无论做什么，从检查前列腺到庆祝圣诞节，都非得弄得不只是“开心”，而必须是“摇滚开心”。"
+    },
+    {
+      "id": 369,
+      "start_sec": 3300,
+      "speaker": "Jonathan Goldstein",
+      "en": "But it was also one of those gifts that said something about the recipient, something that was hard to swallow, like the gift of a back scratcher that says, you're alone in this world and must fend for yourself, or the gift of a warm house coat that says, your days of party dresses are over.",
+      "zh": "而且这也是那种会传达某种信息的礼物，某种让人难以咽下的信息，就像送你一个抓背挠痒器，是在说你在这世上孤苦伶仃，凡事只能靠自己；或者送你一件暖和的家居服，是在说你穿派对礼服的日子已经一去不复返了。"
+    },
+    {
+      "id": 370,
+      "start_sec": 3317,
+      "speaker": "Jonathan Goldstein",
+      "en": "The gift of a perfectly awful Christmas album being handed to you by a woman who liked you said, loud and clear, you must learn to compromise.",
+      "zh": "一个喜欢你的女人递给你一张糟糕透顶的圣诞专辑，是在响亮而清晰地告诉你：你必须学会妥协。"
+    },
+    {
+      "id": 371,
+      "start_sec": 3329,
+      "speaker": "Jonathan Goldstein",
+      "en": "For after all his years of giving, Santa knew better than anyone that we don't always receive what we want, nor even what we deserve. We receive what life brings us. And when it comes to life, we haven't a choice but to open our arms.",
+      "zh": "因为经历了这么多年送礼物的岁月，圣诞老人比任何人都清楚，我们并不总是能得到我们想要的，甚至也得不到我们应得的。我们得到的，是生活带给我们的东西。而面对生活，我们别无选择，只能张开双臂。"
+    },
+    {
+      "id": 372,
+      "start_sec": 3345,
+      "speaker": "Jonathan Goldstein",
+      "en": "I love it, said Santa, with a half smile. Unpeeling the plastic, they placed the album on the record player. Santa held out his arms, and Glenda entered his embrace.",
+      "zh": "“我很喜欢，”圣诞老人露出一丝微笑说道。撕开塑料包装，他们把唱片放上了留声机。圣诞老人张开双臂，Glenda 走进了他的怀抱。"
+    },
+    {
+      "id": 373,
+      "start_sec": 3358,
+      "speaker": "Jonathan Goldstein",
+      "en": "And together, they danced about the room as Chuck Berry belted out \"Run, Rudolph, Run.\" And it was almost enough to drown out the sounds in the vestibule.",
+      "zh": "他们一起在房间里翩翩起舞，耳边是 Chuck Berry 高唱着《Run, Rudolph, Run》。这歌声几乎足以盖过门厅里传来的动静。"
+    },
+    {
+      "id": 374,
+      "start_sec": 3366,
+      "speaker": "Jonathan Goldstein",
+      "en": "[MUSIC - \"RUN, RUDOLPH, RUN\" BY CHUCK BERRY]",
+      "zh": "[音乐 - Chuck Berry 的《Run, Rudolph, Run》]"
+    },
+    {
+      "id": 375,
+      "start_sec": 3380,
+      "speaker": "Ira Glass",
+      "en": "Jonathan Goldstein used to work here at our program and is now the host of the podcast Heavyweight, where he tells amazing true stories about people. I recommend it. You can hear it on Spotify or wherever you get your podcasts.",
+      "zh": "Jonathan Goldstein 曾在这里为我们节目工作，现在是播客《Heavyweight》的主持人，他在节目里讲述关于普通人的精彩真实故事。我强烈推荐。你可以在 Spotify 或任何你收听播客的平台上听到。"
+    },
+    {
+      "id": 376,
+      "start_sec": 3414,
+      "speaker": "Ira Glass",
+      "en": "Our program was produced today by Brian Reed and Jonathan Menjivar, with Alex Blumberg, Ben Calhoun, Sarah Koenig, Miki Meek, Lisa Pollak, Robyn Semien, Alissa Shipp, and Nancy Updike. Senior producer for today's program was Julie Snyder. Music help from Damien Graef and Rob Geddes.",
+      "zh": "今天的节目由 Brian Reed 和 Jonathan Menjivar 制作，Alex Blumberg、Ben Calhoun、Sarah Koenig、Miki Meek、Lisa Pollak、Robyn Semien、Alissa Shipp 和 Nancy Updike 参与制作。今天节目的资深制作人是 Julie Snyder。音乐协助由 Damien Graef 和 Rob Geddes 提供。"
+    },
+    {
+      "id": 377,
+      "start_sec": 3427,
+      "speaker": "Ira Glass",
+      "en": "Additional production help on this rerun from Noor Gill, Stowe Nelson, Beth Lake, and Matt Tierney.",
+      "zh": "本次重播的额外制作协助由 Noor Gill、Stowe Nelson、Beth Lake 和 Matt Tierney 提供。"
+    },
+    {
+      "id": 378,
+      "start_sec": 3431,
+      "speaker": "Ira Glass",
+      "en": "Special thanks today to Jon Ronson, Sarah Henderson, Michelle Harris, Richard Stewart, and [? Luke ?] [?",
+      "zh": "今天特别感谢 Jon Ronson、Sarah Henderson、Michelle Harris、Richard Stewart，以及 [? Luke ?] [?"
+    },
+    {
+      "id": 379,
+      "start_sec": 3436,
+      "speaker": "Ira Glass",
+      "en": "Teddy ?] at . Our website, thisamericanlife.org. This American Life is delivered to public radio stations by PRX, the Public Radio Exchange.",
+      "zh": "Teddy ?]。我们的网站是 thisamericanlife.org。《This American Life》由 PRX（Public Radio Exchange）向公共广播电台分发。"
+    },
+    {
+      "id": 380,
+      "start_sec": 3445,
+      "speaker": "Ira Glass",
+      "en": "Thanks, as always, to our program's co-founder, Mr. Torey Malatia, one of the most experienced programmers in public broadcasting. He knows the ingredients you need for any successful radio show. And of course, they are--",
+      "zh": "一如既往地感谢我们节目的联合创始人 Torey Malatia，他是公共广播界最有经验的节目策划人之一。他深知一档成功的广播节目需要哪些要素。当然，它们就是——"
+    },
+    {
+      "id": 381,
+      "start_sec": 3458,
+      "speaker": "Adam Mutchler",
+      "en": "Vegetables, a head of broccoli, and an onion, and one of the bones from the original Rudolph.",
+      "zh": "蔬菜、一颗西兰花、一个洋葱，还有一根初代 Rudolph 身上的骨头。"
+    },
+    {
+      "id": 382,
+      "start_sec": 3467,
+      "speaker": "Ira Glass",
+      "en": "I'm Ira Glass. Back next week with more stories of This American Life.",
+      "zh": "我是 Ira Glass。下周同一时间，我们继续带来《This American Life》的更多故事。"
+    },
+    {
+      "id": 383,
+      "start_sec": 3470,
+      "speaker": "Ira Glass",
+      "en": "[MUSIC - \"RUN, RUDOLPH, RUN\" BY CHUCK BERRY]",
+      "zh": "[音乐 - Chuck Berry 的《Run, Rudolph, Run》]"
+    }
+  ]
+}
