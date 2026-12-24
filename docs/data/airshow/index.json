@@ -2,7 +2,7 @@
   "schema_version": "3.0",
   "podcast_title": "The Air Show",
   "rss_url": "https://feeds.buzzsprout.com/2329718.rss",
-  "updated_at": "2026-12-21T10:56:05Z",
+  "updated_at": "2026-12-24T00:19:34Z",
   "episodes": [
     {
       "guid": "Buzzsprout-20252112",
@@ -336,6 +336,41 @@
       ],
       "highlights_count": 7,
       "transcript_count": 175
+    },
+    {
+      "guid": "Buzzsprout-19405512",
+      "title": "The Unique Hawaiian Interisland Market",
+      "pub_date": "2026-06-26T10:00:00Z",
+      "duration_sec": 2175,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/19405512-the-unique-hawaiian-interisland-market.mp3",
+      "file": "episodes/Buzzsprout-19405512.json",
+      "summary_zh": "本期节目由 Jon 和 Brett 深度剖析独特的夏威夷岛际航空市场。借由阿拉斯加航空候任总裁 Shane Tackett 透露拟用波音 737-800 替代夏威夷航空 717 机队的契机，两人回顾了岛际航空近百年演变：受地理阻隔，航空如同当地的“公共交通”。然而，本土直飞邻岛航线兴起以及 Costco、亚马逊普及，令最繁忙的檀香山至卡胡卢伊航线需求结构性下滑；梅萨航空旗下 go! 与西南航空先后入局引发价格战，重塑了竞争格局。在机队选择上，由于 GTF 和 LEAP 等新一代发动机不耐超短途高循环起降，业内已无适配新机型。阿拉斯加航空倾向用专属 737-800 机队搭配富余 CFM56-7B 发动机应对，但机型大型化、高频班次与高循环维修成本间的平衡仍是严峻挑战。",
+      "key_takeaways_zh": [
+        "夏威夷岛际航空因缺乏陆路交通替代而具备“公共交通”般的刚需属性，高频次航班是维持当地商旅与居民出行的生存底线。",
+        "过去三十年间，美国本土直飞邻岛航线增加、大型零售与电商下沉邻岛，叠加日本入境游低迷，导致岛际本地与中转客流出现不可逆的结构性缩水。",
+        "西南航空虽打破了夏威夷航空的独家垄断，但现已收缩至低频次竞争，目前岛际市场由阿拉斯加航空与西南航空两家“外来航司”主导，赢得当地居民信任至关重要。",
+        "新一代窄体机搭载的 GTF 与 LEAP 发动机侧重长航距节油，在平均航时仅 45 分钟的高循环短途飞行中热端部件损耗过快，并不适合岛际运营。",
+        "阿拉斯加航空拟以置换出的 737-800 组建专属岛际机队，本质上是一场依托耐用 CFM56-7B 发动机备件池的成本博弈，但仍面临机身更重、座位数增多及高循环维护等难题。"
+      ],
+      "highlights_count": 7,
+      "transcript_count": 198
+    },
+    {
+      "guid": "Buzzsprout-19365191",
+      "title": "Gossip, Hot Topics, and Jumpseats at IATA",
+      "pub_date": "2026-06-18T10:00:00Z",
+      "duration_sec": 1868,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/19365191-gossip-hot-topics-and-jumpseats-at-iata.mp3",
+      "file": "episodes/Buzzsprout-19365191.json",
+      "summary_zh": "本期节目中，刚从里约热内卢国际航协（IATA）年会归来的Brian和Jon向Brett复盘了航空业前沿动态与幕后传闻。商业层面，美国航司对高油价并不焦虑，受益于强劲需求、运力收缩与精神航空退出，行业集体提价约20%且需求坚挺；而欧洲航司广泛使用航油套期保值，令瑞安航空等保持低价优势。并购与人事方面，捷蓝航空因高负债难觅买家，阿拉斯加航空与美联航均表态暂缓整合；业内热议美航CEO Robert Isom的去留，并关注加拿大航空帅位花落Mark Nasr还是法荷航集团CEO Ben Smith。制造层面，夏威夷航空或用737-800替代717；Jon盛赞巴西航空工业公司独特的E-Jet混线总装工艺，并指出其重心在于扩产及推销KC-390，暂无新机型计划。",
+      "key_takeaways_zh": [
+        "美国航司因具备成熟应对剧本且受益于运力收缩与竞争减少，不仅未对高油价过度恐慌，反而实现了约20%的集体涨价且未引发明显的需求滑坡。",
+        "美欧航空市场因航油套期保值策略迥异而呈现票价分化：未套保的美国航司同步转嫁成本，而高比例套保的欧洲航司（如瑞安航空）则借低价优势扩大竞争胜果。",
+        "美国航空业新一轮并购整合陷入观望僵局，捷蓝航空因沉重债务难觅接盘方，阿拉斯加航空与美联航亦表态暂缓整合，业内焦点转向美航与加拿大航空的帅位更迭。",
+        "巴西航空工业公司凭借极高难度的E-Jet混线总装技术备受赞誉，但短期内暂无推出新机型的计划，而是全力聚焦E-Jet月产10架的爬坡目标及KC-390出口。"
+      ],
+      "highlights_count": 7,
+      "transcript_count": 164
     }
   ],
   "show_id": "airshow"

@@ -1,0 +1,1553 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19405512",
+  "title": "The Unique Hawaiian Interisland Market",
+  "pub_date": "2026-06-26T10:00:00Z",
+  "duration_sec": 2175,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19405512-the-unique-hawaiian-interisland-market.mp3",
+  "summary_zh": "本期节目由 Jon 和 Brett 深度剖析独特的夏威夷岛际航空市场。借由阿拉斯加航空候任总裁 Shane Tackett 透露拟用波音 737-800 替代夏威夷航空 717 机队的契机，两人回顾了岛际航空近百年演变：受地理阻隔，航空如同当地的“公共交通”。然而，本土直飞邻岛航线兴起以及 Costco、亚马逊普及，令最繁忙的檀香山至卡胡卢伊航线需求结构性下滑；梅萨航空旗下 go! 与西南航空先后入局引发价格战，重塑了竞争格局。在机队选择上，由于 GTF 和 LEAP 等新一代发动机不耐超短途高循环起降，业内已无适配新机型。阿拉斯加航空倾向用专属 737-800 机队搭配富余 CFM56-7B 发动机应对，但机型大型化、高频班次与高循环维修成本间的平衡仍是严峻挑战。",
+  "key_takeaways_zh": [
+    "夏威夷岛际航空因缺乏陆路交通替代而具备“公共交通”般的刚需属性，高频次航班是维持当地商旅与居民出行的生存底线。",
+    "过去三十年间，美国本土直飞邻岛航线增加、大型零售与电商下沉邻岛，叠加日本入境游低迷，导致岛际本地与中转客流出现不可逆的结构性缩水。",
+    "西南航空虽打破了夏威夷航空的独家垄断，但现已收缩至低频次竞争，目前岛际市场由阿拉斯加航空与西南航空两家“外来航司”主导，赢得当地居民信任至关重要。",
+    "新一代窄体机搭载的 GTF 与 LEAP 发动机侧重长航距节油，在平均航时仅 45 分钟的高循环短途飞行中热端部件损耗过快，并不适合岛际运营。",
+    "阿拉斯加航空拟以置换出的 737-800 组建专属岛际机队，本质上是一场依托耐用 CFM56-7B 发动机备件池的成本博弈，但仍面临机身更重、座位数增多及高循环维护等难题。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 31,
+      "title_zh": "737拟接替717执飞岛际",
+      "summary_zh": "阿拉斯加航空候任总裁 Shane Tackett 在里约国际航协年会期间向 Jon 透露，波音 737-800 是替代夏威夷航空老旧 717 机队的最可能方案。这一表态引出了两位主播对夏威夷岛际市场百年演变及机队选型难题的深度探讨。",
+      "quote_en": "Alaska's newly crowned president, Shane Tackett, said the Boeing 737-800 is the likely replacement for the 717 on interisland flying."
+    },
+    {
+      "start_sec": 114,
+      "title_zh": "百年岛际史：空中公交系统",
+      "summary_zh": "自 1929 年首次岛际通航以来，因岛屿间无法通车且海运受风浪制约，航空成为夏威夷不可或缺的基础设施。自 1949 年起，夏威夷航空（DC-9）与阿罗哈航空（737）维持了逾半个世纪的双寡头格局，1985 年竞争白热化时仅檀香山至卡胡卢伊一条航线日均往返便超百班。",
+      "quote_en": "Cars and buses are not an option here. Aviation is essential infrastructure for Hawaii."
+    },
+    {
+      "start_sec": 563,
+      "title_zh": "直飞与电商改写岛际需求",
+      "summary_zh": "1990 年代波音 757 开通美国本土直飞邻岛航线，大幅分流了经檀香山中转的客流。同时，Costco、Target 进驻各主要岛屿以及亚马逊 Prime 普及，让邻岛居民不必再飞往檀香山购物，檀香山至卡胡卢伊本地 O&D 客流从 2000 年的日均单向 3,200 余人骤降至 2025 年的 2,100 余人。",
+      "quote_en": "Shopping in Honolulu became less of a lifeline. We didn't even talk about Amazon Prime."
+    },
+    {
+      "start_sec": 753,
+      "title_zh": "梅萨搅局与阿罗哈陨落",
+      "summary_zh": "9/11 后夏威夷航空与阿罗哈航空双双破产重整，梅萨航空集团借尽职调查之名获取内部财务数据后，于 2006 年另起炉灶创办廉航 go!，将檀香山至卡胡卢伊平均票价从 56 美元砸至 35 美元。这场价格战直接导致阿罗哈航空在 2008 年倒闭，也让夏威夷民众对外来航司充满戒心。",
+      "quote_en": "This ended up being the death knell for Aloha. It filed for bankruptcy protection again in March 2008 and then it shut down a few days after that."
+    },
+    {
+      "start_sec": 1050,
+      "title_zh": "西南入局与外来双寡头",
+      "summary_zh": "西南航空为获取檀香山登机口于 2019 年进军岛际市场，一度将平均票价从 71 美元拉低至 47 美元，但在运力承压后于去年夏天将檀香山至卡胡卢伊缩减至日均 8 班。如今夏威夷航空仍维持日均 19 班的主导地位，但随着阿拉斯加航空完成收购，岛际市场首次由两家外来航司掌控。",
+      "quote_en": "Now Alaska's bought Hawaiian, so we have two outsiders. And Alaska has bent over backwards to make sure that the locals, the kamaʻāina as they call them, realize that this is still their airline."
+    },
+    {
+      "start_sec": 1318,
+      "title_zh": "专属737机队与高循环考验",
+      "summary_zh": "脱胎于 DC-9 的波音 717 具备 128 座紧凑布局与耐高频起降的 BR715 发动机，堪称岛际绝配，但已停产二十年。不同于西南航空通过本土长途航线轮换 737 以平摊起降循环，阿拉斯加航空计划打造涂装为夏威夷航空的专属 737-800 岛际机队，高强度循环下的结构疲劳与维护方案引人关注。",
+      "quote_en": "Alaska really sees these as a dedicated fleet. You know, Shane used the word 'dedicated' here for interisland operations."
+    },
+    {
+      "start_sec": 1800,
+      "title_zh": "为何新一代发动机不适配",
+      "summary_zh": "阿拉斯加航空押注 737-800 的核心在于发动机：随着 200 余架 MAX 交付，退役 737-800 留下的耐用 CFM56-7B 备件池可应对日均 7 至 10 个循环的严酷消耗。反观 A220-100 与 E195-E2 所用的普惠 GTF 及 LEAP 发动机，在平均航时仅 45 分钟的超短途高频起降中热端部件极易提前报废，当下业内已无人制造专为短途高循环优化的机型与发动机。",
+      "quote_en": "If you've got an exquisite next-generation engine that burns 20% less fuel, you want to save those cycles for much longer stages. These are not interisland engines."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "duopoly",
+      "meaning_zh": "双寡头垄断",
+      "note_zh": "经济学与航空商业常用词，指市场长期由两家企业主导并维持相对稳定的竞争格局，如夏威夷航空与阿罗哈航空维持逾半世纪的岛际格局。",
+      "start_sec": 191
+    },
+    {
+      "term": "high-cycle",
+      "meaning_zh": "高循环（高频次起降）",
+      "note_zh": "航空工程与机务术语，飞机每次起降与客舱增压计为一个循环（cycle），超短途高频运营会显著加速机体疲劳和发动机磨损。",
+      "start_sec": 256
+    },
+    {
+      "term": "island hopping",
+      "meaning_zh": "跳岛游",
+      "note_zh": "旅游业地道表达，指游客在单次假期内接连游览多个岛屿的行程安排，过去曾是夏威夷岛际航线的重要旅游客源。",
+      "start_sec": 442
+    },
+    {
+      "term": "upgauge",
+      "meaning_zh": "机型大型化（换大机型）",
+      "note_zh": "航空网络规划术语，指用座位数更多的机型替代小机型以摊薄单位成本，但在极度看重班次密度的岛际市场很难轻易减频换大机。",
+      "start_sec": 613
+    },
+    {
+      "term": "death knell",
+      "meaning_zh": "丧钟 / 致命一击",
+      "note_zh": "英语习语，原指宣告死亡的钟声，节目中比喻梅萨航空旗下 go! 掀起的低价战彻底终结了阿罗哈航空的命运。",
+      "start_sec": 830
+    },
+    {
+      "term": "four-letter word",
+      "meaning_zh": "脏话 / 令人厌恶的禁忌词",
+      "note_zh": "英语巧妙双关，英文粗口多由四个字母组成，而梅萨航空的英文名 Mesa 恰好也是四个字母，暗讽其在夏威夷当地臭名昭著。",
+      "start_sec": 854
+    },
+    {
+      "term": "kamaʻāina",
+      "meaning_zh": "夏威夷当地居民",
+      "note_zh": "夏威夷语词汇，字面意为“土地之子”，外来航司在夏威夷运营时常使用该词以拉近与本土社区的心理距离。",
+      "start_sec": 1247
+    },
+    {
+      "term": "amended type certificate",
+      "meaning_zh": "型号合格证修正案",
+      "note_zh": "适航取证专业术语，指主机厂在既有已取证机型基础上衍生改型并沿用原证（如波音 717 沿袭自早年道格拉斯 DC-9 的型号合格证）。",
+      "start_sec": 1331
+    },
+    {
+      "term": "hot section",
+      "meaning_zh": "发动机热端部件",
+      "note_zh": "航空发动机核心术语，涵盖燃烧室及高压涡轮等高温区，新一代高涵道比发动机在短途高频起降中热端部件极易提前老化。",
+      "start_sec": 1963
+    },
+    {
+      "term": "block time",
+      "meaning_zh": "轮挡时间（航段计划总耗时）",
+      "note_zh": "航空运行指标，指飞机自起飞港撤除轮挡滑出至落地港挡上轮挡的全程耗时，夏威夷航空 717 机队平均轮挡时间仅 45 分钟。",
+      "start_sec": 2037
+    }
+  ],
+  "references": [
+    {
+      "title": "The Air Current",
+      "creator": "Jon Ostrower",
+      "category": "media",
+      "note_zh": "Jon 在该航空专业媒体上详尽报道了阿拉斯加航空候任总裁 Shane Tackett 关于以波音 737-800 替换 717 的专访，并援引同事 Howard Slutsken 在空客 A220 活动上的一线采访。",
+      "start_sec": 31,
+      "links": []
+    },
+    {
+      "title": "Cranky Flier",
+      "creator": "Brett Snyder",
+      "category": "media",
+      "note_zh": "Brett 本周在该航空博客上连发多篇文章探讨夏威夷岛际市场，并附图表直观展示了西南航空如何在岛际与美国本土航线间轮换调配 737 机队。",
+      "start_sec": 82,
+      "links": []
+    },
+    {
+      "title": "Cirium",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "航空数据平台，Brett 引用其 2000 年 O&D 真实客流数据指出，檀香山至卡胡卢伊曾以日均单向逾 3,200 人稳居全美第一大本地航空市场。",
+      "start_sec": 286,
+      "links": []
+    },
+    {
+      "title": "Airways",
+      "creator": "Airways Magazine",
+      "category": "media",
+      "note_zh": "航空纸质杂志，Jon 查阅自己收藏的 1999 与 2000 年旧刊，还原了当年夏威夷航空将 717 与 DC-9-51 从长滩跨海调机回檀香山时拆座椅加装客舱油箱的细节。",
+      "start_sec": 1518,
+      "links": []
+    },
+    {
+      "title": "Diio",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "航空排班时刻数据库，Jon 通过该平台对比了大韩航空 A220 与夏威夷航空 717 的最短及加权平均轮挡时间，印证岛际飞行的极端短途特征。",
+      "start_sec": 2016,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是 Jon Ostrower，《The Air Current》主编。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky. Brian is out today, so Jon, let's talk about Paradise.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》作者。欢迎收听《The Air Show》，这是一档探讨航空商业世界的播客。Brian 今天不在，所以 Jon，我们来聊聊《天堂》（Paradise）吧。"
+    },
+    {
+      "id": 3,
+      "start_sec": 16,
+      "speaker": "Jon Ostrower",
+      "en": "Okay. What—isn't that like a TV show or something?",
+      "zh": "好啊。那不是一部电视剧什么的吗？"
+    },
+    {
+      "id": 4,
+      "start_sec": 19,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, it's pretty good. I don't know, I'm not into it the way I was in the first season, but I am not getting into digressions this week. We have a lot to talk about, and what I mean is Hawaii.",
+      "zh": "是的，还不错。不过我没第一季那么沉迷了，但本周我不跑题了。我们有很多要聊的，我说的其实是夏威夷。"
+    },
+    {
+      "id": 5,
+      "start_sec": 29,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, let's do it. What do you want to talk about?",
+      "zh": "好，开始吧。你想聊什么？"
+    },
+    {
+      "id": 6,
+      "start_sec": 31,
+      "speaker": "Brett Snyder",
+      "en": "Well, you mentioned it here on the last episode of The Air Show, and you wrote it up in more detail on The Air Current, that Alaska's newly crowned president, Shane Tackett, said the Boeing 737-800 is the likely replacement for the 717 on interisland flying.",
+      "zh": "嗯，你在上一期《The Air Show》里提过，也在《The Air Current》上写得更详细：阿拉斯加航空新上任的总裁 Shane Tackett 表示，波音 737-800 很可能是岛间航线上 717 的替代机型。"
+    },
+    {
+      "id": 7,
+      "start_sec": 47,
+      "speaker": "Jon Ostrower",
+      "en": "Yes, I did. And that actually came out of a wide-ranging conversation I had with him at the IATA AGM in Rio. At first glance, I thought it might be hard to fill an entire episode based on interisland ops, but the more I thought about it, I realized how hard it's going to be to keep this episode to just 30 minutes.",
+      "zh": "是的，我确实写了。这其实源自我在里约国际航协（IATA）年会上和他进行的一次广泛对话。乍一看，我以为光靠岛间运营很难撑满一整期节目，但越想越觉得，要把这期节目控制在 30 分钟以内反而很难。"
+    },
+    {
+      "id": 8,
+      "start_sec": 64,
+      "speaker": "Jon Ostrower",
+      "en": "This is a market and an airplane—specifically the 717—that we are both equally fascinated by for lots of different reasons. These are short and incredibly scenic flights in a beautiful part of the world that have historically been flown by everything from small Cessnas all the way to widebodies. It is a cool market.",
+      "zh": "这是一个市场，也是一款飞机——具体来说是 717——我们俩出于各种原因都同样着迷。这些是在世界美景中的短途、风景绝佳的航班，历史上从小型塞斯纳一直到宽体机都飞过。这是一个非常酷的市场。"
+    },
+    {
+      "id": 9,
+      "start_sec": 82,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, but even if it wasn't, I think you'd be surprised how easily I can fill half an hour. But anyway, yes, your story sent me down a rabbit hole, and I've already written a couple of posts on Cranky Flier this week talking about different aspects of the market.",
+      "zh": "是啊，就算不是这样，你也会惊讶于我多容易就能聊满半小时。不过无论如何，你的报道让我钻进了一个深坑，我这周已经在《Cranky Flier》上写了好几篇文章，讨论这个市场的不同方面。"
+    },
+    {
+      "id": 10,
+      "start_sec": 98,
+      "speaker": "Brett Snyder",
+      "en": "And then I started digging further and further into the market in general, going back in time. Point is, today, let's talk about why that market is so unique and what that means for Hawaiian's fleet choice.",
+      "zh": "然后我开始越挖越深，追溯这个市场的历史。重点是，今天我们来聊聊为什么这个市场如此独特，以及这对夏威夷航空的机队选择意味着什么。"
+    },
+    {
+      "id": 11,
+      "start_sec": 111,
+      "speaker": "Jon Ostrower",
+      "en": "I love when we have a wind-up like this. Bring on the history lesson.",
+      "zh": "我最喜欢这种铺垫了。来吧，上历史课。"
+    },
+    {
+      "id": 12,
+      "start_sec": 114,
+      "speaker": "Brett Snyder",
+      "en": "The year was 1929. Less than a month after the stock market crash to kick off the Great Depression, little Inter-Island Airways sent a Sikorsky S-38 from Honolulu to Hilo with stops along the way.",
+      "zh": "那是在 1929 年。在股市崩盘、拉开大萧条序幕不到一个月后，小型的岛间航空（Inter-Island Airways）派出一架西科斯基 S-38 从檀香山飞往希洛，沿途经停。"
+    },
+    {
+      "id": 13,
+      "start_sec": 130,
+      "speaker": "Brett Snyder",
+      "en": "This was the first interisland flight, and it was revolutionary because there were no cars driving between islands, and boat travel was slow and challenging with high seas and storms being a somewhat regular occurrence. The airplane changed everything.",
+      "zh": "这是首次岛间航班，极具革命性，因为岛与岛之间没有汽车可以通行，而乘船缓慢又充满挑战，大浪和风暴几乎是家常便饭。飞机改变了一切。"
+    },
+    {
+      "id": 14,
+      "start_sec": 146,
+      "speaker": "Jon Ostrower",
+      "en": "Well, number one, 100 years later, there are still no cars driving between islands.",
+      "zh": "嗯，首先，100 年过去了，岛与岛之间依然没有汽车通行。"
+    },
+    {
+      "id": 15,
+      "start_sec": 150,
+      "speaker": "Brett Snyder",
+      "en": "This is true. This is true.",
+      "zh": "确实如此，确实如此。"
+    },
+    {
+      "id": 16,
+      "start_sec": 153,
+      "speaker": "Jon Ostrower",
+      "en": "That's an infrastructure project waiting to happen. But in all seriousness, this is definitely why interisland travel is so different from anywhere else. There are parts of the world where geography just will not let you do things, and an airplane is essential.",
+      "zh": "那可是个有待开工的基建项目。但说正经的，这绝对是岛间出行与其他地方如此不同的原因。世界上有些地方的地理条件就是不允许你走陆路，飞机是必不可少的。"
+    },
+    {
+      "id": 17,
+      "start_sec": 166,
+      "speaker": "Jon Ostrower",
+      "en": "Cars and buses are not an option here. Aviation is essential infrastructure for Hawaii. But can we fast-forward a little bit, maybe?",
+      "zh": "这里没有汽车和公交车可选。航空是夏威夷必不可少的基础设施。不过我们能不能稍微快进一点？"
+    },
+    {
+      "id": 18,
+      "start_sec": 174,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, okay. All right, so in 1930... Just kidding, just kidding. So Inter-Island Airways became Hawaiian Airlines, and up through World War II, this was the only way to fly between the islands. Then in 1949, competitor Trans-Pacific Airlines took to the skies as well.",
+      "zh": "好吧。那么在 1930 年……开个玩笑，开个玩笑。岛间航空后来变成了夏威夷航空，直到二战期间，这都是岛间飞行的唯一方式。然后在 1949 年，竞争对手泛太平洋航空（Trans-Pacific Airlines）也升空运营了。"
+    },
+    {
+      "id": 19,
+      "start_sec": 191,
+      "speaker": "Brett Snyder",
+      "en": "From then and for more than 50 years, Hawaiian and Aloha—which, that's what Trans-Pacific became in 1958—lived in a duopoly market to serve as the state's lifeline connecting all the islands.",
+      "zh": "从那时起长达 50 多年的时间里，夏威夷航空和阿罗哈航空（即泛太平洋航空在 1958 年的更名）处于双寡头市场，作为连接所有岛屿的州内生命线。"
+    },
+    {
+      "id": 20,
+      "start_sec": 204,
+      "speaker": "Jon Ostrower",
+      "en": "But like, there were other competitors, right?",
+      "zh": "但当时也有其他竞争对手，对吧？"
+    },
+    {
+      "id": 21,
+      "start_sec": 206,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, there were, but they were generally small and they never had staying power no matter what. I remember flying a Japanese-built NAMC YS-11 in the 1980s on Mid Pacific Air, so that's a moment in time.",
+      "zh": "是的，有是有，但它们通常规模很小，无论如何都无法长久维持。我记得 1980 年代在中太平洋航空（Mid Pacific Air）坐过日本制造的 NAMC YS-11，那真是一段历史记忆。"
+    },
+    {
+      "id": 22,
+      "start_sec": 220,
+      "speaker": "Jon Ostrower",
+      "en": "That is, by the way, on your 'I flew it' bingo card, that is an excellent, excellent one.",
+      "zh": "顺便说一句，在你的“我坐过的机型”打卡清单上，这绝对是一个非常非常棒的记录。"
+    },
+    {
+      "id": 23,
+      "start_sec": 226,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that is a tough one to get. But Mid Pacific Air didn't last, it was just a few years, and there have been others—Mahalo, I think Discovery maybe, I don't remember all of them.",
+      "zh": "是啊，那可不好打卡。但中太平洋航空没能撑下去，只运营了几年，后来还有其他的——比如 Mahalo，我想还有 Discovery 吧，我记不全了。"
+    },
+    {
+      "id": 24,
+      "start_sec": 240,
+      "speaker": "Brett Snyder",
+      "en": "But the reality is that from about 1970 through the end of the century, Aloha flew 737s, Hawaiian flew DC-9s, connected all the big islands to each other, and they provided each other with generally respectful and stable competition in the market.",
+      "zh": "但现实是，从大约 1970 年直到世纪末，阿罗哈航空飞 737，夏威夷航空飞 DC-9，把所有大岛彼此连接起来，在市场上保持着大体上相互尊重且稳定的竞争。"
+    },
+    {
+      "id": 25,
+      "start_sec": 256,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, absolute mainstays on those routes. These are excellent aircraft for those short-hop, high-cycle operations. I would just say the older versions of the 737 and the DC-9 are excellent for this.",
+      "zh": "是的，绝对是这些航线的中流砥柱。对于这种短途、高循环次数的运行来说，它们是非常优秀的飞机。我只想说，老款 737 和 DC-9 在这方面非常出色。"
+    },
+    {
+      "id": 26,
+      "start_sec": 269,
+      "speaker": "Brett Snyder",
+      "en": "This was sort of the status quo continuing this duopoly. But the markets themselves actually shifted a fair bit during this time. And from now and through the end of the episode, I'm just going to use the busiest interisland market to make my points, and that is Honolulu to Kahului on Maui.",
+      "zh": "这就是延续这种双寡头格局的现状。但在此期间，市场本身实际上发生了不小的变化。从现在到节目结束，我就用最繁忙的岛间航线来说明我的观点，那就是檀香山飞往毛伊岛卡胡卢伊。"
+    },
+    {
+      "id": 27,
+      "start_sec": 286,
+      "speaker": "Brett Snyder",
+      "en": "So this isn't just the biggest interisland market, but it's one of the biggest globally. If you look at 2000 O&D data for the full year in Cirium, Honolulu to Kahului was the largest",
+      "zh": "所以这不仅是最大的岛间市场，也是全球最大的航线市场之一。如果你看睿思誉（Cirium）2000 年全年的始发地与目的地真实客流（O&D）数据，檀香山到卡胡卢伊是最大的……"
+    },
+    {
+      "id": 28,
+      "start_sec": 299,
+      "speaker": "Brett Snyder",
+      "en": "market in the US, local market, with more than 3,200 people flying each way every day. Number two was Vegas to LA at over 2,600, so it wasn't even close.",
+      "zh": "美国本地市场。每天双向有超过 3200 人次飞行。排第二的是拉斯维加斯到洛杉矶，每天超过 2600 人次，所以差距非常明显。"
+    },
+    {
+      "id": 29,
+      "start_sec": 311,
+      "speaker": "Jon Ostrower",
+      "en": "That's amazing.",
+      "zh": "太惊人了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 312,
+      "speaker": "Brett Snyder",
+      "en": "So what I did, I went in to use the app from our newest sponsor, SkyGo, which has OAG schedules going back to 1980.",
+      "zh": "于是我用了一下我们最新赞助商 SkyGo 的应用程序，里面有追溯到 1980 年的 OAG 时刻表数据。"
+    },
+    {
+      "id": 31,
+      "start_sec": 320,
+      "speaker": "Jon Ostrower",
+      "en": "Ooh.",
+      "zh": "哇哦。"
+    },
+    {
+      "id": 32,
+      "start_sec": 321,
+      "speaker": "Brett Snyder",
+      "en": "In 1980, Hawaiian had a little over 20 daily departures on the DC-9. Aloha had a little over 16 on the 737-200. There were a couple other little stragglers with Cessnas doing a couple of flights, but not much.",
+      "zh": "1980 年，夏威夷航空每天用 DC-9 执飞 20 多班。阿罗哈航空每天用 737-200 执飞 16 班多一点。还有一两家小航司用塞斯纳飞几班，但数量不多。"
+    },
+    {
+      "id": 33,
+      "start_sec": 337,
+      "speaker": "Jon Ostrower",
+      "en": "That seems like a lot of flights though. That's a heavy rotation.",
+      "zh": "不过这听起来航班已经很多了。这排班密度相当高啊。"
+    },
+    {
+      "id": 34,
+      "start_sec": 341,
+      "speaker": "Brett Snyder",
+      "en": "You might think so, but then I looked at 1985.",
+      "zh": "你可能会这么想，但我接着查了 1985 年的数据。"
+    },
+    {
+      "id": 35,
+      "start_sec": 344,
+      "speaker": "Jon Ostrower",
+      "en": "Hmm.",
+      "zh": "嗯。"
+    },
+    {
+      "id": 36,
+      "start_sec": 345,
+      "speaker": "Brett Snyder",
+      "en": "Oh my. So Hawaiian and Aloha were up to about 39 and 36 flights daily, respectively. On top of that, this is when Mid Pacific was in the market, had more than 40 daily on the smaller airplanes.",
+      "zh": "天哪。夏威夷航空和阿罗哈航空分别增加到了每天约 39 班和 36 班。除此之外，当时中太平洋航空也在市场上，用小型飞机每天飞 40 多班。"
+    },
+    {
+      "id": 37,
+      "start_sec": 358,
+      "speaker": "Brett Snyder",
+      "en": "And there were still a handful of little guys for some reason that thought it was a good idea to fly it. But yeah.",
+      "zh": "而且不知为何，还有几家小公司觉得飞这条线是个好主意。总之就是这样。"
+    },
+    {
+      "id": 38,
+      "start_sec": 364,
+      "speaker": "Jon Ostrower",
+      "en": "That's extraordinary. That's an unbelievable number of flights.",
+      "zh": "太不可思议了。这航班数量简直令人难以置信。"
+    },
+    {
+      "id": 39,
+      "start_sec": 368,
+      "speaker": "Brett Snyder",
+      "en": "It is, but the market couldn't sustain that. That was just competitive pressure, right? Like, yes, you need to fly frequently. There are no cars. You have to operate multiple flights per hour. It's almost like a city transit style system.",
+      "zh": "确实如此，但市场无法长期维持这种规模。那只是竞争压力所致，对吧？没错，你确实需要高频飞行，因为岛间没法开车。你必须每小时运营多班，这几乎就像城市公交系统一样。"
+    },
+    {
+      "id": 40,
+      "start_sec": 385,
+      "speaker": "Brett Snyder",
+      "en": "But this was way too much capacity. This was nuts. So, you know, eventually, it thinned out again when Mid Pacific Air went away. But there were still a lot of flights in this market.",
+      "zh": "但这运力实在太过了，简直疯狂。所以后来中太平洋航空退出后，运力又降了下来。但这个市场上依然有很多航班。"
+    },
+    {
+      "id": 41,
+      "start_sec": 396,
+      "speaker": "Jon Ostrower",
+      "en": "But like this wasn't just about the local market, right? Like there were like football teams that needed to get to other islands to play a game, or people had to fly to the big city in Honolulu for shopping and doctor's appointments, but there's a significant amount of tourism.",
+      "zh": "但这不仅仅是本地市场的问题，对吧？比如有橄榄球队需要去其他岛打比赛，或者人们得飞到檀香山这个大城市购物、看医生，但同时也有相当可观的旅游客流。"
+    },
+    {
+      "id": 42,
+      "start_sec": 409,
+      "speaker": "Jon Ostrower",
+      "en": "So this is really just also about funneling people through Honolulu to the other islands.",
+      "zh": "所以这其实也关乎把旅客通过檀香山分流到其他岛屿。"
+    },
+    {
+      "id": 43,
+      "start_sec": 413,
+      "speaker": "Brett Snyder",
+      "en": "Well, it was both, yes, but that is a huge part of the market, because back then almost all the flights to the islands from the mainland went to Honolulu.",
+      "zh": "嗯，两方面都有，是的，但那确实是市场中很大的一部分，因为当时几乎所有从美国本土飞往夏威夷群岛的航班都飞往檀香山。"
+    },
+    {
+      "id": 44,
+      "start_sec": 421,
+      "speaker": "Brett Snyder",
+      "en": "United did fly daily to Kona from both San Francisco and LA, but nobody else flew to the mainland from there. Same with United's sub-daily LA-Lihue flight.",
+      "zh": "美联航当时确实有从旧金山和洛杉矶飞往科纳的每日航班，但没有其他航司从那里飞往本土。美联航那班非每日执飞的洛杉矶至利胡埃航线也是如此。"
+    },
+    {
+      "id": 45,
+      "start_sec": 430,
+      "speaker": "Brett Snyder",
+      "en": "Kahului had more. There were several airlines that were flying in there, but that was nothing compared to the number of people who visited and used Honolulu as their gateway to get to the neighbor islands, as they call them.",
+      "zh": "卡胡卢伊的航班多一些，有几家航司飞那里，但与那些到访檀香山、并将其作为前往所谓“邻岛”门户的旅客数量相比，那简直不值一提。"
+    },
+    {
+      "id": 46,
+      "start_sec": 442,
+      "speaker": "Brett Snyder",
+      "en": "So also, I think that vacation structure was a little different. I think island hopping was more common back then. You know, interisland flights would serve that market for the tourists who were visiting multiple islands.",
+      "zh": "另外，我觉得当时的度假模式也有点不同。那时候跳岛游更普遍。岛间航班正好满足了那些游览多个岛屿的游客需求。"
+    },
+    {
+      "id": 47,
+      "start_sec": 453,
+      "speaker": "Jon Ostrower",
+      "en": "I wonder to what extent the inbound tourism fuels the interisland. Like the Japan franchise has really fallen off given exchange rates and all that.",
+      "zh": "我想知道入境旅游在多大程度上推动了岛间航线。比如日本市场由于汇率等因素已经大幅萎缩。"
+    },
+    {
+      "id": 48,
+      "start_sec": 465,
+      "speaker": "Jon Ostrower",
+      "en": "But, you know, I'm really kind of curious how much those are directly connected from a capacity perspective.",
+      "zh": "但我真的很好奇，从运力角度来看，这两者之间有多大程度的直接关联。"
+    },
+    {
+      "id": 49,
+      "start_sec": 471,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and internationally, everything still goes through Honolulu. There is one other airport with a customs facility, that's Kona. And briefly that had a flight to Tokyo, I don't think anyone's operating it anymore.",
+      "zh": "是的，在国际航线上，目前所有航班依然都经过檀香山。另一个设有海关设施的机场是科纳。科纳曾短暂有过飞往东京的航班，但现在应该没人飞了。"
+    },
+    {
+      "id": 50,
+      "start_sec": 485,
+      "speaker": "Brett Snyder",
+      "en": "But yeah, when you talk about the international inbound, then it still is all funneling through Honolulu and interisland is still a very important piece of the pie.",
+      "zh": "不过确实，说到国际入境客流，现在依然全部通过檀香山中转，岛间航线仍然是其中非常重要的一块蛋糕。"
+    },
+    {
+      "id": 51,
+      "start_sec": 494,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 52,
+      "start_sec": 495,
+      "speaker": "Brett Snyder",
+      "en": "But yeah, it has shifted and it continues to shift, and demand has shifted as you talked about in Japan where, you know, there's been a lot of headwinds in the inbound market from there.",
+      "zh": "但确实，市场已经发生了变化，而且还在继续变化，就像你提到的日本市场，那边的入境客流需求面临着很多阻力。"
+    },
+    {
+      "id": 53,
+      "start_sec": 505,
+      "speaker": "Brett Snyder",
+      "en": "So while the market looks somewhat stable on the surface,",
+      "zh": "所以，虽然这个市场表面上看起来还算稳定，"
+    },
+    {
+      "id": 54,
+      "start_sec": 509,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "id": 55,
+      "start_sec": 510,
+      "speaker": "Brett Snyder",
+      "en": "it's not actually. It's like the duck furiously paddling below the surface, I think.",
+      "zh": "但实际上并非如此。我觉得这就像鸭子浮在水面，底下其实在拼命划水。"
+    },
+    {
+      "id": 56,
+      "start_sec": 515,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, and it seems like we have a relatively inelastic market that seems to behave more like a public bus than anything else.",
+      "zh": "是的，而且这似乎是一个相对缺乏弹性的市场，表现得更像是一辆公共汽车，而不是其他什么。"
+    },
+    {
+      "id": 57,
+      "start_sec": 522,
+      "speaker": "Brett Snyder",
+      "en": "I think that's right. That's sort of that bread and butter of that market, and you had to have that. But these structural changes that occurred, they still had a real impact on this.",
+      "zh": "我觉得没错。那是这个市场的基本盘，你必须得有。但发生的这些结构性变化，依然对市场产生了实实在在的影响。"
+    },
+    {
+      "id": 58,
+      "start_sec": 533,
+      "speaker": "Brett Snyder",
+      "en": "You know, in 1990, Delta and American were each flying Honolulu to Kahului twice a day. United did it once a day. This was to carry their own passengers, so they had shifted away.",
+      "zh": "要知道，在 1990 年，达美和美航各自每天飞两班檀香山到卡胡卢伊。美联航每天一班。这都是为了运送它们自己的旅客，所以它们当时已经开始调整策略了。"
+    },
+    {
+      "id": 59,
+      "start_sec": 543,
+      "speaker": "Jon Ostrower",
+      "en": "That was the widebody.",
+      "zh": "那是宽体机。"
+    },
+    {
+      "id": 60,
+      "start_sec": 544,
+      "speaker": "Brett Snyder",
+      "en": "That was the widebody stuff, yeah, absolutely. And then, you know, once we got to the '90s, that's when the 757 sort of exploded into the market, created all those neighbor island direct-to-mainland opportunities.",
+      "zh": "没错，就是宽体机，绝对的。然后到了 90 年代，757 机型在市场上爆发式增长，催生了所有那些邻岛直飞美国本土的机会。"
+    },
+    {
+      "id": 61,
+      "start_sec": 556,
+      "speaker": "Jon Ostrower",
+      "en": "But what about the locals? I feel like this is really kind of connected to how commerce happens in the state.",
+      "zh": "那本地居民呢？我觉得这其实与夏威夷州内部的商业运作方式密切相关。"
+    },
+    {
+      "id": 62,
+      "start_sec": 563,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, sure, because, you know, you talked about a football team going to Honolulu or from Honolulu to another place, that still happens, of course, that's different.",
+      "zh": "是的，当然，因为你刚才提到橄榄球队去檀香山，或者从檀香山去其他地方，这种情况当然依然存在，但那不一样。"
+    },
+    {
+      "id": 63,
+      "start_sec": 571,
+      "speaker": "Brett Snyder",
+      "en": "But people used to go to Honolulu for shopping, for doctor appointments, for all these things. That was just like taking a bus. You had to go over there to do the things you needed to do because the neighbor islands just didn't have the infrastructure.",
+      "zh": "但过去人们常常去檀香山购物、看医生，办各种事。那就像坐公交车一样。你必须去那边才能办成事，因为邻岛根本没有相应的配套设施。"
+    },
+    {
+      "id": 64,
+      "start_sec": 584,
+      "speaker": "Brett Snyder",
+      "en": "But that started to change. '93, the first Costco opened on the Big Island.",
+      "zh": "但这种情况开始改变了。1993 年，第一家 Costco 在大岛开业。"
+    },
+    {
+      "id": 65,
+      "start_sec": 589,
+      "speaker": "Jon Ostrower",
+      "en": "Man, you got to fly for your samples, man.",
+      "zh": "老兄，你总不能为了试吃品专门飞一趟吧。"
+    },
+    {
+      "id": 66,
+      "start_sec": 591,
+      "speaker": "Brett Snyder",
+      "en": "That's right. Uh, you know, Target is now on all the big islands. Shopping in Honolulu became less of a lifeline. We didn't even talk about Amazon Prime.",
+      "zh": "没错。现在塔吉特（Target）在所有主要岛屿上都有了。去檀香山购物不再像以前那样是必需的生命线。我们甚至还没提亚马逊 Prime 呢。"
+    },
+    {
+      "id": 67,
+      "start_sec": 604,
+      "speaker": "Brett Snyder",
+      "en": "So, you know, all these things when they started in the '90s, it really began to impact the market. You know, so that market has dropped significantly.",
+      "zh": "所以，所有这些从 90 年代开始的变化，真的开始冲击这个市场。因此，那部分市场的需求已经大幅下降了。"
+    },
+    {
+      "id": 68,
+      "start_sec": 613,
+      "speaker": "Brett Snyder",
+      "en": "Last year, it was the ninth largest in the US with a little over 2,100 daily each way. So significantly lower, and capacity has dropped, but frequency is still so important for the local market, then airlines couldn't really cut and then upgauge as you might have thought they would otherwise do.",
+      "zh": "去年，它是全美第九大航线，每天单向客流略高于 2,100 人次。所以需求明显下降，运力也减少了，但航班频次对本地市场依然至关重要，因此航司没法像你预想的那样直接削减班次再换大机型。"
+    },
+    {
+      "id": 69,
+      "start_sec": 630,
+      "speaker": "Jon Ostrower",
+      "en": "I would actually love to read a thousand words on the effect of Costco, Target, and Amazon on the US air travel market.",
+      "zh": "我其实很想读一篇一千字的文章，讲讲 Costco、塔吉特（Target）和亚马逊对美国航空旅行市场的影响。"
+    },
+    {
+      "id": 70,
+      "start_sec": 641,
+      "speaker": "Brett Snyder",
+      "en": "Oh, the Alaska milk runs were a lot of like people going down to the Lower 48 for Costco and bringing back pallets of stuff. I mean, that's why there were combis on those routes where you could have cargo and seats in the same cabin. It's very, very interesting.",
+      "zh": "哦，阿拉斯加的“牛奶航线”上有很多人专门飞到美国本土去逛 Costco，然后一托盘一托盘地往回运东西。这就是为什么那些航线上会用客货混装机（Combi），同一个客舱里既能装货又能坐人。这真的非常有意思。"
+    },
+    {
+      "id": 71,
+      "start_sec": 657,
+      "speaker": "Jon Ostrower",
+      "en": "Now we get to 9/11 and things get worse. I know that really, absolutely hurt Hawaiian and Aloha hard, with both of them filing for bankruptcy protection in 2003 and 2004 respectively.",
+      "zh": "接着到了 9/11 事件，情况变得更糟了。我知道这绝对重创了夏威夷航空和阿罗哈航空（Aloha），两家公司分别在 2003 年和 2004 年申请了破产保护。"
+    },
+    {
+      "id": 72,
+      "start_sec": 668,
+      "speaker": "Jon Ostrower",
+      "en": "But this wasn't just about the impacts of 9/11, right? We saw this decline in the interisland market, but there was also the decline in Japanese tourism at the time, thanks to economic issues going on in Asia, fuel spike too, so it's a world of hurt in those years.",
+      "zh": "但这不仅仅是 9/11 的影响，对吧？我们看到岛际市场出现下滑，但当时日本赴夏威夷旅游也在萎缩，加上亚洲的经济问题和油价飙升，所以那几年真是雪上加霜。"
+    },
+    {
+      "id": 73,
+      "start_sec": 682,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, exactly, and both of these companies were really vulnerable to it. But in 2004, Hawaiian still flew about 18 times a day. Aloha was at 17 in the Honolulu-Kahului market, because again, frequency is just sort of a requirement for being there.",
+      "zh": "没错，而且这两家公司对此都非常脆弱。但在 2004 年，夏威夷航空在檀香山—卡胡卢伊航线上每天仍执飞约 18 班，阿罗哈航空也有 17 班，因为正如我所说，高频次几乎是在那里立足的硬性要求。"
+    },
+    {
+      "id": 74,
+      "start_sec": 699,
+      "speaker": "Brett Snyder",
+      "en": "Now we talked about how traffic in the local market has dropped from in 2000 when it was over 3,200 to just being over 2,100 in 2025. But what I didn't talk about is how quickly that drop happened. It actually was under 2,100 by 2005, 20 years earlier.",
+      "zh": "我们刚才聊到本地市场的客流量从 2000 年的每天超过 3,200 人次降到了 2025 年的略高于 2,100 人次。但我没提到的是，这一下滑发生得有多快。实际上早在 20 年前的 2005 年，就已经跌破 2,100 人次了。"
+    },
+    {
+      "id": 75,
+      "start_sec": 717,
+      "speaker": "Brett Snyder",
+      "en": "And it never really recovered. In fact, this 2025 number is actually the highest number since 2007. So, it is a changed market, and that's just the local market.",
+      "zh": "而且一直没有真正恢复过来。事实上，2025 年的这个数字已经是 2007 年以来的最高水平了。所以市场确实变了，而且这还只是本地市场。"
+    },
+    {
+      "id": 76,
+      "start_sec": 728,
+      "speaker": "Brett Snyder",
+      "en": "If we look at T-100 data and look at onboards overall, including connections, there were more than 5,400 people going each day, each way in 1995. By 2005, it had dropped to under 3,200, so an enormous change in just a short decade.",
+      "zh": "如果我们看 T-100 数据，把包含中转旅客在内的总登机人数算上，1995 年每天单向有超过 5,400 人次。到 2005 年，已经跌到不足 3,200 人次，短短十年间变化巨大。"
+    },
+    {
+      "id": 77,
+      "start_sec": 747,
+      "speaker": "Jon Ostrower",
+      "en": "And I assume this is the point at which we start talking about why Aloha doesn't exist anymore, right?",
+      "zh": "我猜说到这里，我们就要聊到为什么阿罗哈航空（Aloha）现在已经不存在了，对吧？"
+    },
+    {
+      "id": 78,
+      "start_sec": 753,
+      "speaker": "Brett Snyder",
+      "en": "Mm, yes, this is where the story takes a dark turn. So, both Aloha and Hawaiian were in bad shape, and sharks started to circle and look at opportunities in bankruptcy.",
+      "zh": "嗯，是的，故事从这里开始急转直下。当时阿罗哈航空和夏威夷航空都处境艰难，资本鲨鱼们开始在周围盘旋，寻找破产重组的机会。"
+    },
+    {
+      "id": 79,
+      "start_sec": 765,
+      "speaker": "Brett Snyder",
+      "en": "And one of those sharks was Mesa Air Group, which decided to throw its hat into the ring. It said it was an interested buyer.",
+      "zh": "其中一条鲨鱼就是梅萨航空集团（Mesa Air Group），它决定下场角逐，声称自己是有意向的买家。"
+    },
+    {
+      "id": 80,
+      "start_sec": 773,
+      "speaker": "Jon Ostrower",
+      "en": "Is that actually true? Is that actually up for debate? How does history square this one?",
+      "zh": "这事是真的吗？还是说这其实还有争议？历史是怎么评价这件事的？"
+    },
+    {
+      "id": 81,
+      "start_sec": 778,
+      "speaker": "Brett Snyder",
+      "en": "It is up for debate, but yeah, I mean, if you ask anyone in the islands, they'll say that this was a ploy, and there have been many a lawsuit.",
+      "zh": "这确实存在争议，不过，如果你问岛上的任何一个人，他们都会说那是个幌子，而且当时还引发了不少诉讼。"
+    },
+    {
+      "id": 82,
+      "start_sec": 789,
+      "speaker": "Brett Snyder",
+      "en": "But what happened was Mesa ended up gaining access to the internal financials for the airline so that Mesa could do its due diligence, right, if it's going to buy these companies. In the end, it decided not to buy anyone.",
+      "zh": "事情的经过是，梅萨航空最终获得了航司的内部财务数据，以便在收购前做尽职调查，对吧？但最后，它决定谁也不买。"
+    },
+    {
+      "id": 83,
+      "start_sec": 801,
+      "speaker": "Brett Snyder",
+      "en": "But it took what it learned and then started its own airline called Go, and by the way, that's Go in the most obnoxious way possible with a lowercase G and an exclamation point at the end.",
+      "zh": "但它利用学到的东西，自己创办了一家叫 go! 的航空公司，顺便一提，那个名字拼写得特别讨厌，是个小写字母 g 后面加个感叹号。"
+    },
+    {
+      "id": 84,
+      "start_sec": 812,
+      "speaker": "Jon Ostrower",
+      "en": "Oh my goodness.",
+      "zh": "天哪。"
+    },
+    {
+      "id": 85,
+      "start_sec": 813,
+      "speaker": "Brett Snyder",
+      "en": "I know. So, this airline came into the market in 2006 with some old CRJs and tanked fares. In Q4 2005 before they were in there, the average fare on Honolulu-Kahului was $56, but by Q4 2006, it was $35.",
+      "zh": "是啊。这家航司 2006 年带着几架老旧的 CRJ 飞机杀入市场，把票价砸穿了。2005 年第四季度他们还没进来时，檀香山—卡胡卢伊的平均票价是 56 美元，但到 2006 年第四季度就跌到了 35 美元。"
+    },
+    {
+      "id": 86,
+      "start_sec": 830,
+      "speaker": "Brett Snyder",
+      "en": "This ended up being the death knell for Aloha. It filed for bankruptcy protection again in March 2008 and then it shut down a few days after that, actually.",
+      "zh": "这最终成了阿罗哈航空的丧钟。它在 2008 年 3 月再次申请破产保护，几天后就正式停航了。"
+    },
+    {
+      "id": 87,
+      "start_sec": 839,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, this was super messy. And then go! tried to buy the Aloha name, and there was a justified uproar, lawsuits flew back and forth, and Mesa lost at least some of those lawsuits. After that, go! never became a solid business and was gone by 2014.",
+      "zh": "是啊，这事弄得一团糟。后来 go! 还想买下阿罗哈的品牌名称，理所当然地引发了众怒，双方官司不断，梅萨至少输掉了其中几场。那之后，go! 始终没能做成一个稳健的生意，到 2014 年就消失了。"
+    },
+    {
+      "id": 88,
+      "start_sec": 854,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, which is amazing it even lasted that long, but I guess with Aloha gone, they kept thinking there was something that would work. But locally in the islands, Mesa became a four-letter word in, you know, more ways than the obvious one.",
+      "zh": "没错，它能撑那么久已经很神奇了，但我想阿罗哈倒下后，他们一直觉得总有办法能做起来。不过在夏威夷当地，Mesa 成了个令人唾弃的词，而且不止字面意义上的“四个字母”那么简单。"
+    },
+    {
+      "id": 89,
+      "start_sec": 868,
+      "speaker": "Brett Snyder",
+      "en": "But people still flew the airline because it was dirt cheap. It was a very odd time in that world, because the people of Hawaiʻi are fiercely independent in many, many ways.",
+      "zh": "但人们还是会坐它的航班，因为实在太便宜了。那段时期非常奇特，因为夏威夷人民在很多方面都有着极强的独立精神。"
+    },
+    {
+      "id": 90,
+      "start_sec": 879,
+      "speaker": "Brett Snyder",
+      "en": "And we can go back to the US overthrowing the government, you know, more than 100 years ago to understand why they are justified in being wary about trusting outsiders, but I don't think we have time for that.",
+      "zh": "我们可以追溯到一百多年前美国推翻夏威夷王国政府的历史，就能理解为什么他们对外来者保持警惕是完全有道理的，不过我想我们没时间展开聊这个了。"
+    },
+    {
+      "id": 91,
+      "start_sec": 890,
+      "speaker": "Brett Snyder",
+      "en": "So suffice it to say that they love their local companies. And yes, they'll complain all they can about fares and service, but it's their companies and they do it with love.",
+      "zh": "所以简而言之，他们热爱自己的本地企业。当然，他们也会不停抱怨票价和服务，但那是他们自己的公司，他们是带着爱去抱怨的。"
+    },
+    {
+      "id": 92,
+      "start_sec": 900,
+      "speaker": "Brett Snyder",
+      "en": "And when outsiders come in, it generally isn't taken well.",
+      "zh": "而当外来者进入时，通常都不会受到欢迎。"
+    },
+    {
+      "id": 93,
+      "start_sec": 903,
+      "speaker": "Jon Ostrower",
+      "en": "Well, I mean, there's probably a case study there for why the Hawaiian brand still exists coming out of the Alaska merger.",
+      "zh": "嗯，我的意思是，这大概就能解释为什么在与阿拉斯加航空合并后，夏威夷航空的品牌依然得以保留，这本身就是一个很好的研究案例。"
+    },
+    {
+      "id": 94,
+      "start_sec": 911,
+      "speaker": "Jon Ostrower",
+      "en": "After Aloha and go! were gone, Hawaiian had the monopoly, and of course, unless you count those Island Air turboprops.",
+      "zh": "在阿罗哈航空和 go! 退出后，夏威夷航空就形成了垄断，当然，除非你把 Island Air 的涡桨飞机也算进去。"
+    },
+    {
+      "id": 95,
+      "start_sec": 917,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, which I don't. Yes, Island Air tried, peaked in 2015, it still had fewer than 10 daily on Honolulu-Kahului while Hawaiian was running 25.",
+      "zh": "是的，我可不算。没错，Island Air 尝试过，在 2015 年达到顶峰时，它在檀香山—卡胡卢伊航线上每天也只有不到 10 班，而夏威夷航空每天运营 25 班。"
+    },
+    {
+      "id": 96,
+      "start_sec": 928,
+      "speaker": "Brett Snyder",
+      "en": "So, Island Air didn't last that long in this version of it. It did a million different things over the years, but it failed for good in 2017. Very clear Hawaiian was in charge.",
+      "zh": "所以，Island Air 在那个阶段并没有撑太久。多年来它尝试过无数种不同的业务，但最终在 2017 年彻底倒闭。很明显，当时夏威夷航空才是老大。"
+    },
+    {
+      "id": 97,
+      "start_sec": 940,
+      "speaker": "Jon Ostrower",
+      "en": "And that brings us to the state of affairs as it stands today. Southwest arrived in the market in 2019, and there is once again a duopoly.",
+      "zh": "这就把我们带到了今天的局面。西南航空在 2019 年进入这个市场，这里再次形成了双寡头垄断。"
+    },
+    {
+      "id": 98,
+      "start_sec": 948,
+      "speaker": "Jon Ostrower",
+      "en": "But we have a market that is now owned by two outsiders, despite there actually being a, as we just mentioned, a real wariness of outsiders in this market.",
+      "zh": "但我们现在看到的市场，是由两家外来者主导的，尽管就像我们刚才提到的，这个市场其实对外来者有着实实在在的戒心。"
+    },
+    {
+      "id": 99,
+      "start_sec": 956,
+      "speaker": "Jon Ostrower",
+      "en": "And there's a fleet decision that has to be made. Let's get into that after the break.",
+      "zh": "而且还有一个必须做出的机队决策。我们休息一下，广告之后再聊。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1050,
+      "speaker": "Jon Ostrower",
+      "en": "And we're back. So as I mentioned before the break, Southwest entered the interisland market in 2019, and it's still there today, but it has not been a smooth go. No pun intended.",
+      "zh": "我们回来了。正如我在休息前提到的，西南航空在 2019 年进入了夏威夷岛际市场，至今仍在运营，但这并不是一次一帆风顺的“go”。我可不是在玩文字游戏。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1061,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, can you talk about what's been going on there, Brett? I think this is instructive for where things are right now.",
+      "zh": "好，Brett，你能聊聊那边到底发生了什么吗？我觉得这对理解目前的局势很有启发。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1067,
+      "speaker": "Brett Snyder",
+      "en": "By the way, when you say smooth go, you have to say it with an exclamation. It's a smooth go!",
+      "zh": "顺便说一句，当你说 smooth go 的时候，你得带上感叹号。是 smooth go!。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1074,
+      "speaker": "Brett Snyder",
+      "en": "But yeah, so Southwest really wanted to come into the islands from the mainland, but, you know, needed gate space in Honolulu, which was at a premium at the time.",
+      "zh": "不过话说回来，西南航空当时非常想从美国本土飞进夏威夷群岛，但你知道，它需要檀香山的登机口资源，而当时那里的登机口非常紧俏。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1082,
+      "speaker": "Brett Snyder",
+      "en": "It knew it had to get in good with the locals, so it went into the market in a big way and decided to run interisland, which was welcomed by the authorities just because it's always good to have competition instead of just one airline.",
+      "zh": "它知道必须和当地人搞好关系，于是大举进入市场，并决定运营岛际航线，这也受到了当地政府的欢迎，因为有竞争总比只有一家航空公司要好。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1098,
+      "speaker": "Brett Snyder",
+      "en": "Now, like I said, Southwest knew it couldn't just come in as a traditional outsider. After all, the man who was in charge of the commercial side of the business, Andrew Watterson, used to work for Hawaiian, so he understood the market dynamics.",
+      "zh": "就像我说的，西南航空知道自己不能以传统外来者的姿态直接闯入。毕竟，负责商业运营的高管 Andrew Watterson 曾在夏威夷航空工作过，所以他很了解这里的市场动态。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1112,
+      "speaker": "Brett Snyder",
+      "en": "So they put a lot of legwork into trying to gain acceptance in the community. Bags fly free was a nice perk since Hawaiian had started charging for bags.",
+      "zh": "因此他们做了大量铺垫工作，试图获得当地社区的认可。由于夏威夷航空当时已经开始收取行李费，“行李免费托运”成了一个很棒的福利。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1120,
+      "speaker": "Jon Ostrower",
+      "en": "Whatever happened with bags fly free? Did that...",
+      "zh": "那“行李免费托运”后来怎么样了？那个政策……"
+    },
+    {
+      "id": 108,
+      "start_sec": 1122,
+      "speaker": "Brett Snyder",
+      "en": "Uh, yeah, I don't know. I feel like I haven't heard anything in a while.",
+      "zh": "呃，是啊，我不知道。我感觉好久没听到这方面的消息了。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1127,
+      "speaker": "Brett Snyder",
+      "en": "Anyway, when Southwest came into the market, then, you know, it followed go!'s lead in the fare department and made them so, so low.",
+      "zh": "不管怎样，当西南航空进入市场时，它在票价方面效仿了 go! 的做法，把票价压得极低极低。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1137,
+      "speaker": "Brett Snyder",
+      "en": "By Q3 2018, right before Southwest came in, the average fare in Honolulu-Kahului was $71. And in Q3 2019, it was back down to $47. Just brutal.",
+      "zh": "在 2018 年第三季度，也就是西南航空进入前夕，檀香山—卡胡卢伊航线的平均票价是 71 美元。到了 2019 年第三季度，就跌回到了 47 美元。简直太残酷了。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1151,
+      "speaker": "Brett Snyder",
+      "en": "But unlike with go!, exclamation point, this was a tiny part of Southwest's network, so it could weather a storm in a way that go! never could.",
+      "zh": "但与 go!（带感叹号）不同的是，这只是西南航空航线网络中微不足道的一小部分，所以它能经受住风暴，这是 go! 永远做不到的。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1163,
+      "speaker": "Jon Ostrower",
+      "en": "But this was like really bad news for Hawaiian. Like this is a market that has shown it can support two airlines, but like the pricing gets all whacked out.",
+      "zh": "但这对夏威夷航空来说绝对是个坏消息。这个市场已经证明它可以容纳两家航空公司，但定价体系却被彻底打乱了。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1172,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, yeah, and it showed it could support two airlines often, but not always. And that's why we saw Hawaiian and Aloha finding themselves in trouble at each downturn. But in general, there is room for two.",
+      "zh": "没错，而且这说明它通常能容纳两家航空公司，但并非总是如此。这就是为什么我们看到夏威夷航空和阿罗哈航空在每次行业下行期都会陷入困境。但总的来说，这里是有两家航司的生存空间的。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1185,
+      "speaker": "Brett Snyder",
+      "en": "Southwest, when it came in, it did come with fewer flights. It peaked at 11 daily in Honolulu-Kahului, and that really just wasn't enough for the local market, but it didn't do very well.",
+      "zh": "西南航空进入时，提供的航班班次确实较少。它在檀香山—卡胡卢伊航线上最多时每天只有 11 班，这对当地市场来说实在不够，所以它表现得并不算好。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1198,
+      "speaker": "Brett Snyder",
+      "en": "And last summer, Southwest pulled back on its entire operation to try and get things into shape, dropped to eight daily on peak days in that market.",
+      "zh": "去年夏天，西南航空缩减了整个岛际运营规模，试图整顿业务，在该航线高峰日的班次也降到了每天 8 班。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1208,
+      "speaker": "Brett Snyder",
+      "en": "And, you know, work to improve performance and then the average fare finally started to rise again.",
+      "zh": "并且努力改善运营表现，随后平均票价终于开始再次回升。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1214,
+      "speaker": "Jon Ostrower",
+      "en": "So have we sort of settled back into a stable duopoly here?",
+      "zh": "那么，这里是不是又重新回到了一种稳定的双寡头垄断局面？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1218,
+      "speaker": "Brett Snyder",
+      "en": "Not in the same way that it used to be. I mean, we used to have two airlines that were competing with similar schedules for that local traveler, especially the business traveler.",
+      "zh": "和过去的情况不太一样了。我的意思是，以前有两家航空公司用相似的航班时刻表争夺当地旅客，尤其是商旅客户。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1226,
+      "speaker": "Brett Snyder",
+      "en": "I just don't think there's enough demand for that anymore. And that's what we've seen is that Hawaiian is the one true survivor, and Southwest is running a lower schedule, which does provide competition, especially for the price sensitive.",
+      "zh": "但我认为现在已经没有那么多需求了。我们看到夏威夷航空才是真正意义上的幸存者，而西南航空的航班班次较少，但这确实带来了一定的竞争，尤其是针对价格敏感型旅客。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1239,
+      "speaker": "Brett Snyder",
+      "en": "But it's not really an equal competition in a duopoly the way that it used to be, and I don't think that's ever going to happen again.",
+      "zh": "但这并不是过去那种双寡头之间势均力敌的竞争，而且我认为那种局面再也不会重演了。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1247,
+      "speaker": "Brett Snyder",
+      "en": "But now Alaska's bought Hawaiian, so we have two outsiders. And Alaska has bent over backwards to make sure that the locals, the kamaʻāina as they call them, realize that this is still their airline.",
+      "zh": "不过现在阿拉斯加航空收购了夏威夷航空，所以我们有了两家“外来者”。阿拉斯加航空竭尽全力，确保当地人——也就是他们所说的 kamaʻāina——意识到这依然是属于他们自己的航空公司。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1259,
+      "speaker": "Brett Snyder",
+      "en": "They've talked about their shared history on real or virtual islands, as the case may be in Alaska, separated from the mainland. They've really leaned on the investments they started to make in the market when they first entered the islands as Alaska, even before this.",
+      "zh": "他们谈到了彼此在真实或虚拟岛屿上的共同历史——比如阿拉斯加本身也与美国本土隔绝。他们还着重强调了早在此次收购之前，阿拉斯加航空最初进入夏威夷市场时就已经开始进行的投资。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1276,
+      "speaker": "Brett Snyder",
+      "en": "And they've committed to keeping the Hawaiian name and branding and all that.",
+      "zh": "而且他们承诺保留夏威夷航空的名称、品牌以及所有相关元素。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1280,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so with Alaska in charge, what's actually happened to capacity? How has this unfolded since the merger?",
+      "zh": "好的，那么由阿拉斯加航空掌舵后，运力实际上发生了什么变化？自合并以来情况是如何发展的？"
+    },
+    {
+      "id": 125,
+      "start_sec": 1285,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, so Southwest is still at eight daily, as they were last summer. Hawaiian is at 19 daily on Honolulu-Kahului. So it's still, you know, pretty high for Hawaiian, but the airline has trimmed a handful of frequencies.",
+      "zh": "是的，西南航空目前仍保持每天 8 班，和去年夏天一样。夏威夷航空在檀香山—卡胡卢伊航线上是每天 19 班。所以对夏威夷航空来说依然算相当高的频次，但该航司也削减了少数几个班次。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1299,
+      "speaker": "Brett Snyder",
+      "en": "It has come down a little bit. Still, Hawaiian remains that public transit option which the islands need, and now it's up to Hawaiian to figure out how to continue to serve this market in the best way.",
+      "zh": "班次确实略有下降。不过，夏威夷航空依然是各岛屿所需的“公共交通”选择，现在需要由夏威夷航空自己去摸索如何以最佳方式继续服务这个市场。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1310,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, this is where we get into talking about airplanes.",
+      "zh": "好了，接下来我们就要聊到飞机本身了。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1313,
+      "speaker": "Brett Snyder",
+      "en": "Yes, and I know you've been foaming at the mouth waiting for this part.",
+      "zh": "没错，我知道你早就迫不及待想聊这部分了。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1317,
+      "speaker": "Jon Ostrower",
+      "en": "Always, always, always, always.",
+      "zh": "一直都是，必须的。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1318,
+      "speaker": "Brett Snyder",
+      "en": "So I mentioned earlier, Hawaiian have been flying the DC-9 for decades, and it is still flying them. Okay, technically they're 717s, but, you know, same thing, originally the MD-95.",
+      "zh": "我之前提到过，夏威夷航空飞 DC-9 已经飞了几十年了，而且现在还在飞。好吧，严格来说是 717，但其实是一回事，它最初就是 MD-95。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1331,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, amended type certificates after amended type certificates.",
+      "zh": "对，就是一次又一次的修订型号合格证。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1334,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, exactly. But these airplanes, as you know well, Jon, are perfect for the interisland market. They have 128 seats in a pretty dense configuration, built like tanks, have engines that are well suited to high cycles and quick turns.",
+      "zh": "没错。但正如你非常清楚的，Jon，这些飞机非常适合岛际市场。它们采用相当紧凑的 128 座布局，结实得像坦克一样，发动机也非常适合高循环和快速过站。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1349,
+      "speaker": "Brett Snyder",
+      "en": "But this airplane hasn't been made in 20 years. The end of life is coming. And so with that setup, Jon, tell us about your conversation with incoming president Shane Tackett.",
+      "zh": "但这款飞机已经停产 20 年了，它的使用寿命即将走到尽头。基于这样的背景，Jon，跟我们讲讲你和候任总裁 Shane Tackett 的对话吧。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1359,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so full disclosure, I've been hearing through the Alaska pilot rumor mill for a little bit that 737s were on tap for the 717 replacement. So I was really keen to pull on that thread with Shane.",
+      "zh": "好的，坦白说，我之前通过阿拉斯加航空飞行员的小道消息听说，737 已经被列入 717 替代机型的考虑范围。所以我很想和 Shane 深入聊聊这个话题。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1370,
+      "speaker": "Jon Ostrower",
+      "en": "It's something that I've always been really interested in. And actually, when I had an interview with Nat Pieper when he was at Alaska, like the day after Alaska announced it was acquiring Hawaiian, like this was on the list of questions I asked.",
+      "zh": "这一直是我非常感兴趣的话题。事实上，当年 Nat Pieper 还在阿拉斯加航空时，就在他们宣布收购夏威夷航空的第二天，我采访他的时候就把这个问题列在提问清单里了。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1384,
+      "speaker": "Jon Ostrower",
+      "en": "What happens to the 717s? How do you switch this up? And actually we had an interview with Peter Ingram at IATA from, I think, 2023, where he actually detailed kind of what the thinking around the 717 replacement was, and they were actually getting close to that at the time.",
+      "zh": "717 机队会怎么处理？你们打算怎么替换它？其实我记得在 2023 年国际航协（IATA）会议上，我们采访 Peter Ingram 时，他就详细谈过关于 717 替代方案的思路，而且当时他们已经快要做决定了。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1398,
+      "speaker": "Jon Ostrower",
+      "en": "Obviously, that didn't happen because of the merger, but I wanted to revisit this with Shane. So I asked him about what Alaska learned about Southwest's experience in the market and how that informed what comes next.",
+      "zh": "显然，由于后来的合并，那件事没有落地，但我想和 Shane 重新探讨一下。所以我问他，阿拉斯加航空从西南航空在该市场的经验中学到了什么，以及这些经验如何指导接下来的决策。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1411,
+      "speaker": "Jon Ostrower",
+      "en": "Admittedly, he pivoted to talking about how the essential nature of the service was for Hawaiians and how the company is committed to fly those routes quote 'forever.' And by the way, that's the first time I can ever remember an airline executive using the word forever in a forward-looking context.",
+      "zh": "不可否认，他把话题转到了这项服务对夏威夷民众的不可或缺性上，并表示公司承诺将“永远”执飞这些航线。顺便说一句，这是我记忆中第一次有航空高管在展望未来时使用“永远”这个词。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1428,
+      "speaker": "Brett Snyder",
+      "en": "I think forever, that means like six years in this industry.",
+      "zh": "我觉得在这个行业里，“永远”大概意味着六年吧。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1432,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, yeah, yeah. Um, but I pivoted the question a little and specifically asked him about how things may unfold from a flying perspective, Southwest 737s going interisland versus the 717, and really the future there.",
+      "zh": "哈哈，没错。不过我稍微调整了一下问题，具体问他从飞行运营的角度来看事情会如何发展，比如西南航空的 737 飞岛际航线与 717 的对比，以及未来的方向。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1444,
+      "speaker": "Jon Ostrower",
+      "en": "And as we've noted, he said the 737-800 was quote 'the most likely answer' for the future of interisland operations. But the 717 for Hawaiian, as a legacy DC-9 and MD-80 customer, was really perfect for the airline.",
+      "zh": "正如我们注意到的，他说 737-800 是未来岛际运营“最有可能的答案”。但对于夏威夷航空这样长期使用 DC-9 和 MD-80 的老客户来说，717 确实是再完美不过了。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1458,
+      "speaker": "Jon Ostrower",
+      "en": "Like this is an airplane that was designed for short flights. We're talking like optimized for up to 1,800 nautical miles, but that ultimately means that the bulk of the operations are going to be really, really quick.",
+      "zh": "这是一款专为短途飞行设计的飞机。它的设计航程优化在 1800 海里以内，这意味着它绝大多数的飞行任务都会非常短促。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1471,
+      "speaker": "Jon Ostrower",
+      "en": "This is not an aircraft or its attributes that we've had in aircraft production in a generation of aircraft design. When Hawaiian took these airplanes from Boeing, from Long Beach, the airline rolled them across the street to a nearby FBO.",
+      "zh": "在过去这一代飞机设计中，我们已经没有这种机型或具备这类特性的飞机在产了。当年夏威夷航空从波音长滩工厂接收这些飞机时，他们直接把飞机推到街对面的 FBO（固定基地运营商）。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1487,
+      "speaker": "Jon Ostrower",
+      "en": "And Boeing actually, with Hawaiian, pulled out the seats from the cabin and put them in the cargo hold or stacked them onto the rows of seats, and in their place were four 250-gallon fuel tanks fed directly to the center wing tank.",
+      "zh": "波音和夏威夷航空一起把客舱里的座椅拆下来，放进货舱或者堆叠在座椅排上，然后在腾出的空间里安装了四个 250 加仑的油箱，直接向中央翼油箱供油。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1503,
+      "speaker": "Jon Ostrower",
+      "en": "that allowed Hawaiian to actually get the 717s home to Honolulu. Uh, just to give you a sense of how these engines have gotten more efficient over the years, when Hawaiian did it with the DC-9-51s, uh, there were 10 tanks.",
+      "zh": "这才让夏威夷航空得以把 717 飞回檀香山。为了让你感受一下这些年来发动机效率提升了多少，当年夏威夷航空用 DC-9-51 这么飞时，可是装了 10 个油箱。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1518,
+      "speaker": "Jon Ostrower",
+      "en": "And by the way, if you're asking how I pulled this random knowledge from my memory, yes, I actually have old Airways magazines that wrote about this at the time in my archive from 1999 and 2000 that has still been a fantastic resource all these years later.",
+      "zh": "顺便说一句，如果你好奇我怎么能从记忆里翻出这么冷门的知识，没错，我确实还保存着 1999 年和 2000 年的老《Airways》杂志，当时就报道过这事，这么多年过去了，这些资料依然非常有用。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1535,
+      "speaker": "Jon Ostrower",
+      "en": "So never get rid of your aviation magazines, kids. They will serve you forever. But like also, one of the things that really has always struck me about this market, that's incredibly fascinating, is that airlines, some learned really the hard way,",
+      "zh": "所以孩子们，千万别扔掉你们的航空杂志，它们会受用终身的。不过，关于这个市场，还有一件事一直让我印象深刻且觉得特别有意思，那就是有些航司真的是吃尽了苦头才明白，"
+    },
+    {
+      "id": 148,
+      "start_sec": 1547,
+      "speaker": "Jon Ostrower",
+      "en": "that there's a balance to be struck, particularly with 737s, between high-cycle interisland flying and transit back to the mainland. Effectively, you could balance the accumulation of cycles that consume the life of an airframe and the engines",
+      "zh": "尤其是在运营 737 时，必须在高频次的岛际飞行与飞回美国本土的航线之间找到平衡。实际上，你可以借此平衡消耗机身和发动机寿命的起落循环累积，"
+    },
+    {
+      "id": 149,
+      "start_sec": 1561,
+      "speaker": "Jon Ostrower",
+      "en": "with the required heavy utilization that you want for an asset. You know, a few shorter stages interspersed with a long one to ease the wear and tear.",
+      "zh": "同时满足你对飞机这项资产所期望的高利用率。也就是用几段短途航程穿插一段长途航程，来缓解损耗。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1571,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, which is exactly what Southwest does, and I wrote on Cranky Flier this week if people want to see it. I have a visual up there showing kind of how they rotate airplanes a little bit. But that may not be what Hawaiian-Alaska is thinking here, right?",
+      "zh": "没错，西南航空正是这么做的，如果大家想看的话，我这周在 Cranky Flier 上写了一篇文章，里面还有一张示意图展示他们是如何轮换飞机的。但这可能不是夏威夷航空和阿拉斯加航空现在的想法，对吧？"
+    },
+    {
+      "id": 151,
+      "start_sec": 1585,
+      "speaker": "Brett Snyder",
+      "en": "If you were a betting man, would you think that this will be a dedicated fleet or will it rotate into the mainland market?",
+      "zh": "如果你来打赌，你觉得这会是一支专门的机队，还是会轮换去飞美国本土市场？"
+    },
+    {
+      "id": 152,
+      "start_sec": 1591,
+      "speaker": "Jon Ostrower",
+      "en": "Well, no, no, actually, what's really interesting here is that Alaska really sees these as a dedicated fleet. You know, Shane used the word quote 'dedicated' here for interisland operations. They're going to be rebranded in Hawaiian's colors for these operations.",
+      "zh": "不，其实这里真正有意思的地方在于，阿拉斯加航空确实把它们视为一支专用机队。Shane 在谈到岛际运营时用了“专用（dedicated）”这个词。为了这些航线，这些飞机还会重新喷涂成夏威夷航空的涂装。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1605,
+      "speaker": "Jon Ostrower",
+      "en": "And they're probably going to beat the heck out of these airplanes on exclusive interisland flying. Look, net-net, it's probably the most cost-effective plan if you've got an owned fleet to use as a consumable over time.",
+      "zh": "而且他们很可能会在纯岛际飞行中把这些飞机往死里用。说到底，如果你手里有一支自有产权的机队，长期来看把它当成消耗品来用，这可能是最具成本效益的方案。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1617,
+      "speaker": "Brett Snyder",
+      "en": "Okay, all right, this is news to me. I guess I did not read the piece closely enough. I heard them say it would be painted Hawaiian and Honolulu-based, but I didn't know that they said it'd be dedicated interisland. Sorry, I need to read more closely, I guess.",
+      "zh": "好吧，这对我来说还真是个新消息。看来我读那篇文章读得不够仔细。我听说他们说会喷成夏威夷航空涂装并以檀香山为基地，但不知道他们说过会专门用于岛际航线。抱歉，看来我得读得更仔细点。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1629,
+      "speaker": "Brett Snyder",
+      "en": "But if that is the case, they are going to beat the heck out of these airplanes. I'm just curious here because Aloha very publicly learned about corrosion when Flight 243 became a convertible in 1988 mid-flight.",
+      "zh": "但如果真是这样，他们可真要把这些飞机往死里用了。我只是很好奇，因为阿罗哈航空当年在 1988 年 243 号航班空中变成“敞篷机”时，可是以一种非常公开的方式见识了金属腐蚀的威力。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1646,
+      "speaker": "Brett Snyder",
+      "en": "I know those cold-bonding techniques are no longer used, this is a different airplane, but are there concerns about this airplane if it were dedicated to the interisland market with those high cycles?",
+      "zh": "我知道那种冷粘接工艺现在已经不用了，这也是不同的机型，但如果这款飞机专门用于岛际市场，承受这么高的起落循环，难道不会有隐患吗？"
+    },
+    {
+      "id": 157,
+      "start_sec": 1657,
+      "speaker": "Jon Ostrower",
+      "en": "I would really love to understand the maintenance play here, because the 737-800 can do short-haul high-cycle for sure. But it's not really been designed that way for the last two generations. And coming back to Southwest, they are the global fleet leader here,",
+      "zh": "我真的很想搞清楚他们这里的维修策略是什么，因为 737-800 肯定能飞短途高频次航线，但过去两代机型其实并不是按这种方式设计的。说回西南航空，他们是这方面的全球机队领头羊，"
+    },
+    {
+      "id": 158,
+      "start_sec": 1673,
+      "speaker": "Jon Ostrower",
+      "en": "and they've consistently been the airline that has surfaced issues with the 737 before anyone else. That's just math. You're going to learn a lot ahead of everyone else just by the sheer numbers of how much you're flying.",
+      "zh": "而且他们一直是比其他任何航司都更早发现 737 问题的航司。这纯粹是数学问题，只要你的飞行架次和总量摆在那里，你自然会比别人提前发现很多问题。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1685,
+      "speaker": "Jon Ostrower",
+      "en": "It's the downside of having the biggest fleet in the world. Look, we've seen this before: the engine inlet failure, the pop-top fuselage structure issues they had on the Classics, even more recently, the LEAP-1B bird strike issues that surfaced the cabin smoke problems with the engine.",
+      "zh": "这就是拥有全球最大机队的弊端。我们以前见过这种情况：发动机进气道故障、经典型 737 上出现过的机身顶部结构开裂问题，甚至更近期的 LEAP-1B 发动机鸟击后暴露出的客舱烟雾问题。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1700,
+      "speaker": "Jon Ostrower",
+      "en": "These are all a function of like effectively having the biggest chin that you're leading with. You're going to get hit first. But look, my point here is that the 737 has gone from a 120-seat airplane to an airplane that can do a mission with 230 seats, the MAX 10,",
+      "zh": "这些本质上都是因为你冲在最前面、靶子最大，所以最先挨打。不过我想说的是，737 已经从一款 120 座的飞机，演变成了像 MAX 10 这样能执飞 230 座任务的飞机，"
+    },
+    {
+      "id": 161,
+      "start_sec": 1716,
+      "speaker": "Jon Ostrower",
+      "en": "where the overall requirements have changed. Like this is an airplane that needs to fly farther, carrying a heavier engine and the associated structure that goes with that, and the additional thrust. It's designed for transcontinental operations, not interisland.",
+      "zh": "它的整体设计要求已经变了。这是一款需要飞得更远、搭载更重发动机及相应加强结构、并提供更大推力的飞机。它是为跨大陆航线设计的，而不是为岛际航线设计的。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1731,
+      "speaker": "Jon Ostrower",
+      "en": "And I'm really curious how Alaska's maintenance program for the 800 is going to have to change to reflect the rapid accumulation of cycles for this fleet. But like, there's also some really basic physics at play here.",
+      "zh": "所以我非常好奇，阿拉斯加航空针对 737-800 的维修大纲将不得不做出怎样的调整，以应对这支机队起落循环的快速累积。此外，这里面还有一些非常基本的物理规律在起作用。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1744,
+      "speaker": "Jon Ostrower",
+      "en": "The 717 is about 20,000 pounds lighter than the 737-800. In rough numbers, about 70,000 pounds versus 90,000 to 91,000 pounds. So every takeoff and landing that happens on a 737-800 on interisland is weight that needs to be lifted every single time.",
+      "zh": "717 比 737-800 大约轻了 2 万磅。粗略算一下，大约是 7 万磅对比 9 万到 9.1 万磅。所以 737-800 在岛际航线上的每一次起降，都意味着每次都要多拉升这么多重量。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1762,
+      "speaker": "Jon Ostrower",
+      "en": "That means a bigger wing, a longer and wider fuselage for those added passengers, and a higher thrust engine in the CFM56-7B, which is a fantastic engine, probably the best engine ever designed. But the 737-800 is designed to fly comfortably to Seattle from Honolulu.",
+      "zh": "这意味着更大的机翼、为了多载客而加长加宽的机身，以及推力更大的 CFM56-7B 发动机——这是一款极佳的发动机，甚至可能是有史以来设计得最好的发动机。但 737-800 的设计初衷是能舒适地从檀香山飞到西雅图。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1780,
+      "speaker": "Jon Ostrower",
+      "en": "The 717 is not.",
+      "zh": "而 717 不是。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1782,
+      "speaker": "Brett Snyder",
+      "en": "Hey, talk to me more about these engines, because I know we've all heard this: the newer the engine, the worse it is for these short flights, higher cycles. But the 800s, those are somewhat better than the MAX and the LEAPs, right?",
+      "zh": "嘿，跟我多聊聊这些发动机吧。我知道大家都听说过，发动机越新，就越不适合这种短途、高循环的飞行。但 737-800 用的发动机比 MAX 和 LEAP 要好一些，对吧？"
+    },
+    {
+      "id": 167,
+      "start_sec": 1795,
+      "speaker": "Brett Snyder",
+      "en": "Still not great, but better? Can you talk about that and compare to the 717?",
+      "zh": "虽然还是不算理想，但至少好点？你能聊聊这个，并和 717 对比一下吗？"
+    },
+    {
+      "id": 168,
+      "start_sec": 1800,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, okay, so this fundamentally is an engine play for Alaska. And that's how they're using these going forward, or at least notionally using these going forward in Hawaii.",
+      "zh": "是的，好，这对阿拉斯加航空来说，本质上是一步围绕发动机的棋。这就是他们未来使用这些飞机的思路，至少在夏威夷航线上名义上是这样用的。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1810,
+      "speaker": "Jon Ostrower",
+      "en": "As Alaska takes delivery of something like 200-plus MAX 8s, 9s, and 10s over the next 10 years, there's going to be 737-800 airplanes available for other missions, especially as a lot of those airplanes are going to be used for replacement, and the majority for growth.",
+      "zh": "随着阿拉斯加航空在未来 10 年接收大约 200 多架 MAX 8、MAX 9 和 MAX 10，就会有一批 737-800 腾出来执行其他任务，尤其是新飞机中很多将用于机队更新，大部分则用于运力增长。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1827,
+      "speaker": "Jon Ostrower",
+      "en": "Alaska earlier in June actually just finished up a complete interior retrofit and refurbishment program on the 800s. And so that added an extra row of First, now four, a total of 30 premium class seats in economy, USB-C charging, device holders, etcetera, etcetera.",
+      "zh": "阿拉斯加航空其实在 6 月初刚刚完成了 737-800 机队的全面客舱翻新与改造项目。这增加了一排头等舱（现在共四排），经济舱里共有 30 个优选座位，还配备了 USB-C 充电口、设备支架等等。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1843,
+      "speaker": "Jon Ostrower",
+      "en": "But there are 161 seats on each airplane versus 128 for the 717. By the way, there's probably a separate question around turn times, but we'll save that for later.",
+      "zh": "不过每架飞机有 161 个座位，而 717 只有 128 个。顺便说一句，过站时间可能又是另一个问题了，我们留到后面再聊。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1853,
+      "speaker": "Brett Snyder",
+      "en": "You know, it's funny that you mention that because all those things you talk about, the Alaska retrofit, none of those matter for the interisland market. These are all very short segments, and so by the time they make it to interisland, I imagine this airplane will look different on the inside, but we'll see.",
+      "zh": "你提到这个挺有意思的，因为你说的那些阿拉斯加航空的客舱改造，在岛际航线上其实根本用不上。这些全都是非常短的航段，所以等这些飞机真正投入岛际运营时，我估计客舱内部会是另一番样子，不过我们走着瞧吧。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1867,
+      "speaker": "Jon Ostrower",
+      "en": "Or we just saw the last reconfiguration of these airplanes during their life. I think it can go either way. Back to the engines. As airframes exit over time, Alaska's going to hold on to those precious CFM56-7 engines.",
+      "zh": "或者我们刚刚看到的，就是这批飞机在生命周期里的最后一次客舱构型调整了。我觉得两种情况都有可能。说回发动机。随着机身陆续退役，阿拉斯加航空会留住那些宝贵的 CFM56-7 发动机。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1882,
+      "speaker": "Jon Ostrower",
+      "en": "They are going to have lots of spares to feed this fleet, and they're going to need it. Seven to ten cycles a day on each airplane on short haul is going to chew through these engines. Granted, a very robust engine that can stay on wing for a very, very long time that's been documented in service.",
+      "zh": "他们手头会有大量备用发动机来供给这支机队，而且他们确实用得上。短途航线上每架飞机每天 7 到 10 个起落循环，对发动机的损耗会非常大。当然，这本身是一款非常皮实耐用的发动机，在翼时间极长，这在实际运营中早有记录。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1900,
+      "speaker": "Jon Ostrower",
+      "en": "Going back to the 717, the BMW Rolls-Royce BR715—by the way, the BR725 is what powers the Gulfstream G650ER, so same family, but very, very, very different missions—but it's been a star performer on the 717.",
+      "zh": "说回 717 上的宝马罗罗 BR715 发动机——顺便提一句，湾流 G650ER 用的就是 BR725，属于同一系列，但执飞的任务截然不同——它在 717 上的表现一直非常亮眼。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1916,
+      "speaker": "Jon Ostrower",
+      "en": "Which, by the way, like all the DC-9 series aircraft, is built like a brick house. There's just something about those rear-mounted engines that flows through the entire design that lets it go on forever.",
+      "zh": "顺便说一句，就像所有 DC-9 系列飞机一样，717 造得像砖房一样结实。那种尾吊发动机的布局好像贯穿了整架飞机的设计基因，让它能一直飞下去。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1929,
+      "speaker": "Brett Snyder",
+      "en": "So that's what we're talking about here, but there is this new generation, the LEAPs and the geared turbofans and all that, beyond this, the 715s and the CFM56s. But that's not—those aren't the winners here?",
+      "zh": "所以这就是我们聊的现状。但在 BR715 和 CFM56 之外，还有新一代发动机，比如 LEAP 和齿轮传动涡扇发动机（GTF）等等。但它们——它们在这里并不是赢家，对吧？"
+    },
+    {
+      "id": 178,
+      "start_sec": 1942,
+      "speaker": "Jon Ostrower",
+      "en": "Uh, no. And look, there are new 120-seat airplanes on the market: E195-E2s in two-class, and A220-100s. Both of those have PW1000G series engines, geared turbofan from Pratt, but those have been very fragile as we've well documented on this show.",
+      "zh": "嗯，不是。你看，市场上确实有新款 120 座级飞机：两舱布局的 E195-E2，还有 A220-100。这两款用的都是普惠的 PW1000G 系列齿轮传动涡扇发动机，但正如我们节目里多次详述的，这些发动机非常脆弱。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1963,
+      "speaker": "Jon Ostrower",
+      "en": "The issue here is durability, not quality, which the powder metal issues are separate. But that durability, which Pratt has tried to field upgrades for—and by the way, CFM has for the LEAP family as well—is really designed to make sure the hot section doesn't wear out as rapidly where it otherwise has in these early years of operation.",
+      "zh": "这里的问题在于耐久性，而不是制造质量（粉末冶金问题另当别论）。普惠一直在尝试推出外场升级方案——顺便说一句，CFM 对 LEAP 系列也是如此——目的就是确保热端部件不会像早期运营阶段那样磨损得那么快。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1987,
+      "speaker": "Jon Ostrower",
+      "en": "That fundamentally takes an engine off the wing far sooner than expected, and it coming off sooner means an airplane that's not available for service, and yes, a very expensive overhaul.",
+      "zh": "这从根本上导致发动机比预期早得多就得拆下大修，而提前拆发就意味着飞机无法投入运营，当然，还有极其高昂的大修费用。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1999,
+      "speaker": "Jon Ostrower",
+      "en": "But look, this is really interesting. My colleague at The Air Current, Howard Slutsken, was actually in Mirabel this week for an A220 event with Airbus, and he asked them about interisland operations. His characterization to me was that it seemed like it wasn't even a market they had thought about for the A220.",
+      "zh": "不过你看，这事挺有意思的。我在 The Air Current 的同事 Howard Slutsken 这周刚好在米拉贝尔参加空客的 A220 活动，他向空客问起了岛际运营的问题。他跟我形容说，空客似乎压根没把岛际市场当成 A220 的目标市场来考虑过。"
+    },
+    {
+      "id": 182,
+      "start_sec": 2016,
+      "speaker": "Jon Ostrower",
+      "en": "You know, they kind of noted that Korean Air was using their A220-300s with a 45-minute turn time. So, yes, I went into the data, and in Diio found that the shortest Korean A220 flight is blocked at 55 minutes, with a weighted average flight time across the entire schedule of 70 minutes.",
+      "zh": "你知道，他们只是提了一嘴，说大韩航空在用 A220-300 执飞，过站时间 45 分钟。于是我去查了数据，在 Diio 里发现大韩航空最短的 A220 航班轮挡时间是 55 分钟，整个航班时刻表的加权平均飞行时间是 70 分钟。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2037,
+      "speaker": "Jon Ostrower",
+      "en": "By the way, Hawaiian's shortest flight is 37 minutes block time; the actual time in the air is far less. But there was a network-wide average for Hawaiian of just 45 minutes.",
+      "zh": "顺便说一句，夏威夷航空最短的航班轮挡时间只有 37 分钟，实际空中飞行时间还要短得多。而夏威夷航空整个岛际网络的平均时间也只有 45 分钟。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2049,
+      "speaker": "Jon Ostrower",
+      "en": "I would say let's put it this way: if you've got an exquisite next-generation engine that burns 20% less fuel, you want to save those cycles for much longer stages. These are not interisland engines.",
+      "zh": "这么说吧：如果你手里有一款极其精密的新一代发动机，油耗能降低 20%，你肯定想把这些起落循环留给更长的航段。它们根本不是为岛际航线准备的发动机。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2061,
+      "speaker": "Brett Snyder",
+      "en": "All right, we got to wrap this up, Jon. Everyone's going to start turning us off here.",
+      "zh": "好了，Jon，咱们得收尾了，不然大家都要关掉不听了。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2065,
+      "speaker": "Jon Ostrower",
+      "en": "Or they're going to start wanting to go to Hawaii to try out a 717 before it gets retired. I know that's what I'm going to do.",
+      "zh": "或者大家会开始想去夏威夷，趁着 717 还没退役去体验一把。反正我是打算这么干。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2071,
+      "speaker": "Brett Snyder",
+      "en": "Who doesn't want to do that? That is the right answer. I actually have one scheduled this summer. But let's sum things up here. This is a very unique market in so many ways, and it's so unique that nobody cares to make the right airplane to serve it anymore. I think that's just the reality of the situation.",
+      "zh": "谁不想呢？这才是正确答案。我其实今年夏天已经安排了一趟。不过咱们总结一下：这在很多方面都是一个非常独特的市场，独特到如今已经没有飞机制造商愿意专门为它造一款合适的飞机了。我觉得这就是现实情况。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2091,
+      "speaker": "Brett Snyder",
+      "en": "But the market itself, we have people traveling in different patterns than anywhere on the mainland. It's also a shifting market with, you know, Prime and Target and all that we talked about. And Hawaiian/Alaska has to figure out how to navigate this.",
+      "zh": "但就市场本身而言，这里旅客的出行规律和美国本土任何地方都不一样。而且这也是一个不断变化的市场，就像我们聊到的亚马逊 Prime 和 Target 那些影响因素。夏威夷航空和阿拉斯加航空必须想办法应对好这一切。"
+    },
+    {
+      "id": 189,
+      "start_sec": 2105,
+      "speaker": "Brett Snyder",
+      "en": "The obvious idea is to fly these older, bigger 737s, but it doesn't necessarily work well for the kamaʻāina if you also reduce frequency. And that's really, I think, the hard part about figuring out how to handle this market.",
+      "zh": "最直观的想法是执飞这些老旧且更大的 737，但如果你同时削减航班频次，这对夏威夷本地居民（kamaʻāina）来说未必好用。我觉得这正是琢磨如何应对这个市场时最棘手的地方。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2118,
+      "speaker": "Brett Snyder",
+      "en": "There's not a great answer to what the next phase of interisland flying looks like. Hawaiian will just need to make the best decision it can and hope it's the right one.",
+      "zh": "对于岛际航线的下一阶段会是什么样子，目前并没有一个完美的答案。夏威夷航空只能尽可能做出最好的决定，并希望它是正确的。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2127,
+      "speaker": "Jon Ostrower",
+      "en": "And someone's got to design an airplane that can fly short ranges again.",
+      "zh": "而且总得有人重新设计一款适合短途飞行的飞机。"
+    },
+    {
+      "id": 192,
+      "start_sec": 2130,
+      "speaker": "Brett Snyder",
+      "en": "Amen. And an engine.",
+      "zh": "说得太对了。还有发动机。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2132,
+      "speaker": "Jon Ostrower",
+      "en": "And an engine. Actually, an engine, really. That's the key.",
+      "zh": "还有发动机。其实真正关键的就是发动机。"
+    },
+    {
+      "id": 194,
+      "start_sec": 2135,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's the issue.",
+      "zh": "没错，问题就在这儿。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2139,
+      "speaker": "Jon Ostrower",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or are interested in sponsoring the podcast, email us at info@theairshowpodcast.com or visit theairshowpodcast.com to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有意赞助本播客，请发送邮件至 info@theairshowpodcast.com，或访问 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2150,
+      "speaker": "Brett Snyder",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑，主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2168,
+      "speaker": "Jon Ostrower",
+      "en": "Do you really need to do that whole segment in the Transatlantic accent?",
+      "zh": "你真的有必要整段都用那种跨大西洋口音来念吗？"
+    },
+    {
+      "id": 198,
+      "start_sec": 2172,
+      "speaker": "Brett Snyder",
+      "en": "The year was 1929.",
+      "zh": "那是在 1929 年。"
+    }
+  ]
+}
