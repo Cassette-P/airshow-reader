@@ -2,7 +2,7 @@
   "schema_version": "3.0",
   "podcast_title": "The Air Show",
   "rss_url": "https://feeds.buzzsprout.com/2329718.rss",
-  "updated_at": "2026-12-24T00:19:34Z",
+  "updated_at": "2026-12-25T05:58:52Z",
   "episodes": [
     {
       "guid": "Buzzsprout-20252112",
@@ -371,6 +371,40 @@
       ],
       "highlights_count": 7,
       "transcript_count": 164
+    },
+    {
+      "guid": "Buzzsprout-19284576",
+      "title": "Jon Says U.S. Airlines Are Going In Reverse",
+      "pub_date": "2026-06-05T10:00:00Z",
+      "duration_sec": 1973,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/19284576-jon-says-u-s-airlines-are-going-in-reverse.mp3",
+      "file": "episodes/Buzzsprout-19284576.json",
+      "summary_zh": "值《The Air Show》第100期之际，三位主播围绕Jon在《The Air Current》发表的深度报告展开激烈辩论。Jon提出核心论点：美国民航业正经历结构性“倒退”，逐步回归喷气时代初期的高成本、高溢价与“去大众化”模式。他以美联航大幅缩减经济舱的787-9客机、全美日均航班减少与FAA系统逼近极限、机场改扩建推高每登机旅客成本（CPE）及达美机队总数反降等数据为证，指出航司加码高端化与联名信用卡并非单纯进攻，而是应对成本飙升与运力瓶颈的防御之举，最终将倒逼新一轮并购整合。对此，Brian与Brett提出反驳，认为高端客舱是在纠正过去低估本土市场的错误，移动端动态付费升舱、机型大型化及里程变现展现了极佳的商业进化，且忠实航空等航司仍在低成本市场实现高速增长。",
+      "key_takeaways_zh": [
+        "Jon认为美国民航业正经历“去大众化”的结构性逆转，半个世纪放松管制带来的低成本红利正在消退，行业重回高成本、高票价轨道。",
+        "全美航空系统已触及运力天花板，不仅航班总量较2019年下降、达美干支线机队总数净减26架，且交付延迟与枢纽饱和正迫使行业走向外延式并购整合。",
+        "机场大规模翻新导致全美每登机旅客成本（CPE）飙升，超高与超低CPE反而分别为美航在迈阿密、夏洛特及达美在亚特兰大构筑了抵御低成本竞争的护城河。",
+        "Brian与Brett反驳称“倒退论”过于悲观，指出高端化、移动端动态付费升舱、机型大型化与联名信用卡变现是航司在当前环境下极具韧性的商业进化，而非行业退步。"
+      ],
+      "highlights_count": 6,
+      "transcript_count": 179
+    },
+    {
+      "guid": "Buzzsprout-19217938",
+      "title": "Fort Lauderdale: The Most Interesting Airport in America",
+      "pub_date": "2026-05-21T18:00:00Z",
+      "duration_sec": 1597,
+      "audio_url": "https://www.buzzsprout.com/2329718/episodes/19217938-fort-lauderdale-the-most-interesting-airport-in-america.mp3",
+      "file": "episodes/Buzzsprout-19217938.json",
+      "summary_zh": "本期节目中，Jon、Brian 与 Brett 剖析精神航空停运后，劳德代尔堡机场（FLL）为何成为全美最具看点的航空战场。主播指出，迈阿密机场由美航主导，每登机旅客成本（CPE）将逼近 30 美元，高成本虽成为美航护城河，却迫使廉航撤离；西棕榈滩体量偏小，劳德代尔堡遂成南佛州唯一具备规模与成本优势的替代门户。面对运力真空，边疆航空、忠实航空和微风航空仅做克制试探，唯有捷蓝航空全力押注：不仅迅速抢占 4 号航站楼国际登机口，还首次推出定向航班波，将此地升级为拉美与加勒比中转枢纽。主播一致认为，凭借本地第一的规模、Mint 高端休闲产品及美联航 Blue Sky 合作加持，捷蓝航空正与美航展开正面交锋，劳德代尔堡也将摆脱超低价模式，步入高黏性枢纽时代。",
+      "key_takeaways_zh": [
+        "迈阿密机场每登机旅客成本（CPE）预计 2031 年逼近 30 美元，高昂费用令廉航望而却步，客观上成为美航巩固拉美门户地位的护城河。",
+        "精神航空停运后，边疆航空、忠实航空与微风航空在劳德代尔堡均严守运力纪律，仅以低频航线或原有基地衔接进行机会型补位。",
+        "捷蓝航空果断大举加码并迅速抢占 4 号航站楼国际登机口，首次建立定向航班波枢纽，仅用极短时间便几乎填平精神航空留下的机场总运力缺口。",
+        "凭借劳德代尔堡更优的中转体验、富裕的高端休闲客群及与美联航的 Blue Sky 合作，捷蓝航空有望依托本地第一的规模变现联名信用卡与贵宾室，正面挑战美航的南佛州霸权。"
+      ],
+      "highlights_count": 7,
+      "transcript_count": 163
     }
   ],
   "show_id": "airshow"

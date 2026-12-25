@@ -1,0 +1,1369 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19284576",
+  "title": "Jon Says U.S. Airlines Are Going In Reverse",
+  "pub_date": "2026-06-05T10:00:00Z",
+  "duration_sec": 1973,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19284576-jon-says-u-s-airlines-are-going-in-reverse.mp3",
+  "summary_zh": "值《The Air Show》第100期之际，三位主播围绕Jon在《The Air Current》发表的深度报告展开激烈辩论。Jon提出核心论点：美国民航业正经历结构性“倒退”，逐步回归喷气时代初期的高成本、高溢价与“去大众化”模式。他以美联航大幅缩减经济舱的787-9客机、全美日均航班减少与FAA系统逼近极限、机场改扩建推高每登机旅客成本（CPE）及达美机队总数反降等数据为证，指出航司加码高端化与联名信用卡并非单纯进攻，而是应对成本飙升与运力瓶颈的防御之举，最终将倒逼新一轮并购整合。对此，Brian与Brett提出反驳，认为高端客舱是在纠正过去低估本土市场的错误，移动端动态付费升舱、机型大型化及里程变现展现了极佳的商业进化，且忠实航空等航司仍在低成本市场实现高速增长。",
+  "key_takeaways_zh": [
+    "Jon认为美国民航业正经历“去大众化”的结构性逆转，半个世纪放松管制带来的低成本红利正在消退，行业重回高成本、高票价轨道。",
+    "全美航空系统已触及运力天花板，不仅航班总量较2019年下降、达美干支线机队总数净减26架，且交付延迟与枢纽饱和正迫使行业走向外延式并购整合。",
+    "机场大规模翻新导致全美每登机旅客成本（CPE）飙升，超高与超低CPE反而分别为美航在迈阿密、夏洛特及达美在亚特兰大构筑了抵御低成本竞争的护城河。",
+    "Brian与Brett反驳称“倒退论”过于悲观，指出高端化、移动端动态付费升舱、机型大型化与联名信用卡变现是航司在当前环境下极具韧性的商业进化，而非行业退步。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 132,
+      "title_zh": "美国民航倒退论与高端化回潮",
+      "summary_zh": "Jon提出美国民航业正迅速走向“倒退”，并以美联航新款787-9为例：该机仅设123个经济舱座位（较2014年大幅缩水），绝大部分空间被划给高端舱位。他将其比作1959年环球航空（TWA）首架707客机的客舱布局，认为行业正重新攀升成本曲线，步入“去大众化”阶段。",
+      "quote_en": "US aviation, the world's original air travel marketplace, is rapidly going backwards."
+    },
+    {
+      "start_sec": 361,
+      "title_zh": "纠错还是防御？高端化策略激辩",
+      "summary_zh": "Brian反驳称美国航司并非倒退，而是在纠正上世纪90年代将航空视为纯低价大宗商品的错误，并指出客舱高密度化与移动端动态付费升舱能有效稳住收益。Jon则强调，高端化不仅是迎合消费偏好的进攻策略，更是应对全线成本上涨与枢纽空域拥堵的防御性反应。",
+      "quote_en": "U.S. airlines are finally fixing mistakes that they made in the 1990s and early 2000s."
+    },
+    {
+      "start_sec": 795,
+      "title_zh": "系统逼近极限与达美机队逆收缩",
+      "summary_zh": "Jon列举数据指出，全美安检客流较2019年增长7%，但去年航班排班却减少22万架次，FAA局长亦直言现有系统已达极限；受供应链、发动机及飞行员短缺影响，达美过去五年虽接收240架新机，干支线机队总数反净减26架。Brett回应称，航司正通过机型大型化在不增加航班频次的前提下持续扩充运力。",
+      "quote_en": "Overall, U.S. airports last year saw on average 1,000 fewer daily flights than before the pandemic."
+    },
+    {
+      "start_sec": 1196,
+      "title_zh": "机场翻新推高CPE与成本护城河",
+      "summary_zh": "全美机场现代化改建导致航司每登机旅客成本（CPE）大幅跃升，2025年美联航、西南航空和达美相关费用均录得两位数增长，哥伦布、伯班克与奥马哈等机场CPE更将飙升数倍。Brian与Jon指出，迈阿密的超高CPE以及亚特兰大、夏洛特的超低CPE，正成为保护大型枢纽航司免受低成本航司冲击的护城河。",
+      "quote_en": "There's a $950 million terminal modernization happening in Omaha that's going to raise the CPE from $8.16 in 2024 to $22.37 by 2030."
+    },
+    {
+      "start_sec": 1487,
+      "title_zh": "忠实航空逆势增长能否证伪天花板",
+      "summary_zh": "Brett以忠实航空去年超12%的增速为例，指出该航司主动避开高CPE枢纽、专注点对点非拥堵中小机场，证明行业仍有增长空间。Jon回应称忠实航空恰恰是“印证规律的例外”，其模式正说明大型枢纽航司受困于结构性瓶颈，且忠实航空自身也已通过收购太阳城航空率先开启整合。",
+      "quote_en": "This is an airline that actively runs away from high CPE. It finds markets where it can still grow quickly and not with a premium product."
+    },
+    {
+      "start_sec": 1711,
+      "title_zh": "航司信用卡化与新一轮并购终局",
+      "summary_zh": "Jon指出，达美去年仅从美国运通合作中就狂揽82亿美元，各大航司实质上已成为“带飞机的信用卡公司”，靠金融收入对冲运营成本并绕开票价上限。Brian称赞将凭空创造的里程卖给银行是天才商业模式，但Jon总结道，在成本、空域与登机口多重死锁下，大型航司未来唯有通过并购或退出市场（被收购）才能破局。",
+      "quote_en": "Delta made $8.2 billion last year on its Amex deal. It's staggering. And it's exactly why everyone is rushing in that direction."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "boondoggle",
+      "meaning_zh": "公费享乐差事；劳民伤财的活动",
+      "note_zh": "美式英语高频口语，常带戏谑色彩地指代那些名义上是商务出差或行业峰会（如IATA年会）、实则充满招待宴请的公费差旅。",
+      "start_sec": 92
+    },
+    {
+      "term": "LOPA",
+      "meaning_zh": "客舱客座布局图",
+      "note_zh": "英文 Layout of Passenger Accommodations 的缩写，是航空业核心术语，用于描述飞机客舱内各舱位座位数、排距与服务设施的精确分布。",
+      "start_sec": 108
+    },
+    {
+      "term": "undemocratization",
+      "meaning_zh": "去大众化；逆普及化",
+      "note_zh": "由 democratization（大众化/普及化）加否定前缀构成，Jon借此指代美国民航正告别放松管制后的平价飞行时代，重新向高消费群体倾斜。",
+      "start_sec": 338
+    },
+    {
+      "term": "densification",
+      "meaning_zh": "客舱高密度化",
+      "note_zh": "航空运营术语，指航司通过每排增设座位或缩小前后排距来增加经济舱座位数，以摊薄单位成本并腾出前舱空间部署高端座位。",
+      "start_sec": 615
+    },
+    {
+      "term": "inorganic strategy",
+      "meaning_zh": "非内生增长战略；外延式战略",
+      "note_zh": "商业与金融常用词，与靠自身扩产开航的“内生增长（organic growth）”相对，指航司在增长见顶时通过收购或合并其他航司来实现扩张。",
+      "start_sec": 749
+    },
+    {
+      "term": "upgauging",
+      "meaning_zh": "机型大型化；换大机型",
+      "note_zh": "航线网络规划核心术语，指在机场起降时刻受限时，用座位数更多的干线大飞机替代支线小飞机，从而在不增加航班频次的情况下提升运力。",
+      "start_sec": 911
+    },
+    {
+      "term": "cost per enplanement (CPE)",
+      "meaning_zh": "每登机旅客成本",
+      "note_zh": "机场财务核心指标，衡量航司在某机场每运送一名始发登机旅客所需分摊的起降费与航站楼租金，切勿与航司单位座英里成本（CASM）混淆。",
+      "start_sec": 1245
+    },
+    {
+      "term": "cost convergence",
+      "meaning_zh": "成本趋同",
+      "note_zh": "美联航CEO Scott Kirby常引用的行业概念，指在人力、维修与机场费用普涨的背景下，超低成本航司与大型传统航司之间的单位成本差距正急剧缩小。",
+      "start_sec": 1341
+    }
+  ],
+  "references": [
+    {
+      "title": "The Air Current Special Report on the State of the U.S. Airline Industry",
+      "creator": "Jon Ostrower",
+      "category": "article",
+      "note_zh": "本期节目的核心讨论蓝本，Jon历时近两年撰写，系统阐述了美国民航业因成本攀升、设施瓶颈与高端化转型而正在“逆向倒退”的宏观理论。",
+      "start_sec": 49,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor in chief of The Air Current.",
+      "zh": "我是《The Air Current》的主编 Jon Ostrower。"
+    },
+    {
+      "id": 2,
+      "start_sec": 5,
+      "speaker": "Brett Snyder",
+      "en": "I'm Brett Snyder, author of Cranky Flier.",
+      "zh": "我是《Cranky Flier》的作者 Brett Snyder。"
+    },
+    {
+      "id": 3,
+      "start_sec": 6,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer. You're listening to The Air Show, the podcast where we talk about what happens in the business of the sky.",
+      "zh": "我是 Brian Sumers，我撰写《The Airline Observer》。您正在收听的是《The Air Show》，一档探讨天空商业世界动态的播客。"
+    },
+    {
+      "id": 4,
+      "start_sec": 15,
+      "speaker": "Brian Sumers",
+      "en": "Can you guys believe this is our 100th episode?",
+      "zh": "你们敢相信这是我们的第100期节目了吗？"
+    },
+    {
+      "id": 5,
+      "start_sec": 18,
+      "speaker": "Brett Snyder",
+      "en": "Is it wrong to say it feels like our thousandth episode? But listen, uh, 100 is not a teeny tiny milestone, I think we can all agree.",
+      "zh": "如果我说感觉像第1000期了，是不是不太合适？但说真的，100期可不是什么微不足道的里程碑，我想大家都同意这一点。"
+    },
+    {
+      "id": 6,
+      "start_sec": 27,
+      "speaker": "Brian Sumers",
+      "en": "Nope, it's not, Brett. Congratulations to all of us. A little self-aggrandizement there, but that's okay. Here's to a hundred more.",
+      "zh": "没错，Brett，这确实意义非凡。祝贺我们大家。虽然有点自吹自擂，但没关系。干杯，敬下一个100期。"
+    },
+    {
+      "id": 7,
+      "start_sec": 35,
+      "speaker": "Brett Snyder",
+      "en": "I really wanted to celebrate by doing an outtake show, but I'm pretty sure nobody would ever listen again if they just heard me singing at you guys for 30 minutes like throughout the episodes. That's probably not going to work well. So, uh, I guess we have to do something different.",
+      "zh": "我本来很想做一期花絮集锦来庆祝，但我敢肯定，如果大家听我在节目里对着你们唱30分钟的歌，以后就再也不会听了。这招估计行不通。所以，我想我们得换点别的玩法。"
+    },
+    {
+      "id": 8,
+      "start_sec": 49,
+      "speaker": "Brett Snyder",
+      "en": "Jon, you just published an extremely lengthy special report in The Air Current on the state of the US airline industry that reads a lot like what I've heard you call your grand unifying theory for the future of this business.",
+      "zh": "Jon，你刚刚在《The Air Current》上发表了一篇关于美国航空业现状的超长特别报道，读起来很像我之前听你说过的关于这个行业未来的“大一统理论”。"
+    },
+    {
+      "id": 9,
+      "start_sec": 64,
+      "speaker": "Jon Ostrower",
+      "en": "Indeed, I did, and put an asterisk on that in the United States, but there are probably implications for the rest of the world over the long term. And yes, I thought this business needed a proper New Yorker-length feature on the US airlines given, you know, broadly gesturing here, what we've been through since the pandemic.",
+      "zh": "没错，我确实写了，而且在“美国”这个限定词上加了个星号，因为从长远来看，这可能对世界其他地区也有影响。是的，考虑到疫情以来我们所经历的一切，我认为这个行业需要一篇像《纽约客》那样有深度的长篇特写来剖析美国航司。"
+    },
+    {
+      "id": 10,
+      "start_sec": 80,
+      "speaker": "Jon Ostrower",
+      "en": "And given that Brian and I are both headed to Brazil later this week for the IATA AGM, everything pointed to a good opportunity to step back and see where we are for the market that we call home.",
+      "zh": "再加上 Brian 和我本周晚些时候都要去巴西参加国际航协（IATA）年度大会，种种因素都表明，现在是一个很好的机会，让我们退一步，审视一下我们称之为“大本营”的这个市场究竟处于什么位置。"
+    },
+    {
+      "id": 11,
+      "start_sec": 92,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I'm looking forward to your discussion here, Jon, but first I have to tell you I am so excited for everyone's favorite boondoggle. I hope Airbus and Boeing still have their robust shrimp cocktail budget. We're going to Rio.",
+      "zh": "是的，我很期待你接下来的讨论，Jon，但首先我得说，我对大家最喜欢的这场“公费盛宴”感到非常兴奋。希望空客和波音依然保留着他们丰厚的鸡尾酒虾预算。我们要去里约了。"
+    },
+    {
+      "id": 12,
+      "start_sec": 108,
+      "speaker": "Brian Sumers",
+      "en": "I'm not sure that anything can top my experience last year when Ben Smith talked for like hours with me at 1:00 in the morning about LOPAs and liveries in the hotel lobby. The man is an avgeek to the core and I love it.",
+      "zh": "我不知道还有什么能超越我去年在酒店大堂的经历，当时 Ben Smith 在凌晨1点和我聊了好几个小时关于客舱客座布局图（LOPA）和飞机涂装的话题。他骨子里就是个航空迷，我太喜欢这样了。"
+    },
+    {
+      "id": 13,
+      "start_sec": 123,
+      "speaker": "Brian Sumers",
+      "en": "But Jon, I know you don't want to talk about parties, LOPAs, or liveries today. Tell us what is on your mind with this New Yorker-length opus.",
+      "zh": "不过 Jon，我知道你今天不想聊派对、LOPA 或者涂装。跟我们说说你这篇《纽约客》级别的鸿篇巨制里都在想些什么吧。"
+    },
+    {
+      "id": 14,
+      "start_sec": 132,
+      "speaker": "Jon Ostrower",
+      "en": "This was a piece that I actually started working on in the summer of 2024, so almost two years ago now, and I kept accumulating reporting that supported the central thesis: US aviation, the world's original air travel marketplace, is rapidly going backwards.",
+      "zh": "这篇报道其实我从2024年夏天就开始写了，距今差不多两年了。在此期间，我不断积累支持这一核心论点的素材：作为全球航空旅行市场的发源地，美国航空业正在迅速倒退。"
+    },
+    {
+      "id": 15,
+      "start_sec": 147,
+      "speaker": "Brian Sumers",
+      "en": "Really, Jon? I mean, are you serious? I'm not sure that I agree, but please make your case.",
+      "zh": "真的吗，Jon？我是说，你认真的吗？我不太确定我是否同意，但请阐述你的观点。"
+    },
+    {
+      "id": 16,
+      "start_sec": 153,
+      "speaker": "Jon Ostrower",
+      "en": "Well, sort of looking at the post-pandemic period, I was sort of looking at different data points around how airlines were adapting to where we are right now. But I think it really kind of came together when I was wandering through United's elevated, in quotes, 787-9 in March at the company's media day in LA that Brett and I went to.",
+      "zh": "嗯，回顾疫情后的这段时期，我一直在观察航司如何适应当前局面的各种数据点。但真正让我把这些线索串联起来的，是今年3月我和 Brett 一起参加美联航在洛杉矶举办的媒体日活动，当时我正走过他们所谓“升级版”的 787-9 客舱。"
+    },
+    {
+      "id": 17,
+      "start_sec": 170,
+      "speaker": "Jon Ostrower",
+      "en": "I was really struck by how much of a throwback that airplane really is.",
+      "zh": "我当时真的被这架飞机的“复古”程度震撼到了。"
+    },
+    {
+      "id": 18,
+      "start_sec": 175,
+      "speaker": "Brett Snyder",
+      "en": "Yes, I was there with you, but how do you call state-of-the-art flat beds, Bluetooth, 4K OLED screens a throwback? Like maybe if we were stepping on an American A320 or something.",
+      "zh": "是的，我当时也在场，但你怎么能把最先进的平躺座椅、蓝牙和 4K OLED 屏幕称为“复古”呢？如果我们登上的是美航的 A320 之类的老飞机，那倒还说得过去。"
+    },
+    {
+      "id": 19,
+      "start_sec": 187,
+      "speaker": "Brian Sumers",
+      "en": "Hey man, those are good America West airplanes. You know them better than anybody, right?",
+      "zh": "嘿，伙计，那些可是美西航空（America West）的好飞机啊。你比谁都了解它们，对吧？"
+    },
+    {
+      "id": 20,
+      "start_sec": 190,
+      "speaker": "Brett Snyder",
+      "en": "I do. Yeah.",
+      "zh": "我确实了解。没错。"
+    },
+    {
+      "id": 21,
+      "start_sec": 192,
+      "speaker": "Jon Ostrower",
+      "en": "You know, look, not the tech, of course, but the layout of the airplane. You have to walk past the wing and past door three of four on this 200-plus foot long airplane before you get to an economy seat. This is a premium behemoth.",
+      "zh": "听着，我说的当然不是技术配置，而是飞机的客舱布局。在这架200多英尺长的飞机上，你必须走过机翼，走过四个舱门中的第三个门，才能看到经济舱座位。这简直是一个高端舱位的巨无霸。"
+    },
+    {
+      "id": 22,
+      "start_sec": 209,
+      "speaker": "Jon Ostrower",
+      "en": "When United took its first 787-9 from Boeing in 2014, there were 252 seats on that airplane, 202 of which were in coach. Its latest cabin design only has 123 economy seats.",
+      "zh": "2014年美联航从波音接收第一架 787-9 时，机上共有252个座位，其中202个是经济舱。而它最新的客舱设计只有123个经济舱座位。"
+    },
+    {
+      "id": 23,
+      "start_sec": 225,
+      "speaker": "Jon Ostrower",
+      "en": "Most of the real estate on this airplane is earmarked for premium seating: 35 Premium Plus recliners, 64 plush Polaris business class lie-flat seats, plus their new studio pods, and yes, room for a guest and a caviar service.",
+      "zh": "这架飞机上的大部分空间都划给了高端舱位：35个豪华经济舱（Premium Plus）可倾斜座椅、64个奢华的 Polaris 商务舱平躺座椅，外加他们全新的“工作室”套间（Studio Pods），没错，里面甚至还有容纳客人的空间和鱼子酱服务。"
+    },
+    {
+      "id": 24,
+      "start_sec": 240,
+      "speaker": "Brett Snyder",
+      "en": "Okay, so this is what a lot of airlines are doing though. We've seen them expanding premium seating. That's not really anything new.",
+      "zh": "好吧，但这其实是很多航司都在做的事情。我们看到大家都在扩大高端舱位。这算不上什么新鲜事。"
+    },
+    {
+      "id": 25,
+      "start_sec": 247,
+      "speaker": "Brian Sumers",
+      "en": "I'll also remind you guys that this is a sub-fleet. There are also going to be 787-9 deliveries that do not have this configuration.",
+      "zh": "我还要提醒你们，这只是一个子机队。未来交付的 787-9 中，也有一部分不会采用这种构型。"
+    },
+    {
+      "id": 26,
+      "start_sec": 255,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, I mean it's okay, this is not going to be United's whole 787 fleet. This is definitely going to be a big subset of the fleet. And no, premium seating is not a new trend.",
+      "zh": "是的，我的意思是，这确实不会是美联航整个 787 机队的标准，但绝对会占据机队中很大一部分比例。而且没错，增加高端舱位并不是什么新趋势。"
+    },
+    {
+      "id": 27,
+      "start_sec": 267,
+      "speaker": "Jon Ostrower",
+      "en": "But the density of premium seats, outside of I think, you know, the A350-900 ULR at Singapore and actually I think British Airways A350-1000 has a very, very premium LOPA.",
+      "zh": "但如此高密度的高端舱位配置，除了新加坡航空的 A350-900ULR，以及英航的 A350-1000 拥有非常非常高端的 LOPA 之外，几乎很少见。"
+    },
+    {
+      "id": 28,
+      "start_sec": 278,
+      "speaker": "Brett Snyder",
+      "en": "Don't forget the MGM Grand Air 727.",
+      "zh": "别忘了美高梅大酒店航空（MGM Grand Air）的 727。"
+    },
+    {
+      "id": 29,
+      "start_sec": 280,
+      "speaker": "Jon Ostrower",
+      "en": "Oh, of course, you can't. Absolutely, absolutely. Or while we're at it, the Sands A340-500 or something, right? Or, you know, remember the 747SP?",
+      "zh": "哦，那当然，绝对不能忘。既然说到这了，还有金沙集团的 A340-500 之类的，对吧？或者，你们还记得 747SP 吗？"
+    },
+    {
+      "id": 30,
+      "start_sec": 289,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, they're still around somewhere.",
+      "zh": "记得，它们现在应该还在某个地方飞着呢。"
+    },
+    {
+      "id": 31,
+      "start_sec": 291,
+      "speaker": "Jon Ostrower",
+      "en": "But look, why is this going backwards? It's not going to be the entire state of the industry, but I think when you look at the deployment of XLRs, you look at the deployment of 787...",
+      "zh": "但听着，为什么说这是一种倒退呢？这当然不是整个行业的全貌，但我想，当你看看 A321XLR 的部署，看看 787 的部署……"
+    },
+    {
+      "id": 32,
+      "start_sec": 300,
+      "speaker": "Jon Ostrower",
+      "en": "...787-9s, you look at what Delta is doing around its A350-1000s that are coming. This is going back to an earlier age of aviation.",
+      "zh": "……看看 787-9，看看达美围绕即将交付的 A350-1000 所做的布局，这其实是在倒退回航空业的早期时代。"
+    },
+    {
+      "id": 33,
+      "start_sec": 310,
+      "speaker": "Jon Ostrower",
+      "en": "I actually went back and found the original 111-seat LOPA from TWA's first delivery of a 707 by Boeing in 1959. That airplane was also mostly first-class seats, almost in a very similar layout.",
+      "zh": "我其实专门去查了波音 1959 年向环球航空（TWA）交付的首架 707 的原始 111 座 LOPA。那架飞机也几乎全是头等舱座位，布局非常相似。"
+    },
+    {
+      "id": 34,
+      "start_sec": 325,
+      "speaker": "Jon Ostrower",
+      "en": "Obviously no lie-flats there, but it was an airplane designed for the people who could afford flying. And in a regulated airline business, that meant higher fares to cover the operating costs of new jet airplanes.",
+      "zh": "当然那时候没有全平躺座椅，但那是一架专为负担得起坐飞机的人设计的飞机。在受管制的航空业中，这意味着需要更高的票价来覆盖新型喷气式飞机的运营成本。"
+    },
+    {
+      "id": 35,
+      "start_sec": 338,
+      "speaker": "Jon Ostrower",
+      "en": "That reverse that we're seeing here is going back up the cost curve in what is fundamentally an undemocratization, whether you want to call it that or not, or premiumization as we've come to coin it, of this industry.",
+      "zh": "我们现在看到的这种逆转，是在沿着成本曲线向上回溯，无论你愿不愿意这么称呼，这本质上就是这个行业的“去大众化”，或者用我们现在常说的词，叫“高端化”。"
+    },
+    {
+      "id": 36,
+      "start_sec": 349,
+      "speaker": "Jon Ostrower",
+      "en": "And ultimately the benefits of a half century of deregulation are dwindling. Costs are going up, government's getting more involved again, and what that means is that they are fundamentally constrained about how they can grow.",
+      "zh": "最终，半个世纪以来放松管制带来的红利正在逐渐消退。成本在上升，政府又开始更多地介入，而这意味着航司在增长方式上受到了根本性的限制。"
+    },
+    {
+      "id": 37,
+      "start_sec": 361,
+      "speaker": "Brian Sumers",
+      "en": "Jon, you know that I fashion myself the world's foremost LOPA expert, and I need to disagree with some of the things that you said there. I mean, you talk about U.S. airlines going back 50 years or more than that on their cabin designs.",
+      "zh": "Jon，你知道我自诩为世界上最顶尖的 LOPA 专家，对于你刚才说的一些观点，我必须表示反对。我是说，你谈到美国航司的客舱设计倒退了 50 年甚至更久。"
+    },
+    {
+      "id": 38,
+      "start_sec": 378,
+      "speaker": "Brian Sumers",
+      "en": "But what I think is actually happening here is U.S. airlines are finally fixing mistakes that they made in the 1990s and early 2000s. We all remember that a lot of these carriers convinced themselves that this was a commodity business where the lowest cost won.",
+      "zh": "但我认为实际上正在发生的是，美国航司终于在纠正他们 1990 年代和 2000 年代初犯下的错误。我们都记得，当时很多航司说服自己，这是一门同质化商品生意，成本最低者得天下。"
+    },
+    {
+      "id": 39,
+      "start_sec": 396,
+      "speaker": "Brian Sumers",
+      "en": "Of course, a lot of these legacy carriers didn't have particularly low costs, but they tried to get them down as much as they could. But here's the thing that I've learned since then. U.S. airlines were very, very stupid then.",
+      "zh": "当然，很多传统全服务航司的成本并没有特别低，但他们当时竭尽全力压低成本。不过这是我后来才明白的道理：美国航司那时候真是太蠢了。"
+    },
+    {
+      "id": 40,
+      "start_sec": 408,
+      "speaker": "Brian Sumers",
+      "en": "They served a huge domestic market in the largest economy in the world, and yet they had way smaller premium cabins than many other carriers elsewhere.",
+      "zh": "他们服务着全球最大经济体中庞大的国内市场，但他们的高端舱位规模却比世界其他地区的许多航司小得多。"
+    },
+    {
+      "id": 41,
+      "start_sec": 420,
+      "speaker": "Brian Sumers",
+      "en": "So this is something I spoke about last year with the CEO of WestJet, Alexis von Hoensbroech.",
+      "zh": "去年我曾和西捷航空（WestJet）的 CEO Alexis von Hoensbroech 聊过这件事。"
+    },
+    {
+      "id": 42,
+      "start_sec": 427,
+      "speaker": "Brett Snyder",
+      "en": "Ooh, we love to say his name.",
+      "zh": "哦，我们可太喜欢念他的名字了。"
+    },
+    {
+      "id": 43,
+      "start_sec": 429,
+      "speaker": "Jon Ostrower",
+      "en": "Friend of the pod.",
+      "zh": "本播客的老朋友了。"
+    },
+    {
+      "id": 44,
+      "start_sec": 430,
+      "speaker": "Brian Sumers",
+      "en": "But you know that Alexis, before he was at WestJet, which has small premium cabins, was at the Lufthansa Group. And he reminded me that U.S. carriers may have shrunk premium for a long time there, but you know who didn't? Lufthansa didn't and BA didn't.",
+      "zh": "但你们知道，Alexis 在去高端舱位很小的西捷航空之前，曾在汉莎航空集团任职。他提醒我，美国航司可能长期缩减了高端舱位，但你知道谁没有吗？汉莎航空没有，英航也没有。"
+    },
+    {
+      "id": 45,
+      "start_sec": 447,
+      "speaker": "Brian Sumers",
+      "en": "Anyone been on a BA A380 recently? How many premium seats does that thing have?",
+      "zh": "最近有人坐过英航的 A380 吗？那架飞机上有多少个高端舱位？"
+    },
+    {
+      "id": 46,
+      "start_sec": 453,
+      "speaker": "Jon Ostrower",
+      "en": "Zero, it's a trick question.",
+      "zh": "零个，这是一个脑筋急转弯。"
+    },
+    {
+      "id": 47,
+      "start_sec": 455,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, yeah, yeah. So world's best business class up there and first class. But okay, London is a special market, it deserves that, although Frankfurt is a little less special and it has that airplane.",
+      "zh": "对对对，上面有全球最好的商务舱和头等舱。好吧，伦敦是个特殊市场，它配得上这种配置，虽然法兰克福没那么特殊，但也配了那款飞机。"
+    },
+    {
+      "id": 48,
+      "start_sec": 466,
+      "speaker": "Brian Sumers",
+      "en": "But United has hubs in New York, big city, San Francisco, tech hubs, a lot of other major cities. Delta has built hubs in major cities. You should be running tons of premium on those routes. Thank God these guys finally figured it out. But it sounds like you see this differently.",
+      "zh": "但美联航在纽约这样的大城市、旧金山这样的科技中心以及其他许多大城市都有枢纽。达美也在大城市建了枢纽。在这些航线上本就应该投放大量高端舱位。谢天谢地，这些家伙终于想明白了。但听起来你的看法不太一样。"
+    },
+    {
+      "id": 49,
+      "start_sec": 488,
+      "speaker": "Brett Snyder",
+      "en": "Hey, Brian, please don't say thank God, because you're just going to get Scott Kirby's ego bigger again.",
+      "zh": "嘿，Brian，请别说“谢天谢地”，因为你这样只会让 Scott Kirby 再次膨胀起来。"
+    },
+    {
+      "id": 50,
+      "start_sec": 494,
+      "speaker": "Brian Sumers",
+      "en": "Oh!",
+      "zh": "哦！"
+    },
+    {
+      "id": 51,
+      "start_sec": 496,
+      "speaker": "Jon Ostrower",
+      "en": "I really wanted to go back through the last 100 episodes and figure out how many times we actually said Scott Kirby to figure out how much is in the jar right now.",
+      "zh": "我真想回去翻翻过去 100 期节目，数数我们到底提了多少次 Scott Kirby，算算现在“罚款罐”里该有多少钱了。"
+    },
+    {
+      "id": 52,
+      "start_sec": 503,
+      "speaker": "Brian Sumers",
+      "en": "Jon, go on, tell me why I'm wrong.",
+      "zh": "Jon，继续说，告诉我为什么我错了。"
+    },
+    {
+      "id": 53,
+      "start_sec": 505,
+      "speaker": "Jon Ostrower",
+      "en": "I don't think you're wrong. You can't count out the Middle Eastern carriers in this discussion as well, in terms of their ability to put premium products into the market that people fundamentally wanted to pay for.",
+      "zh": "我不认为你错了。在这场讨论中，你也不能忽视中东航司，因为他们有能力向市场投放人们真正愿意花钱购买的高端产品。"
+    },
+    {
+      "id": 54,
+      "start_sec": 516,
+      "speaker": "Jon Ostrower",
+      "en": "But at the same time, for the longest time, while the U.S. and some European airlines were being like, these guys are able to pay for this because of how they're structured, in terms of the verticalization of their industries domestically, in terms of like, look, the shareholder, right? It's the government in a lot of these places, and it's just the way of they're competing.",
+      "zh": "但与此同时，在很长一段时间里，美国和一些欧洲航司一直在说，这些中东航司之所以能负担得起这种投入，是因为他们的架构方式，比如国内产业链的垂直整合，以及你看，他们的股东是谁？在很多这类地方，股东就是政府，这就是他们的竞争方式。"
+    },
+    {
+      "id": 55,
+      "start_sec": 538,
+      "speaker": "Jon Ostrower",
+      "en": "So yes, there's a lot of catch-up that's gone on here. But I think it's really important—I don't think you can look at premium in isolation. I think it's presented as an offensive strategy to take advantage of the changing tastes of the traveler, maybe a catch-up offensive strategy, but definitely an offensive strategy.",
+      "zh": "所以是的，这里确实有很多追赶的成分。但我认为非常重要的一点是，你不能孤立地看待高端化。它被包装成一种进攻性策略，用来迎合旅客不断变化的品味，也许是一种追赶型的进攻策略，但绝对被视为进攻策略。"
+    },
+    {
+      "id": 56,
+      "start_sec": 552,
+      "speaker": "Jon Ostrower",
+      "en": "But I think that's fundamentally only part of the story here. I think more importantly, in the U.S., it's equally a defensive reaction to answer the question of how do you solve number one, rising costs on literally everything.",
+      "zh": "但我认为这从根本上只是故事的一部分。更重要的是，在美国，这同样是一种防御性反应，用来回答如何解决两个问题：第一，几乎所有东西的成本都在上升。"
+    },
+    {
+      "id": 57,
+      "start_sec": 568,
+      "speaker": "Jon Ostrower",
+      "en": "And two, the inability for the U.S. air traffic system, most notably at hubs, to accommodate more flights on more airplanes.",
+      "zh": "第二，美国的空中交通系统——尤其是在枢纽机场——已经无法容纳更多飞机和更多航班。"
+    },
+    {
+      "id": 58,
+      "start_sec": 576,
+      "speaker": "Brett Snyder",
+      "en": "I sort of agree on point one. Airlines need people to pay more money to cover costs, we know this. Spirit...",
+      "zh": "第一点我勉强同意。航司需要旅客付更多的钱来覆盖成本，这我们都知道。精神航空……"
+    },
+    {
+      "id": 59,
+      "start_sec": 582,
+      "speaker": "Brett Snyder",
+      "en": "...knew this, everyone knows this. Premium is the best way to do that in today's world. It's easier to get people to pay more to get more as opposed to just pay more for the basic product.",
+      "zh": "……知道这一点，大家都知道这一点。在当今世界，高端化是实现这一目标的最佳方式。让人们多付钱去获得更多服务，比单纯让他们为基础产品多付钱更容易。"
+    },
+    {
+      "id": 60,
+      "start_sec": 593,
+      "speaker": "Brett Snyder",
+      "en": "But whether that continues to be the case forever, I'm not as convinced as some CEOs out there. It has made sense for a while now, so I get why they're thinking about it this way.",
+      "zh": "但这种情况是否会永远持续下去，我可不像外面的一些 CEO 那么确信。这在一段时间内确实行得通，所以我理解他们为什么会这样想。"
+    },
+    {
+      "id": 61,
+      "start_sec": 603,
+      "speaker": "Brett Snyder",
+      "en": "And I understand what you're saying as well, Brian, about, you know, you have to play to the markets that you're in, which they have not been doing for a long time. But there will probably come a time when airlines wish they had more coach seating again, I'm guessing.",
+      "zh": "Brian，我也理解你说的，就是你必须迎合你所在的市场，而这一点他们很长一段时间以来都没有做到。但我猜，总有一天航司会希望自己当初能多留一些经济舱座位。"
+    },
+    {
+      "id": 62,
+      "start_sec": 615,
+      "speaker": "Brian Sumers",
+      "en": "A couple of things, Brett. I think they have enough coach seating. I understand we have some airplanes that have a lot of premium right now, but there's also the densification trend.",
+      "zh": "Brett，我有几点看法。我认为他们的经济舱座位是足够的。我理解我们现在有些飞机的高端舱位占比很高，但同时也存在高密度客舱布局的趋势。"
+    },
+    {
+      "id": 63,
+      "start_sec": 628,
+      "speaker": "Brian Sumers",
+      "en": "So you look at these widebody airplanes, maybe it's not as comfortable as it once was—actually, it's definitely not as comfortable as it once was—but when you add a seat to every row, which is essentially what has happened, you still end up with a lot of coach seats.",
+      "zh": "你看看这些宽体机，也许不像以前那么舒适了——事实上，肯定没有以前那么舒适了——但当你给每一排都增加一个座位时，这正是目前普遍发生的情况，你最终还是会拥有大量的经济舱座位。"
+    },
+    {
+      "id": 64,
+      "start_sec": 642,
+      "speaker": "Brian Sumers",
+      "en": "And then the second thing that is important is people talk about is premium going to last, is it not going to last. But airlines have another weapon in their arsenal that they didn't have 20 years ago, and that is technology, especially mobile.",
+      "zh": "第二件重要的事是，大家都在讨论高端化能否持久。但航司手里还有另一个 20 年前没有的武器，那就是技术，尤其是移动端技术。"
+    },
+    {
+      "id": 65,
+      "start_sec": 659,
+      "speaker": "Brian Sumers",
+      "en": "If you give people an offer to buy up to business class or premium economy at the last moment, even I think in a weaker economy, as long as it is discounted, you're going to see a lot more revenue from those seats than you did back in the day.",
+      "zh": "如果你在最后一刻向旅客提供升舱到商务舱或超级经济舱的报价，我认为即使在经济疲软的时期，只要有折扣，你从这些座位中获得的收入也会比过去多得多。"
+    },
+    {
+      "id": 66,
+      "start_sec": 675,
+      "speaker": "Brian Sumers",
+      "en": "Back in the day, you either gave them away to a frequent flyer, or some poor agent got on the PA system at the gate and begged people to buy up for a fixed price.",
+      "zh": "过去，你要么把这些座位免费送给常旅客，要么就是某个可怜的地勤人员在登机口通过广播系统哀求大家以固定价格升舱。"
+    },
+    {
+      "id": 67,
+      "start_sec": 687,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's a good point. I see what you're saying. I think I was maybe just getting hung up on some of these super premium aircraft, which is more of a subset, and I know we'll talk more about that.",
+      "zh": "是的，这很有道理。我明白你的意思。我想我可能只是太纠结于那些超高端配置的飞机了，那其实只是少数子集，我知道我们后面还会详细聊到。"
+    },
+    {
+      "id": 68,
+      "start_sec": 696,
+      "speaker": "Brett Snyder",
+      "en": "But in general, yes. United has 200 seats on an A321neo. That is a remarkable feat of engineering.",
+      "zh": "但总的来说，没错。美联航在一架 A321neo 上装了 200 个座位。这真是一项了不起的工程壮举。"
+    },
+    {
+      "id": 69,
+      "start_sec": 703,
+      "speaker": "Brian Sumers",
+      "en": "And a snack bar.",
+      "zh": "而且还有一个零食吧。"
+    },
+    {
+      "id": 70,
+      "start_sec": 704,
+      "speaker": "Brett Snyder",
+      "en": "And a snack bar.",
+      "zh": "而且还有一个零食吧。"
+    },
+    {
+      "id": 71,
+      "start_sec": 705,
+      "speaker": "Jon Ostrower",
+      "en": "Well, I think everything you're saying actually is supporting my overall thesis, that fundamentally, technology is an extraordinary enabler. But I think when you connect it to the loyalty question and the credit card question, which we'll talk about later, how this fits is that there is a common thread here.",
+      "zh": "嗯，我觉得你们说的这些其实都在支持我的整体论点，也就是从根本上说，技术是一个非凡的赋能工具。但当你把它与常旅客计划和联名信用卡问题联系起来时——我们稍后会谈到——你会发现这里面有一条共同的主线。"
+    },
+    {
+      "id": 72,
+      "start_sec": 722,
+      "speaker": "Jon Ostrower",
+      "en": "That affects the state of the entire business to recognize that there is a fundamental limitation in how this industry can grow. And at the end of the day, what connects the end of Spirit and what connects United wanting to merge with American?",
+      "zh": "这影响了整个行业的状况，让大家认识到这个行业的增长方式存在根本性的局限。归根结底，是什么将精神航空的终局与美联航想和美航合并联系在一起的？"
+    },
+    {
+      "id": 73,
+      "start_sec": 738,
+      "speaker": "Jon Ostrower",
+      "en": "These are two massive, massive moments for this industry, and they are inherently linked in my mind. They are both fundamentally trying to outrun the costs and constraints of this business.",
+      "zh": "这对这个行业来说是两个极其重大的时刻，在我看来它们有着内在的联系。从根本上说，它们都在试图跑赢这个行业的成本和限制。"
+    },
+    {
+      "id": 74,
+      "start_sec": 749,
+      "speaker": "Jon Ostrower",
+      "en": "And the only way to do that is through inorganic strategy, which is either you get bought by another carrier, or you buy another carrier to grow. Even if United gets all the airplanes it wants, there are big questions around its ability to fit them into its operation.",
+      "zh": "而实现这一目标的唯一途径就是通过外延式增长策略，要么被另一家航司收购，要么收购另一家航司来扩张。即使美联航拿到了所有它想要的飞机，它是否有能力将这些飞机融入其运营体系，仍然存在很大疑问。"
+    },
+    {
+      "id": 75,
+      "start_sec": 766,
+      "speaker": "Jon Ostrower",
+      "en": "And by the way, I say that for every other airline as well.",
+      "zh": "顺便说一句，我对其他所有航司也是这么看的。"
+    },
+    {
+      "id": 76,
+      "start_sec": 769,
+      "speaker": "Brett Snyder",
+      "en": "All right, but on your second point, Jon, I'm just not so sure about the capacity crunch. Because if you truly have a capacity crunch and you want more capacity, there are ways to do that, and airlines have found ways to do that.",
+      "zh": "好吧，但关于你的第二点，Jon，我对运力紧缺这件事不太确定。因为如果你真的面临运力紧缺且想要更多运力，总归是有办法的，而且航司也已经找到了办法。"
+    },
+    {
+      "id": 77,
+      "start_sec": 782,
+      "speaker": "Brett Snyder",
+      "en": "But also, some of this premium can go in the opposite direction for the super premium airplanes, not the general aircraft we're talking about. But there are ways to grow. You don't think there are ways to grow?",
+      "zh": "此外，对于那些超高端配置的飞机，其中一些高端化趋势也可以往反方向调整，我指的不是我们讨论的普通飞机。总之是有办法增长的。你不觉得有办法增长吗？"
+    },
+    {
+      "id": 78,
+      "start_sec": 795,
+      "speaker": "Jon Ostrower",
+      "en": "Well, okay, I think the bottom line here is that the U.S. airlines collectively have run out of methods of growth and have hit a ceiling on expansion of their own. There are red lights flashing across a ton of operational fronts in this business.",
+      "zh": "好吧，我认为底线在于，美国航司整体上已经用尽了增长手段，自身的扩张已经触及天花板。这个行业在大量运营环节上都已经亮起了红灯。"
+    },
+    {
+      "id": 79,
+      "start_sec": 808,
+      "speaker": "Jon Ostrower",
+      "en": "Last year, 58 million people went through TSA checkpoints. That was 7% more than before the pandemic. That's in context of U.S. carriers having scheduled 220,000 fewer flights last year than they did in 2019.",
+      "zh": "去年有 5800 万人次通过了 TSA 安检，这比疫情前增加了 7%。而在此背景下，美国航司去年排班的航班数量比 2019 年减少了 22 万架次。"
+    },
+    {
+      "id": 80,
+      "start_sec": 824,
+      "speaker": "Jon Ostrower",
+      "en": "And it doesn't look right now like they're going to exceed that level in 2026. Overall, U.S. airports last year saw on average 1,000 fewer daily flights than before the pandemic.",
+      "zh": "而且目前看来，他们在 2026 年也不太可能超过这一水平。总体而言，去年美国机场平均每天的航班量比疫情前减少了 1000 架次。"
+    },
+    {
+      "id": 81,
+      "start_sec": 835,
+      "speaker": "Jon Ostrower",
+      "en": "They may again get close to the end of this year, but like the FAA administrator straight up told Congress earlier in the month, quote, 'Our current system has reached its limits.'",
+      "zh": "今年年底他们或许能再次接近这个数字，但就像 FAA 局长本月初直接对国会说的那样，原话是：“我们当前的系统已经达到了极限。”"
+    },
+    {
+      "id": 82,
+      "start_sec": 845,
+      "speaker": "Jon Ostrower",
+      "en": "There is a clear inability to get airplanes as fast as they need them. Delta is going to be waiting two more years for seat certification on their lie-flat A321s, so they're cramming in first class seats on those airplanes.",
+      "zh": "显然，他们无法像自己所需要的那样快速拿到飞机。达美航空还要再等两年才能拿到其平躺座椅版 A321 的座椅适航认证，所以他们只能先在这些飞机上塞满头等舱座椅。"
+    },
+    {
+      "id": 83,
+      "start_sec": 858,
+      "speaker": "Jon Ostrower",
+      "en": "There is a shortage of engines, there is the MAX 7 and MAX 10 delays, there are production delays left and right. Are they easing up? Yes, but fundamentally those constraints are through the entire industry.",
+      "zh": "还有发动机短缺，MAX 7 和 MAX 10 的延迟，到处都是生产延误。这些情况有所缓解吗？是的，但从根本上说，这些限制贯穿了整个行业。"
+    },
+    {
+      "id": 84,
+      "start_sec": 871,
+      "speaker": "Jon Ostrower",
+      "en": "Layer that in with hub constraints at San Francisco, at Newark, at O'Hare. And I think most importantly, the most troubling of all the trends I think that we've seen is going backwards on safety.",
+      "zh": "再加上旧金山、纽瓦克和奥黑尔等枢纽机场的限制。我认为最重要的是，在我们所看到的所有趋势中，最令人不安的是安全方面的倒退。"
+    },
+    {
+      "id": 85,
+      "start_sec": 883,
+      "speaker": "Jon Ostrower",
+      "en": "I would happily fly any day of the week and feel safe doing it. But I think when you look at DCA and the LaGuardia accident more recently, those look to be an outgrowth of a system that is at capacity.",
+      "zh": "我平时随时都愿意坐飞机，而且坐起来也觉得很安全。但当你看看里根国家机场以及最近的拉瓜迪亚机场事故，这些似乎都是一个已达运力极限的系统所引发的后果。"
+    },
+    {
+      "id": 86,
+      "start_sec": 897,
+      "speaker": "Brett Snyder",
+      "en": "I don't argue the point that the system is getting toward capacity on some metrics, and that it's a crime, actually, that there has not been more attention paid to this by the government. But...",
+      "zh": "我并不否认系统在某些指标上正接近运力极限，而且说实话，政府对此没有给予更多关注简直是一种失职。但是……"
+    },
+    {
+      "id": 87,
+      "start_sec": 911,
+      "speaker": "Brett Snyder",
+      "en": "The airlines see what they have and then they adapt. You talk about upgauging, they're adding more seats. The airspace system is not more impacted, they're just adding bigger airplanes with more seats. That's changed a lot.",
+      "zh": "航空公司看清了自己手头的资源，然后做出调整。你提到了换大机型，他们正在增加更多座位数。空域系统并没有受到更大冲击，他们只是换上了座位数更多的更大飞机。这已经改变了很多。"
+    },
+    {
+      "id": 88,
+      "start_sec": 921,
+      "speaker": "Brett Snyder",
+      "en": "You know, in some cases that reverses itself with these super premium niches that have fewer seats on board, but for the most part, it's more seats on board and so the airlines are still finding ways to grow.",
+      "zh": "你知道，在某些情况下，随着这些机上座位数更少的超高端细分市场的出现，这种趋势会有所逆转，但总体而言，机上座位数是越来越多的，因此航空公司仍在寻找增长的方法。"
+    },
+    {
+      "id": 89,
+      "start_sec": 932,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, no, absolutely. And I asked Scott Kirby this at Media Day. I think you were actually sitting in the room when I did. Effectively what he said was, quote, 'I think there's a lot of evidence that there are a number of big airports that are at capacity.'",
+      "zh": "是的，完全没错。我在媒体日上也问过 Scott Kirby 这个问题。我想我问的时候你当时就在现场。他当时的意思基本是这样，原话是：‘我认为有很多证据表明，许多大型机场的运力已经达到极限。’"
+    },
+    {
+      "id": 90,
+      "start_sec": 942,
+      "speaker": "Jon Ostrower",
+      "en": "Quote, 'I think we can still grow, but the growth is likely going to be by gauge. So that's the number of flights, but on bigger airplanes.' This is not breaking news here, right? I mean, we know that airplanes are getting bigger.",
+      "zh": "原话是：‘我认为我们仍然可以增长，但这种增长很可能会通过机型大型化来实现。也就是说航班数量不变，但换用更大的飞机。’这算不上什么突发新闻，对吧？我的意思是，我们都知道飞机正变得越来越大。"
+    },
+    {
+      "id": 91,
+      "start_sec": 955,
+      "speaker": "Jon Ostrower",
+      "en": "But there is a whole lot of additional constraints that we're going to begin to hit, especially around airport infrastructure ability to actually accommodate those. And layer in scarce pilots. I mean, we had a major pilot shortage earlier this decade,",
+      "zh": "但我们将开始面临许多额外的限制，尤其是在机场基础设施实际容纳这些大飞机的能力方面。再加上飞行员短缺。我是说，在本世纪初的这几年里，我们经历了严重的飞行员短缺，"
+    },
+    {
+      "id": 92,
+      "start_sec": 969,
+      "speaker": "Jon Ostrower",
+      "en": "which was partially due to the fact that obviously there was a huge number of senior airline pilots that took early buyouts, they got pulled up through the regionals, and the regionals were left without pilots, everyone got a pay increase, which obviously drove up overall operating costs.",
+      "zh": "这在一定程度上是因为大量资深航空飞行员选择了提前买断工龄退休，他们原本是从支线航空被提拔上来的，结果导致支线航司缺乏飞行员，所有人都获得了加薪，这显然推高了整体运营成本。"
+    },
+    {
+      "id": 93,
+      "start_sec": 987,
+      "speaker": "Jon Ostrower",
+      "en": "But layer that in with rising maintenance costs and the GTF and the durability issues on the LEAP, and ultimately the downstream in terms of networks is that there's been a wholesale shift away from regionals that have taken place.",
+      "zh": "但再加上不断上升的维修成本，以及 GTF 发动机和 LEAP 发动机的耐用性问题，最终在航线网络下游产生的结果就是，行业内出现了全面远离支线航空的转变。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1000,
+      "speaker": "Jon Ostrower",
+      "en": "And look, I think passengers hate them. That's well, well established. You know, when United did its Next order in 2021, they were like, we're getting rid of 50-seat regional jets, and they largely have, and we're getting to CRJ 450s.",
+      "zh": "而且你看，我觉得乘客也很讨厌支线小飞机。这是众所周知的事实。你知道，美联航在 2021 年发布 United Next 订单时就表示，我们要淘汰 50 座支线喷气机，他们也确实基本做到了，并转向了 CRJ 450。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1013,
+      "speaker": "Jon Ostrower",
+      "en": "They were really expensive. But like, this comes back to the idea of going in reverse. Want to guess how much bigger Delta's fleet was at the end of 2025 versus the end of 2019?",
+      "zh": "它们确实很贵。但这就又回到了‘倒退’这个话题上。想猜猜达美航空 2025 年底的机队规模比 2019 年底大了多少吗？"
+    },
+    {
+      "id": 96,
+      "start_sec": 1023,
+      "speaker": "Brian Sumers",
+      "en": "Uh, Jon, you taught me in the last episode not to play these guessing games.",
+      "zh": "呃，Jon，你在上一期节目里教过我，不要玩这种猜谜游戏。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1026,
+      "speaker": "Brett Snyder",
+      "en": "I am going to say Delta doubled its fleet. Tripled its fleet.",
+      "zh": "我要说达美航空把机队规模翻了一倍。翻了三倍。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1031,
+      "speaker": "Jon Ostrower",
+      "en": "Tripled? No, no, no. They were actually smaller. I found it really interesting that when they ended last year, they did so with fewer airplanes combined between mainline and regional, even as they took 240 new airplanes from 2020 to the end of 2025.",
+      "zh": "翻了三倍？不不不。他们实际上变小了。我觉得非常有趣的是，尽管从 2020 年到 2025 年底他们接收了 240 架新飞机，但去年年底时，他们干线和支线合并后的飞机总数反而更少了。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1048,
+      "speaker": "Jon Ostrower",
+      "en": "They went from 442 regional aircraft down to 325, while mainline went from 898 to 989. Greater capacity, yes, but that's a net loss of 26 airplanes. These constraints and alternate strategies for growth are showing up everywhere.",
+      "zh": "他们的支线飞机从 442 架减少到了 325 架，而干线飞机从 898 架增加到了 989 架。运力确实增加了，但飞机总数净减少了 26 架。这些限制和替代性的增长策略在各个地方都有所体现。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1067,
+      "speaker": "Brian Sumers",
+      "en": "Jon, let's take a break here and when we come back, we can talk a little bit more in depth about airports.",
+      "zh": "Jon，我们在这里先休息一下，回来后我们可以更深入地探讨一下机场的问题。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1160,
+      "speaker": "Brian Sumers",
+      "en": "We're back. Let's continue to talk about Jon's grand unifying theory for airlines, might be going in reverse, and then Brett, you and I can keep telling him why he's wrong.",
+      "zh": "我们回来了。让我们继续讨论 Jon 关于航空公司可能正在倒退的‘大一统理论’，然后 Brett，你和我可以继续告诉他为什么他是错的。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1173,
+      "speaker": "Brian Sumers",
+      "en": "Jon, I love you. I think you're brilliant. I learn so much from you, but I still don't buy this. What I see is airlines evolving to meet the trends of this moment, not going backwards. But there is a part of your theory that we have not talked in detail about.",
+      "zh": "Jon，我很喜欢你。我觉得你很聪明，我从你身上学到了很多，但我还是不认同这个观点。我看到的是航空公司在不断演变以迎合当下的趋势，而不是在倒退。不过，你的理论中有一部分我们还没有详细讨论过。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1193,
+      "speaker": "Brian Sumers",
+      "en": "And that's airports. What do you have for us?",
+      "zh": "那就是机场。你为我们带来了什么看法？"
+    },
+    {
+      "id": 104,
+      "start_sec": 1196,
+      "speaker": "Jon Ostrower",
+      "en": "Well, look, I think they absolutely are evolving. But I think we need to understand the forces that are shaping that evolution.",
+      "zh": "嗯，你看，我认为它们确实在不断演变。但我觉得我们需要了解正在塑造这种演变的推动力是什么。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1202,
+      "speaker": "Jon Ostrower",
+      "en": "A hugely important, underappreciated part of this really centers on the amount of catch-up work that U.S. airports have had to do over the last five to ten years to modernize themselves.",
+      "zh": "这其中非常重要但却被低估的一部分，实际上集中在过去五到十年间美国机场为了实现现代化而不得不做的大量补课工作。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1213,
+      "speaker": "Jon Ostrower",
+      "en": "Look, all across the country, we're getting awesome new terminals. I mean, look at LaGuardia, probably America's best airport. Who would have said that a decade ago?",
+      "zh": "你看，全国各地都在建很棒的新航站楼。我是说，看看拉瓜迪亚机场，它现在可能是美国最好的机场了。十年前谁能想到会这样？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1220,
+      "speaker": "Brett Snyder",
+      "en": "I think the rats who were displaced strongly disagree with your characterization, Jon.",
+      "zh": "我觉得那些无家可归的老鼠会强烈反对你这种说法，Jon。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1225,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, the rats per enplanement ratio went down significantly at LaGuardia.",
+      "zh": "是的，拉瓜迪亚机场的“每登机旅客老鼠比率”大幅下降了。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1231,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I think so.",
+      "zh": "嗯，我想是的。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1233,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, well, yeah, long overdue there. Um, but big picture, this is everywhere. San Diego to JFK and literally everywhere in between. But this comes with a real cost to airlines.",
+      "zh": "好吧，嗯，确实，那早该改造了。呃，但从宏观来看，这种情况随处可见。从圣迭戈到肯尼迪机场，以及这中间的所有地方都是如此。但这给航空公司带来了实实在在的成本。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1245,
+      "speaker": "Jon Ostrower",
+      "en": "And that's paid for by carriers in the cost per enplanement. That's an average that's published, and not an apples-to-apples comparison for sure. So I just think that's important to note.",
+      "zh": "而这笔费用是由航空公司通过每登机旅客成本（CPE）来买单的。这是一个公布的平均值，当然不是完全同口径的对比。所以我认为指出这一点很重要。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1255,
+      "speaker": "Jon Ostrower",
+      "en": "But look, the trend is absolutely clear here as these rise. I went back through the 10-Ks. In 2025, United's went up 12%, Southwest went up 11%, Delta 13%, all attributed double-digit increases in those landing fees and airport rents to redevelopment projects.",
+      "zh": "但你看，随着这些费用的上涨，趋势非常明显。我查阅了各航司的 10-K 财报。2025 年，美联航的该项费用上涨了 12%，西南航空上涨了 11%，达美航空上涨了 13%，它们都将起降费和机场租金的两位数增长归因于改扩建项目。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1272,
+      "speaker": "Jon Ostrower",
+      "en": "And yes, in 2024 leading up to its first bankruptcy, Spirit's fees increased 10 and a half percent. All of those were outpacing capacity growth.",
+      "zh": "是的，在 2024 年首次破产之前，精神航空的费用也上涨了 10.5%。所有这些费用的涨幅都超过了运力增长。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1281,
+      "speaker": "Jon Ostrower",
+      "en": "Let's just take some select airports from across this country that I think really illustrate this. John Glenn Columbus International Airport, going from $7.87 per passenger in fiscal 2025 to more than $25 by the end of the decade.",
+      "zh": "我们来看看全美几个精选机场的例子，我认为它们能很好地说明这一点。约翰·格伦哥伦布国际机场，其每名旅客的成本将从 2025 财年的 7.87 美元，飙升到本十年末的 25 美元以上。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1296,
+      "speaker": "Jon Ostrower",
+      "en": "It's building a 1 million square foot, 36-gate terminal. It's beautiful, by the way. Hollywood Burbank, Brian's favorite airport...",
+      "zh": "它正在建造一个 100 万平方英尺、拥有 36 个登机口的航站楼。顺便说一句，它非常漂亮。还有好莱坞伯班克机场，Brian 最喜欢的机场……"
+    },
+    {
+      "id": 116,
+      "start_sec": 1301,
+      "speaker": "Brian Sumers",
+      "en": "Love that airport.",
+      "zh": "超爱那个机场。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1303,
+      "speaker": "Jon Ostrower",
+      "en": "I know you do, I know you do. It's going from $1.86 in 2024 to over $22 in 2028.",
+      "zh": "我知道，我知道你喜欢。它的成本将从 2024 年的 1.86 美元涨到 2028 年的 22 美元以上。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1310,
+      "speaker": "Jon Ostrower",
+      "en": "And look, there's a $950 million terminal modernization happening in Omaha that's going to raise the CPE from $8.16 in 2024 to $22.37 by 2030. It's a 174% increase at Omaha.",
+      "zh": "还有你看，奥马哈正在进行一项耗资 9.5 亿美元的航站楼现代化改造，这将使每登机旅客成本（CPE）从 2024 年的 8.16 美元上涨到 2030 年的 22.37 美元。奥马哈的涨幅达到了 174%。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1325,
+      "speaker": "Jon Ostrower",
+      "en": "Let's just set this in proper context. These are LaGuardia numbers, which is at $23.89 per the FAA as of last year. LAX is going to be doubling by the end of the decade to over $60 CPE.",
+      "zh": "让我们把这些数据放在合适的背景下对比一下。这已经是拉瓜迪亚机场的水平了，根据 FAA 去年的数据，拉瓜迪亚的 CPE 是 23.89 美元。而洛杉矶国际机场到本十年末将翻倍，达到 60 美元以上的 CPE。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1341,
+      "speaker": "Jon Ostrower",
+      "en": "This is a real change in how airlines can operate, and also I think gets back to Scott Kirby's cost convergence question, where these are getting pushed up. And so this is happening absolutely everywhere, and it's going to change how we fly.",
+      "zh": "这是航空公司运营方式的真正变革，而且我认为这也回到了 Scott Kirby 提到的成本趋同问题，这些成本正在被推高。这种情况在各地普遍发生，它将改变我们的飞行方式。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1355,
+      "speaker": "Brian Sumers",
+      "en": "I can't disagree with you here, Jon. These are good points. The airport cost thing is real. We talked about it on our last episode, when you argued about how Miami's high cost per enplanement actually acts as a potential moat to protect American from low-cost competition.",
+      "zh": "在这一点上我无法反驳你，Jon。这些观点很有道理。机场成本问题是真实存在的。我们在上一期节目中就讨论过，当时你提出迈阿密高昂的每登机旅客成本（CPE）实际上起到了护城河的作用，保护美航免受低成本航空的竞争。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1372,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, ultra-high and ultra-low CPE are a huge advantage for American. Same for Delta. They actually enjoy the lowest CPE of any large airport in America in Atlanta. And guess what? Number two? That's Charlotte.",
+      "zh": "是的，极高和极低的 CPE 对美航来说都是巨大的优势。达美航空也是如此。他们在亚特兰大拥有全美大型机场中最低的 CPE。你猜第二低的是谁？夏洛特。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1384,
+      "speaker": "Brian Sumers",
+      "en": "Let's be clear a little bit about why, though, because CPE is kind of a function like unit cost of how many departures you have, right? The more departures you push through, the lower your CPE. Those are very large airports.",
+      "zh": "不过我们得把原因讲清楚，因为 CPE 就像单位成本一样，在某种程度上取决于你的航班起飞架次，对吧？你安排的起飞架次越多，CPE 就越低。那些都是非常大的机场。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1397,
+      "speaker": "Jon Ostrower",
+      "en": "Well, and gauge as well.",
+      "zh": "嗯，还有机型大小（座位数）也是。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1399,
+      "speaker": "Jon Ostrower",
+      "en": "Absolutely. Totally a function of throughput. This is high volume at its finest, which is also the benefit of the hub structure. But at the same time, these are not airports that are doing huge modernization projects.",
+      "zh": "完全正确。这完全取决于吞吐量。这是高客流量的极致体现，也是枢纽结构带来的好处。但与此同时，这些机场并没有在进行大规模的现代化改造项目。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1412,
+      "speaker": "Jon Ostrower",
+      "en": "There are updates, certainly. But at the end of the day, these are going to be big advantages to both of those carriers. I mean, no one's coming in there.",
+      "zh": "当然有一些更新改造。但归根结底，这些都将成为这两家航司的巨大优势。我是说，根本没有竞争对手能挤进去。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1420,
+      "speaker": "Brian Sumers",
+      "en": "Okay, sort of big advantages. Brett, can you take us back 20 years when you were at US Airways? What was the customer satisfaction level at the Charlotte hub back in the day?",
+      "zh": "好吧，算得上是很大的优势。Brett，你能带我们回到 20 年前你在全美航空（US Airways）工作的时候吗？当年夏洛特枢纽的旅客满意度是什么水平？"
+    },
+    {
+      "id": 128,
+      "start_sec": 1432,
+      "speaker": "Brett Snyder",
+      "en": "I was at America West, sir. I was not at US Airways.",
+      "zh": "先生，我当时是在美西航空（America West），不是在全美航空。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1436,
+      "speaker": "Brian Sumers",
+      "en": "You didn't work at US Airways?",
+      "zh": "你没在全美航空工作过？"
+    },
+    {
+      "id": 130,
+      "start_sec": 1437,
+      "speaker": "Brett Snyder",
+      "en": "No. I interned there in college, but that was before the merger. No, I left before the Airways-America West merger.",
+      "zh": "没有。我上大学时在那里实习过，但那是在合并之前。不，我在全美航空和美西航空合并之前就离开了。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1444,
+      "speaker": "Brian Sumers",
+      "en": "Well, I don't know too many passengers who like to connect in Charlotte, let's be honest about that.",
+      "zh": "好吧，老实说，我没见过多少旅客喜欢在夏洛特转机的。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1449,
+      "speaker": "Brett Snyder",
+      "en": "Especially if you have to go from like F to A or whatever it is, but... But it's cheap.",
+      "zh": "尤其是当你得从 F 指廊走到 A 指廊之类的地方时，不过……但那儿确实便宜。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1454,
+      "speaker": "Jon Ostrower",
+      "en": "That's exactly it. And no one else can squeeze in there. But I think CPE is a really, really important indicator of where this is headed, because I think fundamentally, if you get all the airplanes and you are able to deploy them...",
+      "zh": "正是如此。而且没有其他航司能挤进去。但我认为 CPE 是判断未来走向的一个非常、非常重要的指标，因为从根本上说，如果你拿到了所有飞机并能够部署它们……"
+    },
+    {
+      "id": 134,
+      "start_sec": 1467,
+      "speaker": "Jon Ostrower",
+      "en": "The airports you're deploying them to may have more capacity, but actually accessing that is going to be more expensive also. So it builds on itself in terms of those cost pressures from below, in terms of how, you know, if you're a JetBlue or, you know, formerly a Spirit or Frontier are able to adapt to that.",
+      "zh": "你部署飞机的机场可能拥有更多运力，但实际上进入这些机场的成本也会更高。因此，这种来自底层的成本压力会不断叠加，这关系到像捷蓝航空，或者以前的spirit（精神航空）或边疆航空这样的航司，能否适应这种变化。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1487,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, sure, because, you know, you need to know what kind of airline are you, and you need to behave appropriately. So if you are, as we had discussed, if you're in Miami, American is probably not so unhappy about the high costs, because it knows that other airlines can't really make a go of it.",
+      "zh": "是的，当然，因为你需要清楚自己是一家什么样的航空公司，并采取相应的行动。所以，就像我们刚才讨论的，如果你在迈阿密，美航可能对高昂的成本并不太反感，因为它知道其他航司在那里很难支撑下去。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1505,
+      "speaker": "Brett Snyder",
+      "en": "But when you look at airlines that understand who they are, like Allegiant, for example...",
+      "zh": "但当你看看那些清楚自己定位的航空公司时，比如忠实航空（Allegiant）……"
+    },
+    {
+      "id": 137,
+      "start_sec": 1511,
+      "speaker": "Brett Snyder",
+      "en": "They grew more than 12% last year. This is an airline that actively runs away from high CPE. It finds markets where it can still grow quickly and not with a premium product, because it knows who it is.",
+      "zh": "他们去年的运力增长超过了 12%。这是一家主动避开高 CPE（每登机旅客成本）机场的航司。它能找到依然可以快速增长的市场，而且不需要依赖高端产品，因为它非常清楚自己的定位。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1524,
+      "speaker": "Brett Snyder",
+      "en": "So this is an airline that finds a way. It sees the opportunities that are there and it finds them. So how is this not disproving your thesis that there's no growth?",
+      "zh": "所以这是一家总能找到出路的航司。它能看到市场上的机会并抓住它们。那么，这难道没有反驳你关于“没有增长空间”的论点吗？"
+    },
+    {
+      "id": 139,
+      "start_sec": 1533,
+      "speaker": "Jon Ostrower",
+      "en": "I think it's a fantastic point, because I think it's really important to separate those carriers operating in large hub structures versus Allegiant. I think Allegiant here really actually, as on its own, is the exception that proves the rule.",
+      "zh": "我觉得这是一个非常好的观点，因为将大型枢纽网络航司与忠实航空区分开来非常重要。我认为忠实航空在这里其实恰恰是一个证明规则存在的例外。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1550,
+      "speaker": "Jon Ostrower",
+      "en": "If you look at how they've grown, they're doing that in a way that fully recognizes the very real constraints that are stopping others from growing. They've got a premium offering, they're not putting in recliners or lounges or whatever, but they've successfully jump-started consolidation with acquiring Sun Country. So they're actually way ahead of everyone on that.",
+      "zh": "如果你看看他们是如何增长的，就会发现他们充分认识到了阻碍其他航司增长的现实制约因素。他们虽然没有配置可躺式座椅或贵宾室之类的高端设施，但通过收购太阳城航空，他们成功率先开启了行业整合。在这方面，他们其实走在了所有人前面。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1568,
+      "speaker": "Jon Ostrower",
+      "en": "I think it gives them a boatload of new 737 NGs for scheduled, charter, and cargo operations, but this is a model that is flying right in the face of what is making it hard for the big guys or even the medium-sized guys to grow. They're flying point-to-point to small airports that are not constrained. There is room for growth in this market.",
+      "zh": "我认为这为他们带来了大批新的 737 NG 飞机，可用于定期航班、包机和货运业务。但这种模式恰恰避开了那些让大型航司甚至中型航司难以增长的障碍。他们飞的是不受时刻限制的小型机场之间的点对点航线。在这个细分市场里确实还有增长空间。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1588,
+      "speaker": "Jon Ostrower",
+      "en": "But as far as how the consolidated structures of American, Delta, United, Southwest, and, you know, by extension, JetBlue and Alaska are operating, there are very real constraint structures that they're operating in that are forcing them to evolve to what fundamentally is going to be another, ostensibly another round of consolidation to demonstrate that they can grow. And that's what we're seeing here.",
+      "zh": "但就美航、达美、美联航、西南航空，以及延伸开来的捷蓝航空和阿拉斯加航空现有的整合结构而言，它们正处于非常现实的制约框架之中，这迫使它们不断演变，从根本上走向表面上的新一轮整合，以证明自己仍能增长。这就是我们正在看到的局面。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1616,
+      "speaker": "Brett Snyder",
+      "en": "But isn't that the point? Like, some airports are full and demand keeps growing, or it would when fares start to level off, I guess. But so airlines will just find a way. I mean, at some point, even Stewart or South Albany Airport will become attractive for New York, right? Because you just don't have another opportunity and people want to grow and keep traveling.",
+      "zh": "但这不正是关键所在吗？比如，有些机场已经饱和，但需求仍在增长，或者至少在票价趋于平稳后会继续增长。所以航司总能找到办法。我的意思是，到了某个时候，甚至斯图尔特机场或南奥尔巴尼机场对纽约市场来说都会变得有吸引力，对吧？因为你没有别的选择，而人们想要增长，也想继续出行。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1640,
+      "speaker": "Brett Snyder",
+      "en": "So there is opportunity. The government, to be clear, is going to eventually feel the pressure to build new infrastructure. It has to. It's actually incredible it hasn't gotten to that point yet.",
+      "zh": "所以机会是存在的。说实话，政府最终会感受到建设新基础设施的压力。他们必须这么做。事实上，到现在还没走到这一步已经很不可思议了。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1650,
+      "speaker": "Jon Ostrower",
+      "en": "They're doing it right now.",
+      "zh": "他们现在就在这么做。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1651,
+      "speaker": "Brett Snyder",
+      "en": "No, but they're not. What are they doing? I mean, we need more runways in some of these most constrained markets. It's not happening.",
+      "zh": "不，他们并没有。他们在做什么？我的意思是，我们需要在这些最受限的市场里建更多跑道。这根本没有发生。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1657,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, that's my point.",
+      "zh": "对，这就是我的意思。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1658,
+      "speaker": "Brett Snyder",
+      "en": "But at some point they're going to have to. But this is the thing: how is this not just a moment in time? How is this not going to eventually resolve?",
+      "zh": "但总有一天他们不得不这么做。可问题是：为什么这不只是暂时的阶段性现象？为什么它最终不会得到解决呢？"
+    },
+    {
+      "id": 149,
+      "start_sec": 1665,
+      "speaker": "Jon Ostrower",
+      "en": "I think it does resolve through rationalization and consolidation to some extent. Seattle is full, Newark is full, San Francisco is losing a big chunk of visual approach capacity, O'Hare is actively throttled. But fundamentally, I think that's a testament to this business overall.",
+      "zh": "我认为在某种程度上，这确实会通过运力合理化调整和行业整合来解决。西雅图饱和了，纽瓦克饱和了，旧金山正在失去很大一部分目视进近容量，奥黑尔机场也在主动限流。但从根本上说，我认为这正体现了整个航空业的韧性。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1682,
+      "speaker": "Jon Ostrower",
+      "en": "I weirdly hear you guys talk about this and I feel like every point you're making supports the overall thesis that the type of evolution that we're seeing is due to all of these forces. And we have to look at them in aggregate and how it is fundamentally defensive, not only offensive.",
+      "zh": "听你们聊这些的时候，我奇妙地觉得你们提出的每一个观点都在支持我的核心论点：我们现在看到的这种行业演变，正是所有这些力量共同作用的结果。我们必须把它们放在一起看，看清这种演变本质上是防御性的，而不仅仅是进攻性的。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1698,
+      "speaker": "Jon Ostrower",
+      "en": "Like, the resilience of this business is really extraordinary. I think fundamentally there's going to be big changes coming, and I honestly, I'm not going to sit here and say I know exactly with 100% certainty that I know what those look like, but they are coming.",
+      "zh": "这个行业的韧性确实非同寻常。我认为从根本上讲，重大变革即将到来。老实说，我不会坐在这里声称自己百分之百确定这些变革具体会是什么样子，但它们确实要来了。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1711,
+      "speaker": "Jon Ostrower",
+      "en": "We can also layer in here like that airlines are credit card companies with airplanes. But I think that's also the linchpin to this entire thing. They found another way to generate revenue to outrun these costs. Like, a premium strategy is the only way to survive the constraints of this business right now.",
+      "zh": "我们还可以把“航空公司本质上是拥有飞机的信用卡公司”这一层因素加进来。但我认为这也是整件事的关键所在。他们找到了另一种创收方式，以跑赢这些不断上涨的成本。高端化战略是目前在这个行业重重限制下生存的唯一途径。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1727,
+      "speaker": "Jon Ostrower",
+      "en": "United, Delta, Alaska, American, Southwest, Allegiant would not be profitable last year without those cards.",
+      "zh": "如果没有这些联名信用卡，美联航、达美、阿拉斯加航空、美航、西南航空和忠实航空去年都不可能实现盈利。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1734,
+      "speaker": "Brett Snyder",
+      "en": "You don't know that, Jon, because if they didn't have the cards, the fares wouldn't be where they were.",
+      "zh": "Jon，这你可没法确定，因为如果他们没有信用卡业务，机票价格就不会维持在现在的水平。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1741,
+      "speaker": "Jon Ostrower",
+      "en": "But at the same time, you hear Kirby talk about the fact that you will destroy demand above a certain level as fares rise. What they've done is they've shifted the revenue burden to effectively making these individual carriers as extremely, extremely attractive from, again, the importance of the networks, the international networks.",
+      "zh": "但与此同时，你也听过柯比（Scott Kirby）谈到，当票价上涨超过一定水平时，就会摧毁需求。他们所做的，是将收入压力转移出去，通过凸显航线网络——尤其是国际航线网络——的重要性，让各家航司变得极具吸引力。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1764,
+      "speaker": "Jon Ostrower",
+      "en": "This all flows in. I mean, look, why is Alaska pushing internationally right now? Because they've got a credit card that ties in with being able to redeem to go to Rome, and London, and Seoul, and Tokyo, and Keflavik, and all that.",
+      "zh": "这一切都是相通的。你看，阿拉斯加航空现在为什么要大力拓展国际航线？因为他们有一张联名信用卡，可以让持卡人兑换前往罗马、伦敦、首尔、东京、凯夫拉维克等地的机票。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1779,
+      "speaker": "Brett Snyder",
+      "en": "Don't forget Wenatchee.",
+      "zh": "别忘了韦纳奇。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1780,
+      "speaker": "Jon Ostrower",
+      "en": "Don't knock Wenatchee.",
+      "zh": "别小看韦纳奇。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1781,
+      "speaker": "Brett Snyder",
+      "en": "Don't know enough about it to knock it.",
+      "zh": "我对那儿了解得还不够多，没法评价。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1784,
+      "speaker": "Jon Ostrower",
+      "en": "Look, Delta made $8.2 billion last year on its Amex deal. It's staggering. And it's exactly why everyone is rushing in that direction. Again, we pose this as an offensive move to capture customer preference, but it's inherently defensive, and we're seeing it...",
+      "zh": "你看，达美去年通过与美国运通的合作赚了 82 亿美元。这数字太惊人了。这也正是为什么大家都在朝这个方向蜂拥而至。再说一遍，我们常把这看作是争夺客户偏好的进攻性举措，但它本质上是防御性的，而我们正在看到……"
+    },
+    {
+      "id": 161,
+      "start_sec": 1800,
+      "speaker": "Jon Ostrower",
+      "en": "everywhere.",
+      "zh": "到处都是这种情况。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1801,
+      "speaker": "Brian Sumers",
+      "en": "But Jon, that sounds like really good business strategy to me. If I may push back again, your theory is that U.S. airlines are going backwards rapidly.",
+      "zh": "但 Jon，这听起来对我来说是非常好的商业策略。如果我可以再反驳一下的话，你的理论是美国航司正在迅速倒退。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1811,
+      "speaker": "Brian Sumers",
+      "en": "I understand that as far as infrastructure. But on the commercial side, I just don't see it.",
+      "zh": "在基础设施方面我理解你的看法。但在商业运营方面，我实在看不出来。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1818,
+      "speaker": "Brian Sumers",
+      "en": "This development of airlines selling miles to banks? This is genius. Like airlines, they literally made up a currency out of thin air. It has no other value. And they sold it to banks. Super impressive.",
+      "zh": "航司把里程卖给银行这种模式？这简直是天才。航司相当于凭空创造了一种货币，它本身没有其他价值，然后他们把它卖给了银行。太厉害了。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1835,
+      "speaker": "Jon Ostrower",
+      "en": "It absolutely is. And it is them adapting to the environment that they're in. And part of the backwards is heading back towards premium, right at the beginning of the jet age, when revenues had to support higher costs.",
+      "zh": "确实如此。这是他们适应所处环境的方式。而“倒退”的一部分体现在重新转向高端化，就像喷气机时代初期那样，当时必须依靠高收入来支撑更高的成本。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1850,
+      "speaker": "Jon Ostrower",
+      "en": "Look, I think this is all explaining the same thing, which is that the constraints are forcing them in this direction, because fundamentally to return their cost of capital and to demonstrate growth, this is the method by which they have to do it.",
+      "zh": "你看，我认为这都在解释同一件事，那就是各种限制正迫使他们朝这个方向发展。因为从根本上说，为了覆盖资本成本并展示增长，这是他们必须采取的方法。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1867,
+      "speaker": "Jon Ostrower",
+      "en": "Look, Seattle is full. I said this already, but like there are gates that can, some can accommodate the 787-9, but not the 787-10, and there's some gates that can accommodate a MAX 9 and not a MAX 10.",
+      "zh": "你看，西雅图机场已经饱和了。我之前就说过，有些登机口能停靠 787-9，但停不了 787-10；有些登机口能停靠 MAX 9，但停不了 MAX 10。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1880,
+      "speaker": "Jon Ostrower",
+      "en": "So they're throwing in new airplanes in a very complicated puzzle. And again, Alaska is just one piece of this. We see this all over the place.",
+      "zh": "所以他们相当于把新飞机塞进一个非常复杂的拼图里。再说一遍，阿拉斯加航空只是其中一角，我们在各地都能看到这种情况。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1888,
+      "speaker": "Jon Ostrower",
+      "en": "I'm saying the overall system is massively constrained, and to grow and get enough widebody airplanes or narrowbody airplanes that you need to demonstrate growth, the system that is designed to hold them can't hold them.",
+      "zh": "我的意思是整个系统受到了极大限制。为了实现增长并引进足够多的宽体机或窄体机来证明增长能力，原本设计用来容纳它们的系统却容纳不下了。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1901,
+      "speaker": "Jon Ostrower",
+      "en": "So you sum up the costs, the constraints, the pilots, whatever. This is the end state where we're heading and what's fundamentally driving this next big push in terms of showing either growth or market exit.",
+      "zh": "所以你把成本、各种限制、飞行员等因素加在一起看。这就是我们正在走向的终局，也是从根本上推动下一轮大洗牌的原因——要么展示增长，要么退出市场。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1915,
+      "speaker": "Jon Ostrower",
+      "en": "And market exit is being acquired, or growth is by buying American Airlines, for example.",
+      "zh": "所谓退出市场就是被收购，而增长则比如通过收购美航来实现。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1922,
+      "speaker": "Brian Sumers",
+      "en": "I guess we should let it go there, Jon. We could argue about this topic for hours. Instead, I'll just read your article.",
+      "zh": "我想我们就聊到这儿吧，Jon。关于这个话题我们能争论上好几个小时。我还是直接去读你的文章吧。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1933,
+      "speaker": "Jon Ostrower",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you are interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果你对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1943,
+      "speaker": "Jon Ostrower",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑，主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1962,
+      "speaker": "Brett Snyder",
+      "en": "Did you call it 'ave-geek'?",
+      "zh": "你刚才是不是念成了“ave-geek”？"
+    },
+    {
+      "id": 176,
+      "start_sec": 1964,
+      "speaker": "Brian Sumers",
+      "en": "I think it's 'av-geek,' sir.",
+      "zh": "我想应该念“av-geek”，先生。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1965,
+      "speaker": "Brett Snyder",
+      "en": "It's not a real word. It's whatever you want it to be.",
+      "zh": "这又不是个正经词，你想怎么念都行。"
+    },
+    {
+      "id": 178,
+      "start_sec": 1968,
+      "speaker": "Jon Ostrower",
+      "en": "It's 'ov-geek.'",
+      "zh": "念“ov-geek”。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1969,
+      "speaker": "Brian Sumers",
+      "en": "That's how the British pronounce it, 'ov-geek.'",
+      "zh": "英国人就是这么发音的，“ov-geek”。"
+    }
+  ]
+}

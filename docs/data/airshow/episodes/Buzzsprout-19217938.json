@@ -1,0 +1,1277 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19217938",
+  "title": "Fort Lauderdale: The Most Interesting Airport in America",
+  "pub_date": "2026-05-21T18:00:00Z",
+  "duration_sec": 1597,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19217938-fort-lauderdale-the-most-interesting-airport-in-america.mp3",
+  "summary_zh": "本期节目中，Jon、Brian 与 Brett 剖析精神航空停运后，劳德代尔堡机场（FLL）为何成为全美最具看点的航空战场。主播指出，迈阿密机场由美航主导，每登机旅客成本（CPE）将逼近 30 美元，高成本虽成为美航护城河，却迫使廉航撤离；西棕榈滩体量偏小，劳德代尔堡遂成南佛州唯一具备规模与成本优势的替代门户。面对运力真空，边疆航空、忠实航空和微风航空仅做克制试探，唯有捷蓝航空全力押注：不仅迅速抢占 4 号航站楼国际登机口，还首次推出定向航班波，将此地升级为拉美与加勒比中转枢纽。主播一致认为，凭借本地第一的规模、Mint 高端休闲产品及美联航 Blue Sky 合作加持，捷蓝航空正与美航展开正面交锋，劳德代尔堡也将摆脱超低价模式，步入高黏性枢纽时代。",
+  "key_takeaways_zh": [
+    "迈阿密机场每登机旅客成本（CPE）预计 2031 年逼近 30 美元，高昂费用令廉航望而却步，客观上成为美航巩固拉美门户地位的护城河。",
+    "精神航空停运后，边疆航空、忠实航空与微风航空在劳德代尔堡均严守运力纪律，仅以低频航线或原有基地衔接进行机会型补位。",
+    "捷蓝航空果断大举加码并迅速抢占 4 号航站楼国际登机口，首次建立定向航班波枢纽，仅用极短时间便几乎填平精神航空留下的机场总运力缺口。",
+    "凭借劳德代尔堡更优的中转体验、富裕的高端休闲客群及与美联航的 Blue Sky 合作，捷蓝航空有望依托本地第一的规模变现联名信用卡与贵宾室，正面挑战美航的南佛州霸权。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 115,
+      "title_zh": "迈阿密高成本成为美航护城河",
+      "summary_zh": "根据 Cirium 数据，2025 年迈阿密机场出发座位数接近 3300 万，美航及其联营伙伴占据逾 2000 万。Raymond James 报告显示，迈阿密每登机旅客成本（CPE）目前约 17 至 18 美元，2031 年将逼近 30 美元，高昂成本迫使捷蓝航空等低成本航司撤出或收缩，客观上构成了美航的护城河。",
+      "quote_en": "Maybe the CPE in Miami is actually American's moat."
+    },
+    {
+      "start_sec": 354,
+      "title_zh": "劳德代尔堡登机口瓶颈与格局",
+      "summary_zh": "劳德代尔堡机场现有 66 个登机口，跑道并非主要瓶颈，但具备海关与边检能力的国际登机口极度稀缺，集中在 4 号航站楼 G 区与 1 号航站楼 A 区。西南航空将拉美门户迁往奥兰多后，传统全服务航司多将其视作普通辐射航点，原本仅有精神航空与捷蓝航空深耕本地客源。",
+      "quote_en": "Runways aren't the main issue these days, but gates are the problem, especially international gates."
+    },
+    {
+      "start_sec": 480,
+      "title_zh": "超低成本航司的谨慎试探布局",
+      "summary_zh": "精神航空倒闭前后，多家超低成本航司借机补位但整体保持克制。忠实航空意外试水波士顿洛根等大市场，微风航空专注二三线低频冷门航线，边疆航空虽将今年排班座位数推高至近百万，但首席执行官 Jimmy Dempsey 反复强调运力纪律，奥兰多仍是其核心重心。",
+      "quote_en": "It looks to me like Allegiant's floating a trial balloon to see if it can play the spill carrier game in some markets just like Spirit did."
+    },
+    {
+      "start_sec": 865,
+      "title_zh": "捷蓝航空大举补位且亏损低于预期",
+      "summary_zh": "捷蓝航空早在去年秋季便果断填补精神航空收缩留下的空白，其 7 月出发座位数将从去年的 35 万激增至今年的近 60 万，令机场在失去最大航司后总运力仅小幅下滑约 7 万座。虽然仓促开航曾令高管担忧第四季度业绩承压，但实际亏损冲击仅为预期的一半，新航线表现迅速企稳。",
+      "quote_en": "JetBlue is going big in Fort Lauderdale. It has decided it will win this market and it is throwing capacity into it."
+    },
+    {
+      "start_sec": 1075,
+      "title_zh": "捷蓝首建定向航班波与抢占登机口",
+      "summary_zh": "捷蓝航空打破历史中转率不足 10% 的传统，在劳德代尔堡推出早晚各两波定向航班波，首次打造真正意义上的枢纽以承接拉美与加勒比中转客流。为解决国际保障瓶颈，捷蓝航空迅速进驻精神航空原 4 号航站楼登机口以争取优先使用权，未来还将获得 5 号航站楼 4 至 5 个登机口。",
+      "quote_en": "JetBlue is not only trying to serve the Fort Lauderdale destination market like everyone else, but it's trying to build an actual hub."
+    },
+    {
+      "start_sec": 1331,
+      "title_zh": "美联航合作与南佛州双雄对决",
+      "summary_zh": "尽管没有反垄断豁免而无法协调时刻，捷蓝航空与美联航的 Blue Sky 合作仍能补强远程国际航线与常旅客权益，提升本地黏性。随着捷蓝航空确立劳德代尔堡第一大航司地位并拓展联名信用卡与贵宾室业务，南佛罗里达市场正演变为捷蓝航空与美航的正面交锋。",
+      "quote_en": "And that's really what I think this will turn into: a JetBlue and American fight for the local traveler in South Florida."
+    },
+    {
+      "start_sec": 1437,
+      "title_zh": "高端休闲客源与中转体验优势",
+      "summary_zh": "Brian 指出，劳德代尔堡周边高净值客群密集，非常适合捷蓝航空部署 Mint 商务舱发力高端休闲市场；在中转体验上，该机场相比拥挤的迈阿密更具优势。尽管未来票价需高于精神航空难以盈利的低价水平，捷蓝航空仍有望凭借成本与体验优势抢占美航中转份额。",
+      "quote_en": "For those customers who have connected in Miami versus connecting in Fort Lauderdale, I think I know which one everyone would pick."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "go kaput",
+      "meaning_zh": "倒闭、完蛋、彻底失灵",
+      "note_zh": "源自德语的口语表达，在商业语境中常用来形容企业破产停运，语气比 go bankrupt 更生动随意。",
+      "start_sec": 44
+    },
+    {
+      "term": "cost per enplanement (CPE)",
+      "meaning_zh": "每登机旅客成本",
+      "note_zh": "衡量机场收费水平的核心财务指标，指航司向机场支付的总费用除以登机旅客人数，切勿与航司单位座英里成本（CASM）混淆。",
+      "start_sec": 178
+    },
+    {
+      "term": "catchment area",
+      "meaning_zh": "客源腹地、辐射范围",
+      "note_zh": "航空网络规划术语，指某一机场能够有效吸引本地始发旅客的地理与人口覆盖区域。",
+      "start_sec": 306
+    },
+    {
+      "term": "reliever facility",
+      "meaning_zh": "分流机场、辅助疏解设施",
+      "note_zh": "民航基础设施规划用语，指位于大型枢纽机场周边、用于分担客流或缓解拥堵的次级机场。",
+      "start_sec": 306
+    },
+    {
+      "term": "spill carrier",
+      "meaning_zh": "溢出客流承运航司",
+      "note_zh": "航司商业策略术语，指在大型航司主导的高需求航线上，凭借低价承接高票价门槛之外溢出旅客的廉航。",
+      "start_sec": 534
+    },
+    {
+      "term": "float a trial balloon",
+      "meaning_zh": "放风试探、投石问路",
+      "note_zh": "常见英语习语，指企业或机构在全面推行某项战略前，先以小规模举措测试市场反应与可行性。",
+      "start_sec": 534
+    },
+    {
+      "term": "directional bank",
+      "meaning_zh": "定向航班波",
+      "note_zh": "枢纽运行专业术语，指按特定客流方向集中编排进出港波次的时刻结构，旨在最大化国际与国内航班的中转衔接效率。",
+      "start_sec": 1158
+    },
+    {
+      "term": "squatter's rights",
+      "meaning_zh": "占屋者权利（引申为“先占先得”）",
+      "note_zh": "原为房地产法律术语，此处主播借以戏称捷蓝航空在精神航空停运后迅速进驻空置登机口以争取优先使用权。",
+      "start_sec": 1233
+    },
+    {
+      "term": "play whack-a-mole",
+      "meaning_zh": "被动“打地鼠”、疲于应付",
+      "note_zh": "源于街机游戏“打地鼠”的习语，在商业分析中常形容企业面对多点竞争威胁时顾此失彼、只能被动应对。",
+      "start_sec": 1500
+    }
+  ],
+  "references": [
+    {
+      "title": "Cirium",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "Brett 多次引用该航空数据平台的排班与座位数数据，用以对比迈阿密与劳德代尔堡市场规模及各航司运力变化。",
+      "start_sec": 115,
+      "links": []
+    },
+    {
+      "title": "Raymond James Research Report on Miami Airport CPE",
+      "creator": "Raymond James",
+      "category": "article",
+      "note_zh": "Brian 引用该研报数据，说明迈阿密机场每登机旅客成本将从目前的 17 至 18 美元升至 2031 年的接近 30 美元。",
+      "start_sec": 178,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是 Jon Ostrower，The Air Current 的主编。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，我撰写 The Airline Observer。"
+    },
+    {
+      "id": 3,
+      "start_sec": 6,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky. Today we are going to talk about something I don't usually like to talk about.",
+      "zh": "我是 Brett Snyder，Cranky Flier 的作者。欢迎收听 The Air Show，这档探讨天空商业运作的播客。今天我们要聊一个我平时不太喜欢谈论的话题。"
+    },
+    {
+      "id": 4,
+      "start_sec": 18,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I don't want to talk about flying coach.",
+      "zh": "Brett，我可不想聊坐经济舱的事。"
+    },
+    {
+      "id": 5,
+      "start_sec": 20,
+      "speaker": "Brett Snyder",
+      "en": "No, no, no. That's something you prefer not to talk about. I'm fine with it. Today, we're going to talk about Florida.",
+      "zh": "不不不，那是你宁愿不谈的话题，我倒无所谓。今天，我们要聊的是佛罗里达。"
+    },
+    {
+      "id": 6,
+      "start_sec": 27,
+      "speaker": "Jon Ostrower",
+      "en": "America's most comically shaped state.",
+      "zh": "美国形状最滑稽的州。"
+    },
+    {
+      "id": 7,
+      "start_sec": 30,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I'm just going to remind you, Florida, we said we weren't going to talk politics, remember?",
+      "zh": "Brett，我得提醒你一下，聊佛罗里达的话，我们说过不谈政治的，记得吗？"
+    },
+    {
+      "id": 8,
+      "start_sec": 35,
+      "speaker": "Brett Snyder",
+      "en": "Yes, I know, and we aren't. Specifically, I want to talk about Fort Lauderdale, the most interesting airport in the United States today.",
+      "zh": "是的，我知道，我们不谈政治。具体来说，我想聊聊劳德代尔堡，它是当今美国最有趣的机场。"
+    },
+    {
+      "id": 9,
+      "start_sec": 44,
+      "speaker": "Brian Sumers",
+      "en": "Brett, didn't you recently claim that the most interesting airport after Spirit went kaput was going to be Detroit?",
+      "zh": "Brett，你最近不是才声称在精神航空倒闭后，最有趣的机场会是底特律吗？"
+    },
+    {
+      "id": 10,
+      "start_sec": 52,
+      "speaker": "Brian Sumers",
+      "en": "I think you were wrong about that, but you are right today. Fort Lauderdale, way juicier. Very fascinating place now that Spirit has gone out of business.",
+      "zh": "我觉得你那次判断错了，但你今天是对的。劳德代尔堡有意思多了。现在精神航空已经停业，那里成了一个非常耐人寻味的地方。"
+    },
+    {
+      "id": 11,
+      "start_sec": 62,
+      "speaker": "Brett Snyder",
+      "en": "Detroit is the most obvious opportunity for Allegiant and Sun Country, I think I will give it that header, but nothing is as interesting as Fort Lauderdale, that is the case.",
+      "zh": "底特律对忠实航空和太阳城航空来说是最显而易见的机会，我想我可以给它加上这个头衔，但没有什么比劳德代尔堡更有趣了，事实就是如此。"
+    },
+    {
+      "id": 12,
+      "start_sec": 72,
+      "speaker": "Brett Snyder",
+      "en": "And this goes back to before Spirit failed. We can go back to when other airlines started to realize that Spirit was probably going to fail. That is when the vultures started circling and by that, I mean they started adding service.",
+      "zh": "这要追溯到精神航空倒闭之前。我们可以回溯到其他航司开始意识到精神航空可能会倒闭的时候。就在那时，秃鹫们开始盘旋，我的意思是，它们开始增加航线服务了。"
+    },
+    {
+      "id": 13,
+      "start_sec": 84,
+      "speaker": "Jon Ostrower",
+      "en": "But before we get into those details, can you give a lay of the land here? Like we just need to understand the environment that we're working with here in Fort Lauderdale.",
+      "zh": "但在我们深入这些细节之前，你能先介绍一下这里的基本情况吗？我们需要了解一下劳德代尔堡所处的市场环境。"
+    },
+    {
+      "id": 14,
+      "start_sec": 92,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, sure. To do that, we should talk about South Florida more broadly because Miami, also known as the city that keeps the roof blazin', matters to a lot.",
+      "zh": "好的，没问题。要做到这一点，我们应该更广泛地谈谈南佛罗里达，因为迈阿密——也被称为“让屋顶燃烧的城市”——在很大程度上至关重要。"
+    },
+    {
+      "id": 15,
+      "start_sec": 102,
+      "speaker": "Jon Ostrower",
+      "en": "Is that true?",
+      "zh": "真的吗？"
+    },
+    {
+      "id": 16,
+      "start_sec": 103,
+      "speaker": "Brett Snyder",
+      "en": "That's in the song, the Will Smith song.",
+      "zh": "这是歌里的词，威尔·史密斯的那首歌。"
+    },
+    {
+      "id": 17,
+      "start_sec": 106,
+      "speaker": "Jon Ostrower",
+      "en": "Never heard it. Wow.",
+      "zh": "没听过。哇。"
+    },
+    {
+      "id": 18,
+      "start_sec": 107,
+      "speaker": "Brett Snyder",
+      "en": "You've never heard that song? Well, some people know, and those people will smile when they hear this, so.",
+      "zh": "你没听过那首歌？好吧，有些人知道，他们听到这句时会会心一笑的。"
+    },
+    {
+      "id": 19,
+      "start_sec": 115,
+      "speaker": "Brett Snyder",
+      "en": "But Miami is the primary airport in the region, and it is a behemoth. Looking at Cirium data for 2025, it had nearly 33 million departing seats compared to Fort Lauderdale's 20 million.",
+      "zh": "但迈阿密是该地区的主要机场，它是个庞然大物。查看 Cirium 2025 年的数据，迈阿密的始发座位数接近 3300 万，而劳德代尔堡为 2000 万。"
+    },
+    {
+      "id": 20,
+      "start_sec": 126,
+      "speaker": "Brett Snyder",
+      "en": "And of those 33 million, more than 20 million were on American and its joint venture partners. They say Miami is the capital of Latin America, and this hub definitely shows that.",
+      "zh": "在这 3300 万个座位中，超过 2000 万属于美航及其联营伙伴。人们常说迈阿密是拉丁美洲的首都，这个枢纽绝对体现了这一点。"
+    },
+    {
+      "id": 21,
+      "start_sec": 136,
+      "speaker": "Brett Snyder",
+      "en": "It had nonstop service to an incredible 83 different airports in Latin America last year, and 73 of those were served by American.",
+      "zh": "去年，迈阿密拥有直飞拉丁美洲多达 83 个不同机场的航线，其中 73 个由美航执飞。"
+    },
+    {
+      "id": 22,
+      "start_sec": 144,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I can tell that you haven't been listening to European airline earnings calls because since the politics in the United States had a bit of a shift, the new capital of Latin America is Madrid. That is what Iberia has been saying.",
+      "zh": "Brett，我看得出你最近没听欧洲航司的财报电话会，因为自从美国政治发生了一些转变后，拉丁美洲的新首都是马德里。伊比利亚航空一直都是这么说的。"
+    },
+    {
+      "id": 23,
+      "start_sec": 160,
+      "speaker": "Brett Snyder",
+      "en": "Oh, that's a fair point, actually. Let's just call it a work in progress.",
+      "zh": "哦，说得还挺有道理的。我们就姑且称之为“正在进行中”吧。"
+    },
+    {
+      "id": 24,
+      "start_sec": 164,
+      "speaker": "Brian Sumers",
+      "en": "But back to Miami here. We should note that Miami is still a very important link between North America and South America, and even Europe and South America, but it has one big problem. Miami's airport is very, very expensive.",
+      "zh": "但回到迈阿密这边。我们应该注意到，迈阿密仍然是北美与南美之间、甚至欧洲与南美之间非常重要的纽带，但它有一个大问题：迈阿密机场非常、非常昂贵。"
+    },
+    {
+      "id": 25,
+      "start_sec": 178,
+      "speaker": "Brian Sumers",
+      "en": "According to Raymond James, the cost per enplanement has been in the $17 to $18 range recently, which I guess is reasonable for a very large airport. But the report said that it was going to be approaching $30 by 2031.",
+      "zh": "根据雷蒙德·詹姆斯（Raymond James）的数据，最近其每登机旅客成本（CPE）一直在 17 到 18 美元之间，对于一个超大型机场来说，我想这还算合理。但报告称，到 2031 年这一数字将接近 30 美元。"
+    },
+    {
+      "id": 26,
+      "start_sec": 195,
+      "speaker": "Brian Sumers",
+      "en": "That is a big number that has already made it hard for any lower-cost airline to try to make a dent in Miami, or even a higher-cost one.",
+      "zh": "这是一个庞大的数字，已经让任何低成本航司都很难在迈阿密打开局面，甚至高成本航司也是如此。"
+    },
+    {
+      "id": 27,
+      "start_sec": 204,
+      "speaker": "Brian Sumers",
+      "en": "I'm sitting here in my house in Los Angeles and I can already sense American CFO Devon May having heart palpitations in the Metroplex.",
+      "zh": "我现在坐在洛杉矶的家里，就已经能感受到美航首席财务官 Devon May 在达拉斯-沃斯堡都会区心悸了。"
+    },
+    {
+      "id": 28,
+      "start_sec": 213,
+      "speaker": "Jon Ostrower",
+      "en": "Maybe the CPE in Miami is actually American's moat. Yeah, those are pretty steep numbers and I honestly bet that American still wished that this looked a lot more like Charlotte.",
+      "zh": "也许迈阿密的 CPE 实际上就是美航的护城河。是啊，这些数字确实高得离谱，但我敢说美航还是希望这里能更像夏洛特机场那样。"
+    },
+    {
+      "id": 29,
+      "start_sec": 222,
+      "speaker": "Brett Snyder",
+      "en": "I don't know, I think American's okay having that as a moat. They get some good fares there and those high costs help to keep out the riffraff. And this is just the way it works with these legacies in all the big cities, right?",
+      "zh": "我不知道，我觉得美航不介意把它当作护城河。他们在那里能拿到不错的票价，而且高昂的成本有助于把那些低端竞争对手挡在门外。传统全服务航司在所有大城市都是这么运作的，对吧？"
+    },
+    {
+      "id": 30,
+      "start_sec": 234,
+      "speaker": "Brett Snyder",
+      "en": "They like these moats. That's a discussion for another day. Let's not even get into that right now.",
+      "zh": "他们喜欢这些护城河。这改天再聊，我们现在先不深入讨论这个。"
+    },
+    {
+      "id": 31,
+      "start_sec": 239,
+      "speaker": "Brett Snyder",
+      "en": "But even with these costs, remember, Miami was all the rage during the pandemic. Southwest started in 2020, JetBlue and Spirit started in 2021. Frontier was already in the airport, but it more than tripled seats in 2021 compared to pre-pandemic.",
+      "zh": "但即便有这些成本，别忘了，迈阿密在疫情期间曾风靡一时。西南航空在 2020 年进入，捷蓝航空和精神航空在 2021 年进入。边疆航空原本就在该机场运营，但 2021 年其座位数比疫情前增加了两倍多。"
+    },
+    {
+      "id": 32,
+      "start_sec": 253,
+      "speaker": "Jon Ostrower",
+      "en": "So what's happened now?",
+      "zh": "那现在情况如何呢？"
+    },
+    {
+      "id": 33,
+      "start_sec": 255,
+      "speaker": "Brett Snyder",
+      "en": "It's all down. Spirit's gone, but it had already scaled 2025 back to half what it flew in 2022. JetBlue's pulled out entirely. Southwest dropped from more than 1.1 million seats in 2021 to about 850,000 in 2025.",
+      "zh": "全线萎缩。精神航空已经退出，但在此之前它就已经把 2025 年的运力缩减到了 2022 年的一半。捷蓝航空已完全撤出。西南航空则从 2021 年的超过 110 万个座位降至 2025 年的约 85 万个。"
+    },
+    {
+      "id": 34,
+      "start_sec": 272,
+      "speaker": "Brett Snyder",
+      "en": "Frontier is still hanging in there with more than 900,000 seats in 2025, but most of its flying is to its other bases and then a little into Latin America. It hasn't really found its footing there despite trying a lot of different things.",
+      "zh": "边疆航空仍在苦苦支撑，2025 年拥有超过 90 万个座位，但它的航班大多飞往自己的其他基地，还有一小部分飞往拉丁美洲。尽管尝试了很多不同的做法，但它在那里始终没能真正站稳脚跟。"
+    },
+    {
+      "id": 35,
+      "start_sec": 286,
+      "speaker": "Jon Ostrower",
+      "en": "This is a legacy dominated airport with legacy size costs.",
+      "zh": "这是一个由传统全服务航司主导、成本也同样高昂的机场。"
+    },
+    {
+      "id": 36,
+      "start_sec": 290,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, it is. Although it's important to note that there are these other options in South Florida. One of them, as we mentioned, is Fort Lauderdale. That's about 40 miles north of Miami's airport, and then you have West Palm Beach, which is about an hour-ish north away.",
+      "zh": "是的。不过需要注意的是，南佛罗里达还有其他选择。正如我们提到的，其中一个就是劳德代尔堡。它位于迈阿密机场以北约 40 英里处，然后还有西棕榈滩，大约在北边一小时左右的车程。"
+    },
+    {
+      "id": 37,
+      "start_sec": 306,
+      "speaker": "Brian Sumers",
+      "en": "Those airports are not just reliever facilities for Miami. They're also airports with their own catchment areas and a lot of wealthy people who live very close to those airports. Of the two, Fort Lauderdale is a better target for airlines for a bunch of reasons. One of them is just West Palm Beach is pretty tiny.",
+      "zh": "这些机场不仅仅是迈阿密的疏解设施。它们也有自己的腹地市场，而且很多富人就住在这些机场附近。两者之中，出于多种原因，劳德代尔堡是航空公司更好的目标。其中之一就是西棕榈滩实在太小了。"
+    },
+    {
+      "id": 38,
+      "start_sec": 326,
+      "speaker": "Brett Snyder",
+      "en": "That's President Donald J. Trump International Airport to you, sir.",
+      "zh": "先生，对你来说，那可是唐纳德·J·特朗普总统国际机场。"
+    },
+    {
+      "id": 39,
+      "start_sec": 330,
+      "speaker": "Brian Sumers",
+      "en": "I can't do it, Brett. I can't do it.",
+      "zh": "我叫不出口，Brett。我叫不出口。"
+    },
+    {
+      "id": 40,
+      "start_sec": 332,
+      "speaker": "Brett Snyder",
+      "en": "And I think we now have to pay him a royalty for even saying that. But it doesn't matter. That place is nothing. It's just over 5 million seats. It may grow some, it has some plans, but I figure once they finish gold plating the entire place, costs will have to surge there.",
+      "zh": "而且我觉得我们现在光是这么一说，就得给他付版税了。不过无所谓。那地方根本不算什么，座位数刚超过 500 万。它可能会增长一些，也有一些计划，但我估计等他们把整个地方都镀上金之后，那里的成本肯定得飙升。"
+    },
+    {
+      "id": 41,
+      "start_sec": 346,
+      "speaker": "Brett Snyder",
+      "en": "I kid, I kid. But seriously, it's just too far north to really matter to the broader population in South Florida.",
+      "zh": "开玩笑的，开玩笑的。但说真的，它位置太靠北了，对南佛罗里达更广泛的人群来说没什么实际意义。"
+    },
+    {
+      "id": 42,
+      "start_sec": 351,
+      "speaker": "Jon Ostrower",
+      "en": "Well, and then there's Fort Lauderdale, which is actually pretty good size, right?",
+      "zh": "好吧，还有劳德代尔堡，它的规模其实相当不错，对吧？"
+    },
+    {
+      "id": 43,
+      "start_sec": 354,
+      "speaker": "Brett Snyder",
+      "en": "It is. And the airport has been constrained even as it has added gates over time. Runways aren't the main issue these days, but gates are the problem, especially international gates, which are limited to Terminal 4, the G gates, and the new A gates in Terminal 1.",
+      "zh": "是的。而且尽管随着时间的推移增加了一些登机口，这个机场一直受到限制。如今跑道不是主要问题，登机口才是问题，尤其是国际登机口，仅限于 4 号航站楼的 G 登机口和 1 号航站楼新建的 A 登机口。"
+    },
+    {
+      "id": 44,
+      "start_sec": 370,
+      "speaker": "Brett Snyder",
+      "en": "And it has seen a lot of action as the low-cost alternative in the region, as well as being the primary airport for a sizable chunk of the population in the area. By my count, there are 66 gates at the airport currently.",
+      "zh": "作为该地区的低成本替代选择，以及该地区相当一部分人口的主要机场，这里一直非常活跃。据我统计，该机场目前共有 66 个登机口。"
+    },
+    {
+      "id": 45,
+      "start_sec": 384,
+      "speaker": "Brett Snyder",
+      "en": "JetBlue has, I think it's 15 across the E and F gates in Terminal 3, as well as the G gates in Terminal 4. Spirit meanwhile had 10 gates split between the F and G gates, but Spirit had more seats. It pushed its gates harder.",
+      "zh": "捷蓝航空在 3 号航站楼的 E、F 登机口以及 4 号航站楼的 G 登机口共有 15 个登机口，我想是这样。与此同时，精神航空在 F 和 G 登机口之间有 10 个登机口，但精神航空的座位数更多，它的登机口周转率更高。"
+    },
+    {
+      "id": 46,
+      "start_sec": 397,
+      "speaker": "Brian Sumers",
+      "en": "And that's really it, right? You've got a bunch of other airlines that use it as a traditional spoke, but as far as airlines that had big operations, Southwest had something going there until it moved its Latin America gateway up to Orlando. So it's a lot smaller in Fort Lauderdale than it was.",
+      "zh": "也就仅此而已了，对吧？还有一堆其他航司把它作为传统的支线站点，但就大规模运营的航司而言，西南航空之前在那里有点规模，直到它把拉丁美洲门户迁到了奥兰多。所以它在劳德代尔堡的规模比以前小了很多。"
+    },
+    {
+      "id": 47,
+      "start_sec": 414,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's right. Southwest has given up a lot of what it had there by design. It's really focused on Orlando and it likes its focus in Orlando as we saw when it announced new flights after Spirit failed, focused on Orlando and Las Vegas primarily.",
+      "zh": "是的，没错。西南航空是有意放弃了它在那里的很多业务。它现在非常专注于奥兰多，而且很喜欢这种专注，正如我们在精神航空倒闭后看到它宣布新航线时一样，主要集中在奥兰多和拉斯维加斯。"
+    },
+    {
+      "id": 48,
+      "start_sec": 428,
+      "speaker": "Brett Snyder",
+      "en": "In Fort Lauderdale, Delta is the biggest legacy there and, you know, really all the airlines have a decent presence. As you said, it's an important spoke, it's a big destination, so everyone needs to serve it. But it's just that for most of these airlines, a destination.",
+      "zh": "在劳德代尔堡，达美是最大的传统航司，而且其实所有航司在那里都有不错的布局。正如你所说，它是一个重要的支线站点，是一个大型目的地，所以大家都需要执飞。但对大多数航司来说，它仅仅是一个目的地而已。"
+    },
+    {
+      "id": 49,
+      "start_sec": 442,
+      "speaker": "Brett Snyder",
+      "en": "It's really Spirit, or was Spirit, and JetBlue that were fighting for the local traffic alongside American in Miami.",
+      "zh": "真正与迈阿密的美航争夺本地客流的，其实是精神航空——或者说曾经是精神航空——和捷蓝航空。"
+    },
+    {
+      "id": 50,
+      "start_sec": 450,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so we know the lay of the land, but you said that the vultures had been circling. Which blue and orange, yellow, also blue vultures have been circling, and what have they been doing since Spirit's future became cloudy?",
+      "zh": "好的，我们了解了基本情况，但你提到秃鹫们一直在盘旋。哪些蓝色、橙色、黄色、还有同样是蓝色的秃鹫在盘旋？自从精神航空的前景变得不明朗以来，他们一直在做什么？"
+    },
+    {
+      "id": 51,
+      "start_sec": 464,
+      "speaker": "Brett Snyder",
+      "en": "Trying to keep all these colors straight.",
+      "zh": "我得努力把这些颜色搞清楚。"
+    },
+    {
+      "id": 52,
+      "start_sec": 466,
+      "speaker": "Jon Ostrower",
+      "en": "The blue one! We're talking about the blue one!",
+      "zh": "蓝色的那个！我们在说蓝色的那个！"
+    },
+    {
+      "id": 53,
+      "start_sec": 469,
+      "speaker": "Brett Snyder",
+      "en": "United blue?",
+      "zh": "美联航蓝？"
+    },
+    {
+      "id": 54,
+      "start_sec": 470,
+      "speaker": "Jon Ostrower",
+      "en": "No, no, no, no, the other blue one.",
+      "zh": "不不不不，另一个蓝色的。"
+    },
+    {
+      "id": 55,
+      "start_sec": 472,
+      "speaker": "Brett Snyder",
+      "en": "Oh, okay, the one in Pakistan, Airblue was it?",
+      "zh": "哦，好吧，巴基斯坦的那个，叫蓝色航空（Airblue）吗？"
+    },
+    {
+      "id": 56,
+      "start_sec": 474,
+      "speaker": "Jon Ostrower",
+      "en": "The Romanian one. Wasn't there a Romanian blue one too?",
+      "zh": "罗马尼亚的那个。罗马尼亚不也有个蓝色的吗？"
+    },
+    {
+      "id": 57,
+      "start_sec": 476,
+      "speaker": "Brett Snyder",
+      "en": "Oh, I think there was. Blue Air, right? Blue Air.",
+      "zh": "哦，好像是有。蓝色航空（Blue Air），对吧？Blue Air。"
+    },
+    {
+      "id": 58,
+      "start_sec": 480,
+      "speaker": "Brett Snyder",
+      "en": "All of the ULCCs showed some interest. Allegiant has had a base there for almost 20 years, so it just started growing that base. It went from 600,000 departing seats in 2024 to 735,000 last year. It'll be bigger this year. Just announced Boston, Pittsburgh, Omaha, and Kansas City flights.",
+      "zh": "所有的超低成本航司（ULCC）都表现出了兴趣。忠实航空在那里设基地已经快 20 年了，所以它直接开始扩大这个基地。其出港座位数从 2024 年的 60 万个增加到去年的 73.5 万个。今年规模还会更大，刚宣布了波士顿、匹兹堡、奥马哈和堪萨斯城的航班。"
+    },
+    {
+      "id": 59,
+      "start_sec": 499,
+      "speaker": "Jon Ostrower",
+      "en": "Sorry, are you saying Allegiant there? Allegiant is flying Boston? Is that Logan to Fort Lauderdale? Seems out of character.",
+      "zh": "不好意思，你是说忠实航空吗？忠实航空要飞波士顿了？是从洛根机场飞劳德代尔堡吗？感觉不太像他们的风格。"
+    },
+    {
+      "id": 60,
+      "start_sec": 506,
+      "speaker": "Brett Snyder",
+      "en": "Yes. For the record, I actually had to check to make sure that it actually was Logan and not like Worcester or like Nantucket or Marshfield.",
+      "zh": "是的。顺便说一句，我其实特意查了一下，确认真的是洛根机场，而不是伍斯特、楠塔基特或者马什菲尔德之类的地方。"
+    },
+    {
+      "id": 61,
+      "start_sec": 514,
+      "speaker": "Jon Ostrower",
+      "en": "None of these sound like places to someone who's not from there. That includes me.",
+      "zh": "对于不是当地人的人来说，这些听起来都不像正经地方。包括我在内。"
+    },
+    {
+      "id": 62,
+      "start_sec": 518,
+      "speaker": "Brian Sumers",
+      "en": "A lot of them have airports, thank you very much.",
+      "zh": "它们很多都有机场的，谢谢。"
+    },
+    {
+      "id": 63,
+      "start_sec": 520,
+      "speaker": "Brett Snyder",
+      "en": "All right, sure. Maybe it's Manchester, since JetBlue's pulling out, Allegiant can call that Boston. No, it is Logan. I'm actually working on a post about Allegiant's Fort Lauderdale moves on crankyflier.com for next week, but Boston is a wild one to me.",
+      "zh": "好吧，行。也许是曼彻斯特，既然捷蓝航空退出了，忠实航空可以把那儿叫做波士顿。不，确实是洛根机场。我其实正在为 crankyflier.com 写一篇下周发布的关于忠实航空劳德代尔堡动向的文章，但波士顿对我来说太疯狂了。"
+    },
+    {
+      "id": 64,
+      "start_sec": 534,
+      "speaker": "Brett Snyder",
+      "en": "That's a huge market. Delta and JetBlue have flights all day long during peak season. It looks to me like Allegiant's floating a trial balloon to see if it can play the spill carrier game in some markets just like Spirit did. I think that's very strange.",
+      "zh": "那是一个庞大的市场。达美和捷蓝航空在旺季全天都有航班。在我看来，忠实航空像是在放试探气球，看看自己是否能像精神航空那样在某些市场玩起溢出客流航司的游戏。我觉得这很奇怪。"
+    },
+    {
+      "id": 65,
+      "start_sec": 547,
+      "speaker": "Brett Snyder",
+      "en": "But all of these are still only two or three times weekly, so it's still going to be small in Fort Lauderdale even after adding all this stuff. It's just going to be slightly less small.",
+      "zh": "但所有这些航线仍然只是每周两三班，所以即使加上这些，它在劳德代尔堡的规模仍然会很小，只是稍微不那么小了一点。"
+    },
+    {
+      "id": 66,
+      "start_sec": 557,
+      "speaker": "Jon Ostrower",
+      "en": "Man, I want to see a Venn diagram between Delta's customers and Allegiant's customers. Like, what is that? Like, that is just two very different worlds.",
+      "zh": "天哪，我想看看达美客户和忠实航空客户之间的韦恩图。那会是什么样？那简直是两个截然不同的世界。"
+    },
+    {
+      "id": 67,
+      "start_sec": 565,
+      "speaker": "Brian Sumers",
+      "en": "You know, the Allegiant people will tell you it's not as disparate as you think, especially the second house crowd going to some of these smaller markets in the Mountain West, but we'll let them write us an email and tell us what it's like.",
+      "zh": "你知道，忠实航空的人会告诉你，这并不像你想的那么悬殊，尤其是那些去西部山区一些小市场的度假屋业主群体，不过我们还是让他们发邮件告诉我们实际情况吧。"
+    },
+    {
+      "id": 68,
+      "start_sec": 577,
+      "speaker": "Brett Snyder",
+      "en": "I mean, if I knew more about Boston, I could suggest a community that maybe would be more Allegiant focused, but I don't know enough to even bother, so.",
+      "zh": "我是说，如果我对波士顿再多了解一点，也许能猜出哪个社区会更青睐忠实航空，但我了解得不够多，懒得费劲去猜了。"
+    },
+    {
+      "id": 69,
+      "start_sec": 584,
+      "speaker": "Jon Ostrower",
+      "en": "No, don't do it, you're going to hurt someone.",
+      "zh": "别，别说了，你会伤到人的。"
+    },
+    {
+      "id": 70,
+      "start_sec": 586,
+      "speaker": "Brett Snyder",
+      "en": "I know.",
+      "zh": "我知道。"
+    },
+    {
+      "id": 71,
+      "start_sec": 587,
+      "speaker": "Jon Ostrower",
+      "en": "It's like Kevin Costner trying to do a Boston accent in Thirteen Days. Just don't do it.",
+      "zh": "就像凯文·科斯特纳在《惊爆十三天》里硬学波士顿口音一样，千万别这么干。"
+    },
+    {
+      "id": 72,
+      "start_sec": 591,
+      "speaker": "Brett Snyder",
+      "en": "I'm not going to try that.",
+      "zh": "我不会去尝试的。"
+    },
+    {
+      "id": 73,
+      "start_sec": 592,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, back to, of course, you know, airplanes. What about Frontier here? They've obviously built up a lot of service here too.",
+      "zh": "好了，回到飞机的话题上来。边疆航空在这里怎么样？他们显然也在这里建立了很多航线。"
+    },
+    {
+      "id": 74,
+      "start_sec": 598,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, absolutely. Frontier first started building up in 2023 when Spirit was first in play as a merger candidate, but then it kind of backed off. So now it has stepped on the gas again.",
+      "zh": "是的，完全没错。边疆航空最早在2023年精神航空刚开始成为并购候选目标时就着手增加运力，但后来又有所退缩。所以现在他们又重新踩下油门了。"
+    },
+    {
+      "id": 75,
+      "start_sec": 609,
+      "speaker": "Brett Snyder",
+      "en": "Frontier had 383,000 departing seats last year. This year it is currently showing nearly a million.",
+      "zh": "边疆航空去年的出港座位数为38.3万个。而今年目前显示的数据接近100万个。"
+    },
+    {
+      "id": 76,
+      "start_sec": 616,
+      "speaker": "Brett Snyder",
+      "en": "Not all of that will fly since we can't trust Frontier schedules to be accurate until the wheels actually are off the runway, but Frontier is certainly making a move here.",
+      "zh": "这些运力不会全部执飞，因为不到飞机轮子真正离地起飞，我们都不能相信边疆航空时刻表的准确性，但边疆航空无疑正在这里采取行动。"
+    },
+    {
+      "id": 77,
+      "start_sec": 624,
+      "speaker": "Jon Ostrower",
+      "en": "All right, Brett, the published schedules, whether you believe it's going to happen or not, where are these airplanes going?",
+      "zh": "好的，Brett，不管你相不相信这些公布的时刻表会落地，这些飞机都飞往哪里？"
+    },
+    {
+      "id": 78,
+      "start_sec": 630,
+      "speaker": "Brett Snyder",
+      "en": "Yes, thank you Cirium data that we can pull this up. But a lot of what they've done is just add service to their existing bases. That accounts for about 700,000 of those seats.",
+      "zh": "是的，多亏了Cirium（睿思誉）的数据我们才能调出这些信息。不过他们所做的很大一部分只是在现有基地增加航班。这大概占了其中70万个座位。"
+    },
+    {
+      "id": 79,
+      "start_sec": 641,
+      "speaker": "Brett Snyder",
+      "en": "But Frontier has also gone into Spirit markets like Baltimore, Charlotte, Detroit, and Houston. Yes, I said Detroit, Brian. Though it hasn't gone international at all, even though it operates in the A gates and so it would have international capability.",
+      "zh": "但边疆航空也进入了精神航空的市场，比如巴尔的摩、夏洛特、底特律和休斯顿。是的，Brian，我说了底特律。不过它完全没有开通国际航线，尽管它在A登机口运营，因此具备国际航班保障能力。"
+    },
+    {
+      "id": 80,
+      "start_sec": 655,
+      "speaker": "Brett Snyder",
+      "en": "Maybe Frontier doesn't want to hurt what it has in Miami, or maybe it just hasn't gotten that far yet, hard to say.",
+      "zh": "也许边疆航空不想损害它在迈阿密的现有业务，或者也许它只是还没走到那一步，这很难说。"
+    },
+    {
+      "id": 81,
+      "start_sec": 660,
+      "speaker": "Jon Ostrower",
+      "en": "This still looks a lot like treating Fort Lauderdale as a big destination, right?",
+      "zh": "这看起来仍然很像是把劳德代尔堡当作一个大型目的地来运营，对吧？"
+    },
+    {
+      "id": 82,
+      "start_sec": 664,
+      "speaker": "Brett Snyder",
+      "en": "I think that's right. They want all those people who flew Spirit from Detroit, but are they really making a big play in Fort Lauderdale itself? Or are they mostly targeting opportunities on routes where there's a lot less capacity today, so it's just the opportunistic game.",
+      "zh": "我觉得没错。他们想要所有那些从底特律搭乘精神航空的旅客，但他们真的在劳德代尔堡本身大举押注吗？还是说他们主要只是瞄准那些如今运力大幅减少的航线机会，纯粹是在打机会主义牌。"
+    },
+    {
+      "id": 83,
+      "start_sec": 678,
+      "speaker": "Brett Snyder",
+      "en": "I guess we'll see how things continue to unfold, but so far, it looks like a pretty targeted strategy.",
+      "zh": "我想我们还要看看事态如何继续发展，但到目前为止，这看起来是一个相当有针对性的策略。"
+    },
+    {
+      "id": 84,
+      "start_sec": 683,
+      "speaker": "Brian Sumers",
+      "en": "I think you're right, Brett, with the targeted strategy. I followed Frontier's last earnings call pretty carefully. The airline gave a few markets that it wanted to focus in: Dallas Fort Worth, your favorite Detroit, Las Vegas, Orlando, also Fort Lauderdale.",
+      "zh": "Brett，我觉得你说得对，确实是有针对性的策略。我非常仔细地关注了边疆航空上一次的财报电话会议。该航司给出了几个它想要重点发力的市场：达拉斯-沃思堡、你最喜欢的底特律、拉斯维加斯、奥兰多，还有劳德代尔堡。"
+    },
+    {
+      "id": 85,
+      "start_sec": 698,
+      "speaker": "Brian Sumers",
+      "en": "But CEO Jimmy Dempsey said many, many times, like so many times, the word discipline, that he's not going to chase share, he's not going to go in everywhere just because Spirit was there.",
+      "zh": "但首席执行官Jimmy Dempsey很多很多次——真的是非常多次——提到了“纪律性”这个词，表示他不会去盲目追逐市场份额，不会仅仅因为精神航空曾经在那里就全面进驻。"
+    },
+    {
+      "id": 86,
+      "start_sec": 709,
+      "speaker": "Brian Sumers",
+      "en": "I don't know that we're going to see a lot of growth in Fort Lauderdale or really anywhere. Plus, let's remember that Frontier long has been more enamored with say Mickey Mouse than the beaches of South Florida.",
+      "zh": "我不确定我们是否会在劳德代尔堡或其他任何地方看到大幅增长。此外，别忘了边疆航空一直以来对米老鼠的迷恋，可比对南佛罗里达的海滩要深得多。"
+    },
+    {
+      "id": 87,
+      "start_sec": 720,
+      "speaker": "Brett Snyder",
+      "en": "Oh, that's a good point, because no matter what happens in Fort Lauderdale, Orlando is going to be bigger for them. In many months, that's Frontier's largest station, period.",
+      "zh": "哦，这个观点很好，因为无论劳德代尔堡发生什么，奥兰多对他们来说都会更大。在很多月份里，奥兰多就是边疆航空最大的航点，没有之一。"
+    },
+    {
+      "id": 88,
+      "start_sec": 729,
+      "speaker": "Jon Ostrower",
+      "en": "So is anyone actually making a move here besides the obvious, JetBlue, which I assume we'll talk about eventually here?",
+      "zh": "那么除了显而易见的捷蓝航空之外，还有谁真的在这里采取行动了吗？我猜我们待会儿也会聊到捷蓝航空。"
+    },
+    {
+      "id": 89,
+      "start_sec": 734,
+      "speaker": "Brett Snyder",
+      "en": "Oh, that's the blue one you were talking about. Sure.",
+      "zh": "哦，这就是你刚才说的那个“蓝色”航司啊。当然。"
+    },
+    {
+      "id": 90,
+      "start_sec": 736,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, so fair point. I actually probably should have been more specific.",
+      "zh": "是的，说得有理。其实我刚才可能应该说得更具体一点。"
+    },
+    {
+      "id": 91,
+      "start_sec": 739,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, you know, in hindsight it makes sense now. You could say Breeze is, I guess. Breeze dipped its toes into Fort Lauderdale with flights to Akron and Wilmington, North Carolina last year, but this year it really went nuts, adding another dozen airports.",
+      "zh": "是啊，现在回想起来就说得通了。我想你可以说微风航空算一个。微风航空去年开通了飞往阿克伦和北卡罗来纳州威尔明顿的航班，算是在劳德代尔堡试了试水，但今年它真是疯狂扩张，又新增了十几个机场。"
+    },
+    {
+      "id": 92,
+      "start_sec": 754,
+      "speaker": "Brett Snyder",
+      "en": "But it's doing mostly things like Scranton, Myrtle Beach, don't forget the mighty Salisbury, Maryland. It's trying to stay in its lane and go low frequency on markets without much if any service, so it still has fewer than 10 daily departures there.",
+      "zh": "但它飞的大多是像斯克兰顿、默特尔比奇这样的地方，也别忘了“强大的”马里兰州索尔兹伯里。它试图守住自己的赛道，在几乎没有或完全没有直飞服务的市场上采用低频次运营，所以它在那里的每日出港航班仍然不到10班。"
+    },
+    {
+      "id": 93,
+      "start_sec": 768,
+      "speaker": "Jon Ostrower",
+      "en": "And that brings us to JetBlue, which has actually been serving Fort Lauderdale since the day it started flying in 2000. We'll talk about that after the break.",
+      "zh": "这就把话题引到了捷蓝航空，它实际上自2000年开航第一天起就在运营劳德代尔堡航线了。我们休息一下回来再聊。"
+    },
+    {
+      "id": 94,
+      "start_sec": 863,
+      "speaker": "Jon Ostrower",
+      "en": "And we're back. Let's talk about JetBlue.",
+      "zh": "我们回来了。来聊聊捷蓝航空吧。"
+    },
+    {
+      "id": 95,
+      "start_sec": 865,
+      "speaker": "Brett Snyder",
+      "en": "Okay, let's talk about JetBlue. JetBlue is going big in Fort Lauderdale. It has decided it will win this market and it is throwing capacity into it. And to be clear, it decided this would happen last year.",
+      "zh": "好的，来聊聊捷蓝航空。捷蓝航空正在劳德代尔堡大举投入。它已经决定要赢下这个市场，并正在向其倾注运力。而且需要明确的是，它去年就做出了这个决定。"
+    },
+    {
+      "id": 96,
+      "start_sec": 879,
+      "speaker": "Brett Snyder",
+      "en": "It saw Spirit shrinking its network and sending airplanes back to lessors, so JetBlue just backfilled. In July 2025, JetBlue had 350,000 departing seats, that was right before the buildup began in the fall. This coming July it'll have nearly 600,000.",
+      "zh": "它看到精神航空正在缩减航线网络并将飞机退还给租赁商，于是捷蓝航空就直接填补了空缺。2025年7月，捷蓝航空有35万个出港座位，那正好是在秋季开始大规模增班之前。而今年7月，它的出港座位将达到近60万个。"
+    },
+    {
+      "id": 97,
+      "start_sec": 895,
+      "speaker": "Brett Snyder",
+      "en": "It was really in late October last year when the first round of flights started, and it had only announced those in early September right after Spirit filed for its second round of bankruptcy.",
+      "zh": "第一批航班实际上是在去年10月下旬开飞的，而且捷蓝航空直到9月初、也就是精神航空第二次申请破产保护之后才刚刚宣布这些航线。"
+    },
+    {
+      "id": 98,
+      "start_sec": 905,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I think this was the best idea that JetBlue had in modern history. JetBlue, it's a beloved brand, yada yada yada, but it isn't number one anywhere or really in anything.",
+      "zh": "Brett，我觉得这是捷蓝航空近代史上最棒的主意。捷蓝航空是一个深受喜爱的品牌，诸如此类，但它在任何地方、或者说在任何领域都不是第一。"
+    },
+    {
+      "id": 99,
+      "start_sec": 918,
+      "speaker": "Brian Sumers",
+      "en": "And so the team over there saw an opportunity in Fort Lauderdale and they sent airplanes there as quickly as they could. But one interesting thing was they really thought that they were going to lose a lot of money there at the end of last year, because they had very limited time to sell the flights.",
+      "zh": "因此，那边的团队在劳德代尔堡看到了机会，并以最快的速度向那里调派了飞机。但有趣的是，他们原本真的以为去年年底会在那里亏掉一大笔钱，因为他们售票的时间非常有限。"
+    },
+    {
+      "id": 100,
+      "start_sec": 934,
+      "speaker": "Brian Sumers",
+      "en": "They actually told analysts that they were going to take a real material earnings hit for the quarter, the fourth quarter, because of that. But in the end, the effect was only half as bad as executives had thought. On a relative basis, they said the new flying did very well for them very quickly.",
+      "zh": "他们甚至告诉分析师，第四季度会因此遭受实质性的盈利冲击。但最终，实际影响只有高管们预想的一半。相对而言，他们表示新开航线很快就为公司带来了非常好的表现。"
+    },
+    {
+      "id": 101,
+      "start_sec": 949,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and this was not a small announcement, right? Like it included seven new destinations in Latin America, plus New Orleans and Pittsburgh, and then it also included increased frequency on nine existing routes.",
+      "zh": "是的，而且这可不是个小动作，对吧？它包括了拉丁美洲的7个新目的地，外加新奥尔良和匹兹堡，此外还增加了9条现有航线的班次。"
+    },
+    {
+      "id": 102,
+      "start_sec": 961,
+      "speaker": "Brett Snyder",
+      "en": "Then in December, it added seven new routes only for travel during spring break. Meanwhile, Spirit was shrinking, shrinking, and shrinking again, but JetBlue, I mean, this was a significant increase.",
+      "zh": "接着在12月，它又新增了7条仅在春假期间运营的航线。与此同时，精神航空一再缩减规模，而捷蓝航空这次的运力增长可谓相当可观。"
+    },
+    {
+      "id": 103,
+      "start_sec": 972,
+      "speaker": "Jon Ostrower",
+      "en": "Can I just take a quick aside really fast? I'm really curious, is Fort Lauderdale as an airport getting more capacity and more flights than they had prior to Spirit's demise? I mean, is this airport actually growing as a result of this?",
+      "zh": "我能快速插一句吗？我很好奇，作为机场而言，劳德代尔堡现在的运力和航班量比精神航空倒闭之前更多了吗？我的意思是，这座机场实际上因此实现增长了吗？"
+    },
+    {
+      "id": 104,
+      "start_sec": 989,
+      "speaker": "Brett Snyder",
+      "en": "Not yet. So if I, hold on.",
+      "zh": "还没有。如果我……等一下。"
+    },
+    {
+      "id": 105,
+      "start_sec": 993,
+      "speaker": "Brian Sumers",
+      "en": "But Brett, I see you going to your computer and searching frantically.",
+      "zh": "不过Brett，我看到你正凑到电脑前疯狂搜索呢。"
+    },
+    {
+      "id": 106,
+      "start_sec": 996,
+      "speaker": "Brett Snyder",
+      "en": "I'm going to Cirium, hold on. I'm going to give you your answers.",
+      "zh": "我在查Cirium的数据，稍等，我这就给你答案。"
+    },
+    {
+      "id": 107,
+      "start_sec": 999,
+      "speaker": "Jon Ostrower",
+      "en": "This is a live question.",
+      "zh": "这可是个现场即时提问。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1001,
+      "speaker": "Brett Snyder",
+      "en": "Can we put in some like clickety clickety clickety sounds here? So in July of 2025, there were just shy of 1.6 million departing seats from Fort Lauderdale.",
+      "zh": "我们能在这里加点“噼里啪啦”敲键盘的音效吗？2025年7月，劳德代尔堡的出港座位数略低于160万个。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1015,
+      "speaker": "Brett Snyder",
+      "en": "For July of 26, it is 1.52 million, so it's down about 70,000 seats or so. But that is nothing considering the airport's largest airline just failed.",
+      "zh": "而2026年7月是152万个，所以大概减少了7万个座位。但考虑到该机场最大的航司刚刚倒闭，这点降幅几乎不算什么。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1029,
+      "speaker": "Brett Snyder",
+      "en": "So I don't think it'll be that long before they've been able to lap last year. And I know we're still pretty far out, but November, the gap's even closer, which is after JetBlue started its next round of flying.",
+      "zh": "所以我认为用不了多久，他们就能超越去年的水平。虽然现在离11月还很远，但11月的差距已经更小了，那是在捷蓝航空开启下一轮增班之后。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1042,
+      "speaker": "Jon Ostrower",
+      "en": "Interesting. Well, thank you for checking that. I think that's a really good context as we continue this discussion here. And JetBlue didn't even stop last year. They really just kept going. So in March, I think I remember that they added frequency on four more routes, right?",
+      "zh": "有意思。谢谢你查证这个数据，这为我们继续讨论提供了很好的背景。捷蓝航空去年甚至都没有停下脚步，而是一直在推进。我记得在3月份，他们又增加了4条航线的班次，对吧？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1054,
+      "speaker": "Brett Snyder",
+      "en": "That's right. And then at the end of March, JetBlue added frequency on another nine routes, plus announced a new route to Cleveland. And that led us to May 4th, which was two days after Spirit shut down, when the airline added 11 new routes with most starting in July, but some not until the fall.",
+      "zh": "没错。然后在3月底，捷蓝航空又增加了另外9条航线的班次，并宣布了一条飞往克利夫兰的新航线。接着到了5月4日，也就是精神航空停运两天后，该航司新增了11条航线，其中大部分将在7月开飞，但也有一些要等到秋季。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1069,
+      "speaker": "Jon Ostrower",
+      "en": "And a lot of those had actually pretty hefty frequencies. I know Baltimore, Charlotte, Houston, and Nashville all had like three daily.",
+      "zh": "而且其中很多航线的班次都相当密集。我知道巴尔的摩、夏洛特、休斯顿和纳什维尔都达到了每天3班左右。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1075,
+      "speaker": "Brett Snyder",
+      "en": "That's right. And that's because JetBlue is not only trying to serve the Fort Lauderdale destination market like everyone else, but it's trying to build an actual hub. It's first actual hub, actually.",
+      "zh": "没错。这是因为捷蓝航空不仅像其他航司一样试图服务劳德代尔堡的目的地市场，它还在努力打造一个真正的枢纽——实际上是它的第一个真正意义上的枢纽。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1085,
+      "speaker": "Brian Sumers",
+      "en": "I guess they have finally erased the ghost of David Neeleman. I'm glad that they did, guys, for a couple of reasons. One, I do not see how an airline can fill up that many new flights with just local traffic. Maybe over time once you build the market, but that's a lot of new capacity.",
+      "zh": "我想他们终于彻底摆脱了David Neeleman的影子。伙计们，我很高兴他们这么做，原因有二。首先，我看不出哪家航司能仅靠本地客流填满这么多新航班。或许随着时间推移把市场培育起来后可以，但这确实是一大笔新增运力。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1103,
+      "speaker": "Brian Sumers",
+      "en": "And then two, South Florida is a really great place for a Latin American connecting operation. Just ask the United people how much better it is than say, Houston. But Brett, has JetBlue ever done anything like this before?",
+      "zh": "其次，南佛罗里达州确实是开展拉美中转业务的绝佳地点。只要问问美联航的人就知道，它比休斯顿之类地方好多少。不过Brett，捷蓝航空以前做过类似的事情吗？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1118,
+      "speaker": "Brian Sumers",
+      "en": "I know that it collects some people in New York and Boston to go to Europe and maybe some other spots, but it's never sold this level of connecting itineraries, right?",
+      "zh": "我知道它在纽约和波士顿会汇集一些旅客飞往欧洲或其他地方，但它以前从未销售过如此规模的中转联程客票，对吧？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1127,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, JetBlue has never had more than 10% of passengers on a connecting flight, usually much lower than that. So sure, it has connecting service, you can buy a ticket on a connection, but most people don't. And the focus cities are not built as true banked hubs, they're more spread out.",
+      "zh": "是的，捷蓝航空的中转旅客比例从未超过10%，通常要低得多。所以它确实有中转服务，你可以买到联程票，但大多数人不会这么做。而且它的重点城市并不是按照真正的航班波枢纽来设计的，而是更加分散。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1144,
+      "speaker": "Brett Snyder",
+      "en": "But in Fort Lauderdale, they've just put an actual bank structure in place. It just recently started flying. It really takes off when the new round of flying starts in July. There'll be two morning and two afternoon/evening banks.",
+      "zh": "但在劳德代尔堡，他们刚刚建立了一套真正的航班波结构。这套结构最近才开始投入运营，等到7月新一轮增班启动时将真正发力。届时每天会有两个早间航班波和两个午后/晚间航班波。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1158,
+      "speaker": "Jon Ostrower",
+      "en": "Brett, are they directional banks?",
+      "zh": "Brett，这些是定向航班波吗？"
+    },
+    {
+      "id": 121,
+      "start_sec": 1160,
+      "speaker": "Brett Snyder",
+      "en": "They are directional banks, meant to go with the flow of when people would want to go into the Caribbean, Latin America, and then back later.",
+      "zh": "是的，是定向航班波，旨在顺应旅客前往加勒比海和拉丁美洲以及随后返程的时间规律。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1167,
+      "speaker": "Jon Ostrower",
+      "en": "So how is it doing this? I mean, is it just using the 15 gates better?",
+      "zh": "那它是怎么做到的呢？我的意思是，它只是把那15个登机口利用得更好了吗？"
+    },
+    {
+      "id": 123,
+      "start_sec": 1171,
+      "speaker": "Brett Snyder",
+      "en": "No, that wouldn't work. Most of its gates don't have access to customs and immigration, so JetBlue couldn't do anything with that. This needs to be a hub that can serve international and domestic, if not equally, at least pretty close to it. So it needed the Spirit gates in Terminal 4.",
+      "zh": "不，那样行不通。它的大多数登机口都无法通往海关和边防检查设施，所以捷蓝航空对此也无能为力。这里需要成为一个能同时服务国际和国内航班的枢纽，即使不是完全对等，至少也要非常接近。因此，它需要T4航站楼里精神航空的登机口。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1189,
+      "speaker": "Brett Snyder",
+      "en": "When I looked earlier today, JetBlue had flights arriving at every gate in Terminal 4 except for G2 and G3. It's not that it owns those gates now, but it's the airline that jumped up to utilize them.",
+      "zh": "我今天早些时候查看时，除了G2和G3之外，捷蓝航空在T4航站楼的每个登机口都有抵达航班。并不是说它现在拥有了这些登机口，而是它是率先跃出来利用这些登机口的航司。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1199,
+      "speaker": "Brett Snyder",
+      "en": "And as utilization increases, it will gain preferential access. I'm not sure what the status of that is; I'm pretty sure that's how this works. But JetBlue filled that void so fast, and they calculated this thing well last year and they've executed it well.",
+      "zh": "随着使用率的提高，它将获得优先使用权。我不确定目前进展如何，但我非常肯定机制就是这样的。捷蓝航空如此迅速地填补了这一空白，他们去年对这件事筹划得很周密，执行得也很好。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1214,
+      "speaker": "Jon Ostrower",
+      "en": "Wouldn't it be fun if we get a Chicago situation here in Fort Lauderdale and we can all be experts on gate usage requirements in Fort Lauderdale?",
+      "zh": "如果在劳德代尔堡也出现像芝加哥那样的局面，我们大家都能成为劳德代尔堡登机口使用要求的专家，那岂不是很有趣？"
+    },
+    {
+      "id": 127,
+      "start_sec": 1221,
+      "speaker": "Brett Snyder",
+      "en": "The linear gate frontage of Fort Lauderdale? Yeah, the only thing I know is that to keep your gates, you have to either average six daily flights plus 600 seats, or a total of 800 seats.",
+      "zh": "劳德代尔堡的线性登机口长度？是的，我唯一知道的是，要想保住你的登机口，你必须要么平均每天运营6个航班且提供600个座位，要么总计提供800个座位。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1233,
+      "speaker": "Brett Snyder",
+      "en": "But I don't know how you actually get the gates in the first place. It seems like JetBlue just started using them. It's like squatter's rights here.",
+      "zh": "但我不知道一开始到底怎么拿到这些登机口。看起来捷蓝航空就是直接开始用了，这里简直像是“先占权”一样。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1240,
+      "speaker": "Brian Sumers",
+      "en": "Brett, my understanding is that JetBlue is going to get maybe four or five gates in Terminal 5 whenever that opens in a few years. I don't think those are international, but it's going to help JetBlue grow its footprint, right?",
+      "zh": "Brett，据我了解，几年后T5航站楼开放时，捷蓝航空大概会拿到四五个登机口。我认为那些不是国际登机口，但这应该有助于捷蓝航空扩大业务规模，对吧？"
+    },
+    {
+      "id": 130,
+      "start_sec": 1253,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, whenever that opens. But yeah, the four or five gates there are slated for JetBlue. Those, fun fact, were going to go to Allegiant if the JetBlue-Spirit merger went through. That was part of the divestiture.",
+      "zh": "是的，不管它什么时候开放。那里的四五个登机口确实计划给捷蓝航空。有个有趣的事实，如果捷蓝和精神航空的合并通过了，那些登机口原本是要给忠实航空的，那是剥离方案的一部分。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1265,
+      "speaker": "Brett Snyder",
+      "en": "But now those are JetBlue, and if it can have all those gates, that's a serious number of gates there. That will help it build more hub capacity, which means JetBlue becomes even more useful for locals.",
+      "zh": "但现在这些都归捷蓝航空了，如果它能拿到所有这些登机口，数量相当可观。这将帮助它建设更多的枢纽运力，意味着捷蓝航空对当地旅客来说将变得更加实用。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1277,
+      "speaker": "Brett Snyder",
+      "en": "It can justify having more flights at more times, so then the locals have more options and they use JetBlue more.",
+      "zh": "它就有理由在更多时间段安排更多航班，这样当地旅客就有更多选择，也就会更常乘坐捷蓝航空。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1283,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, and it will finally have that number one position somewhere that matters. Back in the day, we know that was very important because scale matters so much in the airline industry, just in terms of getting airplanes where they need to go.",
+      "zh": "是的，而且它终于能在一个重要的市场占据第一的位置了。过去我们知道这一点非常重要，因为在航空业规模效应至关重要，光是把飞机调配到需要去的地方就离不开规模。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1297,
+      "speaker": "Brian Sumers",
+      "en": "That is still true, but as we have talked many times about on this show, if you're number one in a market, you're going to be able to hawk the most credit cards, which is very profitable. You can add your own lounges.",
+      "zh": "现在依然如此，但正如我们在这档节目中多次讨论过的，如果你在一个市场排名第一，你就能推销最多的联名信用卡，这非常赚钱。你还可以增设自己的贵宾室。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1310,
+      "speaker": "Brian Sumers",
+      "en": "Everything could be pretty good for JetBlue if it can be a real number one.",
+      "zh": "如果捷蓝航空能成为真正的第一名，一切都会非常有利。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1314,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, but doesn't it just mean that someone else is going to challenge you?",
+      "zh": "是啊，但这不就意味着会有其他人来挑战你吗？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1317,
+      "speaker": "Brett Snyder",
+      "en": "Well, sure. I mean, we've talked about all that so far, the possibilities. The legacies have done a little. United added an LAX flight, then Delta didn't like that so they doubled their LAX flying.",
+      "zh": "那当然。我们之前已经讨论过所有这些可能性了。传统全服务航司已经采取了一点行动。美联航增加了一班洛杉矶航线，达美航空不喜欢这样，就把自己的洛杉矶航班翻了一倍。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1326,
+      "speaker": "Brett Snyder",
+      "en": "But that's all minor, and the other ones so far aren't really challenging; they're trying to find their niches.",
+      "zh": "但那都是小打小闹，到目前为止其他航司并没有真正发起挑战，他们都在试图寻找自己的细分市场。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1331,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, the United thing is interesting because we know that United and JetBlue have their Blue Sky partnership and it's gotten a little bit closer recently. JetBlue loyalists can earn miles and get benefits when flying United.",
+      "zh": "是的，美联航的情况很有趣，因为我们知道美联航和捷蓝航空有Blue Sky合作关系，而且最近关系变得更紧密了。捷蓝航空的常旅客在乘坐美联航航班时可以累积里程并享受礼遇。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1345,
+      "speaker": "Brian Sumers",
+      "en": "I presume that the two airlines are pretty close, but this antitrust immunity, or lack thereof, is always a little bit tricky. We know that these two airlines can't coordinate schedules.",
+      "zh": "我猜这两家航司关系相当密切，但缺乏反垄断豁免总是有点棘手。我们知道这两家航司不能协调时刻表。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1356,
+      "speaker": "Brian Sumers",
+      "en": "And every now and then, you do hear of two airlines that are partners but cannot talk to each other—they actually can get a little bit upset with each other over new routes, but hard to say that that's the case here.",
+      "zh": "时不时地，你会听说两家作为合作伙伴但不能互相通气的航司，因为新航线而对彼此有点不满，不过这里很难说是不是这种情况。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1368,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, so what United does adds to what JetBlue has from a local loyalty perspective. They can get more international long-haul, go through United hubs to smaller cities, all that kind of stuff.",
+      "zh": "是的，从当地常旅客忠诚度的角度来看，美联航的做法是对捷蓝航空的补充。旅客可以获得更多国际远程航线，通过美联航的枢纽前往较小城市等等。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1381,
+      "speaker": "Brett Snyder",
+      "en": "It's more just gravy on top, I think, to help JetBlue become more competitive with American down the road. And that's really what I think this will turn into: a JetBlue and American fight for the local traveler in South Florida.",
+      "zh": "我认为这更像是锦上添花，有助于捷蓝航空在未来对阵美航时更具竞争力。我觉得这最终真的会演变成捷蓝航空和美航在南佛罗里达争夺本地旅客的战斗。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1397,
+      "speaker": "Brett Snyder",
+      "en": "And if you have to compete with a legacy airline, I think we can all agree American is definitely the one you would choose right now.",
+      "zh": "而且如果你必须和一家传统全服务航司竞争，我想大家都同意，美航绝对是你现在最想挑的对手。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1404,
+      "speaker": "Jon Ostrower",
+      "en": "Why is that, Brett? Do you think there's something wrong with American Airlines?",
+      "zh": "为什么这么说，Brett？你觉得美航有什么问题吗？"
+    },
+    {
+      "id": 146,
+      "start_sec": 1408,
+      "speaker": "Brett Snyder",
+      "en": "It's just the first in alphabetical order, that's all. Look, even if American does treat this like an actual fight, this market's big enough and rich enough to support both airlines.",
+      "zh": "只是按字母顺序排在第一个而已，仅此而已。听着，即使美航真的把这当成一场硬仗来打，这个市场也足够大、足够富裕，可以同时容得下这两家航司。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1419,
+      "speaker": "Brett Snyder",
+      "en": "JetBlue's made all the right moves so far. It may not reflect in profit immediately, but it'll get there if things keep going in this direction.",
+      "zh": "捷蓝航空到目前为止每一步都走对了。这可能不会立即反映在利润上，但如果事情继续朝这个方向发展，它终会实现盈利。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1427,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I'm glad you brought up American because I mentioned before that the local catchment areas in Fort Lauderdale and Miami have a lot in common, but they're not exactly the same.",
+      "zh": "Brett，我很高兴你提到了美航，因为我之前提到过，劳德代尔堡和迈阿密的本地辐射客源地有很多共同点，但并不完全相同。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1437,
+      "speaker": "Brian Sumers",
+      "en": "Arguably, I actually think Fort Lauderdale could be better, and I'll note how often Marty St. George of JetBlue has been gushing about all these Mint aircraft opportunities from Fort Lauderdale.",
+      "zh": "可以说，我实际上认为劳德代尔堡可能更好，而且我注意到捷蓝航空的Marty St. George经常对从劳德代尔堡出发的Mint商务舱飞机机会赞不绝口。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1449,
+      "speaker": "Brian Sumers",
+      "en": "If I had to guess about a really good airport in the United States for premium leisure, just on the definition of what market segments typically buy those fares, I'd probably go with Fort Lauderdale.",
+      "zh": "如果让我猜美国哪座机场非常适合高端休闲旅游市场，单从通常购买这类票价的细分客群定义来看，我可能会选劳德代尔堡。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1462,
+      "speaker": "Brian Sumers",
+      "en": "Connecting-wise, though, catchment area doesn't matter as much, right? And the two airports are pretty much interchangeable. You should have roughly the same elapsed time on most itineraries.",
+      "zh": "不过就中转而言，客源辐射区就没那么重要了，对吧？这两座机场几乎是可以互换的。在大多数行程中，你的总飞行时间应该差不多。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1474,
+      "speaker": "Brian Sumers",
+      "en": "So I think a lot of it will come down to passengers saying, 'Where do I want to connect and on what airline?' This is something St. George said on the fourth-quarter earnings call earlier this year.",
+      "zh": "所以我认为很大程度上取决于旅客会说：“我想在哪里中转，以及坐哪家航司？”这也是St. George今年早些时候在第四季度财报电话会上提到的。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1485,
+      "speaker": "Brian Sumers",
+      "en": "He said, 'For those customers who have connected in Miami versus connecting in Fort Lauderdale, I think I know which one everyone would pick.' And it seems like customers are picking it, and Fort Lauderdale has done very well for that.",
+      "zh": "他说：“对于那些在迈阿密中转过和在劳德代尔堡中转过的旅客来说，我想我知道大家会选哪一个。”而且看起来旅客们确实在选劳德代尔堡，它在这方面表现得非常出色。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1500,
+      "speaker": "Brian Sumers",
+      "en": "I hear that, guys, as a challenge to American. I do think American will defend its connecting business against JetBlue, but Brett, as you say, American has kind of been playing whack-a-mole recently in a lot of its hub markets, and you never know what it is going to do.",
+      "zh": "伙计们，我听着这像是在向美航下战书。我确实认为美航会在中转业务上抵御捷蓝航空的竞争，不过Brett，正如你所说，美航最近在很多枢纽市场都像在打地鼠一样疲于应对，你永远不知道它接下来会怎么做。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1517,
+      "speaker": "Brett Snyder",
+      "en": "No, you do not. But meanwhile, while American is making its plans, Fort Lauderdale is becoming a very different kind of airport. It is going to have to be able to support higher fares than Spirit was getting, since those obviously did not make the airline any money.",
+      "zh": "确实不知道。但与此同时，在美航制定计划的时候，劳德代尔堡正在变成一个截然不同的机场。它必须能够支撑起比精神航空以前更高的票价，因为那些低票价显然没能让航司赚到钱。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1531,
+      "speaker": "Brett Snyder",
+      "en": "But JetBlue can still compete on price versus Miami potentially while developing an actual hub, which will create real loyalty to the airline. And this is the first time Fort Lauderdale has really had that as a potential competitor to what's happening in Miami.",
+      "zh": "但捷蓝航空在打造真正枢纽的同时，仍然有可能在价格上与迈阿密竞争，这将培养出对航司真正的忠诚度。这也是劳德代尔堡第一次真正具备这样的实力，成为迈阿密业务的潜在竞争对手。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1546,
+      "speaker": "Brett Snyder",
+      "en": "Airlines like Allegiant and Breeze can help broaden the airport's scope, while the legacies continue to serve it as a notable spoke. But in general, it's a good time to be FLL.",
+      "zh": "像忠实航空和微风航空这样的航司可以帮助拓宽机场的航线覆盖面，而传统全服务航司则继续把它当作一个重要的辐条节点来运营。但总的来说，现在对劳德代尔堡机场来说是个好时机。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1555,
+      "speaker": "Jon Ostrower",
+      "en": "Except in July, when it's really hot and it rains every day.",
+      "zh": "除了七月份，那时候天气非常热，而且天天下雨。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1558,
+      "speaker": "Brett Snyder",
+      "en": "I didn't say it was a good time to be in FLL. It's a good time to be running the airport, I guess.",
+      "zh": "我可没说待在劳德代尔堡是个好时机。我想，对经营这座机场来说是个好时机。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1566,
+      "speaker": "Jon Ostrower",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or are interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "您正在收听的是《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1575,
+      "speaker": "Brett Snyder",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作和剪辑。我们的主题曲由 Joshua Mosier 创作。感谢收听，我们很快回来。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1595,
+      "speaker": "Jon Ostrower",
+      "en": "Here I am just ad-libbing.",
+      "zh": "我这就是在即兴发挥呢。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1597,
+      "speaker": "Brett Snyder",
+      "en": "Nerd.",
+      "zh": "书呆子。"
+    }
+  ]
+}
