@@ -1,0 +1,1266 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19174814",
+  "title": "Allegiant Drops The Drama",
+  "pub_date": "2026-05-14T10:00:00Z",
+  "duration_sec": 1875,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19174814-allegiant-drops-the-drama.mp3",
+  "summary_zh": "本期节目中，Jon、Brian 与 Brett 深入剖析了忠实航空在剥离亏损的 Sunseeker 度假村、回归航空主业后的强劲复苏，以及其刚刚完成的太阳城航空收购案。忠实航空第一季度表现亮眼，调整后营业利润率达 14.9%，单位收益同比大增逾 16%，这归功于其深耕中小城市直飞度假地的护城河、削减 5.9% 运力的严格纪律，以及自有空客机队低频执飞与波音 737 MAX 高频执飞并行的双机队策略。三位主播探讨了联名信用卡对忠实航空营收的拉动潜力，并评估了太阳城航空并购案的真实价值：尽管外界担忧明尼阿波利斯本土品牌流失，但管理层更看重包机、货运及南北基地互补带来的 1.4 亿美元协同效应，且合并后高达 163/172 架的自有机队比例赋予了极高的经营灵活性。",
+  "key_takeaways_zh": [
+    "忠实航空剥离 Sunseeker 酒店后迅速回归主业，凭借削减 5.9% 运力与避开淡季飞行的纪律，一季度录得 14.9% 的调整后营业利润率。",
+    "忠实航空推行差异化双机队策略，利用低固定成本的自有空客机队应对季节性低频需求，将新交付的波音 737 MAX 8200 投入稳定高频航线。",
+    "联名信用卡正成为忠实航空的新增长引擎，凭借小城市直飞热门度假地的兑换吸引力，公司计划借美国银行续约将相关营收占比推向 10%。",
+    "收购太阳城航空的核心价值并非明尼阿波利斯客运品牌，而是南北基地互补打破早高峰运力瓶颈，以及成本可转嫁的包机与货运业务。",
+    "合并后航司将自有 172 架飞机中的 163 架，高自有率使其免受租赁月供与出租方条款束缚，得以坚持无利不飞的商业模式。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 223,
+      "title_zh": "剥离酒店后一季度业绩爆发",
+      "summary_zh": "甩掉亏损的佛罗里达 Sunseeker 度假村后，忠实航空一季度录得 1.089 亿美元调整后营业利润和 14.9% 的利润率，创疫情以来同期新高。即便不剔除加速折旧与并购整合等一次性费用，其营业利润率仍高达 11.1%，证明核心航空业务护城河依然稳固。",
+      "quote_en": "But even if we didn't count that, Allegiant would still have posted an 11.1% operating margin. You can't make this quarter look bad."
+    },
+    {
+      "start_sec": 506,
+      "title_zh": "忠实航空的双机队差异化运营",
+      "summary_zh": "Jon 拆解了忠实航空将新购波音 737 MAX 与老旧空客机队结合的底层逻辑：自有空客机队固定成本极低，适合在淡季大幅压低日利用率以严控变动成本。配备 LEAP-1B 发动机的 17 架 737 MAX 8200 则在 3 月飞出近 10 小时的日利用率，专攻需求更稳定的航线。",
+      "quote_en": "So selectively applying the 737 MAX on routes where they do actually have more consistent flying, that they don't have to stand down on Tuesdays, for example, lets you optimize one fleet for high tempo and another fleet for low."
+    },
+    {
+      "start_sec": 788,
+      "title_zh": "南北基地互补与新增长空间",
+      "summary_zh": "忠实航空一季度削减 5.9% 可用座英里推高了票价，但长期仍需寻找新的扩张空间。Brett 指出，除进军底特律抢占第二大航司席位外，更关键的是用忠实航空的南方基地支援太阳城航空的明尼阿波利斯单一基地，从而在春假高峰期增开上午第二波航班。",
+      "quote_en": "Now next year, Allegiant can send morning airplanes from Sanford, St. Pete, wherever, and now have a second wave in the late morning where demand will still be really strong."
+    },
+    {
+      "start_sec": 1047,
+      "title_zh": "联名信用卡瞄准营收一成目标",
+      "summary_zh": "忠实航空正将副业重心从度假套餐转向常旅客联名信用卡，目前 60 万持卡人贡献约 5% 的年营收，一季度新开卡与消费额均同比增长逾 15%。尽管难以企及达美航空每年 82 亿美元的运通收入，但管理层希望借美国银行新合约将占比推向 10%，并以小城市直飞度假地的积分兑换优势吸引客群。",
+      "quote_en": "Wells has been telling analysts on the earnings calls that he actually thinks 10% is possible."
+    },
+    {
+      "start_sec": 1292,
+      "title_zh": "太阳城收购案的协同与包机价值",
+      "summary_zh": "三位主播认为这笔并购算不上世纪交易，且忠实航空在财报会上对明尼阿波利斯客运品牌只字未提，但管理层坚信明年能实现 1.4 亿美元年化协同效应。CEO Greg Anderson 真正看重的是太阳城航空占比 35% 至 40% 的包机与货运业务，其燃油与运营成本可转嫁给合作方，能为合并后公司提供约 10% 的稳定收入。",
+      "quote_en": "So he said he's very excited about the charter and cargo business... in both cases, another entity is paying for the operating costs."
+    },
+    {
+      "start_sec": 1505,
+      "title_zh": "高比例自有机队的商业护城河",
+      "summary_zh": "合并后的航司将自有 172 架飞机中的 163 架，这在售后回租盛行的现代航空业中颇为罕见。Jon 解释，边疆航空等高增长航司在低利率期依赖售后回租赚取即时现金，但按月付租迫使飞机必须高频飞行；自有资产虽考验资产负债表，却能让忠实航空避开出租方掣肘并自由调节运力。",
+      "quote_en": "Like an airplane that has a monthly lease rate is an airplane that has to keep flying to pay its bills."
+    },
+    {
+      "start_sec": 1715,
+      "title_zh": "航司整并展望与机场成本隐忧",
+      "summary_zh": "针对忠实航空是否会继续收购微风航空或阿维洛航空，Jon 认为微风航空更倾向对接大型航司，而阿维洛航空虽同为 737 机队却全为经营租赁资产，契合度有限。他同时提醒，中小机场持续攀升的每登机旅客成本（CPE）将成为左右低成本航司未来扩张与整并的关键变量。",
+      "quote_en": "Big picture, I think what I'm really curious about, I think this is going to drive a lot of the discussion, is what do the cost per enplanement expenses look like for Allegiant and the other value carriers that want to fly to these smaller markets?"
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "spill carrier",
+      "meaning_zh": "溢出客流承运航司",
+      "note_zh": "航空网络术语，指自身缺乏独立客源护城河、主要承接大型枢纽航司高价舱位之外溢出低价休闲客流的航司，如太阳城航空在明尼阿波利斯对达美航空的依赖。",
+      "start_sec": 135
+    },
+    {
+      "term": "stage-length adjusted",
+      "meaning_zh": "经平均航距调整的",
+      "note_zh": "航空财务常用分析方法，因短途航线的单位收入与成本天然高于长途航线，横向或纵向比较 TRASM 与 CASM 时需按航距进行标准化折算。",
+      "start_sec": 277
+    },
+    {
+      "term": "fly the wings off",
+      "meaning_zh": "极致压榨飞机利用率（高频连轴执飞）",
+      "note_zh": "航空业地道俚语，形容多数航司为摊薄固定成本而让飞机全天候高强度飞行，与忠实航空在淡季果断停场控本的纪律形成反差。",
+      "start_sec": 506
+    },
+    {
+      "term": "low-hanging fruit",
+      "meaning_zh": "唾手可得的机会；最易实现的目标",
+      "note_zh": "商业高频习语，节目中 Brett 用来形容忠实航空收购太阳城航空后，进军底特律成为当地第二大航司是最直接、阻力最小的扩张切入点。",
+      "start_sec": 839
+    },
+    {
+      "term": "back of the napkin math",
+      "meaning_zh": "粗略估算；随手心算",
+      "note_zh": "美式职场常用表达，原指在餐巾纸背面随手演算，Jon 借此粗算达美航空一年 82 亿美元的运通联名卡收入足以买下 30 架波音 787-10 且绰绰有余。",
+      "start_sec": 1143
+    },
+    {
+      "term": "run-rate synergies",
+      "meaning_zh": "年化协同效应",
+      "note_zh": "并购金融术语，指整合完成后按当前节奏推算出的全年成本节约与收入增量预期，忠实航空预计收购太阳城航空将于明年达成 1.4 亿美元该项指标。",
+      "start_sec": 1405
+    },
+    {
+      "term": "pass-through",
+      "meaning_zh": "成本转嫁机制",
+      "note_zh": "商业合同术语，指燃油或运营成本波动直接由包机或货运客户承担，从而避免航司自身暴露于油价飙升的风险之下。",
+      "start_sec": 1469
+    },
+    {
+      "term": "sale-leaseback",
+      "meaning_zh": "售后回租",
+      "note_zh": "航空机队融资模式，航司以折扣价从主机厂接机后立即高价卖给租赁公司并回租使用，在高速扩张与低利率时期可借交付瞬间创造正向现金流。",
+      "start_sec": 1601
+    },
+    {
+      "term": "nothingburger",
+      "meaning_zh": "雷声大雨点小的事；无足轻重的事件",
+      "note_zh": "现代美式口语与媒体热词，Brian 用来评价忠实航空收购太阳城航空虽具话题性，但对美国航空业整体格局的撬动作用有限。",
+      "start_sec": 1715
+    }
+  ],
+  "references": [
+    {
+      "title": "Cranky Flier",
+      "creator": "Brett Snyder",
+      "category": "media",
+      "note_zh": "Brian 引用了 Brett 本周在 Cranky Flier 发布的分析文章，指出忠实航空一季度经航距调整的单位收入同比增幅位居行业第二。",
+      "start_sec": 277,
+      "links": []
+    },
+    {
+      "title": "Cirium（睿思誉）",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "Brett 多次调取 Cirium 航空排班数据，用于对比忠实航空淡旺季飞机利用率以及太阳城航空在明尼阿波利斯春假高峰期的早间离港波次。",
+      "start_sec": 486,
+      "links": []
+    },
+    {
+      "title": "The Air Current",
+      "creator": "Courtney Miller / The Air Current",
+      "category": "media",
+      "note_zh": "Jon 引用了前分析主管 Courtney Miller 在 The Air Current 撰写的研究内容，用以解释忠实航空订购波音 737 MAX 及平衡机队固定与变动成本的商业逻辑。",
+      "start_sec": 588,
+      "links": []
+    },
+    {
+      "title": "Diio",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "Jon 使用 Diio 排班时刻数据库测算了忠实航空 3 月份波音 737 MAX 8200 与空客机队的计划轮挡时间及日均利用率差异。",
+      "start_sec": 675,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是 Jon Ostrower，《The Air Current》主编。"
+    },
+    {
+      "id": 2,
+      "start_sec": 5,
+      "speaker": "Brett Snyder",
+      "en": "I'm Brett Snyder, author of Cranky Flier.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》作者。"
+    },
+    {
+      "id": 3,
+      "start_sec": 7,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers. I write The Airline Observer. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是 Brian Sumers，《The Airline Observer》的作者。您正在收听的是《The Air Show》，一档探讨航空商业幕后故事的播客。"
+    },
+    {
+      "id": 4,
+      "start_sec": 16,
+      "speaker": "Brian Sumers",
+      "en": "We were a little torn on this week's topic because there's a lot of M&A excitement going on this week.",
+      "zh": "本周的话题让我们有点纠结，因为这周并购方面的消息实在太热闹了。"
+    },
+    {
+      "id": 5,
+      "start_sec": 22,
+      "speaker": "Brian Sumers",
+      "en": "We did learn, Brett, that Lufthansa Group will acquire an additional 49% stake of ITA for 325 million euros. That'll give it 90% of Italy's number one airline.",
+      "zh": "Brett，我们确实得知汉莎航空集团将以 3.25 亿欧元增持意大利航空（ITA）49% 的股份，使其持有这家意大利头号航司 90% 的股权。"
+    },
+    {
+      "id": 6,
+      "start_sec": 38,
+      "speaker": "Brian Sumers",
+      "en": "Brett, you must be so excited about this, right? I mean, how do you feel? You've been a long-time supporter of Alitalia and its successor companies.",
+      "zh": "Brett，你肯定对此兴奋极了吧？我是说，你现在什么感受？你一直都是意大利航空及其继任公司的长期支持者。"
+    },
+    {
+      "id": 7,
+      "start_sec": 47,
+      "speaker": "Brett Snyder",
+      "en": "I love that airline dearly. I feel like a late-night comic who relied on Spirit for half of their jokes right now, and it's just gone. So now we just have that cold German efficiency.",
+      "zh": "我深爱那家航司。我现在感觉自己就像个靠精神航空提供一半段子的深夜脱口秀演员，结果它突然没了。所以现在只剩下那种冷冰冰的德国效率了。"
+    },
+    {
+      "id": 8,
+      "start_sec": 59,
+      "speaker": "Brett Snyder",
+      "en": "But I actually, I think there will be plenty to make fun of here. Lufthansa Group will find a way to screw this up.",
+      "zh": "但其实我觉得这里面还是有很多槽点可吐的。汉莎航空集团总能找到把事情搞砸的办法。"
+    },
+    {
+      "id": 9,
+      "start_sec": 66,
+      "speaker": "Brett Snyder",
+      "en": "Probably like recreating Alitalia, then ITA City, ITA CityLine, Air DoloITA, I don't know, EuroITA. It could be anything. And then they'll shut them all down six months later. It'll be awesome. The opportunities here are endless.",
+      "zh": "大概会先搞个新版意大利航空，然后又是什么 ITA City、ITA CityLine、Air DoloITA，天知道，或者 EuroITA。什么都可能。然后六个月后再把它们全关掉。那可太棒了。这里的机会简直无穷无尽。"
+    },
+    {
+      "id": 10,
+      "start_sec": 80,
+      "speaker": "Brian Sumers",
+      "en": "Well, maybe for a future podcast, we do very much respect your love of this number one Italian airline. But right now we're going to push you right in your comfort zone, Brett.",
+      "zh": "好吧，也许以后找一期节目再聊，我们非常尊重你对这家意大利头号航司的喜爱。不过现在，Brett，我们要把你拉回你的舒适区了。"
+    },
+    {
+      "id": 11,
+      "start_sec": 91,
+      "speaker": "Brian Sumers",
+      "en": "I know nobody likes a show about a random US airline more than you. We are on the cusp of this week, right as we record the show on a Wednesday morning, of losing another US airline.",
+      "zh": "我知道没有人比你更喜欢聊某家随机挑选的美国航司了。就在我们周三早上录这期节目的时候，本周我们正处于即将失去又一家美国航司的关口。"
+    },
+    {
+      "id": 12,
+      "start_sec": 106,
+      "speaker": "Brian Sumers",
+      "en": "Though it's not related to a fuel crisis, and we've known this has been in the works for a while. Sun Country, it's about to lose its independence. It's being gobbled up by that US ULCC that, you know, Scott Kirby actually respects.",
+      "zh": "不过这次跟燃油危机无关，而且我们早知道这事酝酿已久。太阳城航空即将失去独立性。它正被那家连 Scott Kirby 都颇为敬重的美国超低成本航司（ULCC）收入囊中。"
+    },
+    {
+      "id": 13,
+      "start_sec": 121,
+      "speaker": "Brian Sumers",
+      "en": "It turns out having a moat for an airline is kind of a big, important deal. Allegiant actually has one. Its entire business model is predicated on flying to places that I do not want to go.",
+      "zh": "事实证明，对航司而言拥有护城河是件相当重要的事。忠实航空恰恰就有这么一条护城河。它的整个商业模式，就是建立在飞往那些我压根不想去的地方之上。"
+    },
+    {
+      "id": 14,
+      "start_sec": 135,
+      "speaker": "Brian Sumers",
+      "en": "A spill carrier, it is not.",
+      "zh": "它可不是什么靠溢出客流吃饭的航司。"
+    },
+    {
+      "id": 15,
+      "start_sec": 137,
+      "speaker": "Brett Snyder",
+      "en": "No, sir, it is not a spill carrier. This is why it has done so well. But isn't it kind of strange that it has just about bought an airline that is entirely dependent upon the spill of Mother Delta?",
+      "zh": "没错，先生，它确实不是溢出客流航司。这也是它一直表现如此出色的原因。但你不觉得有点奇怪吗，它居然快要买下一家完全依赖“达美妈妈”溢出客流的航司？"
+    },
+    {
+      "id": 16,
+      "start_sec": 150,
+      "speaker": "Brian Sumers",
+      "en": "You make a good point, Brett, but let's not dwell on that just yet. I think Allegiant has earned the benefit of the doubt from us, both from its long-term history, outside of a blip that I'm going to talk about in a moment, and its recent earnings record.",
+      "zh": "Brett，你说的很有道理，不过我们先别急着纠结这个。我觉得忠实航空值得我们给予信任，无论是从它长期的历史表现来看——除了我待会要提到的一个小插曲——还是从它最近的财报业绩来看。"
+    },
+    {
+      "id": 17,
+      "start_sec": 166,
+      "speaker": "Brian Sumers",
+      "en": "First, the blip. We know that that period between 2017 and 2024, not so great. Some of us may remember former Allegiant president and then CEO John Redmond tried to convince everyone that he could achieve major synergy by building a resort near that big Allegiant station in Southwest Florida, the Punta Gorda Airport.",
+      "zh": "先说说那个小插曲。我们知道 2017 年到 2024 年那段时间不太理想。有些人可能还记得，忠实航空前总裁兼首席执行官 John Redmond 曾试图说服所有人，他在佛罗里达州西南部忠实航空大本营蓬塔戈尔达机场附近建一座度假村，就能实现巨大的协同效应。"
+    },
+    {
+      "id": 18,
+      "start_sec": 191,
+      "speaker": "Brian Sumers",
+      "en": "I loved hearing him spar with analyst Hunter Keay back in the day about how many swimming pools the property did or did not have. As Keay could have told us at the time, the thing was going to be a disaster. It was, and it really didn't have a lot to do with COVID.",
+      "zh": "我当年特爱听他跟分析师 Hunter Keay 唇枪舌剑，争论那处物业到底有几个游泳池。正如 Keay 当时就能看出来的，那项目注定是个灾难。事实也确实如此，而且跟疫情真没什么太大关系。"
+    },
+    {
+      "id": 19,
+      "start_sec": 208,
+      "speaker": "Brian Sumers",
+      "en": "But Allegiant told us last year it was going to go back to basics and give us those nice juicy margins again. The hotel, called Sunseeker, it's now a Hilton. Allegiant doesn't really have anything to do with it anymore, and since then the results have been pretty good.",
+      "zh": "不过忠实航空去年告诉我们，它要回归主业，重新为我们交出那些丰厚的利润率。那家叫 Sunseeker 的酒店现在成了希尔顿旗下，忠实航空跟它基本没什么瓜葛了，从那以后业绩一直相当不错。"
+    },
+    {
+      "id": 20,
+      "start_sec": 223,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so let's dig into some numbers. As part of their first quarter earnings, Allegiant reported adjusted operating income of 108.9 million, an adjusted operating margin, very envious one, of 14.9%.",
+      "zh": "好了，那我们来深入看看一些数字。在第一季度财报中，忠实航空公布的调整后营业利润为 1.089 亿美元，调整后营业利润率高达 14.9%，相当令人艳羡。"
+    },
+    {
+      "id": 21,
+      "start_sec": 238,
+      "speaker": "Jon Ostrower",
+      "en": "That was a more than five percentage point improvement over the prior year, and the highest first quarter level since COVID. They had an adjusted pre-tax income of 93.8 million, an adjusted pre-tax margin of 12.8%.",
+      "zh": "这比上年同期提升了超过 5 个百分点，也是疫情以来第一季度的最高水平。他们的调整后税前利润为 9380 万美元，调整后税前利润率为 12.8%。"
+    },
+    {
+      "id": 22,
+      "start_sec": 254,
+      "speaker": "Jon Ostrower",
+      "en": "First quarter adjusted diluted earnings per share of $3.77, and more than a 16% year-over-year increase in TRASM, that's total revenue per available seat mile, with total yields up over 20% year-over-year. Man, oh man, that is an envious haul given the state of US aviation right now.",
+      "zh": "第一季度调整后摊薄每股收益为 3.77 美元，TRASM（总单位可用座英里收入）同比增长超过 16%，总收益率同比增长超过 20%。天哪，考虑到目前美国航空业的整体状况，这成绩简直让人眼红。"
+    },
+    {
+      "id": 23,
+      "start_sec": 277,
+      "speaker": "Brian Sumers",
+      "en": "Indeed it was. And Brett, I know you were impressed with Allegiant's results. You wrote about it in Cranky Flier this week. You mentioned that Allegiant had the second highest year-over-year gain in adjusted unit revenue in the first quarter, up 15.4% on a stage-length adjusted basis.",
+      "zh": "确实如此。Brett，我知道你对忠实航空的业绩印象深刻。你这周在《Cranky Flier》上还写了这事。你提到忠实航空第一季度调整后单位收入的同比增幅位居行业第二，按平均航距调整后增长了 15.4%。"
+    },
+    {
+      "id": 24,
+      "start_sec": 297,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I trust you, you're a savant with numbers. But Jon and I have probably said the word adjusted like 14 times in the last 90 seconds, and I remember in my accounting classes that we were supposed to be skeptical anytime an airline or any company used the word adjusted that many times.",
+      "zh": "Brett，我信任你，你是个数字奇才。但 Jon 和我在过去 90 秒里大概说了 14 次“调整后”这个词，我记得在会计课上老师教过，每当一家航司或任何公司这么频繁地使用“调整后”这个词时，我们都应该保持怀疑。"
+    },
+    {
+      "id": 25,
+      "start_sec": 317,
+      "speaker": "Brian Sumers",
+      "en": "Are we sure that things are as good as they say, or should we wonder what happened here?",
+      "zh": "我们确定情况真像他们说的那么好吗，还是我们应该怀疑这里面发生了什么？"
+    },
+    {
+      "id": 26,
+      "start_sec": 322,
+      "speaker": "Brett Snyder",
+      "en": "No, they're as good as they say. So look, all the adjustments, they're special charges that they did, there's nothing on the revenue side. So you mentioned the 15.4% increase in TRASM, that was my adjustment for stage length, otherwise it would have been a 16.4% increase.",
+      "zh": "不，情况确实像他们说的那么好。你看，所有的调整都是他们计提的特殊费用，收入端没有任何调整。你提到的 TRASM 增长 15.4%，那是我按平均航距做的调整，否则增幅会是 16.4%。"
+    },
+    {
+      "id": 27,
+      "start_sec": 341,
+      "speaker": "Brett Snyder",
+      "en": "It's just that stage length came down a little bit. But on the special charges side, they had about $11 million in sped up depreciation and amortization on planes and tech.",
+      "zh": "只是平均航距稍微缩短了一点。但在特殊费用方面，他们在飞机和技术上计提了约 1100 万美元的加速折旧和摊销。"
+    },
+    {
+      "id": 28,
+      "start_sec": 353,
+      "speaker": "Brett Snyder",
+      "en": "There's another $10 million that was spent on the Sun Country integration, $7 million on a credit loss, which isn't even worth going into, it's like someone went out of business and I fell asleep reading that.",
+      "zh": "另外还有 1000 万美元花在了太阳城航空的整合上，700 万美元用于信贷损失，这甚至不值一提，大概就是某家合作方倒闭了，我读到那部分时都快睡着了。"
+    },
+    {
+      "id": 29,
+      "start_sec": 365,
+      "speaker": "Brett Snyder",
+      "en": "Anyway, I think those are fair to exclude if we're trying to look at the airline in kind of a normal course of business. And that's how we get to Allegiant's 14.9% operating margin.",
+      "zh": "不管怎样，如果我们想从正常经营的角度来看待这家航司，把这些项目剔除是合理的。这就是忠实航空 14.9% 营业利润率的由来。"
+    },
+    {
+      "id": 30,
+      "start_sec": 374,
+      "speaker": "Brett Snyder",
+      "en": "But even if we didn't count that, Allegiant would still have posted an 11.1% operating margin. You can't make this quarter look bad. Try, I dare you.",
+      "zh": "但就算我们不把这些剔除，忠实航空依然能交出 11.1% 的营业利润率。你没法把这个季度的业绩说差。不信你试试，我敢说你挑不出毛病。"
+    },
+    {
+      "id": 31,
+      "start_sec": 385,
+      "speaker": "Brian Sumers",
+      "en": "I won't. I give Allegiant a lot of credit for turning things around pretty quickly after getting rid of that ridiculous hotel. Allegiant is now doing what it has always done, connecting smaller cities with popular destinations with a lot of flying during peak periods, and then doing it with cheaper to own airplanes.",
+      "zh": "我不会挑刺的。我很佩服忠实航空，在甩掉那家荒唐的酒店后这么快就扭转了局面。忠实航空现在做的正是它一直以来的老本行：在高峰期高频次执飞，把小城市和热门目的地连接起来，同时使用持有成本更低的飞机。"
+    },
+    {
+      "id": 32,
+      "start_sec": 406,
+      "speaker": "Brian Sumers",
+      "en": "I think what has been nice for Allegiant is that its moat was so deep that this multi-year excursion through the harbors, not beaches—remember the hotel was not on the beach—of Southwest Florida didn't actually cost it so much in the long term.",
+      "zh": "我认为对忠实航空来说幸运的是，它的护城河够深，所以这几年在佛罗里达西南部海港（注意不是海滩，记住那家酒店并不在海滩上）的折腾，从长远来看并没有让它付出太大的代价。"
+    },
+    {
+      "id": 33,
+      "start_sec": 422,
+      "speaker": "Brian Sumers",
+      "en": "We know that Lucas Johnson of Breeze made some dabbles into Allegiant markets, which made sense because Johnson used to work at Allegiant. But it turned out Allegiant really didn't give up that much ground in those secondary or tertiary markets when it had other things to do.",
+      "zh": "我们知道微风航空的 Lucas Johnson 曾尝试进入忠实航空的市场，这很合理，因为 Johnson 以前就在忠实航空工作。但事实证明，忠实航空在忙着处理其他事情的时候，并没有在那些二三线市场丢掉多少阵地。"
+    },
+    {
+      "id": 34,
+      "start_sec": 438,
+      "speaker": "Jon Ostrower",
+      "en": "Don't forget all those fourth tier markets.",
+      "zh": "别忘了还有那些四线市场。"
+    },
+    {
+      "id": 35,
+      "start_sec": 440,
+      "speaker": "Brian Sumers",
+      "en": "Oh, yes, Jon, how could I? The people of Minot, North Dakota, I mean they have to go to Phoenix Mesa and Vegas. This is still an airline like Sun Country that knows what it does well, and doesn't fly when there isn't money to be made.",
+      "zh": "哦对，Jon，我怎么能忘了呢？北达科他州迈诺特的居民总得去菲尼克斯梅萨和拉斯维加斯吧。这依然是一家像太阳城航空一样清楚自己擅长什么的航司，没钱赚的时候绝不飞。"
+    },
+    {
+      "id": 36,
+      "start_sec": 456,
+      "speaker": "Brian Sumers",
+      "en": "Can you gentlemen guess the average block hours per day per aircraft for Allegiant in the first quarter?",
+      "zh": "两位先生能猜猜忠实航空第一季度每架飞机的日均轮挡小时数是多少吗？"
+    },
+    {
+      "id": 37,
+      "start_sec": 463,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, we've done this setup before, where you like ask us a question that we already know the answer to. So I'm just going to say, is it 37 hours per day?",
+      "zh": "好吧，这桥段我们之前演过，你就是喜欢问我们一个其实已经知道答案的问题。所以我干脆瞎猜一个，是每天 37 小时吗？"
+    },
+    {
+      "id": 38,
+      "start_sec": 472,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, yeah, Jon. Okay. It's—",
+      "zh": "行了行了，Jon。好吧，其实是——"
+    },
+    {
+      "id": 39,
+      "start_sec": 473,
+      "speaker": "Jon Ostrower",
+      "en": "What is it?",
+      "zh": "到底是多少？"
+    },
+    {
+      "id": 40,
+      "start_sec": 474,
+      "speaker": "Brian Sumers",
+      "en": "It's 7.2 hours per day, down 4% year over year. This is also, interestingly, about four hours less per day than Frontier's long-term target.",
+      "zh": "是每天 7.2 小时，同比下降 4%。有趣的是，这也比边疆航空的长期目标每天少了大约 4 个小时。"
+    },
+    {
+      "id": 41,
+      "start_sec": 486,
+      "speaker": "Brett Snyder",
+      "en": "Fun fact, this varies greatly. I pulled last September's numbers and utilization using Cirium data during that very off-peak period in September, especially in Florida. Their utilization was under four and a half hours a day then.",
+      "zh": "有个冷知识，这个数字波动很大。我用 Cirium 数据查了去年 9 月的运力和利用率，在 9 月那个极度淡季的时期，尤其是在佛罗里达，当时他们的飞机日利用率不到 4.5 小时。"
+    },
+    {
+      "id": 42,
+      "start_sec": 502,
+      "speaker": "Brett Snyder",
+      "en": "But this past March it was over eight, so they use those planes when they need to.",
+      "zh": "但今年 3 月超过了 8 小时，所以他们只在需要的时候才把飞机派上用场。"
+    },
+    {
+      "id": 43,
+      "start_sec": 506,
+      "speaker": "Jon Ostrower",
+      "en": "Well, this is exactly the special sauce of their model. Like there is a discipline in how they fly that honestly is lost on most airlines in the world who just try to fly the wings off their airplanes.",
+      "zh": "这正是他们商业模式的独门秘籍。他们在飞行安排上有一种纪律性，说实话，世界上大多数只知道拼命把飞机往天上飞的航司都做不到这一点。"
+    },
+    {
+      "id": 44,
+      "start_sec": 521,
+      "speaker": "Jon Ostrower",
+      "en": "But I think it's worth unpacking the strategy that goes in here. Way back when, when Allegiant first ordered the 737 MAX from Boeing, it was January 2022. It was a big surprise, right?",
+      "zh": "但我觉得值得深入剖析一下这背后的战略。早在 2022 年 1 月，忠实航空首次向波音订购 737 MAX 时，这可是个大新闻，对吧？"
+    },
+    {
+      "id": 45,
+      "start_sec": 533,
+      "speaker": "Jon Ostrower",
+      "en": "Like this was an airline that was built on flying secondhand used or last generation new aircraft, in this case Airbus single-aisles, all of a sudden picks a new fleet based on the latest generation of metal and the engines that come along with it.",
+      "zh": "这是一家靠飞二手旧飞机或上一代新飞机（当时是空客单通道飞机）起家的航司，突然之间决定基于最新一代机体和配套发动机来组建新机队。"
+    },
+    {
+      "id": 46,
+      "start_sec": 551,
+      "speaker": "Jon Ostrower",
+      "en": "The timing of that deal, of course, was late pandemic, but pre-mask mandate coming down, and Boeing was barely a year out of the MAX grounding.",
+      "zh": "当然，那笔交易的时间点是在疫情后期，但当时口罩令还没取消，波音也才刚刚走出 MAX 停飞危机一年左右。"
+    },
+    {
+      "id": 47,
+      "start_sec": 559,
+      "speaker": "Jon Ostrower",
+      "en": "Let's just be honest, like there was commercial ground to rebuild here for Boeing, and delivery slots in the near term were plentiful, and Allegiant absolutely got a killer deal.",
+      "zh": "老实说，波音当时亟需重振商业市场，近期的交付机位非常充足，忠实航空绝对拿到了一份极其划算的协议。"
+    },
+    {
+      "id": 48,
+      "start_sec": 569,
+      "speaker": "Jon Ostrower",
+      "en": "And a lot of that deal was based on the near-term availability of airplanes, which now you have to wait four, five, six, seven years before your airplanes arrive.",
+      "zh": "那笔交易很大程度上是基于近期就能拿到飞机，而现在你得等上四、五、六、七年才能收到新飞机。"
+    },
+    {
+      "id": 49,
+      "start_sec": 578,
+      "speaker": "Jon Ostrower",
+      "en": "But how did new airplanes actually fit into Allegiant's model? They relied on the all-Airbus fleet, which we just talked about, formerly an all-MD-80 fleet.",
+      "zh": "但新飞机到底是如何融入忠实航空的商业模式的呢？他们之前依赖全空客机队（我们刚才聊过），再早之前则是全 MD-80 机队。"
+    },
+    {
+      "id": 50,
+      "start_sec": 588,
+      "speaker": "Jon Ostrower",
+      "en": "Well, Courtney Miller, a good friend of the show, and now Managing Director of Visual Approach Analytics, showed me and the readers of The Air Current when he was Managing Director of Analysis for The Air Current, exactly what the airline was thinking at the time.",
+      "zh": "我们节目的好朋友、现任 Visual Approach Analytics 董事总经理的 Courtney Miller，当年担任《The Air Current》分析董事总经理时，曾向我和《The Air Current》的读者们展示过这家航司当时的真实想法。"
+    },
+    {
+      "id": 51,
+      "start_sec": 604,
+      "speaker": "Jon Ostrower",
+      "en": "Allegiant, he concluded, was very, very, very good at knowing when not to fly. Look, a fully owned asset, that is their Airbus fleet, lets you control what you spend and when.",
+      "zh": "他得出结论，忠实航空非常、非常、非常擅长判断什么时候不该飞。你看，完全自有的资产，也就是他们的空客机队，能让你掌控支出的内容和时间。"
+    },
+    {
+      "id": 52,
+      "start_sec": 618,
+      "speaker": "Jon Ostrower",
+      "en": "In this case, ultra-low fixed costs for owning an airplane allows you to accept higher variable costs in greater maintenance, fuel, etcetera, only when you get paid back for that flying.",
+      "zh": "在这种情况下，拥有飞机的超低固定成本，让你只有在执飞能够回本的时候，才去承担更高的可变成本，比如更多的维修费、燃油费等等。"
+    },
+    {
+      "id": 53,
+      "start_sec": 631,
+      "speaker": "Jon Ostrower",
+      "en": "New aircraft are really expensive. Yes, they do inherently come with higher capital costs, but also lower, in theory, maintenance costs. But Allegiant ultimately gets to enjoy the benefit of the latest generation of engines, in this case, the CFM LEAP-1B.",
+      "zh": "新飞机确实非常昂贵。没错，它们天生伴随着更高的资本成本，但理论上维修成本也更低。不过忠实航空最终得以享受到最新一代发动机的红利，在这里就是 CFM LEAP-1B。"
+    },
+    {
+      "id": 54,
+      "start_sec": 648,
+      "speaker": "Jon Ostrower",
+      "en": "But I think when you step back from Allegiant, this is the tale of two fleets operating at two very different tempos for very different reasons, right?",
+      "zh": "但我认为，当你跳出忠实航空本身来看，这是一个关于两支机队因截然不同的原因、以截然不同的节奏运营的故事，对吧？"
+    },
+    {
+      "id": 55,
+      "start_sec": 657,
+      "speaker": "Jon Ostrower",
+      "en": "So Allegiant took its 17th 737 MAX 8200, each with 190 seats, in February. That's a MAX 8 with an extra mid-exit door to allow for the added seating.",
+      "zh": "忠实航空在二月接收了第 17 架 737 MAX 8200，每架配备 190 个座位。那是在 MAX 8 基础上增加了一个中段应急出口门，以容纳新增座位的构型。"
+    },
+    {
+      "id": 56,
+      "start_sec": 671,
+      "speaker": "Brian Sumers",
+      "en": "Which in this case is actually only one seat because they've gone for extra legroom.",
+      "zh": "在这个构型里其实只多了一个座位，因为他们选择了更大的腿部空间。"
+    },
+    {
+      "id": 57,
+      "start_sec": 675,
+      "speaker": "Jon Ostrower",
+      "en": "Exactly. This is an airplane that Ryanair flies pushing 200, just for comparison's sake. So we're going to look at March flying, but if my math is right—and I concede that it may very well not be—we look at Diio data.",
+      "zh": "没错。顺便对比一下，瑞安航空飞这款飞机时座位数逼近 200 个。所以我们来看看三月份的执飞数据，如果我算得没错的话——我承认也完全有可能算错——我们来看一下 Diio 的数据。"
+    },
+    {
+      "id": 58,
+      "start_sec": 688,
+      "speaker": "Jon Ostrower",
+      "en": "And take the 316,037 block minutes scheduled for that month, divide by 60 to get block hours, then divide by 31 days in the month, and then divide by 17 airplanes in the fleet. And you get a smidge shy of 10 hours per day of scheduled utilization.",
+      "zh": "把那个月排班的 316,037 个轮挡分钟除以 60 得到轮挡小时，再除以当月 31 天，再除以机队中的 17 架飞机。你算出来的每日计划利用率只比 10 小时少一点点。"
+    },
+    {
+      "id": 59,
+      "start_sec": 706,
+      "speaker": "Jon Ostrower",
+      "en": "But if you run the same math over the 110-airplane Airbus fleet, you get a scheduled utilization of 7.8 hours per day. Allegiant has built itself into an airline that selectively can sustain higher utilization flying.",
+      "zh": "但如果你对 110 架空客机队做同样的计算，得到的每日计划利用率是 7.8 小时。忠实航空已经把自己打造成了一家能够有选择地维持高利用率飞行的航司。"
+    },
+    {
+      "id": 60,
+      "start_sec": 721,
+      "speaker": "Jon Ostrower",
+      "en": "Putting an A320ceo on those routes pushed old metal hard and burns lots of fuel. So selectively applying the 737 MAX on routes where they do actually have more consistent flying, that they don't have to stand down on Tuesdays, for example, lets you optimize one fleet for high tempo and another fleet for low.",
+      "zh": "把 A320ceo 放在这些航线上会过度损耗老旧机身，而且耗油量大。因此，在他们确实拥有更稳定客流、比如周二也不需要停飞的航线上有选择地投入 737 MAX，就能让你把一支机队优化为高节奏运营，另一支优化为低节奏运营。"
+    },
+    {
+      "id": 61,
+      "start_sec": 741,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and you know, it's interesting because we look at the utilization in March, which is obviously going to be higher, I assume the MAXs are going to be more consistent. But in Q1, low utilization still seems to be leading the way because capacity actually dropped pretty significantly.",
+      "zh": "是的，而且你知道，这很有意思，因为我们看三月份的利用率显然会更高，我猜 MAX 机队会更稳定。但在第一季度，低利用率似乎依然占据主导，因为运力实际上大幅下降了。"
+    },
+    {
+      "id": 62,
+      "start_sec": 758,
+      "speaker": "Brett Snyder",
+      "en": "ASMs were down 5.9%, which, that's a lot. And certainly helps boost fares and unit revenue and all that. It's a tailwind that no other airline got even close to having.",
+      "zh": "可用座英里（ASM）下降了 5.9%，这幅度相当大。这无疑有助于推高票价和单位收入等等。这是其他任何航司都望尘莫及的顺风优势。"
+    },
+    {
+      "id": 63,
+      "start_sec": 769,
+      "speaker": "Brett Snyder",
+      "en": "I think JetBlue had the next biggest drop with ASMs down 1.7%. But look, Allegiant, they're in markets where there isn't much competition, you can really flex it.",
+      "zh": "我记得捷蓝航空是降幅第二大的，ASM 下降了 1.7%。但你看，忠实航空所处的市场竞争不多，他们真的可以灵活调度。"
+    },
+    {
+      "id": 64,
+      "start_sec": 780,
+      "speaker": "Brett Snyder",
+      "en": "It's more pure, there's not as much of a strategic need to do this kind of stuff, and they're making a ton of money, so who's going to complain about it?",
+      "zh": "这种模式更纯粹，没有那么多战略层面的掣肘需要去应付，而且他们赚得盆满钵满，那谁还会对此有意见呢？"
+    },
+    {
+      "id": 65,
+      "start_sec": 788,
+      "speaker": "Brian Sumers",
+      "en": "Clearly it was a great idea in the first quarter to reduce ASMs by 5.9%. Maybe they got a little lucky, maybe they didn't know the cost of fuel was going to spike so much. But over the long term, we know that no airline—Allegiant, whatever it is—is going to be able to shrink forever.",
+      "zh": "显然，第一季度削减 5.9% 的 ASM 是个绝妙的主意。也许他们有点运气成分，也许他们当时并不知道燃油成本会飙升这么多。但从长远来看，我们知道没有任何一家航司——无论是忠实航空还是其他什么航司——能够永远缩减规模。"
+    },
+    {
+      "id": 66,
+      "start_sec": 804,
+      "speaker": "Brian Sumers",
+      "en": "You do have to grow, maybe not so much. But Brett, you are our network and revenue savant, and I think there's always a concern for airlines, whether warranted or not, that maybe a carrier is going to run out of room to grow.",
+      "zh": "你还是得增长，也许不用太多。但 Brett，你是我们的航线网络和收益管理专家，我认为航司总是会面临一种担忧——不管有没有道理——那就是一家航司可能会耗尽增长空间。"
+    },
+    {
+      "id": 67,
+      "start_sec": 820,
+      "speaker": "Brian Sumers",
+      "en": "You know, we have to wonder, we always wonder, how many routes and city pairs remain ripe for this sort of thing. Spirit learned the hard way that it had kind of run out of ideas.",
+      "zh": "你知道，我们不得不思考，也一直在思考，还有多少航线和城市对适合这种模式。精神航空就曾吃过苦头，发现自己几乎江郎才尽了。"
+    },
+    {
+      "id": 68,
+      "start_sec": 830,
+      "speaker": "Brian Sumers",
+      "en": "Is there any worry that that will happen here? We've kind of run out of small cities to link to Vegas, Phoenix, and Florida at this point, right?",
+      "zh": "这里会有这种担忧吗？毕竟到目前为止，能连接到拉斯维加斯、菲尼克斯和佛罗里达的小城市几乎已经开发完了，对吧？"
+    },
+    {
+      "id": 69,
+      "start_sec": 839,
+      "speaker": "Brett Snyder",
+      "en": "Well, it's a great question. I don't know that we have an exact answer yet. To me, the most appealing low-hanging fruit for where you add capacity is actually on the Sun Country side of the business. Want to guess where that is, Brian?",
+      "zh": "嗯，这是个好问题。我不知道我们现在是否已经有确切答案。对我来说，增加运力最诱人、最唾手可得的机会，其实在太阳城航空这一边的业务上。想猜猜是哪里吗，Brian？"
+    },
+    {
+      "id": 70,
+      "start_sec": 852,
+      "speaker": "Brian Sumers",
+      "en": "If you say Detroit, Brett, I am walking out of the room.",
+      "zh": "如果你说是底特律，Brett，我立马摔门而出。"
+    },
+    {
+      "id": 71,
+      "start_sec": 856,
+      "speaker": "Brett Snyder",
+      "en": "Detroit!",
+      "zh": "底特律！"
+    },
+    {
+      "id": 72,
+      "start_sec": 857,
+      "speaker": "Brian Sumers",
+      "en": "No.",
+      "zh": "不会吧。"
+    },
+    {
+      "id": 73,
+      "start_sec": 858,
+      "speaker": "Brett Snyder",
+      "en": "Look, we don't need a Spirit-Sun Country merger anymore. Allegiant can just roll in and take over Detroit as the number two. The market dynamics are pretty similar to Minneapolis. There's going to be a second airline in Detroit.",
+      "zh": "你看，我们不再需要精神航空和太阳城航空合并了。忠实航空可以直接杀进去，成为底特律的第二大航司。那里的市场动态和明尼阿波利斯非常相似。底特律终究会需要第二家主力航司。"
+    },
+    {
+      "id": 74,
+      "start_sec": 871,
+      "speaker": "Brett Snyder",
+      "en": "Allegiant should be that airline, and Frontier might disagree, but whatever. But see, beyond this, this is where it can get more interesting, forgetting about Detroit.",
+      "zh": "忠实航空就应该是那家航司，边疆航空可能会不同意，但无所谓。不过你看，除此之外，忘掉底特律，接下来才是更有意思的地方。"
+    },
+    {
+      "id": 75,
+      "start_sec": 882,
+      "speaker": "Brett Snyder",
+      "en": "I've talked to multiple people who say I don't appreciate the value that Allegiant's southern bases will bring to the Sun Country model and there is opportunity there for growth.",
+      "zh": "我和好几个人聊过，他们说我低估了忠实航空的南部基地能给太阳城航空模式带来的价值，那里其实存在增长机会。"
+    },
+    {
+      "id": 76,
+      "start_sec": 893,
+      "speaker": "Brian Sumers",
+      "en": "What are these people telling you? What do they mean by that?",
+      "zh": "这些人是怎么跟你说的？他们这话是什么意思？"
+    },
+    {
+      "id": 77,
+      "start_sec": 896,
+      "speaker": "Brett Snyder",
+      "en": "Think about today, or near now. I actually went back, I looked in Cirium at the schedule data, I looked at Saturday, March 28th, which is a very important day in Minnesota because that was the first day of Minneapolis public school spring break this year.",
+      "zh": "想想今天，或者近期的情况。我专门回去查了 Cirium 的时刻表数据，看了 3 月 28 日周六那天，这在明尼苏达州是个非常重要的日子，因为那是今年明尼阿波利斯公立学校春假的第一天。"
+    },
+    {
+      "id": 78,
+      "start_sec": 911,
+      "speaker": "Brett Snyder",
+      "en": "So that day, Sun Country had 25 departures from MSP before 8:30 a.m.",
+      "zh": "那天早上 8 点半之前，太阳城航空在明尼阿波利斯-圣保罗机场（MSP）就有 25 个出港航班。"
+    },
+    {
+      "id": 79,
+      "start_sec": 918,
+      "speaker": "Brett Snyder",
+      "en": "It then only had five between 8:30 and noon. And why? Because it sent its fleet out that morning from MSP, which is its sole crew base, the planes are there, the crews are there, all that. Then it needs to wait for those airplanes to come back before it can fly again.",
+      "zh": "然后在 8 点半到中午之间就只有 5 个航班了。为什么呢？因为那天早上它把机队从 MSP 派了出去，那是它唯一的机组基地，飞机和机组人员都在那儿。之后它必须等那些飞机飞回来，才能再次执飞。"
+    },
+    {
+      "id": 80,
+      "start_sec": 933,
+      "speaker": "Brett Snyder",
+      "en": "Now next year, Allegiant can send morning airplanes from Sanford, St. Pete, wherever, and now have a second wave in the late morning where demand will still be really strong. They just couldn't make it work operationally before.",
+      "zh": "到了明年，忠实航空就可以从桑福德、圣彼得堡等地派出早班机，这样上午晚些时候就能形成第二波航班波，那时的需求依然会非常强劲。以前他们在运营上根本无法实现这一点。"
+    },
+    {
+      "id": 81,
+      "start_sec": 949,
+      "speaker": "Brett Snyder",
+      "en": "And so that actually is part of the reason why Allegiant has bases in places like Allentown and Cincinnati today, because it can play the north and south bases off of each other. And now it has a brand new huge north base added to the system where it can do things.",
+      "zh": "这其实也是忠实航空如今在阿伦敦和辛辛那提等地设有基地的部分原因，因为它可以让南北基地相互配合、形成联动。而现在，它的网络中又新增了一个庞大的北部基地，可以大展拳脚。"
+    },
+    {
+      "id": 82,
+      "start_sec": 965,
+      "speaker": "Jon Ostrower",
+      "en": "Or maybe two if they add Detroit.",
+      "zh": "如果他们加上底特律的话，也许就是两个了。"
+    },
+    {
+      "id": 83,
+      "start_sec": 967,
+      "speaker": "Brett Snyder",
+      "en": "Yes, thank you. This is what I'm talking about. So that's growth, but how much can they do beyond that?",
+      "zh": "没错，谢谢你。我说的就是这个。这就是增长点，但除此之外他们还能做多少呢？"
+    },
+    {
+      "id": 84,
+      "start_sec": 974,
+      "speaker": "Brett Snyder",
+      "en": "They haven't run out of ideas yet, but I imagine the incremental options get tougher in their core plan. So now it's going to be more Sun Country-esque stuff like charter or operationally challenging routings. Sun Country is very good at doing stuff that other airlines would probably balk at. It's very proud to be complicated.",
+      "zh": "他们还没有江郎才尽，但我猜在核心业务规划中，增量选择会变得越来越难。所以接下来会更多地采用太阳城航空式的做法，比如包机或运营难度高的航线。太阳城航空非常擅长做其他航司可能会望而却步的事情，它甚至以业务复杂为荣。"
+    },
+    {
+      "id": 85,
+      "start_sec": 995,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, all this network stuff is super interesting and it will be fascinating to watch how it develops. I do think, guys, one of the keys to Allegiant's success over the past two decades is that it often has something else cooking besides the network. Sunseeker, of course, was a bad idea.",
+      "zh": "是的，所有这些航线网络的东西都非常有趣，看着它如何发展将会很精彩。不过伙计们，我确实认为忠实航空过去二十年成功的关键之一，在于它除了航线网络之外，往往还有其他业务在同步推进。当然，Sunseeker 度假村是个糟糕的主意。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1014,
+      "speaker": "Brett Snyder",
+      "en": "What about the family fun centers?",
+      "zh": "那家庭娱乐中心呢？"
+    },
+    {
+      "id": 87,
+      "start_sec": 1016,
+      "speaker": "Brian Sumers",
+      "en": "Oh, the family fun centers and the golf course management system.",
+      "zh": "哦，还有家庭娱乐中心和高尔夫球场管理系统。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1018,
+      "speaker": "Brett Snyder",
+      "en": "Yes, yes.",
+      "zh": "对对对。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1019,
+      "speaker": "Brian Sumers",
+      "en": "But I think we're past that now. Let's talk about a good thing though. Remember how much money the airline used to make by selling vacation packages?",
+      "zh": "不过我觉得那些都过去了。我们来聊聊好的方面吧。还记得这家航司过去靠卖度假套餐赚了多少钱吗？"
+    },
+    {
+      "id": 90,
+      "start_sec": 1026,
+      "speaker": "Jon Ostrower",
+      "en": "Ah, yeah, but Allegiant isn't done with that package idea, or at least not investing in it as much as they did?",
+      "zh": "啊，记得，但忠实航空并没有放弃度假套餐的想法吧，或者说至少没有像以前那样大力投入了？"
+    },
+    {
+      "id": 91,
+      "start_sec": 1032,
+      "speaker": "Brian Sumers",
+      "en": "No, you can certainly buy a vacation package with Allegiant and in fact it would be happy to sell you one. But people may remember back in the day, 15 years ago, every earnings call, every earnings release talked about revenue and packages. We just don't hear that much anymore.",
+      "zh": "没有，你当然还是可以在忠实航空买到度假套餐，事实上他们也很乐意卖给你。但大家可能还记得 15 年前，每次财报电话会、每份财报都会谈到套餐收入。现在我们只是很少听到了。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1047,
+      "speaker": "Brian Sumers",
+      "en": "The folks in Las Vegas have moved on to a new thing, at least now. They're really trying to grow their frequent flyer program, or we should probably say the credit card program because that's what it is.",
+      "zh": "拉斯维加斯的那帮人至少现在已经转向了新方向。他们正在大力发展常旅客计划，或者我们应该直接称之为信用卡计划，因为本质上就是如此。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1059,
+      "speaker": "Brian Sumers",
+      "en": "They've been pretty successful at it. I think we know the rule of thumb of loyalty at this point: if you're number one in a market, you tend to get an outsized share of credit card revenues. Allegiant, number one in a lot of markets, one of them is Minot.",
+      "zh": "他们在这方面做得相当成功。我想我们现在都知道常旅客计划的经验法则：如果你在某个市场排名第一，你往往能获得不成比例的超高信用卡收入份额。忠实航空在很多市场都排第一，其中之一就是迈诺特。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1075,
+      "speaker": "Brian Sumers",
+      "en": "These are teeny tiny markets, but in the aggregate it works pretty well. You may wonder why Allegiant is just discovering this. Well, Allegiant only had its first credit card deal negotiated in 2016, and those times were a lot simpler.",
+      "zh": "这些都是非常小的市场，但积少成多，效果相当不错。你可能会好奇为什么忠实航空现在才发现这一点。其实，忠实航空直到 2016 年才谈成第一份信用卡协议，那时候的情况可简单多了。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1090,
+      "speaker": "Brian Sumers",
+      "en": "So I spoke recently to Chief Commercial Officer Drew Wells, and he told me, you know, at the time they were just looking for a credit card program, any credit card program, and they got a pretty simple one at that.",
+      "zh": "我最近和首席商务官 Drew Wells 聊过，他告诉我，当时他们只是想找一个信用卡项目，随便什么信用卡项目都行，结果就签了一个非常简单的协议。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1103,
+      "speaker": "Brian Sumers",
+      "en": "Things started to change last year and Wells told me that he's very excited. And in the first quarter of this year, Allegiant reported about a little less than 40 million in total co-brand revenue, and that was up about 9% year over year.",
+      "zh": "去年情况开始发生变化，Wells 告诉我他对此非常兴奋。今年第一季度，忠实航空报告的联名卡总收入略低于 4000 万美元，同比增长约 9%。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1118,
+      "speaker": "Brian Sumers",
+      "en": "This year, Allegiant expects its credit card to provide it with about 5% of its total annual revenue, and that's from about 600,000 cardholders.",
+      "zh": "今年，忠实航空预计信用卡业务将为其贡献约 5% 的年度总收入，这些收入来自大约 60 万名持卡人。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1128,
+      "speaker": "Jon Ostrower",
+      "en": "So that doesn't actually sound particularly impressive. I mean, the gold standard here is Delta, right? Which reported 8.2 billion in Amex revenue last year, up 11% year over year.",
+      "zh": "这听起来其实并不算特别惊人。我的意思是，这方面的黄金标准是达美航空，对吧？达美去年报告的美国运通联名卡收入高达 82 亿美元，同比增长 11%。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1143,
+      "speaker": "Jon Ostrower",
+      "en": "If the back of the napkin math is right, Delta can actually buy those 30 787-10s from Boeing, paid for by American Express just last year, and still have several billion left over. That's just to give you a sense of magnitude for what these numbers really mean.",
+      "zh": "如果粗略算一下没错的话，达美航空光靠去年美国运通给的钱，就能从波音买下那 30 架 787-10 梦想客机，而且还能剩下几十亿美元。这只是为了让你对这些数字的量级有个概念。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1161,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Delta is in a league of its own and I don't think too many people in the industry expect that will change. But Allegiant has told analysts that it thinks it can get close to Delta levels as a percentage of total revenue, which is pretty impressive.",
+      "zh": "是的，达美航空确实独树一帜，我想业内没多少人认为这种情况会改变。但忠实航空告诉分析师，他们认为自己在联名卡收入占总收入的比例上可以接近达美航空的水平，这相当令人印象深刻。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1177,
+      "speaker": "Brian Sumers",
+      "en": "It's far from that now. SkyMiles accounted last year for about 13% of Delta's revenue. Wells has been telling analysts on the earnings calls that he actually thinks 10% is possible.",
+      "zh": "现在离那个目标还很远。去年 SkyMiles 常旅客计划占了达美航空总收入的约 13%。而 Wells 在财报电话会上一直对分析师表示，他认为达到 10% 是有可能的。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1189,
+      "speaker": "Brian Sumers",
+      "en": "Things have been going very well recently. According to the airline, new accounts and card spending each went up more than 15% year over year in the first three months of this year.",
+      "zh": "最近进展非常顺利。据该航司称，今年前三个月，新增账户数和信用卡消费额同比均增长了 15% 以上。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1199,
+      "speaker": "Brian Sumers",
+      "en": "Another thing is coming. All these airlines, of course, like to negotiate new deals with banks that pay them more. Allegiant has been teasing that it is expecting a new deal with Bank of America.",
+      "zh": "另一件事也即将到来。当然，所有这些航司都喜欢与银行谈判，争取能给他们带来更多收益的新协议。忠实航空一直在透露，他们预计将与美国银行达成一项新协议。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1212,
+      "speaker": "Brian Sumers",
+      "en": "And Wells told analysts recently that once that deal is done, he expects that 10% is, quote, \"more achievable\" than it is now. One analyst did ask if Sun Country will help spur loyalty signups. Wells kind of punted that one. I think Sun Country is still a pretty small airline.",
+      "zh": "Wells 最近告诉分析师，一旦这项协议达成，他预计 10% 的目标将比现在“更容易实现”。确实有一位分析师问太阳城航空是否有助于刺激常旅客注册量，Wells 对此有点回避。我认为太阳城航空目前仍然是一家规模很小的航司。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1231,
+      "speaker": "Brett Snyder",
+      "en": "So I certainly see the genius of this. Here's the thing though, I think it's actually a little bit different here. I'm not sure how many markets Allegiant is truly number one in. If we look at Minot, I'm willing to bet Delta is number one there.",
+      "zh": "所以我当然能看出这其中的高明之处。不过问题在于，我认为实际情况其实有点不同。我不确定忠实航空在多少个市场里真正排在第一。如果我们看看迈诺特，我敢打赌达美航空在那里才是第一。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1245,
+      "speaker": "Brett Snyder",
+      "en": "The thing is, Allegiant flies to the right places and is going to be the most attractive for that vacation for people. And so if you're Allegiant, you may not be number one, but you're the most attractive.",
+      "zh": "关键在于，忠实航空飞往的都是大家想去的地方，对人们的度假出行来说是最具吸引力的。因此，如果你是忠实航空，你可能不是市场第一，但你是最有吸引力的。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1259,
+      "speaker": "Brett Snyder",
+      "en": "So, you know, if I'm planning my big annual trip to Vegas or Phoenix or Florida or wherever it may be, sure, I could have a Delta credit card and pay 12 million SkyMiles to go, you know, to Vegas with a connection and it's a real pain.",
+      "zh": "所以，你知道，如果我正在计划一年一度去拉斯维加斯、菲尼克斯、佛罗里达或其他地方的大型旅行，当然，我可以办一张达美航空的信用卡，然后花 1200 万 SkyMiles 里程去拉斯维加斯，还得转机，这真是太折腾了。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1277,
+      "speaker": "Brett Snyder",
+      "en": "Or I could have the Allegiant credit card and I could go for pretty cheap, not a lot of miles is my guess in the end, and then I love it. And so it's a pretty compelling offer if you're trying to actually save up for that big trip from these small cities.",
+      "zh": "或者我可以办一张忠实航空的信用卡，花很便宜的价格就能成行，我猜最后也用不了多少里程，那我就会非常喜欢。因此，如果你真的想攒里程，从这些小城市出发去进行那次大型旅行，这确实是一个很有吸引力的选择。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1292,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so I want to move on and talk about Sun Country. They're now one company, soon to be called Allegiant. Is this really the deal of the century?",
+      "zh": "好的，我想继续往下聊，谈谈太阳城航空。他们现在是一家公司了，很快就会统一叫忠实航空。这真的是世纪大交易吗？"
+    },
+    {
+      "id": 110,
+      "start_sec": 1301,
+      "speaker": "Brian Sumers",
+      "en": "It certainly is for Jude Bricker, the ex-CEO of Sun Country, Jon. I'm sure he's walking away with quite a bit of money. For the rest of us though, I don't know how much it moves the needle.",
+      "zh": "对太阳城航空的前首席执行官 Jude Bricker 来说当然是，Jon。我敢肯定他拿着相当大一笔钱离开了。不过对我们其他人来说，我不知道这能有多大影响。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1313,
+      "speaker": "Brian Sumers",
+      "en": "I guess it's nice for competitors to know that there is one fewer US airline. Everybody likes it when capacity is, what's the word they like to use? Rationalized? Constrained? Disciplined?",
+      "zh": "我想对竞争对手来说，知道美国少了一家航司总归是件好事。大家都喜欢看到运力被——他们喜欢用什么词来着？合理化？受限？还是自律？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1326,
+      "speaker": "Brett Snyder",
+      "en": "Any of those will do. But no, this is not the deal of the century. It's a fine deal. I don't really get it. I don't think Allegiant needs it, but I also don't hate it. It's just meh.",
+      "zh": "哪个词都行。不过，不，这算不上世纪大交易。这只是一笔还不错的交易。我不太理解这笔交易，我不认为忠实航空需要它，但我也不讨厌它，就是很一般吧。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1337,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, you know, after the airlines announced the deal a few months ago, and this thing closed really fast, we spent some time on this program kind of guessing what Allegiant would do with Minneapolis. We know that there's a lot of potential issues.",
+      "zh": "是的，你知道，几个月前两家航司宣布这笔交易后——而且这笔交易完成得非常快——我们在这个节目里花了一些时间猜测忠实航空会如何处理明尼阿波利斯市场。我们知道那里存在很多潜在问题。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1351,
+      "speaker": "Brian Sumers",
+      "en": "A big one, I think, centers around brand. People in the Minneapolis area, they actually kind of like Sun Country. They don't treat it like a regular ULCC. They're really into that Sunny the Bear mascot. Super cute, my kids like their stuffy.",
+      "zh": "我认为一个很大的问题集中在品牌上。明尼阿波利斯地区的人们其实挺喜欢太阳城航空的。他们不把它当成普通的超低成本航司（ULCC）。他们真的很喜欢那个叫“阳光小熊”（Sunny the Bear）的吉祥物。超级可爱，我孩子们也很喜欢他们的毛绒玩具。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1367,
+      "speaker": "Brian Sumers",
+      "en": "But anyways, you know, people there, they trust the airline. They've flown it for 50 years, it's their hometown carrier, and we know that Allegiant doesn't come with those warm and fuzzies. So we kind of wondered like how many of those customers would stick with Allegiant.",
+      "zh": "但无论如何，那里的人们信任这家航司。他们坐了 50 年它的飞机，这是他们家乡的航司，而我们知道忠实航空并没有那种温暖亲切的感觉。所以我们有点好奇，这些客户中有多少人会继续选择忠实航空。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1382,
+      "speaker": "Brian Sumers",
+      "en": "But I wondered, guys, recently if we were overthinking it, because I followed the Allegiant first quarter earnings call pretty closely, and do you know how many times they said Minnesota or MSP?",
+      "zh": "但我最近在想，伙计们，我们是不是想太多了，因为我非常密切地关注了忠实航空的第一季度财报电话会，你们知道他们提了多少次明尼苏达或 MSP 机场吗？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1394,
+      "speaker": "Brian Sumers",
+      "en": "I'm not going to open it to you guys because Jon, you're just going to give me a hard time, so I'm just going to tell you. It was none. Zero. Those words did not come up on the call.",
+      "zh": "我不打算让你们猜了，因为 Jon，你肯定会拿我打趣，所以我直接告诉你们吧。一次都没有。零次。这些词在电话会上根本没出现过。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1404,
+      "speaker": "Jon Ostrower",
+      "en": "Did they talk about the deal at all?",
+      "zh": "那他们有谈到这笔交易吗？"
+    },
+    {
+      "id": 119,
+      "start_sec": 1405,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Jon, they did. First, I know that Brett lives and dies on synergy estimates. I think that's his favorite word. Good news, Brett. The company, quote, \"maintains a high conviction in achieving its 140 million in run-rate synergies.\" That's by next year. Happy about that, Brett?",
+      "zh": "有的，Jon，他们谈到了。首先，我知道 Brett 对协同效应的估算非常痴迷，我想那是他最喜欢的词。好消息，Brett。该公司表示“对实现 1.4 亿美元的年化协同效应保持高度信心”，目标是在明年达成。对此满意吗，Brett？"
+    },
+    {
+      "id": 120,
+      "start_sec": 1425,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's... why don't you try and say \"Sun Country synergy\" three times fast?",
+      "zh": "是啊，那……你为什么不试着快速念三遍“太阳城协同效应”（Sun Country synergy）呢？"
+    },
+    {
+      "id": 121,
+      "start_sec": 1431,
+      "speaker": "Jon Ostrower",
+      "en": "Sun Country synergy, Sun Country synergy, Sun Country synergy.",
+      "zh": "Sun Country synergy, Sun Country synergy, Sun Country synergy。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1434,
+      "speaker": "Brian Sumers",
+      "en": "I'm not going to do that. But I will tell you is that if Minneapolis isn't really part of these synergies, you may be interested in what CEO Greg Anderson said is really the value of the Sun Country deal, at least now.",
+      "zh": "我才不念呢。但我要告诉你们的是，如果明尼阿波利斯并不是这些协同效应的真正组成部分，你们可能会对首席执行官 Greg Anderson 所说的太阳城航空交易的真正价值感兴趣，至少目前是这样。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1448,
+      "speaker": "Brian Sumers",
+      "en": "So he said he's very excited about the charter and cargo business. He said that those account for about 35 to 40% of Sun Country's standalone revenue, and for the combined company, it's going to be about 10% of total revenue.",
+      "zh": "他说他对包机和货运业务感到非常兴奋。他表示，这两项业务约占太阳城航空独立营收的 35% 到 40%，而在合并后的公司中，它们将占总营收的约 10%。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1462,
+      "speaker": "Brian Sumers",
+      "en": "I think the key here is that in both cases, another entity is paying for the operating costs.",
+      "zh": "我认为这里的关键在于，在这两种业务中，都是由另一家实体来承担运营成本。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1469,
+      "speaker": "Brett Snyder",
+      "en": "Interesting, I didn't realize that fuel was a pass-through for charters, but either way, I still like the charter business. I think that's the most attractive piece.",
+      "zh": "很有意思，我以前没意识到包机业务的燃油成本是可以转嫁的，但无论如何，我还是很看好包机业务。我认为这是最具吸引力的部分。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1478,
+      "speaker": "Brett Snyder",
+      "en": "The cargo side, nobody seems to love the Amazon cargo deals they have. They're always trying to renegotiate them, but stable revenue, not terrible, okay, not amazing. But the charter business, that's good business.",
+      "zh": "至于货运方面，似乎没人喜欢他们和亚马逊签的货运协议。他们总是在试图重新谈判，不过营收稳定，不算太差，但也谈不上多出色。但包机业务确实是门好生意。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1490,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, it is. It is good business. What was interesting also on the call is that nobody really talked about the Sun Country passenger network at all. Most of the discussion was just on the nuts and bolts of running what is going to be a bigger airline.",
+      "zh": "是的，这确实是门好生意。电话会上同样有趣的一点是，根本没人谈论太阳城航空的客运航线网络。大部分讨论都集中在如何运营这家即将变得更大的航司的具体细节上。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1505,
+      "speaker": "Brian Sumers",
+      "en": "And one thing that Greg Anderson said was that he was really excited that both airlines own their own aircraft and the fleet strategies complement each other.",
+      "zh": "Greg Anderson 提到的另一件事是，他非常高兴两家航司都拥有自己的飞机，而且双方的机队战略能够形成互补。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1515,
+      "speaker": "Brian Sumers",
+      "en": "and that the combined airline is going to have a lot of flexibility over where it puts its aircraft. Here's one fun stat that they shared on the call: this combined airline is going to own 163 of 172 aircraft.",
+      "zh": "而且合并后的航司在飞机调配方面将拥有很大的灵活性。他们在电话会上分享了一个有趣的统计数据：这家合并后的航司在 172 架飞机中将拥有其中 163 架的所有权。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1533,
+      "speaker": "Brian Sumers",
+      "en": "And Jon, I want to ask you what could be a dumb question, and I hope that you can give us another four-minute lecture on the history of aviation or airline economics, but at what point in history did it become unusual for airlines to not own their aircraft?",
+      "zh": "Jon，我想问你一个可能有点蠢的问题，希望你能再给我们来一段四分钟的航空史或航空经济学讲座：在历史上，航司不拥有自己的飞机是从什么时候开始变得不寻常的？"
+    },
+    {
+      "id": 131,
+      "start_sec": 1552,
+      "speaker": "Brian Sumers",
+      "en": "I just find it remarkable that merely owning airplanes can give Allegiant a competitive advantage.",
+      "zh": "我只是觉得，仅仅拥有飞机就能给忠实航空带来竞争优势，这一点非常了不起。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1558,
+      "speaker": "Jon Ostrower",
+      "en": "So I don't lecture. Do I lecture? I don't know. I try not to lecture. I try to...",
+      "zh": "所以我可没讲课。我有讲课吗？我不知道，我尽量不讲课。我尽量……"
+    },
+    {
+      "id": 133,
+      "start_sec": 1564,
+      "speaker": "Brian Sumers",
+      "en": "In a good way. Like your favorite professor, right? The one that you're just like, you're sitting there in the front row and you're paying attention.",
+      "zh": "是好的那种。就像你最喜欢的教授一样，对吧？就是那种你会坐在第一排认真听讲的教授。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1571,
+      "speaker": "Jon Ostrower",
+      "en": "Oh, as long as people are paying attention. Okay, there are a few ways to break this down. I think crucially you probably may have to segment this versus like developed versus developing aviation markets.",
+      "zh": "哦，只要大家在认真听就行。好吧，这个问题有几种拆解方式。我认为关键在于，你可能需要将其按发达航空市场与新兴航空市场来区分。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1583,
+      "speaker": "Jon Ostrower",
+      "en": "Like I'd actually love some listener feedback on kind of like how this all works, because I think it can go a lot of different ways. Like in 2025 and 2026 so far, yes I looked it up, direct-to-lessor airplane deliveries made up about 25 to 30% of shipments from Boeing and Airbus.",
+      "zh": "实际上我也很想听听听众对这套机制运作方式的反馈，因为我觉得这有很多种可能。比如在 2025 年和 2026 年迄今为止——没错我查了数据——直接交付给飞机租赁商的飞机占了波音和空客总交付量的约 25% 到 30%。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1601,
+      "speaker": "Jon Ostrower",
+      "en": "The number of actual leased airplanes in the world is far higher when you factor in obviously everything that was delivered in the past, sale-leasebacks, all different types of business models. Okay. But the sale-leaseback side of it is actually really, really interesting. I think that actually takes a big part of the balance here.",
+      "zh": "如果把过去交付的所有飞机、售后回租以及各种不同的商业模式都算进去，全球实际处于租赁状态的飞机数量要高得多。不过，售后回租这一块其实非常、非常有趣。我认为它在这其中占了很大的比重。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1616,
+      "speaker": "Jon Ostrower",
+      "en": "That's extremely lucrative for airlines like IndiGo, Porter, Frontier, looking to make each airplane a cash-positive event. So what that means is Frontier will take delivery of the airplane for 35 million dollars, making up numbers here, and but they will sell it to a lessor for 40 million, making it a 5 million dollar cash-positive event.",
+      "zh": "这对于像靛蓝航空、波特航空、边疆航空这样希望每接收一架飞机都能产生正向现金流的航司来说，利润极其丰厚。也就是说，边疆航空会以 3500 万美元接收飞机（这里只是举个例子），然后以 4000 万美元卖给租赁商，从而净赚 500 万美元的现金流。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1638,
+      "speaker": "Jon Ostrower",
+      "en": "And when you're in high-growth mode, that kind of arm's-length relationship where you kind of switch from like buying an airplane outright to actually paying monthly for it can be really valuable. But that really only works if the growth is sustained. And oh, by the way, interest rates are low, and they were for a better part of a decade coming out of the global financial crisis right up to the pandemic.",
+      "zh": "当你处于高速增长模式时，这种保持一定距离的合作关系——从直接买断飞机转变为按月支付租金——会非常有价值。但这只有在增长能够持续的情况下才行得通。而且顺便说一句，从全球金融危机结束一直到疫情前的大约十年里，利率一直处于低位。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1658,
+      "speaker": "Jon Ostrower",
+      "en": "Look, I think, you know, Allegiant when they placed the 737 order in 2022 had about 110 airplanes. Right now they've got 123. This is not a super high-growth carrier over the last four years since they purchased them.",
+      "zh": "你看，忠实航空在 2022 年下达 737 订单时大约有 110 架飞机。现在他们有 123 架。在购买这些飞机后的过去四年里，这并不是一家超高速增长的航司。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1674,
+      "speaker": "Jon Ostrower",
+      "en": "But look, I think in many ways ownership of airplanes comes down to not having to deal with other people's money and other people's problems. Like an airplane that has a monthly lease rate is an airplane that has to keep flying to pay its bills.",
+      "zh": "但我认为在很多方面，拥有飞机归根结底就是不用去应付别人的资金和别人的麻烦。比如一架按月支付租金的飞机，就必须不停地飞才能付清账单。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1687,
+      "speaker": "Jon Ostrower",
+      "en": "Alex Wilcox at JSX was openly annoyed at having to roll with lessors and all their requirements on the ATR fleet, because of all the different hoops that he felt like he had to jump through beyond just renting the airplane.",
+      "zh": "JSX 的 Alex Wilcox 就曾公开表示，他对必须迁就租赁商及其对 ATR 机队的种种要求感到非常恼火，因为他觉得除了租飞机之外，还得应对各种繁文缛节。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1699,
+      "speaker": "Jon Ostrower",
+      "en": "But look, not everyone can afford to buy airplanes. This is like an uptown strategy. Like the ultimate flex in this business is paying cash. And Delta did that for a while on the strength of their balance sheet. And there's a lot of virtue in that. If you can own your own airplanes, it gives you a lot of flexibility.",
+      "zh": "但话说回来，并不是每家航司都买得起飞机。这就像是一种高端策略。在这个行业里，终极的炫耀资本就是付现金。达美航空曾凭借其强大的资产负债表这样做过一段时间。这其中有很多好处。如果你能拥有自己的飞机，就会拥有很大的灵活性。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1715,
+      "speaker": "Brian Sumers",
+      "en": "Thank you, Jon, that was fascinating as I suspected it would be. Final question for all of us here: what happens next? We've kind of established that we think this particular merger is kind of a nothingburger. The industry is still in trouble. Allegiant is in good shape compared to other carriers.",
+      "zh": "谢谢你，Jon，正如我所料，这番讲解非常精彩。最后一个问题留给在座的各位：接下来会发生什么？我们已经达成共识，认为这起并购算不上什么大新闻。行业依然面临困境，而与其他航司相比，忠实航空的状况还不错。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1738,
+      "speaker": "Brian Sumers",
+      "en": "Do we think that Allegiant could participate in yet another round of consolidation? Maybe with Breeze? I know that Breeze's CFO, its CCO as well, worked at Allegiant for a long time. I know everybody at Breeze wants that nice IPO money as does David Neeleman, but Jude Bricker found out that acquisitions bring good money too.",
+      "zh": "我们认为忠实航空还会参与下一轮行业整合吗？比如和微风航空？我知道微风航空的 CFO 还有 CCO 都曾在忠实航空工作过很长时间。我知道微风航空的所有人，包括 David Neeleman，都想要一笔可观的 IPO 资金，但 Jude Bricker 也发现，被收购同样能带来不错的收益。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1764,
+      "speaker": "Jon Ostrower",
+      "en": "So I feel like Breeze is looking up at the majors for M&A, not across to the other value players. I mean from a fleet perspective, Avelo may make sense after Sun Country for Allegiant, but those are...",
+      "zh": "我觉得微风航空在并购方面把目光投向了大型航司，而不是横向去看其他低成本航司。我的意思是，从机队角度来看，在收购太阳城航空之后，阿维洛航空对忠实航空来说或许是个合理的选择，但那些……"
+    },
+    {
+      "id": 146,
+      "start_sec": 1777,
+      "speaker": "Brett Snyder",
+      "en": "Do they still exist, that airline?",
+      "zh": "他们还存在吗，那家航司？"
+    },
+    {
+      "id": 147,
+      "start_sec": 1779,
+      "speaker": "Jon Ostrower",
+      "en": "They do, they absolutely do.",
+      "zh": "还在，他们当然还在。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1780,
+      "speaker": "Brett Snyder",
+      "en": "Not every day.",
+      "zh": "也不是每天都飞。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1782,
+      "speaker": "Jon Ostrower",
+      "en": "But those aren't like owned assets. Those 737s are all on operating leases. Big picture, I think what I'm really curious about, I think this is going to drive a lot of the discussion, is what do the cost per enplanement expenses look like for Allegiant and the other value carriers that want to fly to these smaller markets?",
+      "zh": "但那些并不是自有资产。那些 737 全部都是经营租赁的。从大局来看，我真正好奇的是——我认为这也将引发大量讨论——对于忠实航空以及其他想飞这些小型市场的低成本航司来说，每登机旅客成本（CPE）究竟是什么样的？"
+    },
+    {
+      "id": 150,
+      "start_sec": 1798,
+      "speaker": "Jon Ostrower",
+      "en": "You know, that may actually really end up having a profound impact on their trajectory as spending rises. That's probably an entirely separate discussion. But I think it kind of fills in the question about who needs to do M&A and why.",
+      "zh": "要知道，随着支出的增加，这实际上可能会对他们的发展轨迹产生深远影响。这大概是另一个完全独立的话题了。但我认为这在一定程度上解答了谁需要做并购以及为什么要并购的问题。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1811,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I would think Allegiant will be digesting this one for a little while at least. I mean, look, you can say the industry is still in trouble, that perhaps they need to seek the sun, Brian. See what I did there?",
+      "zh": "是的，我想忠实航空至少需要一段时间来消化这笔交易。我的意思是，你看，你可以说整个行业仍然处于困境中，也许他们需要去追寻阳光（Sun），Brian。明白我这里的双关了吗？"
+    },
+    {
+      "id": 152,
+      "start_sec": 1824,
+      "speaker": "Brett Snyder",
+      "en": "But Allegiant's part of the industry, it's all sunshine right now.",
+      "zh": "但就忠实航空所属的这一块业务而言，现在可谓是一片阳光明媚。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1831,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I'm going to let that one go.",
+      "zh": "Brett，这句冷笑话我就放你一马了。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1837,
+      "speaker": "Brian Sumers",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1849,
+      "speaker": "Brett Snyder",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作和剪辑。我们的主题曲由 Joshua Mosier 创作。感谢收听，我们很快会再见。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1866,
+      "speaker": "Brian Sumers",
+      "en": "Did I say that right, or is it Minot?",
+      "zh": "我刚才念对了吗，还是说应该念作 Minot（米诺）？"
+    },
+    {
+      "id": 157,
+      "start_sec": 1869,
+      "speaker": "Jon Ostrower",
+      "en": "No, Minot.",
+      "zh": "不对，是 Minot（迈诺特）。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1870,
+      "speaker": "Brian Sumers",
+      "en": "How do you say that?",
+      "zh": "这词到底怎么念？"
+    },
+    {
+      "id": 159,
+      "start_sec": 1871,
+      "speaker": "Jon Ostrower",
+      "en": "Minot. Have you left Los Angeles County?",
+      "zh": "迈诺特。你离开过洛杉矶县吗？"
+    }
+  ]
+}
