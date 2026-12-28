@@ -1,0 +1,1284 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19024580",
+  "title": "We Have to Talk About Mergers",
+  "pub_date": "2026-04-16T10:00:00Z",
+  "duration_sec": 1524,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19024580-we-have-to-talk-about-mergers.mp3",
+  "summary_zh": "本期节目围绕美国交通部长Sean Duffy释放支持航空并购的信号，以及彭博社曝出美联航曾探讨收购美航的传闻展开深度拆解。Jon、Brian与Brett一致认为，特朗普政府显著降低了航空并购的政策门槛，但美联航与美航合并在反垄断层面几乎不可行——两家在芝加哥、华盛顿及得州枢纽高度重叠，不仅会引发多州总检察长和欧盟监管机构的强烈阻击，还可能震荡星空联盟与寰宇一家格局。三位主播进一步推演了美联航CEO Scott Kirby放出“探测气球”的深层动机：除了借机施压美航，更可能是通过抛出极端方案进行“锚定”，为后续收购捷蓝航空等相对温和的交易铺路。此外，三人还探讨了阿拉斯加航空收购美航的替代构想，并指出空域、跑道、登机口与新机交付瓶颈正倒逼美国航司通过并购突破内生增长天花板。",
+  "key_takeaways_zh": [
+    "美国交通部长Sean Duffy的表态印证了特朗普政府对航空并购持更开放态度，但真正握有反垄断生杀大权的是美国司法部（DOJ），且重大交易仍须面临资产剥离审查。",
+    "美联航收购美航在商业与监管层面几乎是“死局”：芝加哥、华盛顿与得州等核心枢纽严重重叠，合并后更像是“1+1=1.5”，并将遭遇美国多州及欧盟监管机构的持久阻击。",
+    "Scott Kirby推动“全球竞争力”叙事并放出收购美航的风声，极可能是“套娃式探测气球”策略，意在拉高监管心理预期，让美联航未来收购捷蓝航空或其核心资产显得温和可行。",
+    "相比让阿拉斯加航空与捷蓝航空拼接出东西海岸“哑铃型网络”，收购美航虽然更具想象力，却能为美航注入长期主义管理层并补齐西雅图亚太门户短板。",
+    "美国航空业掀起新一轮并购猜想的深层动因并非单纯的政治窗口期，而是跑道、登机口、空管容量与新飞机交付全面受限，导致各大航司日益难以依靠内生增长扩张。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 70,
+      "title_zh": "交通部长释放航空并购松绑信号",
+      "summary_zh": "节目播放了美国交通部长Sean Duffy在CNBC的访谈片段，他直言特朗普喜欢促成大交易且航空业存在整合空间。Jon与Brian指出，尽管拜登政府曾放行阿拉斯加航空与夏威夷航空合并，但新政府显然进一步降低了并购门槛，不过最终决定权仍主要掌握在美国司法部（DOJ）手中。",
+      "quote_en": "President Trump, he loves to see big deals happen. But is there room for some mergers in the aviation industry? Yeah, I think there is."
+    },
+    {
+      "start_sec": 192,
+      "title_zh": "美联航欲购美航传闻与全球叙事",
+      "summary_zh": "彭博社披露美联航曾探讨收购美航引发业内震动。Jon透露美联航与达美航空早在疫情初期就曾推演美航倒闭后的资产瓜分方案，而Brian补充称Scott Kirby此前在APEX博览会上渲染美国航司与外航存在“航空贸易逆差”，正是为了用“全球竞争力”话术游说白宫支持大规模整合。",
+      "quote_en": "So fundamentally, this is a question of how the US has the biggest and best airlines competing around the world."
+    },
+    {
+      "start_sec": 455,
+      "title_zh": "美航阳光带收缩战略为何失灵",
+      "summary_zh": "Brett解析了Scott Kirby的底层逻辑：美国市场只能容纳达美航空与美联航两家高端全球网络航司，留给美航的退路十分有限。Brian指出，美航前高管Vasu Raja曾尝试放弃纽约、芝加哥等弱势市场并退守阳光带，结果不仅流失了北方和沿海高价值商旅收入，更重创了利润丰厚的联名信用卡业务。",
+      "quote_en": "not only did we walk away from a lot of corporate revenue in the upper half of the United States and on the coasts, but we also walked away from credit card revenue"
+    },
+    {
+      "start_sec": 601,
+      "title_zh": "美联合并美航的反垄断死结",
+      "summary_zh": "Jon直言美联航与美航若强行合并将是“1+1=1.5”的灾难，不仅在芝加哥、华盛顿（杜勒斯与里根国家机场）和得州（达拉斯与休斯敦）形成严重垄断冲突，还会冲击星空联盟、寰宇一家及跨大西洋航线联营。Brett补充称，伊利诺伊、得克萨斯与弗吉尼亚等多州及欧盟监管机构必将联手将其拖入漫长诉讼。",
+      "quote_en": "This isn't one plus one equals two. This is like one plus one equals 1.5 after all the required divestitures."
+    },
+    {
+      "start_sec": 803,
+      "title_zh": "探测气球套娃：意在捷蓝航空？",
+      "summary_zh": "既然明知收购美航难以过关，Scott Kirby为何还要对外放风？Brett与Jon提出“套娃式探测气球”假说：先抛出极具争议的美航并购案重构舆论锚点，待其破裂后，美联航转而收购拥有肯尼迪机场、波士顿和劳德代尔堡核心时刻的捷蓝航空就会显得温和许多，也能安抚对反垄断心有余悸的捷蓝管理层。",
+      "quote_en": "Once the crazy balloon pops, it's like, oh, that's a more reasonable looking balloon. Let's do that."
+    },
+    {
+      "start_sec": 1179,
+      "title_zh": "阿拉斯加收购美航的替代构想",
+      "summary_zh": "谈及更具吸引力的组合时，Brian力推阿拉斯加航空收购美航，认为美航可借此引入具备长期视野的CEO Ben Minicucci并补齐西雅图亚太门户，从而实现扭亏重塑。相比之下，尽管阿拉斯加收购捷蓝航空有助于撬动纽约和波士顿的联名信用卡市场，但Brian担忧二者会拼凑出缺乏协同效应的“哑铃型网络”。",
+      "quote_en": "Alaska buying American. American immediately gets a better, very competent CEO. American also gets a nice Seattle hub to get to Asia and Oceania."
+    },
+    {
+      "start_sec": 1455,
+      "title_zh": "内生增长见顶倒逼行业整合",
+      "summary_zh": "在节目尾声，Jon跳出具体并购绯闻指出行业更深层的结构性困境：美国航司正全面丧失内生增长空间。由于几乎没有新建跑道、新增登机口寥寥无几、空管系统捉襟见肘且新飞机交付持续短缺，资源瓶颈正成为推动新一轮航司整合与并购试探的根本力量。",
+      "quote_en": "U.S. airlines fundamentally are running out of ways to grow organically."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "rubber stamp",
+      "meaning_zh": "走过场地一律批准；橡皮图章式放行",
+      "note_zh": "常用于监管与政治语境，指不加实质审查便直接批准，节目中Jon强调交通部长并未承诺对所有并购案照单全收。",
+      "start_sec": 106
+    },
+    {
+      "term": "trial balloon",
+      "meaning_zh": "探测气球；试探性风声",
+      "note_zh": "指政界或企业刻意放出消息以测试公众、市场或监管机构的反应，主播将美联航收购美航传闻形容为“套娃式探测气球”。",
+      "start_sec": 214
+    },
+    {
+      "term": "cross the transom",
+      "meaning_zh": "送上门来；传到案头（收到爆料或投稿）",
+      "note_zh": "新闻与出版业惯用表达，原指从门上方气窗塞进来的稿件，Jon用来形容自己在度假期间意外听闻这则重磅爆料。",
+      "start_sec": 225
+    },
+    {
+      "term": "circle the wagons",
+      "meaning_zh": "固守阵地；抱团自保",
+      "note_zh": "源自美国西部大篷车遇袭时围成圆圈防御的典故，商业语境下指企业放弃扩张并集中资源守住核心盈利业务。",
+      "start_sec": 552
+    },
+    {
+      "term": "divestiture",
+      "meaning_zh": "资产剥离；业务拆分出售",
+      "note_zh": "反垄断审查中的核心补救措施，在航空并购中通常表现为被迫让出重叠枢纽的起降时刻（slots）和登机口。",
+      "start_sec": 608
+    },
+    {
+      "term": "pass muster",
+      "meaning_zh": "通过审查；达到合格标准",
+      "note_zh": "原为军事检阅用语，现常用于法律、监管或合规场景，表示并购方案能否经受住美国或欧洲反垄断机构的检验。",
+      "start_sec": 649
+    },
+    {
+      "term": "put itself in play",
+      "meaning_zh": "主动挂牌待售；进入潜在被收购状态",
+      "note_zh": "华尔街并购（M&A）高频术语，指一家公司通过聘请投行顾问等方式向市场释放愿意接受收购要约的信号。",
+      "start_sec": 971
+    },
+    {
+      "term": "gun-shy",
+      "meaning_zh": "心有余悸的；畏缩谨慎的",
+      "note_zh": "形容因曾遭受挫折而对类似风险格外警惕，Jon借此说明捷蓝航空在收购精神航空被法院否决后对反垄断审批高度敏感。",
+      "start_sec": 1049
+    },
+    {
+      "term": "barbell network",
+      "meaning_zh": "哑铃型航线网络",
+      "note_zh": "航空网络规划术语，指航司客源与枢纽高度集中在地理两端（如美国东西海岸）而中部腹地薄弱的失衡网络结构。",
+      "start_sec": 1228
+    }
+  ],
+  "references": [
+    {
+      "title": "CNBC Interview with Transportation Secretary Sean Duffy",
+      "creator": "CNBC",
+      "category": "media",
+      "note_zh": "节目直接播放了该访谈音频片段，作为分析特朗普政府对美国航空业并购持开放态度的核心政策依据。",
+      "start_sec": 70,
+      "links": []
+    },
+    {
+      "title": "Bloomberg Report on United Airlines Discussing Buying American Airlines",
+      "creator": "Bloomberg News",
+      "category": "article",
+      "note_zh": "彭博社率先披露美联航曾探讨收购美航的消息，直接引爆了本期节目对美国航司整合格局的全面讨论。",
+      "start_sec": 192,
+      "links": []
+    },
+    {
+      "title": "Interview with United Airlines CEO Scott Kirby",
+      "creator": "David Slotnick",
+      "category": "article",
+      "note_zh": "Jon引用了该专访中Scott Kirby称捷蓝航空“体量不够大、不值得并购”的原话，借此反推其瞄准更大目标的心态。",
+      "start_sec": 248,
+      "links": []
+    },
+    {
+      "title": "Katie Miller's Podcast",
+      "creator": "Katie Miller",
+      "category": "media",
+      "note_zh": "Brett提及Scott Kirby近期登上白宫幕僚Stephen Miller妻子Katie Miller的播客，以此佐证美联航CEO积极维系与本届白宫高层关系的政治布局。",
+      "start_sec": 293,
+      "links": [
+        {
+          "source": "apple_podcasts",
+          "label": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/the-katie-miller-podcast/id1832507830"
+        },
+        {
+          "source": "podcast_site",
+          "label": "播客官网",
+          "url": "https://podcasters.spotify.com/pod/show/home-grown1"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是《The Air Current》主编 Jon Ostrower。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，我负责撰写《The Airline Observer》。"
+    },
+    {
+      "id": 3,
+      "start_sec": 7,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是《Cranky Flier》的作者 Brett Snyder。欢迎收听《The Air Show》，一档探讨天空商业世界的播客。"
+    },
+    {
+      "id": 4,
+      "start_sec": 15,
+      "speaker": "Brett Snyder",
+      "en": "All three of us are back together this week and that's because we have big news. We're excited to announce a merger with Airlines Confidential.",
+      "zh": "本周我们三人再次聚首，因为我们有个大新闻要宣布：我们很兴奋地宣布将与《Airlines Confidential》合并。"
+    },
+    {
+      "id": 5,
+      "start_sec": 23,
+      "speaker": "Brett Snyder",
+      "en": "No, just kidding. I see Brian shaking his head right now like, you're an idiot. It's fine, I'll take it.",
+      "zh": "不，开玩笑的。我看到 Brian 现在正摇头，一副“你真是个蠢货”的表情。没关系，我认了。"
+    },
+    {
+      "id": 6,
+      "start_sec": 29,
+      "speaker": "Brian Sumers",
+      "en": "We missed your jokes last week, Brett.",
+      "zh": "上周我们还挺想念你的笑话呢，Brett。"
+    },
+    {
+      "id": 7,
+      "start_sec": 31,
+      "speaker": "Brett Snyder",
+      "en": "Listen, I could talk about sheep if you'd prefer.",
+      "zh": "听着，如果你们愿意，我倒是可以聊聊绵羊。"
+    },
+    {
+      "id": 8,
+      "start_sec": 34,
+      "speaker": "Jon Ostrower",
+      "en": "Commitment to the bit, man. Commitment to the bit.",
+      "zh": "老兄，你这敬业精神真是没得说。"
+    },
+    {
+      "id": 9,
+      "start_sec": 35,
+      "speaker": "Brett Snyder",
+      "en": "That's right. No, we are not merging with anyone, but mergers are indeed the topic of the week here. We will stick to those of the airline variety.",
+      "zh": "没错。好吧，我们不会和任何人合并，但并购确实是本周的主题。我们还是聚焦在航空业并购上吧。"
+    },
+    {
+      "id": 10,
+      "start_sec": 46,
+      "speaker": "Brett Snyder",
+      "en": "This is all speculation, I suppose we should just say that upfront. I hate speculating too much in public, but there's just no way to ignore this after Transportation Secretary Sean Duffy said recently how his boss loves these things and the aftermath of those remarks.",
+      "zh": "我想我们应该事先声明，这些都只是猜测。我讨厌在公开场合做过多猜测，但在交通部长肖恩·达菲（Sean Duffy）最近表示他的老板很喜欢这类并购，以及这番言论引发的一系列反响之后，我们实在无法对此视而不见。"
+    },
+    {
+      "id": 11,
+      "start_sec": 64,
+      "speaker": "Jon Ostrower",
+      "en": "Wait a sec, you don't like speculating in public? Why do you have a podcast?",
+      "zh": "等一下，你不喜欢在公开场合猜测？那你为什么还要做播客？"
+    },
+    {
+      "id": 12,
+      "start_sec": 67,
+      "speaker": "Brett Snyder",
+      "en": "That's fair.",
+      "zh": "这话说得在理。"
+    },
+    {
+      "id": 13,
+      "start_sec": 70,
+      "speaker": "Brian Sumers",
+      "en": "Guys, before we go any further, let's play a clip of Secretary Duffy on CNBC so that everybody knows what we're talking about.",
+      "zh": "伙计们，在继续讨论之前，我们先播放一段达菲部长在 CNBC 的采访片段，让大家知道我们在聊什么。"
+    },
+    {
+      "id": 14,
+      "start_sec": 79,
+      "speaker": "Guest",
+      "en": "Would you like to see one of the larger airlines buy one of the smaller airlines?",
+      "zh": "您是否希望看到一家大型航司收购一家小型航司？"
+    },
+    {
+      "id": 15,
+      "start_sec": 82,
+      "speaker": "Guest",
+      "en": "Listen, that's going to come through us, but also President Trump, he loves to see big deals happen. But is there room for some mergers in the aviation industry? Yeah, I think there is.",
+      "zh": "听着，这事儿得经过我们审批，不过特朗普总统也喜欢看到大交易达成。但航空业是否还有并购的空间？是的，我认为有。"
+    },
+    {
+      "id": 16,
+      "start_sec": 93,
+      "speaker": "Jon Ostrower",
+      "en": "Well, that's definitely a strong signal. Look, I think it's interesting because that lumps on top of like approval for the acquisition of US Steel by Nippon Steel, and I think we still have to wait and see what happens with the pending Norfolk Southern and Union Pacific merger.",
+      "zh": "嗯，这绝对是个强烈的信号。我觉得这很有意思，因为这相当于是在新日铁收购美国钢铁获批的基础上又添了一把火。我想我们还得拭目以待，看看待定的诺福克南方铁路和联合太平洋铁路合并案会如何发展。"
+    },
+    {
+      "id": 17,
+      "start_sec": 106,
+      "speaker": "Jon Ostrower",
+      "en": "Though, to be clear, he didn't say that absolutely everything would be rubber stamped. He did say that he'd review everything that goes across his desk and make case by case.",
+      "zh": "不过，需要明确的是，他并没有说所有交易都会被直接盖章放行。他确实说过会审查提交到他桌上的每一份文件，并逐案评估。"
+    },
+    {
+      "id": 18,
+      "start_sec": 116,
+      "speaker": "Jon Ostrower",
+      "en": "And yes, he did say that some mergers, they would have to peel off some of their assets, as you'd expect. But of course, we should note that Duffy is in charge of the DOT. DOJ would have much greater say in any merger anyway.",
+      "zh": "而且是的，他确实提到有些并购案可能必须剥离部分资产，这也是意料之中的。但当然，我们应该注意到达菲掌管的是美国交通部（DOT），无论如何，美国司法部（DOJ）在任何并购案中都拥有更大的话语权。"
+    },
+    {
+      "id": 19,
+      "start_sec": 128,
+      "speaker": "Jon Ostrower",
+      "en": "But if this isn't signaling that all merger partners should get in line and Trump is open for business for this, then I don't know what is.",
+      "zh": "但如果这还不算是在发出信号，表明所有并购方都该排队入场、特朗普对此持开放态度，那我就不知道什么才算了。"
+    },
+    {
+      "id": 20,
+      "start_sec": 135,
+      "speaker": "Brian Sumers",
+      "en": "I don't think this is a surprise to anyone, guys. US airlines have known for a long time that the Trump administration would probably be more open to mergers than the Biden administration.",
+      "zh": "伙计们，我觉得这对任何人都算不上意外。美国各航司早就知道，特朗普政府对并购的态度可能会比拜登政府更加开放。"
+    },
+    {
+      "id": 21,
+      "start_sec": 149,
+      "speaker": "Brian Sumers",
+      "en": "That's probably why we have heard increased chatter on JetBlue lately, although, thank God, not with Spirit anymore. I suppose what Secretary Duffy said just confirms that view in the public eye.",
+      "zh": "这大概就是为什么我们最近听到越来越多关于捷蓝航空的传闻，不过谢天谢地，这次不再是和精神航空了。我想达菲部长的这番话只是在公众视野中证实了这种看法。"
+    },
+    {
+      "id": 22,
+      "start_sec": 164,
+      "speaker": "Jon Ostrower",
+      "en": "I think it's also one thing to keep in mind is that the conventional wisdom is that the Biden administration was terrible for airline mergers. They did agree to let Hawaiian and Alaska merge, and no on the NEA between JetBlue and American.",
+      "zh": "我觉得还有一点需要记住，普遍观点认为拜登政府对航司并购极其严苛。但他们确实同意了夏威夷航空和阿拉斯加航空的合并，只是否决了捷蓝航空和美航之间的东北联盟（NEA）。"
+    },
+    {
+      "id": 23,
+      "start_sec": 179,
+      "speaker": "Jon Ostrower",
+      "en": "So I think it's more of a more nuanced than I think we give them credit for, but I think that there's definitely a sense that the bar for M&A is far lower than it was in the previous administration.",
+      "zh": "所以我认为实际情况比我们通常认为的要更微妙一些，但大家确实普遍感觉到，如今的并购门槛比上一届政府时期要低得多。"
+    },
+    {
+      "id": 24,
+      "start_sec": 192,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I think that's pretty clearly the case. And a lot of the talk around mergers lately has been about JetBlue, but man, that is so last month. Instead, we have this week's report from Bloomberg that United has talked about buying American. It is absurd that this is even a real discussion.",
+      "zh": "是的，情况显然就是如此。最近很多关于并购的讨论都围绕着捷蓝航空，但老兄，那都是上个月的老黄历了。取而代之的是，彭博社本周报道称美联航曾讨论过收购美航。这事儿居然能成为一个严肃的讨论话题，简直太荒谬了。"
+    },
+    {
+      "id": 25,
+      "start_sec": 214,
+      "speaker": "Jon Ostrower",
+      "en": "I think it's real insofar it's being talked about. Like how serious it's been developed from those like political and regulatory trial balloons, that's kind of the unknown question.",
+      "zh": "就“确实在被讨论”这一点而言，我认为它是真的。至于它从那些政治和监管层面的试探性风声发展到了多严肃的程度，这还是个未知数。"
+    },
+    {
+      "id": 26,
+      "start_sec": 225,
+      "speaker": "Jon Ostrower",
+      "en": "I would say for background, and before Bloomberg News rightfully broke the story on Monday, this was floating on the wind a week ago, and I was very happily on vacation when it first crossed the transom.",
+      "zh": "作为背景补充，在彭博新闻社周一理所当然地爆出这条消息之前，这风声一周前就已经在传了，当时我正开开心心地度假，这消息就传到了我耳边。"
+    },
+    {
+      "id": 27,
+      "start_sec": 237,
+      "speaker": "Jon Ostrower",
+      "en": "But it looked somewhat serious when I did first hear about it. I didn't think it would come to the fore this quickly. One thing also not to overlook here is Kirby's tell recently.",
+      "zh": "不过我刚听说的时候，这事儿看起来就挺严肃的。我只是没想到它会这么快就浮出水面。这里还有一点不容忽视，那就是柯比（Kirby）最近透露的信号。"
+    },
+    {
+      "id": 28,
+      "start_sec": 248,
+      "speaker": "Jon Ostrower",
+      "en": "A month ago, in an interview with journalist David Slotnick, Kirby said explicitly, and I quote, 'We like JetBlue, and I like the partnership with JetBlue.'",
+      "zh": "一个月前，在接受记者 David Slotnick 采访时，柯比明确表示，我引用他的原话：“我们喜欢捷蓝航空，我也喜欢与捷蓝航空的合作关系。”"
+    },
+    {
+      "id": 29,
+      "start_sec": 257,
+      "speaker": "Jon Ostrower",
+      "en": "'Almost everything is working, but mergers are big and hard and complicated, and it's not that big,' he said of JetBlue, suggesting that there would not be enough benefit to United to make it worth a merger.",
+      "zh": "他谈到捷蓝航空时说：“几乎一切都在顺利运转，但并购规模庞大、难度高且复杂，而它（捷蓝）的体量并没有那么大。”这暗示合并对美联航来说收益不足，不值得去做。"
+    },
+    {
+      "id": 30,
+      "start_sec": 270,
+      "speaker": "Jon Ostrower",
+      "en": "'We're growing by 120 airplanes a year organically.' Well, what's bigger than JetBlue? I think we now know where his head is at.",
+      "zh": "他还说：“我们每年自然增长就有 120 架飞机。”那么，还有什么比捷蓝航空更大的呢？我想我们现在知道他心里在想什么了。"
+    },
+    {
+      "id": 31,
+      "start_sec": 278,
+      "speaker": "Brett Snyder",
+      "en": "I mean, I don't know if we're talking market cap, but anyway. No, I do think that it's real, but at least let me put it this way: it's something that I bet Scott believes is a logical outcome.",
+      "zh": "我的意思是，不知道我们说的体量是不是指市值，不过算了。不，我确实认为这事儿是真的，但至少让我这么说吧：我敢打赌斯科特（Scott Kirby）认为这是一个合乎逻辑的结果。"
+    },
+    {
+      "id": 32,
+      "start_sec": 293,
+      "speaker": "Brett Snyder",
+      "en": "And yes, as many people have already said, it is epic trolling, so that's a nice bonus. But Scott already has the ear of this administration anyway, and he's clearly trying to go somewhere with this. Is this how he ended up on Katie Miller's podcast?",
+      "zh": "没错，正如很多人已经说过的，这简直是史诗级的恶搞，算是个不错的意外收获。不过 Scott 反正已经能向本届政府进言了，而且他显然想借此达成某种目的。这就是他最终上 Katie Miller 播客的原因吗？"
+    },
+    {
+      "id": 33,
+      "start_sec": 307,
+      "speaker": "Brian Sumers",
+      "en": "Brett, for the listeners who may not understand, who is Katie Miller?",
+      "zh": "Brett，照顾一下可能不太了解的听众，Katie Miller 是谁？"
+    },
+    {
+      "id": 34,
+      "start_sec": 312,
+      "speaker": "Brett Snyder",
+      "en": "Maybe the most patient person in the world. I believe the wife of Stephen Miller?",
+      "zh": "可能是世界上最有耐心的人吧。我记得她是 Stephen Miller 的妻子？"
+    },
+    {
+      "id": 35,
+      "start_sec": 317,
+      "speaker": "Brian Sumers",
+      "en": "Yes, President's Counselor, yeah.",
+      "zh": "对，总统顾问（的妻子），没错。"
+    },
+    {
+      "id": 36,
+      "start_sec": 319,
+      "speaker": "Jon Ostrower",
+      "en": "Just a quick point about American. During the pandemic, there was scenario planning going on at both Delta and United for what happened if they folded during the early months of COVID-19.",
+      "zh": "关于美航我快速补充一点。在疫情期间，达美和美联航内部都曾做过情景推演，讨论如果美航在新冠疫情初期倒闭会发生什么。"
+    },
+    {
+      "id": 37,
+      "start_sec": 332,
+      "speaker": "Jon Ostrower",
+      "en": "So, this is something that they've been thinking about for a long time, whether it's divvying up American and how much cash they had on hand back then, which wasn't that much, and really kind of where we're at right now.",
+      "zh": "所以，这是他们长期以来一直在思考的问题，无论是瓜分美航，还是当时手头有多少现金——其实并不多——以及我们现在所处的局面。"
+    },
+    {
+      "id": 38,
+      "start_sec": 341,
+      "speaker": "Jon Ostrower",
+      "en": "So this has definitely been part of the mindset for what American's trajectory has been in their eyes. Epic trolling? Yes. Strategic planning? Also yes, looking at all the different wild cards.",
+      "zh": "因此，在他们眼中，这无疑一直是美航发展轨迹的一部分。史诗级恶搞？是的。战略规划？同样也是，需要考量各种不同的不确定因素。"
+    },
+    {
+      "id": 39,
+      "start_sec": 355,
+      "speaker": "Jon Ostrower",
+      "en": "But look, I also picked up that in Duffy's remarks. Did you catch how he said that any evaluation would have to take into account what it means globally? So fundamentally, this is a question of how the US has the biggest and best airlines competing around the world.",
+      "zh": "不过听着，我在 Duffy 的讲话中也注意到了这一点。你听出来他说任何评估都必须考虑“全球层面的意义”了吗？所以从根本上说，这是一个关乎美国如何拥有规模最大、实力最强的航司去参与全球竞争的问题。"
+    },
+    {
+      "id": 40,
+      "start_sec": 369,
+      "speaker": "Jon Ostrower",
+      "en": "And I think that's part of the pitch that Kirby was making in the Oval Office.",
+      "zh": "我认为这也是柯比在椭圆形办公室游说时提出的核心论点之一。"
+    },
+    {
+      "id": 41,
+      "start_sec": 373,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, this is something that Scott Kirby has been talking about for a while. He started with that phrase that they don't seem to use anymore, that United is the flag carrier of the United States, as if the others are not.",
+      "zh": "是的，Scott Kirby 谈论这个话题已经有一段时间了。他最开始用的那个说法现在好像不怎么用了，就是说美联航是美国的“载旗航司”，仿佛其他航司都不是一样。"
+    },
+    {
+      "id": 42,
+      "start_sec": 388,
+      "speaker": "Brian Sumers",
+      "en": "And then when Scott and I spoke on stage last year at the APEX Expo, you'll remember he talked about how the US airlines have a trade deficit with foreign carriers, which isn't really a thing, it's not about money, it's not about deficits, but you get the idea.",
+      "zh": "后来去年我和 Scott 在 APEX 航空展的台上对谈时，你应该记得他谈到美国航司与外国航司之间存在“贸易逆差”——其实这并不算什么逆差，无关金钱，也无关赤字，但你明白他的意思。"
+    },
+    {
+      "id": 43,
+      "start_sec": 404,
+      "speaker": "Brian Sumers",
+      "en": "He said that foreign carriers were flying more into the United States than US carriers were flying from US points to foreign points. And I think we all heard that as a message for the federal government.",
+      "zh": "他说外国航司飞往美国的航班比美国航司从美国飞往海外的航班还要多。我想我们都听出来了，这是在向联邦政府传递信号。"
+    },
+    {
+      "id": 44,
+      "start_sec": 419,
+      "speaker": "Brian Sumers",
+      "en": "And now it seems like maybe Secretary Duffy and others are listening and spouting it right back. And by the way, putting an emphasis on global impact makes a United and American merger seem slightly less insane, I guess, slightly. American still does fly outside the United States, right?",
+      "zh": "而现在看来，Duffy 部长和其他人似乎确实听进去了，并且原封不动地复述了出来。顺便说一句，强调全球影响力让美联航与美航合并的设想显得稍微没那么疯狂了，我猜只是稍微吧。美航现在还是有飞美国境外的航线，对吧？"
+    },
+    {
+      "id": 45,
+      "start_sec": 436,
+      "speaker": "Jon Ostrower",
+      "en": "Mostly south. But yes, they do.",
+      "zh": "主要是往南飞。不过是的，他们确实飞。"
+    },
+    {
+      "id": 46,
+      "start_sec": 439,
+      "speaker": "Brian Sumers",
+      "en": "And to partner hubs.",
+      "zh": "还有飞往合作伙伴的枢纽。"
+    },
+    {
+      "id": 47,
+      "start_sec": 440,
+      "speaker": "Brett Snyder",
+      "en": "Fair enough, yeah. I mean, Scott, I think, you know, what you're talking about at the APEX Expo and all this, this is clearly just laying the groundwork. We never quite know exactly what it is he's laying the groundwork for at the time, but it gets there eventually.",
+      "zh": "说得有道理。我的意思是，Scott，就像你刚才提到的 APEX 航空展上的那番话，这显然只是在铺垫基础。当时我们往往不太清楚他到底在为哪件事做铺垫，但最终都会水落石出。"
+    },
+    {
+      "id": 48,
+      "start_sec": 455,
+      "speaker": "Brett Snyder",
+      "en": "Despite all this, I still find it ridiculous that this is even a real conversation that anyone is having. But here's what I will say: if you follow Scott's reasoning, you can see how this makes sense in his mind.",
+      "zh": "尽管如此，我还是觉得大家居然在认真讨论这件事很荒谬。但我想说的是：如果你顺着 Scott 的逻辑去想，就能明白这在他脑海里是如何说得通的。"
+    },
+    {
+      "id": 49,
+      "start_sec": 466,
+      "speaker": "Jon Ostrower",
+      "en": "Go on.",
+      "zh": "请继续。"
+    },
+    {
+      "id": 50,
+      "start_sec": 467,
+      "speaker": "Brett Snyder",
+      "en": "So we've all heard Scott say there's only room for two premium global network carriers in the US, right? That's Delta and that's United, and he's been very outspoken about that.",
+      "zh": "我们都听过 Scott 说美国只容得下两家高端全球网络航司，对吧？那就是达美和美联航，他对此一直直言不讳。"
+    },
+    {
+      "id": 51,
+      "start_sec": 477,
+      "speaker": "Brett Snyder",
+      "en": "So this means, for him, there's no place for American there. So what can American do? It's not going to become a low-cost carrier. It doesn't have many moves, right?",
+      "zh": "所以对他来说，这里面没有美航的位置。那美航能怎么办呢？它不可能变成一家低成本航司。它没多少棋可走，对吧？"
+    },
+    {
+      "id": 52,
+      "start_sec": 485,
+      "speaker": "Brett Snyder",
+      "en": "It has a losing position in Chicago and New York. It has a more tenuous and slipping position in LA. So what if American opted to go more like the Alaska model and try to be more of a regionally dominant carrier in the southern half of the US?",
+      "zh": "它在芝加哥和纽约处于劣势，在洛杉矶的地位也更加脆弱且正在下滑。那么，如果美航选择更像阿拉斯加航空的模式，试图成为美国南部半区占主导地位的区域性航司呢？"
+    },
+    {
+      "id": 53,
+      "start_sec": 500,
+      "speaker": "Brett Snyder",
+      "en": "It can cobble together Phoenix, Dallas, Miami, Charlotte, and DCA. But is that a winning hand?",
+      "zh": "它可以把菲尼克斯、达拉斯、迈阿密、夏洛特和华盛顿里根机场拼凑起来。但这算是一手好牌吗？"
+    },
+    {
+      "id": 54,
+      "start_sec": 506,
+      "speaker": "Brian Sumers",
+      "en": "I don't think so, Brett. And one of the reasons I don't think so is there's a man named Vasu Raja that already tried that. Remember, American was going to fight only where it could win, which was the Sun Belt.",
+      "zh": "我不这么认为，Brett。我之所以不这么认为，原因之一是有个叫 Vasu Raja 的人已经尝试过这条路了。还记得吗，美航当时打算只在自己能赢的地方战斗，也就是阳光地带。"
+    },
+    {
+      "id": 55,
+      "start_sec": 518,
+      "speaker": "Brian Sumers",
+      "en": "And then it realized, hey, not only did we walk away from a lot of corporate revenue in the upper half of the United States and on the coasts, but we also walked away from credit card revenue, which arguably is a worse hit than corporate revenue at this point.",
+      "zh": "结果它意识到，嘿，我们不仅放弃了美国北部和东西海岸大量的商旅收入，还放弃了联名信用卡收入——在当下，这方面的打击甚至比商旅收入还要惨重。"
+    },
+    {
+      "id": 56,
+      "start_sec": 534,
+      "speaker": "Brett Snyder",
+      "en": "Right, so it's not a winning hand. Vasu tried to kind of fill that gap with partnerships. He had the NEA with JetBlue, and then he had this Seattle long-haul hub thing with Alaska, probably better that didn't happen flying to India. But that was how he tried to fill the gaps, and it didn't work.",
+      "zh": "没错，所以这并不是一手好牌。Vasu 曾试图用合作关系来填补这个缺口。他搞了与捷蓝航空的东北联盟（NEA），后来又和阿拉斯加航空搞了个西雅图远程枢纽计划——飞印度那事儿没成或许反而是好事。但那就是他试图填补缺口的方式，而且失败了。"
+    },
+    {
+      "id": 57,
+      "start_sec": 552,
+      "speaker": "Brett Snyder",
+      "en": "Now, if you're Scott Kirby thinking this actually is the best option in a menu of bad options for American, and it still doesn't really work, then the next answer is to circle the wagons around the profitable hubs and then sell yourself.",
+      "zh": "现在，如果你站在 Scott Kirby 的角度，觉得这实际上已经是美航在一堆糟糕选项中最好的选择了，但即便如此还是行不通，那么下一个答案就是守住盈利的枢纽，然后把自己卖掉。"
+    },
+    {
+      "id": 58,
+      "start_sec": 564,
+      "speaker": "Brett Snyder",
+      "en": "Because we know that he comes from a world where consolidation is the answer if you're not the biggest and the best. To quote the great Ricky Bobby, 'If you ain't first, you're last.'",
+      "zh": "因为我们知道，在他所处的那个世界里，如果你不是最大、最好的，那么并购整合就是唯一的出路。用伟大的 Ricky Bobby 的话来说就是：“如果你不是第一，那你就是垫底。”"
+    },
+    {
+      "id": 59,
+      "start_sec": 574,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, total tangent, but a fun fact. If you have the occasion to look down the tailpipe of an F-15 that is on display inside the Museum of the US Air Force in Dayton, Ohio, you will actually see a chalk drawing of Ricky Bobby inside the engine.",
+      "zh": "好吧，完全跑个题，但分享一个趣闻。如果你有机会去俄亥俄州代顿的美国空军博物馆，往里面展出的那架 F-15 战斗机的尾喷口里看，你实际上会在发动机内部看到一幅用粉笔画的 Ricky Bobby 像。"
+    },
+    {
+      "id": 60,
+      "start_sec": 588,
+      "speaker": "Jon Ostrower",
+      "en": "You may need a flashlight. I'll just say, vacation was awesome.",
+      "zh": "你可能需要带个手电筒。我只能说，那次度假棒极了。"
+    },
+    {
+      "id": 61,
+      "start_sec": 592,
+      "speaker": "Brett Snyder",
+      "en": "There's always an aviation angle, is that what we're at here?",
+      "zh": "总能扯上航空元素，我们现在就是这个画风对吧？"
+    },
+    {
+      "id": 62,
+      "start_sec": 597,
+      "speaker": "Jon Ostrower",
+      "en": "Well, we know there always is, so, you know, it just compounds on itself.",
+      "zh": "嗯，我们知道向来如此，所以嘛，这事儿就这么越滚越大了。"
+    },
+    {
+      "id": 63,
+      "start_sec": 601,
+      "speaker": "Jon Ostrower",
+      "en": "Back from my digression. So let's step beyond this highly unlikely merger, and let's examine the chessboard for a moment.",
+      "zh": "言归正传。让我们先跳出这桩极不可能发生的并购案，暂且把目光放到整个棋局上。"
+    },
+    {
+      "id": 64,
+      "start_sec": 608,
+      "speaker": "Jon Ostrower",
+      "en": "Because I think if you run this fever dream out, you know, what does this look like? Because this isn't one plus one equals two. This is like one plus one equals 1.5 after all the required divestitures.",
+      "zh": "因为我觉得，如果你把这个白日梦推演下去，它会是什么样子？这可不是一加一等于二，在完成所有强制剥离之后，这简直就是一加一等于一点五。"
+    },
+    {
+      "id": 65,
+      "start_sec": 618,
+      "speaker": "Jon Ostrower",
+      "en": "I think it would be genuinely horrible for competition in the US. Chicago first and foremost, and let's not forget Washington DC, where United dominates Dulles and American dominates National. There's no use for a Philly hub anymore.",
+      "zh": "我认为这对美国的航空竞争来说简直是一场灾难。首先是芝加哥，更别提华盛顿特区了，美联航在杜勒斯占主导，美航在里根国家机场占主导。费城枢纽也就不再有任何存在的必要了。"
+    },
+    {
+      "id": 66,
+      "start_sec": 633,
+      "speaker": "Jon Ostrower",
+      "en": "And again, who wants a hub in both DFW and Houston? This would be a mess. I mean, taking that one step farther, it would probably blow up oneworld or Star Alliance in the process, one or the other, to say nothing of any of the transatlantic joint ventures.",
+      "zh": "还有，谁会想在达拉斯-沃斯堡和休斯顿同时设枢纽呢？这会是一团糟。我的意思是，更进一步来说，这过程中很可能会把寰宇一家或星空联盟搞垮，不是这个就是那个，更不用说跨大西洋航线联营了。"
+    },
+    {
+      "id": 67,
+      "start_sec": 649,
+      "speaker": "Jon Ostrower",
+      "en": "Like, if this passes muster in the US at both the federal and state levels, which it won't, European regulators are going to throw such a fit that it will be stuck in court forever.",
+      "zh": "即便这在美国联邦和州两级都过关了——当然它不可能过关——欧洲监管机构也会大发雷霆，让这事儿永远卡在法庭上。"
+    },
+    {
+      "id": 68,
+      "start_sec": 658,
+      "speaker": "Jon Ostrower",
+      "en": "Hey, do you guys remember when the European Commission approved the Boeing and Embraer tie-up? Yeah, because it didn't happen.",
+      "zh": "嘿，你们还记得欧盟委员会批准波音和巴航工业合作的事吗？对，根本没批准过。"
+    },
+    {
+      "id": 69,
+      "start_sec": 664,
+      "speaker": "Brett Snyder",
+      "en": "I'm not clear how you feel on this, Jon, so let me...",
+      "zh": "我不太清楚你对此怎么看，Jon，所以让我……"
+    },
+    {
+      "id": 70,
+      "start_sec": 668,
+      "speaker": "Jon Ostrower",
+      "en": "Hey, facts and data, man. Facts and data.",
+      "zh": "嘿，讲事实摆数据嘛，伙计。事实和数据。"
+    },
+    {
+      "id": 71,
+      "start_sec": 670,
+      "speaker": "Brett Snyder",
+      "en": "That's right. But you do mention the state level. Oh, man, you know that Illinois, Texas, and Virginia would be some very unlikely partners in trying to have this killed because of what they'd lose in this merger.",
+      "zh": "没错。不过你确实提到了州一级。天哪，伊利诺伊州、德克萨斯州和弗吉尼亚州会因为在这场并购中受损，而成为极不寻常的盟友，联手阻止这桩并购。"
+    },
+    {
+      "id": 72,
+      "start_sec": 682,
+      "speaker": "Brett Snyder",
+      "en": "And that doesn't even take into account states like California and New York, which, you know, they jump into these kind of things all the time just for the general anti-competitive nature of stuff.",
+      "zh": "这还没算上加利福尼亚州和纽约州呢，它们向来只要看到有反竞争苗头就会随时介入这类事件。"
+    },
+    {
+      "id": 73,
+      "start_sec": 691,
+      "speaker": "Brett Snyder",
+      "en": "But look, we can poke holes in this all day long. The key to me here, and the reason why I think people are probably listening to this, though, because we can all poke holes in all this, is having this understanding of how Scott thinks about this.",
+      "zh": "不过话说回来，我们整天挑这事儿的毛病也挑不完。对我而言，这里的关键——也是我觉得听众大概想听的，毕竟大家都能看出里面的漏洞——在于理解 Scott 是怎么看待这件事的。"
+    },
+    {
+      "id": 74,
+      "start_sec": 705,
+      "speaker": "Brett Snyder",
+      "en": "Because in his mind, American's path to fixing itself is leaving Chicago, as he has very clearly stated, and bailing on New York. So those problems, you know, they'll resolve themselves just by American being run by a competent management team. And I mean that in Scott's eyes, also, to be clear.",
+      "zh": "因为在他的脑海里，美航自我修复的出路就是撤出芝加哥——他已经说得很明白了——并放弃纽约。所以那些问题，只要美航由一个有能力的管理团队来运营，就会迎刃而解。当然，我要说明白，这是以 Scott 的眼光来看。"
+    },
+    {
+      "id": 75,
+      "start_sec": 723,
+      "speaker": "Brett Snyder",
+      "en": "DFW versus Houston? Look, if there's a choice, it's DFW, home of Scott Kirby, by the way.",
+      "zh": "达拉斯-沃斯堡还是休斯顿？如果二选一，那肯定是达拉斯-沃斯堡，顺便一提，那也是 Scott Kirby 的老家。"
+    },
+    {
+      "id": 76,
+      "start_sec": 729,
+      "speaker": "Jon Ostrower",
+      "en": "It's an expensive way to shorten your commute.",
+      "zh": "为了缩短通勤时间，这代价可真够大的。"
+    },
+    {
+      "id": 77,
+      "start_sec": 732,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's right. And in Washington, well...",
+      "zh": "是啊，没错。至于华盛顿嘛，嗯……"
+    },
+    {
+      "id": 78,
+      "start_sec": 737,
+      "speaker": "Jon Ostrower",
+      "en": "Hey, bring back DC Air!",
+      "zh": "嘿，把 DC Air 搬回来吧！"
+    },
+    {
+      "id": 79,
+      "start_sec": 738,
+      "speaker": "Brian Sumers",
+      "en": "Ah, yes, what a blast to the past that one was. For anyone who doesn't remember, United and US Airways tried to merge in 2000, and when they did, they proposed spinning off the DC operation into a new airline called DC Air, which would have failed miserably.",
+      "zh": "啊，没错，那真是满满的回忆杀。如果有人不记得了，2000年美联航和全美航空曾试图合并，当时他们提议将华盛顿特区的业务分拆出来，成立一家名叫 DC Air 的新航司，那肯定会惨败。"
+    },
+    {
+      "id": 80,
+      "start_sec": 758,
+      "speaker": "Brian Sumers",
+      "en": "And was going to be owned, I think, by the founder of BET. The turn of the century was wild, guys, wasn't it? But of course, that was before 9/11.",
+      "zh": "而且我记得当时还打算让 BET 的创始人来控股。世纪之交那会儿真是疯狂，伙计们，不是吗？不过当然，那是在9·11事件之前。"
+    },
+    {
+      "id": 81,
+      "start_sec": 767,
+      "speaker": "Brett Snyder",
+      "en": "Yeah. The competitive hurdles are insane in a merger like this. Scott has to know that this is a stretch, right? Even for this administration.",
+      "zh": "是啊。这种并购面临的竞争障碍简直高得离谱。Scott 肯定知道这有点异想天开，对吧？哪怕是在本届政府执政时期也是如此。"
+    },
+    {
+      "id": 82,
+      "start_sec": 775,
+      "speaker": "Brett Snyder",
+      "en": "But forgetting about all the authorities, anything like that, I think he firmly believes this is the best outcome for American.",
+      "zh": "但先不管监管机构那些事，我觉得他坚信这对美航来说是最好的结局。"
+    },
+    {
+      "id": 83,
+      "start_sec": 785,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, well, either that or for American to merge with Delta, but obviously he doesn't want that either.",
+      "zh": "是啊，要么这样，要么美航跟达美合并，但显然他也不希望看到那种情况。"
+    },
+    {
+      "id": 84,
+      "start_sec": 790,
+      "speaker": "Brian Sumers",
+      "en": "We've established that travelers would hate this, of course they would, and politicians would probably also hate it because they hate it when their constituents hate things. This all seems like a non-starter.",
+      "zh": "我们已经确定旅客会讨厌这样，他们当然会讨厌，而且政客们大概也会讨厌，因为他们最怕选民讨厌某件事。这一切看起来根本行不通。"
+    },
+    {
+      "id": 85,
+      "start_sec": 803,
+      "speaker": "Brian Sumers",
+      "en": "So if Scott knows it's a stretch, why is he even saying things like this in private, and of course he knows it's going to leak?",
+      "zh": "既然 Scott 知道这不切实际，为什么还要在私下里说这种话呢？他当然也知道这事儿肯定会走漏风声。"
+    },
+    {
+      "id": 86,
+      "start_sec": 812,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, it may sound like it sometimes, but we all know Scott doesn't just say things off the top of his head. He's calculating. And there is a reason here. This isn't just about poking a stick in American CEO Robert Isom's eye.",
+      "zh": "是啊，有时候听起来可能像随口一说，但我们都知道 Scott 说话从来不是信口开河。他很会算计。这背后是有原因的，绝不仅仅是为了给美航 CEO Robert Isom 添堵。"
+    },
+    {
+      "id": 87,
+      "start_sec": 826,
+      "speaker": "Jon Ostrower",
+      "en": "Though I think that's a nice side benefit. You can't underestimate the degree to which Scott Kirby runs on a degree of spite and math.",
+      "zh": "不过我觉得这也算个不错的附带好处。你可不能低估 Scott Kirby 做事有多依赖“赌气”和“算账”。"
+    },
+    {
+      "id": 88,
+      "start_sec": 833,
+      "speaker": "Brett Snyder",
+      "en": "Spite and math together at last. There's no doubt he enjoys this, right? But I can't imagine him saying this just for that reason.",
+      "zh": "赌气和算账终于合体了。毫无疑问他乐在其中，对吧？但我很难想象他仅仅为了这个原因就说这种话。"
+    },
+    {
+      "id": 89,
+      "start_sec": 844,
+      "speaker": "Brett Snyder",
+      "en": "You know, I was talking to a friend right after the news broke, trying to parse the message, and I think he might be onto something. He thinks it's actually about JetBlue.",
+      "zh": "消息刚一出来，我就找了个朋友聊，试着解读这背后的信息，我觉得他可能说到点子上了。他认为这事儿其实针对的是捷蓝航空。"
+    },
+    {
+      "id": 90,
+      "start_sec": 854,
+      "speaker": "Brian Sumers",
+      "en": "Brett, can you explain to us how he got there?",
+      "zh": "Brett，你能给我们解释一下他是怎么得出这个结论的吗？"
+    },
+    {
+      "id": 91,
+      "start_sec": 857,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, sure. So we all know in a world where mergers can easily clear regulatory scrutiny, JetBlue is one of the prizes. And by prize, I mean, here's all your debt, congratulations.",
+      "zh": "好的，没问题。我们都知道，在一个并购可以轻松通过监管审查的世界里，捷蓝航空就是香饽饽之一。我说的“香饽饽”，意思是“恭喜你，这些债务全归你了”。"
+    },
+    {
+      "id": 92,
+      "start_sec": 870,
+      "speaker": "Brett Snyder",
+      "en": "But, you know, yes, JetBlue has a lot of debt on the books, which does make it less appealing, but it has important positions in JFK, Boston, and Fort Lauderdale. United would have an interest in every single one of those places, I'm sure.",
+      "zh": "不过话说回来，是的，捷蓝航空账面上确实背负着巨额债务，这确实让它吸引力打了折扣，但它在肯尼迪机场、波士顿和劳德代尔堡都占据着重要位置。我敢肯定，美联航对这几个地方中的每一个都感兴趣。"
+    },
+    {
+      "id": 93,
+      "start_sec": 882,
+      "speaker": "Brian Sumers",
+      "en": "Ah, Brett, now you're sounding a little more realistic. In the past, I think JFK would have been laughable because of the overlap with Newark.",
+      "zh": "啊，Brett，你现在听起来就现实多了。在过去，我觉得肯尼迪机场根本是无稽之谈，因为那会和纽瓦克重叠。"
+    },
+    {
+      "id": 94,
+      "start_sec": 893,
+      "speaker": "Brian Sumers",
+      "en": "But in this world today, maybe that's a smaller issue. Throw out some slots, give them up to others, and maybe you've got a deal.",
+      "zh": "但在如今这个大环境下，这或许只是个小问题。抛出一些起降时刻，把它们让给其他航司，说不定这笔交易就能成。"
+    },
+    {
+      "id": 95,
+      "start_sec": 902,
+      "speaker": "Brian Sumers",
+      "en": "Of course, as we talked about in the beginning of the program, Kirby keeps saying that he doesn't want to buy JetBlue. I do think it's much more likely that he might want its assets, or part of its assets.",
+      "zh": "当然，正如我们在节目开头聊到的，Kirby一直声称他不想收购捷蓝航空。但我确实认为，他更有可能是想要捷蓝的资产，或者其中的一部分资产。"
+    },
+    {
+      "id": 96,
+      "start_sec": 916,
+      "speaker": "Brett Snyder",
+      "en": "Look, yes, he can say he doesn't want JetBlue, but if mergers are on the table for a limited time, he might change his tune.",
+      "zh": "听着，没错，他嘴上可以说不想要捷蓝航空，但如果并购窗口期有限，他可能就会改变主意。"
+    },
+    {
+      "id": 97,
+      "start_sec": 922,
+      "speaker": "Brett Snyder",
+      "en": "If you could get JFK without having to divest too much, and you could pull in Fort Lauderdale right around the time that Spirit fails, ooh, you've got a hub in South Florida.",
+      "zh": "如果你能拿下肯尼迪机场而不需要剥离太多资产，同时又能在精神航空倒下之际顺势接手劳德代尔堡，哇，那你在南佛罗里达就有了一个枢纽。"
+    },
+    {
+      "id": 98,
+      "start_sec": 933,
+      "speaker": "Brett Snyder",
+      "en": "So if United's actually looking seriously at JetBlue in this climate, then why not talk about a much bigger merger and more problematic merger, I should add, with American?",
+      "zh": "所以，如果美联航在这种环境下真的在认真考虑捷蓝航空，那为什么不顺便谈谈一个规模大得多——我得补充一句，也棘手得多——的与美航的并购呢？"
+    },
+    {
+      "id": 99,
+      "start_sec": 942,
+      "speaker": "Brett Snyder",
+      "en": "You can reframe the discussion so that a United merger with JetBlue then sounds downright minor. And to be clear, I don't think this is a bluff. I have no doubt Scott would love to buy American.",
+      "zh": "你可以借此重塑讨论框架，让美联航与捷蓝航空的合并听起来简直微不足道。而且说清楚，我不认为这是虚张声势。我毫不怀疑Scott会非常想收购美航。"
+    },
+    {
+      "id": 100,
+      "start_sec": 955,
+      "speaker": "Brett Snyder",
+      "en": "This floats that trial balloon, and when the balloon bursts, assuming it does burst, JetBlue is still there.",
+      "zh": "这就相当于放出一个试探气球，等这个气球破了——假设它真的破了——捷蓝航空也还在那儿等着呢。"
+    },
+    {
+      "id": 101,
+      "start_sec": 961,
+      "speaker": "Jon Ostrower",
+      "en": "I think you're absolutely right. And I think that the trial balloon has a smaller balloon inside of it, right? Once the crazy balloon pops, it's like, oh, that's a more reasonable looking balloon. Let's do that.",
+      "zh": "我觉得你说得太对了。而且这个试探气球里面还套着一个小气球，对吧？一旦那个疯狂的大气球破了，大家就会觉得，哦，里面这个气球看起来合理多了，我们就选这个吧。"
+    },
+    {
+      "id": 102,
+      "start_sec": 971,
+      "speaker": "Jon Ostrower",
+      "en": "And JetBlue has reportedly already put itself in play, emphasis on reportedly. There was that report that they had hired advisors to evaluate being acquired by United, Alaska, or Southwest, though my reporting suggests that may not be as solid as it looks.",
+      "zh": "据报道，捷蓝航空已经把自己摆上了货架，注意我强调的是“据报道”。有消息称他们聘请了顾问，评估被美联航、阿拉斯加航空或西南航空收购的可能性，不过我的消息源显示，这事儿可能不像表面看起来那么板上钉钉。"
+    },
+    {
+      "id": 103,
+      "start_sec": 987,
+      "speaker": "Brian Sumers",
+      "en": "Uh, perhaps not, Jon, but it was out there. And I should note that American was not on this list, which is kind of surprising if it's the final list, which it might not be because is anything final these days?",
+      "zh": "呃，也许不是，Jon，但消息确实传出来了。而且我得指出，美航并不在这份名单上，如果这是最终名单的话，这还挺让人意外的——当然它也可能不是最终名单，毕竟现在这世道还有什么是最终确定的呢？"
+    },
+    {
+      "id": 104,
+      "start_sec": 1004,
+      "speaker": "Brett Snyder",
+      "en": "I'm sorry, I'm still just trying to get my head around the trial balloon inside the trial balloon. Like, are they smuggling drugs in the trial balloon? Oh, if they are, this is perfect. They're ready for a South Florida hub.",
+      "zh": "抱歉，我还在消化“试探气球里面套试探气球”这个概念。他们是在试探气球里走私毒品吗？哦，如果是的话，那可太完美了，他们已经准备好建南佛罗里达枢纽了。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1015,
+      "speaker": "Jon Ostrower",
+      "en": "It's the Russian nesting doll of M&A strategy. Yeah.",
+      "zh": "这就是并购策略里的俄罗斯套娃。没错。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1020,
+      "speaker": "Brian Sumers",
+      "en": "We are offending people left and right today.",
+      "zh": "我们今天真是把左右两边的人都得罪遍了。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1022,
+      "speaker": "Brett Snyder",
+      "en": "For the record, I'm always okay offending Floridians. Just go out there publicly with that. So, I don't know that anything will actually happen with JetBlue. I'm far from sold on that.",
+      "zh": "声明一下，我向来不介意得罪佛罗里达人，尽管把这话公开传出去。不过话说回来，我不知道捷蓝航空这事儿最终会不会成，我对此远没有那么笃定。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1034,
+      "speaker": "Brett Snyder",
+      "en": "But the antitrust issues are far less with an Alaska or a Southwest. I mean, hell, Alaska and JetBlue barely overlap at all.",
+      "zh": "但如果是和阿拉斯加航空或西南航空合并，反垄断问题就会小得多。我的天，阿拉斯加航空和捷蓝航空的航线几乎完全没有重叠。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1042,
+      "speaker": "Brett Snyder",
+      "en": "And Southwest doesn't have much outside of Fort Lauderdale. It doesn't even have much there anymore after moving its Latin hub up to Orlando.",
+      "zh": "而西南航空在劳德代尔堡之外也没多少业务，甚至在把拉美枢纽搬到奥兰多之后，它在劳德代尔堡的布局也不剩多少了。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1049,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, remember, JetBlue is already gun-shy when it comes to antitrust approval. Look, it got burned on Spirit, arguably because its plan was bad and its messaging was not great.",
+      "zh": "是啊，别忘了捷蓝航空在反垄断审批这件事上已经是一朝被蛇咬了。你看，它在精神航空案上栽了跟头，某种程度上是因为它的方案本身糟糕，公关口径也不怎么样。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1058,
+      "speaker": "Jon Ostrower",
+      "en": "But you have to think that if JetBlue was evaluating partners, it would be very concerned about the airline with the highest overlap. And that's United.",
+      "zh": "但你不得不承认，如果捷蓝航空在评估合作伙伴，它肯定会非常忌惮航线重叠度最高的那家航司。而那正是美联航。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1067,
+      "speaker": "Brian Sumers",
+      "en": "So if United can make JetBlue feel comfortable, maybe by paving the way with the Feds in this very public conversation about consequential mergers, maybe that helps push something through.",
+      "zh": "所以，如果美联航能让捷蓝航空感到安心，比如通过这场关于重大并购的公开讨论提前向联邦监管机构铺路，也许这真能推动某些交易落地。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1081,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah. Very smart, Brett. I think that's the first time I've said that about you.",
+      "zh": "没错。很聪明啊，Brett。我想这还是我头一次这么夸你。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1085,
+      "speaker": "Brett Snyder",
+      "en": "Oh, jeez. I know, there's a little too much love here today. Just not for Florida, but everywhere else.",
+      "zh": "天哪。我知道，今天这儿的爱意有点太泛滥了。虽然不包括佛罗里达，但其他地方都是。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1093,
+      "speaker": "Jon Ostrower",
+      "en": "The irony is we actually really like each other. It's true. The bit that we don't like each other or that we're sort of like... that's the longest running bit of all.",
+      "zh": "讽刺的是，我们其实非常喜欢彼此。真的。我们假装互相看不顺眼或者怎么样的那个梗，才是整档节目里持续时间最长的老梗。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1104,
+      "speaker": "Brian Sumers",
+      "en": "Do people actually think that? We're like brothers.",
+      "zh": "难道真有人信以为真吗？我们就像亲兄弟一样。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1106,
+      "speaker": "Brett Snyder",
+      "en": "Send us an email, go to theairshowpodcast.com and let us know if you think this is real or not.",
+      "zh": "给我们发邮件吧，访问theairshowpodcast.com，告诉我们你们觉得这是真是假。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1113,
+      "speaker": "Jon Ostrower",
+      "en": "If you want to sponsor our group therapy sessions...",
+      "zh": "如果有人想赞助我们的团体心理治疗课程……"
+    },
+    {
+      "id": 119,
+      "start_sec": 1117,
+      "speaker": "Brett Snyder",
+      "en": "We need an underwriter for group therapy. This is... please, come in, people. So, where were we?",
+      "zh": "我们需要一个团体心理治疗的赞助商。各位，拜托了，快来吧。那么，我们刚才聊到哪儿了？"
+    },
+    {
+      "id": 120,
+      "start_sec": 1124,
+      "speaker": "Jon Ostrower",
+      "en": "Airlines. We're talking about aviation. Oh, yeah, the business of the sky, remember?",
+      "zh": "航空公司。我们在聊航空业。哦对了，天空的生意，还记得吗？"
+    },
+    {
+      "id": 121,
+      "start_sec": 1127,
+      "speaker": "Brett Snyder",
+      "en": "The business of... I got it. Okay. Yeah, look, this is all possible. Again, wild speculation, as we warned in the beginning, but I'm just trying to make sense of the various pieces of news that we have on the table here.",
+      "zh": "天空的生意……我懂了，好吧。没错，听着，这一切都有可能。再说一遍，正如我们一开始提醒过的，这都是大胆猜测，但我只是想把摆在桌上的这些零散消息梳理出个头绪来。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1140,
+      "speaker": "Jon Ostrower",
+      "en": "Can I get one more dig in against you, Brett? Is that okay, or are we being too mean?",
+      "zh": "我能再损你一句吗，Brett？可以吗，还是说我们太刻薄了？"
+    },
+    {
+      "id": 123,
+      "start_sec": 1144,
+      "speaker": "Brett Snyder",
+      "en": "Bring it. What? No, you're being too nice. Somebody needs to stop this.",
+      "zh": "放马过来。什么？不，你太客气了，得有人制止这种风气才行。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1148,
+      "speaker": "Jon Ostrower",
+      "en": "No, I would just say that JetBlue-United, it probably makes a lot more sense than Sun Country buying Spirit for its Detroit hub.",
+      "zh": "没有啦，我只是想说，捷蓝航空和美联航合并，可能比太阳城航空为了底特律枢纽去收购精神航空要合理得多。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1156,
+      "speaker": "Brett Snyder",
+      "en": "How dare you.",
+      "zh": "你居然敢这么说。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1158,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, but do you guys think this is actually the best merger for JetBlue?",
+      "zh": "好吧，不过你们觉得这真的是对捷蓝航空最有利的并购方案吗？"
+    },
+    {
+      "id": 127,
+      "start_sec": 1162,
+      "speaker": "Brett Snyder",
+      "en": "We don't know of any potential financials or anything, but from a commercial perspective, I think there are arguments that could be made for any of the rumored mergers, as could one with American, certainly.",
+      "zh": "我们不了解任何潜在的财务细节，但从商业角度来看，我觉得传闻中的每一宗并购都能说得通，当然也包括与美航的合并。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1173,
+      "speaker": "Brett Snyder",
+      "en": "But hell, if we're dreaming big, have Alaska buy American and JetBlue, then you got a powerhouse. Here we go.",
+      "zh": "但管他呢，既然要大胆畅想，不如让阿拉斯加航空把美航和捷蓝航空一块儿买下来，那你就直接拥有一个超级巨头了。走起！"
+    },
+    {
+      "id": 129,
+      "start_sec": 1179,
+      "speaker": "Brian Sumers",
+      "en": "I don't know why nobody is talking about my preferred merger. I've said it before on the show: Alaska buying American. American immediately gets a better, very competent CEO. American also gets a nice Seattle hub to get to Asia and Oceania.",
+      "zh": "我不知道为什么没人聊我最中意的并购方案。我以前在节目里就说过：阿拉斯加航空收购美航。美航能立刻得到一位更优秀、非常有能力的CEO，还能获得一个不错的西雅图枢纽，用来飞往亚洲和大洋洲。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1200,
+      "speaker": "Brian Sumers",
+      "en": "I just think that Ben Minicucci could do something there. He's a guy that thinks long-term.",
+      "zh": "我只是觉得Ben Minicucci在那里能有所作为。他是一个有长远眼光的人。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1206,
+      "speaker": "Brian Sumers",
+      "en": "I know Scott Kirby says American is dead forever. I still think with the right management, it can turn things around.",
+      "zh": "我知道Scott Kirby说美航已经彻底没救了。但我仍然认为，只要有合适的管理层，它就能扭转局面。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1215,
+      "speaker": "Brian Sumers",
+      "en": "We were not podcasters 20 years ago, but could you imagine what we were saying then, or what we would have been saying then, about United and Delta? They were pretty, pretty dead back then.",
+      "zh": "20年前我们还没做播客，但你能想象当时我们会怎么评价美联航和达美航空吗？它们那时候也是半死不活的。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1228,
+      "speaker": "Brian Sumers",
+      "en": "I know we spend a lot of time on this podcast talking about JetBlue, and there's some idea about JetBlue maybe and Alaska. I don't like that deal. It would create like a barbell network, right? I don't know if that works.",
+      "zh": "我知道我们在这档播客里花了很多时间聊捷蓝航空，也有人提议让捷蓝航空和阿拉斯加航空合并。我不喜欢那笔交易。那会形成一个哑铃式网络，对吧？我不知道这是否行得通。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1241,
+      "speaker": "Brian Sumers",
+      "en": "Let's talk maybe on another podcast about Alaska and American. Let's make it happen.",
+      "zh": "也许我们可以在另一期节目里聊聊阿拉斯加航空和美航。咱们安排上吧。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1246,
+      "speaker": "Brett Snyder",
+      "en": "Let's do it. Hey, that's fine by me. And I think we all know that when management teams don't know what to do, they look for mergers, right? It's a time-honored tradition. Robin Hayes.",
+      "zh": "安排！我完全没意见。我想我们都知道，当管理团队不知道该做什么时，他们就会寻求并购，对吧？这是个历史悠久的传统了。比如Robin Hayes。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1258,
+      "speaker": "Brett Snyder",
+      "en": "The problem is both Alaska and JetBlue seem to know what they need to do. American does not, at least publicly.",
+      "zh": "问题在于阿拉斯加航空和捷蓝航空似乎都知道自己需要做什么。而美航不知道，至少在公开场合看不出来。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1267,
+      "speaker": "Brett Snyder",
+      "en": "But if the opportunity presented itself, I'd have to think Alaska would prefer something like American than stapling JetBlue on, as you said, a new project barbell, Brian, with the East and West Coast represented.",
+      "zh": "但如果机会摆在面前，我得说阿拉斯加航空肯定更倾向于美航这样的标的，而不是像你说的那样把捷蓝航空硬凑上去，搞一个连接东西海岸的新“哑铃计划”，Brian。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1278,
+      "speaker": "Brian Sumers",
+      "en": "How'd that work for US Airways?",
+      "zh": "那全美航空当年这么干效果怎么样？"
+    },
+    {
+      "id": 139,
+      "start_sec": 1280,
+      "speaker": "Brett Snyder",
+      "en": "It actually worked really well for US Airways, honestly, at the time. It was huge. But then again, they took over a US Airways that was in dire straits and remade the thing in bankruptcy and completely...",
+      "zh": "老实说，当年对全美航空来说效果其实非常好，非常成功。但话又说回来，他们当时接手的是处于水深火热中的全美航空，并在破产重组中彻底改造了它……"
+    },
+    {
+      "id": 140,
+      "start_sec": 1293,
+      "speaker": "Brett Snyder",
+      "en": "Anyway, we don't need to go into that history, but it did work fine for them. But it doesn't get the same, as much as I hate the word, synergies that you get there.",
+      "zh": "算了，我们没必要细究那段历史，反正那次合并对他们确实很管用。但它无法产生同样程度的——虽然我讨厌这个词——协同效应。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1304,
+      "speaker": "Brett Snyder",
+      "en": "The one thing it does do, though, is it does help Alaska with the loyalty credit card angle, because then you get New York and Boston. So it is a different game than it was 20 years ago, right? So there is something to think about with that.",
+      "zh": "不过，这确实能从常旅客联名信用卡的角度帮到阿拉斯加航空，因为那样你就能拿下纽约和波士顿市场。所以现在的局势和20年前不同了，对吧？这一点确实值得考虑。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1316,
+      "speaker": "Brett Snyder",
+      "en": "But an American merger, that's a completely different story and is very interesting on many levels.",
+      "zh": "但如果是和美航合并，那就是完全不同的故事了，从很多层面来看都非常有意思。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1322,
+      "speaker": "Jon Ostrower",
+      "en": "So boiling this all down. Number one, it signals to the world that American is a serious takeover candidate and further weakens their strategic position, at least in terms of how people are feeling about them.",
+      "zh": "所以总结一下。第一，这向外界释放了一个信号，表明美航是一个很有可能的被收购对象，这进一步削弱了他们的战略地位，至少在市场对他们的观感上是如此。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1333,
+      "speaker": "Jon Ostrower",
+      "en": "And number two, probably more importantly, it just laid the groundwork for floating a much smaller acquisition for any other player, also, that ultimately sounds considerably less insane than American and United getting together.",
+      "zh": "第二，可能更重要的是，这为任何其他航司提出规模小得多的收购案铺平了道路，而且相比美航和美联航合并，其他方案听起来都要正常得多。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1349,
+      "speaker": "Brett Snyder",
+      "en": "Well, see, now we didn't even need to have this podcast. You just did it in like 30 seconds. Everyone, TLDR here.",
+      "zh": "你看，我们甚至都不用录这期播客了。你用30秒就总结完了。各位，这就是太长不看版。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1355,
+      "speaker": "Brian Sumers",
+      "en": "Since we're essentially making part of this up by coming up with new combinations, what others do you think we might see? Breeze and JetBlue, maybe? Anyone else want to throw anything out there?",
+      "zh": "既然我们基本上是在编造各种新的合并组合，你们觉得我们还可能看到哪些组合？微风航空和捷蓝航空，也许吧？还有谁想随便猜一个吗？"
+    },
+    {
+      "id": 147,
+      "start_sec": 1370,
+      "speaker": "Jon Ostrower",
+      "en": "Well, look, when I asked Tom Doxey about the A220, there was, you know, just tiptoe along the path for Southwest and Breeze. I mean, is it really that hard to see?",
+      "zh": "你看，当我问Tom Doxey关于A220的事时，他也是小心翼翼地避开西南航空和微风航空的话题。我的意思是，这真的很难看出来吗？"
+    },
+    {
+      "id": 148,
+      "start_sec": 1380,
+      "speaker": "Brett Snyder",
+      "en": "I mean, everything is on the table.",
+      "zh": "我是说，一切皆有可能。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1383,
+      "speaker": "Brian Sumers",
+      "en": "Unfortunately, David Neeleman is not so driven by spite as Scott Kirby, and even though he got semi-fired from Southwest however many years ago, I don't think he has the same yen to go in there and buy the company.",
+      "zh": "遗憾的是，David Neeleman不像Scott Kirby那样容易意气用事，尽管他多年前算是半被西南航空解雇的，但我认为他并没有那种非要杀回去买下那家公司的执念。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1395,
+      "speaker": "Brett Snyder",
+      "en": "I think it still hurts. I think it's a powerful drug. But look, if United and American is being floated, then what isn't out there?",
+      "zh": "我觉得他心里还是有疙瘩的。那股劲儿可大了。但你看，如果连美联航和美航合并都能被拿出来讨论，那还有什么是不可能的呢？"
+    },
+    {
+      "id": 151,
+      "start_sec": 1405,
+      "speaker": "Brett Snyder",
+      "en": "Cape Air can buy Surf Air, which already owns Southern Airways Express and Mokulele. Grand Caravan powerhouse, here we go, guys.",
+      "zh": "海角航空可以收购冲浪航空，后者已经拥有南方快运航空和Mokulele了。塞斯纳大篷车机型霸主就此诞生，伙计们。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1414,
+      "speaker": "Brett Snyder",
+      "en": "But seriously, I don't think there are that many moves left to make here. Allegiant and Breeze? Breeze and JetBlue? Sure, always seems possible. Pan Am and TWA? No, I guess I'm a little late for that last one, though.",
+      "zh": "但说真的，我觉得这里面剩下的操作空间已经不多了。忠实航空和微风航空？微风航空和捷蓝航空？当然，这看起来总是有可能的。泛美航空和环球航空？好吧，最后这个我猜我来晚了一步。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1428,
+      "speaker": "Brett Snyder",
+      "en": "40 years ago, that could have been as crazy as United and American, right?",
+      "zh": "40年前，这听起来可能跟现在的美联航和美航合并一样疯狂，对吧？"
+    },
+    {
+      "id": 154,
+      "start_sec": 1431,
+      "speaker": "Brian Sumers",
+      "en": "I guess the point here is that anything is on the table, and maybe some airlines won't do the most rational thing.",
+      "zh": "我想这里的重点是，一切皆有可能，而且也许有些航司不会做出最理性的决定。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1440,
+      "speaker": "Brian Sumers",
+      "en": "They all know that there's a, hopefully, a relatively short window if we want to talk politics, where it might be easier to push through a merger, and I think it's possible that airlines will use that time period to manufacture something that maybe sounds wild.",
+      "zh": "如果从政治角度来看，他们都知道目前有一个希望相对较短的窗口期，在此期间推动并购可能会更容易，我认为航司很可能会利用这段时间，促成一些听起来很疯狂的交易。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1455,
+      "speaker": "Jon Ostrower",
+      "en": "I vote for just stepping back for a second. I think we might be missing the forest for the trees here. Like U.S. airlines fundamentally are running out of ways to grow organically.",
+      "zh": "我建议先退一步来看。我觉得我们可能有点只见树木不见森林了。从根本上说，美国航司已经快耗尽内生增长的途径了。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1465,
+      "speaker": "Jon Ostrower",
+      "en": "Like there's a crap ton of constraints here that are more aggressively guiding the industry than I think we're actually acknowledging here. Like no new runways, only a few new gates here and there, an ATC system incapable of handling the planes it has now, and new airplanes are still scarce.",
+      "zh": "这里有一大堆限制因素正在强力左右着这个行业，其影响比我们意识到的还要大。比如没有新跑道，只有零星几个新登机口，空管系统无法应对现有的飞机数量，而且新飞机依然稀缺。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1481,
+      "speaker": "Jon Ostrower",
+      "en": "Look, there is a serious strategic reality being signaled here in Kirby's trial balloon that I think we also need to be watching for.",
+      "zh": "你看，Kirby放出的这个试探气球背后，其实反映了一个严峻的战略现实，我认为这也是我们需要密切关注的。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1490,
+      "speaker": "Brett Snyder",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, or Jon and Brian and my group therapy, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果你对我们有任何建议或问题，或者有兴趣赞助本播客，以及Jon、Brian和我的团体心理治疗，请访问我们的网站theairshowpodcast.com与我们联系。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1504,
+      "speaker": "Brian Sumers",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由Leo Duran制作并剪辑。主题曲由Joshua Mosier创作。感谢收听，我们很快再见。"
+    }
+  ]
+}
