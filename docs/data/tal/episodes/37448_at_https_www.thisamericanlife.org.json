@@ -1,0 +1,3498 @@
+{
+  "schema_version": "3.0",
+  "show_id": "tal",
+  "guid": "37448 at https://www.thisamericanlife.org",
+  "title": "225: Home Movies",
+  "pub_date": "2026-12-28T01:00:00Z",
+  "duration_sec": 3437,
+  "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/225/CGAjpp7-gnEtHtBBc0LKkuTwSFGQZwGpPTQAjYNY-bQ/225.mp3",
+  "summary_zh": "本期节目聚焦“家庭录像”，探讨千篇一律的影像如何在无意间吐露画面之外最私密、真实的自我与家族情感。Prologue 中，Ira Glass 先以被收养者 Kathy Alexander 在旧影中苦寻生母的片段切入，再借导演 Alan Berliner 历时六年收集旧录像的发现，点出家庭录像虽只记录欢笑与度假，真正动人的意义却藏在画外。随后五幕层层呼应：Act One 中 Jonathan Goldstein 重看少年时拍的犹太新年晚宴，从戏谑家人转向认同血脉；Act Two 里导演 Darren Stein 追忆童年社区片场，揭示拍片曾是他逃避青春孤独的出口；Act Three 借《America's Funniest Home Videos》主创之口揭秘全民录像的日常与摆拍；Act Four 中 Susan Burton 透过旧影复盘书呆子逆袭成人气女孩的剧本，却发现本真犹在；Act Five 以 David Sedaris 兄妹反复倒带已故母亲旧影的深情一幕收尾。",
+  "key_takeaways_zh": [
+    "Prologue（Ira Glass）：通过被收养者 Kathy Alexander 凝视旧影寻母的故事，以及导演 Alan Berliner 对海量旧家庭录像的归纳，点出家庭录像画面雷同却承载私密潜台词的核心母题。",
+    "Act One（Jonathan Goldstein）：作者重看少年时拍下的犹太新年家庭晚宴录像，在重温家人荒诞琐事与祖父的沉默后，终于放下疏离感并认出了自己与家族割舍不断的相似之处。",
+    "Act Two（Ira Glass）：导演 Darren Stein 与童年主演 Adam Schell 回忆儿时在家门口拍片的“迷你片场”往事，坦承掌控镜头既满足了权力欲，也是他对抗青春期孤独与身份困惑的避风港。",
+    "Act Three（Ira Glass）& Act Four（Susan Burton）：先由《America's Funniest Home Videos》主创揭秘普通人日常录像的真实与摆拍规律，随后 Susan Burton 借成长录像复盘自己搬家后从书呆子逆袭为人气女孩、却难掩书呆子本色的青春轨迹。",
+    "Act Five（David Sedaris）：作家回忆生前极端痛恨镜头的母亲离世后，兄妹们意外觅得一段七十年代度假旧影，通过反复倒带让母亲一次次走出门外重返阳光下。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 0,
+      "title_zh": "Prologue: 家庭录像潜台词",
+      "summary_zh": "Ira Glass 以被收养者 Kathy Alexander 反复端详一段模糊旧录像、寻找生母轮廓的故事开篇，继而采访耗时六年收集二手家庭录像的导演 Alan Berliner。两人指出，家庭录像几乎只拍海滩、婚礼与十二岁前的孩童，正因画面千篇一律，真正动人的意义才全藏在画外。",
+      "quote_en": "When they mean anything, it's small and it's private. The pictures themselves don't tell much."
+    },
+    {
+      "start_sec": 296,
+      "title_zh": "Act One: 新年晚宴录像",
+      "summary_zh": "Jonathan Goldstein 回顾自己青少年时顶着传统禁忌拍下的犹太新年晚宴录像，他过去总爱放给历任女友看，借家人的奇葩举止为自己的缺陷“打预防针”。十年后重看，他在母亲厨房欢唱与祖父独自窝在地下室看球赛的旧画面里，读出了当年未曾察觉的温情与病痛隐情。",
+      "quote_en": "When I was a teenager, the Rosh Hashanah tape was the first thing I'd show any new girlfriend. It was a primer on my family that I felt they would need to see in order to best understand me."
+    },
+    {
+      "start_sec": 1078,
+      "title_zh": "镜头反转见家族归属",
+      "summary_zh": "Jonathan 原本以为手握摄像机就能置身事外，甚至在第二晚有彬彬有礼的英国亲家到访时，自觉更像“正常人”而非滑稽的自家亲戚。然而当他把摄像机交给祖母反拍自己时，画面中自己的蓬松卷发、喝热饮缩肩的小动作与和父亲比手腕的神态，彻底证明了他属于这个家庭。",
+      "quote_en": "Posed against the British family or any other family since, there's no question as to what family I belong to."
+    },
+    {
+      "start_sec": 1177,
+      "title_zh": "Act Two: 社区小导演王国",
+      "summary_zh": "Ira Glass 采访好莱坞导演 Darren Stein 与其童年主演 Adam Schell，回溯他们在加利福尼亚州恩西诺一条死胡同里日复一日拍电影的往事。从七岁拍《Crazy News》发脾气到十来岁把邻居家后院当成越战与丛林片场，Darren 像极了微缩版好莱坞暴君，享受着随意选角与掌控全局的快感。",
+      "quote_en": "We had nothing else to do. It was sort of like, what do we do now? Let's make a movie."
+    },
+    {
+      "start_sec": 1802,
+      "title_zh": "拍电影逃避青春孤独",
+      "summary_zh": "谈到少年时代拍过的音乐短片《I Have No Friends》与涉同志题材的《Gay as a Whistle》，Darren Stein 坦言自己在男校饱受孤立、对性取向既回避又困惑。死胡同里的片场成了他唯一说了算的隔绝世界，而孩童时期的创作比成年后更直接地源自潜意识本我。",
+      "quote_en": "When you're a kid, it comes straight from your id onto the film."
+    },
+    {
+      "start_sec": 1936,
+      "title_zh": "Act Three: 爆笑录像真相",
+      "summary_zh": "随着廉价家用摄像机普及，人们动辄架起机位连拍数小时，甚至拍自己换灯泡、贴石膏板或看电视。《America's Funniest Home Videos》的制作人 Todd Thicke 与编剧团队分享了从五十万条投稿中练就的“打假秘籍”：真正突发意外时拍摄者一定会本能晃动镜头，稳如泰山的往往是摆拍。",
+      "quote_en": "But if you hold that shot steady, there was no surprise to you."
+    },
+    {
+      "start_sec": 2244,
+      "title_zh": "Act Four: 书呆子逆袭记",
+      "summary_zh": "Susan Burton 翻出父亲录下的童年影像，重温自己戴厚眼镜、满嘴“杀人蜂”冷知识、在密歇根州中学处处格格不入的书呆子岁月。父母离异后随母亲搬往科罗拉多州博尔德，她像做科研般钻研《Seventeen》杂志、用电脑排班十六套穿搭，甚至故意考差和写错别字，竟真把自己改造成了人气女孩。",
+      "quote_en": "In the west, I would be popular. I would reinvent myself. Nobody would know that back in Michigan, I'd been a nerd."
+    },
+    {
+      "start_sec": 2916,
+      "title_zh": "流行女孩壳下的书呆子",
+      "summary_zh": "重看搬家两年后与妹妹拍给父亲的父亲节录像时，Susan Burton 发现镜头里的自己虽然造型时髦、极力模仿同学的俏皮腔调，却仍忍不住给父亲考据起乐队名“Depeche Mode”的法语词源。她由此释然，那个爱科普杀人蜂的书呆子女孩一直藏在人气女孩的躯壳里，从未真正改变。",
+      "quote_en": "The popular girl is in this video. There's proof that she exists. But it's clear that the killer bee girl is right inside her."
+    },
+    {
+      "start_sec": 3016,
+      "title_zh": "Act Five: 痛恨镜头的母亲",
+      "summary_zh": "David Sedaris 追忆生前极其反感被拍摄的母亲：感恩节前夕在罗利机场接机时，她一见陌生人举起摄像机就捂脸怒斥，甚至曾设法让父亲在海滩上拍下的家庭胶卷彻底人间蒸发。她始终想不明白，人们为何非要用昂贵的机器记录平庸无奇的日常。",
+      "quote_en": "I don't want to be in some stranger's piss-poor movie, she said. I don't even want to be in my own."
+    },
+    {
+      "start_sec": 3252,
+      "title_zh": "反复倒带重逢亡母",
+      "summary_zh": "母亲去世后，失去影像寄托的兄妹们只能靠嗅闻她的旧大衣、枕头和梳子留住气味。三年后，姑妈寄来一盘七十年代在维尔京群岛拍下的转录录像，片尾意外捕捉到母亲走出餐厅、发觉镜头后慌忙躲回室内的几秒画面，兄妹们围坐在电视机前一遍遍按下倒带键，久久不愿松手。",
+      "quote_en": "Our mother retreated into the restaurant, and, against her better wishes, we hit the rewind button, drawing her back out. She was ours now."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "rite of passage",
+      "meaning_zh": "人生重要转折点；成长礼仪",
+      "note_zh": "原为人类学术语，日常美语中泛指生日、学步、婚礼等标志人生迈入新阶段的仪式，也是家庭录像最常出现的母题。",
+      "start_sec": 117
+    },
+    {
+      "term": "auteur",
+      "meaning_zh": "作者导演（拥有绝对创作主导权的电影人）",
+      "note_zh": "源自法语电影批评术语，Ira Glass 戏称手握家用摄像机拍片的十二岁孩童为“小作者导演”，营造出童趣与专业术语的反差幽默。",
+      "start_sec": 279
+    },
+    {
+      "term": "Rosh Hashanah",
+      "meaning_zh": "犹太新年（岁首节）",
+      "note_zh": "犹太历法中最重要的神圣节日之一，传统犹太教法禁止在节日期间操作电器与摄像机，因此拍下晚宴录像本身就带着破戒的喜感。",
+      "start_sec": 320
+    },
+    {
+      "term": "for posterity",
+      "meaning_zh": "为后世留存；流传后代",
+      "note_zh": "带有庄重甚至略显夸张的反讽色彩，形容姑婆面对镜头时进入“时间胶囊模式”，非要把陈年趣事录下来留给子孙。",
+      "start_sec": 498
+    },
+    {
+      "term": "murderball",
+      "meaning_zh": "混战球赛（高对抗性的轮椅橄榄球或躲避球）",
+      "note_zh": "Jonathan Goldstein 用“语言版混战球赛”生动比喻自家聚餐时全员抢话、互相盖过声音却没人真正倾听的混乱场面。",
+      "start_sec": 770
+    },
+    {
+      "term": "call the shots",
+      "meaning_zh": "发号施令；说了算；掌握主导权",
+      "note_zh": "源自台球术语，口语中指掌控全局与规则，精准描绘了 Darren Stein 在社区拍片时像好莱坞大导演般主宰一切的权力感。",
+      "start_sec": 1405
+    },
+    {
+      "term": "straight from your id",
+      "meaning_zh": "直接源自本我（未经压抑的潜意识冲动）",
+      "note_zh": "借用弗洛伊德精神分析学说中的“本我（id）”，说明孩子拍电影时不受成人社会规训，最原始的欲望与焦虑会直白投射到画面中。",
+      "start_sec": 1896
+    },
+    {
+      "term": "get off on the wrong foot",
+      "meaning_zh": "出师不利；一开局就搞砸",
+      "note_zh": "地道美式习语，指在新环境或新关系中留下糟糕的第一印象，这里形容 Susan 转学伊始就因满分成绩单被同学贴上书呆子标签。",
+      "start_sec": 2540
+    },
+    {
+      "term": "caught in the crossfire",
+      "meaning_zh": "遭池鱼之殃；无辜卷入夹击",
+      "note_zh": "原指战场上夹在双方交火之间，David Sedaris 的母亲用这则夸张的军事隐喻抱怨路人在机场莫名被陌生人的摄像机“扫射”入镜。",
+      "start_sec": 3074
+    },
+    {
+      "term": "paltry iconography",
+      "meaning_zh": "零星微薄的影像遗存",
+      "note_zh": "作者刻意用庄重学术的“图像志（iconography）”搭配“寒酸的（paltry）”，反衬母亲生前拒拍导致后人只能靠嗅闻旧物寄托哀思的酸楚。",
+      "start_sec": 3252
+    }
+  ],
+  "references": [
+    {
+      "title": "Family Album",
+      "creator": "Alan Berliner",
+      "category": "media",
+      "note_zh": "导演 Alan Berliner 历时六年从旧货店与车库甩卖中搜集旧家庭录像剪辑而成的实验纪录片，Prologue 借此探讨家庭影像的共性与隐喻。",
+      "start_sec": 125,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://alanberliner.com/the-family-album/"
+        }
+      ]
+    },
+    {
+      "title": "Ladies And Gentlemen, The Bible!",
+      "creator": "Jonathan Goldstein",
+      "category": "book",
+      "note_zh": "Act One 讲述者 Jonathan Goldstein 的幽默作品，Ira Glass 在第一幕结尾介绍作者身份时提及。",
+      "start_sec": 1150,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ladies_and_Gentlemen,_the_Bible!"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/5523335-ladies-and-gentlemen-the-bible"
+        }
+      ]
+    },
+    {
+      "title": "Wiretap",
+      "creator": "Jonathan Goldstein",
+      "category": "media",
+      "note_zh": "Jonathan Goldstein 曾在加拿大广播公司（CBC）主持的广播节目，Act One 结尾介绍其背景时提及。",
+      "start_sec": 1150,
+      "links": [
+        {
+          "source": "apple_podcasts",
+          "label": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/wiretap-wiretapped-archive/id1530859807"
+        },
+        {
+          "source": "podcast_site",
+          "label": "播客官网",
+          "url": "https://podcasters.spotify.com/pod/show/wiretap-archive"
+        },
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/WireTap_(radio_program)"
+        }
+      ]
+    },
+    {
+      "title": "Jawbreaker",
+      "creator": "Darren Stein",
+      "category": "media",
+      "note_zh": "Darren Stein 成年后执导的好莱坞剧情长片之一，Ira Glass 在采访尾声将其与他童年无拘无束的社区创作进行对比。",
+      "start_sec": 1882,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jawbreaker_(film)"
+        }
+      ]
+    },
+    {
+      "title": "Put the Camera on Me",
+      "creator": "Darren Stein, Adam Schell",
+      "category": "media",
+      "note_zh": "Darren Stein 与童年好友 Adam Schell 整理儿时社区电影素材制成的纪录片，也是 Act Two 的核心故事来源。",
+      "start_sec": 1905,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://www.amazon.com/Put-Camera-Me-Adam-Shell/dp/B0CL3R9M7Z/"
+        }
+      ]
+    },
+    {
+      "title": "America's Funniest Home Videos",
+      "creator": "ABC",
+      "category": "media",
+      "note_zh": "收藏了五十万条家庭录像片段的美国经典电视节目，Act Three 专访该节目三位主创以剖析美国人的日常拍摄心理。",
+      "start_sec": 1966,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/America%27s_Funniest_Home_Videos"
+        }
+      ]
+    },
+    {
+      "title": "Can't Buy Me Love",
+      "creator": "",
+      "category": "media",
+      "note_zh": "讲述书呆子花钱请校花假扮女友以跻身人气圈的青春电影，Susan Burton 在 Act Four 中借此反思自己当年入戏太深、已将自己代入校花角色。",
+      "start_sec": 2872,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love_(film)"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://movie.douban.com/subject/3778840/"
+        }
+      ]
+    },
+    {
+      "title": "When You Are Engulfed in Flames",
+      "creator": "David Sedaris",
+      "category": "book",
+      "note_zh": "Act Five 讲述者、知名幽默散文作家 David Sedaris 的著作，在节目片尾介绍与 Show Notes 中被提及推荐。",
+      "start_sec": 3374,
+      "links": [
+        {
+          "source": "official",
+          "label": "官网",
+          "url": "https://www.amazon.com/gp/product/0316154687?ie=UTF8&camp=1789&creative=9325&creativeASIN=0316154687"
+        },
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/When_You_Are_Engulfed_in_Flames"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/1044355.When_You_Are_Engulfed_in_Flames"
+        }
+      ]
+    },
+    {
+      "title": "Heavyweight",
+      "creator": "Jonathan Goldstein",
+      "category": "media",
+      "note_zh": "节目官网 Show Notes 中补充提及的 Jonathan Goldstein 现主持的热门叙事播客。",
+      "start_sec": null,
+      "links": [
+        {
+          "source": "podcast_site",
+          "label": "播客官网",
+          "url": "https://www.pushkin.fm/podcasts/heavyweight"
+        },
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heavyweight_(podcast)"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 0,
+      "speaker": "Ira Glass",
+      "en": "OK, you know the rules. No smoking in here. Cell phones off.",
+      "zh": "好了，规矩大家都懂。这里面不许抽烟，手机关机。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Ira Glass",
+      "en": "No talking during the show. Ready? OK, let's roll the film.",
+      "zh": "放映期间不许说话。准备好了吗？好，我们开始放电影。"
+    },
+    {
+      "id": 3,
+      "start_sec": 12,
+      "speaker": "Ira Glass",
+      "en": "This is a home movie, and it looks like any other home movie. People at a summer resort. White cottages with screened-in porches and red roofs.",
+      "zh": "这是一部家庭录像，看起来跟其他家庭录像没什么两样。人们在避暑胜地度假。带着纱窗门廊的白色小屋，红色的屋顶。"
+    },
+    {
+      "id": 4,
+      "start_sec": 20,
+      "speaker": "Ira Glass",
+      "en": "There's a woman with an 18-month-old girl running around.",
+      "zh": "画面里有个女人和一个18个月大的小女孩在跑来跑去。"
+    },
+    {
+      "id": 5,
+      "start_sec": 23,
+      "speaker": "Kathy Alexander",
+      "en": "There I am. Aren't I cute? Look at that.",
+      "zh": "那就是我。我是不是很可爱？你看那儿。"
+    },
+    {
+      "id": 6,
+      "start_sec": 25,
+      "speaker": "Kathy Alexander",
+      "en": "Chubby. Some things just don't change.",
+      "zh": "胖嘟嘟的。有些事情真是一点都没变。"
+    },
+    {
+      "id": 7,
+      "start_sec": 29,
+      "speaker": "Ira Glass",
+      "en": "Kathy Alexander is the 18-month-old in the film, now all grown up. What interests her in this film is the woman. Kathy is adopted, and she thinks that this woman, whose name she does not know, might be her real mother.",
+      "zh": "Kathy Alexander 就是影片里那个18个月大的小女孩，现在已经长大成人了。这部片子最吸引她的是那个女人。Kathy 是被收养的，她觉得这个连名字都不知道的女人，可能就是她的亲生母亲。"
+    },
+    {
+      "id": 8,
+      "start_sec": 43,
+      "speaker": "Ira Glass",
+      "en": "The woman's face is mostly obscured because they're in the shade. It's fuzzy. The film's old, and Kathy strains to see the resemblance.",
+      "zh": "因为她们在阴凉处，那女人的脸大部分都看不清。画面很模糊。胶片太老了，Kathy 只能使劲辨认她们之间的相似之处。"
+    },
+    {
+      "id": 9,
+      "start_sec": 51,
+      "speaker": "Kathy Alexander",
+      "en": "Oh, here she is. See, almost right in here, you could see her face. And if I could just get that lightened-- some point right here-- see, what happens is, it's lighter, and again, there's my profile.",
+      "zh": "哦，她在这儿。你看，差不多就在这儿，你能看到她的脸。如果我能把这儿调亮一点——就在这儿某个地方——你看，调亮之后，这儿又有我的侧脸轮廓了。"
+    },
+    {
+      "id": 10,
+      "start_sec": 71,
+      "speaker": "Kathy Alexander",
+      "en": "And then right here, this right here, is my posture. Just looking at that looks like I'm looking at myself on one of my other home videos. And here-- if you could take a look, if I can even just show you that thigh.",
+      "zh": "还有这儿，就是这儿，这是我的站姿。光看这个，就像在看我自己的其他家庭录像一样。还有这儿——你要是仔细看，哪怕我只给你看那条大腿。"
+    },
+    {
+      "id": 11,
+      "start_sec": 86,
+      "speaker": "Kathy Alexander",
+      "en": "I mean, nobody's got thighs like that. Those are mine. That's a hereditary feature because I could see my daughter has, just like I did.",
+      "zh": "我是说，没人会有那样的大腿。那就是我的腿。这是遗传特征，因为我能看出来我女儿也有，跟我一模一样。"
+    },
+    {
+      "id": 12,
+      "start_sec": 96,
+      "speaker": "Ira Glass",
+      "en": "She watches this minute of film over and over. She gives copies of it to friends the way that other people hand out pictures of their kids. It's one of the most important things she owns.",
+      "zh": "她把这一分钟的录像看了又看。她把拷贝分给朋友们，就像别人分发自己孩子的照片一样。这是她最珍贵的东西之一。"
+    },
+    {
+      "id": 13,
+      "start_sec": 105,
+      "speaker": "Ira Glass",
+      "en": "But to look at it, you'd never know because all home movies look alike. When they mean anything, it's small and it's private. The pictures themselves don't tell much.",
+      "zh": "但光看画面，你根本看不出这些，因为所有的家庭录像看起来都一个样。它们之所以有意义，是因为那些微小而私密的情感。画面本身并说明不了什么。"
+    },
+    {
+      "id": 14,
+      "start_sec": 116,
+      "speaker": "Ira Glass",
+      "en": "You know what I'm talking about.",
+      "zh": "你懂我的意思。"
+    },
+    {
+      "id": 15,
+      "start_sec": 117,
+      "speaker": "Alan Berliner",
+      "en": "Birthday parties, weddings, rites of passage. First steps. Babies in bassinets.",
+      "zh": "生日派对、婚礼、人生仪式。迈出第一步。摇篮里的婴儿。"
+    },
+    {
+      "id": 16,
+      "start_sec": 125,
+      "speaker": "Ira Glass",
+      "en": "Alan Berliner spent six years of his life going around finding old home movies and watching them and collecting them and finally condensing them into this amazing film that he called Family Album.",
+      "zh": "Alan Berliner 花了六年时间四处寻找、观看并收集老旧的家庭录像，最终把它们浓缩成了一部他称之为《Family Album》的惊艳电影。"
+    },
+    {
+      "id": 17,
+      "start_sec": 135,
+      "speaker": "Alan Berliner",
+      "en": "There's invariably the baby that they put on the back of the family dog.",
+      "zh": "而且无一例外，总会有一个被他们放到家里大狗背上的婴儿。"
+    },
+    {
+      "id": 18,
+      "start_sec": 139,
+      "speaker": "Ira Glass",
+      "en": "That's a standard shot? You've seen that a lot?",
+      "zh": "这是个标准镜头吗？你见过很多次？"
+    },
+    {
+      "id": 19,
+      "start_sec": 141,
+      "speaker": "Alan Berliner",
+      "en": "I've seen several of that. Yes. The beach is also big, big.",
+      "zh": "我见过好几次了。是的。海滩也是个大热门，非常热门。"
+    },
+    {
+      "id": 20,
+      "start_sec": 146,
+      "speaker": "Ira Glass",
+      "en": "Big.",
+      "zh": "大热门。"
+    },
+    {
+      "id": 21,
+      "start_sec": 146,
+      "speaker": "Alan Berliner",
+      "en": "Big time beach. Summer beach.",
+      "zh": "超级热门的海滩。夏天的海滩。"
+    },
+    {
+      "id": 22,
+      "start_sec": 149,
+      "speaker": "Ira Glass",
+      "en": "The beach figures bigger into our home movies than into our lives.",
+      "zh": "海滩在我们的家庭录像里占的比重，比在我们实际生活中要大得多。"
+    },
+    {
+      "id": 23,
+      "start_sec": 153,
+      "speaker": "Alan Berliner",
+      "en": "Yeah, I would say. Swimming is a big thing that Earthlings do, according to home movies. Life on earth is a life of leisure without struggle that, again, mostly takes place in the summer, in the water, at beaches, or around pools.",
+      "zh": "是的，我同意。根据家庭录像来看，游泳是地球人常做的一件大事。地球上的生活是一种没有挣扎的悠闲生活，而且，大多发生在夏天、水里、海滩上，或者泳池边。"
+    },
+    {
+      "id": 24,
+      "start_sec": 177,
+      "speaker": "Alan Berliner",
+      "en": "Home movies are also primarily about children. Perhaps 60%, 70% percent of home movies contain images of children, I would say up to about the age of 12 or so. And then it stops.",
+      "zh": "家庭录像也主要是关于孩子的。大约60%到70%的家庭录像里都有孩子的画面，我估计直到12岁左右。然后就戛然而止了。"
+    },
+    {
+      "id": 25,
+      "start_sec": 192,
+      "speaker": "Alan Berliner",
+      "en": "In fact, I've seen many, many collections of home movies, and they'll be-- for argument's sake, imagine a girl named Adrian. The cans will be labeled, \"Adrian, Age 1,\" \"Adrian, Age 2,\" \"Age 3,\" \"Age 4.\" And at about age 11 or 12, it stops.",
+      "zh": "事实上，我见过很多很多家庭录像合集，比如——打个比方，想象一个叫 Adrian 的女孩。胶片盒上会贴着标签：‘Adrian，1岁’、‘Adrian，2岁’、‘3岁’、‘4岁’。到了大约11或12岁，就停了。"
+    },
+    {
+      "id": 26,
+      "start_sec": 206,
+      "speaker": "Alan Berliner",
+      "en": "There's no more Adrian until, perhaps, she gets married. And that's because puberty happens, adolescence happens, and you suddenly have a kind of tension within the family in terms of the relation between parent and child.",
+      "zh": "再也没有 Adrian 的画面了，直到她结婚。这是因为青春期来了，少年时代来了，在父母和孩子的关系上，家庭内部突然产生了一种紧张感。"
+    },
+    {
+      "id": 27,
+      "start_sec": 220,
+      "speaker": "Ira Glass",
+      "en": "So when there are kids in the films, they're cute and they're little and they're happy.",
+      "zh": "所以当影片里有孩子的时候，他们都是可爱的、小小的、快乐的。"
+    },
+    {
+      "id": 28,
+      "start_sec": 224,
+      "speaker": "Alan Berliner",
+      "en": "All the time. All the time.",
+      "zh": "一直如此。一直如此。"
+    },
+    {
+      "id": 29,
+      "start_sec": 229,
+      "speaker": "Ira Glass",
+      "en": "Home movies are a family's way of preserving, forever, the thought, we were a nice family. We loved each other. Any feeling, any fact, about the family besides that fact, generally does not make it into the films.",
+      "zh": "家庭录像是每个家庭用来永久保存这样一种想法的方式：我们曾是一个幸福的家庭，我们彼此相爱。除此之外关于家庭的任何感受、任何事实，通常都不会被拍进影片里。"
+    },
+    {
+      "id": 30,
+      "start_sec": 242,
+      "speaker": "Ira Glass",
+      "en": "And that's as true, Alan Berliner says, of the black and white films that he's watched from the 1920s as the videos taken last month at his niece's birthday party.",
+      "zh": "Alan Berliner 说，无论是他看过的上世纪20年代的黑白胶片，还是上个月他侄女在生日派对上拍的视频，这一点都同样适用。"
+    },
+    {
+      "id": 31,
+      "start_sec": 258,
+      "speaker": "Ira Glass",
+      "en": "Because all the images in everybody's home movies are the same, because the pictures are all the same, all the meaning comes from things that are not in the pictures, which makes them, I have to say, the perfect subject for a radio show.",
+      "zh": "正因为每个人家庭录像里的画面都大同小异，正因为照片都如出一辙，所有的意义都来自画面之外的东西，这让我不得不说，它们简直是广播节目的绝佳题材。"
+    },
+    {
+      "id": 32,
+      "start_sec": 268,
+      "speaker": "Ira Glass",
+      "en": "From WBEZ Chicago, it's This American Life , distributed by Public Radio International. I'm Ira Glass. Today on our program, Home Movies, what they say in spite of themselves.",
+      "zh": "这里是 WBEZ Chicago 制作的《This American Life》，由 Public Radio International 发行。我是 Ira Glass。今天我们的节目主题是“家庭录像”，以及它们无意中透露出的秘密。"
+    },
+    {
+      "id": 33,
+      "start_sec": 279,
+      "speaker": "Ira Glass",
+      "en": "We bring you five movies for radio in five acts, including stories from David Sedaris and Jonathan Goldstein, a look at the cinematic output of 12-year-old auteurs, and what the producers of America's Funniest Home Videos know about America that you don't. Stay with us.",
+      "zh": "我们将用五幕为您带来五部广播电影，包括来自 David Sedaris 和 Jonathan Goldstein 的故事，看看12岁小导演们的电影作品，以及《America's Funniest Home Videos》的制片人知道哪些你所不知道的关于美国的事。请别走开。"
+    },
+    {
+      "id": 34,
+      "start_sec": 296,
+      "speaker": "Ira Glass",
+      "en": "Act One, The Big Night. We thought that we should begin today's program with one of the classic, typical kinds of home movies, a video of a holiday meal, a family meal. All the relatives sitting around the table.",
+      "zh": "Act One，重要的夜晚。我们觉得今天的节目应该从一种经典、典型的家庭录像开始，也就是节日聚餐、家庭聚餐的视频。所有亲戚围坐在餐桌旁。"
+    },
+    {
+      "id": 35,
+      "start_sec": 320,
+      "speaker": "Ira Glass",
+      "en": "I'm sure that you have seen these at some point from Thanksgivings or Christmases. There are not many videos from the Jewish New Year dinner, Rosh Hashanah, a big family event, one of the big Jewish holidays, partly because Jewish law prohibits using a video camera or any other machine on that holy day.",
+      "zh": "我相信你在感恩节或圣诞节的录像里见过这种画面。但犹太新年晚宴——也就是 Rosh Hashanah——的录像并不多，那是个盛大的家庭活动，也是犹太教最重要的节日之一，部分原因是犹太律法禁止在那个圣日使用摄像机或任何其他机器。"
+    },
+    {
+      "id": 36,
+      "start_sec": 338,
+      "speaker": "Ira Glass",
+      "en": "That did not stop Jonathan Goldstein's family from filming one.",
+      "zh": "但这并没有阻止 Jonathan Goldstein 一家拍下这样一盘录像。"
+    },
+    {
+      "id": 37,
+      "start_sec": 341,
+      "speaker": "Jonathan Goldstein",
+      "en": "When I was a teenager, the Rosh Hashanah tape was the first thing I'd show any new girlfriend. It was a primer on my family that I felt they would need to see in order to best understand me.",
+      "zh": "我十几岁的时候，那盘 Rosh Hashanah 录像带是我给每个新交的女朋友看的第一样东西。我觉得那是我家庭的入门指南，她们需要看一看才能更好地了解我。"
+    },
+    {
+      "id": 38,
+      "start_sec": 352,
+      "speaker": "Jonathan Goldstein",
+      "en": "In showing them the tape, it was like I wanted to make them understand that no matter how messed up I was, all things considered, I really could have been a lot worse. It's been about 10 years since I've looked at the tape.",
+      "zh": "给她们看这盘带子，就好像我想让她们明白，无论我有多糟糕，综合考虑下来，我其实本可以更糟的。距我上次看这盘带子已经过去大约十年了。"
+    },
+    {
+      "id": 39,
+      "start_sec": 364,
+      "speaker": "Father",
+      "en": "Are you filming me?",
+      "zh": "你在拍我吗？"
+    },
+    {
+      "id": 40,
+      "start_sec": 365,
+      "speaker": "Jonathan Goldstein",
+      "en": "Yeah.",
+      "zh": "对。"
+    },
+    {
+      "id": 41,
+      "start_sec": 366,
+      "speaker": "Mother",
+      "en": "Johnny, put that away, come on.",
+      "zh": "Johnny，把那个收起来，快点。"
+    },
+    {
+      "id": 42,
+      "start_sec": 369,
+      "speaker": "Jonathan Goldstein",
+      "en": "The night begins with a feeling of expectation, everyone preparing for the big night. My mother clears stacks of laundry off the dining room table.",
+      "zh": "那个夜晚在一种期待的氛围中拉开序幕，每个人都在为这个重要的夜晚做准备。我妈妈把餐桌上的一堆堆衣服清理掉。"
+    },
+    {
+      "id": 43,
+      "start_sec": 377,
+      "speaker": "Jonathan Goldstein",
+      "en": "With a great show of ceremony, she and my father moved the plastic-covered red velvet couch away from the wall and pull out the extra dining room table leaves from behind it. We'd only use the table twice a year.",
+      "zh": "她和我爸爸仪式感十足地把包着塑料布的红色天鹅绒沙发从墙边挪开，从后面拉出备用的餐桌延展板。我们一年只用两次这张桌子。"
+    },
+    {
+      "id": 44,
+      "start_sec": 389,
+      "speaker": "Father",
+      "en": "All the way?",
+      "zh": "拉到底吗？"
+    },
+    {
+      "id": 45,
+      "start_sec": 389,
+      "speaker": "Mother",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "id": 46,
+      "start_sec": 390,
+      "speaker": "Jonathan Goldstein",
+      "en": "Later in the evening, people start to arrive. When I'd show this to girlfriends, I would freeze-frame on each of the cast and explain a bit about them. This is my uncle Lou, I'd say. On the night of his mother's death, he ate an entire brisket, so great was his grief.",
+      "zh": "晚上晚些时候，客人们开始陆续到达。以前我给女朋友看这段时，我会在每个出场人物上定格，然后稍微介绍一下他们。这是我 Lou 叔叔，我会说。在他母亲去世的那天晚上，他吃掉了一整块牛胸肉，可见他有多悲痛。"
+    },
+    {
+      "id": 47,
+      "start_sec": 405,
+      "speaker": "Uncle Lou",
+      "en": "Hi, kid. Say hi.",
+      "zh": "嗨，孩子。打个招呼。"
+    },
+    {
+      "id": 48,
+      "start_sec": 407,
+      "speaker": "Mother",
+      "en": "Don't give me a close-up because my eyes are too ugly for close-ups.",
+      "zh": "别给我特写，我眼睛太丑了，没法拍特写。"
+    },
+    {
+      "id": 49,
+      "start_sec": 410,
+      "speaker": "Jonathan Goldstein",
+      "en": "Placing the camera up to my eye and squinting into it like that felt good, the way it covered up my face like a mask and stuffed the whole Yiddish circus of my family into a tidy, manageable, little frame that I could fade in and out at will.",
+      "zh": "把摄像机举到眼前，像那样眯着眼睛往里看的感觉真好，它像面具一样遮住了我的脸，把我家的整个意第绪语马戏团塞进了一个整洁、可控的小画框里，我可以随心所欲地让它淡入淡出。"
+    },
+    {
+      "id": 50,
+      "start_sec": 422,
+      "speaker": "Father",
+      "en": "That camera has everything on it, everything.",
+      "zh": "这台摄像机什么功能都有，应有尽有。"
+    },
+    {
+      "id": 51,
+      "start_sec": 426,
+      "speaker": "Male Relative 1",
+      "en": "Has it got a stand too?",
+      "zh": "它有支架吗？"
+    },
+    {
+      "id": 52,
+      "start_sec": 428,
+      "speaker": "Father",
+      "en": "You named the one thing it doesn't have.",
+      "zh": "你偏偏说了它唯一没有的东西。"
+    },
+    {
+      "id": 53,
+      "start_sec": 430,
+      "speaker": "Jonathan Goldstein",
+      "en": "Early on in the night, I filmed my mother in the kitchen.",
+      "zh": "那天晚上早些时候，我在厨房里拍了我的妈妈。"
+    },
+    {
+      "id": 54,
+      "start_sec": 436,
+      "speaker": "Jonathan Goldstein",
+      "en": "She dances around and sings for the camera while preparing dinner. My grandmother walks in at one point and asks her where the Kleenex is, and my mother tells her to use toilet paper.",
+      "zh": "她一边准备晚餐，一边对着镜头又跳又唱。有一次我外婆走进来问她 Kleenex 纸巾在哪儿，我妈妈叫她去用卫生纸。"
+    },
+    {
+      "id": 55,
+      "start_sec": 444,
+      "speaker": "Mother",
+      "en": "No, go use toilet paper.",
+      "zh": "没有，去用卫生纸。"
+    },
+    {
+      "id": 56,
+      "start_sec": 448,
+      "speaker": "Jonathan Goldstein",
+      "en": "In our house, whether you were blowing your nose, mopping up spilled pea soup, or bandaging a head injury, it was toilet paper. As a kid, I was embarrassed by this. Toilet paper.",
+      "zh": "在我们家，不管是擤鼻涕、擦洒出来的豌豆汤，还是包扎头部伤口，用的都是卫生纸。小时候，我对此感到很尴尬。卫生纸。"
+    },
+    {
+      "id": 57,
+      "start_sec": 460,
+      "speaker": "Jonathan Goldstein",
+      "en": "It sounded so personal. And pulling it out of my lunch bag to use as a napkin in the high school cafeteria brought just enough of my family bathroom to the table to make those around me lose their appetite.",
+      "zh": "这听起来太私密了。在高中食堂里，我从午餐袋里掏出卫生纸当餐巾用，这把我家卫生间的气息带到了餐桌上，刚好让周围的人胃口全无。"
+    },
+    {
+      "id": 58,
+      "start_sec": 473,
+      "speaker": "Jonathan Goldstein",
+      "en": "My mother singing and dancing around the house was another point of embarrassment for me as a kid. I felt like watching her sing \"Let's Get Physical\" while cooking pancakes was a mild form of child abuse.",
+      "zh": "我妈妈在屋里又唱又跳，也是我小时候觉得尴尬的另一件事。我觉得看她一边煎薄饼一边唱《Let's Get Physical》，简直是一种温和的虐待儿童。"
+    },
+    {
+      "id": 59,
+      "start_sec": 484,
+      "speaker": "Jonathan Goldstein",
+      "en": "Watching her now on the tape, I realize she was singing, not because she was crazy, but because she was actually happy. Both her parents were still alive, so she'd let herself act like someone's little kid sometimes. I haven't seen her sing like that in years.",
+      "zh": "现在在录像带上看着她，我才意识到她唱歌不是因为她疯了，而是因为她当时真的很开心。当时她的父母都还健在，所以她偶尔会让自己表现得像个小孩子一样。我已经好多年没见她那样唱歌了。"
+    },
+    {
+      "id": 60,
+      "start_sec": 498,
+      "speaker": "Jonathan Goldstein",
+      "en": "The presence of the video camera puts my great-aunt Simi in a time capsule-y kind of mood. She decides to tell this story about her son for posterity, so my father helps her shout the table down.",
+      "zh": "摄像机的存在让我姨婆 Simi 进入了一种仿佛在录制时间胶囊的心情。她决定为了后代讲一个关于她儿子的故事，于是我爸爸帮她大声压住全桌人的声音。"
+    },
+    {
+      "id": 61,
+      "start_sec": 514,
+      "speaker": "Father",
+      "en": "Let Simi talk.",
+      "zh": "让 Simi 说。"
+    },
+    {
+      "id": 62,
+      "start_sec": 515,
+      "speaker": "Aunt Simi",
+      "en": "When Jeffrey was four years old, we went downtown. And we were caught in the rain waiting for the bus. So there was a Reichmann's store on St. Lawrence and St. Catherine, with a little hallway, so we went in to wait.",
+      "zh": "Jeffrey 四岁的时候，我们去市中心。我们在等公交车的时候淋了雨。正好 St. Lawrence 街和 St. Catherine 街交口有家 Reichmann's 商店，带个小走廊，我们就进去躲雨。"
+    },
+    {
+      "id": 63,
+      "start_sec": 529,
+      "speaker": "Aunt Simi",
+      "en": "And there was a display in the windows of lady's lingerie and everything. He looks in the window, and there's men and women shielding themselves from the rain. \"Mommy, what's that?\"",
+      "zh": "橱窗里陈列着女士内衣什么的。他往橱窗里看，旁边还有男男女女在躲雨。‘妈妈，那是什么？’"
+    },
+    {
+      "id": 64,
+      "start_sec": 542,
+      "speaker": "Aunt Simi",
+      "en": "I take a look, and I give his hand a jerk. I say, \"Nothing.\" \"Oh, you know.",
+      "zh": "我瞄了一眼，猛地拉了一下他的手。我说：‘没什么。’‘哦，你知道的。"
+    },
+    {
+      "id": 65,
+      "start_sec": 545,
+      "speaker": "Aunt Simi",
+      "en": "You know. You have it in your drawer.\" Guess what it was? A pair of falsies.",
+      "zh": "你知道的。你抽屉里就有。’你猜那是什么？一对假胸垫。"
+    },
+    {
+      "id": 66,
+      "start_sec": 552,
+      "speaker": "Male Relative 2",
+      "en": "Oh, is that something else?",
+      "zh": "哦，那还真是别有洞天啊？"
+    },
+    {
+      "id": 67,
+      "start_sec": 554,
+      "speaker": "Jonathan Goldstein",
+      "en": "When I was a teenager, right here is where I'd pause the tape. I would freeze-frame the image of my great-aunt Simi, mouth open, just about to pop in an olive.",
+      "zh": "我十几岁的时候，放录像带放到这儿就会按暂停。我会把画面定格在我姨婆 Simi 张着嘴、正准备往里塞一颗橄榄的瞬间。"
+    },
+    {
+      "id": 68,
+      "start_sec": 563,
+      "speaker": "Jonathan Goldstein",
+      "en": "With that as my backdrop, I would tell the story of how, when I was a child, Simi would command me to pinch her buttocks. \"You can't pinch it,\" she'd cry, \"and that is because it is too tight. Go ahead.\"",
+      "zh": "以这个画面为背景，我会讲起我小时候 Simi 总是命令我捏她屁股的故事。‘你捏不动的，’她会喊道，‘因为太紧实了。来吧，捏啊。’"
+    },
+    {
+      "id": 69,
+      "start_sec": 575,
+      "speaker": "Jonathan Goldstein",
+      "en": "\"Keep trying. Keep trying,\" she'd continue, her face all clenched like a fist, all determined to make her buttocks as hard as a cantaloupe. In her slippery, skin-tight polyester slacks, trying to get a piece of my aunt's ass was as elusive as pinching a helium-filled balloon.",
+      "zh": "‘继续试，继续试，’她会接着说，整张脸紧绷得像个拳头，下定决心要把自己的屁股绷得像哈密瓜一样硬。在她那条滑溜溜、紧身的涤纶长裤里，想捏住我姨婆屁股上的一块肉，就像捏住一个充了氦气的气球一样让人无从下手。"
+    },
+    {
+      "id": 70,
+      "start_sec": 591,
+      "speaker": "Jonathan Goldstein",
+      "en": "Now, watching the tape with friends a half-generation later, I'm not going to lie to you, that story still kills.",
+      "zh": "现在，隔了半代人再和朋友们一起看这盘录像，说实话，那个故事依然百试不爽，笑果十足。"
+    },
+    {
+      "id": 71,
+      "start_sec": 600,
+      "speaker": "Jonathan Goldstein",
+      "en": "Incidentally, I should also say that Simi was the first person who ever really felt me up. Bored at my uncle Harry's Shiva house, she decided to check and see what was in the front pockets of my pants.",
+      "zh": "顺便说一句，我还得提一下，Simi 是第一个真正对我动手动脚的人。在我 Harry 叔叔的守丧期（Shiva）上，她觉得无聊，就决定翻翻我裤子前面的口袋里有什么。"
+    },
+    {
+      "id": 72,
+      "start_sec": 609,
+      "speaker": "Jonathan Goldstein",
+      "en": "She uncovered gum wrappers, old movie stubs, and a surprising amount of toilet paper, which she emptied out onto the kitchen table in three glorious scoops that I later referred to as my real bar mitzvah.",
+      "zh": "她翻出了口香糖包装纸、旧电影票根，还有数量惊人的卫生纸，她把这些东西分三次抓出来，光荣地倒在厨房桌子上，后来我把这称为我真正的犹太成人礼。"
+    },
+    {
+      "id": 73,
+      "start_sec": 620,
+      "speaker": "Female Relative 1",
+      "en": "Who made this marble cake?",
+      "zh": "这个大理石蛋糕是谁做的？"
+    },
+    {
+      "id": 74,
+      "start_sec": 622,
+      "speaker": "Mother",
+      "en": "Steve and Lisa's brother-in-law's .",
+      "zh": "Steve 和 Lisa 的大舅子做的。"
+    },
+    {
+      "id": 75,
+      "start_sec": 624,
+      "speaker": "Male Relative 3",
+      "en": "This is excellent.",
+      "zh": "太棒了。"
+    },
+    {
+      "id": 76,
+      "start_sec": 625,
+      "speaker": "Jonathan Goldstein",
+      "en": "I should probably also tell you that the entire Rosh Hashanah meal is consumed in 15 minutes flat. I mean the whole thing, the gefilte fish entree, the salad, the handmade coleslaw, the bean and barley soup, and the main course. 15 minutes.",
+      "zh": "我大概还应该告诉你，整顿 Rosh Hashanah 晚餐在15分钟内就吃完了。我是说全部，从鱼丸前菜、沙拉、手工凉拌卷心菜、豆子大麦汤到主菜。15分钟。"
+    },
+    {
+      "id": 77,
+      "start_sec": 640,
+      "speaker": "Jonathan Goldstein",
+      "en": "I remember the TV was on in the basement, and Jeopardy had just started. By the time it was Double Jeopardy, we were eating dessert. But then, paradoxically, dessert was something that lingered on and on.",
+      "zh": "我记得地下室的电视开着，《Jeopardy》节目刚刚开始。等播到 Double Jeopardy 环节时，我们已经在吃甜点了。但矛盾的是，甜点时间却拖得没完没了。"
+    },
+    {
+      "id": 78,
+      "start_sec": 650,
+      "speaker": "Male Relative 4",
+      "en": "What are these? Moon cookies? Who made these moon cookies? They're out of this world.",
+      "zh": "这是什么？月亮饼干吗？谁做的月亮饼干？简直太美味了。"
+    },
+    {
+      "id": 79,
+      "start_sec": 651,
+      "speaker": "Jonathan Goldstein",
+      "en": "My grandfather ate dessert alone in the basement, so he could watch baseball. My grandfather was of the mind that no one up there listened to him anyway, so he pretty much stopped trying. He spoke through his actions, random outrageous incomprehensible actions.",
+      "zh": "我外公一个人在地下室吃甜点，这样他就能看棒球比赛。我外公觉得楼上反正也没人听他说话，所以他基本上就不怎么开口了。他通过行动来表达，一些随机、离谱、令人费解的行动。"
+    },
+    {
+      "id": 80,
+      "start_sec": 670,
+      "speaker": "Jonathan Goldstein",
+      "en": "Like if he was tired and wanted you to get out of his house, he would come out wearing just his boxer shorts and sit right down beside you on the couch. You would collect your things, and you would leave.",
+      "zh": "比如他要是累了，想让你离开他家，他就会只穿着一条四角内裤走出来，直接坐在你旁边的沙发上。你就会收拾东西，然后离开。"
+    },
+    {
+      "id": 81,
+      "start_sec": 682,
+      "speaker": "Jonathan Goldstein",
+      "en": "This next part of the tape, of him and me in the basement, I never made jokes about. I was so embarrassed by my inability to make simple man-to-man chitchat with my grandfather that when screening the tape I would often just fast-forward through the whole scene because it pained me so.",
+      "zh": "录像带的下一部分，是关于我和他在地下室的画面，我从来没拿这段开过玩笑。我对自己无法和外公进行简单的男人之间的闲聊感到非常尴尬，以至于放这盘录像时，我经常会直接快进跳过这一整段，因为这让我太痛苦了。"
+    },
+    {
+      "id": 82,
+      "start_sec": 697,
+      "speaker": "Jonathan Goldstein",
+      "en": "It was just around the whole Pete Rose gambling scandal.",
+      "zh": "当时正好是 Pete Rose 赌博丑闻闹得沸沸扬扬的时候。"
+    },
+    {
+      "id": 83,
+      "start_sec": 700,
+      "speaker": "Jonathan Goldstein",
+      "en": "They showed him on the cover of Time, crying.",
+      "zh": "他们把他登在了《Time》杂志封面上，他在哭。"
+    },
+    {
+      "id": 84,
+      "start_sec": 703,
+      "speaker": "Grandfather",
+      "en": "That's what they call it? Crying?",
+      "zh": "他们管那个叫哭？"
+    },
+    {
+      "id": 85,
+      "start_sec": 704,
+      "speaker": "Jonathan Goldstein",
+      "en": "Well, whatever it is. I'm sure he's very disappointed actually.",
+      "zh": "嗯，不管叫什么吧。我想他肯定非常失望。"
+    },
+    {
+      "id": 86,
+      "start_sec": 710,
+      "speaker": "Jonathan Goldstein",
+      "en": "This is what most of our conversations were like at the time. He would stare at the TV, and I would get all sweaty, trying my hardest to talk about anything I could think of that had to do with sports.",
+      "zh": "当时我们大多数的对话都是这样的。他盯着电视，而我紧张得直冒汗，竭尽全力去聊我能想到的任何与体育有关的话题。"
+    },
+    {
+      "id": 87,
+      "start_sec": 719,
+      "speaker": "Jonathan Goldstein",
+      "en": "Since I never watched them, nor did I play them, my talk revolved around the girlier aspects of sports, the scandals, the exorbitant pay raises, the poem I might have seen Muhammad Ali recite on The Mike Douglas Show. And all the while, my grandfather just sat there.",
+      "zh": "因为我既不看体育比赛，也不做运动，我的话题总是围绕着体育界比较八卦的一面——丑闻、高得离谱的涨薪、我可能在《The Mike Douglas Show》上听过 Muhammad Ali 朗诵的诗。而自始至终，我外公就只是坐在那里。"
+    },
+    {
+      "id": 88,
+      "start_sec": 733,
+      "speaker": "Jonathan Goldstein",
+      "en": "He was a legend.",
+      "zh": "他是个传奇人物。"
+    },
+    {
+      "id": 89,
+      "start_sec": 733,
+      "speaker": "Grandfather",
+      "en": "Hall-of-Famer.",
+      "zh": "名人堂成员。"
+    },
+    {
+      "id": 90,
+      "start_sec": 734,
+      "speaker": "Jonathan Goldstein",
+      "en": "Well, they can't omit him from that. That's up to the critics, I think.",
+      "zh": "嗯，他们不能把他排除在外。我想这得由评论家们来决定。"
+    },
+    {
+      "id": 91,
+      "start_sec": 740,
+      "speaker": "Jonathan Goldstein",
+      "en": "I have no idea what the hell I'm talking about. Watching the video all these years later, actually 13 years after my grandfather's death, I realize in retrospect that this was around the time he was diagnosed with leukemia. No wonder he didn't want to talk.",
+      "zh": "我完全不知道自己到底在胡说些什么。这么多年后看这段视频，其实是在我外公去世13年后，我事后才意识到，那段时间正是他被诊断出患有白血病的时候。难怪他不想说话。"
+    },
+    {
+      "id": 92,
+      "start_sec": 755,
+      "speaker": "Jonathan Goldstein",
+      "en": "No wonder he went to the basement. At the time, except for my grandmother, he had told no one. Those kinds of personal things weren't ever talked about in the open.",
+      "zh": "难怪他去了地下室。当时，除了我外婆，他谁也没告诉。那种私人的事情，在家里是绝对不会公开谈论的。"
+    },
+    {
+      "id": 93,
+      "start_sec": 764,
+      "speaker": "Jonathan Goldstein",
+      "en": "When we all got together, we argued about where the best place to buy a roast chicken was or what was on TV.",
+      "zh": "我们聚在一起的时候，争论的是去哪里买烤鸡最好，或者电视上在演什么。"
+    },
+    {
+      "id": 94,
+      "start_sec": 768,
+      "speaker": "Male Relative 2",
+      "en": "Well, did you see her today, Oprah, about them?",
+      "zh": "对了，你今天看 Oprah 了吗，讲他们的那个？"
+    },
+    {
+      "id": 95,
+      "start_sec": 768,
+      "speaker": "Female Relative 2",
+      "en": "No, they don't get big.",
+      "zh": "没有，他们长不大。"
+    },
+    {
+      "id": 96,
+      "start_sec": 768,
+      "speaker": "Male Relative 2",
+      "en": "This guy had a big one, and that guy has a small one.",
+      "zh": "这家伙有个大的，那家伙有个小的。"
+    },
+    {
+      "id": 97,
+      "start_sec": 770,
+      "speaker": "Jonathan Goldstein",
+      "en": "No one gets to finish a story. Conversation is like this verbal game of murderball, back and forth, everybody shouting over everybody else, nobody really listening to anybody. But it goes further than even that.",
+      "zh": "没有人能把一个故事讲完。大家的对话就像一场言语上的杀戮橄榄球赛，你来我往，每个人都在扯着嗓子盖过别人的声音，没人真正在听别人说话。但事情甚至比这还要离谱。"
+    },
+    {
+      "id": 98,
+      "start_sec": 785,
+      "speaker": "Jonathan Goldstein",
+      "en": "Here's my mother and her aunt Simi sitting side by side on the living room couch with my grandmother, all of them kind of staring off into space after the huge dinner. Then suddenly, apropos to nothing, one of them starts singing \"White Christmas.\"",
+      "zh": "画面里是我妈妈和她的姨妈 Simi 并排坐在客厅沙发上，旁边是我外婆，她们在丰盛的晚餐后都有点发呆。然后突然间，毫无征兆地，其中一个人开始唱《White Christmas》。"
+    },
+    {
+      "id": 99,
+      "start_sec": 799,
+      "speaker": "Jonathan Goldstein",
+      "en": "Then the other one, as though sitting on a different couch in a different universe, as if the thought had just arrived from out of the blue, pipes up with the exact same song, never looking at the other, never acknowledging she's there.",
+      "zh": "接着另一个人，就好像坐在另一个宇宙的另一张沙发上，好像这个念头也是凭空冒出来的一样，也跟着唱起了同一首歌，既不看对方，也不理会对方就在身边。"
+    },
+    {
+      "id": 100,
+      "start_sec": 811,
+      "speaker": "Aunt Simi",
+      "en": "I'm dreaming of a white Christmas--",
+      "zh": "我梦想着一个白色的圣诞节——"
+    },
+    {
+      "id": 101,
+      "start_sec": 813,
+      "speaker": "Mother",
+      "en": "I'm dreaming of a white Christmas--",
+      "zh": "我梦想着一个白色的圣诞节——"
+    },
+    {
+      "id": 102,
+      "start_sec": 819,
+      "speaker": "Aunt Simi",
+      "en": "--just like the ones--",
+      "zh": "——就像那些——"
+    },
+    {
+      "id": 103,
+      "start_sec": 820,
+      "speaker": "Mother",
+      "en": "--just like the ones we used to know.",
+      "zh": "——就像我们过去常过的那些。"
+    },
+    {
+      "id": 104,
+      "start_sec": 822,
+      "speaker": "Aunt Simi",
+      "en": "--I used to know.",
+      "zh": "——我过去常过的那些。"
+    },
+    {
+      "id": 105,
+      "start_sec": 823,
+      "speaker": "Jonathan Goldstein",
+      "en": "Let's not even get into the fact that, one, they're singing a Christmas carol in the middle of September, and two, it also happens to be the holiest night on the Jewish calendar.",
+      "zh": "咱们先别提，第一，她们是在九月中旬唱圣诞颂歌，第二，这天恰巧还是犹太历法中最神圣的夜晚。"
+    },
+    {
+      "id": 106,
+      "start_sec": 836,
+      "speaker": "Jonathan Goldstein",
+      "en": "What all this chaos leads to, the logical climax in consequence of the entire evening, is when, in the middle of dinner, my father gets it into his head that right now, at that very instant, he was going to fix the loose knob on the front door.",
+      "zh": "所有这些混乱最终导致的合乎逻辑的高潮，就是吃到一半的时候，我爸爸突然突发奇想，决定就在此时此刻，他要去修好前门上那个松了的门把手。"
+    },
+    {
+      "id": 107,
+      "start_sec": 851,
+      "speaker": "Jonathan Goldstein",
+      "en": "The doorknob had been loose for years at this point, and why he decided to fix it just then, to this day, he cannot say.",
+      "zh": "到那时为止，那个门把手已经松了好几年了，至于他为什么偏偏选在那个时候修，直到今天，他也说不出个所以然来。"
+    },
+    {
+      "id": 108,
+      "start_sec": 859,
+      "speaker": "Jonathan Goldstein",
+      "en": "So my father goes downstairs into the garage to get his toolbox, which, to be fair, isn't actually a literal toolbox, but a plastic lunch pail which contains a wrench, a pair of rusty pliers, a plastic 12-inch ruler, and a screwdriver.",
+      "zh": "于是我爸爸下楼去车库拿他的工具箱，说实话，那根本不是字面意义上的工具箱，而是一个塑料午餐盒，里面装着一把扳手、一把生锈的钳子、一把12英寸的塑料尺子和一把螺丝刀。"
+    },
+    {
+      "id": 109,
+      "start_sec": 872,
+      "speaker": "Jonathan Goldstein",
+      "en": "The camera casually pans past a wall of neatly-stacked spare toilet paper on the garage shelves. My uncle Lou decides to help.",
+      "zh": "镜头漫不经心地扫过车库架子上一整面墙码放整齐的备用卫生纸。我 Lou 叔叔决定过来帮忙。"
+    },
+    {
+      "id": 110,
+      "start_sec": 878,
+      "speaker": "Father",
+      "en": "These screwdrivers are . No, that isn't the one I want.",
+      "zh": "这些螺丝刀……不，这不是我想要的那把。"
+    },
+    {
+      "id": 111,
+      "start_sec": 879,
+      "speaker": "Uncle Lou",
+      "en": "Well, tighten the thing here.",
+      "zh": "嗯，把这儿拧紧点。"
+    },
+    {
+      "id": 112,
+      "start_sec": 882,
+      "speaker": "Jonathan Goldstein",
+      "en": "Now, let me make this as clear as I can. When my father and Lou first started working on the doorknob, the time code in the corner of the video screen reads 6:27.",
+      "zh": "现在，让我尽量把这事说清楚。我爸爸和 Lou 刚开始修门把手的时候，视频画面角落里的时间码显示是 6:27。"
+    },
+    {
+      "id": 113,
+      "start_sec": 894,
+      "speaker": "Jonathan Goldstein",
+      "en": "They would only finish two and a half hours later, and almost all of which time my father spent on his knees turning the doorknob screw around and around, for the most part, in the same continuous direction.",
+      "zh": "他们直到两个半小时后才完工，而在那几乎全部的时间里，我爸爸都跪在地上，一圈又一圈地拧着门把手上的螺丝，而且大部分时间都是朝同一个方向不停地拧。"
+    },
+    {
+      "id": 114,
+      "start_sec": 905,
+      "speaker": "Father",
+      "en": "Just a minute.",
+      "zh": "等一下。"
+    },
+    {
+      "id": 115,
+      "start_sec": 907,
+      "speaker": "Uncle Lou",
+      "en": "He's taking pictures with the thing.",
+      "zh": "他在用那个东西拍照片呢。"
+    },
+    {
+      "id": 116,
+      "start_sec": 908,
+      "speaker": "Father",
+      "en": "I'm going to go down and get-- Johnny, please, excuse me.",
+      "zh": "我要下去拿——Johnny，拜托，借过一下。"
+    },
+    {
+      "id": 117,
+      "start_sec": 913,
+      "speaker": "Jonathan Goldstein",
+      "en": "The other guests sing more songs, try on clothes, exchange recipes, take third and fourth helpings of dessert. And through all of it, my dad turning and turning like a Jewish Lady Macbeth, one who's abandoned murder for home repair. At some point, people start to funnel out the door to go home.",
+      "zh": "其他客人在唱更多的歌、试穿衣服、交换食谱、吃第三份第四份甜点。而贯穿这一切的，是我爸爸像个犹太版麦克白夫人一样不停地拧啊拧，只不过他放弃了谋杀，改行搞起了家居维修。到了某个时候，人们开始陆陆续续从门口走出去回家。"
+    },
+    {
+      "id": 118,
+      "start_sec": 931,
+      "speaker": "Female Relative 3",
+      "en": "Lou, good night.",
+      "zh": "Lou，晚安。"
+    },
+    {
+      "id": 119,
+      "start_sec": 931,
+      "speaker": "Female Relative 4",
+      "en": "Good night.",
+      "zh": "晚安。"
+    },
+    {
+      "id": 120,
+      "start_sec": 933,
+      "speaker": "Female Relative 3",
+      "en": "Buzz, take care.",
+      "zh": "Buzz，保重。"
+    },
+    {
+      "id": 121,
+      "start_sec": 935,
+      "speaker": "Buzz",
+      "en": "OK, take care.",
+      "zh": "好的，保重。"
+    },
+    {
+      "id": 122,
+      "start_sec": 936,
+      "speaker": "Jonathan Goldstein",
+      "en": "They shuffle around his kneeling body and say goodbye, like none of this is at all strange.",
+      "zh": "他们绕过他跪着的身体互相道别，就好像这一切一点都不奇怪似的。"
+    },
+    {
+      "id": 123,
+      "start_sec": 942,
+      "speaker": "Buzz",
+      "en": "Good night.",
+      "zh": "晚安。"
+    },
+    {
+      "id": 124,
+      "start_sec": 942,
+      "speaker": "Mother",
+      "en": "Bye-bye sweetheart.",
+      "zh": "拜拜，甜心。"
+    },
+    {
+      "id": 125,
+      "start_sec": 944,
+      "speaker": "Jonathan Goldstein",
+      "en": "My father does not look up, still hypnotized by the turning of the screw. When I try to tear him away from the job, he tells me he can't help it. It's an emergency.",
+      "zh": "我爸爸头也不抬，依然被拧螺丝这件事催眠着。当我试图把他从这活儿里拉走时，他告诉我他控制不住。这是紧急情况。"
+    },
+    {
+      "id": 126,
+      "start_sec": 951,
+      "speaker": "Father",
+      "en": "Is that turning? That's OK. That's turning.",
+      "zh": "这在转吗？没事。它在转。"
+    },
+    {
+      "id": 127,
+      "start_sec": 952,
+      "speaker": "Jonathan Goldstein",
+      "en": "Is that turning?",
+      "zh": "这在转吗？"
+    },
+    {
+      "id": 128,
+      "start_sec": 963,
+      "speaker": "Father",
+      "en": "That's turning.",
+      "zh": "在转。"
+    },
+    {
+      "id": 129,
+      "start_sec": 963,
+      "speaker": "Jonathan Goldstein",
+      "en": "So I thought this was the end of the whole thing. But having not seen the tape in over 10 years, I've forgotten that I also videoed the second night of Rosh Hashanah. So I keep watching, and then I see something that I have absolutely no memory of whatsoever.",
+      "zh": "我原以为这就是整件事的结尾了。但因为十多年没看过这盘录像，我忘了我还拍了 Rosh Hashanah 的第二个晚上。于是我继续看，然后我看到了一个我完全、彻底没有任何记忆的画面。"
+    },
+    {
+      "id": 130,
+      "start_sec": 978,
+      "speaker": "Jonathan Goldstein",
+      "en": "Sitting at the dining room table, sandwiched between my sister and grandmother, is this entire British family.",
+      "zh": "坐在餐桌旁，夹在我妹妹和外婆中间的，是一整家英国人。"
+    },
+    {
+      "id": 131,
+      "start_sec": 982,
+      "speaker": "British Mother",
+      "en": "Do you brush it after you wash it?",
+      "zh": "你洗完之后会用梳子刷吗？"
+    },
+    {
+      "id": 132,
+      "start_sec": 983,
+      "speaker": "Mother",
+      "en": "I brush it, and I put in big, big rollers.",
+      "zh": "我会刷，然后卷上很大很大的发卷。"
+    },
+    {
+      "id": 133,
+      "start_sec": 989,
+      "speaker": "Jonathan Goldstein",
+      "en": "There's an older Englishman, well-groomed and proper, sitting there sipping wine and actually sporting an ascot. There's his wife, an animated woman who chain smokes Virginia Slims, and their daughter, a woman who actually tells anecdotes about current events and expresses genuine interest in my video making.",
+      "zh": "那里有一位上了年纪的英国绅士，仪容整洁、举止得体，坐在那里小口抿着葡萄酒，甚至还戴着一条宽领巾。还有他的妻子，一个精力充沛的女人，一根接一根地抽着 Virginia Slims 香烟，以及他们的女儿，一个真正会讲时事趣闻、并且对我的录像制作表现出真诚兴趣的女人。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1006,
+      "speaker": "British Daughter",
+      "en": "Well, I know my father, what he did was he had a lot of eight-millimeter old movies from where I was growing up.",
+      "zh": "嗯，我知道我爸爸，他以前留了很多我成长时期的八毫米老电影。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1014,
+      "speaker": "Jonathan Goldstein",
+      "en": "It's like they wandered off the set of a different home movie and into ours. And the strangest part of the whole thing is that everyone's acting like nothing unusual is going on.",
+      "zh": "就好像他们是从另一部家庭录像的片场误打误撞走进了我们的片场。而整件事最奇怪的地方在于，每个人都表现得好像一切再正常不过。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1023,
+      "speaker": "Female Relative 5",
+      "en": "Do you drink tea or coffee?",
+      "zh": "你喝茶还是喝咖啡？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1027,
+      "speaker": "Jonathan Goldstein",
+      "en": "Tea. As well as drinking tea, we drink amaretto, and everyone is bumming cigarettes off the old British woman. All of a sudden, we're all having a grand time.",
+      "zh": "喝茶。除了喝茶，我们还喝杏仁酒，而且每个人都在向那位英国老太太讨烟抽。突然之间，我们都玩得非常开心。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1036,
+      "speaker": "Jonathan Goldstein",
+      "en": "Even my grandfather is. Instead of sitting in the basement, he's asking genial questions like:",
+      "zh": "甚至我外公也是。他没有坐在地下室，而是和颜悦色地问着这样的问题："
+    },
+    {
+      "id": 139,
+      "start_sec": 1041,
+      "speaker": "Grandfather",
+      "en": "Who made this beautiful apple cake?",
+      "zh": "这漂亮的苹果蛋糕是谁做的？"
+    },
+    {
+      "id": 140,
+      "start_sec": 1044,
+      "speaker": "Jonathan Goldstein",
+      "en": "It turns out the British family were my Uncle Melvin's in-laws, who were in from out of town. The evening plays out like that old Disney movie, Song of the South .",
+      "zh": "原来这户英国人是我 Melvin 叔叔的姻亲，从外地来看望大家。那个夜晚展开得就像那部老迪士尼电影《Song of the South》。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1052,
+      "speaker": "Jonathan Goldstein",
+      "en": "The British are what appear to be real normal people, and my family are like the cartoon bluebirds fluttering around them, trying in earnest to keep them entertained.",
+      "zh": "英国人就像是看起来真实、正常的人，而我们家人就像是围绕在他们身边扑腾的卡通蓝鸟，竭尽全力想让他们开心。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1060,
+      "speaker": "Female Relative 5",
+      "en": "I use one [? schmuck ?] per week. Last year, I used to use 10 a day.",
+      "zh": "我一个星期只用一包。去年，我一天要用十根。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1063,
+      "speaker": "Jonathan Goldstein",
+      "en": "I don't remember filming this, but I'm certain I identified with the normal people, not with the cartoon birds. I remember looking through the camera at my family and feeling like I was a million miles away, like I was looking into the large end of a telescope.",
+      "zh": "我不记得拍过这段，但我敢肯定，我当时认同的是那些正常人，而不是那些卡通鸟。我记得通过摄像机看着我的家人，感觉自己离他们有十万八千里，就像从望远镜的大端往里看一样。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1078,
+      "speaker": "Jonathan Goldstein",
+      "en": "It made me feel like less a part of them, like more of just an observer. But then there's one moment near the end of the night, where I hand the video camera over to my grandmother, a total old-country technophobe, so she could film me.",
+      "zh": "这让我觉得自己不那么像他们中的一员，而更像一个纯粹的旁观者。但到了快结束的时候，有那么一个瞬间，我把摄像机交给了我的外婆——一个十足的旧大陆科技恐惧症患者——好让她拍拍我。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1089,
+      "speaker": "Jonathan Goldstein",
+      "en": "Now you're filming me, right now. You see?",
+      "zh": "现在你在拍我了，就是现在。你看到了吗？"
+    },
+    {
+      "id": 146,
+      "start_sec": 1092,
+      "speaker": "Grandmother",
+      "en": "I have to close--",
+      "zh": "我得闭上——"
+    },
+    {
+      "id": 147,
+      "start_sec": 1095,
+      "speaker": "Jonathan Goldstein",
+      "en": "And when you want to stop it, you press the red button again.",
+      "zh": "你想停下来的时候，就再按一下那个红按钮。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1098,
+      "speaker": "Grandmother",
+      "en": "OK. Go-- yeah, move around a bit.",
+      "zh": "好的。走——对，动一动。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1101,
+      "speaker": "Jonathan Goldstein",
+      "en": "And there I am, moving around with my tapered pants, jelly bracelets, and long moussed-up '80s hair, which, in retrospect, actually looked a lot like my mother's perm.",
+      "zh": "画面里的我，穿着锥形裤、戴着果冻手环，留着抹了摩丝的80年代长发，现在回想起来，那发型其实跟我妈妈的烫发非常像。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1110,
+      "speaker": "Jonathan Goldstein",
+      "en": "Watching the video, I see the way my grandfather gritted his teeth when he stretched, or how he did this thing with his shoulders when he drank something that was too hot, and it's just the way I do it. Here I am, comparing wrist size with my father.",
+      "zh": "看着录像，我看到外公伸懒腰时咬紧牙关的样子，或者他喝到太烫的东西时耸起肩膀的动作，那简直跟我做的一模一样。画面里的我，正在跟爸爸比手腕的粗细。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1122,
+      "speaker": "Jonathan Goldstein",
+      "en": "Look at this. It runs in the family maybe. Oh, no, you've got a very thick wrist.",
+      "zh": "你看这个。这也许是家族遗传。哦，不，你的手腕可真粗。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1128,
+      "speaker": "Jonathan Goldstein",
+      "en": "That's a thick wrist. I think on Mommy's side of the family, we have thin wrists. I told you, I've got very thin wrists.",
+      "zh": "那手腕可真粗。我觉得妈咪那边的人，手腕都很细。我跟你说过，我的手腕就很细。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1135,
+      "speaker": "Jonathan Goldstein",
+      "en": "Posed against the British family or any other family since, there's no question as to what family I belong to.",
+      "zh": "不管是跟那个英国家庭比，还是跟那之后的任何其他家庭比，我都毫无疑问属于这个家。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1141,
+      "speaker": "Jonathan Goldstein",
+      "en": "He's funny, Jackie Mason. I'm not nuts about the show though. Me neither.",
+      "zh": "Jackie Mason 真搞笑。不过我倒没那么喜欢那个节目。我也不喜欢。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1142,
+      "speaker": "Father",
+      "en": "Chicken soup? Oh yeah, it's good.",
+      "zh": "鸡汤吗？哦对，挺好喝的。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1142,
+      "speaker": "Female Relative 5",
+      "en": "I got news for you.",
+      "zh": "我跟你说个事儿。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1148,
+      "speaker": "Father",
+      "en": "But he's not Jackie Mason.",
+      "zh": "但他不是 Jackie Mason。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1149,
+      "speaker": "Female Relative 5",
+      "en": "I don't like him and--",
+      "zh": "我不喜欢他，而且——"
+    },
+    {
+      "id": 159,
+      "start_sec": 1150,
+      "speaker": "Father",
+      "en": "Jackie Mason is--",
+      "zh": "Jackie Mason 是——"
+    },
+    {
+      "id": 160,
+      "start_sec": 1150,
+      "speaker": "Ira Glass",
+      "en": "Jonathan Goldstein is the host of the radio show Wiretap on the CBC and the author of the book Ladies And Gentlemen, The Bible!",
+      "zh": "Jonathan Goldstein 是 CBC 广播节目《Wiretap》的主持人，也是《Ladies And Gentlemen, The Bible!》一书的作者。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1156,
+      "speaker": "Ira Glass",
+      "en": "[MUSIC - \"YOU TALK TO MUCH\" BY RUN-DMC]",
+      "zh": "[音乐 - Run-DMC《You Talk Too Much》]"
+    },
+    {
+      "id": 162,
+      "start_sec": 1177,
+      "speaker": "Ira Glass",
+      "en": "Act Two, The Kids Stay In The Picture. If children ran Hollywood, what sort of films would they make? Well, because of video cameras, we can actually answer that question.",
+      "zh": "Act Two，The Kids Stay In The Picture。如果由孩子来掌管好莱坞，他们会拍出什么样的电影？嗯，多亏了摄像机，我们其实能回答这个问题。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1186,
+      "speaker": "Ira Glass",
+      "en": "There are 11-year-old auteurs. When he was a little kid, Darren Stein organized the kids on a little suburban cul-de-sac where he lived in Encino, California to make movies. They made dozens of films.",
+      "zh": "这世上真有11岁的作者导演。Darren Stein 小时候住在加州恩西诺一条郊区死胡同里，他组织起街坊的小孩一起拍电影。他们拍了几十部。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1198,
+      "speaker": "Ira Glass",
+      "en": "They shot all the time, over the course of years. Darren says that he remembers wanting to get control of the video camera and make a movie from the moment that his dad first brought a camera home. He was seven years old, and he quickly invented a film for everyone to do.",
+      "zh": "他们一拍就是好几年，天天拍。Darren 说，从他爸爸第一次把摄像机带回家的那一刻起，他就记得自己想掌控摄像机拍电影。当时他七岁，很快就为大家编了一部戏来拍。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1211,
+      "speaker": "Darren Stein",
+      "en": "It was called Crazy News. And it was basically a newscast that was supposed to be crazy. And my dad was filming it, because at the time, I was seven or eight years old. So I wasn't allowed, nor could I probably hold the camera.",
+      "zh": "那部片子叫《Crazy News》。基本上就是一个故意搞得很疯狂的新闻播报。当时是我爸在掌镜，因为我那会儿才七八岁。所以大人不让我拿，我大概也扛不动那台摄像机。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1224,
+      "speaker": "Ira Glass",
+      "en": "And you're in a rec room or something.",
+      "zh": "你们是在娱乐室还是什么地方拍的？"
+    },
+    {
+      "id": 167,
+      "start_sec": 1226,
+      "speaker": "Darren Stein",
+      "en": "Yeah. We're in the den of the house. We're sitting on the couches.",
+      "zh": "对，就在家里的起居室。我们坐在沙发上。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1229,
+      "speaker": "Darren Stein",
+      "en": "I had my neighborhood kids in a thing. It was me, and my next-door neighbor, Justin Satinover, and his sister, Lisa Satinover. My brother, Evan.",
+      "zh": "我把邻居小孩都拉进来了。有我，我隔壁邻居 Justin Satinover，还有他妹妹 Lisa Satinover。还有我弟弟 Evan。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1237,
+      "speaker": "Darren Stein",
+      "en": "Evan was probably five. He's three years younger than me. He's this tiny little kid wearing a little Batman shirt.",
+      "zh": "Evan 当时大概五岁。他比我小三岁，是个穿着蝙蝠侠小T恤的小不点。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1243,
+      "speaker": "Darren Stein",
+      "en": "And it begins with the camera on my brother, and he says:",
+      "zh": "片子一开始镜头对着我弟弟，他说："
+    },
+    {
+      "id": 171,
+      "start_sec": 1246,
+      "speaker": "Evan Stein",
+      "en": "Hello, ladies and gentlemen.",
+      "zh": "大家好，女士们先生们。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1249,
+      "speaker": "Young Darren Stein",
+      "en": "Stop. Stop.",
+      "zh": "停。停。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1253,
+      "speaker": "Darren Stein",
+      "en": "And first of all, Evan couldn't get his line right, so that took seven or eight times, which was incredibly frustrating to me. Because I was very serious about these things.",
+      "zh": "首先，Evan 老是念不对词，所以光这一句就拍了七八遍，这让我极其抓狂。因为我对拍戏这事特别较真。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1259,
+      "speaker": "Evan Stein",
+      "en": "Hello, ladies and gentlemen. This-- I forgot.",
+      "zh": "大家好，女士们先生们。这是——我忘了。"
+    },
+    {
+      "id": 175,
+      "start_sec": 1267,
+      "speaker": "Darren Stein",
+      "en": "I was so frustrated.",
+      "zh": "我当时真是崩溃了。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1267,
+      "speaker": "Young Darren Stein",
+      "en": "Forget it. Stop it.",
+      "zh": "算了。别拍了。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1268,
+      "speaker": "Justin Satinover",
+      "en": "Now say it, Evan.",
+      "zh": "快说呀，Evan。"
+    },
+    {
+      "id": 178,
+      "start_sec": 1269,
+      "speaker": "Young Darren Stein",
+      "en": "No. I don't want this, daddy.",
+      "zh": "不。我不想拍这个了，爸爸。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1280,
+      "speaker": "Evan Stein",
+      "en": "Hello, everybody. This is Crazy News. And now weather.",
+      "zh": "大家好。这里是《Crazy News》。下面播报天气。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1281,
+      "speaker": "Darren Stein",
+      "en": "And then it goes to me. And finally, I'm thrilled because I get to talk.",
+      "zh": "然后镜头切到我。终于轮到我了，我兴奋得不行，因为我终于可以开口说话了。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1286,
+      "speaker": "Young Darren Stein",
+      "en": "Hello, my name is Darren Stein from Crazy News. Now, in Arizona, it is so cold, it is snowing. Can you believe that? It's hot in Arizona.",
+      "zh": "大家好，我是《Crazy News》的 Darren Stein。现在，亚利桑那州冷得不得了，都在下雪了。你们敢信吗？亚利桑那州平时可是很热的。"
+    },
+    {
+      "id": 182,
+      "start_sec": 1297,
+      "speaker": "Darren Stein",
+      "en": "So I was going on and on And I was saying this and that, and then the camera drifts away from me to this girl, Lisa. And she's sort of staring at the camera, looking at herself on TV, happy in that moment to have it on her.",
+      "zh": "于是我就在那儿滔滔不绝地说着这个说着那个，然后镜头就从我身上移到了 Lisa 那个小女孩身上。她就那么盯着镜头，看着电视屏幕里的自己，那一刻镜头对着她，她可开心了。"
+    },
+    {
+      "id": 183,
+      "start_sec": 1310,
+      "speaker": "Darren Stein",
+      "en": "And I just flipped out because it wasn't the way I had planned it.",
+      "zh": "我当时直接就炸了，因为这跟我原本计划的不一样。"
+    },
+    {
+      "id": 184,
+      "start_sec": 1316,
+      "speaker": "Young Darren Stein",
+      "en": "I'm not doing it. Forget it, God dang it.",
+      "zh": "我不拍了。算了，该死的。"
+    },
+    {
+      "id": 185,
+      "start_sec": 1320,
+      "speaker": "Justin Satinover",
+      "en": "Come on.",
+      "zh": "别这样嘛。"
+    },
+    {
+      "id": 186,
+      "start_sec": 1320,
+      "speaker": "Lisa Satinover",
+      "en": "Do it over.",
+      "zh": "重拍一遍嘛。"
+    },
+    {
+      "id": 187,
+      "start_sec": 1323,
+      "speaker": "Young Darren Stein",
+      "en": "No.",
+      "zh": "不要。"
+    },
+    {
+      "id": 188,
+      "start_sec": 1323,
+      "speaker": "Darren Stein",
+      "en": "I should have said the weather and the camera stayed on me for my whole spiel. And then I would have announced either Lisa or Justin, and the camera would have gone to them. And Justin would do sports, and Lisa would do entertainment, like a real newscast.",
+      "zh": "本来应该是我在那儿播报天气，镜头一直对着我，直到我把整段词说完。然后我会介绍 Lisa 或者 Justin 出场，镜头再切到他们身上。Justin 负责播体育，Lisa 负责播娱乐，就像真正的新闻联播那样。"
+    },
+    {
+      "id": 189,
+      "start_sec": 1335,
+      "speaker": "Ira Glass",
+      "en": "When you watch this as an adult, whose side are you on? Because I have to say, everybody else in the room is just trying to have fun, and there you are, baby Cecil B. DeMille.",
+      "zh": "你成年后再看这段录像，你会站在哪一边？因为我得说，屋里其他所有人只是想玩得开心，而你呢，就像个小号 Cecil B. DeMille。"
+    },
+    {
+      "id": 190,
+      "start_sec": 1346,
+      "speaker": "Darren Stein",
+      "en": "I feel bad for my parents, more than anything. And the other kids. A little embarrassing too.",
+      "zh": "我最同情我爸妈，还有其他小朋友。现在看起来也有点尴尬。"
+    },
+    {
+      "id": 191,
+      "start_sec": 1353,
+      "speaker": "Ira Glass",
+      "en": "So at some point, you actually get your hands on the movie camera, when you're 10 or 11. And you start filming all the time, right?",
+      "zh": "所以到了某个时候，你十岁还是十一岁的时候，你终于亲手摸到了摄像机。然后就开始天天拍了，对吧？"
+    },
+    {
+      "id": 192,
+      "start_sec": 1359,
+      "speaker": "Darren Stein",
+      "en": "Yeah, just filming stuff. When my parents would go out, we were trapped on this cul-de-sac in the hills of Encino. So we were sort of shipwrecked up there.",
+      "zh": "对，就是瞎拍各种东西。我爸妈出门的时候，我们就被困在恩西诺山上的那条死胡同里。我们就像是流落荒岛一样。"
+    },
+    {
+      "id": 193,
+      "start_sec": 1367,
+      "speaker": "Darren Stein",
+      "en": "And we had nothing else to do. It was sort of like, what do we do now? Let's make a movie.",
+      "zh": "我们也没别的事可干。大家就说，现在干嘛呀？咱们来拍电影吧。"
+    },
+    {
+      "id": 194,
+      "start_sec": 1373,
+      "speaker": "Darren Stein",
+      "en": "Mark Entous's backyard was this big, verdant, green lawn. And we'd go back there for the jungle films or for the adventure, Indiana Jones -type movies. Michael's house-- or in front of it, there was this canyon that was really dry.",
+      "zh": "Mark Entous 家的后院有一大片郁郁葱葱的绿草坪。我们就去那儿拍丛林片，或者拍那种《Indiana Jones》式的冒险片。Michael 家——或者说他家门前，有一条特别干涸的峡谷。"
+    },
+    {
+      "id": 195,
+      "start_sec": 1387,
+      "speaker": "Darren Stein",
+      "en": "So we'd use that for the Vietnam movies.",
+      "zh": "所以我们就用那儿来拍越战片。"
+    },
+    {
+      "id": 196,
+      "start_sec": 1389,
+      "speaker": "Male Child 1",
+      "en": "Hold your breath, guys. It's a mine.",
+      "zh": "屏住呼吸，伙计们。是地雷。"
+    },
+    {
+      "id": 197,
+      "start_sec": 1393,
+      "speaker": "Male Child 2",
+      "en": "Oh, my God.",
+      "zh": "哦，我的天哪。"
+    },
+    {
+      "id": 198,
+      "start_sec": 1395,
+      "speaker": "Ira Glass",
+      "en": "They did a Holocaust film when he was 11. They did a film about the day after a nuclear war. In these early films, the high concepts were just excuses so that the main characters can run around and try to kill each other.",
+      "zh": "他11岁的时候，他们还拍了一部大屠杀题材的电影。他们还拍了一部关于核战争爆发后第二天的电影。在这些早期的影片里，宏大的设定只不过是个借口，好让主角们满场跑来跑去、互相残杀。"
+    },
+    {
+      "id": 199,
+      "start_sec": 1405,
+      "speaker": "Ira Glass",
+      "en": "There are a lot of gratuitous ninja moves. There's the prerequisite ketchup-as-gore. Because Darren was three years older than anybody on the street, it was easy for him to call the shots.",
+      "zh": "片子里有大量毫无来由的忍者动作。还有必不可少的番茄酱假血。因为 Darren 比街上其他孩子都大三岁，所以他很容易就能发号施令。"
+    },
+    {
+      "id": 200,
+      "start_sec": 1415,
+      "speaker": "Adam Schell",
+      "en": "Darren always seemed very powerful.",
+      "zh": "Darren 总是显得特别有权力。"
+    },
+    {
+      "id": 201,
+      "start_sec": 1419,
+      "speaker": "Ira Glass",
+      "en": "This is Adam Schell, who lived on the cul-de-sac and appears in lots of the movies.",
+      "zh": "这是 Adam Schell，他就住在那条死胡同里，出演了很多部这样的电影。"
+    },
+    {
+      "id": 202,
+      "start_sec": 1422,
+      "speaker": "Adam Schell",
+      "en": "Darren was always the one that everybody looked up to. Basically, whatever Darren said, went.",
+      "zh": "Darren 一直是大家都仰望的那个人。基本上，Darren 说什么就是什么。"
+    },
+    {
+      "id": 203,
+      "start_sec": 1427,
+      "speaker": "Young Darren Stein",
+      "en": "Action. Camera rolling. Cut.",
+      "zh": "开拍。摄影机转动。咔。"
+    },
+    {
+      "id": 204,
+      "start_sec": 1434,
+      "speaker": "Ira Glass",
+      "en": "And what would it mean to be in one of these films? What would it mean to get a big part in one of these films?",
+      "zh": "那能出演这些电影里的一个角色意味着什么？在其中一部电影里拿到一个大角色又意味着什么？"
+    },
+    {
+      "id": 205,
+      "start_sec": 1439,
+      "speaker": "Adam Schell",
+      "en": "To me, it was the world. To me, it meant everything. It was the most exciting, the most cool thing that we did as kids.",
+      "zh": "对我来说，那就是全世界。对我来说，它意味着一切。那是我们小时候做过的最刺激、最酷的事情。"
+    },
+    {
+      "id": 206,
+      "start_sec": 1448,
+      "speaker": "Ira Glass",
+      "en": "And would kids vie for parts in the films?",
+      "zh": "孩子们会为了电影里的角色明争暗斗吗？"
+    },
+    {
+      "id": 207,
+      "start_sec": 1451,
+      "speaker": "Darren Stein",
+      "en": "Totally. I would actually offer the part to one kid, and then decide I didn't want him anymore, offer it to somebody else, and create little dramas behind the scenes.",
+      "zh": "完全会。我甚至会把角色给一个小孩，然后又决定不要他了，再把角色给别人，在幕后制造各种小抓马。"
+    },
+    {
+      "id": 208,
+      "start_sec": 1460,
+      "speaker": "Adam Schell",
+      "en": "As we got older, I think when Darren was in high school and he made a couple of films through his high school drama program, there was more of an auditioning process. The first film he made there was Song From Below . I remember auditioning for that.",
+      "zh": "随着我们长大，我想是 Darren 上高中的时候，他通过高中戏剧社拍了几部电影，那时候就更像有试镜流程了。他在那儿拍的第一部电影叫《Song From Below》。我记得我去试镜了。"
+    },
+    {
+      "id": 209,
+      "start_sec": 1475,
+      "speaker": "Adam Schell",
+      "en": "And I remember Darren giving me the part for that film. And I remember I just felt so cool. And then I remember when he took it away from me, and he gave it to Michael.",
+      "zh": "我记得 Darren 把那部戏的角色给了我。我记得我当时觉得自己酷毙了。然后我记得他把角色从我手里拿走了，给了 Michael。"
+    },
+    {
+      "id": 210,
+      "start_sec": 1488,
+      "speaker": "Adam Schell",
+      "en": "And I don't remember what his reasoning for it was. In fact, I think he didn't have a specific reasoning. I think he was just like, oh, I'm just going to take it away from you and give it to Michael because I can.",
+      "zh": "我不记得他当时给出的理由是什么了。事实上，我觉得他根本没有什么具体的理由。我觉得他就是那种，哦，我就是想把角色从你这儿拿走给 Michael，因为我说了算。"
+    },
+    {
+      "id": 211,
+      "start_sec": 1500,
+      "speaker": "Adam Schell",
+      "en": "And I remember going home and sitting on my bed and crying. It was just utter, crushing defeat.",
+      "zh": "我记得我回到家，坐在床上大哭了一场。那简直是彻底的、毁灭性的打击。"
+    },
+    {
+      "id": 212,
+      "start_sec": 1508,
+      "speaker": "Ira Glass",
+      "en": "You know what it's like, though? It's like, a little kid decides to become a director. And then, not only do they have films to show for it, but their personality becomes like a movie director gone power crazy.",
+      "zh": "不过你知道这像什么吗？就像是一个小孩决定要当导演。然后，他们不仅拍出了电影作品，连他们的性格也变得像一个权欲熏心的电影导演。"
+    },
+    {
+      "id": 213,
+      "start_sec": 1523,
+      "speaker": "Adam Schell",
+      "en": "Yeah. Yeah, absolutely. And it was a total miniature Hollywood.",
+      "zh": "对。对，绝对是这样。那完全就是一个微缩版的好莱坞。"
+    },
+    {
+      "id": 214,
+      "start_sec": 1528,
+      "speaker": "Adam Schell",
+      "en": "That's what it was like on our street. And Darren loved that power, and he maintained it the entire time. And he had the power to make you a star, and he had the power to crush you.",
+      "zh": "我们那条街上就是那样。Darren 特别享受那种权力，而且他自始至终都牢牢握着这种权力。他有权力把你捧成明星，也有权力把你彻底毁掉。"
+    },
+    {
+      "id": 215,
+      "start_sec": 1539,
+      "speaker": "Adam Schell",
+      "en": "And the fact that we wanted it so bad, as well--",
+      "zh": "而且我们自己也那么渴望得到那个机会——"
+    },
+    {
+      "id": 216,
+      "start_sec": 1542,
+      "speaker": "Ira Glass",
+      "en": "--is also so like the real Hollywood.",
+      "zh": "——这也太像真正的好莱坞了。"
+    },
+    {
+      "id": 217,
+      "start_sec": 1545,
+      "speaker": "Adam Schell",
+      "en": "Exactly. It's just like the real Hollywood.",
+      "zh": "没错。简直跟真正的好莱坞一模一样。"
+    },
+    {
+      "id": 218,
+      "start_sec": 1548,
+      "speaker": "Ira Glass",
+      "en": "When you look back on that, do you feel a little embarrassed?",
+      "zh": "你现在回头看那段日子，会觉得有点不好意思吗？"
+    },
+    {
+      "id": 219,
+      "start_sec": 1549,
+      "speaker": "Darren Stein",
+      "en": "I feel totally embarrassed about that. It was just, I guess, my way of controlling the situation and having fun. And kids are cruel. It was part of that power thing.",
+      "zh": "我对此感到非常不好意思。我猜，那只是我掌控局面、寻开心的方式。而且小孩子是很残忍的。那也是那种权力游戏的一部分。"
+    },
+    {
+      "id": 220,
+      "start_sec": 1560,
+      "speaker": "Adam Schell",
+      "en": "As soon as that camera came out, everybody just crumbled in front of it and did whatever Darren behind the camera ordered us to do. There's some really intense videos that we made as kids.",
+      "zh": "只要那台摄像机一拿出来，大家在镜头前就全都溃不成军，Darren 在摄像机后面下什么命令，我们就做什么。我们小时候拍过一些特别猛的视频。"
+    },
+    {
+      "id": 221,
+      "start_sec": 1574,
+      "speaker": "Ira Glass",
+      "en": "What are you thinking about?",
+      "zh": "你想到的是哪几部？"
+    },
+    {
+      "id": 222,
+      "start_sec": 1576,
+      "speaker": "Adam Schell",
+      "en": "Well, I mean, I think there's some-- like the Gay as a Whistle film, for example, where Darren puts Allen, who is now openly gay, but at the time, Allen probably knew somewhere in his head, but he wasn't admitting it to the world.",
+      "zh": "嗯，我是说，有一些——比如《Gay as a Whistle》那部片子，Darren 让 Allen 出演，Allen 现在已经公开出柜了，但在当时，Allen 心里大概隐约知道，但他还没有向全世界承认。"
+    },
+    {
+      "id": 223,
+      "start_sec": 1592,
+      "speaker": "Adam Schell",
+      "en": "And Darren sees this thing in Allen, and maybe it's because they had some sort of underlying communication between the two of them. But he takes that, and he makes a movie about it, and he exploits this thing about Allen that he didn't want anybody in the world to know.",
+      "zh": "而 Darren 在 Allen 身上看出了这一点，也许是因为他们俩之间某种心照不宣的交流。但他抓住了这一点，以此拍了一部电影，并且利用了 Allen 当时最不想让全世界知道的秘密。"
+    },
+    {
+      "id": 224,
+      "start_sec": 1609,
+      "speaker": "Darren Stein",
+      "en": "I think I was 12 years old when I made that film. Gay as a Whistle is about a gay guy who has a coin in this little jewelry case. And when he shows you the coin, you turn gay basically.",
+      "zh": "我拍那部片子的时候大概12岁。《Gay as a Whistle》讲的是一个男同性恋，他有个小首饰盒，里面装着一枚硬币。只要他给你看那枚硬币，你基本上就会变成同性恋。"
+    },
+    {
+      "id": 225,
+      "start_sec": 1624,
+      "speaker": "Darren Stein",
+      "en": "And this is back in the '80s when aerobics was big, and so our moms all wore leotards. And I thought, how cool would it be to put Allen in a leotard?",
+      "zh": "那是在80年代，当时有氧运动特别流行，所以我们的妈妈们都穿紧身连体衣。我就想，让 Allen 穿上一件连体衣岂不是很酷？"
+    },
+    {
+      "id": 226,
+      "start_sec": 1630,
+      "speaker": "Ira Glass",
+      "en": "Right. So he's wearing this leotard with lip marks all over it.",
+      "zh": "对，所以他穿着一件印满唇印的紧身连体衣。"
+    },
+    {
+      "id": 227,
+      "start_sec": 1633,
+      "speaker": "Darren Stein",
+      "en": "Exactly. And the film starts out with him sitting in a rocking chair, looking very gay, rocking back and forth. And the camera is right on him.",
+      "zh": "没错。电影一开场，他就坐在摇椅上，看起来特别娘，前后摇晃着。镜头就正对着他。"
+    },
+    {
+      "id": 228,
+      "start_sec": 1640,
+      "speaker": "Darren Stein",
+      "en": "And he turns in to the camera and goes, \"Hi, my name is Ramon. And I've got a little secret for you. I'm as gay as a whistle.\"",
+      "zh": "然后他转向镜头说道：“嗨，我叫 Ramon。我有个小秘密要告诉你。我是个彻头彻尾的同性恋。”"
+    },
+    {
+      "id": 229,
+      "start_sec": 1645,
+      "speaker": "Allen",
+      "en": "Hi, my name is Ramon. And I've got a little secret for you. I'm as gay as a whistle.",
+      "zh": "嗨，我叫 Ramon。我有个小秘密要告诉你。我是个彻头彻尾的同性恋。"
+    },
+    {
+      "id": 230,
+      "start_sec": 1652,
+      "speaker": "Allen",
+      "en": "I've got this coin here that will make anyone gay when they look at it. Here comes the football team.",
+      "zh": "我手里有枚硬币，谁看一眼就会变成同性恋。橄榄球队来了。"
+    },
+    {
+      "id": 231,
+      "start_sec": 1656,
+      "speaker": "Male Child 3",
+      "en": "Hey, great scrimmage, wasn't that?",
+      "zh": "嘿，刚才那场对抗赛太棒了，是不是？"
+    },
+    {
+      "id": 232,
+      "start_sec": 1661,
+      "speaker": "Darren Stein",
+      "en": "And basically, we have the football team coming up, and the baseball coach coming up. And at first, they see the gay guy, and they're like, ew, it's the gay guy. Let's beat him up.",
+      "zh": "基本上就是，我们让橄榄球队和棒球教练走过来。一开始，他们看到那个同性恋，就说，咦，是那个死同性恋。咱们揍他一顿。"
+    },
+    {
+      "id": 233,
+      "start_sec": 1669,
+      "speaker": "Darren Stein",
+      "en": "And then he opens the coin. And they're like, \"Ooh, I'm gay.\"",
+      "zh": "然后他打开盒子亮出硬币。他们就变成：“哦，我是同性恋啦。”"
+    },
+    {
+      "id": 234,
+      "start_sec": 1670,
+      "speaker": "Male Child 3",
+      "en": "Oh, it's the gay guy. Shouldn't we beat him up?",
+      "zh": "哦，是那个死同性恋。我们是不是该揍他一顿？"
+    },
+    {
+      "id": 235,
+      "start_sec": 1671,
+      "speaker": "Male Child 4",
+      "en": "Yeah, come on.",
+      "zh": "对，走。"
+    },
+    {
+      "id": 236,
+      "start_sec": 1671,
+      "speaker": "Allen",
+      "en": "Wait. Look at my coin.",
+      "zh": "等等。看看我的硬币。"
+    },
+    {
+      "id": 237,
+      "start_sec": 1676,
+      "speaker": "Male Child 3",
+      "en": "Oh my God. Roses, bouquets, flowers. Oh, my God. Roses.",
+      "zh": "哦我的天哪。玫瑰花，花束，鲜花。哦，我的天哪。玫瑰花。"
+    },
+    {
+      "id": 238,
+      "start_sec": 1684,
+      "speaker": "Ira Glass",
+      "en": "One of the things I think is so funny about Gay as a Whistle is that as soon as the boys are turned into gay, the way that they express it is that they yell the words, \"Roses.\"",
+      "zh": "我觉得《Gay as a Whistle》里特别搞笑的一点是，那些男孩一变成同性恋，他们表达的方式就是大喊：“玫瑰花。”"
+    },
+    {
+      "id": 239,
+      "start_sec": 1692,
+      "speaker": "Darren Stein",
+      "en": "Gay is about roses, for some reason.",
+      "zh": "不知怎么的，同性恋就跟玫瑰花挂上钩了。"
+    },
+    {
+      "id": 240,
+      "start_sec": 1698,
+      "speaker": "Ira Glass",
+      "en": "And did you feel like the film was about you? Or was it even that conscious?",
+      "zh": "那你当时觉得这部电影是在拍你自己吗？还是说你当时根本没意识到？"
+    },
+    {
+      "id": 241,
+      "start_sec": 1703,
+      "speaker": "Darren Stein",
+      "en": "It was not that conscious.",
+      "zh": "当时并没有那么明确的意识。"
+    },
+    {
+      "id": 242,
+      "start_sec": 1705,
+      "speaker": "Ira Glass",
+      "en": "Did you think of yourself as gay back then?",
+      "zh": "你那时候觉得自己是同性恋吗？"
+    },
+    {
+      "id": 243,
+      "start_sec": 1708,
+      "speaker": "Darren Stein",
+      "en": "No, I wouldn't admit that I was. But I think I knew I was. But I would never, ever admit it to anyone.",
+      "zh": "不，我不会承认自己是。但我想我心里是知道的。但我绝对、绝对不会向任何人承认。"
+    },
+    {
+      "id": 244,
+      "start_sec": 1714,
+      "speaker": "Male Child 5",
+      "en": "Is this the end of the world? What would happen if this happened to the president? Will the world turn out gay? Stay tuned next week when Darren Stein Productions present:",
+      "zh": "这就是世界末日吗？如果这事发生在总统身上会怎样？全世界都会变成同性恋吗？下周请继续收看 Darren Stein 制片公司出品的："
+    },
+    {
+      "id": 245,
+      "start_sec": 1724,
+      "speaker": "Children",
+      "en": "Gay as a Whistle.",
+      "zh": "《Gay as a Whistle》。"
+    },
+    {
+      "id": 246,
+      "start_sec": 1727,
+      "speaker": "Ira Glass",
+      "en": "What weird about it is that it's simultaneously gay-loving and homophobic at the same time.",
+      "zh": "奇怪的是，这部片子同时既热爱同性恋，又充满恐同情绪。"
+    },
+    {
+      "id": 247,
+      "start_sec": 1735,
+      "speaker": "Darren Stein",
+      "en": "Well, because that's how kids are. I think that's how young gay kids are because you love yourself, but you hate yourself at the same time. What better way not to be gay than to make fun of them and to demonize them?",
+      "zh": "嗯，因为小孩子就是这样的。我觉得年轻的同性恋小孩就是这样，因为你既爱自己，同时又恨自己。还有什么比嘲笑他们、妖魔化他们更能证明自己不是同性恋呢？"
+    },
+    {
+      "id": 248,
+      "start_sec": 1748,
+      "speaker": "Adam Schell",
+      "en": "I remember-- it's actually funny. If you watch it, at the very end, Evan and I come up. We're on the football team.",
+      "zh": "我记得——这其实挺好笑的。如果你看那部片子，在最结尾的地方，Evan 和我上场了。我们是橄榄球队的。"
+    },
+    {
+      "id": 249,
+      "start_sec": 1756,
+      "speaker": "Adam Schell",
+      "en": "And Allen turns us gay with the thing, and then we skip off together. And I remember you see me grab Evan and hug him. And I remember everybody else teasing me about that constantly, being like, oh, you must be gay because look what you did there. Look what you did.",
+      "zh": "然后 Allen 用那个东西把我们变成了同性恋，接着我们就一起蹦蹦跳跳地走了。我记得你会看到我一把抱住 Evan。我记得其他所有人都一直拿这件事取笑我，说什么，哦，你肯定是个同性恋，你看你在片子里干了什么。看你干的好事。"
+    },
+    {
+      "id": 250,
+      "start_sec": 1772,
+      "speaker": "Adam Schell",
+      "en": "And to me, I was like, I'm playing the part. That's what I was supposed to do.",
+      "zh": "而对我来说，我觉得，我只是在演戏啊。剧本就是这么要求我演的。"
+    },
+    {
+      "id": 251,
+      "start_sec": 1776,
+      "speaker": "Ira Glass",
+      "en": "I am an actor.",
+      "zh": "我是一名演员。"
+    },
+    {
+      "id": 252,
+      "start_sec": 1778,
+      "speaker": "Adam Schell",
+      "en": "Exactly. I'm an actor. I'm playing the part.",
+      "zh": "没错。我是一名演员。我只是在演好那个角色。"
+    },
+    {
+      "id": 253,
+      "start_sec": 1780,
+      "speaker": "Adam Schell",
+      "en": "I'm getting into this role. And I don't think there was ever a moment when somebody wasn't being picked on, whether it was Michael, me, Evan, Mark.",
+      "zh": "我只是入戏了。而且我觉得，当时几乎没有一刻是没有人在被欺负的，不是 Michael，就是我、Evan 或者 Mark。"
+    },
+    {
+      "id": 254,
+      "start_sec": 1791,
+      "speaker": "Ira Glass",
+      "en": "I noticed you don't list Darren in that little list.",
+      "zh": "我注意到你那个小名单里没有列出 Darren。"
+    },
+    {
+      "id": 255,
+      "start_sec": 1794,
+      "speaker": "Adam Schell",
+      "en": "Darren was never picked on. Darren was always the one doing the picking. Because if he started picking on somebody else, then he was safe.",
+      "zh": "Darren 从来没被欺负过。Darren 永远是那个欺负别人的人。因为只要他开始欺负别人，他自己就是安全的。"
+    },
+    {
+      "id": 256,
+      "start_sec": 1802,
+      "speaker": "Ira Glass",
+      "en": "You also made a musical called I Have No Friends .",
+      "zh": "你还拍了一部叫《I Have No Friends》的音乐剧。"
+    },
+    {
+      "id": 257,
+      "start_sec": 1807,
+      "speaker": "Darren Stein",
+      "en": "Yeah. I went to an all boys junior high/high school. And these kids just did not know what to make of me. And I got made fun of a lot.",
+      "zh": "对。我上的是男校，初中和高中都是。那些男孩完全不知道该怎么看待我。我经常被嘲笑。"
+    },
+    {
+      "id": 258,
+      "start_sec": 1816,
+      "speaker": "Ira Glass",
+      "en": "And you had no friends?",
+      "zh": "然后你一个朋友都没有？"
+    },
+    {
+      "id": 259,
+      "start_sec": 1818,
+      "speaker": "Darren Stein",
+      "en": "You have to understand something. When I was in sixth grade at this public school, I was president of my class. I was just used to being really loved by people and popular. And so suddenly, I wasn't anymore.",
+      "zh": "你得明白一件事。我在那所公立小学上六年级的时候，我是班长。我已经习惯了被大家喜爱、特别受欢迎的感觉。结果突然之间，我不再受欢迎了。"
+    },
+    {
+      "id": 260,
+      "start_sec": 1829,
+      "speaker": "Ira Glass",
+      "en": "Right, and everybody hit adolescence. And you're the gay-seeming kid.",
+      "zh": "对，大家都到了青春期。而你是那个看起来像同性恋的小孩。"
+    },
+    {
+      "id": 261,
+      "start_sec": 1832,
+      "speaker": "Darren Stein",
+      "en": "Yeah, and I was completely gay and awkward and chunky and acne, and it was the whole-- and so the street was completely my escape from that all. It was my insulated world where I called the shots. But I Have No Friends was never consciously about me when I made that.",
+      "zh": "对，而且我完全就是个同性恋，又笨拙，又胖乎乎的，还长满青春痘，各种问题全占了——所以那条街完全成了我逃避这一切的避风港。那是我与世隔绝的小世界，在那里我说了算。不过我拍《I Have No Friends》的时候，意识里从来没觉得是在拍我自己。"
+    },
+    {
+      "id": 262,
+      "start_sec": 1852,
+      "speaker": "Male Child 6",
+      "en": "I have no friends. Every day at school I sit alone at lunch. I have no friends.",
+      "zh": "我没有朋友。每天在学校吃午饭我都一个人坐。我没有朋友。"
+    },
+    {
+      "id": 263,
+      "start_sec": 1862,
+      "speaker": "Adam Schell",
+      "en": "Darren didn't have friends. I think, as long as I can remember, Darren maybe had three or four friends throughout most of high school and junior high.",
+      "zh": "Darren 确实没什么朋友。我想，从我记事起，Darren 在整个初中和高中期间大概也就只有三四个朋友。"
+    },
+    {
+      "id": 264,
+      "start_sec": 1872,
+      "speaker": "Ira Glass",
+      "en": "Outside the group, you mean.",
+      "zh": "你是指你们这个小圈子之外的吧。"
+    },
+    {
+      "id": 265,
+      "start_sec": 1874,
+      "speaker": "Adam Schell",
+      "en": "Yeah, outside the group.",
+      "zh": "对，小圈子之外的。"
+    },
+    {
+      "id": 266,
+      "start_sec": 1874,
+      "speaker": "Male Child 6",
+      "en": "I have no friends. I have no friends.",
+      "zh": "我没有朋友。我没有朋友。"
+    },
+    {
+      "id": 267,
+      "start_sec": 1882,
+      "speaker": "Ira Glass",
+      "en": "You've, as an adult, made two feature films, one called Jawbreaker, one called Sparkler. Did you feel that you had more freedom to express yourself when you were 11 and 12 making movies?",
+      "zh": "你成年后拍了两部剧情长片，一部叫《Jawbreaker》，一部叫《Sparkler》。你觉得你在十一二岁拍电影的时候，表达自我的自由度是不是更大？"
+    },
+    {
+      "id": 268,
+      "start_sec": 1896,
+      "speaker": "Darren Stein",
+      "en": "Unquestionably. When you're a kid, it comes straight from your id onto the film.",
+      "zh": "毫无疑问。当你还是个孩子的时候，你的创作是直接从本我里流淌出来，印在胶片上的。"
+    },
+    {
+      "id": 269,
+      "start_sec": 1905,
+      "speaker": "Ira Glass",
+      "en": "Darren Stein and Adam Schell have collected their own movies and created a documentary about them called Put the Camera On Me . It's available on DVD.",
+      "zh": "Darren Stein 和 Adam Schell 收集了他们自己的这些电影，并制作了一部关于它们的纪录片，名叫《Put the Camera On Me》。目前已发行 DVD。"
+    },
+    {
+      "id": 270,
+      "start_sec": 1912,
+      "speaker": "Ira Glass",
+      "en": "Coming up, when America just leaves the camera running, what does it see? And a Hollywood teen movie plot comes to a home movie. That's in a minute from Chicago Public Radio and Public Radio International when our program continues.",
+      "zh": "接下来，当美国人就这么把摄像机开着，镜头会拍到什么？还有，好莱坞青春片的情节是如何走进家庭录像的。稍后为您呈现，这里是 Chicago Public Radio 和 Public Radio International，节目马上继续。"
+    },
+    {
+      "id": 271,
+      "start_sec": 1929,
+      "speaker": "Ira Glass",
+      "en": "It's This American Life. I'm Ira Glass. Each week on our program, of course, we choose some theme and bring you a variety of different kinds of stories on that theme.",
+      "zh": "这里是《This American Life》。我是 Ira Glass。当然，每周我们的节目都会选定一个主题，围绕这个主题为您带来各种不同类型的新闻故事。"
+    },
+    {
+      "id": 272,
+      "start_sec": 1936,
+      "speaker": "Ira Glass",
+      "en": "Today's program, home movies and the stories they tell, intentionally and unintentionally. We've arrived at Act Three of our program.",
+      "zh": "今天节目的主题是家庭录像以及它们有意无意间讲述的故事。现在我们来到了节目的 Act Three。"
+    },
+    {
+      "id": 273,
+      "start_sec": 1944,
+      "speaker": "Ira Glass",
+      "en": "Back when home movies were actually movies, real movies on real film, they were expensive to make. The cameras were hard to use. You actually had to know how to work a camera pretty well.",
+      "zh": "过去家庭电影还真是“电影”的时候——用真胶片拍的真电影——拍起来成本很高。摄影机很难操作。你得真懂怎么摆弄摄影机才行。"
+    },
+    {
+      "id": 274,
+      "start_sec": 1953,
+      "speaker": "Ira Glass",
+      "en": "You'd run out of film in just three minutes. So most people really did restrict themselves to filming celebrations, babies, and vacations. But now that video cameras and videotape are so cheap, relatively speaking, people just leave the camera running for hours.",
+      "zh": "短短三分钟胶片就会拍完。所以大多数人确实只拍庆典、婴儿和度假。但现在摄像机和录像带相对来说太便宜了，人们就这么把摄像机开着，一拍就是好几个小时。"
+    },
+    {
+      "id": 275,
+      "start_sec": 1966,
+      "speaker": "Ira Glass",
+      "en": "And nobody knows this better than the producers of America's Funniest Home Videos, which has an archive of half a million video clips.",
+      "zh": "没有人比《America's Funniest Home Videos》的制作人们更了解这一点了，这档节目拥有多达50万条视频片段的档案库。"
+    },
+    {
+      "id": 276,
+      "start_sec": 1974,
+      "speaker": "Ira Glass",
+      "en": "Todd Thicke is the co-executive producer of the show. Trace Beaulieu and Mike Palleschi have been writers on the program. They each watch hundreds of home video clips each week.",
+      "zh": "Todd Thicke 是这档节目的联合执行制片人。Trace Beaulieu 和 Mike Palleschi 曾担任该节目的编剧。他们每周每人要看几百条家庭录像片段。"
+    },
+    {
+      "id": 277,
+      "start_sec": 1983,
+      "speaker": "Ira Glass",
+      "en": "They say that they have seen video where people just set up a tripod and film themselves watching TV. They have no idea why.",
+      "zh": "他们说，他们见过有人架起三脚架，拍自己看电视的样子。他们完全搞不懂为什么。"
+    },
+    {
+      "id": 278,
+      "start_sec": 1991,
+      "speaker": "Todd Thicke",
+      "en": "A lot of kids on stage.",
+      "zh": "还有很多小孩在舞台上的录像。"
+    },
+    {
+      "id": 279,
+      "start_sec": 1992,
+      "speaker": "Mike Palleschi",
+      "en": "People golfing because they want to get their swing down. So that's why we have a million people losing their drivers. And we also see a Little League baseball game. We get a lot of the kid walking off the field saying, I gotta go pee, Mommy, and stuff like that.",
+      "zh": "有人打高尔夫球，因为他们想把挥杆动作练标准。所以我们有无数人把球杆甩飞的视频。我们还会看到少年棒球联盟的比赛。经常有小孩走下球场说，妈妈，我要尿尿，诸如此类的。"
+    },
+    {
+      "id": 280,
+      "start_sec": 2008,
+      "speaker": "Todd Thicke",
+      "en": "Then kids sleeping on toilets. Parents universally think their child sleeping on the toilet is funny.",
+      "zh": "还有小孩在马桶上睡着的。全天下的父母都觉得自己孩子在马桶上睡着特别搞笑。"
+    },
+    {
+      "id": 281,
+      "start_sec": 2013,
+      "speaker": "Ira Glass",
+      "en": "And when somebody has a video of, for example-- I've seen videos on the show of somebody trying to change a lightbulb and then a mishap happening. How do you explain the fact that they're filming the changing of a light bulb?",
+      "zh": "那当有人寄来一段视频，比如说——我在节目里见过有人想换灯泡然后出意外的视频。你怎么解释他们居然连换灯泡都要拍下来？"
+    },
+    {
+      "id": 282,
+      "start_sec": 2026,
+      "speaker": "Todd Thicke",
+      "en": "They don't lead very interesting lives? That's a highlight? Trace, why did they tape themselves changing a lightbulb?",
+      "zh": "因为他们生活太无聊了吧？换灯泡就算高光时刻了？Trace，你说他们干嘛拍自己换灯泡？"
+    },
+    {
+      "id": 283,
+      "start_sec": 2036,
+      "speaker": "Trace Beaulieu",
+      "en": "Because they don't have kids and their cat is boring.",
+      "zh": "因为他们没孩子，而且他们家的猫也很无聊。"
+    },
+    {
+      "id": 284,
+      "start_sec": 2038,
+      "speaker": "Todd Thicke",
+      "en": "And they got a camera.",
+      "zh": "而且他们刚好有台摄像机。"
+    },
+    {
+      "id": 285,
+      "start_sec": 2039,
+      "speaker": "Ira Glass",
+      "en": "And is it your impression that there are a lot of people out there filming all the time?",
+      "zh": "所以你们的感觉是，外面有很多人整天都在拍吗？"
+    },
+    {
+      "id": 286,
+      "start_sec": 2045,
+      "speaker": "Todd Thicke",
+      "en": "I think that that is fairly prevalent out there. I think if people have cameras, they're shooting stuff. We sometimes say, what are they shooting here? What did they have the camera set up for?",
+      "zh": "我觉得这在外面相当普遍。我觉得只要人们手里有摄像机，他们就会拍个不停。我们有时候会说，他们这拍的是啥呀？他们架着摄像机到底想拍什么？"
+    },
+    {
+      "id": 287,
+      "start_sec": 2054,
+      "speaker": "Trace Beaulieu",
+      "en": "Sometimes we've seen people videotaping their sheetrocking. It's like, why are they taping this? And then someone will fall through a ceiling.",
+      "zh": "有时候我们还会看到有人拍自己钉石膏板。就让人纳闷，他们干嘛拍这个？然后突然就有个人从天花板上掉下来了。"
+    },
+    {
+      "id": 288,
+      "start_sec": 2064,
+      "speaker": "Trace Beaulieu",
+      "en": "But you see one, and you go, OK, that's an anomaly. And then you see 20 guys taping themselves sheetrocking.",
+      "zh": "你看到一个的时候，会想，好吧，这是个特例。结果你接着看到20个大老爷们在拍自己钉石膏板。"
+    },
+    {
+      "id": 289,
+      "start_sec": 2071,
+      "speaker": "Todd Thicke",
+      "en": "I think you tape what you got. If that's your life and that's what you do-- if you're Cameron Diaz, you're at a premier. And if you're sheetrocking--",
+      "zh": "我觉得你有什么生活就拍什么吧。如果你生活就是这样，天天干的就是这个——如果你是 Cameron Diaz，你拍的就是电影首映礼。如果你在钉石膏板——"
+    },
+    {
+      "id": 290,
+      "start_sec": 2080,
+      "speaker": "Mike Palleschi",
+      "en": "There was a guy, yesterday, pulling his cactus out alongside of the pool. And then he fell into the pool. We thought, did he set that up?",
+      "zh": "昨天还有个家伙，在泳池边拔仙人掌。结果他掉进泳池里了。我们就在想，这是他故意摆拍的吗？"
+    },
+    {
+      "id": 291,
+      "start_sec": 2087,
+      "speaker": "Todd Thicke",
+      "en": "Set up.",
+      "zh": "肯定是摆拍。"
+    },
+    {
+      "id": 292,
+      "start_sec": 2087,
+      "speaker": "Mike Palleschi",
+      "en": "Or did they really say, we've got to go film Dad taking the cactus out?",
+      "zh": "还是他们真的说，咱们得去拍爸爸拔仙人掌？"
+    },
+    {
+      "id": 293,
+      "start_sec": 2091,
+      "speaker": "Todd Thicke",
+      "en": "It was a set up. We can spot the setups all the time.",
+      "zh": "绝对是摆拍。我们一眼就能看出摆拍。"
+    },
+    {
+      "id": 294,
+      "start_sec": 2095,
+      "speaker": "Ira Glass",
+      "en": "Aha. Now, that's very interesting. What's the tip off that it's a set up?",
+      "zh": "啊哈。这倒很有意思。怎么看出是摆拍的？破绽在哪儿？"
+    },
+    {
+      "id": 295,
+      "start_sec": 2098,
+      "speaker": "Ira Glass",
+      "en": "What are the tricks? How can you tell?",
+      "zh": "有什么门道吗？你们是怎么分辨出来的？"
+    },
+    {
+      "id": 296,
+      "start_sec": 2099,
+      "speaker": "Trace Beaulieu",
+      "en": "Camera placement is a big tip off. They have the shot. Normally, they don't get the shot. The camera's moving around, and they miss the birthday cake burning someone.",
+      "zh": "机位是个很大的破绽。他们把画面构图构得太好了。正常情况下是拍不到那个画面的。摄像机通常是晃来晃去的，甚至会错过生日蛋糕把人烧着的那一幕。"
+    },
+    {
+      "id": 297,
+      "start_sec": 2109,
+      "speaker": "Todd Thicke",
+      "en": "Yeah. Usually when the moment happens, when you're taping something and something happens, you drop the camera, just for a split second or something, or you take your eye off it, and the shot jerks away. But if you hold that shot steady, there was no surprise to you.",
+      "zh": "对。通常当意外发生的那一刻，你在拍东西，突然出了状况，你手里的摄像机就会垂下去，哪怕只有零点几秒，或者你眼神移开了，画面就会猛地晃走。但如果你能把那个镜头稳稳地端住，那就说明这事对你来说根本不意外。"
+    },
+    {
+      "id": 298,
+      "start_sec": 2123,
+      "speaker": "Ira Glass",
+      "en": "I never would have thought of that.",
+      "zh": "我从来没想过这一点。"
+    },
+    {
+      "id": 299,
+      "start_sec": 2125,
+      "speaker": "Trace Beaulieu",
+      "en": "I think it's an involuntary reaction. But not enough to help anyone.",
+      "zh": "我觉得那是一种下意识的反应。但还不足以帮到任何人。"
+    },
+    {
+      "id": 300,
+      "start_sec": 2130,
+      "speaker": "Ira Glass",
+      "en": "Does everybody's family seem the same, when you watch one of these videos after another?",
+      "zh": "当你一条接一条地看这些视频时，是不是觉得每个家庭看起来都差不多？"
+    },
+    {
+      "id": 301,
+      "start_sec": 2134,
+      "speaker": "Mike Palleschi",
+      "en": "Yes and no. I mean, you see at the weddings when they pass the camera around and the microphone, and people say things into the camera, we find rich, poor, black, or white, there's always the person who puts the microphone up to their ear like a telephone.",
+      "zh": "既是也不是。我的意思是，你看婚礼上大家传递摄像机和麦克风，对着镜头说话的时候，我们发现不管贫富、黑人还是白人，总有那么一个人会把麦克风像打电话一样贴到耳朵上。"
+    },
+    {
+      "id": 302,
+      "start_sec": 2149,
+      "speaker": "Mike Palleschi",
+      "en": "Or we had an old lady take the microphone and said, I'll have the chicken. It seems like, no matter what you are, there's always that person at your wedding.",
+      "zh": "或者我们见过一位老太太接过麦克风说，我要一份鸡肉。好像不管你是什么人，你的婚礼上总有那么一个人。"
+    },
+    {
+      "id": 303,
+      "start_sec": 2157,
+      "speaker": "Ira Glass",
+      "en": "Who will make that joke.",
+      "zh": "总会有人开那个玩笑。"
+    },
+    {
+      "id": 304,
+      "start_sec": 2158,
+      "speaker": "Mike Palleschi",
+      "en": "And every wedding has that one guy who really can't dance.",
+      "zh": "而且每场婚礼上都有那么一个完全不会跳舞的家伙。"
+    },
+    {
+      "id": 305,
+      "start_sec": 2162,
+      "speaker": "Todd Thicke",
+      "en": "But around the kitchen and the den when they're hanging out with the kids playing on the floor, everybody seems like, it's a nice country out there. Doesn't most of it seem-- in people's homes?",
+      "zh": "但在厨房和起居室里，大家和在地板上玩耍的孩子们待在一起时，每个人看起来都挺好的，感觉这个国家还是挺美好的。在人们家里，大多数画面不都是这样吗？"
+    },
+    {
+      "id": 306,
+      "start_sec": 2171,
+      "speaker": "Ira Glass",
+      "en": "Do you guys shoot home videos?",
+      "zh": "你们自己平时拍家庭录像吗？"
+    },
+    {
+      "id": 307,
+      "start_sec": 2174,
+      "speaker": "Mike Palleschi",
+      "en": "I don't. But I did just get engaged. And I've seen more weddings, I think, than anybody.",
+      "zh": "我不拍。不过我刚订婚了。而且我觉得我看过的婚礼比谁都多。"
+    },
+    {
+      "id": 308,
+      "start_sec": 2179,
+      "speaker": "Mike Palleschi",
+      "en": "And my fiance couldn't understand why I was so nervous.",
+      "zh": "我未婚妻一直搞不懂我为什么那么紧张。"
+    },
+    {
+      "id": 309,
+      "start_sec": 2183,
+      "speaker": "Mike Palleschi",
+      "en": "And I had to explain to her, well, after two years of watching people catch on fire, throw up at the altar, pass out, and all these horrible things, people letting the doves go, and they poop on the bride, I was little squeamish about a wedding in general.",
+      "zh": "我只好跟她解释说，嗯，看了两年人们在婚礼上着火、在圣坛前呕吐、晕倒，还有各种可怕的事情，比如放飞鸽子结果鸽子拉屎在新娘身上，我对婚礼这事儿整体上有点发怵。"
+    },
+    {
+      "id": 310,
+      "start_sec": 2198,
+      "speaker": "Ira Glass",
+      "en": "Right. A wedding just seems like a series of possible accidents waiting to happen.",
+      "zh": "没错。婚礼看起来就像是一连串随时可能发生的意外事故。"
+    },
+    {
+      "id": 311,
+      "start_sec": 2203,
+      "speaker": "Mike Palleschi",
+      "en": "Well, I've learned you don't to have open flame near the veils.",
+      "zh": "嗯，我学到了一点，千万别让明火靠近头纱。"
+    },
+    {
+      "id": 312,
+      "start_sec": 2207,
+      "speaker": "Todd Thicke",
+      "en": "The father's pants.",
+      "zh": "还有爸爸的裤子。"
+    },
+    {
+      "id": 313,
+      "start_sec": 2208,
+      "speaker": "Mike Palleschi",
+      "en": "Yes, all the old men must have their belts securely fastened around their waists. And no comedy at the altar. We've seen a lot of guys who-- oh, I can't find the ring.",
+      "zh": "对，所有老男人都必须把皮带牢牢系在腰上。还有，圣坛前千万别搞喜剧。我们见过太多新郎说——哦，我找不到戒指了。"
+    },
+    {
+      "id": 314,
+      "start_sec": 2222,
+      "speaker": "Mike Palleschi",
+      "en": "And then the UPS guy will run in the front. They've made the most special moment of their life into a Lucy skit.",
+      "zh": "然后 UPS 快递员就会冲到前面来。他们把生命中最特别的时刻变成了一出 Lucy 式的滑稽短剧。"
+    },
+    {
+      "id": 315,
+      "start_sec": 2229,
+      "speaker": "Ira Glass",
+      "en": "Mike Palleschi, Todd Thicke, and Trace Beaulieu of America's Funniest Home Videos . You can watch that TV show on the ABC television network Sunday nights at 7:00, 6:00 Central. That was such an official-sounding thing to say on the radio. I've never said anything like that in my life.",
+      "zh": "以上是《America's Funniest Home Videos》的 Mike Palleschi、Todd Thicke 和 Trace Beaulieu。您可以在每周日晚7点、中部时间6点在 ABC 电视网收看这档节目。在广播里说这种话听起来真官方。我这辈子还没说过这么官方的话呢。"
+    },
+    {
+      "id": 316,
+      "start_sec": 2244,
+      "speaker": "Ira Glass",
+      "en": "Well, Act Four. The Cinema Of Upward Mobility. The plot line of a home movie is usually more home than movie.",
+      "zh": "好了，Act Four：《向上流动的电影》。家庭录像的情节，通常“家庭”的成分多过“电影”。"
+    },
+    {
+      "id": 317,
+      "start_sec": 2251,
+      "speaker": "Ira Glass",
+      "en": "These are not usually, as you may gather, the most cinematic stories being told. When she was a teenager, Susan Burton tried to do something that you see many teenagers attempt in teen movies, and she actually pulled it off.",
+      "zh": "你可能也猜到了，这些通常算不上最有电影感的故事。但在青少年时期，Susan Burton 尝试了一件你在很多青春片里都会看到的事，而且她还真办成了。"
+    },
+    {
+      "id": 318,
+      "start_sec": 2263,
+      "speaker": "Ira Glass",
+      "en": "As luck would have it, the effort was caught on video, and we offer it here as a kind of alternative to the Hollywood version of the story. Her family's videos, I should say, begin inauspiciously enough.",
+      "zh": "碰巧的是，整个过程都被录像记录了下来，我们这里就把它当作好莱坞版本之外的另一种呈现。我得说，她家的录像开头相当不起眼。"
+    },
+    {
+      "id": 319,
+      "start_sec": 2273,
+      "speaker": "Susan Burton",
+      "en": "My dad videotaped a lot of things, all the typical stuff. My little sister Betsy's preschool dance recital.",
+      "zh": "我爸拍了很多东西，都是些典型的日常。比如我妹妹 Betsy 的学前班舞蹈汇报演出。"
+    },
+    {
+      "id": 320,
+      "start_sec": 2277,
+      "speaker": "Children",
+      "en": "Rubber ducky, you're the one.",
+      "zh": "小橡皮鸭，你就是唯一。"
+    },
+    {
+      "id": 321,
+      "start_sec": 2282,
+      "speaker": "Susan Burton",
+      "en": "My solo in the fourth grade spring choral concert.",
+      "zh": "还有我四年级春季合唱音乐会上的独唱。"
+    },
+    {
+      "id": 322,
+      "start_sec": 2283,
+      "speaker": "Susan Burton",
+      "en": "The hills are alive with the sound of music.",
+      "zh": "山谷里回荡着美妙的音乐声。"
+    },
+    {
+      "id": 323,
+      "start_sec": 2292,
+      "speaker": "Susan Burton",
+      "en": "Birthday dinners.",
+      "zh": "生日晚餐。"
+    },
+    {
+      "id": 324,
+      "start_sec": 2294,
+      "speaker": "Father",
+      "en": "Happy birthday dear Susan. Happy birthday to you.",
+      "zh": "祝亲爱的 Susan 生日快乐。祝你生日快乐。"
+    },
+    {
+      "id": 325,
+      "start_sec": 2306,
+      "speaker": "Susan Burton",
+      "en": "Holidays like Easter Sunday, when we hunted for eggs the Bunny hid on the first floor of our house.",
+      "zh": "还有复活节这样的节日，我们会去寻找兔子藏在家里一楼的彩蛋。"
+    },
+    {
+      "id": 326,
+      "start_sec": 2309,
+      "speaker": "Betsy Burton",
+      "en": "I found one in the bathroom. You know what? I found one in the bathroom.",
+      "zh": "我在浴室里找到一个！你知道吗？我在浴室里找到一个！"
+    },
+    {
+      "id": 327,
+      "start_sec": 2317,
+      "speaker": "Father",
+      "en": "Was it in the toilet?",
+      "zh": "是在马桶里吗？"
+    },
+    {
+      "id": 328,
+      "start_sec": 2318,
+      "speaker": "Betsy Burton",
+      "en": "No.",
+      "zh": "不是。"
+    },
+    {
+      "id": 329,
+      "start_sec": 2319,
+      "speaker": "Father",
+      "en": "I just wanted to make sure you found an egg.",
+      "zh": "我只是想确认你找到的是个蛋。"
+    },
+    {
+      "id": 330,
+      "start_sec": 2319,
+      "speaker": "Susan Burton",
+      "en": "I found an egg.",
+      "zh": "我找到一个蛋。"
+    },
+    {
+      "id": 331,
+      "start_sec": 2322,
+      "speaker": "Susan Burton",
+      "en": "Until two weeks ago, I hadn't watched these videos for years. When I put them in the VCR, I couldn't believe that the world could exist like this again, that it could just pop up like a stage set, my parents still married, all of us together in our old house.",
+      "zh": "直到两周前，我已经好多年没看过这些录像了。当我把它们放进录像机时，我简直不敢相信那个世界还能像这样重新存在，像舞台布景一样突然蹦出来——我爸妈还没离婚，我们全家还一起住在老房子里。"
+    },
+    {
+      "id": 332,
+      "start_sec": 2334,
+      "speaker": "Mother",
+      "en": "OK, why don't you guys all get next to Daddy? It's probably not good for me to be out in the dark, is it?",
+      "zh": "好了，你们都站到爸爸旁边去吧。我待在暗处可能不太好，对吧？"
+    },
+    {
+      "id": 333,
+      "start_sec": 2339,
+      "speaker": "Father",
+      "en": "No, it's fine.",
+      "zh": "不，挺好的。"
+    },
+    {
+      "id": 334,
+      "start_sec": 2340,
+      "speaker": "Susan Burton",
+      "en": "When I was little and planning on becoming famous, I always used to imagine that my house would be turned into a museum of my life, an exact reproduction of my seat at the dining room table, the order of the dolls in a row on my cedar chest, the Ramona book marked at the place I'd stopped before going to bed.",
+      "zh": "我小时候打算将来出名，总幻想自己的房子会被改造成我人生的博物馆，精确复刻我在餐桌上的座位、我雪松木箱上一排娃娃的顺序，还有那本夹着书签的 Ramona 童书，刚好停在我睡前读到的地方。"
+    },
+    {
+      "id": 335,
+      "start_sec": 2355,
+      "speaker": "Susan Burton",
+      "en": "Having these videos is like buying a ticket and opening our yellow front door and taking the tour.",
+      "zh": "拥有这些录像，就像买了张门票，推开我们家那扇黄色的前门，进去参观一番。"
+    },
+    {
+      "id": 336,
+      "start_sec": 2362,
+      "speaker": "Susan Burton",
+      "en": "When so much of your childhood is documented, there are going to be moments you wish had been left out. For me, that moment is an entire era, middle school. It begins with a hike up Baxter Mountain.",
+      "zh": "当你的童年有这么多被记录下来，总会有些时刻你希望当初没拍下来。对我来说，那个“时刻”是一整个时期——初中。一切始于一次攀登 Baxter 山的徒步。"
+    },
+    {
+      "id": 337,
+      "start_sec": 2371,
+      "speaker": "Father",
+      "en": "OK, you guys ready for another Baxter Mountain trip?",
+      "zh": "好了，你们准备好再来一次 Baxter 山之旅了吗？"
+    },
+    {
+      "id": 338,
+      "start_sec": 2374,
+      "speaker": "Children",
+      "en": "Yeah.",
+      "zh": "准备好了。"
+    },
+    {
+      "id": 339,
+      "start_sec": 2374,
+      "speaker": "Father",
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "id": 340,
+      "start_sec": 2375,
+      "speaker": "Susan Burton",
+      "en": "Every summer, my mom, my dad, Betsy, and I climbed Baxter together. Baxter's a good hike for children.",
+      "zh": "每年夏天，我妈、我爸、Betsy 和我都会一起爬 Baxter 山。Baxter 山很适合带小孩去徒步。"
+    },
+    {
+      "id": 341,
+      "start_sec": 2381,
+      "speaker": "Mother",
+      "en": "It's 1.1 miles.",
+      "zh": "一共1.1英里。"
+    },
+    {
+      "id": 342,
+      "start_sec": 2383,
+      "speaker": "Susan Burton",
+      "en": "In this video, Betsy's seven years old. She's adorable. She skips up the trail.",
+      "zh": "在这段录像里，Betsy 七岁，可爱极了。她蹦蹦跳跳地走在小路上。"
+    },
+    {
+      "id": 343,
+      "start_sec": 2388,
+      "speaker": "Susan Burton",
+      "en": "She searches the trees for the soft, white semicircles of fungus we break off and take home as souvenirs of the hike. She throws up her tiny arms and beams at my father with giant, brown eyes. She pipes up with little observations about nature.",
+      "zh": "她在树上寻找那种软软的、白色的半圆形菌类，我们每次都会掰下来带回家当徒步纪念品。她举起小小的胳膊，瞪着大大的棕色眼睛朝我爸爸灿烂地笑。她还会冒出一些关于大自然的小观察。"
+    },
+    {
+      "id": 344,
+      "start_sec": 2397,
+      "speaker": "Betsy Burton",
+      "en": "Oh, these are roots. They go down into the ground. Let me see if I can find the taproot.",
+      "zh": "哦，这些是树根。它们往地下长。我看看能不能找到主根。"
+    },
+    {
+      "id": 345,
+      "start_sec": 2398,
+      "speaker": "Father",
+      "en": "What is it called, Betsy?",
+      "zh": "那个叫什么，Betsy？"
+    },
+    {
+      "id": 346,
+      "start_sec": 2398,
+      "speaker": "Betsy Burton",
+      "en": "The taproot.",
+      "zh": "主根。"
+    },
+    {
+      "id": 347,
+      "start_sec": 2407,
+      "speaker": "Father",
+      "en": "Taproot?",
+      "zh": "主根？"
+    },
+    {
+      "id": 348,
+      "start_sec": 2407,
+      "speaker": "Betsy Burton",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。"
+    },
+    {
+      "id": 349,
+      "start_sec": 2407,
+      "speaker": "Susan Burton",
+      "en": "When the camera pans to me, it's a different story. Allow me to describe myself. I'm 11, almost 12.",
+      "zh": "等镜头摇到我身上，画风就完全变了。允许我描述一下自己。我11岁，快12岁了。"
+    },
+    {
+      "id": 350,
+      "start_sec": 2415,
+      "speaker": "Susan Burton",
+      "en": "I'm wearing a rubber snake around my neck. My t-shirt has a row of teddy bears across the front. Each bear holds a balloon with a letter on it, and together they spell the word \"stickers.\"",
+      "zh": "我脖子上挂着一条橡皮蛇。T恤胸前印着一排泰迪熊。每只熊都拿着一个写着字母的气球，拼在一起是“stickers”这个词。"
+    },
+    {
+      "id": 351,
+      "start_sec": 2425,
+      "speaker": "Susan Burton",
+      "en": "It is difficult to see my eyes, which are masked by enormous round glasses. I look like an owl, like something from science. I look like what I was at the time, which is a nerd.",
+      "zh": "你很难看到我的眼睛，因为它们被一副巨大的圆框眼镜遮住了。我看起来像只猫头鹰，像什么科学实验产物。我看起来就是我当时本来的样子——一个书呆子。"
+    },
+    {
+      "id": 352,
+      "start_sec": 2435,
+      "speaker": "Susan Burton",
+      "en": "I regale my family with nuggets from my repository of random nerd facts. When my sister wonders if there are killer bees on Baxter Mountain, I'm ready with the answer.",
+      "zh": "我把我脑子里杂七杂八的书呆子知识库抖出来，给全家人科普。当妹妹好奇 Baxter 山上有没有杀人蜂时，我早就准备好了答案。"
+    },
+    {
+      "id": 353,
+      "start_sec": 2443,
+      "speaker": "Betsy Burton",
+      "en": "Are there killer bees around here?",
+      "zh": "这附近有杀人蜂吗？"
+    },
+    {
+      "id": 354,
+      "start_sec": 2444,
+      "speaker": "Susan Burton",
+      "en": "Not last summer, but the summer before, I checked out a book at the library. And it was all about these killer bees who were killing people.",
+      "zh": "不是去年夏天，是前年夏天，我在图书馆借了一本书。上面讲的全是这种会杀人的蜜蜂。"
+    },
+    {
+      "id": 355,
+      "start_sec": 2451,
+      "speaker": "Susan Burton",
+      "en": "And then when I got back home to Grand Rapids, I read a story in the paper, and it said that there's killer bees in South America, and they should be coming up here in about five years or something. And then it was 1983. So they should be coming up about 1988.",
+      "zh": "然后我回到密歇根州的大急流城，在报纸上看到一则报道，说南美洲有杀人蜂，大概五年后就会飞到我们这里来。当时是1983年。所以它们大概1988年就会飞过来。"
+    },
+    {
+      "id": 356,
+      "start_sec": 2471,
+      "speaker": "Susan Burton",
+      "en": "Not long after the hike up Baxter, I started seventh grade at a new school in my Michigan hometown, Central Middle School. I'd gone to my old school since I was three and loved it, and now that I was at Central Middle, I missed it like crazy.",
+      "zh": "爬完 Baxter 山没多久，我就在密歇根州老家的一所新学校——Central Middle School 上了七年级。我从三岁起就在原来的学校上学，特别喜欢那里；现在到了 Central Middle，我想念老学校想得发疯。"
+    },
+    {
+      "id": 357,
+      "start_sec": 2483,
+      "speaker": "Susan Burton",
+      "en": "Longings for it would well up inside me every Thursday night, when the \"Sometimes you want to go where everybody knows your name\" song played before Cheers. But it wasn't long before everybody knew my name at Central Middle.",
+      "zh": "每周四晚上，《Cheers》片头响起那首“有时候你想去一个大家都认识你名字的地方”时，我的思念就会涌上心头。不过没过多久，Central Middle 的每个人都认识我的名字了。"
+    },
+    {
+      "id": 358,
+      "start_sec": 2494,
+      "speaker": "Susan Burton",
+      "en": "Around Halloween, we received our first report cards in homeroom. My homeroom teacher was Mr. Bixler. He taught earth science and had a fondness for puns.",
+      "zh": "万圣节前后，我们在班会课上拿到了第一份成绩单。我的班主任是 Mr. Bixler。他教地球科学，特别喜欢讲双关语。"
+    },
+    {
+      "id": 359,
+      "start_sec": 2501,
+      "speaker": "Susan Burton",
+      "en": "He liked to add fake names to the attendance slip, like Eileen Dover or Justin Case. Mr. Bixler shuffled through the pile of report cards on his desk. Suddenly he held one up to the light, as if verifying its authenticity.",
+      "zh": "他喜欢在考勤表上加假名字，比如 Eileen Dover 或者 Justin Case。Mr. Bixler 翻着桌上那叠成绩单，突然拿起一张对着光看，好像在验真伪似的。"
+    },
+    {
+      "id": 360,
+      "start_sec": 2514,
+      "speaker": "Susan Burton",
+      "en": "\"Susie Burton,\" he said. \"Five A's and two A pluses.\"",
+      "zh": "“Susie Burton，”他说，“五个 A，两个 A+。”"
+    },
+    {
+      "id": 361,
+      "start_sec": 2519,
+      "speaker": "Susan Burton",
+      "en": "The boy in our homeroom with Tourette's Syndrome let out a series of profanities and yelps. I wanted to flee, but my desk was surrounded. Kids were actually coming over to see my report card. \"She even got an A in gym,\" one boy exclaimed.",
+      "zh": "我们班那个有抽动秽语综合征的男生脱口而出了一连串脏话和尖叫。我想逃跑，但我的课桌被围住了。真有同学凑过来看我的成绩单。“她连体育都拿了 A，”一个男生惊呼道。"
+    },
+    {
+      "id": 362,
+      "start_sec": 2540,
+      "speaker": "Susan Burton",
+      "en": "I'd gotten off on the wrong foot at Central Middle. I had blind enthusiasm for spelling bees, book bowls, and science olympiads. I was the only girl in architectural drafting.",
+      "zh": "我在 Central Middle 算是开了个糟糕的头。我对拼字比赛、读书竞赛和科学奥林匹克有着盲目的热情。我是建筑制图课上唯一的女生。"
+    },
+    {
+      "id": 363,
+      "start_sec": 2549,
+      "speaker": "Susan Burton",
+      "en": "My other elective was called brain teasers. I did the wrong things, and I looked the wrong way too. I had a short curly perm that hadn't come out the way it was supposed to, braces on my top and bottom teeth, and weird clothes like culottes.",
+      "zh": "我另一门选修课叫“脑筋急转弯”。我做的事不对，打扮也不对。我烫了一头短卷发，效果完全不对头，上下排牙齿都戴着牙套，还穿裙裤这种奇怪的衣服。"
+    },
+    {
+      "id": 364,
+      "start_sec": 2567,
+      "speaker": "Susan Burton",
+      "en": "Everyone else at my school wore jeans and Reeboks. I wasn't allowed to wear either.",
+      "zh": "学校里其他人都穿牛仔裤和锐步鞋。这两样我都不被允许穿。"
+    },
+    {
+      "id": 365,
+      "start_sec": 2571,
+      "speaker": "Susan Burton",
+      "en": "I'd had one pair of jeans in my life. I was permitted to get them for a school play. It was a one-act about a Michael Jackson concert, authored by a sixth grader at my old school.",
+      "zh": "我这辈子只有过一条牛仔裤，还是为了演学校的话剧才被批准买的。那是一部关于 Michael Jackson 演唱会的独幕剧，编剧是我原来学校的一个六年级学生。"
+    },
+    {
+      "id": 366,
+      "start_sec": 2580,
+      "speaker": "Susan Burton",
+      "en": "At the store, my mother pulled out dark blue Lee jeans with pinstripes. She said that my father might like this pair. They resembled business suit pants.",
+      "zh": "在商店里，我妈挑出一条带细条纹的深蓝色 Lee 牛仔裤。她说我爸可能会喜欢这条。它们看起来简直像商务西裤。"
+    },
+    {
+      "id": 367,
+      "start_sec": 2596,
+      "speaker": "Susan Burton",
+      "en": "My parents didn't understand. My father said that the boys in architectural drafting teased me because they liked me, all 27 of them. My mother said middle school didn't matter, that college was where you met your real friends.",
+      "zh": "我爸妈不理解。我爸说建筑制图课上那27个男生取笑我，是因为他们喜欢我。我妈说初中不重要，上大学才会遇到真正的朋友。"
+    },
+    {
+      "id": 368,
+      "start_sec": 2608,
+      "speaker": "Susan Burton",
+      "en": "I needed to improve. I needed a manual. So I got a subscription to Seventeen magazine.",
+      "zh": "我需要改进，我需要一本指南。于是我订阅了《Seventeen》杂志。"
+    },
+    {
+      "id": 369,
+      "start_sec": 2614,
+      "speaker": "Susan Burton",
+      "en": "Seventeen gave advice on a lot of things, like fresh face makeup that would let me shine through, and what I should do if I was better looking than my best friend. But before I could apply any of it at Central Middle, my parents got divorced.",
+      "zh": "《Seventeen》给了很多建议，比如能凸显自身光彩的清新裸妆，还有如果你长得比最好的朋友好看该怎么办。但还没等我把这些用到 Central Middle，我爸妈就离婚了。"
+    },
+    {
+      "id": 370,
+      "start_sec": 2625,
+      "speaker": "Susan Burton",
+      "en": "My grandfather said it was because we all read at the dinner table. I disagreed, but it didn't matter. We were selling our house, and my mom and Betsy and I were moving to Boulder, Colorado.",
+      "zh": "我外公说，那是因为我们一家人吃饭时都在看书。我不同意，但也无所谓了。我们要卖掉房子，我和妈妈还有 Betsy 要搬去科罗拉多州的博尔德。"
+    },
+    {
+      "id": 371,
+      "start_sec": 2640,
+      "speaker": "Susan Burton",
+      "en": "My mother told me that she liked the idea of the west, of the frontier, of going there to make a fresh start. I liked the idea too. In the west, I would be popular.",
+      "zh": "我妈告诉我，她喜欢西部的感觉，喜欢边疆，喜欢去那里重新开始。我也喜欢这个主意。在西部，我会变成受欢迎的人。"
+    },
+    {
+      "id": 372,
+      "start_sec": 2649,
+      "speaker": "Susan Burton",
+      "en": "I would reinvent myself. Nobody would know that back in Michigan, I'd been a nerd. And best yet, I would attend Fairview High School, where a junior named Holly had just won the Seventeen cover model contest.",
+      "zh": "我要重塑自己。没人会知道我在密歇根州曾经是个书呆子。最棒的是，我要去上 Fairview High School，那里有个叫 Holly 的高三女生刚刚赢得了《Seventeen》封面模特大赛。"
+    },
+    {
+      "id": 373,
+      "start_sec": 2659,
+      "speaker": "Susan Burton",
+      "en": "I had the issue upstairs in my room, carefully filed in a little library of teendom.",
+      "zh": "我楼上的房间里就有那一期，小心翼翼地归档在我那个小小的青春期图书馆里。"
+    },
+    {
+      "id": 374,
+      "start_sec": 2671,
+      "speaker": "Susan Burton",
+      "en": "By now, I'd been a student of popularity for two years. I did this with the intensity and seriousness with which I'd learned the migratory patterns of the killer bee. I had cassettes full of songs I'd taped off the radio.",
+      "zh": "到这时，我已经研究“如何受欢迎”整整两年了。我拿出的认真和钻研劲头，跟我研究杀人蜂迁徙路线时一模一样。我有好几盘从广播里录下来的歌曲磁带。"
+    },
+    {
+      "id": 375,
+      "start_sec": 2681,
+      "speaker": "Susan Burton",
+      "en": "I'd accumulated the right clothes. I applied the scientific method to wardrobe selection. I typed up a list of my outfits on the Macintosh and posted it inside my closet.",
+      "zh": "我攒齐了对的衣服。我用科学的方法来搭配衣橱。我在 Macintosh 电脑上打出一份穿搭清单，贴在衣柜门内侧。"
+    },
+    {
+      "id": 376,
+      "start_sec": 2690,
+      "speaker": "Susan Burton",
+      "en": "The list only applied to weekdays, and I did not deviate from the order. There were 16 outfits, so that there would always be an irregular beat built in, so that I wouldn't always wear Benetton rugby shirt on Mondays or the Guess overalls on Tuesday. The amazing thing is, the plan worked.",
+      "zh": "清单只适用于工作日，我严格按顺序穿，绝不偏离。一共16套，这样就能自带不规则的节奏，不会每周一都穿那件 Benetton 橄榄球衫，每周二都穿 Guess 背带裤。神奇的是，这招真管用。"
+    },
+    {
+      "id": 377,
+      "start_sec": 2706,
+      "speaker": "Susan Burton",
+      "en": "We moved. I was popular. It was the fresh start any nerd dreams of.",
+      "zh": "我们搬家了。我变得受欢迎了。这是每个书呆子梦寐以求的全新开始。"
+    },
+    {
+      "id": 378,
+      "start_sec": 2710,
+      "speaker": "Susan Burton",
+      "en": "It was better than any article that had ever been in Seventeen.",
+      "zh": "这比《Seventeen》杂志上登过的任何文章都要美好。"
+    },
+    {
+      "id": 379,
+      "start_sec": 2718,
+      "speaker": "Susan Burton",
+      "en": "I had a group of friends. We all sat together every day at lunch on our jean jackets in a circle in the front courtyard. We French braided each other's hair.",
+      "zh": "我有了一群朋友。每天午饭，我们都会把牛仔夹克铺在前院地上，围成一圈坐在一起。我们互相编法式辫子。"
+    },
+    {
+      "id": 380,
+      "start_sec": 2725,
+      "speaker": "Susan Burton",
+      "en": "We traded clothes. We had slumber parties. On weekdays, we'd often ride bikes until just before dark.",
+      "zh": "我们交换衣服，开睡衣派对。工作日的时候，我们经常骑自行车一直骑到天快黑。"
+    },
+    {
+      "id": 381,
+      "start_sec": 2732,
+      "speaker": "Susan Burton",
+      "en": "One time, we were riding to the grocery store to get ingredients for chocolate chip cookies, and my shoe fell off in the crosswalk. It became a famous story. There was a famous story about me.",
+      "zh": "有一次，我们骑车去杂货店买做巧克力曲奇的材料，我的鞋掉在人行横道上了。这成了一个著名的梗。竟然有了关于我的“著名故事”。"
+    },
+    {
+      "id": 382,
+      "start_sec": 2740,
+      "speaker": "Susan Burton",
+      "en": "The littlest things, things that probably didn't matter to anyone else, made me so happy. I saved any note anyone ever wrote to me in class.",
+      "zh": "最微小的事情，对别人来说可能根本不算什么，却让我如此开心。课上任何人给我写的小纸条，我都会留着。"
+    },
+    {
+      "id": 383,
+      "start_sec": 2748,
+      "speaker": "Susan Burton",
+      "en": "There was a girl in the house behind me named Shannon, and one night, we yelled to each other from our windows before we turned off our lights and went to bed. It had only happened that once, but I thought about it a lot.",
+      "zh": "我家后面的房子里住着一个叫 Shannon 的女孩。有一天晚上，关灯睡觉前，我们隔着窗户冲对方喊话。虽然只有那么一次，但我回味了好久。"
+    },
+    {
+      "id": 384,
+      "start_sec": 2758,
+      "speaker": "Susan Burton",
+      "en": "It was like something from a movie, like a dream life. And there's video documentation of this too.",
+      "zh": "这简直像电影里的情节，像梦幻一样的人生。而且，这也留下了录像证据。"
+    },
+    {
+      "id": 385,
+      "start_sec": 2764,
+      "speaker": "Susan Burton",
+      "en": "Susie? Hi. What should we do?",
+      "zh": "Susie？嗨。我们待会儿干嘛？"
+    },
+    {
+      "id": 386,
+      "start_sec": 2766,
+      "speaker": "Susan Burton",
+      "en": "This is me on the telephone in Colorado.",
+      "zh": "这是我在科罗拉多州打电话的样子。"
+    },
+    {
+      "id": 387,
+      "start_sec": 2769,
+      "speaker": "Susan Burton",
+      "en": "Well, I don't know. I heard a lot of people were going there, but remember what happened last night? OK, well, should we do that?",
+      "zh": "嗯，我不知道。我听说很多人都会去那里，不过你还记得昨晚发生的事吗？好吧，那我们要不要那样做？"
+    },
+    {
+      "id": 388,
+      "start_sec": 2776,
+      "speaker": "Susan Burton",
+      "en": "Well, I don't know. OK, it's only, like, 7:30. So why don't we wait until, like, 8:00?",
+      "zh": "嗯，我不知道。好吧，现在才七点半左右。不如我们等到八点左右？"
+    },
+    {
+      "id": 389,
+      "start_sec": 2782,
+      "speaker": "Susan Burton",
+      "en": "And then we'll figure out something, OK? OK, should I call Lisa?",
+      "zh": "到时候我们再想办法，好吗？好，那我要不要给 Lisa 打电话？"
+    },
+    {
+      "id": 390,
+      "start_sec": 2786,
+      "speaker": "Susan Burton",
+      "en": "In this video, I have long, straight, shiny blond hair. I have lip gloss, contact lenses, and perfect braceless teeth. I talk on the phone so much my mother has subscribed to call waiting.",
+      "zh": "在这段录像里，我留着一头又长又直又亮的金发。我涂着唇彩，戴着隐形眼镜，有一口没戴牙套的完美牙齿。我打电话打得太多了，我妈都专门开通了来电等待服务。"
+    },
+    {
+      "id": 391,
+      "start_sec": 2794,
+      "speaker": "Susan Burton",
+      "en": "And then-- hold on a sec. Hello? Hello?",
+      "zh": "然后——等一下。喂？喂？"
+    },
+    {
+      "id": 392,
+      "start_sec": 2801,
+      "speaker": "Susan Burton",
+      "en": "Oh, gosh, my call waiting signal just messed up. OK, but anyway, you can come over, and we'll braid my hair. OK?",
+      "zh": "哦天哪，我的来电等待信号刚才抽风了。好啦，总之你可以过来，我们给我编辫子。好吗？"
+    },
+    {
+      "id": 393,
+      "start_sec": 2807,
+      "speaker": "Susan Burton",
+      "en": "And then we'll go down to Pearl Street, OK? OK, bye.",
+      "zh": "然后我们去 Pearl Street 逛逛，好吗？好，拜。"
+    },
+    {
+      "id": 394,
+      "start_sec": 2815,
+      "speaker": "Susan Burton",
+      "en": "The rules of being popular seemed easy to me. Anybody could have done it. The main ones were, smile a lot.",
+      "zh": "受欢迎的法则在我看来很简单，谁都能做到。最主要的是，多笑。"
+    },
+    {
+      "id": 395,
+      "start_sec": 2822,
+      "speaker": "Susan Burton",
+      "en": "Wear good clothes. Giggle. Be a little ditzy.",
+      "zh": "穿好看的衣服。咯咯笑。显得有点迷糊。"
+    },
+    {
+      "id": 396,
+      "start_sec": 2825,
+      "speaker": "Susan Burton",
+      "en": "I started remembering to forget my lunch. But the main number one rule of being popular was, don't let anyone know you're smart. On US Government quizzes, I answered questions wrong on purpose.",
+      "zh": "我开始“记得”要忘记带午饭。但受欢迎的头号铁律是：别让任何人知道你很聪明。美国政府课小测验时，我会故意把题答错。"
+    },
+    {
+      "id": 397,
+      "start_sec": 2836,
+      "speaker": "Susan Burton",
+      "en": "But the notes we passed in language arts provided me with a real opportunity to shine. If my friend Joanna wrote, \"Antigone sucks, and it's so cold. I wish we didn't have to walk home today,\" I would write back, \"I know.",
+      "zh": "但语文课上传的小纸条才是我真正大展身手的地方。如果我的朋友 Joanna 写：“《Antigone》太烂了，而且好冷，真希望今天不用走回家。”我就会回：“我知道。"
+    },
+    {
+      "id": 398,
+      "start_sec": 2848,
+      "speaker": "Susan Burton",
+      "en": "I should of worn a sweater today.\" But I would spell \"should've\" like \"should\" and then the word \"of,\" instead of the contraction for \"should have.\" I'd continue, \"Ms. C is totally on the rag today.",
+      "zh": "我今天应该穿件毛衣的。”但我会把“should've”故意拼成“should of”，而不是“should have”的缩写。我还会接着写：“Ms. C 今天绝对来大姨妈了。"
+    },
+    {
+      "id": 399,
+      "start_sec": 2859,
+      "speaker": "Susan Burton",
+      "en": "She's bothering me alot.\" That's \"alot,\" spelled as one word, no space.",
+      "zh": "她今天特别烦我。”然后那个“a lot”，我会连在一起拼成“alot”，中间不加空格。"
+    },
+    {
+      "id": 400,
+      "start_sec": 2872,
+      "speaker": "Susan Burton",
+      "en": "Things were happening so naturally that I could almost convince myself that my life had always been this way. One Saturday night, a group of us went to see the movie, Can't Buy Me Love.",
+      "zh": "一切发生得如此自然，我几乎能说服自己，我的人生一直就是这样的。一个周六晚上，我们一群人去看电影《Can't Buy Me Love》。"
+    },
+    {
+      "id": 401,
+      "start_sec": 2880,
+      "speaker": "Susan Burton",
+      "en": "The movie's about a nerd who decides that his senior year of high school, he's going to become popular at last. He pays the most beautiful girl in school to go out with him. It didn't even cross my mind to identify with the nerd.",
+      "zh": "那部电影讲的是一个书呆子决定在高三这年终于要变得受欢迎起来。他花钱雇全校最漂亮的女生跟他约会。我压根没想过要代入那个书呆子。"
+    },
+    {
+      "id": 402,
+      "start_sec": 2890,
+      "speaker": "Susan Burton",
+      "en": "I was in so deep that I identified with the pretty blonde cheerleader.",
+      "zh": "我入戏太深了，我代入的是那个漂亮的金发啦啦队长。"
+    },
+    {
+      "id": 403,
+      "start_sec": 2900,
+      "speaker": "Susan Burton",
+      "en": "Like sands through the hourglass, so are the days of our lives. I'm Susan Burton and",
+      "zh": "就像沙漏里的细沙，这就是我们生活的日子。我是 Susan Burton，她是——"
+    },
+    {
+      "id": 404,
+      "start_sec": 2910,
+      "speaker": "Betsy Burton",
+      "en": "Betsy Burton.",
+      "zh": "Betsy Burton。"
+    },
+    {
+      "id": 405,
+      "start_sec": 2912,
+      "speaker": "Susan Burton",
+      "en": "And these are",
+      "zh": "这就是——"
+    },
+    {
+      "id": 406,
+      "start_sec": 2913,
+      "speaker": "Betsy Burton",
+      "en": "The days of our lives.",
+      "zh": "我们生活的日子。"
+    },
+    {
+      "id": 407,
+      "start_sec": 2916,
+      "speaker": "Susan Burton",
+      "en": "These last two weeks, watching video of myself from those days, I saw something that wasn't clear to me at the time. Here's a tape Betsy and I made for our dad for Father's Day, two years after we moved to Boulder.",
+      "zh": "过去这两周，看着那段日子的录像，我发现了一件当时没看清楚的事。这是我们搬到博尔德两年后，Betsy 和我在父亲节给爸爸录的带子。"
+    },
+    {
+      "id": 408,
+      "start_sec": 2925,
+      "speaker": "Susan Burton",
+      "en": "We just wanted to make this video for you for Father's Day because we didn't want to get you a book, because we always do that. And this way you can look at us whenever you want to.",
+      "zh": "我们就是想在父亲节给你拍这段视频，因为不想又送你书了，我们老是送书。而且这样你想我们的时候随时都能看。"
+    },
+    {
+      "id": 409,
+      "start_sec": 2935,
+      "speaker": "Susan Burton",
+      "en": "I look exactly right, studiously plain hair, silver bracelets, pretty clothes. But I'm still a nerd. Here I am, explaining the music of the young people to my dad.",
+      "zh": "我看起来完全对味——刻意打理得随性简单的头发、银手镯、漂亮的衣服。但我依然是个书呆子。瞧，我正在给我爸解释年轻人的音乐。"
+    },
+    {
+      "id": 410,
+      "start_sec": 2945,
+      "speaker": "Young Susan Burton",
+      "en": "And then, oh, Depeche Mode. Here's some Depeche Mode.",
+      "zh": "然后是，哦，Depeche Mode。这里有 Depeche Mode 的歌。"
+    },
+    {
+      "id": 411,
+      "start_sec": 2948,
+      "speaker": "Susan Burton",
+      "en": "I can't resist translating the name of the band.",
+      "zh": "我忍不住把乐队名字翻译了一下。"
+    },
+    {
+      "id": 412,
+      "start_sec": 2951,
+      "speaker": "Young Susan Burton",
+      "en": "Depeche means \"hurried.\" Mode means \"fashion.\" Hurried fashion.",
+      "zh": "Depeche 的意思是“匆忙”。Mode 的意思是“时尚”。匆忙的时尚。"
+    },
+    {
+      "id": 413,
+      "start_sec": 2954,
+      "speaker": "Young Susan Burton",
+      "en": "Or dispatch fashion. Yeah, it's dispatch. Because it's not sous depeche.",
+      "zh": "或者叫快时尚。对，是快。因为它不是 sous depeche。"
+    },
+    {
+      "id": 414,
+      "start_sec": 2962,
+      "speaker": "Susan Burton",
+      "en": "In this video, what I see now is how hard I'm trying. I've blowdried my hair and matched my socks to my shorts, even though it's a summer morning and we're just staying home. I'm sarcastic in a way I know is meant to mimic two of my friends from school.",
+      "zh": "在这段录像里，我现在看到的是自己有多用力。我吹好了头发，袜子和短裤也配了色，哪怕那只是个夏天的早上，我们根本就待在家里。我说话带点讽刺的腔调，我知道那是在模仿学校里的两个朋友。"
+    },
+    {
+      "id": 415,
+      "start_sec": 2974,
+      "speaker": "Susan Burton",
+      "en": "I make a show of talking about driver's permits, even though I was terrified of the day I'd eventually get behind the wheel. The popular girl is in this video. There's proof that she exists.",
+      "zh": "我故意装作很随意地聊起学车许可，尽管我其实特别害怕自己真坐上驾驶座的那一天。这段录像里确实有那个受欢迎的女孩，有证据表明她存在过。"
+    },
+    {
+      "id": 416,
+      "start_sec": 2985,
+      "speaker": "Susan Burton",
+      "en": "But it's clear that the killer bee girl is right inside her.",
+      "zh": "但很明显，那个讲杀人蜂的女孩，就藏在她身体里。"
+    },
+    {
+      "id": 417,
+      "start_sec": 2986,
+      "speaker": "Young Susan Burton",
+      "en": "OK, I think that'll end my instructional video. As you can see, are better.",
+      "zh": "好了，我想我的教学视频就到这里吧。如你所见，这样更好。"
+    },
+    {
+      "id": 418,
+      "start_sec": 2997,
+      "speaker": "Susan Burton",
+      "en": "I didn't change that much.",
+      "zh": "我其实没怎么变。"
+    },
+    {
+      "id": 419,
+      "start_sec": 2999,
+      "speaker": "Ira Glass",
+      "en": "Susan Burton is a writer in New York City.",
+      "zh": "Susan Burton 是纽约的一名作家。"
+    },
+    {
+      "id": 420,
+      "start_sec": 3001,
+      "speaker": "Ira Glass",
+      "en": "[MUSIC - \"NEW LIFE\" BY DEPECHE MODE]",
+      "zh": "[音乐 - Depeche Mode《New Life》]"
+    },
+    {
+      "id": 421,
+      "start_sec": 3016,
+      "speaker": "Ira Glass",
+      "en": "Act Five, Just Shoot Me. We end our program today with this story from David Sedaris, a story asking the simple question, why even bother to make home movies?",
+      "zh": "Act Five：《就拍我吧》。今天节目的最后，是 David Sedaris 的故事。这个故事问了一个很简单的问题：干嘛要费劲拍家庭录像呢？"
+    },
+    {
+      "id": 422,
+      "start_sec": 3026,
+      "speaker": "David Sedaris",
+      "en": "It was the day before Thanksgiving, and my mother and I were at the Raleigh airport waiting for my sister Gretchen to return from Rhode Island. You could still smoke then, and so we sat beside the ashtray, passing the time as the plane rolled up to the gate.",
+      "zh": "那是感恩节的前一天，我妈和我在罗利机场等我妹妹 Gretchen 从罗德岛州回来。那时候还允许抽烟，所以我们坐在烟灰缸旁边，看着飞机滑行到登机口，打发时间。"
+    },
+    {
+      "id": 423,
+      "start_sec": 3042,
+      "speaker": "David Sedaris",
+      "en": "A young woman took a seat not far away, and when she pulled a camcorder from her knapsack, my mother groaned and prodded me with her elbow. \"Oh, God, here we go.\"",
+      "zh": "一个年轻女人在离我们不远的地方坐下，当她从背包里掏出一台摄像机时，我妈呻吟了一声，用胳膊肘捅了捅我。“哦，天哪，又来了。”"
+    },
+    {
+      "id": 424,
+      "start_sec": 3052,
+      "speaker": "David Sedaris",
+      "en": "The camera was new and sleek, and as she aimed it towards a doorway, my mother covered the side of her face. \"They shouldn't allow people to walk around with things like that,\" she said. \"I mean, really.",
+      "zh": "那台摄像机又新又漂亮，当她把镜头对准一扇门时，我妈用手捂住了半边脸。“他们真不该让别人拿着这种东西到处走，”她说，“我是说，真的。"
+    },
+    {
+      "id": 425,
+      "start_sec": 3064,
+      "speaker": "David Sedaris",
+      "en": "There should be a law.\" Had the young woman been carrying a loaded rifle, my mother might have brushed it off. But she hated having her picture taken.",
+      "zh": "应该立个法。”要是那个年轻女人手里扛着一把上了膛的步枪，我妈可能也就一笑置之了。但她最讨厌被人拍。"
+    },
+    {
+      "id": 426,
+      "start_sec": 3074,
+      "speaker": "David Sedaris",
+      "en": "\"Whoever she's waiting for might have it coming, but what about us poor nobodies caught in the crossfire? I don't want to be in some stranger's piss-poor movie,\" she said. \"I don't even want to be in my own.\"",
+      "zh": "“不管她在等谁，那人可能活该，但我们这些倒霉的无名小卒被殃及池鱼算怎么回事？我可不想出现在哪个陌生人拍的烂片里，”她说，“我连自己的电影都不想演。”"
+    },
+    {
+      "id": 427,
+      "start_sec": 3086,
+      "speaker": "David Sedaris",
+      "en": "The young woman overheard and looked our way with an expression reading, \"Who would want to videotape you?\" I smiled, and she left her seat to stand against a column.",
+      "zh": "那个年轻女人听到了，朝我们这边看了一眼，表情写着：“谁稀罕拍你啊？”我笑了笑，她便起身站到一根柱子旁边去了。"
+    },
+    {
+      "id": 428,
+      "start_sec": 3102,
+      "speaker": "David Sedaris",
+      "en": "\"Why do people need to get everything on film?\" my mother asked. \"Are they that afraid they're going to forget something? And why do it here?",
+      "zh": "“为什么人非得把所有事都拍下来？”我妈问，“他们就那么害怕会忘记什么吗？而且干嘛非在这儿拍？"
+    },
+    {
+      "id": 429,
+      "start_sec": 3109,
+      "speaker": "David Sedaris",
+      "en": "Can't it at least wait for the parking lot?\" The exit door opened, and passengers stepped out into the terminal. The young woman started filming, and my mother scowled as complete strangers waved into the camera.",
+      "zh": "就不能至少等到停车场吗？”出口门打开，乘客们步入航站楼。年轻女人开始录像，看着素不相识的陌生人对着镜头挥手，我妈皱起了眉头。"
+    },
+    {
+      "id": 430,
+      "start_sec": 3123,
+      "speaker": "David Sedaris",
+      "en": "We were well out of range, but still she kept her hand to the side of her face, looking as though she were talking about the person seated next to her.",
+      "zh": "我们明明离镜头远得很，但她还是把手挡在脸侧，看起来像是在悄悄议论坐在旁边的人。"
+    },
+    {
+      "id": 431,
+      "start_sec": 3132,
+      "speaker": "David Sedaris",
+      "en": "\"Now, this is just ridiculous,\" she said. \"I mean, what? Do you honestly think anyone's going to watch a thing like this?",
+      "zh": "“这简直太荒谬了，”她说，“我是说，什么啊？你真觉得会有人看这种东西吗？"
+    },
+    {
+      "id": 432,
+      "start_sec": 3138,
+      "speaker": "David Sedaris",
+      "en": "What's the point in making a movie when all anyone is doing is stepping off a damn airplane? It's not like it hasn't been done. It's not like there are any surprises here, so why bother with the $800 camera?\"",
+      "zh": "镜头里所有人不过是在走下该死的飞机，拍成电影有什么意义？又不是没人干过。又不会有什么惊喜，干嘛非得折腾那台800美元的摄像机？”"
+    },
+    {
+      "id": 433,
+      "start_sec": 3151,
+      "speaker": "David Sedaris",
+      "en": "My sister Gretchen stepped into the terminal and wondered why her mother was covering her face. \"Do you have a toothache?\" she asked. \"Did somebody slap you?\"",
+      "zh": "我妹妹 Gretchen 走进航站楼，纳闷妈妈为什么捂着脸。“你牙疼吗？”她问，“还是有人扇你耳光了？”"
+    },
+    {
+      "id": 434,
+      "start_sec": 3165,
+      "speaker": "David Sedaris",
+      "en": "There were more video cameras awaiting us at the baggage claim. A grown man filmed a toddler pounding against the side of a suitcase. A teenage boy shot his father hoisting a golf bag.",
+      "zh": "行李提取处还有更多摄像机在等着我们。一个成年男子拍着一个蹒跚学步的小孩拍打行李箱。一个十几岁的男孩拍着爸爸扛起高尔夫球包。"
+    },
+    {
+      "id": 435,
+      "start_sec": 3178,
+      "speaker": "David Sedaris",
+      "en": "\"I've got to get out of here,\" my mother said. And then she went outside to wait in the car.",
+      "zh": "“我得离开这儿了，”我妈说。然后她就出去坐在车里等我们了。"
+    },
+    {
+      "id": 436,
+      "start_sec": 3192,
+      "speaker": "David Sedaris",
+      "en": "Once, while at the beach, my father borrowed a movie camera and spent the afternoon following us around. We were young then and excited by the thought of watching ourselves projected onto a bed sheet. He shot us swimming and eating and piling on top of our mother who had tried in vain to escape.",
+      "zh": "有一次在海边，我爸借了一台电影摄影机，一下午都跟着我们拍。我们当时还小，一想到能在床单上看到自己放电影就兴奋不已。他拍我们游泳、吃东西，还有一窝蜂扑在我妈身上，而她徒劳地想要逃跑。"
+    },
+    {
+      "id": 437,
+      "start_sec": 3212,
+      "speaker": "David Sedaris",
+      "en": "\"This is going to be good,\" he said. \"Come on, now. Pin her down, so I can get a good shot of her face.\"",
+      "zh": "“这肯定很精彩，”他说，“来，快把她按住，好让我拍清楚她的脸。”"
+    },
+    {
+      "id": 438,
+      "start_sec": 3225,
+      "speaker": "David Sedaris",
+      "en": "My sister Lisa would later suggest that there had been no film in the camera, but I don't think our father had it in him to be that cruel. Most likely, he set it aside, meaning to have it developed, but never quite finding the time. Either that or our mother got to it first.",
+      "zh": "我妹妹 Lisa 后来推测，那台摄影机里根本就没装胶卷，但我觉得我爸还没残忍到那个地步。最有可能的是，他把它放一边了，本来打算拿去冲洗，但一直没抽出时间。要么，就是我妈先下手为强了。"
+    },
+    {
+      "id": 439,
+      "start_sec": 3243,
+      "speaker": "David Sedaris",
+      "en": "She was good at destroying film.",
+      "zh": "她很擅长毁掉胶卷。"
+    },
+    {
+      "id": 440,
+      "start_sec": 3252,
+      "speaker": "David Sedaris",
+      "en": "After she died, we took turns holding her various belongings to our noses. Mom's coat, Mom's washcloth, Mom's pillow. This is what people do when they're left with such paltry iconography.",
+      "zh": "她去世后，我们轮流把她的各种遗物凑到鼻子底下闻。妈妈的外套、妈妈的毛巾、妈妈的枕头。当人们只剩下这么点寒酸的纪念物时，就会这样做。"
+    },
+    {
+      "id": 441,
+      "start_sec": 3267,
+      "speaker": "David Sedaris",
+      "en": "They smell things, continuing long after the scent has faded, and it feels silly to stand in the living room sniffing your mother's hairbrush. She'd been dead for three years when my aunt sent a home movie she'd transferred to videotape.",
+      "zh": "他们不停地闻，哪怕气味早已散去。站在客厅里闻妈妈的梳子，感觉怪傻的。她去世三年后，我姨妈寄来一盘家庭录像，是她把旧胶片转录成录像带的。"
+    },
+    {
+      "id": 442,
+      "start_sec": 3287,
+      "speaker": "David Sedaris",
+      "en": "This was film shot in the mid-'70s, when she and my uncle had gone with our parents to the Virgin Islands.",
+      "zh": "那是70年代中期拍的胶片，当时她和我姨夫跟我爸妈一起去维尔京群岛度假。"
+    },
+    {
+      "id": 443,
+      "start_sec": 3294,
+      "speaker": "David Sedaris",
+      "en": "My sisters and I put the tape into the VCR and watched as my father silently pleaded with a locked door. We witnessed our aunt and uncle strolling white beaches and merrily waving from the deck of a boat. It wasn't until the end that we finally saw our mother and then only briefly.",
+      "zh": "我和姐妹们把带子放进录像机，看着我爸无声地对着一扇锁着的门哀求。我们看到姨妈和姨夫在白色沙滩上漫步，在船甲板上快活地挥手。直到最后，我们才终于看到了妈妈，而且只有短短一瞬。"
+    },
+    {
+      "id": 444,
+      "start_sec": 3314,
+      "speaker": "David Sedaris",
+      "en": "Whoever shot the footage had caught her unaware, walking out the door of a restaurant and slowly moving into the sun.",
+      "zh": "不知是谁拍的，在她毫无防备的时候捕捉到了她——她正推开一家餐厅的门走出来，慢慢步入阳光之中。"
+    },
+    {
+      "id": 445,
+      "start_sec": 3321,
+      "speaker": "David Sedaris",
+      "en": "It was such a small thing, our mother snapping shut her purse and putting one foot in front of the other, but it seemed to us like a miracle, like the way the movies must have seemed when they were very first invented.",
+      "zh": "那是多么微不足道的一幕：我妈啪地一声合上手提包，迈步向前走。但在我们眼里，那简直像一个奇迹，就像电影刚刚被发明出来时的样子。"
+    },
+    {
+      "id": 446,
+      "start_sec": 3334,
+      "speaker": "David Sedaris",
+      "en": "On seeing the camera, she covered her eyes and ran back inside. \"Get lost,\" we imagined her saying. But this was the beauty of video.",
+      "zh": "一看到镜头，她捂住眼睛跑回了餐厅里。我们仿佛能听见她说：“滚开。”但这就是录像带的美妙之处。"
+    },
+    {
+      "id": 447,
+      "start_sec": 3350,
+      "speaker": "David Sedaris",
+      "en": "Our mother retreated into the restaurant, and, against her better wishes, we hit the rewind button, drawing her back out. She was ours now. And we sat there for hours, none of us speaking except to say, \"Do it again.\"",
+      "zh": "我妈退回了餐厅里，而我们违背她的意愿，按下了倒带键，又把她拉了出来。现在她属于我们了。我们在那儿坐了几个小时，谁也没说话，除了说：“再放一遍。”"
+    },
+    {
+      "id": 448,
+      "start_sec": 3374,
+      "speaker": "Ira Glass",
+      "en": "David Sedaris is the author of several books. His most recent is When You Are Engulfed in Flames.",
+      "zh": "David Sedaris 著有多本书，他最新的一本是《When You Are Engulfed in Flames》。"
+    },
+    {
+      "id": 449,
+      "start_sec": 3406,
+      "speaker": "Ira Glass",
+      "en": "[MUSIC - \"PEOPLE TAKE PICTURES OF EACH OTHER\" BY THE KINKS]",
+      "zh": "[音乐 - The Kinks《People Take Pictures of Each Other》]"
+    },
+    {
+      "id": 450,
+      "start_sec": 3414,
+      "speaker": "Ira Glass",
+      "en": "Our website, thisamericanlife.org, where you can download our podcast or listen to any of our old shows for free. Also, we have all kinds of merch in our online store. This American Life is distributed by Public Radio International.",
+      "zh": "我们的网站是 thisamericanlife.org，您可以在那里下载我们的播客，或免费收听任何往期节目。我们的网店里也有各种周边商品。《This American Life》由 Public Radio International 发行。"
+    },
+    {
+      "id": 451,
+      "start_sec": 3426,
+      "speaker": "Ira Glass",
+      "en": "WBEZ management oversight for our show by Torey Malatia, whose original idea for This American Life could be described this way.",
+      "zh": "本节目由 WBEZ 的 Torey Malatia 负责管理监督。他最初对《This American Life》的构想，可以用这句话来形容。"
+    },
+    {
+      "id": 452,
+      "start_sec": 3433,
+      "speaker": "Darren Stein",
+      "en": "It was called Crazy News, and it was basically a newscast that was supposed to be crazy.",
+      "zh": "它叫《疯狂新闻》，基本上就是一个主打疯狂的新闻播报节目。"
+    },
+    {
+      "id": 453,
+      "start_sec": 3436,
+      "speaker": "Ira Glass",
+      "en": "I'm Ira Glass, back next week.",
+      "zh": "我是 Ira Glass，下周见。"
+    },
+    {
+      "id": 454,
+      "start_sec": 3437,
+      "speaker": "Male Child 5",
+      "en": "Stay tuned next week when Darren Stein Productions present:",
+      "zh": "下周敬请期待 Darren Stein Productions 出品："
+    },
+    {
+      "id": 455,
+      "start_sec": 3437,
+      "speaker": "Children",
+      "en": "Gay as a Whistle.",
+      "zh": "《Gay as a Whistle》。"
+    },
+    {
+      "id": 456,
+      "start_sec": 3437,
+      "speaker": "Announcer",
+      "en": "PRI, Public Radio International.",
+      "zh": "PRI，Public Radio International。"
+    }
+  ]
+}

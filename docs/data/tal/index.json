@@ -3,8 +3,26 @@
   "show_id": "tal",
   "podcast_title": "This American Life",
   "rss_url": "https://www.thisamericanlife.org/podcast/rss.xml",
-  "updated_at": "2026-12-23T22:38:28Z",
+  "updated_at": "2026-12-28T04:34:07Z",
   "episodes": [
+    {
+      "guid": "37448 at https://www.thisamericanlife.org",
+      "title": "225: Home Movies",
+      "pub_date": "2026-12-28T01:00:00Z",
+      "duration_sec": 3437,
+      "audio_url": "https://www.thisamericanlife.org/sites/default/files/audio/225/CGAjpp7-gnEtHtBBc0LKkuTwSFGQZwGpPTQAjYNY-bQ/225.mp3",
+      "file": "episodes/37448_at_https_www.thisamericanlife.org.json",
+      "summary_zh": "本期节目聚焦“家庭录像”，探讨千篇一律的影像如何在无意间吐露画面之外最私密、真实的自我与家族情感。Prologue 中，Ira Glass 先以被收养者 Kathy Alexander 在旧影中苦寻生母的片段切入，再借导演 Alan Berliner 历时六年收集旧录像的发现，点出家庭录像虽只记录欢笑与度假，真正动人的意义却藏在画外。随后五幕层层呼应：Act One 中 Jonathan Goldstein 重看少年时拍的犹太新年晚宴，从戏谑家人转向认同血脉；Act Two 里导演 Darren Stein 追忆童年社区片场，揭示拍片曾是他逃避青春孤独的出口；Act Three 借《America's Funniest Home Videos》主创之口揭秘全民录像的日常与摆拍；Act Four 中 Susan Burton 透过旧影复盘书呆子逆袭成人气女孩的剧本，却发现本真犹在；Act Five 以 David Sedaris 兄妹反复倒带已故母亲旧影的深情一幕收尾。",
+      "key_takeaways_zh": [
+        "Prologue（Ira Glass）：通过被收养者 Kathy Alexander 凝视旧影寻母的故事，以及导演 Alan Berliner 对海量旧家庭录像的归纳，点出家庭录像画面雷同却承载私密潜台词的核心母题。",
+        "Act One（Jonathan Goldstein）：作者重看少年时拍下的犹太新年家庭晚宴录像，在重温家人荒诞琐事与祖父的沉默后，终于放下疏离感并认出了自己与家族割舍不断的相似之处。",
+        "Act Two（Ira Glass）：导演 Darren Stein 与童年主演 Adam Schell 回忆儿时在家门口拍片的“迷你片场”往事，坦承掌控镜头既满足了权力欲，也是他对抗青春期孤独与身份困惑的避风港。",
+        "Act Three（Ira Glass）& Act Four（Susan Burton）：先由《America's Funniest Home Videos》主创揭秘普通人日常录像的真实与摆拍规律，随后 Susan Burton 借成长录像复盘自己搬家后从书呆子逆袭为人气女孩、却难掩书呆子本色的青春轨迹。",
+        "Act Five（David Sedaris）：作家回忆生前极端痛恨镜头的母亲离世后，兄妹们意外觅得一段七十年代度假旧影，通过反复倒带让母亲一次次走出门外重返阳光下。"
+      ],
+      "highlights_count": 10,
+      "transcript_count": 456
+    },
     {
       "guid": "46286 at https://www.thisamericanlife.org",
       "title": "Lights, Camera, Christmas!",
