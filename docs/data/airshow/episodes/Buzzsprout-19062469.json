@@ -1,0 +1,1194 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19062469",
+  "title": "The Government is Making Things Worse",
+  "pub_date": "2026-04-22T10:00:00Z",
+  "duration_sec": 1743,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19062469-the-government-is-making-things-worse.mp3",
+  "summary_zh": "本期节目中，Brian 与 Brett 剖析了美国联邦政府近期混乱的航空政策干预及其对行业的实质伤害。首先，针对美联航与美航的合并传闻，尽管美航发表否认声明、特朗普也在 CNBC 公开反对，但两人认为华盛顿立场多变，Scott Kirby 仍可能借“航空贸易逆差”叙事继续游说。其次，面对政府拟向两度破产的精神航空提供 5 亿美元纾困贷款的传闻，两位主播痛批其出于政治考量，不仅会催生扰乱市场的政府背书“僵尸航司”，更将重创捷蓝航空。最后，针对芝加哥奥黑尔机场夏季航班削减听证会纪要，两人指出 FAA 每日运行上限反复跳变，且以 2025 年夏季为基准忽视了同年 10 月的登机口重分配，令美航成最大赢家，激怒美联航高管痛批其运作宛如“香蕉共和国”。",
+  "key_takeaways_zh": [
+    "美联航与美航合并在商业与反垄断层面虽极难成行，但在当前立场多变的华盛顿政局下仍未彻底出局，Scott Kirby 正试图借“消除外国航司贸易逆差”的叙事迎合白宫。",
+    "联邦政府拟以 5 亿美元贷款纾困两度破产的精神航空缺乏商业合理性，不仅无助于净就业保护，更会制造政府背书的“僵尸航司”扭曲竞争，使捷蓝航空成为最大受害者。",
+    "FAA 在芝加哥奥黑尔机场夏季航班削减会议上将每日运行上限从 2,400 架次反复改口至 2,708 架次，且由缺乏机场经验的官员主导谈判，暴露出监管机构的严重混乱与失能。",
+    "FAA 强行以 2025 年夏季航班份额作为削减基准，完全无视同年 10 月奥黑尔机场登机口重新分配（美联航增 5 个、美航减 4 个）的事实，变相扶持美航并打破了数十年行业先例。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 56,
+      "title_zh": "美联航与美航合并传闻再起",
+      "summary_zh": "彭博社披露美联航有意并购美航后，美航在周五高调发布声明予以否认，但声明开篇先大肆吹捧特朗普总统，并留白称“更广泛的航空市场格局或需变化”。Brian 认为彭博社的消息不会空穴来风，而美航这份声明反而让本已降温的传闻重新回到舆论焦点。",
+      "quote_en": "American Airlines is not engaged with or interested in any discussions regarding a merger with United Airlines."
+    },
+    {
+      "start_sec": 356,
+      "title_zh": "特朗普表态反对但博弈未止",
+      "summary_zh": "特朗普在 CNBC 采访中明确表态不喜欢美联航与美航合并，理由是两家航司目前都运营良好。然而两位主播指出，总统立场极易受最后一场会面影响，Scott Kirby 早在去年 APEX Expo 便开始铺垫“消除对外国航司贸易逆差”的论调，正是为了迎合白宫的政策偏好。",
+      "quote_en": "With American, it's doing fine, and United is doing very well... I don't like having them merge."
+    },
+    {
+      "start_sec": 533,
+      "title_zh": "政府拟向精神航空提供纾困贷款",
+      "summary_zh": "据《华尔街日报》报道，联邦政府正考虑向两度破产的精神航空提供高达 5 亿美元贷款并换取认股权证，特朗普更在采访中呼吁保住其 1.4 万个工作岗位。Brett 痛批此举纯属佛罗里达州选区政治，与 9/11 后严审复苏方案的 ATSB 贷款截然不同，缺乏可行计划的破产航司不应获此特权。",
+      "quote_en": "You know, Spirit's in trouble, and I'd love somebody to buy Spirit. It's 14,000 jobs. And maybe the federal government should help that one out."
+    },
+    {
+      "start_sec": 796,
+      "title_zh": "僵尸航司危害市场且重创捷蓝",
+      "summary_zh": "Brian 警告称，由政府资金续命的“僵尸航司”往往会做出非理性的定价与运力决策，进而拖累整个行业的健康竞争。尽管美国交通部长 Sean Duffy 在路透社采访中表现出更审慎的态度并坦言此举对捷蓝航空极为不利，但白宫的最终动向仍令业内倍感混乱。",
+      "quote_en": "A lot of carriers hate competing with a zombie airline, especially a government-funded zombie airline, because they make irrational decisions that affect the rest of the industry."
+    },
+    {
+      "start_sec": 1023,
+      "title_zh": "奥黑尔限流谈判上限朝令夕改",
+      "summary_zh": "FAA 决定今年夏季对芝加哥奥黑尔机场实施每日航班上限，迫使航司在高峰日削减约 150 至 200 个起降架次，且以 2025 年夏季份额为基准，令疫情后一度收缩、2025 年才突击增班的美航成为最大赢家。最新公开的听证纪要显示，FAA 提出的上限数字在两天内从 2,400、2,450、2,550、2,608 一路跳变至最终的 2,708 架次，显得毫无准备。",
+      "quote_en": "Then on day two, they say they're up to 2,608, very specific number... but then at some point between the end of the conference and when the order came out, it jumped another hundred to 2,708."
+    },
+    {
+      "start_sec": 1270,
+      "title_zh": "美联航高管怒斥FAA打破先例",
+      "summary_zh": "听证会第三天，美联航全球网络规划与联盟高级副总裁 Patrick Quayle 情绪爆发，指责 FAA 抛弃了以当季计划运力为基准的数十年行业先例，仅凭 IATA 指南硬套 2025 年夏季数据，完全无视同年 10 月美联航新增 5 个登机口、美航失去 4 个登机口的事实。Brett 指出，主导谈判的 FAA 官员 Dan Edwards 缺乏机场管理经验且曾任职美航飞行员，最终仓促离场，难怪 Quayle 痛斥其运作如“香蕉共和国”。",
+      "quote_en": "I am appalled that this is being run like a banana republic."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "head-scratcher",
+      "meaning_zh": "令人费解的事、百思不得其解的难题",
+      "note_zh": "高频美式口语表达，用来形容某项决策或现象荒诞离奇、让人摸不着头脑。",
+      "start_sec": 44
+    },
+    {
+      "term": "kernel of truth",
+      "meaning_zh": "一丝真相、某种事实依据",
+      "note_zh": "常用于评价媒体爆料或行业传闻，意指虽然细节未必全真，但绝非空穴来风。",
+      "start_sec": 254
+    },
+    {
+      "term": "ward of the government",
+      "meaning_zh": "政府的被监护者、依赖政府供养的企业",
+      "note_zh": "原为法律术语，指由政府监护的无行为能力者，此处讽刺破产航司沦为靠联邦财政输血度日的附庸。",
+      "start_sec": 533
+    },
+    {
+      "term": "ATSB loans",
+      "meaning_zh": "航空运输稳定委员会联邦担保贷款",
+      "note_zh": "9/11 事件后美国政府设立的专项航司救助贷款机制，但严格审查商业复苏计划，曾拒绝缺乏可行方案的航司申请。",
+      "start_sec": 655
+    },
+    {
+      "term": "zombie airline",
+      "meaning_zh": "僵尸航司",
+      "note_zh": "航空与金融业常用术语，指本已失去造血能力，却靠破产保护或政府补贴勉强续命、并常以非理性低价扰乱市场的航空公司。",
+      "start_sec": 796
+    },
+    {
+      "term": "get the shaft",
+      "meaning_zh": "吃大亏、被坑惨",
+      "note_zh": "地道美式俚语，指在某项政策或博弈中遭受最不公平的对待或最大利益损害。",
+      "start_sec": 907
+    },
+    {
+      "term": "operations cap",
+      "meaning_zh": "运行架次上限、起降上限",
+      "note_zh": "机场时刻与空管专业术语，指监管机构为缓解拥堵而对机场每日或每小时起降总架次设定的硬性限制。",
+      "start_sec": 1023
+    },
+    {
+      "term": "gird your loins",
+      "meaning_zh": "束紧腰带严阵以待、做好迎战准备",
+      "note_zh": "源自《圣经》的习语，在现代商业评论中常带戏谑或戏剧化色彩，形容为即将到来的硬仗做足准备。",
+      "start_sec": 1179
+    },
+    {
+      "term": "upgauge",
+      "meaning_zh": "机型大型化、换大机型",
+      "note_zh": "航空网络规划核心术语，指在相同起降时刻下改用座位数更多的较大机型执飞，以提升单班运力与收益。",
+      "start_sec": 1553
+    },
+    {
+      "term": "banana republic",
+      "meaning_zh": "香蕉共和国（喻指法治缺失、运作混乱的体制）",
+      "note_zh": "政治与商业评论常用贬义表达，此处被美联航高管用来痛斥 FAA 监管会议毫无章法且随意打破先例。",
+      "start_sec": 1698
+    }
+  ],
+  "references": [
+    {
+      "title": "The Airline Observer",
+      "creator": "Brian Sumers",
+      "category": "media",
+      "note_zh": "Brian 在其航空商业时事通讯中曾对芝加哥奥黑尔机场实施航班上限提出质疑，指出该机场已斥巨资扩建跑道与飞行区基础设施以支持运力增长。",
+      "start_sec": 1048,
+      "links": []
+    },
+    {
+      "title": "U.S. DOT/FAA - Chicago O'Hare International Airport (ORD) Scheduling Reduction Meeting Transcripts",
+      "creator": "U.S. DOT / FAA",
+      "category": "other",
+      "note_zh": "两位主播重点剖析并推荐听众阅读（尤其是第三天记录）的官方听证纪要，完整呈现了 FAA 与美联航就奥黑尔机场夏季航班上限展开的激烈交锋。",
+      "start_sec": 1158,
+      "links": []
+    },
+    {
+      "title": "IATA Worldwide Airport Slot Guidelines",
+      "creator": "IATA",
+      "category": "other",
+      "note_zh": "FAA 在听证会上援引该国际航协机场时刻指南，作为其选择 2025 年夏季这一“最近可比稳定时期”来设定奥黑尔机场削减基准的依据。",
+      "start_sec": 1461,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，《The Airline Observer》的主笔。"
+    },
+    {
+      "id": 2,
+      "start_sec": 5,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》的作者。您正在收听的是《The Air Show》，一档探讨航空业幕后动态的播客。"
+    },
+    {
+      "id": 3,
+      "start_sec": 12,
+      "speaker": "Brett Snyder",
+      "en": "Brian, I'm just going to say it. The government is screwing everything up in this industry right now, and I am fired up.",
+      "zh": "Brian，我就直说了。政府现在正在把整个航空业搅得一团糟，我现在火气很大。"
+    },
+    {
+      "id": 4,
+      "start_sec": 20,
+      "speaker": "Brian Sumers",
+      "en": "Just in this industry, Brett?",
+      "zh": "仅仅是在这个行业吗，Brett？"
+    },
+    {
+      "id": 5,
+      "start_sec": 22,
+      "speaker": "Brett Snyder",
+      "en": "We need to reduce our scope, okay? There's only so much we can talk about in a half an hour. Now, I realize this isn't going to be news to anyone who has checked the price of oil lately, but we aren't even going to talk about oil.",
+      "zh": "我们得缩小讨论范围，好吗？半小时内能聊的内容也就这么多。我明白，对于最近关注过油价的人来说这算不上什么新闻，但我们今天甚至不打算聊油价。"
+    },
+    {
+      "id": 6,
+      "start_sec": 34,
+      "speaker": "Brett Snyder",
+      "en": "There's just been overwhelming weirdness in the decisions coming out of the government, and it is creating real harm in this industry. So I want to talk about it today.",
+      "zh": "政府最近做出的一系列决策简直充满了令人匪夷所思的怪异感，并且正在给这个行业带来实实在在的伤害。所以我今天想聊聊这个。"
+    },
+    {
+      "id": 7,
+      "start_sec": 44,
+      "speaker": "Brett Snyder",
+      "en": "And, uh, no, this isn't just about mergers, but it's also the situation in Chicago, which I should note made for some seriously entertaining reading. It's all just a head-scratcher.",
+      "zh": "呃，不，这不仅仅是关于航司并购，还涉及芝加哥的情况——我得说，那方面的资料读起来真是相当精彩。这一切都让人百思不得其解。"
+    },
+    {
+      "id": 8,
+      "start_sec": 56,
+      "speaker": "Brett Snyder",
+      "en": "Let's start with what's effectively a part two from last week's merger episode with more merger talk.",
+      "zh": "我们先从实质上是上周并购特辑“第二部分”的内容开始，继续聊聊并购话题。"
+    },
+    {
+      "id": 9,
+      "start_sec": 62,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I can't believe we're going to do a second episode on a merger that is extremely unlikely to happen. And this, of course, is the much-discussed, rumored, or maybe not rumored proposal for a United and American merger.",
+      "zh": "是啊，真不敢相信我们要为一桩极不可能发生的并购案做第二期节目。当然，这指的就是被热议的、传闻中（或者也许并非空穴来风）的美联航与美航合并提案。"
+    },
+    {
+      "id": 10,
+      "start_sec": 79,
+      "speaker": "Brian Sumers",
+      "en": "I'm pretty sure that Scott Kirby wants something like this, because as Jon, who is not here today, said last week, Mr. Kirby tends to run on spite and math.",
+      "zh": "我相当确定 Scott Kirby 想要这样的合并，因为正如今天没来的 Jon 上周所说，Kirby 先生做事往往靠的是一股怨气和算计。"
+    },
+    {
+      "id": 11,
+      "start_sec": 91,
+      "speaker": "Brian Sumers",
+      "en": "Of course, Scott Kirby would want to build the world's largest airline by a factor of two, and also pick up some very nice office space not far from his home.",
+      "zh": "当然，Scott Kirby 肯定想打造一家规模两倍于竞争对手的全球最大航司，顺便在离家不远的地方拿下一处非常不错的办公空间。"
+    },
+    {
+      "id": 12,
+      "start_sec": 103,
+      "speaker": "Brian Sumers",
+      "en": "It's just, this is a government-related episode, right, Brett? And I cannot believe the federal government would allow this or even take it seriously.",
+      "zh": "只是，这是一期关于政府的节目，对吧，Brett？我简直无法相信联邦政府会允许这种事，甚至会认真对待它。"
+    },
+    {
+      "id": 13,
+      "start_sec": 114,
+      "speaker": "Brian Sumers",
+      "en": "On an episode a long time ago, I think we joked about antitrust laws being suspended, but I wasn't sure that we'd ever think it would get this dire.",
+      "zh": "很久以前的一期节目里，我记得我们曾开玩笑说反垄断法被暂停了，但我当时可没想过情况会严峻到这种地步。"
+    },
+    {
+      "id": 14,
+      "start_sec": 125,
+      "speaker": "Brian Sumers",
+      "en": "Did you get bombarded with questions over the last week as I did about this possible merger?",
+      "zh": "过去这一周，你是不是也像我一样，被关于这起潜在并购的问题轰炸了？"
+    },
+    {
+      "id": 15,
+      "start_sec": 132,
+      "speaker": "Brett Snyder",
+      "en": "Oh, I sure did. Everyone wanted to know when this was going to happen and if I thought it was a good idea, and my answers were never and no.",
+      "zh": "哦，那可太有了。每个人都想知道这事什么时候发生，以及我是否认为这是个好主意。我的回答是“永远不会”和“不是”。"
+    },
+    {
+      "id": 16,
+      "start_sec": 142,
+      "speaker": "Brett Snyder",
+      "en": "But apparently there was enough noise here, and enough sheer will out of Scott Kirby, I guess, to get American to put out an actual statement on this. It was titled, wait for it, \"Statement from American Airlines.\"",
+      "zh": "但显然这里的噪音够大，我猜 Scott Kirby 的执念也够深，以至于迫使美航就此发布了一份正式声明。它的标题是——你猜怎么着——《美国航空声明》。"
+    },
+    {
+      "id": 17,
+      "start_sec": 155,
+      "speaker": "Brian Sumers",
+      "en": "That is true.",
+      "zh": "确实如此。"
+    },
+    {
+      "id": 18,
+      "start_sec": 156,
+      "speaker": "Brett Snyder",
+      "en": "It is true. I think all their press releases should be titled that way. And then it included a couple of gems in there.",
+      "zh": "确实如此。我觉得他们所有的公关稿都该这么起标题。而且里面还包含了一些精彩的金句。"
+    },
+    {
+      "id": 19,
+      "start_sec": 164,
+      "speaker": "Brett Snyder",
+      "en": "Now, before even getting to the point of said statement from American Airlines, it started by fluffing President Trump, by saying that the airline quote \"appreciates the leadership and strong support\" end quote.",
+      "zh": "在切入这份《美国航空声明》的正题之前，它先是吹捧了一番特朗普总统，称该航司“感谢其领导力和大力支持”。"
+    },
+    {
+      "id": 20,
+      "start_sec": 175,
+      "speaker": "Brett Snyder",
+      "en": "And after suppressing my gag reflex, I finally got to the meat of the statement, which said, quote, \"American Airlines is not engaged with or interested in any discussions regarding a merger with United Airlines,\" end quote.",
+      "zh": "在强忍住反胃感之后，我终于看到了声明的核心内容：“美国航空目前没有参与、也无意参与任何关于与美国联合航空合并的讨论。”"
+    },
+    {
+      "id": 21,
+      "start_sec": 189,
+      "speaker": "Brett Snyder",
+      "en": "It then started the next sentence with, quote, \"While changes in the broader airline marketplace may be necessary,\" end quote, before it just shut things down. So, Brian, what do you make of that?",
+      "zh": "紧接着下一句开头写道：“尽管更广泛的航空市场可能需要做出改变”，随后便直接否决了此事。那么，Brian，你怎么看？"
+    },
+    {
+      "id": 22,
+      "start_sec": 201,
+      "speaker": "Brian Sumers",
+      "en": "Very interesting, Brett. I'm always skeptical about denial statements, because I think we really have to parse them to understand their meaning. And sometimes it's not possible to know exactly what they mean until after the fact.",
+      "zh": "非常有意思，Brett。我对否认声明一向持怀疑态度，因为我觉得我们必须逐字解析才能明白其中的深意。而且有时直到事后，我们才可能确切知道它们到底是什么意思。"
+    },
+    {
+      "id": 23,
+      "start_sec": 218,
+      "speaker": "Brian Sumers",
+      "en": "So, the sentence or the clause about not interested in the merger is very, very clear. Of course, American is not interested in a merger with United Airlines.",
+      "zh": "所以，关于“无意合并”的那句话或从句非常非常明确。当然，美航对与美联航合并毫无兴趣。"
+    },
+    {
+      "id": 24,
+      "start_sec": 230,
+      "speaker": "Brian Sumers",
+      "en": "But what does \"engaged\" mean? I don't know. Does that mean there have never been informal talks at all? Maybe something at Conquistadores del Cielo?",
+      "zh": "但“参与（engaged）”是什么意思？我不知道。这是否意味着从来没有过任何非正式会谈？比如在 Conquistadores del Cielo（航空高管俱乐部）上私下聊过？"
+    },
+    {
+      "id": 25,
+      "start_sec": 242,
+      "speaker": "Brett Snyder",
+      "en": "Well, yes, they were probably down by the river talking about it.",
+      "zh": "嗯，是的，他们大概是在河边散步时聊过这事。"
+    },
+    {
+      "id": 26,
+      "start_sec": 246,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, that's not necessarily an engagement. So who knows? It probably means that if there were talks, the talks haven't gone anywhere.",
+      "zh": "是啊，那倒未必算得上“正式接洽”。所以谁知道呢？这大概意味着即使有过对话，也毫无进展。"
+    },
+    {
+      "id": 27,
+      "start_sec": 254,
+      "speaker": "Brian Sumers",
+      "en": "But look, Brett, this leak came from somewhere last week. I don't think it was made out of thin air. Bloomberg was first to report it. Journalism has changed a lot over the last 10 years, but Bloomberg is still Bloomberg, and if Bloomberg is reporting it, there's some kernel of truth somewhere in it.",
+      "zh": "但你看，Brett，上周的这个消息肯定是从某个地方漏出来的。我不认为这是空穴来风。彭博社最先报道了此事。过去十年新闻业变化很大，但彭博社依然是彭博社，如果彭博社报道了，那里面多少会有几分真实性。"
+    },
+    {
+      "id": 28,
+      "start_sec": 274,
+      "speaker": "Brian Sumers",
+      "en": "Something could be going on. It's just that, Brett, you and I will probably be the last people to know.",
+      "zh": "可能确实有些事情在发生。只是，Brett，你我大概会是最后知道的人。"
+    },
+    {
+      "id": 29,
+      "start_sec": 281,
+      "speaker": "Brian Sumers",
+      "en": "The statement about the broader marketplace was interesting as well. We know that there are other airlines in play. Somehow Spirit is still alive, which is insane after two bankruptcies and the run-up in fuel price.",
+      "zh": "关于更广泛市场的那句表态也很有意思。我们知道还有其他航司处于动荡之中。不知怎么的，精神航空居然还活着，在经历两次破产以及燃油价格飙升之后，这简直太疯狂了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 297,
+      "speaker": "Brian Sumers",
+      "en": "And then JetBlue had its own weirdo internal memo recently when it said it wasn't at risk of bankruptcy this year.",
+      "zh": "此外，捷蓝航空最近也发了一份古怪的内部备忘录，称其今年没有破产风险。"
+    },
+    {
+      "id": 31,
+      "start_sec": 306,
+      "speaker": "Brian Sumers",
+      "en": "What about next year? Who's to say? One more thing, Brett, about American, because you know we never miss a chance to knock American Airlines.",
+      "zh": "那明年呢？谁说得准？Brett，关于美航还有一件事，因为你知道我们从不错过任何一个吐槽美航的机会。"
+    },
+    {
+      "id": 32,
+      "start_sec": 315,
+      "speaker": "Brian Sumers",
+      "en": "Bloomberg reported this rumor coming out from Washington about a proposed merger on Monday, the Monday of last week. And so, you know, by Friday, we kind of forgot about it. We assumed that there was nothing there.",
+      "zh": "彭博社在上周一报道了这则来自华盛顿的拟议合并传闻。于是，到了周五，我们差不多都把这事忘了，以为根本没这回事。"
+    },
+    {
+      "id": 33,
+      "start_sec": 331,
+      "speaker": "Brian Sumers",
+      "en": "But American goes ahead on Friday, and what do they do? They put it back in the news. I'm not sure we ever needed that second statement. I think without the second statement, you and I wouldn't be talking about it today.",
+      "zh": "但美航在周五偏偏发了声明，结果呢？他们又把这事推上了新闻头条。我真不确定我们需不需要那第二份声明。我觉得如果没有那份声明，你我今天都不会在这儿聊这事。"
+    },
+    {
+      "id": 34,
+      "start_sec": 346,
+      "speaker": "Brett Snyder",
+      "en": "Look, you can never miss a good chance to fawn at the feet of the president, Brian. And apparently he liked what American had to say, because on an appearance on CNBC, he said this.",
+      "zh": "听着，Brian，你可不能错过任何向总统表忠心的好机会。显然他很喜欢美航的表态，因为他在 CNBC 露面时说了这番话。"
+    },
+    {
+      "id": 35,
+      "start_sec": 356,
+      "speaker": "Guest",
+      "en": "Have you thought about that proposition? I just heard it two days ago, and I know them both very well. I don't like it. No, I don't mind mergers.",
+      "zh": "你考虑过那个提议吗？我两天前刚听说，我跟这两家都很熟。我不喜欢这个提议。不，我不反感合并。"
+    },
+    {
+      "id": 36,
+      "start_sec": 363,
+      "speaker": "Guest",
+      "en": "With American, it's doing fine, and United is doing very well. I know the United people, they're doing very well. I don't like having them merge. It's just like all of these aerospace companies, the defense companies and aerospace companies.",
+      "zh": "美航干得不错，美联航也干得非常好。我认识美联航的人，他们表现很好。我不希望他们合并。这就像所有这些航空航天公司、国防公司和航空航天公司一样。"
+    },
+    {
+      "id": 37,
+      "start_sec": 376,
+      "speaker": "Brett Snyder",
+      "en": "Okay, let's cut it there because he went into some random lengthy treatise on aerospace. It doesn't matter. But it's hard to find an actual rationale in here, but he doesn't like United's idea.",
+      "zh": "好吧，我们就剪到这里，因为他又开始长篇大论地扯航空航天了。这不重要。不过这里面很难找到什么真正的逻辑，反正他不喜欢美联航的这个想法。"
+    },
+    {
+      "id": 38,
+      "start_sec": 389,
+      "speaker": "Brett Snyder",
+      "en": "At least in the couple of minutes when he was interviewed, he didn't like United's idea. Could have changed his mind by now. Squirrel! We know the states won't like this, we know the EU won't like it, certainly American management will hate it. So is this dead?",
+      "zh": "至少在接受采访的那几分钟里，他不喜欢美联航的想法。现在可能已经改主意了。看，松鼠！我们知道各州不会喜欢，欧盟不会喜欢，美航管理层肯定也讨厌。所以这事黄了吗？"
+    },
+    {
+      "id": 39,
+      "start_sec": 404,
+      "speaker": "Brian Sumers",
+      "en": "Nothing is ever dead, Brett. Well, not in this current climate in Washington, D.C. In less fraught times, of course, when the president goes on television and says, 'I don't like having them merge,' that can usually mean something, because the Department of Justice, which can block any merger or try to block any merger, is part of the administration.",
+      "zh": "Brett，没有什么事是彻底黄了的。至少在华盛顿特区当前的环境下不是。当然，在没那么动荡的时期，当总统在电视上说“我不希望他们合并”时，这通常意味着什么，因为能够阻止或试图阻止任何合并的司法部正是本届政府的一部分。"
+    },
+    {
+      "id": 40,
+      "start_sec": 427,
+      "speaker": "Brian Sumers",
+      "en": "But how can I say this maybe a little bit more charitably than you have? This president has been known to change his mind. Before we go any further, I should say that Scott Kirby has not changed his public tune about consolidation.",
+      "zh": "不过我怎么能说得比你稍微委婉一点呢？这位总统素以改变主意而闻名。在我们继续之前，我得说 Scott Kirby 在行业整合问题上的公开口径并没有改变。"
+    },
+    {
+      "id": 41,
+      "start_sec": 444,
+      "speaker": "Brian Sumers",
+      "en": "We had United's first quarter earnings call on Wednesday, and Scott Kirby also went on TV, and he's generally saying that while he'd like to pick up assets possibly from a failing airline, he still doesn't want to gobble up one. Of course, what do you expect him to say?",
+      "zh": "周三我们听了美联航的第一季度财报电话会，Scott Kirby 也上了电视，他总体上表示，虽然他愿意从一家濒临倒闭的航司那里收购资产，但他仍然不想吞并一整家航司。当然，你还能指望他说什么呢？"
+    },
+    {
+      "id": 42,
+      "start_sec": 463,
+      "speaker": "Brett Snyder",
+      "en": "Well, unless it's American, then he'll gobble the crap out of that one. And all of its debt. But whatever, I think this should be dead. But United's been laying the groundwork for quite some time on this, and they're taking it seriously on their side at least.",
+      "zh": "嗯，除非是美航，那他就会狠狠地把那家吞掉，连同它所有的债务。不过随便吧，我觉得这事应该黄了。但美联航为此已经铺垫了相当长一段时间，至少在他们这边是动真格的。"
+    },
+    {
+      "id": 43,
+      "start_sec": 477,
+      "speaker": "Brett Snyder",
+      "en": "Like we talked about last week, when you interviewed Scott at the APEX Expo last September, and he started talking about the importance of eliminating the so-called trade deficit with foreign airlines. It's such a strange way to look into the industry, but it feeds right into this idea that the U.S. needs to have one big competitive airline to compete with all them foreigners.",
+      "zh": "就像我们上周聊到的，去年九月你在 APEX 博览会上采访 Scott 时，他开始谈论消除与外国航司之间所谓“贸易逆差”的重要性。这种看待行业的方式真是奇怪，但这恰好迎合了这样一种观点：美国需要有一家大型且具竞争力的航司来与那些外国航司抗衡。"
+    },
+    {
+      "id": 44,
+      "start_sec": 498,
+      "speaker": "Brett Snyder",
+      "en": "These things have to be connected, and it just plays out over a long period. And we also know that President Trump is very impressionable, apparently, if you want to be charitable, so we'll just say it that way.",
+      "zh": "这些事情肯定是有联系的，只是在很长一段时间内慢慢显现。而且我们也知道，特朗普总统显然很容易受他人影响——如果你想说得客气点，我们就这么说吧。"
+    },
+    {
+      "id": 45,
+      "start_sec": 510,
+      "speaker": "Brett Snyder",
+      "en": "But we know he's big on trade deficits. So if someone can get in front of him and explain how this is going to help improve America's standing and beat down those evil foreign companies, then he might end up going along with it.",
+      "zh": "但我们知道他非常在意贸易逆差。所以如果有人能走到他面前，向他解释这事将如何有助于提升美国的地位、打压那些邪恶的外国公司，那他最终可能会同意的。"
+    },
+    {
+      "id": 46,
+      "start_sec": 524,
+      "speaker": "Brett Snyder",
+      "en": "It's kind of like who has the last meeting with him before he decides where he wants to go? I can't even imagine being in Washington right now. I would lose my damn mind.",
+      "zh": "这有点像是在他决定要怎么干之前，谁能和他进行最后一次会面？我简直无法想象现在待在华盛顿是什么感觉，我非疯掉不可。"
+    },
+    {
+      "id": 47,
+      "start_sec": 533,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, and you probably wouldn't just lose your damn mind because of whatever is happening with United and American, because this week we have more potential news. As of this recording on Wednesday morning, it appears that Spirit Airlines, twice bankrupt Spirit Airlines, might become a ward of the government, or a partial ward of the government, which might make a major loan to the airline.",
+      "zh": "是啊，Brett，你大概不会只因为美联航和美航的事而发疯，因为本周我们还有更多潜在的大新闻。截至周三上午我们录节目时，两次破产的精神航空似乎可能会被政府接管，或者部分接管，政府可能会向这家航司提供一笔巨额贷款。"
+    },
+    {
+      "id": 48,
+      "start_sec": 561,
+      "speaker": "Brian Sumers",
+      "en": "That's a little bit weird, right? For an administration that generally claims it wants to keep its hands off business?",
+      "zh": "这有点奇怪吧？对于一届通常声称不想干预商业的政府来说。"
+    },
+    {
+      "id": 49,
+      "start_sec": 567,
+      "speaker": "Brett Snyder",
+      "en": "So yes, that was from the same CNBC clip, there was a piece I cut out. I assume that's what we're starting with here, yes?",
+      "zh": "是的，那是同一段 CNBC 视频里的，我剪掉了一部分。我猜我们现在要从那段开始聊，对吧？"
+    },
+    {
+      "id": 50,
+      "start_sec": 583,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, it was this part.",
+      "zh": "对，Brett，就是这部分。"
+    },
+    {
+      "id": 51,
+      "start_sec": 586,
+      "speaker": "Guest",
+      "en": "I'd love somebody to buy Spirit as an example. You know, Spirit's in trouble, and I'd love somebody to buy Spirit. It's 14,000 jobs.",
+      "zh": "举个例子，我非常希望有人能收购精神航空。你知道，精神航空遇到麻烦了，我希望有人能买下它。那可是 14,000 个工作岗位。"
+    },
+    {
+      "id": 52,
+      "start_sec": 594,
+      "speaker": "Guest",
+      "en": "And maybe the federal government should help that one out.",
+      "zh": "也许联邦政府应该帮那家航司一把。"
+    },
+    {
+      "id": 53,
+      "start_sec": 597,
+      "speaker": "Brett Snyder",
+      "en": "No! No it shouldn't! But hey, uh this feeds into the previous discussion, because maybe now if United buys Spirit to help him out, then, you know, he'll repay the favor and let United buy American, too.",
+      "zh": "不！绝对不应该！不过话说回来，这正好接上了我们刚才的讨论，因为也许现在如果美联航买下精神航空来帮他解围，那他就会投桃报李，也让美联航买下美航。"
+    },
+    {
+      "id": 54,
+      "start_sec": 611,
+      "speaker": "Brett Snyder",
+      "en": "This is fucking insane. Can we agree on that?",
+      "zh": "这简直太疯狂了，我们能达成共识吗？"
+    },
+    {
+      "id": 55,
+      "start_sec": 614,
+      "speaker": "Brian Sumers",
+      "en": "Well, Brett, I'm not gonna curse, and uh you know I want to be uh more charitable in this episode. But yeah, I can agree with the sentiment.",
+      "zh": "好吧，Brett，我不会爆粗口，而且你知道我在这一期节目里想表现得更宽容一些。但没错，我同意你的感受。"
+    },
+    {
+      "id": 56,
+      "start_sec": 623,
+      "speaker": "Brett Snyder",
+      "en": "I had started hearing rumors last week about Spirit looking to the feds for a bailout. But, you know, we saw some early reports on that and now he's publicly talking about it, so it shows you just how much power you have when you're a Florida company, apparently.",
+      "zh": "我上周就开始听到传言，说精神航空在向联邦政府寻求救助。我们当时看到了一些早期报道，而现在他公开谈论这件事了，这显然说明了当你是一家佛罗里达州的公司时，你有多大的影响力。"
+    },
+    {
+      "id": 57,
+      "start_sec": 638,
+      "speaker": "Brett Snyder",
+      "en": "Because this is one of the dumbest ideas I've ever heard, and that's saying a lot. I've heard a lot of dumb ideas. Uh but Spirit is a failing company, in bankruptcy right now.",
+      "zh": "因为这是我听过的最愚蠢的主意之一，这已经很说明问题了，我听过很多愚蠢的主意。但精神航空是一家正在走向失败的公司，目前正处于破产状态。"
+    },
+    {
+      "id": 58,
+      "start_sec": 648,
+      "speaker": "Brett Snyder",
+      "en": "Is this a quasi-free market, or are we just going to play politics with it all? Because Spirit, it's not like they even have a good plan.",
+      "zh": "这到底算是一个准自由市场，还是我们打算把这一切都拿来搞政治？因为精神航空，他们甚至连一个好的计划都没有。"
+    },
+    {
+      "id": 59,
+      "start_sec": 655,
+      "speaker": "Brett Snyder",
+      "en": "We could go back after 9/11, right, where they had the ATSB loans and airlines had to make a pitch for why they deserved a loan. And airlines were turned down for that when they didn't have a good plan.",
+      "zh": "我们可以回顾一下 9/11 之后，对吧，当时有航空运输稳定委员会（ATSB）的贷款，航司必须陈述理由说明为什么自己配得上这笔贷款。如果航司没有好的计划，就会被拒绝。"
+    },
+    {
+      "id": 60,
+      "start_sec": 665,
+      "speaker": "Brett Snyder",
+      "en": "Spirit does not have a good plan, and yet here it is getting singled out for special treatment. It's insane.",
+      "zh": "精神航空没有一个好的计划，但它现在却被单独挑出来给予特殊待遇。这太疯狂了。"
+    },
+    {
+      "id": 61,
+      "start_sec": 671,
+      "speaker": "Brian Sumers",
+      "en": "I'll talk about Spirit in a moment, uh but quick tangent here today, uh in homage uh to Jon who likes to do this sort of thing. You talked about uh very dumb ideas.",
+      "zh": "我待会儿再聊精神航空，但今天先稍微跑个题，向喜欢这么干的 Jon 致敬一下。你刚才提到了非常愚蠢的主意。"
+    },
+    {
+      "id": 62,
+      "start_sec": 681,
+      "speaker": "Brian Sumers",
+      "en": "There's a very dumb idea that we're hearing now from this administration that I don't think we're going to go into detail on today: supersonic travel. So don't forget that one, Brett.",
+      "zh": "我们现在从这届政府那里听到了一个非常愚蠢的主意，我想我们今天不会展开细聊：超音速旅行。所以别忘了那个，Brett。"
+    },
+    {
+      "id": 63,
+      "start_sec": 691,
+      "speaker": "Brett Snyder",
+      "en": "Yes, right, it's coming overland, it's gonna be here soon. Like just distraction, man, that's the name of the game. Let's talk about dumb stuff that doesn't matter.",
+      "zh": "是啊，没错，它要飞越陆地了，很快就要来了。这纯粹就是转移注意力，老兄，这就是他们的套路。让我们聊聊无关紧要的蠢事吧。"
+    },
+    {
+      "id": 64,
+      "start_sec": 701,
+      "speaker": "Brian Sumers",
+      "en": "Back to Spirit, which is important for our world covering airlines. Uh I guess a merger is still possible, although I don't know what the partner would be, who uh would want it.",
+      "zh": "回到精神航空，这对我们报道航空业来说很重要。我想合并仍然是有可能的，虽然我不知道合作伙伴会是谁，谁会想要它。"
+    },
+    {
+      "id": 65,
+      "start_sec": 713,
+      "speaker": "Brian Sumers",
+      "en": "As we record here, uh the Wall Street Journal is reporting that the U.S. government could loan the airline as much as 500 million dollars, and the government would receive warrants to take a potential significant stake in the airline.",
+      "zh": "就在我们录制节目的时候，《华尔街日报》报道称，美国政府可能会向这家航司提供高达 5 亿美元的贷款，而政府将获得认股权证，从而有可能持有该航司的大量股份。"
+    },
+    {
+      "id": 66,
+      "start_sec": 732,
+      "speaker": "Brett Snyder",
+      "en": "The merger idea would have been kind of brilliant. It's also still stupid, but kind of brilliant, because then you're creating this very specific case where you're going to start bailing someone out, right? That not everyone else is going to come and meet that threshold.",
+      "zh": "合并的主意本来还算有点高明。虽然还是很愚蠢，但有点高明，因为那样你就创造了一个非常具体的先例来开始救助某家公司，对吧？不是其他所有人都能来达到那个门槛的。"
+    },
+    {
+      "id": 67,
+      "start_sec": 747,
+      "speaker": "Brett Snyder",
+      "en": "Um but this is clearly just we're going to do this no matter what. Obviously losing jobs is bad, you don't want to lose 14,000 jobs. But I can bet you anything that if Spirit were not based in Florida, say maybe California, Illinois, President wouldn't care.",
+      "zh": "但这显然就是“不管怎样我们都要这么做”。显然失业是件坏事，你不想失去 14,000 个工作岗位。但我敢打赌，如果精神航空的总部不在佛罗里达州，而是在加州或伊利诺伊州，总统就不会在乎了。"
+    },
+    {
+      "id": 68,
+      "start_sec": 764,
+      "speaker": "Brett Snyder",
+      "en": "Uh this is about politics, and Florida gets more attention. But while we're talking about these 14,000 jobs, that is a false narrative. There aren't going to be 14,000 lost jobs if you save Spirit—net lost jobs.",
+      "zh": "这就是政治，佛罗里达州得到了更多的关注。但既然我们在谈论这 14,000 个工作岗位，那其实是一个虚假的叙事。如果你不救精神航空，也不会有 14,000 个净流失的工作岗位。"
+    },
+    {
+      "id": 69,
+      "start_sec": 779,
+      "speaker": "Brett Snyder",
+      "en": "So if a dying airline like Spirit goes away, a lot of those frontline people will be swept up by other airlines. You mentioned it yourself, United is interested in picking at carcasses, could pick people up with that.",
+      "zh": "所以如果像精神航空这样垂死的航司倒闭了，很多一线员工会被其他航司吸纳。你自己也提到了，美联航有兴趣去捡漏，借此也能招走一批人。"
+    },
+    {
+      "id": 70,
+      "start_sec": 790,
+      "speaker": "Brett Snyder",
+      "en": "And the rest of it, yes, will go away. Some jobs will go away, but that's because Spirit is not a viable airline.",
+      "zh": "至于剩下的部分，是的，会消失。一些工作岗位会消失，但那是因为精神航空不是一家有生存能力的航司。"
+    },
+    {
+      "id": 71,
+      "start_sec": 796,
+      "speaker": "Brian Sumers",
+      "en": "Right, Brett, there are repercussions here that I don't know if the government is thinking about. Uh throughout the time of airlines, uh a lot of carriers hate competing with a zombie airline, especially a government-funded zombie airline, because they make irrational decisions that affect the rest of the industry.",
+      "zh": "没错，Brett，这会带来一系列连锁反应，我不知道政府有没有考虑到。纵观航空业的历史，很多航司都讨厌与“僵尸航司”竞争，尤其是政府资助的僵尸航司，因为它们会做出非理性的决定，从而影响整个行业。"
+    },
+    {
+      "id": 72,
+      "start_sec": 819,
+      "speaker": "Brett Snyder",
+      "en": "Right, so you save 14,000 jobs, but now maybe you're going to lose jobs elsewhere because these airlines can't compete and shouldn't have to compete with this airline that shouldn't exist.",
+      "zh": "对，所以你保住了 14,000 个工作岗位，但现在其他地方可能会失去工作岗位，因为这些航司无法竞争，也不应该被迫与这家本不该存在的航司竞争。"
+    },
+    {
+      "id": 73,
+      "start_sec": 828,
+      "speaker": "Brett Snyder",
+      "en": "So are we supposed to save a failing airline just to save jobs at that specific airline? The whole thing makes no sense.",
+      "zh": "难道我们应该仅仅为了保住某家特定航司的工作岗位，就去拯救一家濒临倒闭的航司吗？整件事毫无道理。"
+    },
+    {
+      "id": 74,
+      "start_sec": 835,
+      "speaker": "Brett Snyder",
+      "en": "Like, I guess it isn't crazy, but when you say it, it sounds like it is, that we have a Republican president arguing for the importance of a social safety net, but like a highly selective one. I don't know.",
+      "zh": "我觉得这倒不算疯狂，但说出来听起来确实很荒谬：我们居然有一位共和党总统在极力主张社会安全网的重要性，而且还是一个高度选择性的安全网。我真搞不懂。"
+    },
+    {
+      "id": 75,
+      "start_sec": 847,
+      "speaker": "Brian Sumers",
+      "en": "I do find it interesting that we have a lot of public statements from the administration that conflict with each other. So, uh Transportation Secretary Sean Duffy did an interview with Reuters and he sounded more rational.",
+      "zh": "我确实觉得很有意思，政府发表了很多相互矛盾的公开声明。交通部长 Sean Duffy 接受了路透社的采访，他听起来就理性多了。"
+    },
+    {
+      "id": 76,
+      "start_sec": 862,
+      "speaker": "Brian Sumers",
+      "en": "He said, uh, it takes a lot more work from inside the government to figure out where we should go. By the way, if you do Spirit, who comes next? Who is the third?",
+      "zh": "他说，政府内部还需要做更多工作来弄清楚我们该往哪个方向走。顺便问一句，如果你救了精神航空，下一个是谁？第三个又是谁？"
+    },
+    {
+      "id": 77,
+      "start_sec": 873,
+      "speaker": "Brett Snyder",
+      "en": "Yes, that is rational, except for the part that it takes a lot more work from inside the government, which is clearly not true, since they've already magically gotten to the point where they're finalizing this.",
+      "zh": "是的，这很理性，除了“政府内部需要做更多工作”那部分——这显然不是真的，因为他们已经神奇地到了最终敲定这件事的地步。"
+    },
+    {
+      "id": 78,
+      "start_sec": 885,
+      "speaker": "Brett Snyder",
+      "en": "But what that sounds like to me is that another airline got to Duffy in order to set him straight, and he said as much, I think.",
+      "zh": "但对我来说，这听起来像是另一家航司找了 Duffy，好让他清醒过来，我想他自己也差不多这么说了。"
+    },
+    {
+      "id": 79,
+      "start_sec": 894,
+      "speaker": "Brett Snyder",
+      "en": "It was quote, if Spirit goes away, it's better for JetBlue. If we bail out Spirit, I can't imagine JetBlue would love that, end quote. No kidding. Uh but that message apparently didn't make it to the president, or he decided he didn't care.",
+      "zh": "原话是：“如果精神航空消失了，这对捷蓝航空更有利。如果我们救助精神航空，我无法想象捷蓝航空会喜欢这样。”这还用说吗。但那个信息显然没有传到总统那里，或者他决定不在乎。"
+    },
+    {
+      "id": 80,
+      "start_sec": 907,
+      "speaker": "Brett Snyder",
+      "en": "Maybe because JetBlue is a New York company, forget that they have a huge presence in Florida. But in all of this, JetBlue absolutely is the one getting the biggest shaft here, assuming this actually happens.",
+      "zh": "也许是因为捷蓝航空是一家纽约公司，大家忘了他们在佛罗里达州也有庞大的业务布局。但在这整件事中，假设这真的发生，捷蓝航空绝对是吃亏最大的一方。"
+    },
+    {
+      "id": 81,
+      "start_sec": 919,
+      "speaker": "Brian Sumers",
+      "en": "I'm not sure, Brett. Is this all a breath of fresh air, or is it a mess?",
+      "zh": "我说不准，Brett。这一切究竟是令人耳目一新的举措，还是彻底的一团糟？"
+    },
+    {
+      "id": 82,
+      "start_sec": 924,
+      "speaker": "Brett Snyder",
+      "en": "This is so fucked up.",
+      "zh": "这简直太荒唐了。"
+    },
+    {
+      "id": 83,
+      "start_sec": 926,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I'm going to cut you off there because you seem very, very, very upset. Let's take a break here, and then let's come back and talk about what the government has done in Chicago.",
+      "zh": "Brett，我得在这儿打断你一下，因为你看起来非常、非常、非常生气。我们先休息一下，然后回来聊聊政府在芝加哥做了什么。"
+    },
+    {
+      "id": 84,
+      "start_sec": 939,
+      "speaker": "Brian Sumers",
+      "en": "If you saw the transcripts that the government released about some of the talks in DC, you know these got a little bit wild.",
+      "zh": "如果你看过政府公布的关于华盛顿特区部分会谈的文字记录，你就会知道场面变得有点失控了。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1023,
+      "speaker": "Brian Sumers",
+      "en": "We're back. Let's talk Chicago, Brett. We remember the government decided that it would implement an operations cap of about 2,700 movements a day at O'Hare this summer.",
+      "zh": "我们回来了。来聊聊芝加哥吧，Brett。我们记得政府决定今年夏天在奥黑尔机场实施每天约 2,700 架次的起降总量上限。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1036,
+      "speaker": "Brian Sumers",
+      "en": "And so American and United, which scheduled far more flights than that, would have to reduce their flying to match their share in summer 2025.",
+      "zh": "因此，排班数量远超这一上限的美航和美联航，将不得不削减航班，以匹配它们在 2025 年夏季的份额。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1048,
+      "speaker": "Brian Sumers",
+      "en": "I am no operations genius, but in my newsletter, The Airline Observer, I was a little bit skeptical of this because I know Chicago spent an absolute fortune on airfield and runway improvements precisely to allow the airport to grow.",
+      "zh": "我不是什么运行天才，但在我的通讯《The Airline Observer》中，我对此有点怀疑，因为我知道芝加哥在飞行区和跑道改扩建上花了巨资，正是为了让机场能够继续增长。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1066,
+      "speaker": "Brian Sumers",
+      "en": "I know that United is not happy about what transpired here, although, let's be honest, United is going to save a boatload of money by not flying those extra departures.",
+      "zh": "我知道美联航对这里发生的事情并不高兴，不过老实说，不飞那些额外的出港航班，美联航将省下一大笔钱。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1077,
+      "speaker": "Brian Sumers",
+      "en": "I think United is upset about what this decision has done for its competitive, its relative position in Chicago compared to American.",
+      "zh": "我认为美联航真正不满的是，这一决定对它在芝加哥相对于美航的竞争地位造成了影响。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1087,
+      "speaker": "Brett Snyder",
+      "en": "Yes. So, high level, I think on most peak days it looks like about 150 to 200 operations per day get cut. They have to go somehow.",
+      "zh": "是的。从宏观上看，我认为在大多数高峰日，每天大约有 150 到 200 个起降架次被削减。这些航班总得想办法砍掉。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1096,
+      "speaker": "Brian Sumers",
+      "en": "Is that both airlines, or is that only one of the airlines?",
+      "zh": "这是两家航司加起来的数量，还是只有其中一家？"
+    },
+    {
+      "id": 92,
+      "start_sec": 1099,
+      "speaker": "Brett Snyder",
+      "en": "That's total. International carriers are exempt from this anyway. This is just from what was filed. There perhaps have been other changes. We'll see how it all shakes out.",
+      "zh": "这是总数。国际航司反正不受此限制。这只是根据已提交的排班计划得出的，也许还会有其他调整，我们拭目以待。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1111,
+      "speaker": "Brett Snyder",
+      "en": "We've already seen May get reduced, and that's about in the range of what happened there. But, you know, I think they just needed to get that out of the way as quick as they could, and the rest of the summer we'll see soon enough.",
+      "zh": "我们已经看到 5 月份的航班被削减了，规模大概就在那个范围内。但我想他们只是需要尽快把这部分处理完，今年夏天余下时间的情况我们很快就会看到了。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1122,
+      "speaker": "Brett Snyder",
+      "en": "So, in my mind, American comes out of this as the winner, no question. It absolutely made the decision to neglect Chicago after the pandemic and focus on the Sunbelt, while United built up Chicago.",
+      "zh": "所以在我看来，美航毫无疑问是这次事件的赢家。疫情之后，美航确实决定冷落芝加哥、把重心放在阳光地带，而美联航则在芝加哥大举扩张。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1133,
+      "speaker": "Brett Snyder",
+      "en": "And then American decided it wanted to be competitive again once it realized it was going to lose gates. So it raced to add more flights in 2025.",
+      "zh": "后来美航意识到自己要失去登机口了，于是决定重新参与竞争，并在 2025 年急忙增加更多航班。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1143,
+      "speaker": "Brett Snyder",
+      "en": "And because of that, the feds decided to base allocations on that summer, 2025. And that is bad news for United, which ideally wanted it based on what was already filed for this upcoming summer to be the baseline, and there is an argument to be made here.",
+      "zh": "正因为如此，联邦政府决定以 2025 年夏季作为时刻分配的基准。这对美联航来说是个坏消息，它理想中希望以今年即将到来的夏季已提交的排班作为基准，而且这确实有一定道理。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1158,
+      "speaker": "Brian Sumers",
+      "en": "Indeed, Brett. We like this proceeding because things got quite heated according to these government transcripts released this week.",
+      "zh": "确实如此，Brett。我们很关注这个程序，因为根据本周公布的政府文字记录，现场气氛变得相当激烈。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1167,
+      "speaker": "Brian Sumers",
+      "en": "They are long, there are three parts, but I'd recommend people who are obsessed with this stuff look at the third day specifically. We'll put a link in the show notes here.",
+      "zh": "记录很长，共有三部分，但我建议对这类事情着迷的朋友专门去看看第三天的内容。我们会在节目简介里放上链接。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1178,
+      "speaker": "Brett Snyder",
+      "en": "It's so good.",
+      "zh": "实在太精彩了。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1179,
+      "speaker": "Brian Sumers",
+      "en": "American was pretty matter-of-fact, while United seemed to channel its inner Vasu Raja. Remember when he said something like, 'gird your loins' regarding the Northeast Alliance?",
+      "zh": "美航表现得相当就事论事，而美联航似乎附体了 Vasu Raja 的风格。还记得他当年谈到东北联盟时说过类似“束紧腰带准备迎战”的话吗？"
+    },
+    {
+      "id": 101,
+      "start_sec": 1193,
+      "speaker": "Brian Sumers",
+      "en": "Uh, that was a good one.",
+      "zh": "呃，那句确实挺妙的。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1195,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, this one definitely requires getting some popcorn to read it, even with the redactions. I wish we didn't have those, but there's still plenty in here.",
+      "zh": "是啊，看这份记录绝对得备好爆米花，哪怕里面有不少涂黑删节的内容。我真希望没有那些删节，但即便如此，里面的猛料也已经够多了。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1203,
+      "speaker": "Brett Snyder",
+      "en": "The first thing that I found to be crazy about this though, cause this is a government episode, right? How much the numbers bounced around here in this discussion. Like the FAA seemed so unprepared for this, it's wild to me.",
+      "zh": "不过我发现这里面最离谱的第一件事是，毕竟这期聊的是政府嘛，对吧？在这次讨论中，数字居然变来变去。FAA 看起来对此完全没有做好准备，这在我看来简直太荒唐了。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1216,
+      "speaker": "Brett Snyder",
+      "en": "So they come into the meeting like, FAA administrator Bryan Bedford said it would need to get operations down to around 2,500 operations per day, right? But then the Feds come into the first session and say, well, it's 2,400, with no explanation at all. And there seemed to be some confusion there.",
+      "zh": "他们来开会时，FAA 局长 Bryan Bedford 说需要将每天的起降架次削减到 2,500 架次左右，对吧？但联邦政府的人在第一场会议上却说，嗯，是 2,400 架次，而且没有任何解释。当时现场似乎就有些混乱。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1232,
+      "speaker": "Brett Snyder",
+      "en": "And then at one point that became 2,450 and I don't even know why. I feel like they just, maybe someone said, hey man, you can go up 50 if you need to.",
+      "zh": "然后到了某个时候，这个数字又变成了 2,450，我甚至不知道为什么。我感觉他们就像是，也许有人随口说了句，嘿伙计，如果需要的话你可以往上加 50。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1240,
+      "speaker": "Brett Snyder",
+      "en": "But then in the middle of the day, the first day, they come back and say, oh, we've upped the cap to 2,550. They got approval from somewhere that magically that's going to be okay now.",
+      "zh": "但到了第一天中午，他们回来又说，哦，我们把上限提高到了 2,550。他们不知从哪儿拿到了批准，神奇地觉得现在这个数字就没问题了。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1251,
+      "speaker": "Brett Snyder",
+      "en": "And then on day two, they say they're up to 2,608, very specific number. But they did say that that was quote a hard line, but then at some point between the end of the conference and when the order came out, it jumped another hundred to 2,708. I have no idea how any airlines can work like this.",
+      "zh": "到了第二天，他们说上限提高到了 2,608，一个非常具体的数字。他们当时确实说这是所谓的“硬性底线”，但在会议结束到正式命令出台之间的某个时候，这个数字又跳涨了 100，变成了 2,708。我真不知道航司在这种环境下还怎么开展工作。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1270,
+      "speaker": "Brian Sumers",
+      "en": "United is certainly not happy about working like this. I think my favorite parts, and yours as well from the transcript, were just the public frustration from Patrick Quayle, United's senior vice president of global network planning and alliances.",
+      "zh": "美联航肯定很不喜欢这样工作。我觉得在这份文字记录中，我最喜欢——想必你也是——的部分，就是美联航全球网络规划与联盟高级副总裁 Patrick Quayle 公开表达的不满。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1288,
+      "speaker": "Brian Sumers",
+      "en": "There was a lot of back and forth over these days, but what I loved is when Quayle came in a little hot on day three, just in the beginning.",
+      "zh": "这几天双方来来回回交锋了很多次，但我最喜欢的是 Quayle 在第三天一开场就火气有点大。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1298,
+      "speaker": "Brett Snyder",
+      "en": "A little hot.",
+      "zh": "有点大。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1299,
+      "speaker": "Brian Sumers",
+      "en": "Little hot. When it became clear I think that United was not going to get its way. So associate administrator of airports Dan Edwards, who was in charge of these proceedings, said, I trust you had a good night. And do you know how Quayle responded?",
+      "zh": "确实有点大。当时我想已经很明显，美联航无法如愿以偿了。于是负责主持这些程序的机场副局长 Dan Edwards 说：“我相信你昨晚休息得不错。”你知道 Quayle 是怎么回应的吗？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1316,
+      "speaker": "Brett Snyder",
+      "en": "I do, but I'll let you say it.",
+      "zh": "我知道，但还是由你来说吧。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1318,
+      "speaker": "Brian Sumers",
+      "en": "He said, we had a night. It's so good.",
+      "zh": "他说：“我们确实度过了一个夜晚。”太绝了。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1323,
+      "speaker": "Brett Snyder",
+      "en": "I mean, that just starting that on day three, like I knew that was it. I couldn't stop reading this thing, it was going to be hilarious. Because United was just absolutely relentless in trying to sway the FAA's opinion. And to the surprise of probably nobody, it did not succeed.",
+      "zh": "我是说，第三天一开场就来这么一句，我就知道稳了。我根本停不下来，一直在看这份记录，简直太精彩了。因为美联航在试图动摇 FAA 的立场方面可谓不遗余力。但大概不出任何人所料，它并没有成功。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1341,
+      "speaker": "Brett Snyder",
+      "en": "But buried in some of this very overt anger, I think, you know, United did make some real salient points. It just fell on deaf ears.",
+      "zh": "不过，在这些非常直白的愤怒背后，我觉得美联航其实提出了一些非常切中要害的观点。只是对方根本充耳不闻。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1353,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I think United executives had a reason to be frustrated because it wasn't quite clear how all of this was going to work and how the FAA was going to make its decisions.",
+      "zh": "是的，我觉得美联航的高管们有理由感到沮丧，因为当时并不太清楚这一切将如何运作，也不清楚 FAA 将如何做出决定。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1366,
+      "speaker": "Brian Sumers",
+      "en": "So United did a nice job I think of pointing to precedent, what came before, because that's often very salient, it helps an airline or any company make an argument.",
+      "zh": "所以我觉得美联航在援引先例方面做得不错，也就是以往的做法，因为这通常非常有说服力，能帮助航司或任何公司立住论点。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1378,
+      "speaker": "Brian Sumers",
+      "en": "So it cited previous examples when the FAA was required to reduce operations, and in those cases, the government used planned operations for the impacted period, not going back in time, to determine the reductions.",
+      "zh": "因此，它列举了此前 FAA 被要求削减起降架次的例子，在那些案例中，政府都是以受影响时期的计划起降架次作为基准来确定削减幅度，而不是回溯过去的时间。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1395,
+      "speaker": "Brian Sumers",
+      "en": "Quayle cited previous issues in Chicago, Newark, London, Amsterdam, San Francisco, and don't forget, Bogota.",
+      "zh": "Quayle 列举了此前在芝加哥、纽瓦克、伦敦、阿姆斯特丹、旧金山出现过的问题，还有别忘了，波哥大。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1404,
+      "speaker": "Brian Sumers",
+      "en": "But here the FAA chose a prior, maybe arbitrary time, on which to base the cuts, and Quayle called this quote, sheer madness, and then he said very bluntly, this is not right, you're blowing up precedent, which I think they did.",
+      "zh": "但这一次，FAA 选择了一个过去的、甚至可以说是武断的时间段作为削减基准，Quayle 称之为“纯粹的疯狂”，然后他非常直白地说：“这不对，你们正在打破先例。”我觉得 FAA 确实这么做了。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1419,
+      "speaker": "Brian Sumers",
+      "en": "And then he went on to say quote, this is real jobs, real people's careers, real mortgages, this is not an academic exercise.",
+      "zh": "接着他又说道：“这关系到实实在在的工作、实实在在的职业生涯、实实在在的房贷，这不是一场学术演练。”"
+    },
+    {
+      "id": 122,
+      "start_sec": 1428,
+      "speaker": "Brian Sumers",
+      "en": "And then a bit of a jab, and I find it incredibly rich that a Republican administration is trying to distort market forces and upend decades of precedent.",
+      "zh": "然后他还讽刺了一句：“我觉得真是莫大的讽刺，一个共和党政府竟然试图扭曲市场力量，推翻几十年的先例。”"
+    },
+    {
+      "id": 123,
+      "start_sec": 1439,
+      "speaker": "Brett Snyder",
+      "en": "It's not often you can really just feel the anger coming off the page in a transcript, but this one was absolutely palpable. And I get the emotion, but I'm also not surprised it did not move the FAA to change things around either.",
+      "zh": "在文字记录里能让你直接感受到怒火扑面而来的情况并不多见，但这一次绝对是显而易见的。我能理解这种情绪，但同样地，这没能促使 FAA 改变决定，我也并不感到意外。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1453,
+      "speaker": "Brett Snyder",
+      "en": "It did take some badgering just to get the FAA to explain why it chose summer 2025 in the first place, right?",
+      "zh": "而且他们还费了一番周折追问，才让 FAA 解释为什么当初会选择 2025 年夏季作为基准，对吧？"
+    },
+    {
+      "id": 125,
+      "start_sec": 1461,
+      "speaker": "Brian Sumers",
+      "en": "Yes, and apparently it all had to do with our favorite document or whatever it is, the IATA Worldwide Airport Slot Guidelines. According to those, the FAA is supposed to use the most recent comparable period.",
+      "zh": "是的，显然这一切都与我们最喜欢的那个文件——或者不管它叫什么——IATA《全球机场时刻准则》有关。根据该准则，FAA 应该使用最近的可比时期。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1479,
+      "speaker": "Brian Sumers",
+      "en": "United pointed out that these are just guidelines and that precedent is much more important, but the FAA said it chose to go with the most recent stable time period since so much has changed more recently. United understandably disagreed.",
+      "zh": "美联航指出，这些只是指导方针，先例要重要得多，但 FAA 表示，由于近期情况变化太大，他们选择采用最近一个稳定的时期。美联航对此表示异议，这也是可以理解的。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1497,
+      "speaker": "Brett Snyder",
+      "en": "I can understand why the FAA did what it did in a vacuum, but the more I think about this, the more I think the FAA really screwed this up.",
+      "zh": "如果脱离现实背景来看，我能理解 FAA 为什么这么做，但我越想这件事，就越觉得 FAA 这次真的把事情搞砸了。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1505,
+      "speaker": "Brett Snyder",
+      "en": "So FAA decided to use summer 2025 for its baseline, right? But nearly all of summer 2025 was operated using the gate allocations at the airport from before.",
+      "zh": "所以 FAA 决定以 2025 年夏季作为基准，对吧？但 2025 年夏季几乎全部运营都是基于机场之前的登机口分配方案。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1516,
+      "speaker": "Brett Snyder",
+      "en": "Remember in the Chicago lease, every year there's this gate reallocation process, but the gates don't change hands until October. So, in October 2025, United gained five new gates, and I think American lost four.",
+      "zh": "记住，在芝加哥的租赁协议中，每年都有一次登机口重新分配流程，但登机口要到 10 月才正式易主。因此，在 2025 年 10 月，美联航新增了 5 个登机口，而美航好像失去了 4 个。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1532,
+      "speaker": "Brett Snyder",
+      "en": "So, if you're forcing proportional operations based on summer 2025, shouldn't you have made an adjustment for the change in the hands of all those gates?",
+      "zh": "那么，如果你要根据 2025 年夏季的数据强制按比例削减航班，难道不应该针对这些登机口易主的变化做出调整吗？"
+    },
+    {
+      "id": 131,
+      "start_sec": 1541,
+      "speaker": "Brett Snyder",
+      "en": "Because the FAA is effectively choosing American and invalidating all the work United's done to gain more gates, because if United can't increase operations, it's not going to lose those gates in the next reallocation.",
+      "zh": "因为 FAA 实际上是在偏袒美航，让美联航为争取更多登机口所做的一切努力付诸东流；不过如果美联航无法增加航班量，他们在下一次重新分配时也不会失去那些登机口。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1553,
+      "speaker": "Brett Snyder",
+      "en": "So, when confronted with that, the FAA just said gates aren't their problem. But then they started talking about who upgauged more as some kind of weird justification, but that also shouldn't be their problem.",
+      "zh": "所以，当被问及这个问题时，FAA 只是说登机口不是他们的问题。但随后他们又开始谈论谁换大机型换得更多，以此作为一种奇怪的辩解，但这同样不该是他们管的事。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1564,
+      "speaker": "Brett Snyder",
+      "en": "It was just, it was such a weird exchange. It seems like there was some kind of an agenda there, but it also could have been that they were just flustered and outmatched by people who actually understand the industry.",
+      "zh": "那真是一场非常诡异的交锋。感觉他们似乎带有某种既定议程，但也可能是因为他们在真正懂行的人面前手足无措、完全招架不住。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1575,
+      "speaker": "Brett Snyder",
+      "en": "So, at the end it was so weird, they just said they had a hard stop, which apparently was never communicated, and then they just walked away.",
+      "zh": "所以到了最后，情况变得非常离谱，他们直接说时间到了必须结束——显然之前从未沟通过这件事——然后就直接起身走人了。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1583,
+      "speaker": "Brian Sumers",
+      "en": "So bizarre, Brett.",
+      "zh": "太荒诞了，Brett。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1585,
+      "speaker": "Brett Snyder",
+      "en": "I think what this shows is the importance of having good people in government who actually understand what's happening in great detail. After all, Assistant Secretary Edwards here, he's new to government, he's been in it for less than a year.",
+      "zh": "我认为这恰恰说明了政府中拥有真正深入了解行业细节的优秀人才是多么重要。毕竟，这里的助理部长 Edwards 是政府新人，入职还不到一年。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1599,
+      "speaker": "Brett Snyder",
+      "en": "But he's the one that had these interactions on the third day, as I think he was the ranking official from FAA. I mean there were attorneys there, there were a bunch of people there, but...",
+      "zh": "但第三天就是他在主导这些对话，因为我认为他是 FAA 当时级别最高的官员。当然现场还有律师和一大群其他人，但……"
+    },
+    {
+      "id": 138,
+      "start_sec": 1608,
+      "speaker": "Brett Snyder",
+      "en": "But he doesn't have airport experience. The closest thing would probably be that he was actually a pilot for American from 2000 to 2004.",
+      "zh": "但他并没有机场运营经验。最接近的经历大概是他在 2000 年到 2004 年期间曾担任美航的飞行员。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1616,
+      "speaker": "Brett Snyder",
+      "en": "That, by the way, isn't even in his official bio or on LinkedIn, which seems like a strange omission. But the point is that this isn't his area of expertise.",
+      "zh": "顺便一提，这段经历甚至没有写在他的官方简历或 LinkedIn 上，这似乎是一个奇怪的遗漏。但重点是，这并不是他的专业领域。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1625,
+      "speaker": "Brett Snyder",
+      "en": "So, it's probably all the other career people in the FAA that did the hard work and could have possibly explained it better, but instead he just sat there and just got hammered.",
+      "zh": "所以，真正干活的可能是 FAA 里那些资深的职业官员，他们本可以解释得更清楚，但结果却是他坐在那里被各方炮轰得体无完肤。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1634,
+      "speaker": "Brian Sumers",
+      "en": "What are you most mad about, Brett? Is it the outcome or is it just the way this was all handled?",
+      "zh": "Brett，你最生气的是什么？是这个结果，还是整件事的处理方式？"
+    },
+    {
+      "id": 142,
+      "start_sec": 1641,
+      "speaker": "Brett Snyder",
+      "en": "Can't I just be mad about everything, Brian? Because that's how I feel today.",
+      "zh": "Brian，我不能对所有事都生气吗？因为这就是我今天的感受。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1646,
+      "speaker": "Brett Snyder",
+      "en": "Look, the outcome is very messy, and I see a clear problem with it. There should have been an adjustment for the change in gates, they just didn't want to touch that.",
+      "zh": "你看，这个结果一团糟，我能看出其中明显的问题。他们本应该针对登机口的变化做出调整，只是他们根本不想碰这个问题。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1656,
+      "speaker": "Brett Snyder",
+      "en": "There were probably several ways they could have done this with more nuance, but nuance does not seem to be the government's cup of tea.",
+      "zh": "他们本来有很多种更细致妥善的处理方式，但精细化处理似乎并不是这届政府的强项。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1661,
+      "speaker": "Brett Snyder",
+      "en": "So, now it probably falls on O'Hare to figure out how they should handle gates because now this is just a mess. Maybe they won't do anything, I don't know.",
+      "zh": "所以，现在可能得由奥黑尔机场自己去想办法解决登机口问题了，因为现在局面已经一团糟。也许他们什么也不会做，我不知道。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1671,
+      "speaker": "Brett Snyder",
+      "en": "But it is, in general, this whole episode, it's about how the government is handling everything in such strange ways with just constant changes and changing their minds and different numbers and everything.",
+      "zh": "但总的来说，这整件事反映出政府正在用一种极其古怪的方式处理一切事务：朝令夕改、不断改变主意、给出各种自相矛盾的数字等等。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1686,
+      "speaker": "Brett Snyder",
+      "en": "It just adds to this sense that the government is chaos, and it's not really approaching things the way we would expect that they would or should to help a thriving private industry.",
+      "zh": "这只会让人觉得政府内部一片混乱，他们根本没有按照我们所期望或他们应有的方式去行事，去支持一个蓬勃发展的私营行业。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1698,
+      "speaker": "Brett Snyder",
+      "en": "I think Patrick said it out loud in the proceedings. He said, \"I am appalled that this is being run like a banana republic.\"",
+      "zh": "我想 Patrick 在会议上直接大声说了出来。他说：“这件事竟然像香蕉共和国一样运作，我对此感到震惊。”"
+    },
+    {
+      "id": 149,
+      "start_sec": 1707,
+      "speaker": "Brian Sumers",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有意赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1719,
+      "speaker": "Brett Snyder",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑。主题曲由 Joshua Mosier 创作。感谢您的收听，我们很快再见。"
+    }
+  ]
+}

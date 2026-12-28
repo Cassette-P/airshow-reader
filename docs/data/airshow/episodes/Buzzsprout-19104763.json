@@ -1,0 +1,1089 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-19104763",
+  "title": "The A220-500, An Airplane Palate Cleanser",
+  "pub_date": "2026-04-30T18:00:00Z",
+  "duration_sec": 1740,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/19104763-the-a220-500-an-airplane-palate-cleanser.mp3",
+  "summary_zh": "本期节目深入剖析了空客酝酿已久的加长版 A220（A220-500）。三位主播首先回顾了该机型自 2008 年庞巴迪 C 系列立项以来的历史：十年前波音因忌惮 CS500 威胁 MAX 8 而发起贸易诉讼，反而将庞巴迪推入空客怀抱。如今，空客正全力整合产能以推动 A220 扭亏为盈，加长版已箭在弦上。在技术上，因 CFM 拒绝提供发动机，空客放弃跨大陆航程构想，回归“极简加长”策略：保持机翼、普惠发动机及 70.9 吨最大起飞重量不变，以牺牲航程换取增加约 20 个座位，精准替代短程 A320ceo，并为空客腾出高利润 A321neo 产能。主播们认为，A220-500 短期内刻意避开与波音 MAX 8 正面竞争以维持现状，长远则是空客为 2040 年代下一代单通道飞机（NGSA）布局的“魔球”战略。",
+  "key_takeaways_zh": [
+    "波音十年前针对庞巴迪发起的贸易诉讼适得其反，不仅未能扼杀 C 系列，反而促成空客以 1 美元低价接盘并将其打造为 A220 家族。",
+    "空客推进 A220 加长版的核心商业逻辑是主动分流部分 A320 订单，借此拉高 A220 产量实现盈利，同时为利润率更高的 A321neo 系列释放产能。",
+    "受限于 70.9 吨的最大起飞重量并沿用现有普惠发动机，A220-500 将是一款牺牲航程换取座位数、专攻中短途航线的低成本衍生机型。",
+    "该机型精准契合达美航空、法航、加拿大航空等航司替换短程老旧 A320ceo 的需求，但并不适合高度依赖航程能力的捷蓝航空。",
+    "A220-500 短期内刻意不挑战波音 MAX 8 以降低波音研发全新机型的紧迫感，长期则为空客在 2040 年代推出下一代单通道飞机（NGSA）垫高定位埋下伏笔。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 15,
+      "title_zh": "勘误精神航空真实员工规模",
+      "summary_zh": "节目开场，Brett 对上期节目引用特朗普称拯救精神航空可保住 1.4 万至 1.8 万个岗位的说法作出更正。根据美国联邦统计数据，截至今年 2 月底，精神航空实际员工总数仅为 8,713 人，不足传言的一半。",
+      "quote_en": "According to federal data, Spirit employed 8,713 people at the end of February."
+    },
+    {
+      "start_sec": 146,
+      "title_zh": "CS500概念与波音诉讼反噬",
+      "summary_zh": "Jon 回顾了 2015 年庞巴迪提出 CS500 概念后引发的行业震动。波音因忌惮尚未立项的 CS500 冲击 737 MAX 8，在国际贸易委员会起诉庞巴迪倾销并促成 300% 关税，最终虽败诉，却将资金紧绷的庞巴迪推入空客怀抱，使空客得以 1 美元拿下控股权。",
+      "quote_en": "The CS500 was a phantom, and it was haunting Boeing."
+    },
+    {
+      "start_sec": 434,
+      "title_zh": "空客先求盈利再推加长版",
+      "summary_zh": "尽管近乎免费收购了该项目，空客至今尚未在 A220 上盈利，当前月产量仅为 12 架目标的一半多。随着空客接手原势必锐航空系统在贝尔法斯特的机翼产线，CEO 福里明确表示必须先理顺供应链并实现盈利，随后才会启动加长版研发。",
+      "quote_en": "Profitability has to precede the development of a stretch."
+    },
+    {
+      "start_sec": 792,
+      "title_zh": "航空版魔球与产品自我替代",
+      "summary_zh": "Jon 用棒球“魔球”理念比喻衍生机型的低成本高回报逻辑，指出在当前双寡头格局下，空客推出 A220-500 意在主动分流部分 A320 订单。这既能推动 A220 产量迈过盈亏平衡点，又能为售价与利润率更高的 A321neo 及 XLR 腾出宝贵产能。",
+      "quote_en": "I think the goal here is for Airbus to actually cannibalize itself, in kind of the same way that Boeing did with the 777 versus the 747."
+    },
+    {
+      "start_sec": 1044,
+      "title_zh": "最大起飞重量与航程取舍",
+      "summary_zh": "空客计划保持 A220 现有 70.9 吨的最大起飞重量、机翼及发动机架构不变，仅将机身加长约 125 至 135 英寸以增加 4 排共 20 个座位。在最大起飞重量上限固定的前提下，结构与客载增重必然挤压载油空间，使其成为航程约 2,200 海里的纯短程机型。",
+      "quote_en": "From a network perspective, this is a north-south airplane. This is not an east-west airplane."
+    },
+    {
+      "start_sec": 1188,
+      "title_zh": "CFM拒配发动机与方案回归",
+      "summary_zh": "2022 年前空客商用机负责人谢勒曾力主打造跨大陆航程的 A220 加长版，并游说 CFM 提供适配的 LEAP-1B 发动机。但 CFM 不愿威胁自身独家配套的 MAX 8 市场及老旧 737-800 维修利润而拒绝入局，促使空客最终回归沿用普惠 PW1524G 的极简加长路线。",
+      "quote_en": "CFM didn't bite. So last year, things turned back around to the simple stretch strategy again."
+    },
+    {
+      "start_sec": 1464,
+      "title_zh": "目标航司分化与落地时间表",
+      "summary_zh": "A220-500 定位为短程 A320ceo 的替代机型，高度契合达美航空、法航、加拿大航空及波罗的海航空在短途高频航线的机队更新需求，但对重度依赖满载航程的捷蓝航空吸引力有限。该机型最早或于今夏范堡罗航展宣布，预计 2030 年左右投入商业运营。",
+      "quote_en": "This airplane is being positioned ultimately as an A320ceo replacement, not even an A320neo replacement, and definitely not making a run at the MAX 8."
+    },
+    {
+      "start_sec": 1598,
+      "title_zh": "稳住波音与2040年代长远棋局",
+      "summary_zh": "空客刻意让 A220-500 避开与 MAX 8 正面交锋，以此降低波音开发全新单通道飞机的紧迫感。但 Jon 指出，正如 1989 年的 A321 最终借换发称霸窄体机市场一样，待空客推出下一代单通道飞机（NGSA）时，换装新发动机的 A220neo 加长版有望升级为跨大陆机型，从而将全新旗舰窄体机定位整体上移。",
+      "quote_en": "I think it's increasingly clear that the A220 stretch isn't about the 2030s. It's about getting on base ahead of the 2040s."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "throwing their weight around",
+      "meaning_zh": "仗势施压 / 滥用市场支配地位",
+      "note_zh": "地道英语习语，指凭借自身庞大规模或权势强硬压制对手，节目中用于形容波音鼎盛时期动用贸易申诉试图扼杀庞巴迪 C 系列。",
+      "start_sec": 359
+    },
+    {
+      "term": "clean-sheet",
+      "meaning_zh": "全新设计（从零研发的机型）",
+      "note_zh": "航空制造业高频术语，指不依托旧有机体平台、完全从白纸开始全新设计的飞机，与改型衍生机型相对。",
+      "start_sec": 575
+    },
+    {
+      "term": "derivative aircraft",
+      "meaning_zh": "衍生机型",
+      "note_zh": "指在现有机型平台上通过加长/缩短机身或更换发动机等方式改进而来的飞机，能以更低研发成本和取证周期快速响应市场需求。",
+      "start_sec": 820
+    },
+    {
+      "term": "cannibalize",
+      "meaning_zh": "自我蚕食 / 内部业务分流",
+      "note_zh": "商业战略常用词，指企业推出的新产品抢占自家原有产品的市场份额；空客希望借 A220-500 主动分流 A320 订单，以腾出产能生产利润更高的 A321neo。",
+      "start_sec": 929
+    },
+    {
+      "term": "MTOW (Maximum Takeoff Weight)",
+      "meaning_zh": "最大起飞重量",
+      "note_zh": "民航设计与适航核心参数，决定飞机允许起飞的最大总重；在 MTOW 保持不变的情况下，增加机身重量和乘客数必然以减少载油量和航程为代价。",
+      "start_sec": 1064
+    },
+    {
+      "term": "transcon",
+      "meaning_zh": "跨大陆（航线/航程能力）",
+      "note_zh": "transcontinental 的航空业常用简称，在美国市场特指东西海岸之间的长途国内航线（约 2,500 至 3,400 海里），是衡量窄体机航程的重要标尺。",
+      "start_sec": 1209
+    },
+    {
+      "term": "flipping over couch cushions",
+      "meaning_zh": "翻箱倒柜凑钱 / 捉襟见肘找现金",
+      "note_zh": "形象的口语表达，字面意为翻开沙发垫找散落硬币，节目中用来调侃当下航司正忙于应对混乱局势、精打细算省油钱，无暇追逐昂贵的新衍生机型。",
+      "start_sec": 1548
+    },
+    {
+      "term": "hot and high",
+      "meaning_zh": "高温高原（起降环境）",
+      "note_zh": "航空运行专业术语，指高气温与高海拔叠加的机场条件（如丹佛、墨西哥城），空气稀薄会大幅削弱发动机推力与机翼升力，考验飞机商载性能。",
+      "start_sec": 1577
+    },
+    {
+      "term": "palate cleanser",
+      "meaning_zh": "清口小点 / 转换心情的轻松话题",
+      "note_zh": "原指西餐正菜之间用来清新味蕾的冰沙或点心，节目中用来比喻这期专注探讨新飞机的单集能让听众暂时从动荡的航空业新闻中喘口气。",
+      "start_sec": 1698
+    }
+  ],
+  "references": [
+    {
+      "title": "Moneyball (《魔球》)",
+      "creator": "Michael Lewis",
+      "category": "book",
+      "note_zh": "Jon 多次引用《魔球》中通过数据评估以低成本高效换取上垒与胜率的棒球管理哲学，类比波音 777-300ER 与空客 A220-500 依靠小幅改动实现高性价比收益的衍生机型战略。",
+      "start_sec": 792,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moneyball:_The_Art_of_Winning_an_Unfair_Game"
+        },
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/1301.Moneyball"
+        },
+        {
+          "source": "douban",
+          "label": "豆瓣",
+          "url": "https://book.douban.com/subject/1343735/"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是 Jon Ostrower，《The Air Current》的主编。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer.",
+      "zh": "我是 Brian Sumers，《The Airline Observer》的作者。"
+    },
+    {
+      "id": 3,
+      "start_sec": 6,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》的作者。欢迎收听《The Air Show》，一档探讨航空商业动态的播客节目。"
+    },
+    {
+      "id": 4,
+      "start_sec": 15,
+      "speaker": "Brett Snyder",
+      "en": "But before we do that this week, I need to issue a correction from last week. I made the mistake of taking President Trump at his word that he was going to save 14,000 jobs by rescuing Spirit, and I heard from many of you saying, where did you get that number? Obviously not correct.",
+      "zh": "但在本周正式开始前，我需要先对上周的内容做一个更正。我犯了个错误，轻信了特朗普总统的说法，以为他拯救精神航空能保住14000个工作岗位。很多听众问我这个数字是哪来的，显然这并不准确。"
+    },
+    {
+      "id": 5,
+      "start_sec": 32,
+      "speaker": "Brett Snyder",
+      "en": "He later bumped that to 18,000 when he was talking about it. But the truth is less than half that number. According to federal data, Spirit employed 8,713 people at the end of February. And I'm just going to leave it there so I don't lose my mind again as I did last week. So, Jon, welcome back.",
+      "zh": "他后来在谈及此事时又把数字提高到了18000。但事实是还不到那个数字的一半。根据联邦数据，精神航空在2月底的员工总数是8713人。我就说这么多，免得像上周那样再次抓狂。好了，Jon，欢迎回来。"
+    },
+    {
+      "id": 6,
+      "start_sec": 51,
+      "speaker": "Jon Ostrower",
+      "en": "Gentlemen, thank you for covering for me last week. No vacation or fun reporting trip here, just a spontaneous water feature spreading in my basement bathroom. I'm back and thankfully so is my ceiling. Did I miss anything? Has anything been unexpectedly chaotic unfolding in our beloved industry over the last seven days?",
+      "zh": "两位先生，谢谢你们上周替我代班。我可没去度假或做什么有趣的采访，只是我家地下室浴室突发了“自发水景”。我现在回来了，谢天谢地，我的天花板也修好了。我错过了什么吗？过去七天里，我们热爱的航空业有没有发生什么意想不到的混乱？"
+    },
+    {
+      "id": 7,
+      "start_sec": 70,
+      "speaker": "Brett Snyder",
+      "en": "No.",
+      "zh": "没有。"
+    },
+    {
+      "id": 8,
+      "start_sec": 71,
+      "speaker": "Brian Sumers",
+      "en": "I don't think so, Jon, at least not as far as I could tell.",
+      "zh": "我觉得没有，Jon，至少据我所知没有。"
+    },
+    {
+      "id": 9,
+      "start_sec": 75,
+      "speaker": "Brett Snyder",
+      "en": "It's cool. Yeah, pretty, pretty quiet.",
+      "zh": "挺平静的。对，相当安静。"
+    },
+    {
+      "id": 10,
+      "start_sec": 77,
+      "speaker": "Jon Ostrower",
+      "en": "So this week we're going to take a mental break, and we're going to serve you a cool salve for the existentially crispy industry. We're going to spend an entire episode talking about an airplane that doesn't yet exist.",
+      "zh": "所以这周我们要让大脑休息一下，为这个焦头烂额的行业奉上一剂清凉膏。我们要用整整一期节目的时间，来聊聊一款尚未问世的飞机。"
+    },
+    {
+      "id": 11,
+      "start_sec": 90,
+      "speaker": "Brett Snyder",
+      "en": "Oh God, please don't tell me we're talking about Boom again.",
+      "zh": "天哪，千万别告诉我我们又要聊Boom超音速飞机了。"
+    },
+    {
+      "id": 12,
+      "start_sec": 94,
+      "speaker": "Jon Ostrower",
+      "en": "No, Brett. We're going to be at the other end of the airplanes that fly higher, faster, and farther. We're going to be looking at the faster, better, cheaper end of the spectrum, the Airbus A220 stretch, or the A220-500 as it's sometimes been called.",
+      "zh": "不是，Brett。我们要聊的是飞得更高、更快、更远的反面——也就是更快捷、更经济实惠的那一端：空客A220加长型，或者有时被称为A220-500。"
+    },
+    {
+      "id": 13,
+      "start_sec": 110,
+      "speaker": "Brian Sumers",
+      "en": "Ah, yes, Jon, we've teased this episode for a long time. Every time I go to a conference, people say, when is Jon finally going to do the episode? I'm so glad that we're finally here. But how long have we been talking about this airplane?",
+      "zh": "啊，是的，Jon，这期节目我们预告了很久。每次我去参加行业会议，都有人问：Jon什么时候才做这期节目啊？很高兴我们终于聊到这儿了。不过，关于这款飞机我们到底讨论了多久了？"
+    },
+    {
+      "id": 14,
+      "start_sec": 125,
+      "speaker": "Jon Ostrower",
+      "en": "Too long. I mean, like, literally, I think we've been talking about this since the aughts. It's been that long. This is a paper airplane that has stalked this industry since the C Series was launched by Bombardier in 2008.",
+      "zh": "太久了。我是说，真的，我觉得从21世纪头十年我们就一直在聊这个。就是有这么久了。自从庞巴迪在2008年推出C系列以来，这款“纸上飞机”就一直萦绕在整个行业上空。"
+    },
+    {
+      "id": 15,
+      "start_sec": 138,
+      "speaker": "Jon Ostrower",
+      "en": "But look, I think it really looks like Airbus is getting closer to finally launching it and bringing this thing to reality.",
+      "zh": "但你看，现在空客似乎真的越来越接近最终启动项目，并将它变为现实了。"
+    },
+    {
+      "id": 16,
+      "start_sec": 146,
+      "speaker": "Jon Ostrower",
+      "en": "During my WSJ days, I remember an interview in 2015 with Fred Cromer—yes, that Fred Cromer of Spirit Airlines fame—when he was president of Bombardier Commercial Aircraft. He teased the idea of a third member of the C Series family. It was that mythical CS500.",
+      "zh": "我还在《华尔街日报》工作时，记得2015年采访过Fred Cromer——对，就是精神航空那位大名鼎鼎的Fred Cromer，当时他还是庞巴迪商用飞机公司的总裁。他曾透露过C系列家族第三位成员的构想，也就是那个传说中的CS500。"
+    },
+    {
+      "id": 17,
+      "start_sec": 163,
+      "speaker": "Jon Ostrower",
+      "en": "But look, even a whisper about this airplane at the time sent a chill through Boeing and Airbus. It was seen as a really genuine threat. Like, a 180-seat airplane, regardless of its capability, was one less Airbus or Boeing that would be sold at the heart of their market.",
+      "zh": "但当时哪怕只是关于这款飞机的风声，都让波音和空客感到不寒而栗。它被视为一个实实在在的威胁。一款180座级的飞机，无论性能如何，都意味着在他们核心市场中少卖出一架空客或波音飞机。"
+    },
+    {
+      "id": 18,
+      "start_sec": 179,
+      "speaker": "Jon Ostrower",
+      "en": "And just by comparison, the A220-300 is actually finally on its way to 160 seats with a high-density arrangement that Airbus is currently working on.",
+      "zh": "作为对比，空客目前正在推进A220-300的高密度客舱布局，使其座位数最终达到160座。"
+    },
+    {
+      "id": 19,
+      "start_sec": 187,
+      "speaker": "Brett Snyder",
+      "en": "So if you're Boeing, you've got the 321neo squeezing from the top, and then it was concerned about the CS300 and an eventual 500 from the bottom.",
+      "zh": "所以如果你站在波音的角度，上面有A321neo的挤压，下面又得担心CS300以及最终可能推出的CS500的威胁。"
+    },
+    {
+      "id": 20,
+      "start_sec": 199,
+      "speaker": "Jon Ostrower",
+      "en": "Exactly. Boeing blocked a Bombardier deal with United in 2016 with a batch of ultra-low-price 737-700s. And actually concurrently revamped the original 2011 design for the 737 MAX 7 with a slight stretch—actually technically it was a shrink of the MAX 8 instead of optimizing around the MAX 7 size.",
+      "zh": "没错。2016年，波音用一批超低价的737-700截胡了庞巴迪与美联航的交易。同时，波音还修改了2011年最初的737 MAX 7设计，做了一点加长——准确来说，是在MAX 8的基础上进行缩短，而不是围绕MAX 7的尺寸进行优化。"
+    },
+    {
+      "id": 21,
+      "start_sec": 222,
+      "speaker": "Jon Ostrower",
+      "en": "That would give it more seats and more range to fend off the A220-300, or what we now know as the A220-300—it was CS300 at the time.",
+      "zh": "这样能增加它的座位数和航程，用来抵御A220-300——也就是当时所谓的CS300。"
+    },
+    {
+      "id": 22,
+      "start_sec": 231,
+      "speaker": "Jon Ostrower",
+      "en": "In irony of ironies, those United 700s were later converted into United's launch order for the MAX 10 in 2017. And the MAX 7, relaunched, reconfigured in 2016... well, both of those airplanes aren't done yet almost a decade later.",
+      "zh": "极具讽刺意味的是，美联航的那批737-700订单后来在2017年转换成了MAX 10的启动订单。而2016年重新启动、重新构型的MAX 7……好吧，将近十年过去了，这两款飞机至今都还没完成取证交付。"
+    },
+    {
+      "id": 23,
+      "start_sec": 249,
+      "speaker": "Jon Ostrower",
+      "en": "The CS500 was a phantom, and it was haunting Boeing. So much so that it was the catalyst for Boeing to sue Bombardier at the International Trade Commission.",
+      "zh": "CS500就像一个幽灵，一直缠绕着波音。这甚至成了波音向国际贸易委员会起诉庞巴迪的导火索。"
+    },
+    {
+      "id": 24,
+      "start_sec": 259,
+      "speaker": "Jon Ostrower",
+      "en": "Back then, the Commerce Department under the first Trump administration levied 300% tariffs on any imported C Series aircraft after Delta bought 125 of them to save the program. And by the way, for you aviation history buffs, that was 10 years ago this week.",
+      "zh": "当时在达美航空订购125架C系列飞机以挽救该项目后，第一届特朗普政府的商务部对所有进口的C系列飞机征收了300%的关税。顺便提一句，对于航空史爱好者来说，那正好是十年前的这一周发生的事。"
+    },
+    {
+      "id": 25,
+      "start_sec": 276,
+      "speaker": "Jon Ostrower",
+      "en": "In short, Boeing alleged that Bombardier was dumping the C Series into the US at crazy low prices, doing harm to the US domestic aircraft industry, specifically against the 737-700, which no one was even seriously buying back then.",
+      "zh": "简而言之，波音指控庞巴迪以低得离谱的价格向美国倾销C系列飞机，损害了美国本土飞机制造业，特别是针对737-700——尽管当时根本没人在认真买这款飞机。"
+    },
+    {
+      "id": 26,
+      "start_sec": 290,
+      "speaker": "Jon Ostrower",
+      "en": "The key revelation during that trial, which brings us back to today and the A220 stretch, is that Boeing acknowledged that the threat was not the CS300 against the smallest...",
+      "zh": "那场审理中披露的一个关键事实——这也把我们拉回到今天以及A220加长型的话题——就是波音承认，真正的威胁并不是CS300对阵波音最小的……"
+    },
+    {
+      "id": 27,
+      "start_sec": 300,
+      "speaker": "Jon Ostrower",
+      "en": "...members of the 737 family, but the not-yet-launched, entirely conceptual CS500 against the incoming MAX 8.",
+      "zh": "……737家族成员，而是尚未正式推出、完全处于概念阶段的CS500对阵即将登场的MAX 8。"
+    },
+    {
+      "id": 28,
+      "start_sec": 309,
+      "speaker": "Brian Sumers",
+      "en": "Jon, let me stop you there for a second, because what you're saying I don't quite believe. And the reason that I don't quite believe it is because you talk about Fred Cromer at Bombardier in 2017, and he was upset because the US government was trying to kill his Canadian airplane.",
+      "zh": "Jon，我先打断你一下，因为你说的这些我有点不太相信。我不太相信的原因是，你提到2017年在庞巴迪的Fred Cromer，他当时很恼火，因为美国政府正试图扼杀他的加拿大飞机。"
+    },
+    {
+      "id": 29,
+      "start_sec": 326,
+      "speaker": "Brian Sumers",
+      "en": "But just to be clear here, it's the same Fred Cromer who's now Spirit's CFO, right? A man who's part of this team that's begging the US government for taxpayer cash to save his Florida airline? Same guy.",
+      "zh": "但我们得搞清楚，现在担任精神航空首席财务官的Fred Cromer，就是同一个人对吧？就是那个团队里的一员，如今正乞求美国政府用纳税人的钱来拯救他那家佛罗里达航司？同一个人。"
+    },
+    {
+      "id": 30,
+      "start_sec": 342,
+      "speaker": "Jon Ostrower",
+      "en": "Amazing business, isn't it?",
+      "zh": "这行业真是神奇，不是吗？"
+    },
+    {
+      "id": 31,
+      "start_sec": 343,
+      "speaker": "Brian Sumers",
+      "en": "It certainly is.",
+      "zh": "确实如此。"
+    },
+    {
+      "id": 32,
+      "start_sec": 344,
+      "speaker": "Brett Snyder",
+      "en": "Protectionism is just a matter of how you look at it.",
+      "zh": "保护主义这事，完全取决于你怎么看待它。"
+    },
+    {
+      "id": 33,
+      "start_sec": 347,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, that unbelievable irony aside, this was coming at a time of peak Boeing arrogance. Look, their stock was soaring on huge cash flows, and their suppliers were being strangled in the process.",
+      "zh": "好吧，先把这种令人难以置信的讽刺放一边，这事发生在波音最傲慢的时期。你看，当时他们的股价因巨额现金流而飙升，而他们的供应商在这个过程中却被勒得喘不过气来。"
+    },
+    {
+      "id": 34,
+      "start_sec": 359,
+      "speaker": "Jon Ostrower",
+      "en": "They were throwing their weight around and wanted the US government to kill the C Series before it even got out of the gate.",
+      "zh": "他们当时仗势欺人，想要美国政府在C系列还没起步之前就把它扼杀在摇篮里。"
+    },
+    {
+      "id": 35,
+      "start_sec": 365,
+      "speaker": "Brett Snyder",
+      "en": "If I remember this right, and I definitely do not follow this as closely as you do, Jon, but this was one in a series of dominoes that led Bombardier into Airbus's arms, right? Just a massively, terribly conceived effort by Boeing all around that ended up hurting them.",
+      "zh": "如果我没记错的话——当然我肯定没有Jon你跟得那么紧——这正是导致庞巴迪投向空客怀抱的一系列多米诺骨牌之一，对吧？波音这番操作从头到尾都极其糟糕、考虑不周，最终反噬了自己。"
+    },
+    {
+      "id": 36,
+      "start_sec": 381,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, this was actually going on while Boeing was talking to Embraer about their own possible tie-up. But this absolutely hastened and massively weakened Bombardier.",
+      "zh": "是的，这事发生的时候，波音其实正在和巴航工业洽谈他们自己可能的合作。但这无疑加速了进程，并极大地削弱了庞巴迪。"
+    },
+    {
+      "id": 37,
+      "start_sec": 390,
+      "speaker": "Jon Ostrower",
+      "en": "The ITC ended up throwing the whole thing out, ruling in Bombardier's favor. But look, the die was cast. Bombardier, which had been massively over budget on the C Series development, effectively now had a near-death experience in the market that it needed most.",
+      "zh": "国际贸易委员会最终驳回了整个案子，裁定庞巴迪胜诉。但你看，木已成舟。庞巴迪在C系列研发上早已严重超支，实际上在它最需要的市场里经历了一次濒死体验。"
+    },
+    {
+      "id": 38,
+      "start_sec": 404,
+      "speaker": "Jon Ostrower",
+      "en": "This is precisely the reason that every A220-300 for the United States is built in Mobile, Alabama. You can't dump a US-made—read: assembled—airplane into the US market.",
+      "zh": "这正是为什么每一架交付给美国的A220-300都在阿拉巴马州的莫比尔制造。你总不能把一架“美国制造”——准确地说是“美国组装”——的飞机说成是向美国市场倾销吧。"
+    },
+    {
+      "id": 39,
+      "start_sec": 416,
+      "speaker": "Jon Ostrower",
+      "en": "That was eight years ago now. And Airbus got a majority stake in the C Series program for a dollar, and the A220 was born.",
+      "zh": "那已经是八年前的事了。空客以一美元的价格获得了C系列项目的控股权，A220就此诞生。"
+    },
+    {
+      "id": 40,
+      "start_sec": 423,
+      "speaker": "Brett Snyder",
+      "en": "So Jon, the A220, now part of Airbus, they're pretty happy with the 300s. But what is the real tension here with do we go 500 or not?",
+      "zh": "那么Jon，A220现在成了空客的一部分，他们对300型非常满意。但到底要不要推出500型，这里面真正的纠结和张力在哪里？"
+    },
+    {
+      "id": 41,
+      "start_sec": 434,
+      "speaker": "Jon Ostrower",
+      "en": "That tension is declining rapidly. Honestly, I think that the big focus for Airbus now is getting the industrial house in order before they can do that.",
+      "zh": "这种纠结正在迅速消退。老实说，我认为空客现在的首要重点是在推出新机型之前，先把自家的工业制造体系理顺。"
+    },
+    {
+      "id": 42,
+      "start_sec": 444,
+      "speaker": "Jon Ostrower",
+      "en": "I had an interview with CEO Guillaume Faury last fall, where he said profitability has to precede the development of a stretch.",
+      "zh": "去年秋天我采访了空客首席执行官Guillaume Faury，他当时表示，必须先实现盈利，然后才能研发加长型。"
+    },
+    {
+      "id": 43,
+      "start_sec": 453,
+      "speaker": "Jon Ostrower",
+      "en": "And I think that was very much to impress upon their industrial teams and their suppliers the urgency of getting that right before they got the big prize, which would guarantee the future of the program, which is the stretch.",
+      "zh": "我认为这很大程度上是为了向他们的工业团队和供应商强调紧迫性：在拿到那个能确保项目未来的“大奖”——也就是加长型——之前，必须先把眼前的事情做对。"
+    },
+    {
+      "id": 44,
+      "start_sec": 465,
+      "speaker": "Jon Ostrower",
+      "en": "Fundamentally, Airbus has not made money on this airplane. Yet.",
+      "zh": "从根本上说，空客在这款飞机上还没有赚到钱。目前还没有。"
+    },
+    {
+      "id": 45,
+      "start_sec": 468,
+      "speaker": "Brett Snyder",
+      "en": "Wait, they paid a dollar for it.",
+      "zh": "等等，他们可是只花了一美元就买下来了啊。"
+    },
+    {
+      "id": 46,
+      "start_sec": 471,
+      "speaker": "Jon Ostrower",
+      "en": "Exactly. I mean, that says a lot about how challenging it is to industrialize a commercial aircraft program all on its own. Forget the massive development costs, which are almost considered like sunk dollars at this point.",
+      "zh": "没错。这充分说明了独立将一款商用飞机项目工业化量产是多么具有挑战性。先别提那些庞大的研发成本，到目前为止，那些几乎已经被视为沉没成本了。"
+    },
+    {
+      "id": 47,
+      "start_sec": 484,
+      "speaker": "Jon Ostrower",
+      "en": "But really the goal right now is righting the ship of the industrial base to get to—their goal is, you know, 12 per month in the next few years. And they have been somewhere just a little more than half of that at this point.",
+      "zh": "但目前的真正目标是稳住工业基础这艘大船，以实现他们在未来几年内月产12架的目标。而到目前为止，他们的产量只比这个目标的一半稍微多一点。"
+    },
+    {
+      "id": 48,
+      "start_sec": 499,
+      "speaker": "Jon Ostrower",
+      "en": "They acquired Spirit AeroSystems. Boeing got their part for the 737 program and the other Boeing programs. Airbus got a lot of the A220 infrastructure, along with A350 stuff that Spirit was doing, but a lot of this is the wing of the A220 made in Belfast, Northern Ireland.",
+      "zh": "他们收购了势必锐航空系统。波音拿走了737项目和其他波音项目的部分，而空客则获得了大量A220的基础设施以及势必锐原本在做的A350业务，但其中很大一部分是在北爱尔兰贝尔法斯特制造的A220机翼。"
+    },
+    {
+      "id": 49,
+      "start_sec": 517,
+      "speaker": "Jon Ostrower",
+      "en": "They're trying to figure out how they make money on all of this and lean out and integrate all of these different work packages. And so that's slowing things down also.",
+      "zh": "他们正在想办法如何从这一切中盈利，并精简和整合所有这些不同的工作包。因此这也拖慢了进度。"
+    },
+    {
+      "id": 50,
+      "start_sec": 525,
+      "speaker": "Jon Ostrower",
+      "en": "But again, that's the tension, not whether or not they do this. As Guillaume Faury has always said, this is a when, not an if.",
+      "zh": "但话又说回来，这就是纠结所在，而不是他们到底做不做。正如Guillaume Faury一直所说，这不是“是否”的问题，而是“何时”的问题。"
+    },
+    {
+      "id": 51,
+      "start_sec": 534,
+      "speaker": "Brian Sumers",
+      "en": "Jon, I know things move relatively slowly in aircraft manufacturing, but this is at this point, what, a 20-year-old idea, right-ish at this point? Is this still considered a technologically advanced airplane, or has the world caught up?",
+      "zh": "Jon，我知道飞机制造业的节奏相对较慢，但到目前为止，这差不多是个20年前的想法了吧？它现在还算是一款技术先进的飞机吗，还是说世界已经追上来了？"
+    },
+    {
+      "id": 52,
+      "start_sec": 551,
+      "speaker": "Jon Ostrower",
+      "en": "I think it is still a technologically advanced airplane. But that's only in the context of just how old, quote-unquote, the A320 and 737 are.",
+      "zh": "我认为它仍然是一款技术先进的飞机。但这只是在A320和737相对“老旧”的背景下而言的。"
+    },
+    {
+      "id": 53,
+      "start_sec": 561,
+      "speaker": "Jon Ostrower",
+      "en": "I mean, look, tech reporters are spoiled. They get a new product every 18 hours, right? We have to wait five to seven years for anything new to come along. And frankly, the tempo of new is even more elongated.",
+      "zh": "你看，科技记者是被宠坏了的。他们每18个小时就能看到一个新产品，对吧？而我们得等上五到七年才能看到任何新东西问世。坦白说，新机型推出的节奏现在拉得更长了。"
+    },
+    {
+      "id": 54,
+      "start_sec": 575,
+      "speaker": "Jon Ostrower",
+      "en": "In the '90s there was just derivatives and clean-sheet airplanes raining from the sky across multiple manufacturers. Now, this is what we have to wait for.",
+      "zh": "在90年代，各大制造商的衍生机型和全新设计飞机简直像天女散花一样层出不穷。而现在，这就是我们不得不等待的现实。"
+    },
+    {
+      "id": 55,
+      "start_sec": 584,
+      "speaker": "Jon Ostrower",
+      "en": "And so, yes, it represents the newest clean-sheet airplane development in the West that's available, so that's what we're getting here. So yes, relative to what it's competing against, yeah, it's definitely better.",
+      "zh": "所以，是的，它代表了西方目前可用的最新全新设计飞机研发成果，这就是我们现在所拥有的。因此，相对于它的竞争对手来说，它确实更好。"
+    },
+    {
+      "id": 56,
+      "start_sec": 598,
+      "speaker": "Jon Ostrower",
+      "en": "a more advanced platform given all of the advances in technology that Bombardier was able to capture. It's effectively a miniature 787 in a lot of ways.",
+      "zh": "考虑到庞巴迪能够汲取的所有技术进步，它是一个更先进的平台。从很多方面来看，它实际上就是一架微缩版的787。"
+    },
+    {
+      "id": 57,
+      "start_sec": 607,
+      "speaker": "Jon Ostrower",
+      "en": "Obviously not as composite carbon fiber as the 787, it's got an aluminum-lithium fuselage, but there's a lot of systems architecture similarities and material advances in the wing.",
+      "zh": "当然，它不像787那样大量采用碳纤维复合材料，而是采用了铝锂合金机身，但在系统架构上有许多相似之处，机翼也采用了先进材料。"
+    },
+    {
+      "id": 58,
+      "start_sec": 619,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, I mean it's inherently a lighter, more advanced airplane optimized at this size, as opposed to the stretched and shrunken A320s and 737s that have appeared over the years.",
+      "zh": "是的，我的意思是，它本质上是一款更轻便、更先进的飞机，针对这一尺寸进行了优化，而不像多年来出现的那些加长或缩短版的A320和737。"
+    },
+    {
+      "id": 59,
+      "start_sec": 631,
+      "speaker": "Brian Sumers",
+      "en": "Let's take a break here and when we come back, Jon is going to get into what this airplane can and can't do, and why it was a threat to Boeing then, but not really one now.",
+      "zh": "我们先在这里休息一下，回来后，Jon将深入探讨这款飞机能做什么、不能做什么，以及为什么它当年对波音构成了威胁，但现在却算不上了。"
+    },
+    {
+      "id": 60,
+      "start_sec": 792,
+      "speaker": "Jon Ostrower",
+      "en": "And we're back. We're looking at this chessboard again, or to horribly mix a metaphor, this airplane, the A220 stretch, really is Moneyball at its finest.",
+      "zh": "我们回来了。我们再次审视这盘棋局，或者用个不太恰当的混搭比喻，这款飞机，也就是A220加长型，简直就是《点球成金》的极致体现。"
+    },
+    {
+      "id": 61,
+      "start_sec": 802,
+      "speaker": "Jon Ostrower",
+      "en": "One of the many things that I really do love about aircraft design is that it's the process of creating something where everyone involved has to compromise. Absolutely nothing comes for free on an airplane.",
+      "zh": "飞机设计中我非常喜欢的一点是，这是一个所有参与方都必须做出妥协的创造过程。在飞机上，没有任何东西是没有代价的。"
+    },
+    {
+      "id": 62,
+      "start_sec": 813,
+      "speaker": "Jon Ostrower",
+      "en": "It's really a question of who you're trying to serve and how. And managing those compromises is ultimately the name of the game.",
+      "zh": "这归根结底是一个你想服务谁以及如何服务的问题。而管理好这些妥协，最终才是制胜之道。"
+    },
+    {
+      "id": 63,
+      "start_sec": 820,
+      "speaker": "Jon Ostrower",
+      "en": "And when you're developing a derivative aircraft head-to-head against a competing product, it's really about maximizing the benefit for the lowest possible development costs.",
+      "zh": "当你开发一款衍生机型，与竞争产品正面交锋时，关键在于以尽可能低的研发成本实现效益最大化。"
+    },
+    {
+      "id": 64,
+      "start_sec": 829,
+      "speaker": "Jon Ostrower",
+      "en": "In baseball terms, as the three of us are inclined to think, Moneyball is how you efficiently buy runs, which in turn buys wins. Home run hitters are expensive.",
+      "zh": "用我们仨都喜欢用的棒球术语来说，《点球成金》讲的就是如何高效地买到跑垒得分，进而买到胜利。全垒打强棒是很贵的。"
+    },
+    {
+      "id": 65,
+      "start_sec": 841,
+      "speaker": "Jon Ostrower",
+      "en": "Teams are seeking statistical probabilities of getting on base. Getting on base equals runs, runs equal wins, that's what they're buying.",
+      "zh": "球队追求的是上垒的统计概率。上垒等于得分，得分等于胜利，这就是他们要买的东西。"
+    },
+    {
+      "id": 66,
+      "start_sec": 850,
+      "speaker": "Jon Ostrower",
+      "en": "Quick historical aside, and everything has an aviation angle, Boeing kicked Airbus's ass with the 777-300ER because they had to make fewer changes to the 777-200ER and the 300 to achieve transpacific performance than Airbus needed to do for the A340 to do exactly the same. RIP A340-600.",
+      "zh": "顺便提一段历史，凡事都有航空视角：波音当年用777-300ER把空客打得落花流水，因为他们只需对777-200ER和300型做更少的改动就能实现跨太平洋航程性能，而空客为了让A340做到同样水平则需要做大得多得多的改动。愿A340-600安息。"
+    },
+    {
+      "id": 67,
+      "start_sec": 870,
+      "speaker": "Jon Ostrower",
+      "en": "That strategy, two engines for long-haul with the 777-300ER, massively hastened the demise of the 747-400. That was Boeing's Moneyball at the time.",
+      "zh": "777-300ER采用双发执行远程航线的这一策略，极大地加速了747-400的衰落。那就是波音当时的《点球成金》策略。"
+    },
+    {
+      "id": 68,
+      "start_sec": 880,
+      "speaker": "Brett Snyder",
+      "en": "Okay, so you're saying the A220-500 is the Scott Hatteberg of the Airbus lineup here.",
+      "zh": "好吧，所以你的意思是，A220-500就是空客产品线里的斯科特·哈特伯格咯。"
+    },
+    {
+      "id": 69,
+      "start_sec": 887,
+      "speaker": "Jon Ostrower",
+      "en": "We're really taking this deep.",
+      "zh": "我们这比喻真是挖得够深的。"
+    },
+    {
+      "id": 70,
+      "start_sec": 888,
+      "speaker": "Brett Snyder",
+      "en": "People who have seen Moneyball, even if they haven't read the book, it's anyway. Back to the point, what can this experience tell us now? So we think about that experience, right? These are meaningful gains.",
+      "zh": "看过《点球成金》的人，就算没读过原著，也……总之，回到正题，这段经历现在能告诉我们什么？我们想想那段经历，对吧，这些都是实实在在的收益。"
+    },
+    {
+      "id": 71,
+      "start_sec": 902,
+      "speaker": "Brett Snyder",
+      "en": "with small tweaks. Now, you've got this derivative where an A220-500 looks pretty similar to an A320, maybe, depending on how they do this? What does that do to the equation here?",
+      "zh": "只做小幅改动。现在，你有了这样一个衍生机型，A220-500看起来可能跟A320非常相似，这取决于他们怎么设计。这会给整个局势带来什么影响？"
+    },
+    {
+      "id": 72,
+      "start_sec": 915,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, the A320neo definitely has more range than what an A220 stretch would have. But look, back before Airbus acquired the program, one C Series sold was one less A320 or 737 sold.",
+      "zh": "是的，A320neo的航程肯定比A220加长型要远。但你看，早在空客收购该项目之前，每卖出一架C系列飞机，就意味着少卖出一架A320或737。"
+    },
+    {
+      "id": 73,
+      "start_sec": 929,
+      "speaker": "Jon Ostrower",
+      "en": "I think the goal here is for Airbus to actually cannibalize itself, in kind of the same way that Boeing did with the 777 versus the 747.",
+      "zh": "我认为空客在这里的目标其实是“自我蚕食”，就像波音当年用777取代747那样。"
+    },
+    {
+      "id": 74,
+      "start_sec": 937,
+      "speaker": "Jon Ostrower",
+      "en": "This is duopoly dynamics, not triopoly anymore, right? Bombardier is out of commercial aviation, so it really becomes a very different kind of competitive response.",
+      "zh": "现在是双寡头竞争格局，不再是三足鼎立了，对吧？庞巴迪已经退出了商用航空市场，所以这真的变成了一种截然不同的竞争应对方式。"
+    },
+    {
+      "id": 75,
+      "start_sec": 946,
+      "speaker": "Jon Ostrower",
+      "en": "And I think where this makes perfect sense is because it lets Airbus split production more evenly. A321neos, both in the regular, LR, and XLR flavor, are the airplanes Airbus really wants to be building.",
+      "zh": "我觉得这完全说得通，因为它能让空客更均匀地分配产能。无论是标准版、LR型还是XLR型的A321neo，才是空客真正想生产的飞机。"
+    },
+    {
+      "id": 76,
+      "start_sec": 958,
+      "speaker": "Jon Ostrower",
+      "en": "They command a higher price, and the marginal cost of building them versus the smaller A320 is kind of negligible. This lets Airbus open up more capacity for bigger A321s with demand shifting. It's all upside there.",
+      "zh": "它们能卖出更高的价格，而且与较小的A320相比，生产它们的边际成本几乎可以忽略不计。随着需求转移，这能让空客为更大的A321腾出更多产能。这全是好处。"
+    },
+    {
+      "id": 77,
+      "start_sec": 972,
+      "speaker": "Brett Snyder",
+      "en": "Right, and with the original A220s, you were cannibalizing the 319s or the 737-700s as you said, which those were already sort of on the way out from a production standpoint. There weren't a lot of orders coming in except for Boeing basically giving United the deal of the century.",
+      "zh": "没错，而且正如你所说，最初的A220蚕食的是A319或737-700，从生产角度来看，那些机型本来就已经快淘汰了。当时并没有多少新订单，除了波音基本相当于白送给美联航的那个“世纪大单”。"
+    },
+    {
+      "id": 78,
+      "start_sec": 990,
+      "speaker": "Brett Snyder",
+      "en": "So it wasn't as big of an issue. The A320 was more of an issue, but now, I guess in the new world, it's about the neos and then maybe the MAX 9s and 10s whenever that gets certified.",
+      "zh": "所以当时这不算什么大问题。A320的问题更大一些，但现在，我想在新的市场环境下，重点在于neo系列，然后可能还有MAX 9和MAX 10，只要它们最终能拿到适航证。"
+    },
+    {
+      "id": 79,
+      "start_sec": 1000,
+      "speaker": "Brett Snyder",
+      "en": "So then you can focus on that, and then more A220s get built, which lets Airbus further accelerate production on that and then get the volumes it really needs to make money. So, okay, I got it.",
+      "zh": "这样你就可以专注于那些机型，同时生产更多的A220，这让空客能够进一步加快A220的生产，从而达到盈利真正所需的产量规模。好吧，我明白了。"
+    },
+    {
+      "id": 80,
+      "start_sec": 1013,
+      "speaker": "Brian Sumers",
+      "en": "Brett, stop you there about United and the deal of the century. It was such a good deal, apparently, that one of the first things that Scott Kirby did when he took over United as president was decide he didn't want those airplanes, right? And sometimes an airplane is a dog at any price.",
+      "zh": "Brett，关于美联航和那个世纪大单，我打断一下。显然那笔交易“太划算了”，以至于斯科特·柯比接任美联航总裁后做的第一件事，就是决定他根本不想要那些飞机，对吧？有时候，一款飞机不管多便宜都是个坑。"
+    },
+    {
+      "id": 81,
+      "start_sec": 1030,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, well nobody wants a 124-seat 737.",
+      "zh": "是啊，反正没人想要一架124座的737。"
+    },
+    {
+      "id": 82,
+      "start_sec": 1034,
+      "speaker": "Brian Sumers",
+      "en": "Indeed not. But the future, it sounds like, looks better. Jon, tell us a little bit more about the stretch. What do we know about that airplane today? What is it likely to be?",
+      "zh": "确实如此。不过听起来未来前景不错。Jon，再给我们多讲讲这款加长型飞机吧。我们目前对它了解多少？它可能会是什么样子？"
+    },
+    {
+      "id": 83,
+      "start_sec": 1044,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, so we don't know a ton about the stretch right now. But what we do know can still tell us a lot. Physics is great that way. So we know what's not changing on the airplane: the wing, though there will probably be changes to the winglet, the engine, and the maximum takeoff weight.",
+      "zh": "嗯，我们目前对这款加长型了解还不算多。但我们已知的信息依然能说明很多问题，物理学就是这么神奇。我们知道飞机上哪些部分不会变：机翼（尽管翼梢小翼可能会有改动）、发动机，以及最大起飞重量。"
+    },
+    {
+      "id": 84,
+      "start_sec": 1064,
+      "speaker": "Jon Ostrower",
+      "en": "That last piece is actually probably the most important here. Everything that I've heard about the stretch points to Airbus holding the maximum takeoff weight, the MTOW, at 70.9 metric tons, or about 156,000 pounds.",
+      "zh": "最后这一点其实可能是这里最重要的。我听到的关于加长型的所有消息都表明，空客将把最大起飞重量（MTOW）保持在70.9公吨，约合15.6万磅。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1079,
+      "speaker": "Jon Ostrower",
+      "en": "You guys remember during our 787-10 episode we talked about the MTOW as the container you aren't allowed to overfill? Well, this is the next chapter of that lesson.",
+      "zh": "你们还记得我们在聊787-10的那期节目中，把最大起飞重量比作一个不允许装满溢出的容器吗？好吧，这就是那一课的下一章。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1089,
+      "speaker": "Jon Ostrower",
+      "en": "You're taking one capability, a transcontinental A220-300 with about 140 passengers or so in two classes, and you're trading it for more seats. That's the compromise here.",
+      "zh": "你正在用一种能力——也就是能飞跨大陆航线、两舱布局约140名乘客的A220-300——去换取更多的座位数。这就是其中的权衡。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1102,
+      "speaker": "Brett Snyder",
+      "en": "All right, so the container, if we're going to stick with that, stays the same size, and then you're just changing how you're filling it. You're putting a lot more people in, which means there's less room for other stuff.",
+      "zh": "好吧，如果我们继续用这个比喻，那就是容器大小不变，你只是改变了装填方式。你塞进了更多的人，这就意味着留给其他东西的空间变小了。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1113,
+      "speaker": "Jon Ostrower",
+      "en": "Exactly. Airbus is using the remaining room in the MTOW container in this case to add more airplane structure in the form of a longer fuselage to make room for 20 more passengers. That's four rows at A220's five-abreast.",
+      "zh": "完全正确。在这种情况下，空客利用最大起飞重量容器里剩下的空间，通过加长机身来增加飞机结构，从而为多出来的20名乘客腾出空间。按A220每排5座的布局，这就是4排座位。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1126,
+      "speaker": "Jon Ostrower",
+      "en": "That's probably somewhere in the realm of 125 to 135 extra inches in length, and that leaves less room for fuel before that MTOW container reaches its max capacity.",
+      "zh": "机身长度大概会增加125到135英寸左右，这就会在最大起飞重量容器达到上限之前，留给燃油的空间变得更少。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1138,
+      "speaker": "Jon Ostrower",
+      "en": "So like this airplane's range is going way down as its weight is going up. From a network perspective, this is a north-south airplane. This is not an east-west airplane. All this adds up to an A220 stretch that is designed really for short-range flying.",
+      "zh": "所以随着飞机重量的增加，它的航程会大幅下降。从航线网络的角度来看，这是一架飞南北向航线的飞机，而不是飞东西向跨大陆航线的飞机。所有这些因素加起来，说明A220加长型真正的设计初衷就是用于短程飞行。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1156,
+      "speaker": "Jon Ostrower",
+      "en": "This is the MD-90 replacement. That was an airplane that was optimized for flights of around up to about 2,200 nautical miles. Think Detroit to Atlanta, DC to Atlanta, or Detroit to Dallas, for example.",
+      "zh": "这就是MD-90的替代机型。那款飞机当年就是为大约2200海里以内的航线优化的。比如底特律飞亚特兰大、华盛顿飞亚特兰大，或者底特律飞达拉斯。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1171,
+      "speaker": "Jon Ostrower",
+      "en": "I stress again, I haven't seen any firm brochure numbers for this plane yet, but crucially, those performance figures would fall off pretty quick with shorter runway lengths, higher elevations, and higher temperatures.",
+      "zh": "我再强调一遍，我目前还没看到这款飞机的任何确切官方宣传数据，但关键在于，在跑道更短、海拔更高、气温更高的机场，这些性能数据会下降得相当快。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1185,
+      "speaker": "Brian Sumers",
+      "en": "Jon, where do engines fit into all of this?",
+      "zh": "Jon，发动机在这一切中扮演什么角色？"
+    },
+    {
+      "id": 94,
+      "start_sec": 1188,
+      "speaker": "Jon Ostrower",
+      "en": "I'm glad you asked. This is an airplane that's gone through a few significant iterations. As we mentioned, it really started off at Bombardier as a simple stretch: more fuselage, more passengers, less range.",
+      "zh": "很高兴你问到这个问题。这款飞机经历了几次重大的方案迭代。正如我们提到的，它在庞巴迪最初确实只是作为一个简单的加长版启动的：更长的机身、更多的乘客、更短的航程。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1201,
+      "speaker": "Jon Ostrower",
+      "en": "And yes, more passengers, lower seat costs. Okay, story time. In 2022, Airbus turned the whole thing on its head.",
+      "zh": "没错，更多的乘客意味着更低的座公里成本。好了，讲个故事。2022年，空客彻底扭转了整个局面。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1209,
+      "speaker": "Jon Ostrower",
+      "en": "Then Chief Commercial Officer Christian Scherer wanted an A220 stretch to be a transcon airplane with the same range as the A220-300, at about 3,400 nautical miles.",
+      "zh": "时任首席商务官克里斯蒂安·谢勒（Christian Scherer）希望将A220加长型打造成一款跨大陆飞机，拥有与A220-300相同的航程，大约在3,400海里左右。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1220,
+      "speaker": "Jon Ostrower",
+      "en": "Airbus spent two to three years focusing on this and trying to get CFM to offer an adapted LEAP-1B, that's the higher-thrust engine on the 737 MAX, for the A220 stretch alongside Pratt & Whitney's PW1500G engine.",
+      "zh": "空客花了两到三年时间专注于此，并试图让CFM为A220加长型提供一款改进型LEAP-1B发动机——也就是737 MAX上使用的更高推力发动机——与普惠的PW1500G发动机并行。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1236,
+      "speaker": "Brian Sumers",
+      "en": "Okay, so we've established that for Airbus, this is not going to cannibalize any sales because Airbus wants to push the much larger A321neo and XLR. But this does sound a little bit like a MAX 8 competitor to me.",
+      "zh": "好，我们已经确定对空客来说，这不会蚕食任何销量，因为空客想主推更大的A321neo和A321XLR。但这听起来确实有点像MAX 8的竞争对手。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1253,
+      "speaker": "Brian Sumers",
+      "en": "Is Airbus trying to take on Boeing directly here, especially considering that the MAX 8 is a very profitable airplane for Boeing?",
+      "zh": "空客这是打算直接挑战波音吗，尤其是考虑到MAX 8对波音来说是一款非常赚钱的飞机？"
+    },
+    {
+      "id": 100,
+      "start_sec": 1263,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, I had the exact same thought at the time. Scherer said taking on the MAX 8 wasn't the goal. The argument he made at the time was that the A220 stretch was an airplane that existing A220 operators could grow into.",
+      "zh": "是的，我当时也有完全相同的想法。谢勒表示挑战MAX 8并不是目标。他当时的论点是，A220加长型是一款供现有A220运营商向上升级的飞机。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1277,
+      "speaker": "Jon Ostrower",
+      "en": "It fundamentally represented a ceiling for that category of airplane. And he posited that a 737-800 or a MAX 8 operator would want to look at something as a base for them to grow up from, rather than a ceiling which they would hit for the A220 family with that stretch.",
+      "zh": "从根本上说，它代表了那一级别飞机的上限。他认为，737-800或MAX 8的运营商希望寻找一个可以向上发展的基准机型，而不是像A220系列加长型那样触及上限。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1298,
+      "speaker": "Jon Ostrower",
+      "en": "But I honestly really think that missed the point at the time, given how jumpy Boeing has historically been about direct attacks on its most valuable assets. In this case, the MAX 8, which makes up a huge, huge portion of its total backlog, something like 40% or something like that. It's mega.",
+      "zh": "但老实说，我当时真觉得这没抓住重点，毕竟波音向来对直接攻击其最有价值资产的行为高度敏感。在这个案例中就是MAX 8，它占据了波音总储备订单的绝大部分，大概有40%左右，体量极其庞大。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1316,
+      "speaker": "Jon Ostrower",
+      "en": "That direct run, regardless of a floor or a ceiling, was aimed at the MAX 8. I don't care what you say. Like, they look very similar. Airbus could have the A220 family at one end and the A321 at the top, and volume pricing for both.",
+      "zh": "无论怎么说下限还是上限，那种直接冲击就是冲着MAX 8去的。我不管你怎么解释，它们看起来太相似了。空客可以一端布局A220系列，高端布局A321，并且两者都能提供批量采购定价。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1331,
+      "speaker": "Jon Ostrower",
+      "en": "There was very limited downside commercially to being able to offer these concurrently.",
+      "zh": "能够同时提供这两款机型，在商业上几乎没有什么负面影响。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1337,
+      "speaker": "Brian Sumers",
+      "en": "Okay, so if I am CFM, which is a joint venture between GE and Safran, why would I put essentially my engine on this airplane if it would threaten sales of another airplane that I already have exclusivity on?",
+      "zh": "好吧，那如果我是CFM——也就是通用电气（GE）和赛峰（Safran）的合资企业——如果这会威胁到我早已拥有独家供应权的另一款飞机的销量，我为什么要把自己的发动机装到这款飞机上呢？"
+    },
+    {
+      "id": 106,
+      "start_sec": 1354,
+      "speaker": "Brian Sumers",
+      "en": "And cannibalize another in which I have a dominant share, and speed up the retirement of the 737-800s, an airplane that I'm making a lot of money on because of overhauls for aging engines?",
+      "zh": "还会蚕食我占据主导份额的另一款机型，并且加速737-800的退役——要知道我靠着老旧发动机的大修业务在737-800上赚得盆满钵满？"
+    },
+    {
+      "id": 107,
+      "start_sec": 1368,
+      "speaker": "Jon Ostrower",
+      "en": "There's not a whole lot of incentive to dive in here, especially with whatever the development costs would have to be to adapt the engine to the A220 in the first place. CFM didn't bite. So last year, things turned back around to the simple stretch strategy again.",
+      "zh": "确实没什么动力去趟这浑水，尤其是最初为了把发动机适配到A220上还得投入高昂的研发成本。CFM没有接招。所以去年，事情又转回到了简单的加长型策略上。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1384,
+      "speaker": "Jon Ostrower",
+      "en": "Airbus came full circle. Scherer, now the retired head of the commercial aircraft division at Airbus, told me in Dubai last November that he was wrong about what airlines wanted.",
+      "zh": "空客绕了一圈又回到了原点。谢勒现在已经从空客商用飞机部门负责人的位置退休，他去年11月在迪拜告诉我，他之前对航空公司需求的判断是错误的。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1395,
+      "speaker": "Jon Ostrower",
+      "en": "For a generation, they complained about the A320 and A321 not having full transcon capability, and he really internalized that when listening to what customers wanted, which was the ability to run different sized airplanes on the same route depending on the time of day or time of year or whatever.",
+      "zh": "整整一代人的时间里，航空公司都在抱怨A320和A321缺乏完整的跨大陆飞行能力，他在倾听客户需求时把这一点记在了心里，而客户真正想要的是能够根据一天中的不同时段或一年中的不同季节，在同一条航线上灵活执飞不同座级的飞机。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1412,
+      "speaker": "Jon Ostrower",
+      "en": "So right now, the A220 stands as an airplane with the same engine as the smaller A220-300. That's the PW1524G. The 24 stands for 24,000 pounds of thrust.",
+      "zh": "所以目前来看，A220加长型将采用与更小的A220-300相同的发动机。也就是PW1524G，其中的24代表24,000磅推力。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1427,
+      "speaker": "Jon Ostrower",
+      "en": "You can do a lot with that engine and the 300, like the 100, is very overpowered with a very generously sized wing. But with the heavier stretch 220, you're talking about running at the highest thrust levels for a heavier aircraft.",
+      "zh": "这款发动机能发挥很大作用，而且A220-300和100一样，动力非常充沛，机翼面积也很宽大。但对于更重的A220加长型来说，你就得让一架更重的飞机长期在最高推力水平下运行。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1442,
+      "speaker": "Jon Ostrower",
+      "en": "And that's also going to put an extra strain on the engine, so Airbus and Pratt are figuring out how the engine maintenance costs are going to work for that airplane. That's one of the last big pieces here.",
+      "zh": "这也会给发动机带来额外的负荷，因此空客和普惠正在研究这款飞机的发动机维护成本该如何核算。这是目前最后几个关键问题之一。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1452,
+      "speaker": "Brian Sumers",
+      "en": "Okay, so now they may be building an airplane that doesn't fly very far. Is this a problem for any airlines? Somewhat short range, but presumably some want an airplane that can go farther.",
+      "zh": "好吧，那现在他们可能会造出一款飞不太远的飞机。这对航空公司来说是个问题吗？航程相对较短，但想必有些航司还是想要飞得更远的飞机。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1464,
+      "speaker": "Jon Ostrower",
+      "en": "Well, that depends who you're asking. I think if you're asking Delta, Air France, Air Canada, or even airBaltic, with an existing fleet of A220-300s in a network of aging A320ceos, older generation, that are flying way less than 1,000 miles every day from Atlanta, Paris, or Montreal...",
+      "zh": "这取决于你问谁。我觉得如果你问达美航空、法国航空、加拿大航空，甚至是波罗的海航空，它们手里已经有A220-300机队，航线网络里还有老旧的上一代A320ceo，每天从亚特兰大、巴黎或蒙特利尔执飞远低于1,000英里的航线……"
+    },
+    {
+      "id": 115,
+      "start_sec": 1483,
+      "speaker": "Brian Sumers",
+      "en": "Why are you leaving out Riga, Jon? A lot of love for Riga. Actually, I really want to go to Riga. I hear it's a beautiful city.",
+      "zh": "Jon，你怎么把里加给漏了？大家都很喜欢里加的。说真的，我特别想去里加看看，听说那座城市很美。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1488,
+      "speaker": "Jon Ostrower",
+      "en": "Riga too. I mean, look, the European continent is inherently smaller than the US, so you have a lot more flexibility when you have less range.",
+      "zh": "里加也算上。我的意思是，你看，欧洲大陆本来就比美国小，所以即便航程短一些，你在航线安排上也有大得多的灵活性。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1496,
+      "speaker": "Jon Ostrower",
+      "en": "But look, this airplane is being positioned ultimately as an A320ceo replacement, not even an A320neo replacement, and definitely not making a run at the MAX 8.",
+      "zh": "但你看，这款飞机的最终定位是替代A320ceo，甚至不是替代A320neo，也绝对不是要挑战MAX 8。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1507,
+      "speaker": "Jon Ostrower",
+      "en": "This is an airplane that makes a whole lot of sense for those carriers, potentially with an accompanying sharp drop in per-seat costs when you stretch it.",
+      "zh": "对于那些航空公司来说，这款飞机非常有意义，而且加长机身之后，单座成本可能会随之大幅下降。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1517,
+      "speaker": "Jon Ostrower",
+      "en": "If you're JetBlue, on the other hand, not so much. They really push their A320s and A220s, if you look at the network, a lot harder than those other four airlines, and really use the range of both fully loaded.",
+      "zh": "另一方面，如果你是捷蓝航空，情况就不太一样了。看看它们的航线网络，它们对A320和A220的压榨程度比另外四家航司狠得多，而且在满载情况下充分用足了两款飞机的航程。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1530,
+      "speaker": "Jon Ostrower",
+      "en": "So really, you're not going to get the kind of legs you want out of Boston.",
+      "zh": "所以说，从波士顿出发，它确实飞不出你想要的那种长航程。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1533,
+      "speaker": "Brett Snyder",
+      "en": "All right, I don't know that I'm sold on this yet. I guess we'll find out if the airlines are or not. But they're all busy dealing with all kinds of chaos right now, so when do we see this actually come to fruition?",
+      "zh": "好吧，我不知道自己现在是否完全买账。我想我们很快就会知道航司买不买账了。但它们现在都在忙着应付各种混乱局面，所以我们什么时候才能看到这事真正落地呢？"
+    },
+    {
+      "id": 122,
+      "start_sec": 1548,
+      "speaker": "Jon Ostrower",
+      "en": "Could be as soon as this summer at the Farnborough Airshow. But the industry discussion is, as you rightly note, heavily tilted away from chasing derivative airplanes that, by the way, are expensive to purchase, potentially, and more in favor of flipping over couch cushions for gas money.",
+      "zh": "最快可能就在今年夏天的范堡罗航展上。但正如你所指出的，行业讨论的重心已经明显偏离了去追逐那些采购成本可能高昂的衍生机型，大家现在更倾向于翻箱倒柜凑钱买油。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1564,
+      "speaker": "Brett Snyder",
+      "en": "Okay, so maybe early next decade? I don't know.",
+      "zh": "好吧，那也许要到下个十年初了？我也不确定。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1568,
+      "speaker": "Jon Ostrower",
+      "en": "Well, look, given the track record of this industry, a derivative, even a \"simple\" one, is probably now into 2030.",
+      "zh": "嗯，你看，考虑到这个行业的过往记录，哪怕是一架“简单”的衍生机型，现在大概率也要拖到2030年以后了。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1577,
+      "speaker": "Brian Sumers",
+      "en": "It does sound like maybe Boeing doesn't have that much to worry about. You've said the A220 stretch is not a transcontinental airplane. It has a row and a half less of seating than the MAX 8, which can fit up to 189 passengers, and then this stretch, it can't do hot and high. So it's not much of a threat to Boeing?",
+      "zh": "听起来波音似乎没什么好担心的。你说过A220加长版不是一款跨大陆飞机。它的座位数比最多可载客189人的MAX 8少了一排半，而且这款加长版无法胜任高温高原机场的运行。所以它对波音构不成太大威胁？"
+    },
+    {
+      "id": 126,
+      "start_sec": 1598,
+      "speaker": "Jon Ostrower",
+      "en": "It's not. I mean, and I think that's deliberate on Airbus's part. That's part of where the strategy is at here. They're going out of their way to say they're not aiming at the MAX 8, and airlines who are evaluating this thing tell me that it's not a MAX 8 replacement and would be stupid to position it as one.",
+      "zh": "确实没有。我的意思是，我觉得这是空客有意为之。这也是他们整体策略的一部分。他们特意强调自己并不是冲着MAX 8去的，而正在评估这款飞机的航司也告诉我，它不是MAX 8的替代品，把它定位成那样会很愚蠢。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1615,
+      "speaker": "Jon Ostrower",
+      "en": "Letting Boeing continue to build the 737 and grow the backlog reduces the urgency for an all-new airplane at the planemaker. This airplane, as it is, as once potentially phenomenally disruptive to a duopoly, now really looks like it's preserving the status quo. But there's a twist.",
+      "zh": "让波音继续生产737并积累储备订单，降低了这家飞机制造商研发全新机型的紧迫性。这款飞机目前来看，曾经有可能对双寡头垄断格局造成巨大颠覆，但现在看起来更像是在维持现状。但事情还有反转。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1633,
+      "speaker": "Jon Ostrower",
+      "en": "Airbus said the exact same thing about the A321 versus the 757 back in 1989 when the stretch A320, now the A321, came to the fore.",
+      "zh": "早在1989年，当加长版A320——也就是现在的A321——刚问世时，空客对A321与757的对比也是这么说的。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1646,
+      "speaker": "Jon Ostrower",
+      "en": "That airplane, a quarter century later, came along with a bunch of upgrades and a new engine generation, and that's the reference airplane for the single-aisle sector today.",
+      "zh": "四分之一个世纪后，那款飞机迎来了大量升级和新一代发动机，成为了如今单通道飞机领域的标杆机型。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1656,
+      "speaker": "Jon Ostrower",
+      "en": "When it comes time for Airbus to finally replace the A321 with its Next Generation Single Aisle program, the NGSA, it will have two all-new engines available, just like the 321 back for the neo.",
+      "zh": "当空客最终需要用下一代单通道飞机项目（NGSA）来替代A321时，它将拥有两款全新的发动机可供选择，就像当年A321升级为neo时一样。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1669,
+      "speaker": "Jon Ostrower",
+      "en": "That pokey short-range A220 stretch potentially becomes a transcontinental airplane with a notional A220neo. And most importantly, Airbus then can baseline that all-new airplane of theirs one rung above the 320neo, so two A220s and two NGSA models.",
+      "zh": "那款原本慢吞吞、短航程的A220加长版，在假想的A220neo加持下，有可能变成一款跨大陆飞机。最重要的是，空客随后可以把那款全新飞机的基准线定在比320neo高一档的位置，从而形成两款A220加两款NGSA机型的产品矩阵。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1689,
+      "speaker": "Jon Ostrower",
+      "en": "I think it's increasingly clear that the A220 stretch isn't about the 2030s. It's about getting on base ahead of the 2040s. Man, this game is sportier than ever.",
+      "zh": "我觉得越来越清楚的是，A220加长版着眼的不是2030年代，而是为了在2040年代到来之前先占好位置。天哪，这场博弈比以往任何时候都更加精彩刺激。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1698,
+      "speaker": "Brian Sumers",
+      "en": "Thank you so much, Professor Ostrower. You've been listening to a wonderful, palate-cleansing episode of The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "非常感谢你，Ostrower教授。您刚才收听的是精彩又清爽的一期《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站theairshowpodcast.com与我们联系。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1717,
+      "speaker": "Brett Snyder",
+      "en": "Leo Duran produced and edited this episode. Our calming and soothing theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由Leo Duran制作并剪辑。我们舒缓悦耳的主题曲由Joshua Mosier创作。感谢您的收听，我们很快再见。"
+    }
+  ]
+}
