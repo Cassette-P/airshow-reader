@@ -1,0 +1,1669 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-18986313",
+  "title": "Breeze's Lukas Johnson Sounds Off",
+  "pub_date": "2026-04-09T10:00:00Z",
+  "duration_sec": 2500,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/18986313-breeze-s-lukas-johnson-sounds-off.mp3",
+  "summary_zh": "本期节目由 Brian Sumers 单独主持，专访微风航空首席商务官 Lukas Johnson。Lukas 披露，微风航空在传统淡季的第一季度实现营业利润率转正，总单位收入（TRASM）创历史新高，并达成首个连续12个月营业利润为正的里程碑，为未来 IPO 奠定基础。面对近期燃油价格飙升，微风航空通过推迟跨大陆航线开航等手段灵活调整运力，并依托低变动成本的 A220 单一机队、高付费升舱率的 Breeze Ascent 舱位及中小城市直飞网络构筑护城河。他认为，廉航困境主因并非基础经济舱或联名信用卡壁垒，而是机型大型化叠加品牌认知不足。此外，他还就 A220-500 采购、行业整合及美航潜在 CEO 人选发表了犀利看法。",
+  "key_takeaways_zh": [
+    "微风航空已实现首个连续12个月营业利润为正且第一季度 TRASM 创下历史新高，正凭借 A220 单一机队化和低固定成本逐步验证其商业模式并筹备 IPO。",
+    "面对罕见的单季燃油价格飙升，微风航空通过逐日追踪远期燃油曲线及削减平季跨大陆航班来控制风险，但高企的油价正考验全行业的成本转嫁极限。",
+    "微风航空的护城河并非传统枢纽，而是以支线机以上航次变动成本最低的 A220 切入大航司无暇顾及的中小城市直飞市场，并通过舱位分层实现全客群变现。",
+    "Lukas 认为超低成本航司受挫并非单纯因为大航司推出基础经济舱或垄断联名信用卡，核心在于机型大型化必须依赖厚客流 O&D 或枢纽中转，且品牌形象不佳导致半数旅客拒绝选择。",
+    "行业层面，Lukas 预计未来三到六个月内承压航司将被迫加速并购整合，并看好前忠实航空高管 Jude Bricker 成为美航 CEO Robert Isom 的潜在接任者。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 120,
+      "title_zh": "淡季一季度盈利与业绩反转",
+      "summary_zh": "Lukas 透露微风航空在传统最弱的第一季度不仅未亏损，营业利润率还实现同比近中双位数百分点改善，与第四季度一样位居行业前半梯队。这得益于航线市场逐步成熟、网络优化以及整体宏观需求向好。",
+      "quote_en": "Well, in the first quarter we in fact did not lose money... we did have a tremendous increase in unit revenues, almost mid-teens improvement year-over-year in operating margin."
+    },
+    {
+      "start_sec": 254,
+      "title_zh": "油价飙升与跨大陆运力削减",
+      "summary_zh": "面对从业以来最大的单季油价涨幅，微风航空不得不逐日盯紧远期燃油曲线调整二季度运力。针对五月长途航班削减的报道，Lukas 解释公司多数航线航距在1000英里以内，此次主要将一条跨大陆航线从五月平季推迟至六月旺季，并坦言二线机场运营跨大陆航线历来充满挑战。",
+      "quote_en": "I think this is the largest quarterly increase in fuel price we've seen certainly since I've been in the industry, and it's not easy on that side."
+    },
+    {
+      "start_sec": 660,
+      "title_zh": "头等舱产品与客舱布局复盘",
+      "summary_zh": "微风航空的国内头等舱产品 Breeze Ascent 从未提供免费升舱，而是依靠旅客自费购买，且复购旅客的付费升舱率持续走高。Lukas 也大方复盘早期客舱客座布局图（LOPA）失误：最初在 A220 上配置了36个头等舱座椅（总计126座）过于高端，随后迅速标准化调整为137座构型。",
+      "quote_en": "We launched our 220s with 126 seats. Yes, we did have 36 first-class seats at the time, Brian."
+    },
+    {
+      "start_sec": 945,
+      "title_zh": "微风航空护城河与成本结构",
+      "summary_zh": "谈及护城河，Lukas 强调微风航空拥有支线机以上航次变动成本最低的 A220 机队，且下半年将实现纯 A220 单一机队运营，带动单位成本持续下降。凭借极低的固定管理成本与高旅客满意度，微风航空深耕85座中小城市直飞细分市场，避开了大航司的核心利润区。",
+      "quote_en": "The carriers that are smaller and are successful, they have a successful niche, right? They have built their moat around something that nobody else wants to compete against."
+    },
+    {
+      "start_sec": 1462,
+      "title_zh": "联名卡破局与品牌光环效应",
+      "summary_zh": "与巴克莱及 Visa 合作的 BreezeEasy 联名卡上线两年远超预期，微风航空三个月前还全面升级了常旅客计划。面对达美航空近百亿美元的运通卡生态，Lukas 不愿怨天尤人，而是专注在中小城市建立航线实用性，并通过品牌光环效应吸引高端客群，避免落入无人问津的廉航陷阱。",
+      "quote_en": "You're not going to compete with the 10 billion... you just have to understand the landscape and how you fit into it."
+    },
+    {
+      "start_sec": 1915,
+      "title_zh": "机型大型化影响与新机考量",
+      "summary_zh": "Lukas 认为传统航司制胜的关键不只是推出基础经济舱，更在于机型大型化带来的低边际成本与枢纽中转优势；他以早年忠实航空运营 757 飞夏威夷为例，指出大飞机必须依托厚客流 O&D 市场。对于空客可能推出的 A220-500，他表示是否下单完全取决于定价。",
+      "quote_en": "The reason that certain airlines are going to fail is not because basic economy was in there and the credit card game was rigged. It's that fundamentally half the country doesn't want to fly your airline."
+    },
+    {
+      "start_sec": 2149,
+      "title_zh": "上市里程碑与行业并购展望",
+      "summary_zh": "微风航空已达成首个完整12个月营业利润为正的里程碑，但近期宏观和油价波动令 IPO 时间表尚无定论。Lukas 预计陷入困境的航司将在三至六个月内做出并购抉择；在谈到美航 CEO Robert Isom 的潜在继任者时，他极力推崇前同事 Jude Bricker。",
+      "quote_en": "We did hit our first 12 months fully operating profit margin positive, right? So that's a tremendous milestone for the team."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "forward fuel curves",
+      "meaning_zh": "远期燃油价格曲线",
+      "note_zh": "航司收益与运力规划中常用的大宗商品指标，反映市场对未来各月航油价格的预期，用于指导提前排班和削减边际亏损航班。",
+      "start_sec": 254
+    },
+    {
+      "term": "shoulder period",
+      "meaning_zh": "平季 / 淡旺季过渡期",
+      "note_zh": "旅游与航空业高频术语，指介于客流高峰（peak）与低谷（off-peak）之间的过渡月份（如五月），在油价高企时往往最先被航司削减运力。",
+      "start_sec": 351
+    },
+    {
+      "term": "TRASM",
+      "meaning_zh": "总单位收入（每可用座英里总收入）",
+      "note_zh": "Total Revenue per Available Seat Mile 的缩写，涵盖客票、辅助收费及常旅客收入，是衡量航司整体创收能力的核心单位指标。",
+      "start_sec": 543
+    },
+    {
+      "term": "recapture",
+      "meaning_zh": "成本转嫁回收 / 票价回补",
+      "note_zh": "在航空商业语境下特指航司通过提高票价或附加费将飙升的燃油等成本重新“收回”的速度与比例，区别于字面的“重新俘获”。",
+      "start_sec": 626
+    },
+    {
+      "term": "LOPA",
+      "meaning_zh": "客舱客座布局图",
+      "note_zh": "Layout of Passenger Accommodations 的行业缩写，指飞机内部各舱位座椅排布、间距及厨房洗手间规划，直接决定载客量与高端收入潜力。",
+      "start_sec": 791
+    },
+    {
+      "term": "moat",
+      "meaning_zh": "商业护城河 / 竞争壁垒",
+      "note_zh": "源自价值投资理念的商业高频词，在华尔街航空分析中指航司抵御竞争对手入侵的结构性优势，如核心枢纽份额、低成本机队或独特细分市场。",
+      "start_sec": 936
+    },
+    {
+      "term": "sour grapes",
+      "meaning_zh": "酸葡萄心理 / 吃不到葡萄说葡萄酸",
+      "note_zh": "源自《伊索寓言》的经典英文习语，节目中用来形容中小航司高管在面对达美等巨头百亿美元联名卡收入时的抱怨情绪。",
+      "start_sec": 1556
+    },
+    {
+      "term": "consideration set",
+      "meaning_zh": "（消费者的）备选品牌清单 / 考虑集合",
+      "note_zh": "市场营销与品牌管理术语，指消费者做购买决策时愿意纳入考虑的品牌范围；Lukas 指出许多廉航因口碑不佳被半数旅客直接排除在外。",
+      "start_sec": 1798
+    },
+    {
+      "term": "upgauging",
+      "meaning_zh": "机型大型化 / 换大机型",
+      "note_zh": "航空网络规划核心术语，指用座位数更多的大型飞机替代小飞机执飞，可显著摊薄单座成本，但高度依赖厚客流市场或枢纽中转支撑。",
+      "start_sec": 1905
+    }
+  ],
+  "references": [
+    {
+      "title": "Cranky Network Weekly",
+      "creator": "Brett Snyder & Courtney Miller",
+      "category": "media",
+      "note_zh": "Brian 引用该航空网络分析周报上周的统计数据，指出微风航空五月份将2250英里以上的长途航线轮挡小时数削减了三分之一。",
+      "start_sec": 309,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Brian Sumers",
+      "en": "I'm Brian Sumers and I write The Airline Observer. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是 Brian Sumers，也是《The Airline Observer》的作者。您正在收听的是《The Air Show》，一档探讨航空业商业动态的播客节目。"
+    },
+    {
+      "id": 2,
+      "start_sec": 11,
+      "speaker": "Brian Sumers",
+      "en": "Jon and Brett are both on vacation this week, and since I'm hosting solo, I thought this might be a good time to record my dream episode.",
+      "zh": "Jon 和 Brett 这周都在休假，既然本周由我独自一人主持，我想这正是录制我梦想中那一期节目的好时机。"
+    },
+    {
+      "id": 3,
+      "start_sec": 21,
+      "speaker": "Brian Sumers",
+      "en": "For the next 30 minutes, I'll share my thoughts on the industry's best cheese plates.",
+      "zh": "在接下来的 30 分钟里，我将分享我对业内最佳奶酪拼盘的看法。"
+    },
+    {
+      "id": 4,
+      "start_sec": 26,
+      "speaker": "Brian Sumers",
+      "en": "I presume you must want this episode, because over the weekend, I received unsolicited texts from the COOs of two giant North American airlines with pictures of shelf-stable cheese.",
+      "zh": "我猜大家肯定很想听这期节目，因为周末我收到了北美两家大型航司首席运营官主动发来的短信，里面还附带了常温保存奶酪的照片。"
+    },
+    {
+      "id": 5,
+      "start_sec": 40,
+      "speaker": "Brian Sumers",
+      "en": "Okay, as much fun as that episode would be, it's a joke. Today I have a guest. It's Lukas Johnson, Chief Commercial Officer of Breeze Airways.",
+      "zh": "好吧，虽然那样的节目听起来很有趣，但那只是个玩笑。今天我请到了一位嘉宾，他就是微风航空的首席商务官 Lukas Johnson。"
+    },
+    {
+      "id": 6,
+      "start_sec": 52,
+      "speaker": "Brian Sumers",
+      "en": "He's a person I like very much, and I've known him for a long time.",
+      "zh": "我非常喜欢他，而且我们认识很久了。"
+    },
+    {
+      "id": 7,
+      "start_sec": 57,
+      "speaker": "Brian Sumers",
+      "en": "But I need to be honest about Lukas Johnson. I think he might be both the second smartest commercial and analytical mind in US airlines, and also the second most arrogant.",
+      "zh": "不过关于 Lukas Johnson，我得说句实话。我认为他可能是美国航空业中商业头脑和分析能力第二聪明的人，同时也是第二傲慢的人。"
+    },
+    {
+      "id": 8,
+      "start_sec": 70,
+      "speaker": "Brian Sumers",
+      "en": "But hey, I love a big ego, and while I know that probably sounds like a dig, remember that number one on the talent ego meter is Scott Kirby. And he does pretty well for himself.",
+      "zh": "不过话说回来，我喜欢有自信的人。虽然这听起来像是在讽刺，但别忘了在“才华与傲气指数”排行榜上名列第一的可是 Scott Kirby，而他混得相当不错。"
+    },
+    {
+      "id": 9,
+      "start_sec": 83,
+      "speaker": "Brian Sumers",
+      "en": "Lukas Johnson, welcome to The Air Show.",
+      "zh": "Lukas Johnson，欢迎来到《The Air Show》。"
+    },
+    {
+      "id": 10,
+      "start_sec": 86,
+      "speaker": "Lukas Johnson",
+      "en": "Thank you for having me, Brian. It's been a long time coming here. I'm sure the invite is because you'd like somebody that's not going to have a scripted opinion on anything, and also isn't part of a public company, so I'm kind of half terrified, half excited for what's to come.",
+      "zh": "谢谢你的邀请，Brian。这一期真是期待已久了。我敢肯定你邀请我是因为你想找一个不会照本宣科发表观点、而且不在上市公司任职的人。所以对于接下来会发生什么，我有点既害怕又兴奋。"
+    },
+    {
+      "id": 11,
+      "start_sec": 101,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I've been waiting to grill you for a long time and I'm looking forward to this. So let's get right into it.",
+      "zh": "没错，我一直等着好好“拷问”你呢，非常期待这次对话。那我们就直接切入正题吧。"
+    },
+    {
+      "id": 12,
+      "start_sec": 107,
+      "speaker": "Brian Sumers",
+      "en": "Delta Air Lines reported its first-quarter earnings on Wednesday. On a GAAP basis, the pretax margin was negative 1.4%. Of course, they did better in non-GAAP.",
+      "zh": "达美航空周三公布了第一季度财报。按美国通用会计准则（GAAP）计算，其税前利润率为负 1.4%。当然，按非通用会计准则（non-GAAP）计算，他们的表现要好一些。"
+    },
+    {
+      "id": 13,
+      "start_sec": 120,
+      "speaker": "Brian Sumers",
+      "en": "But this is not a podcast about Delta, it's a podcast about Breeze. So why don't you tell our listeners, how much money did you lose in the first quarter?",
+      "zh": "但这不是一期关于达美的播客，而是关于微风航空的节目。所以你不如告诉我们的听众，你们第一季度亏了多少钱？"
+    },
+    {
+      "id": 14,
+      "start_sec": 130,
+      "speaker": "Lukas Johnson",
+      "en": "We're starting off strong here, Brian. Well, in the first quarter we in fact did not lose money. I know you're going to be shocked to hear that, but we did have a tremendous increase in unit revenues, almost mid-teens improvement year-over-year in operating margin, so really strong work by the team.",
+      "zh": "一上来就这么犀利啊，Brian。好吧，事实上我们在第一季度并没有亏钱。我知道你听到这个消息会很震惊，但我们的单位收入确实大幅增长，营业利润率同比提升了近 15% 左右，团队的表现非常出色。"
+    },
+    {
+      "id": 15,
+      "start_sec": 145,
+      "speaker": "Lukas Johnson",
+      "en": "Finished out the fourth quarter as well, really strong on that side, both in the top half of the industry, so really excited to share that.",
+      "zh": "第四季度的收官表现同样非常强劲，这两个季度的成绩都处于行业上游水平，我很高兴能和大家分享这一点。"
+    },
+    {
+      "id": 16,
+      "start_sec": 152,
+      "speaker": "Brian Sumers",
+      "en": "You didn't tell us kind of on what basis you made money in the first quarter. Can you give us some more color on that?",
+      "zh": "你还没有具体说明你们第一季度是按什么口径实现盈利的。能再详细解释一下吗？"
+    },
+    {
+      "id": 17,
+      "start_sec": 158,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, on an operating margin basis, right? So if you're taking a look at how we did on the income statement for the quarter, what we're accounting for, what we're accruing for on that side, it's really the metric we're looking at for the health of the business on that.",
+      "zh": "是的，是按营业利润率口径计算的。如果你看我们本季度的损益表，看看我们的入账和计提情况，这确实是我们用来衡量业务健康状况的核心指标。"
+    },
+    {
+      "id": 18,
+      "start_sec": 171,
+      "speaker": "Brian Sumers",
+      "en": "Okay, so it's a wonderful thing about being a private company, right? You can tell us only what you want to tell us and then nothing else.",
+      "zh": "好吧，这就是作为一家私营公司的好处，对吧？你们可以只告诉我们你们想说的，其他的只字不提。"
+    },
+    {
+      "id": 19,
+      "start_sec": 178,
+      "speaker": "Lukas Johnson",
+      "en": "You know, if you think being a private company, right, is going to be at least six to 12 months behind because that's most of the data, but there's been constant improvement. So we're always feeling better than I think what yourself and others might be thinking.",
+      "zh": "你知道，作为一家私营公司，外界看到的大部分数据至少会滞后 6 到 12 个月，但我们的业绩一直在持续改善。所以我们的实际感觉总是比你和其他人想象的要好。"
+    },
+    {
+      "id": 20,
+      "start_sec": 192,
+      "speaker": "Brian Sumers",
+      "en": "Okay, it's a little hard to compare your airline to others because you do things in your own way.",
+      "zh": "好吧，把你们公司与其他航司做比较确实有点难度，因为你们的运营方式很独特。"
+    },
+    {
+      "id": 21,
+      "start_sec": 199,
+      "speaker": "Brian Sumers",
+      "en": "But there are airlines out there similar to Breeze that tend to do very well in the first quarter because it's cold in a lot of places and people want to go on vacation to the places you fly. Is it fair to say that you generally have a better first quarter than other airlines?",
+      "zh": "但市面上也有一些和微风航空类似的航司，它们在第一季度往往表现很好，因为很多地方天气寒冷，人们都想去你们执飞的那些目的地度假。这么说公平吗：你们第一季度的表现通常比其他航司更好？"
+    },
+    {
+      "id": 22,
+      "start_sec": 215,
+      "speaker": "Lukas Johnson",
+      "en": "No, I mean actually up until this point, it's always been one of our weakest quarters. Typically we've been strongest in the second and the fourth quarters. Those were our first profitable quarters the last couple of years.",
+      "zh": "不，其实在此之前，第一季度一直是我们最薄弱的季度之一。通常情况下，我们在第二和第四季度表现最强。过去几年，我们最先实现盈利的也是这两个季度。"
+    },
+    {
+      "id": 23,
+      "start_sec": 225,
+      "speaker": "Lukas Johnson",
+      "en": "But through a lot of different improvements, you know, both maturation of our markets and a lot of the network improvements, just an improving macro trend that you've heard from all the other airlines out here, we've been able to turn it around.",
+      "zh": "但通过多方面的改进，包括市场的逐步成熟以及航线网络的大量优化，再加上大家从其他航司那里也听到的宏观趋势好转，我们成功扭转了局面。"
+    },
+    {
+      "id": 24,
+      "start_sec": 236,
+      "speaker": "Brian Sumers",
+      "en": "Okay, let's talk about politics because we all love politics on this show. We're not actually going to talk about politics, but how can you talk about fuel prices without politics?",
+      "zh": "好，我们来聊聊政治吧，因为我们这档节目里大家都爱聊政治。其实我们并不打算真聊政治，但聊燃油价格怎么可能绕得开政治呢？"
+    },
+    {
+      "id": 25,
+      "start_sec": 248,
+      "speaker": "Brian Sumers",
+      "en": "How much are you paying for fuel this week, and then how bad is the situation right now for you guys?",
+      "zh": "你们这周的燃油采购成本是多少？目前这种情况对你们来说到底有多糟糕？"
+    },
+    {
+      "id": 26,
+      "start_sec": 254,
+      "speaker": "Lukas Johnson",
+      "en": "If we're talking Wednesday, we're talking Tuesday, we're talking Monday, it really has depended over the last month since the start of this, almost on a daily and weekly basis. We're looking at forward fuel curves.",
+      "zh": "不管是周三、周二还是周一，自打这轮波动开始后的过去一个月里，情况几乎每天、每周都在变。我们一直在密切关注远期燃油价格曲线。"
+    },
+    {
+      "id": 27,
+      "start_sec": 265,
+      "speaker": "Brian Sumers",
+      "en": "All you have to look at, Lukas, is the taco.",
+      "zh": "Lukas，你只需要盯着那个墨西哥卷饼（TACO）就行了。"
+    },
+    {
+      "id": 28,
+      "start_sec": 268,
+      "speaker": "Lukas Johnson",
+      "en": "Brian! Yeah, how does that play into the gross margin calculations for future months?",
+      "zh": "Brian！好吧，那这怎么算进未来几个月的毛利率预测里呢？"
+    },
+    {
+      "id": 29,
+      "start_sec": 276,
+      "speaker": "Lukas Johnson",
+      "en": "It's not been easy. I'm sympathetic or empathetic with all of the other schedule planning teams around the world. It's been a really difficult time to kind of predict what that forward-looking capacity is.",
+      "zh": "这确实很不容易。我对全球其他航司的时刻规划团队都深表同情和理解。这段时间要预测未来的运力投放真的非常困难。"
+    },
+    {
+      "id": 30,
+      "start_sec": 287,
+      "speaker": "Lukas Johnson",
+      "en": "But you know, with the spike, I think this is the largest quarterly increase in fuel price we've seen certainly since I've been in the industry, and it's not easy on that side.",
+      "zh": "但你知道，随着油价飙升，这绝对是我入行以来见过的最大单季燃油涨幅，这方面的压力确实不小。"
+    },
+    {
+      "id": 31,
+      "start_sec": 297,
+      "speaker": "Lukas Johnson",
+      "en": "So, you know, you're always looking at the forward curve. We've made some adjustments already for the second quarter. I know a lot of the other airlines have or will be doing so.",
+      "zh": "所以，我们一直在紧盯远期曲线。我们已经对第二季度做了一些调整，我知道很多其他航司也已经或即将采取类似措施。"
+    },
+    {
+      "id": 32,
+      "start_sec": 304,
+      "speaker": "Lukas Johnson",
+      "en": "But you do have to take it on a day-by-day basis, because you don't really know what's going to be happening.",
+      "zh": "但你确实必须每天灵活应对，因为你真的不知道接下来会发生什么。"
+    },
+    {
+      "id": 33,
+      "start_sec": 309,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, you were talking about some cuts. Brett and Courtney Miller wrote in last week's Cranky Network Weekly that you slashed block hours on flights over 2,250 miles by a third for May, and then you had some smaller cuts for flights over 1,500 miles.",
+      "zh": "是的，你刚才提到了运力削减。Brett 和 Courtney Miller 在上周的《Cranky Network Weekly》中写道，你们把 5 月份超过 2250 英里航线的轮挡小时削减了三分之一，对超过 1500 英里的航线也做了一些小幅削减。"
+    },
+    {
+      "id": 34,
+      "start_sec": 326,
+      "speaker": "Brian Sumers",
+      "en": "Why'd you cut those long flights? And is it possible we might see future cuts over the summer? I'm a little bit sad that you're not going to be the third airline flying from Los Angeles to Pittsburgh in May.",
+      "zh": "你们为什么要削减这些长航线？今年夏天我们还有可能看到进一步的削减吗？你们 5 月份不打算成为第三家执飞洛杉矶到匹兹堡航线的航司，这让我有点难过。"
+    },
+    {
+      "id": 35,
+      "start_sec": 340,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I think it was probably a little bit overstated on that because the majority of our flights, you know, are kind of under 1,000 stage length on that side. So it looked big on Brett's chart there, but a little bit understated.",
+      "zh": "是的，我觉得这可能有点被夸大了，因为我们的大多数航班平均航距都在 1000 英里以下。所以在 Brett 的图表上看起来幅度很大，但实际情况并没有那么夸张。"
+    },
+    {
+      "id": 36,
+      "start_sec": 351,
+      "speaker": "Lukas Johnson",
+      "en": "But what we did was slide one of our transcon lines from kind of the shoulder period in May to more peak June start date. And again, yeah, that's definitely due in part to fuel prices.",
+      "zh": "我们所做的，只是把其中一条横贯大陆航线的开航时间，从 5 月的平季推迟到了 6 月的旺季。而且，这确实在一定程度上是受燃油价格的影响。"
+    },
+    {
+      "id": 37,
+      "start_sec": 362,
+      "speaker": "Lukas Johnson",
+      "en": "Everybody's doing the calculations on flying on that side, should we be flying this many hours, should we be looking at reducing off-peak flying or shoulder-peak flying on that side.",
+      "zh": "大家都在算这笔账：我们是否应该飞这么多小时，是否应该考虑减少淡季或平季的航班投放。"
+    },
+    {
+      "id": 38,
+      "start_sec": 373,
+      "speaker": "Brian Sumers",
+      "en": "I want to get back to the demand situation in a moment, but first I want to give you a hard time. It seems to observers that you have had a tough time with some of the transcontinental routes.",
+      "zh": "我待会儿再回来聊需求情况，但首先我想刁难你一下。在外界看来，你们在一些横贯大陆航线上似乎走得并不顺利。"
+    },
+    {
+      "id": 39,
+      "start_sec": 385,
+      "speaker": "Brian Sumers",
+      "en": "And Lukas, one thing I love about you is you get very excited about certain things. And I know that a couple of years ago you were very excited about Westchester County to LAX, some very good markets that you were going to connect together with the A220.",
+      "zh": "Lukas，我很喜欢你的一点就是你对某些事情会充满激情。我知道几年前你对威彻斯特县到洛杉矶的航线非常兴奋，你们当时打算用 A220 把这些非常好的市场连接起来。"
+    },
+    {
+      "id": 40,
+      "start_sec": 400,
+      "speaker": "Brian Sumers",
+      "en": "And I believe you failed, what was it, miserably? Why do you guys have trouble with some of these transcon routes, and then, you know, more specifically, what happened with that route? I thought it was a can't miss.",
+      "zh": "但我记得你们最后算是惨败了吧？为什么你们在这些横贯大陆航线上会遇到困难？具体来说，那条航线当时到底出了什么问题？我原本以为那是稳赚不赔的。"
+    },
+    {
+      "id": 41,
+      "start_sec": 411,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I mean, I think it would have been a can't miss, Brian, if you had ever bothered to book it outside of your home of Los Angeles. You know, we just didn't get quite the demand profile we were looking to see on that.",
+      "zh": "是啊，Brian，如果你当时肯从你洛杉矶的家里出来订一张票，那它本来确实是稳赚不赔的。说正经的，我们只是没有看到预想中的那种需求结构。"
+    },
+    {
+      "id": 42,
+      "start_sec": 421,
+      "speaker": "Lukas Johnson",
+      "en": "You know, if you took it back to a couple of years ago, especially with the onboarding of the 220 in 2022, our second year of flying, you had a model that was still yet to be proven.",
+      "zh": "如果把时间倒回几年前，特别是在 2022 年我们刚引进 A220 的时候，那是我们开航的第二年，我们的商业模式当时还有待市场验证。"
+    },
+    {
+      "id": 43,
+      "start_sec": 434,
+      "speaker": "Lukas Johnson",
+      "en": "Certainly a capable aircraft in terms of being able to go different ranges, it's really fuel-efficient on that side, but, you know, we were very nascent as a carrier. And so I think you've got a lot better sense now what's been working versus not.",
+      "zh": "就航程能力而言，这绝对是一款非常出色的飞机，燃油效率也很高，但当时作为一家航司我们还非常稚嫩。所以我想我们现在对哪些模式行得通、哪些行不通有了更清晰的认识。"
+    },
+    {
+      "id": 44,
+      "start_sec": 448,
+      "speaker": "Lukas Johnson",
+      "en": "And, you know, candidly, secondary airports have always been challenging on transcon routes for the further you fly on that side.",
+      "zh": "而且坦白说，在横贯大陆航线上，飞得越远，次级机场就越具有挑战性。"
+    },
+    {
+      "id": 45,
+      "start_sec": 454,
+      "speaker": "Brian Sumers",
+      "en": "Are you saying that the seriously nice brand of Breeze does not resonate outside of third-rate markets—Huntsville, where else are you flying? Where else are you big? Tampa?",
+      "zh": "你的意思是，微风航空“Seriously Nice”的品牌理念，在三线市场之外就打动不了人了吗——比如亨茨维尔，你们还飞哪里？你们在哪些地方规模比较大？坦帕？"
+    },
+    {
+      "id": 46,
+      "start_sec": 466,
+      "speaker": "Lukas Johnson",
+      "en": "Oh God, Brian. Look, we love all our markets. I wouldn't consider them second-rate or third-rate as you would, in the big bad town of Burbank.",
+      "zh": "天哪，Brian。听着，我们热爱我们所有的市场。我可不会像你这个住在伯班克大都市的人那样，把它们称为二线或三线市场。"
+    },
+    {
+      "id": 47,
+      "start_sec": 477,
+      "speaker": "Brian Sumers",
+      "en": "I'm going to be in so much trouble.",
+      "zh": "我这下要惹大麻烦了。"
+    },
+    {
+      "id": 48,
+      "start_sec": 478,
+      "speaker": "Lukas Johnson",
+      "en": "You are going to be in a lot of trouble. No, I mean, like, the reality is most of the mid-sized, underserved, or unserved markets left typically are in non-hub major metros on that side, and that's what we focused on, you know.",
+      "zh": "你确实要惹大麻烦了。不过说真的，现实情况是，目前剩下的大多数服务不足或尚无直飞的中等规模市场，通常都在非枢纽的主要都会区，而这正是我们专注的领域。"
+    },
+    {
+      "id": 49,
+      "start_sec": 490,
+      "speaker": "Lukas Johnson",
+      "en": "We're proud to be able to serve, you know, 85 of these airports as kind of the hometown leisure carrier and offer a premium service, you know. These are markets that, by and large, have nobody connecting those two city pairs.",
+      "zh": "我们很自豪能够作为“本土休闲航司”服务 85 个这样的机场，并提供高品质的服务。总的来说，这些市场此前根本没有其他航司把这些城市对连接起来。"
+    },
+    {
+      "id": 50,
+      "start_sec": 501,
+      "speaker": "Lukas Johnson",
+      "en": "And that's something that the team is really excited and proud of. I'm super excited about it. I love small cities, I love mid-sized airports, I think they're super convenient, and I think most guests do as well.",
+      "zh": "这是我们团队真正感到兴奋和自豪的事情，我自己也超级兴奋。我喜欢小城市，喜欢中等规模的机场，我觉得它们非常方便，而且我认为大多数旅客也这么觉得。"
+    },
+    {
+      "id": 51,
+      "start_sec": 510,
+      "speaker": "Brian Sumers",
+      "en": "All right, let's go back to the present for a little bit. We talked about Delta having its earnings call on Wednesday. I'm going to adopt some verbiage from Brett. He likes to call Ed Bastian 'King Ed.'",
+      "zh": "好了，让我们稍微回到当下。我们刚才聊到周三达美航空举行了财报电话会。我借用一下 Brett 的说法，他喜欢把 Ed Bastian 叫做“Ed 国王”。"
+    },
+    {
+      "id": 52,
+      "start_sec": 524,
+      "speaker": "Brian Sumers",
+      "en": "And you know that King Ed likes to talk about how robust demand is, especially for those very premium Delta customers. But how is demand right now for Breeze Airways, and is it enough to cover the run-up in fuel?",
+      "zh": "你知道“Ed 国王”很喜欢谈论需求有多么强劲，尤其是对达美那些高端旅客而言。那么微风航空目前的需求情况如何？它足以覆盖燃油成本的飙升吗？"
+    },
+    {
+      "id": 53,
+      "start_sec": 543,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I mean, the first quarter—we talked about this a little bit earlier—first quarter is typically a weak quarter for us, and it was the highest recorded TRASM quarter in our history, highest total revenue. So it is an unbelievably strong environment on that side.",
+      "zh": "是的，我们刚才也稍微聊到过，第一季度通常对我们来说是淡季，但今年第一季度却创下了我们历史上最高的 TRASM（总单位收入）和最高的总营收。所以这方面的市场环境确实强劲得令人难以置信。"
+    },
+    {
+      "id": 54,
+      "start_sec": 557,
+      "speaker": "Lukas Johnson",
+      "en": "Going forward on the second quarter, still pacing well ahead, double digits on that side. So, you know, it's still very good, but is it covering whether it's $5 fuel spot price, $4.50, you know, on that side?",
+      "zh": "展望第二季度，目前的预订进度依然大幅领先，达到了两位数的增长。所以情况依然非常好，但它是否能覆盖 5 美元或 4.5 美元的燃油现货价格呢？"
+    },
+    {
+      "id": 55,
+      "start_sec": 568,
+      "speaker": "Lukas Johnson",
+      "en": "It starts to get harder and harder the higher the bar goes up. But we were covering certainly the initial run-up in fuel on that side.",
+      "zh": "随着门槛越抬越高，这确实会变得越来越难。但至少在燃油价格最初上涨的阶段，我们是完全能够覆盖的。"
+    },
+    {
+      "id": 56,
+      "start_sec": 575,
+      "speaker": "Lukas Johnson",
+      "en": "So again, getting back to how are you managing this on a daily or weekly basis, it does depend a bit on that forward curve there.",
+      "zh": "所以说到底，回到如何按天或按周来管理这个问题，这确实在很大程度上取决于燃油远期曲线的走势。"
+    },
+    {
+      "id": 57,
+      "start_sec": 582,
+      "speaker": "Brian Sumers",
+      "en": "Have you found that with any pricing in any markets, that maybe in the past month you've gone too high, people just aren't willing to spend the money?",
+      "zh": "你们有没有发现，在过去一个月里，某些市场的定价是不是定得太高了，导致旅客根本不愿意掏钱？"
+    },
+    {
+      "id": 58,
+      "start_sec": 591,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I mean, I think that's a valid concern for the industry as a whole. You know, certainly, I think you guys were at the euphoric point at Jamie Baker's conference in mid-March where...",
+      "zh": "是的，我觉得这对整个行业来说都是一个合理的担忧。当然，你们 3 月中旬也参加了 Jamie Baker 的会议，当时整个行业正处于一种极度乐观的氛围中……"
+    },
+    {
+      "id": 59,
+      "start_sec": 603,
+      "speaker": "Lukas Johnson",
+      "en": "you know, demand couldn't get any hotter. And honestly, we'd seen unbelievable demand, but a bit of that may have been forward pulled, you know, demand where people were expecting prices to rise for the summer. You know, it's possible that there was some of that.",
+      "zh": "当时市场需求简直火爆到了极点。老实说，我们看到了令人难以置信的旺盛需求，但其中有一部分可能是提前透支的，也就是大家预期暑期票价会上涨而提前购票。确实有可能存在一部分这种情况。"
+    },
+    {
+      "id": 60,
+      "start_sec": 617,
+      "speaker": "Lukas Johnson",
+      "en": "So, I think it remains to be seen on that side, but for us, it continues to be really strong. You continue to see really strong yield increases across the board.",
+      "zh": "所以这方面还有待观察，但就我们而言，需求依然非常强劲。你可以看到各条航线的收益率都在全面大幅提升。"
+    },
+    {
+      "id": 61,
+      "start_sec": 626,
+      "speaker": "Lukas Johnson",
+      "en": "And so, you know, compared to some of the other large run-ups in fuel, you know, I've been in the industry 15 years now, it feels like the recapture has been quicker this time. So it's just a matter of can we sustain that.",
+      "zh": "我在航空业干了 15 年，与以往几次油价大幅飙升相比，这次通过票价回收成本的速度似乎更快。所以现在的问题只是我们能否把这种势头维持下去。"
+    },
+    {
+      "id": 62,
+      "start_sec": 639,
+      "speaker": "Brian Sumers",
+      "en": "You have some ridiculous name for your premium business-class style cabin. It's like a premium lite, maybe better than a big front seat, but also not Delta First either.",
+      "zh": "你们给自家那种高端商务舱风格的客舱起了个挺荒唐的名字。它有点像轻量版高端舱，可能比精神航空的大前排座椅好一点，但也算不上达美头等舱。"
+    },
+    {
+      "id": 63,
+      "start_sec": 652,
+      "speaker": "Brian Sumers",
+      "en": "Are you finding people are still willing to buy up to that product, or have you found recently that customers might be a little bit more skittish?",
+      "zh": "你们觉得旅客现在还愿意加价升级到那个产品吗，还是最近发现消费者变得有点犹豫不决了？"
+    },
+    {
+      "id": 64,
+      "start_sec": 660,
+      "speaker": "Lukas Johnson",
+      "en": "No, I mean, absolutely, it's still doing incredibly well. It's called Breeze Ascent, by the way. It is our what you'd consider domestic first, Brian, I know you're a big premium guy.",
+      "zh": "不，我是说它绝对依然卖得非常好。顺便提一下，它叫 Breeze Ascent。这就是我们推出的类似美国国内线头等舱的产品，Brian，我知道你是个很注重高端体验的人。"
+    },
+    {
+      "id": 65,
+      "start_sec": 669,
+      "speaker": "Brian Sumers",
+      "en": "I'm going to guess you didn't hire an agency to come up with that name. You must have just come up with that name yourself. What is Breeze Ascent? How are you supposed to know what that is, Lukas?",
+      "zh": "我猜你们肯定没花钱请公关公司来起这个名字。一定是你自己拍脑袋想出来的吧。Breeze Ascent 到底是什么鬼？Lukas，大家怎么可能知道那是什么意思？"
+    },
+    {
+      "id": 66,
+      "start_sec": 679,
+      "speaker": "Lukas Johnson",
+      "en": "Well, first, Brian, I would say it starts with repeat guests. You got to be a first-time guest to be a repeat guest, Brian, so let's...",
+      "zh": "嗯，首先 Brian，我想说这得从回头客说起。你得先坐过一次，才能成为回头客啊，Brian，所以我们……"
+    },
+    {
+      "id": 67,
+      "start_sec": 685,
+      "speaker": "Brian Sumers",
+      "en": "I'm a zero guest, you're right.",
+      "zh": "我一次都没坐过，你说得对。"
+    },
+    {
+      "id": 68,
+      "start_sec": 687,
+      "speaker": "Lukas Johnson",
+      "en": "You're a zero guest, right. So if you get on board, the 220 is a beautiful plane, if you've flown on any of the other carriers that fly it, but it does feel different. And you walk by and you see these amazing, you know, domestic first-class seats, which one of your favorite airlines uses a very similar type seat on their domestic product on that side.",
+      "zh": "对，你一次都没坐过。如果你登机体验一下，A220 是一架非常漂亮的飞机，如果你坐过其他航司的 A220 就会知道，但我们的客舱感觉确实不一样。你走过通道时会看到这些很棒的国内线头等舱座椅，你最喜欢的某家航司在他们的国内线产品上用的也是非常类似的座椅。"
+    },
+    {
+      "id": 69,
+      "start_sec": 706,
+      "speaker": "Lukas Johnson",
+      "en": "So, you know, you get in and universally, the second time a guest flies us, they're buying up in that seat, the third time they're flying at an even higher rate, right? So it is about seeing the product in person, I think, on that side.",
+      "zh": "所以大家上飞机后，普遍在第二次乘坐我们航班时就会加价买那个座位，第三次乘坐时的升级率甚至更高。所以我认为这很大程度上取决于亲眼看到产品本身。"
+    },
+    {
+      "id": 70,
+      "start_sec": 717,
+      "speaker": "Lukas Johnson",
+      "en": "And you know, it's different, right? It's not expected to be, you know, your Delta One class or what you'd consider on that side. That's not the intent of the product.",
+      "zh": "而且它的定位也不同，对吧？它本来就不是要对标达美至臻商务舱那种级别的产品，那不是我们推出这个产品的初衷。"
+    },
+    {
+      "id": 71,
+      "start_sec": 726,
+      "speaker": "Lukas Johnson",
+      "en": "I think we've got to serve and segment kind of our markets in our own way. But you know, we've never had free upgrades in the sense of what the other loyalty programs have had, so guests have been buying up with their own money from day one, and I think that's the model going forward for that side, is can you properly segment the people coming on the cabin.",
+      "zh": "我认为我们必须用自己的方式去服务和细分市场。我们从来没有像其他常旅客计划那样提供免费升舱，所以从第一天起，旅客就是自己掏钱升舱的。我认为这就是未来的商业模式，关键在于能否对登机旅客进行恰当的细分。"
+    },
+    {
+      "id": 72,
+      "start_sec": 744,
+      "speaker": "Brian Sumers",
+      "en": "Do you see the same trends as say the Big Four—and remember, the Big Four, the fourth one is Alaska, it's not Southwest anymore, in my opinion—where premium revenues are growing at a much faster clip than economy revenues, or because your business is a little bit different, is it not the case?",
+      "zh": "你们是否也看到了和美国四大航一样的趋势——记住，在我看来现在四大航里的第四家是阿拉斯加航空，而不是西南航空了——也就是高端舱位收入的增速远快于经济舱收入？还是说因为你们的业务模式不太一样，情况并非如此？"
+    },
+    {
+      "id": 73,
+      "start_sec": 763,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I mean, I'd say premium and premium segmentation, you know, we've got a large cabin of extra legroom seats as well. We've got 12 Breeze Ascent first-class seats, 45 extra legroom seats, 80 standard on our 220s, and those have been, you know, pacing as good or better than the standard legroom seats for sure.",
+      "zh": "是的，我认为高端舱位和高端细分市场确实如此，我们还有很大一部分加长腿部空间座椅。在我们的 A220 飞机上，有 12 个 Breeze Ascent 头等舱座位、45 个加长腿部空间座位和 80 个标准座位，而且这些高端座位的预订进度肯定和标准座位一样好，甚至更好。"
+    },
+    {
+      "id": 74,
+      "start_sec": 784,
+      "speaker": "Brian Sumers",
+      "en": "Do you want to talk about an embarrassing moment in your career for which you will not take the blame? You do not want to take the blame?",
+      "zh": "你想聊聊你职业生涯中一件你不想背锅的尴尬事吗？你肯定不想背这个锅吧？"
+    },
+    {
+      "id": 75,
+      "start_sec": 791,
+      "speaker": "Lukas Johnson",
+      "en": "Are you talking about the continual LOPA battles of how many first-class seats?",
+      "zh": "你是指关于头等舱到底设多少个座位的无休止的客舱客座布局图（LOPA）之争吗？"
+    },
+    {
+      "id": 76,
+      "start_sec": 796,
+      "speaker": "Brian Sumers",
+      "en": "I'm talking about the continuous LOPA battles. Why don't you tell our listeners how many Breeze Ascent seats, although I don't think it was called that in the beginning, you put on some aircraft in the very beginning.",
+      "zh": "我说的就是那场没完没了的 LOPA 之争。你不如跟听众说说，最开始的时候你们在某些飞机上装了多少个 Breeze Ascent 座位，虽然那时候好像还不叫这个名字。"
+    },
+    {
+      "id": 77,
+      "start_sec": 809,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, that's a story that is recounted many times in our office. We launched our 220s with 126 seats. Yes, we did have 36 first-class seats at the time, Brian.",
+      "zh": "是啊，这个故事在我们办公室里被反复提起。我们刚推出 A220 时设了 126 个座位。没错，Brian，当时我们确实装了 36 个头等舱座位。"
+    },
+    {
+      "id": 78,
+      "start_sec": 822,
+      "speaker": "Lukas Johnson",
+      "en": "And it is a really efficient plane because it's a 2-by-2 configuration versus you're only losing half as many seats as a 3-by-3 on that side. So, you know, certainly the thought process is we can produce a very efficient, you know, J seat on that side, and can you monetize it?",
+      "zh": "这架飞机效率非常高，因为它是 2-2 布局，相比 3-3 布局，你只损失了一半的座位数。所以当时的思路是，我们可以打造出一种非常高效的商务舱座位，然后看看能不能把它变现？"
+    },
+    {
+      "id": 79,
+      "start_sec": 841,
+      "speaker": "Lukas Johnson",
+      "en": "But it is a little bit too premium, and but look, you know, going back to the ingenuity and kind of the nimbleness of the company, we were able to switch that out very quickly and standardize around the 137.",
+      "zh": "但这确实有点过于高端了。不过话说回来，这也体现了公司的独创性和灵活性，我们很快就把布局调整了过来，并统一标准化为 137 座。"
+    },
+    {
+      "id": 80,
+      "start_sec": 853,
+      "speaker": "Brian Sumers",
+      "en": "I believe that your boss said before the airline launched that you could switch out the LOPA overnight. By very quickly, do you mean overnight, or do you mean longer than overnight?",
+      "zh": "我记得你们老板在航司开航前说过，你们可以一夜之间更换 LOPA 布局。你说的“很快”，是指一夜之间，还是比一夜要长一点？"
+    },
+    {
+      "id": 81,
+      "start_sec": 863,
+      "speaker": "Lukas Johnson",
+      "en": "I think we'll say the decision was made overnight.",
+      "zh": "我觉得我们可以说，这个决定是一夜之间做出的。"
+    },
+    {
+      "id": 82,
+      "start_sec": 866,
+      "speaker": "Brian Sumers",
+      "en": "Lucas, you are something else. All right, a safer question. I am so tired about hearing about the letter K, but everybody talks about it.",
+      "zh": "Lukas，你可真有一套。好了，问个稳妥点的问题。我已经听腻了关于字母“K”的讨论，但大家都在聊这个。"
+    },
+    {
+      "id": 83,
+      "start_sec": 878,
+      "speaker": "Brian Sumers",
+      "en": "Where do you find your customers are on this K, where some people are still doing very well in the economy, some people aren't, and the K goes up, the K goes down?",
+      "zh": "在这个“K 型分化”中，你觉得你们的客户处于什么位置？有些人经济状况依然很好，有些人则不然，K 型曲线一头向上、一头向下。"
+    },
+    {
+      "id": 84,
+      "start_sec": 889,
+      "speaker": "Lukas Johnson",
+      "en": "Certainly we benefited, you know, we launched out the gate on the 220s with having a premium product and an extra legroom product. And so, you know, I think you've seen a lot of the low-cost space try to mimic and copy that as they saw those trends go out.",
+      "zh": "我们确实从中受益了，因为我们一开始在 A220 上就推出了高端产品和加长腿部空间产品。所以我想你也看到了，很多低成本航司在看到这些趋势后，都在试图模仿和复制我们的做法。"
+    },
+    {
+      "id": 85,
+      "start_sec": 902,
+      "speaker": "Lukas Johnson",
+      "en": "You know, but for us, you know, if you're in a small or mid-sized market, if you're the only carrier nonstop in a market, you need to have a product that fits all across...",
+      "zh": "但对我们来说，如果你身处一个中小型市场，而且你是该市场唯一提供直飞航班的航司，你就需要有一套能够覆盖所有客群的产品……"
+    },
+    {
+      "id": 86,
+      "start_sec": 910,
+      "speaker": "Lukas Johnson",
+      "en": "that segment. And so I don't think we just serve one point. I, you know, I know one of the other airlines mentioned this a lot at the JP Morgan, we, you know, that we have to serve both sides of it, and I think we do with our style of product.",
+      "zh": "那个细分市场。所以我认为我们不只是服务于单一客群。我知道另一家航司在摩根大通会议上也多次提到这一点，我们必须兼顾两端，而我认为我们的产品风格确实做到了这一点。"
+    },
+    {
+      "id": 87,
+      "start_sec": 920,
+      "speaker": "Brian Sumers",
+      "en": "The other interesting thing that came out of the JP Morgan conference was that Jamie Baker, who I like very much, the analyst at JP Morgan, asked most airlines what their moat is, what protects them from competition.",
+      "zh": "摩根大通会议上另一个有趣的点是，我非常喜欢的摩根大通分析师 Jamie Baker 问了大多数航司同一个问题：他们的护城河是什么，是什么保护他们免受竞争冲击。"
+    },
+    {
+      "id": 88,
+      "start_sec": 936,
+      "speaker": "Brian Sumers",
+      "en": "What do you think is your moat at Breeze, and if you use the word 'nice' in your answer, I'm going to be extremely upset.",
+      "zh": "你认为微风航空的护城河是什么？如果你在回答里用到“nice”（友善/美好）这个词，我会非常生气的。"
+    },
+    {
+      "id": 89,
+      "start_sec": 945,
+      "speaker": "Lukas Johnson",
+      "en": "All right, let me rephrase this, you know, since I didn't script anything around 'nice,' even though we do consider ourselves nice and that is an internal moniker on that side. So, you know, for us, we're a challenger brand, right? You are starting from scratch. People don't know you, and so how do you build around that?",
+      "zh": "好吧，那我换个说法，因为我本来也没打算围绕“nice”来写稿子，尽管我们确实认为自己很友善，这也是我们内部的口号。对我们来说，我们是一个挑战者品牌，对吧？你从零开始，大家都不认识你，那你该如何在此基础上建立优势呢？"
+    },
+    {
+      "id": 90,
+      "start_sec": 962,
+      "speaker": "Lukas Johnson",
+      "en": "If you're looking at us, we've got, above the regional space, the lowest variable cost trip plane out there, right? So the next unit of economics that you can produce to fly in a market is going to be our 220, right? We've got a lower cost base than the other 220 providers. It's the next most efficient plane on that side.",
+      "zh": "如果你看我们公司，在支线航空之上，我们拥有市面上单次飞行可变成本最低的机型，对吧？所以你在某个市场上能够投入运营的下一个最具经济效益的运力单元，就是我们的 A220。我们的成本基础比其他 A220 运营商更低，它是这方面效率最高的机型。"
+    },
+    {
+      "id": 91,
+      "start_sec": 981,
+      "speaker": "Lukas Johnson",
+      "en": "However, most of the other people you're competing with on that space don't have a brand or product to capitalize on that, right? So if you looked at this in the way that we look at it, most of the carriers that have come in and competed with us, they've found, 'Hey, we don't actually want to serve this demand or this route. It's near the bottom of our P&L. When we look at it, it's not really that interesting to us.'",
+      "zh": "然而，在这个领域与你竞争的大多数对手都没有品牌或产品来充分利用这一点。所以按我们的视角来看，大多数进来与我们竞争的航司后来都发现：“嘿，我们其实并不想服务这个需求或这条航线。它在我们的损益表里几乎垫底，仔细一看，这对我们来说并没有那么有吸引力。”"
+    },
+    {
+      "id": 92,
+      "start_sec": 1000,
+      "speaker": "Lukas Johnson",
+      "en": "And so for us, if you looked at the current space right now, the carriers that are smaller and are successful, they have a successful niche, right? They have built their moat around something that nobody else wants to compete against, right? And they've been very good at that.",
+      "zh": "因此对我们来说，如果你看当前的市场环境，那些规模较小但很成功的航司，都有一个成功的细分市场定位。他们围绕着别人不愿与之竞争的领域建立了自己的护城河，而且他们在这方面做得非常出色。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1013,
+      "speaker": "Lukas Johnson",
+      "en": "That's a moat combined with really high guest satisfaction, NPS scores, really good product on board to segment, and then obviously a really low variable cost unit. We don't need to go out and compete for the JFK-LAXes, right, with a really big plane.",
+      "zh": "这就是我们的护城河，再加上极高的旅客满意度、净推荐值（NPS）、针对不同客群的优质机上产品，以及显然非常低的可变成本单元。我们不需要用大飞机去争夺纽约肯尼迪到洛杉矶这样的航线，对吧？"
+    },
+    {
+      "id": 94,
+      "start_sec": 1029,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, you talked a lot about cost in that answer, but how much of it is due to labor costs? I understand that your boss seems to not be a big fan of organized labor, but I don't think there's been an airline in the United States ever that hasn't started with very low cost because you don't have to pay people very much in the beginning.",
+      "zh": "是的，你在刚才的回答里谈了很多关于成本的问题，但其中有多少是归因于人工成本呢？我知道你们老板似乎不太喜欢工会，但我认为美国历史上从来没有哪家航司在起步时成本不是极低的，因为一开始你不需要给员工支付太高的薪水。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1052,
+      "speaker": "Brian Sumers",
+      "en": "And then over time, they unionize and they want to get paid the same amount of money as everybody else, and then you lose a lot of that cost advantage. I mean, how much of this is just because you're a new airline?",
+      "zh": "然后随着时间的推移，员工成立了工会，他们希望拿到和其他航司一样的薪水，于是你就失去了很大一部分成本优势。我的意思是，这其中有多少只是因为你们是一家新航司？"
+    },
+    {
+      "id": 96,
+      "start_sec": 1063,
+      "speaker": "Lukas Johnson",
+      "en": "You know, I'd say the rates per seat are actually still higher than your competitors on that side. We do benefit from juniority, right, of being a younger airline, right? So you don't have as mature seniority down on that curve, and that will rise over time.",
+      "zh": "我想说的是，我们每座的薪酬费率实际上仍然高于这方面的竞争对手。我们确实受益于“年轻化”，也就是作为一家较年轻的航司，员工的资历曲线还没有那么成熟，而这一点会随着时间推移而上升。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1077,
+      "speaker": "Lukas Johnson",
+      "en": "We have grown at a rate that has scaled into that side. But I'd say the fixed cost and what the team has done a really good job of is how do you deliver a really high guest experience with a really low fixed cost base, right? If you come out and visit our headquarters, we don't have massive, massive amounts of offices and desks. We all sit at the same style open seating.",
+      "zh": "我们的增长速度已经适应了这一块的发展。但我想说，在固定成本方面，团队做得非常出色的一点是：如何在极低的固定成本基础上提供极高的旅客体验？如果你来参观我们的总部，我们没有大堆大堆的独立办公室和办公桌，大家都在同样风格的开放式座位区办公。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1099,
+      "speaker": "Lukas Johnson",
+      "en": "I'd say per headcount and per fixed cost, we're still very efficient on that side. So we've adopted a lot of the things that I think are going to keep us competitive long-term, and it's actually gotten better, right? As we get to single fleet, you're seeing our unit costs contract and improve year over year throughout, and by the second half of the year, we'll be pretty much exclusively 220.",
+      "zh": "按人均和固定成本来看，我们在这方面仍然非常高效。所以我们采取了许多我认为能让我们保持长期竞争力的措施，而且情况实际上变得更好了。随着我们向单一机队过渡，你会看到我们的单位成本全年同比都在收缩和改善，到今年下半年，我们将几乎全部使用 A220 机型。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1119,
+      "speaker": "Brian Sumers",
+      "en": "Lukas, I've long dreamed of visiting Provo, Utah, so perhaps someday I'll get that chance to come to your headquarters.",
+      "zh": "Lukas，我一直梦想着去犹他州的普罗沃看看，所以也许有一天我有机会去你们总部参观。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1126,
+      "speaker": "Lukas Johnson",
+      "en": "Open invitation. We have just started up your hometown airport to ours, and there is no excuse now, Brian, other than getting out of your podcasting studio.",
+      "zh": "随时欢迎。我们刚刚开通了从你家乡机场到我们这里的航线，Brian，现在你除了走出你的播客录音室外，已经没有任何借口了。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1135,
+      "speaker": "Brian Sumers",
+      "en": "I'll do it at some point. Lukas, let's take a quick break here, and when we return, I'll ask you some questions about how some of your competitors are trying to put you out of business.",
+      "zh": "我总有一天会去的。Lukas，我们在这里稍作休息，回来后，我会问你一些关于你的某些竞争对手是如何试图把你们挤出市场的问题。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1280,
+      "speaker": "Brian Sumers",
+      "en": "And we're back. Lukas, before I did this podcast with you, I asked a very senior executive at one of your competitors if they had any questions for you.",
+      "zh": "我们回来了。Lukas，在和你录制这期播客之前，我问了你们一家竞争对手的一位非常资深的高管，看他有没有什么问题想问你。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1291,
+      "speaker": "Brian Sumers",
+      "en": "And this person wrote back, \"How's his resume looking?\" And then I got an emoji, the laughing one with the tears coming out of the eyes.",
+      "zh": "结果对方回复说：“他简历准备得怎么样了？”然后还发了一个笑哭的表情包。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1304,
+      "speaker": "Brian Sumers",
+      "en": "Okay, we can take that as a joke, haha, but I do think it's broader than that. A lot of people that I contact about Breeze are really skeptical of your airline, and they wonder how it's going to survive long-term.",
+      "zh": "好吧，我们可以把这当成一个玩笑，哈哈，但我认为这背后反映的问题更广泛。我接触过的很多人对微风航空都持怀疑态度，他们想知道你们长期来看将如何生存下去。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1318,
+      "speaker": "Brian Sumers",
+      "en": "That was true before the fuel crisis, I think it's even more true now. What do you say to your competitors who talk smack against you?",
+      "zh": "在燃油危机之前就是这样，我想现在更是如此。对于那些说你们坏话的竞争对手，你有什么想回应的？"
+    },
+    {
+      "id": 106,
+      "start_sec": 1327,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I mean I would just say, you know, the continual improvement on that side is building that out. The last couple of quarters strung together profitable quarters, being in the upper half of the space, cash for us is as strong as it's ever been.",
+      "zh": "嗯，我想说的是，我们在那方面的持续改进正在逐步显现成效。过去几个季度我们连续实现盈利，处于行业上半区，我们的现金流也处于前所未有的强劲水平。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1339,
+      "speaker": "Lukas Johnson",
+      "en": "You know, I'd say that's a proof that the model is working, and we're maturing into it, and we're, you know, internally really confident.",
+      "zh": "我觉得这证明了我们的模式是行得通的，我们正在逐渐走向成熟，内部对此也非常有信心。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1345,
+      "speaker": "Lukas Johnson",
+      "en": "You know, I get the skepticism, but again, I think that's, you know, 6, 12, 18 months in the past, and obviously a lot of wishful thinking from people that have tried to put us out of business the last five years.",
+      "zh": "我理解这种怀疑，但同样，我觉得那已经是6个月、12个月甚至18个月前的事了，而且显然过去五年里那些一直想把我们挤出市场的人抱有很多一厢情愿的想法。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1355,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, how many of these other carriers do you think are legitimately trying to put you out of business right now, being overly aggressive?",
+      "zh": "是的，你觉得现在有多少其他航司是真正在试图把你们挤出市场，采取了过度激进的竞争手段？"
+    },
+    {
+      "id": 110,
+      "start_sec": 1363,
+      "speaker": "Lukas Johnson",
+      "en": "I would say nobody wants competition in their back door, you know, it's a competitive industry, especially on the network side. You got a bunch of, you know, little nerds running around trying to beat each other up, right? And that's who we are.",
+      "zh": "我想说的是，没人希望家门口出现竞争对手，这是一个竞争激烈的行业，尤其是在航线网络方面。有一群“小书呆子”到处跑来跑去，试图互相击败对方，对吧？这就是我们的行业写照。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1376,
+      "speaker": "Brian Sumers",
+      "en": "A lot of nerds that really like airplanes.",
+      "zh": "一群非常喜欢飞机的书呆子。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1378,
+      "speaker": "Lukas Johnson",
+      "en": "That's who we are, right? And, but on that side, you know, I think, again, if you looked at the results and if they see, okay, these guys have kind of figured it out, they are doing their own thing in their own space, the proof is in the pudding there in terms of the results.",
+      "zh": "这就是我们，对吧？不过在这方面，我觉得如果你看业绩，如果他们看到“好吧，这帮人算是摸出点门道了，他们在自己的领域里做着自己的事”，那么业绩本身就是最好的证明。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1393,
+      "speaker": "Brian Sumers",
+      "en": "I'm just curious, how much money do you think American Airlines is losing with its new flights, I believe from Phoenix and DFW to Provo? Do you think those are really nice markets for them?",
+      "zh": "我只是好奇，你觉得美航新开的从凤凰城和达拉斯-沃思堡飞往普罗沃的航线，大概会亏多少钱？你认为那些对他们来说是很好的市场吗？"
+    },
+    {
+      "id": 114,
+      "start_sec": 1404,
+      "speaker": "Lukas Johnson",
+      "en": "I, you know, I don't run their P&L. I'm not gonna... I don't know, Brian. I would suspect it's probably not at the top of their yield curve, and I'm sure somewhere in their organization somebody's responsible for it, and they're probably happy about it.",
+      "zh": "我又不管他们的损益表。我不会……我不知道，Brian。我猜这大概不在他们收益率曲线的顶端，而且我敢肯定在他们公司内部总有人要为此负责，他们自己可能还挺高兴的。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1420,
+      "speaker": "Brian Sumers",
+      "en": "Lucas, I promised the other co-hosts that I would not talk about cheese today, but I will talk about my other favorite topic, loyalty program. Your loyalty program is absolutely useless to me.",
+      "zh": "Lukas，我向其他联合主播保证过今天不聊奶酪，但我会聊聊我另一个最喜欢的话题：常旅客计划。你们的常旅客计划对我来说完全没用。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1433,
+      "speaker": "Brian Sumers",
+      "en": "I can't even understand it. I don't live in a market where you have a robust network. But I do know that you launched a co-brand credit card faster, I think you said, than any airline in history, just a few years into the airline existing.",
+      "zh": "我甚至都看不明白。我住的地方你们也没有强大的航线网络。但我确实知道，你们推出联名信用卡的速度比历史上任何一家航司都要快，我想你之前说过，在公司成立短短几年内就推出了。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1450,
+      "speaker": "Brian Sumers",
+      "en": "How are earnings from that co-brand credit card, and then how big do you think you have to be in any one market for people to actually apply for that credit card and use it?",
+      "zh": "这张联名信用卡的收益如何？另外，你认为你们在任何一个市场需要达到多大的规模，人们才会真正去申请并使用这张信用卡？"
+    },
+    {
+      "id": 118,
+      "start_sec": 1462,
+      "speaker": "Lukas Johnson",
+      "en": "We just hit our two-year mark with our partners Barclays and Visa on our BreezeEasy Visa card, and, you know, we've smashed expectations the first two years. And just recently, three months ago, we launched kind of the full loyalty revamp into the program.",
+      "zh": "我们与合作伙伴巴克莱和 Visa 合作推出的 BreezeEasy Visa 卡刚刚迎来两周年，头两年的表现远超预期。就在三个月前，我们刚刚对整个常旅客计划进行了全面升级。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1477,
+      "speaker": "Lukas Johnson",
+      "en": "So yes, for you, Brian, who has flown zero times, it's not going to be the most appealing program. But in a lot of our small and mid-sized cities, where you have, you know, over 25, 30 of our cities, you've got the most destinations, you actually do have utility, right?",
+      "zh": "所以没错，对于一次都没坐过我们飞机的 Brian 你来说，这确实不是最有吸引力的计划。但在我们许多中小城市，在超过25到30个城市里，我们的通航目的地是最多的，它实际上非常实用，对吧？"
+    },
+    {
+      "id": 120,
+      "start_sec": 1490,
+      "speaker": "Lukas Johnson",
+      "en": "But it's really important to, I think, differentiate between what makes us...",
+      "zh": "但我认为非常重要的是，要区分是什么让我们……"
+    },
+    {
+      "id": 121,
+      "start_sec": 1494,
+      "speaker": "Lukas Johnson",
+      "en": "valuable and attractive on that side, and who may take the card, right? If you are a true, you know, 100k-miler road warrior, it's unlikely going to be the right program for you, right? It's not the network, it's not targeting business guests on that side.",
+      "zh": "在这方面具有价值和吸引力，以及谁会申办这张卡，对吧？如果你是那种一年飞十万英里的资深商旅达人，这不太可能成为适合你的计划，对吧？我们的航线网络不是那样的，也不是针对这类商旅客户的。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1507,
+      "speaker": "Lukas Johnson",
+      "en": "But if you are, you know, going to your second home, you've got the nonstop, you've got frequency and utility on that side. It's a super attractive program.",
+      "zh": "但如果你是要去你的第二居所，我们有直飞航班，有足够的班次和实用性。这就会是一个非常有吸引力的计划。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1515,
+      "speaker": "Lukas Johnson",
+      "en": "And so when we were designing loyalty, you had to really kind of strip it down. What makes the program unique? Why would somebody want to choose us versus really, you know, most of the time you're competing with a bank card, an everyday card.",
+      "zh": "所以我们在设计常旅客计划时，必须把它彻底拆解来看。是什么让这个计划与众不同？为什么有人会选择我们？要知道，绝大多数时候，你其实是在跟银行卡、日常消费卡竞争。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1526,
+      "speaker": "Lukas Johnson",
+      "en": "And so for us, that's the competition, right? There's so much of the space is not actually just airline cards, right? The big guys in, you know, certain major metros like LA is probably the most competitive, LA, New York, probably the most competitive metros, right, for the card and card spend.",
+      "zh": "所以对我们来说，这才是真正的竞争所在，对吧？这个领域很大一部分并不仅仅是航司联名卡之间的竞争。在一些主要大都市圈，比如洛杉矶可能是竞争最激烈的，洛杉矶和纽约可能是信用卡和刷卡消费竞争最激烈的大都市圈。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1539,
+      "speaker": "Lukas Johnson",
+      "en": "We're, you know, going to be a very small player in a metro like that. But in a small or mid-sized city, you've got 20, 25 destinations, there's real utility on that.",
+      "zh": "在那样的大都市圈里，我们只会是一个很小的参与者。但在一个中小城市，如果你有 20 到 25 个通航目的地，那就真的很有实用价值了。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1548,
+      "speaker": "Lukas Johnson",
+      "en": "And so I'd say once you get to, you know, double-digit percentage of traffic out of there or of the most destinations, you really start to pick up traction.",
+      "zh": "所以我认为，一旦你在当地的客流量占比达到两位数，或者拥有最多的通航目的地，你的业务就真的开始起势了。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1556,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I've heard a lot of airline executives at smaller carriers kind of complain about the co-brand credit card portfolios that the big airlines have. I don't know that it's sour grapes, it just is what it is.",
+      "zh": "是的，我听过很多小型航司的高管抱怨大型航司拥有的联名信用卡业务组合。我不知道这算不算吃不到葡萄说葡萄酸，但现实就是如此。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1568,
+      "speaker": "Brian Sumers",
+      "en": "But when you have an airline like Delta doing almost 10 billion with American Express, do you look at that and say, man, that is a major shortfall for us? We'll never get anywhere close to that, and it's kind of unfair, or what do you think?",
+      "zh": "但当你看到像达美航空这样，光靠美国运通就创收近 100 亿美元时，你会不会看着这个数字感叹，天哪，这对我们来说是个巨大的短板？我们永远也达不到那个高度，这有点不公平，还是你怎么看？"
+    },
+    {
+      "id": 129,
+      "start_sec": 1584,
+      "speaker": "Lukas Johnson",
+      "en": "I would say that's a bit more sour grapes. I mean, we try not to make excuses about things. This is the reality of it, right?",
+      "zh": "我觉得那确实有点像吃不到葡萄说葡萄酸了。我的意思是，我们尽量不去为事情找借口。这就是现实，对吧？"
+    },
+    {
+      "id": 130,
+      "start_sec": 1591,
+      "speaker": "Lukas Johnson",
+      "en": "And so, you know, I guess continuing on, if we're designing a loyalty program, what do people really want? We've had guests pay for that Breeze Ascent product, your upgraded product, the entire time that we've operated it. They really, really like it, right?",
+      "zh": "所以接着说，如果我们在设计一个常旅客计划，人们真正想要的是什么？自从我们推出 Breeze Ascent 升舱产品以来，一直都有旅客愿意为此付费。他们非常非常喜欢这个产品，对吧？"
+    },
+    {
+      "id": 131,
+      "start_sec": 1603,
+      "speaker": "Lukas Johnson",
+      "en": "And so how do you actually give them something that's not complimentary, but they can earn upgrades? Offering things like that to them in a paid earn-out way that actually can make sense for us and offer outsized value, right?",
+      "zh": "那么，你如何才能给他们提供一种不是免费赠送、但可以通过积分赚取的升舱呢？以一种对我们来说同样划算、又能提供超值回报的付费赚取方式向他们提供这类权益，对吧？"
+    },
+    {
+      "id": 132,
+      "start_sec": 1614,
+      "speaker": "Lukas Johnson",
+      "en": "You are going to have redemptions that are going to be way wildly valuable on that side. And I think that shows a guest that you really can redeem something that is of a higher value than they'd be getting somewhere else, right?",
+      "zh": "这方面的积分兑换将会变得非常有价值。我认为这向旅客证明了，你确实可以兑换到比在其他地方价值更高的权益，对吧？"
+    },
+    {
+      "id": 133,
+      "start_sec": 1625,
+      "speaker": "Lukas Johnson",
+      "en": "And so when you go back to, yes, you know, you're not going to compete with the 10 billion. We live in Utah. It's an almost insurmountable thing if you looked at the amount of the Delta Amex cards you see just going into any restaurant.",
+      "zh": "所以回到那个问题，没错，你没法跟那 100 亿美元竞争。我们住在犹他州。如果你随便走进一家餐厅，看看有多少人在刷达美运通卡，就会发现这几乎是一座不可逾越的大山。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1635,
+      "speaker": "Lukas Johnson",
+      "en": "But you get that, and you just have to understand the landscape and how you fit into it. And I think you got to build towards what makes sense for you versus just complaining about the ecosystem.",
+      "zh": "但你明白这一点，你只需要了解整个市场格局以及自己在其中的定位。我认为你必须朝着对自己有意义的方向去建设，而不是一味抱怨这个生态系统。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1643,
+      "speaker": "Brian Sumers",
+      "en": "Well, we had Jude Bricker, your old colleague at Allegiant, on the podcast in September, and we all love Jude around here. He says what he thinks.",
+      "zh": "嗯，我们 9 月份请来了你在忠实航空的老同事 Jude Bricker 上播客，我们这儿的人都很喜欢 Jude，他向来有话直说。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1652,
+      "speaker": "Brian Sumers",
+      "en": "Jude said the world would be a lot better if interchange fees went down to near zero and these programs didn't exist. Shall I assume that you don't agree with Mr. Jude Bricker?",
+      "zh": "Jude 说，如果刷卡手续费降到接近零，而且这些常旅客计划都不复存在，世界会美好得多。我是不是可以认为，你并不同意 Jude Bricker 先生的看法？"
+    },
+    {
+      "id": 137,
+      "start_sec": 1663,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I mean, fellow member in a fellow Delta-focused hub city, I feel you, Jude, on that side. But the ecosystem is the ecosystem, right? If it adapts or changes, or if, you know, an act came out that would adapt, you know, for us, the core business is, can you get somebody's loyalty?",
+      "zh": "是的，我的意思是，作为同样身处达美航空核心枢纽城市的同行，Jude，我理解你的感受。但生态系统就是生态系统，对吧？如果它发生调整或变化，或者出台了什么法案促使它改变，对我们来说，核心业务依然是：你能否赢得旅客的忠诚度？"
+    },
+    {
+      "id": 138,
+      "start_sec": 1680,
+      "speaker": "Lukas Johnson",
+      "en": "And we'll evolve the business model around that, you know, versus, you know, I'm going to complain about an unfair advantage about XYZ.",
+      "zh": "我们会围绕这一点来演进我们的商业模式，而不是去抱怨什么不公平的竞争优势。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1688,
+      "speaker": "Brian Sumers",
+      "en": "You have the Delta credit card in your wallet, don't you?",
+      "zh": "你钱包里其实有达美航空的信用卡吧？"
+    },
+    {
+      "id": 140,
+      "start_sec": 1690,
+      "speaker": "Lukas Johnson",
+      "en": "I do not, Brian, and by the way, I fly Delta plenty. I live in Salt Lake, and everything about this says you should get the Delta card, and, you know, I won't out of principle, but it doesn't stop other people from doing it, you know? It's a great program.",
+      "zh": "我没有，Brian，顺便说一句，我经常坐达美的飞机。我住在盐湖城，这里的一切都在告诉你应该办一张达美卡，但我出于原则不会办，不过这不妨碍其他人去办，对吧？那确实是个很棒的计划。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1701,
+      "speaker": "Brian Sumers",
+      "en": "Delta, in addition to the loyalty thing, it is obsessed with its brand. It wants people to go out of their way to fly Delta, to spend more to fly Delta because they feel good about that brand.",
+      "zh": "达美航空除了常旅客计划之外，还对自己的品牌非常痴迷。它希望人们不辞辛劳地去坐达美，多花钱去坐达美，因为他们对这个品牌感觉很好。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1715,
+      "speaker": "Brian Sumers",
+      "en": "I know that at Breeze you're trying to build your own brand that people want to choose, so it's not a commodity airline. Do you feel like you've been successful, or do you find that, Lukas, when you go out in the wild and you tell people what you do for a living, they say, what is that?",
+      "zh": "我知道在微风航空，你们也在努力打造一个人们愿意主动选择的品牌，这样才不会沦为同质化的普通航司。你觉得你们成功了吗？还是说，Lukas，当你走出去跟别人聊起你是做什么的时候，他们会问：“那是什么？”"
+    },
+    {
+      "id": 143,
+      "start_sec": 1734,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I would say three, four years ago, outside of, you know, aviation sides, it did feel more like that. We've been really fortunate. We have worked with a couple incredible brand minds, Amy Curtis-McIntyre on our board and Angela Vargo, who leads our brand team.",
+      "zh": "是的，我想说三四年前，在航空圈之外，确实更像是那样。但我们非常幸运，曾与几位杰出的品牌专家共事，比如我们董事会的 Amy Curtis-McIntyre，以及领导我们品牌团队的 Angela Vargo。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1749,
+      "speaker": "Lukas Johnson",
+      "en": "Really strong brand DNA, folks that have worked with really big companies both inside and outside airlines. And so when we're coming up with a challenger brand, I think the guts are there, right? It's an optimistic brand on that side.",
+      "zh": "他们拥有非常强大的品牌基因，在航空业内外的顶级大公司都工作过。所以当我们要打造一个挑战者品牌时，我认为我们的核心骨架已经立住了，这是一个充满乐观精神的品牌。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1763,
+      "speaker": "Lukas Johnson",
+      "en": "It really does speak to something that can go upmarket, but it also can meet people where they're at, right? It's a la carte on that side. So as you've built awareness over time, I think it really has been able to wrap around that.",
+      "zh": "它确实能吸引高端市场，但同时也能满足普通大众的需求，提供按需自选的服务。所以随着时间的推移，当我们逐步建立起品牌知名度后，我认为品牌形象已经很好地融入其中了。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1776,
+      "speaker": "Lukas Johnson",
+      "en": "I would say, is it where it's going to be in terms of awareness compared to the Big Four, Big Five, however you want to define it, Brian? You know, no, because you don't have 100 years of brand building on that side.",
+      "zh": "要说我们的品牌知名度是否能和四大航、五大航（随你怎么定义，Brian）相比？那肯定还不行，因为我们没有上百年的品牌积淀。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1785,
+      "speaker": "Lukas Johnson",
+      "en": "But if you compare to your space, you know, one of the big things if you're looking at brand, and why we're able to at least sell, you know, a premium ticket to a guest that otherwise would not have considered it. When you're comparing brands in the low-cost space,",
+      "zh": "但如果放在同赛道里比较，从品牌角度来看，这也是为什么我们至少能够把高端舱位机票卖给原本根本不会考虑的旅客。当你在低成本航空领域比较各家品牌时，"
+    },
+    {
+      "id": 148,
+      "start_sec": 1798,
+      "speaker": "Lukas Johnson",
+      "en": "You know, half the people, 25% of the people won't even consider certain brands. And for us, that's the thing that we never want to be in, right? You always want to be in the consideration set.",
+      "zh": "要知道，有一半甚至25%的人根本不会考虑某些品牌。对我们来说，我们绝对不想落入那种境地，对吧？你总是希望自己能进入消费者的备选名单。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1807,
+      "speaker": "Lukas Johnson",
+      "en": "You never want to be looked at like, oh, I would never buy a premium product from that person. So brand really does matter even on our scale, on a guest mindset.",
+      "zh": "你绝对不希望别人看着你说：‘哦，我永远不会买那家的的高端产品。’所以即便在我们的规模下，在旅客的心智中，品牌也确实至关重要。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1814,
+      "speaker": "Brian Sumers",
+      "en": "Lukas, I know years ago you were a math major, you're really good at math. I think you were also an actuary earlier in your career, is that right?",
+      "zh": "Lukas，我知道你多年前是数学专业的，数学特别好。我记得你职业生涯早期还当过精算师，对吗？"
+    },
+    {
+      "id": 151,
+      "start_sec": 1824,
+      "speaker": "Lukas Johnson",
+      "en": "That's right.",
+      "zh": "没错。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1825,
+      "speaker": "Brian Sumers",
+      "en": "So a lot of times when people with your brain look at marketing and brand and they can't actually measure it, they get really skeptical. Do you even try to put a number on this stuff? How does your brain handle it?",
+      "zh": "很多时候，像你这样头脑的人在看待营销和品牌时，如果无法实际量化它，就会变得非常怀疑。你会尝试给这些东西量化打分吗？你的大脑是怎么处理这件事的？"
+    },
+    {
+      "id": 153,
+      "start_sec": 1840,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, I would say you have to look holistically. And this is something that, you know, for me started right as an actuary as you mentioned on that side.",
+      "zh": "是的，我认为必须从整体上看待这个问题。正如你提到的，对我来说，这一切正是从我做精算师时开始的。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1847,
+      "speaker": "Brian Sumers",
+      "en": "How boring was that job?",
+      "zh": "那份工作有多无聊？"
+    },
+    {
+      "id": 155,
+      "start_sec": 1849,
+      "speaker": "Lukas Johnson",
+      "en": "It was incredibly boring. And that's why you switch into something that's the most exciting field out there. But yeah, it's harder to measure, but you can see it in the numbers and it is more holistic.",
+      "zh": "无聊透顶。这就是为什么你要转行进入一个最令人兴奋的领域。不过话说回来，品牌确实更难量化，但你能在数据中看到它的体现，它更偏向整体性。"
+    },
+    {
+      "id": 156,
+      "start_sec": 1860,
+      "speaker": "Lukas Johnson",
+      "en": "It is more upper funnel, and it is more awareness, right? So we do track awareness as do plenty of our competitors, who somehow seem to really care about how we are building in certain markets. I get it.",
+      "zh": "它更偏重漏斗上层，也就是品牌知名度，对吧？所以我们确实会追踪知名度指标，我们的许多竞争对手也是如此，他们似乎不知为何非常关心我们在某些市场的品牌建设情况，我能理解。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1870,
+      "speaker": "Lukas Johnson",
+      "en": "But for us, we've had continual march upwards in terms of awareness on that side. And a lot of that is the brand halo effect that is going to lead into a bottom funnel conversion later down the road, right?",
+      "zh": "但对我们而言，我们在知名度方面一直稳步上升。这很大程度上归功于品牌光环效应，它最终会在后续转化为漏斗底层的实际购买，对吧？"
+    },
+    {
+      "id": 158,
+      "start_sec": 1880,
+      "speaker": "Lukas Johnson",
+      "en": "You've got to be somewhat aware of a brand a lot of times if you're not trying to choose this as a commodity product, to be able to charge something more than the bargain basement fare you're going to see on an aggregator.",
+      "zh": "很多时候，如果你不想让自己的产品沦为纯粹的同质化商品，你就必须让消费者对品牌有一定认知，这样才能在比价平台上那些跳楼价之外，卖出更高的溢价。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1892,
+      "speaker": "Brian Sumers",
+      "en": "Thank you, Lukas. Let's talk basic economy for a moment. You have told me in the past that you don't think basic economy itself was as important as some analysts and insiders believe.",
+      "zh": "谢谢你，Lukas。我们来聊聊基础经济舱。你过去曾告诉我，你认为基础经济舱本身并没有一些分析师和业内人士认为的那么重要。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1905,
+      "speaker": "Brian Sumers",
+      "en": "You've told me that the real key here has been upgauging itself, which is related to basic, but not quite the same. What do you mean by that?",
+      "zh": "你曾说过，真正的关键在于机型大型化本身，这与基础经济舱有关，但又不完全是一回事。你这么说是什么意思？"
+    },
+    {
+      "id": 161,
+      "start_sec": 1915,
+      "speaker": "Lukas Johnson",
+      "en": "If you looked, if you rewinded back, you know, 10 years ago, as basic was starting to get introduced, it was absolutely the right thing for legacies to do. Makes sense, right? It is tied to upgauging that you have extra seats to sell, but it's not, you know, the end-all be-all.",
+      "zh": "如果你把时间倒回10年前，当基础经济舱刚刚开始推出时，这对传统全服务航司来说绝对是正确的举措，完全合情合理。它确实与机型大型化带来的额外座位销售有关，但它并不是决定一切的唯一因素。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1929,
+      "speaker": "Lukas Johnson",
+      "en": "But the real reason, and, you know, let me rewind it even a little bit earlier than that, earlier in my career, I had the fortune of working with the amazing 757. I know Jon and Brett are not on to gloat about this plane that you probably don't even know what it is and what it flies, but...",
+      "zh": "但真正的原因——让我把时间再往前倒一点，在我职业生涯早期，我有幸接触过了不起的757客机。我知道 Jon 和 Brett 今天不在，没法在这儿吹嘘这架你可能连它是什么、飞什么航线都不知道的飞机，但是……"
+    },
+    {
+      "id": 163,
+      "start_sec": 1942,
+      "speaker": "Brian Sumers",
+      "en": "That is rude. I know that you failed at Allegiant with flying that machine to Hawaii. I remember it well. I remember like the overnight delays that happened every week.",
+      "zh": "你这话可真不客气。我知道你在忠实航空用那款飞机飞夏威夷时失败了。我记得清清楚楚，我记得每周都会发生过夜延误。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1952,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, so maintenance issues, yes. Small sub-fleet, you know, these are all real reasons that it is difficult. But the thing that it teaches you earlier in your career when you get handed a plane like this is that you cannot take a very infrequent market and suddenly jam 220-plus seats onto it, right?",
+      "zh": "是的，维修问题确实存在，机队规模小也是导致运营困难的真实原因。但当你在职业生涯早期接手这样一架飞机时，它教会你的是：你不能在一个班次极少的市场上，突然硬塞进220多个座位，对吧？"
+    },
+    {
+      "id": 165,
+      "start_sec": 1968,
+      "speaker": "Lukas Johnson",
+      "en": "The dilution curve when you're not flowing through a hub is immense. So after you start transferring twice-a-week markets over to this and it doesn't really work, what it tells you to do, and what we ended up doing and what was successful, was fly LAX to Honolulu as your best market.",
+      "zh": "在不通过枢纽中转的情况下，运价稀释曲线是非常陡峭的。所以当你开始把每周两班的市场转移到这种大飞机上却发现行不通时，它给你的启示——也是我们最终采取并取得成功的做法——就是去飞洛杉矶到檀香山这样最优质的市场。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1983,
+      "speaker": "Lukas Johnson",
+      "en": "Because it's the thickest market when you have a gauge of a plane that big. When you have a plane that big, you need really big O&D markets, right? And that's why you see the carriers with really big gauge now on the low-cost side, you have to fly the biggest markets.",
+      "zh": "因为当你拥有这么大座级的飞机时，那才是最厚实的市场。当你有这么大的飞机时，你需要非常庞大的 O&D 市场，对吧？这就是为什么你现在看到低成本航司中拥有大座级飞机的，都必须去飞最大的市场。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1995,
+      "speaker": "Lukas Johnson",
+      "en": "And you can debate whether the cost structures of those airports are going to allow it or not, but that is the reality, right? You need really big thick markets.",
+      "zh": "你可以争论那些机场的成本结构是否允许这样做，但这就是现实，对吧？你就是需要非常庞大、厚实的市场。"
+    },
+    {
+      "id": 168,
+      "start_sec": 2002,
+      "speaker": "Lukas Johnson",
+      "en": "When you're flying to a hub with that gauge and it's incredibly cheap incremental economics for those additional seats on the plane, they can connect guests, you know, the economics work a lot better for a network carrier.",
+      "zh": "而当你用这种大座级飞机飞往枢纽机场时，飞机上那些额外座位的边际经济效益极其低廉，它们可以承接中转旅客，对网络型航司来说，这种经济账要划算得多。"
+    },
+    {
+      "id": 169,
+      "start_sec": 2014,
+      "speaker": "Lukas Johnson",
+      "en": "And so when you're looking at upgauging past a certain point, that's why it does incrementally benefit, you know, I think the strongest hub network carriers.",
+      "zh": "所以当你把机型大型化推进到一定程度时，这就是为什么我认为它能给最强大的枢纽网络型航司带来显著的边际收益。"
+    },
+    {
+      "id": 170,
+      "start_sec": 2023,
+      "speaker": "Brian Sumers",
+      "en": "So you're saying that upgauging would have worked to the legacy carriers' benefit with or without the invention of basic economy?",
+      "zh": "所以你的意思是，不管有没有发明基础经济舱，机型大型化都会让传统全服务航司受益？"
+    },
+    {
+      "id": 171,
+      "start_sec": 2031,
+      "speaker": "Lukas Johnson",
+      "en": "I think it goes hand in hand, but it's not the, you know, the reason that people, you know, certain airlines are going to fail is not because basic economy was in there and the credit card game was rigged. It's that fundamentally half the country doesn't want to fly your airline.",
+      "zh": "我认为两者是相辅相成的，但某些航司之所以会失败，原因并不在于基础经济舱的存在，也不在于信用卡游戏规则被操纵。根本原因在于全国有一半的人根本不想坐你的飞机。"
+    },
+    {
+      "id": 172,
+      "start_sec": 2044,
+      "speaker": "Brian Sumers",
+      "en": "Ouch. I told Jon that I would ask one and only one question on his behalf, and it dovetails with upgauging. Where are you with the A220-500?",
+      "zh": "嘶，这话真扎心。我答应过 Jon 要替他问一个、且仅此一个问题，这也正好和机型大型化有关。你们对 A220-500 怎么看？"
+    },
+    {
+      "id": 173,
+      "start_sec": 2057,
+      "speaker": "Lukas Johnson",
+      "en": "Yeah, so Airbus is heavily hinting, you know, at launching the program. We have not gotten anything public that we'll say on that, but it should be theoretically more capable economics on that side. I know a lot's been written from, you know, Jon, Courtney, etc. on that piece.",
+      "zh": "是的，空客一直在强烈暗示要启动该项目。我们目前还没有任何可以公开表态的内容，但从理论上讲，它在经济性上应该会更出色。我知道 Jon、Courtney 等人已经就此写过很多文章了。"
+    },
+    {
+      "id": 174,
+      "start_sec": 2075,
+      "speaker": "Lukas Johnson",
+      "en": "I think it is an interesting plane, but it really just comes down to what price are they going to offer it at. Because if it's going to be a price that only makes sense for network carriers, then only network carriers are going to take it.",
+      "zh": "我认为这是一款很有意思的飞机，但最终还是取决于他们给出的价格。因为如果这个价格只对网络型航司划算，那么就只有网络型航司会买账。"
+    },
+    {
+      "id": 175,
+      "start_sec": 2084,
+      "speaker": "Lukas Johnson",
+      "en": "If it's going to be at a more reasonable price, then I think it's going to make sense for a broader base. So it really depends on their program goals, if they're trying to sell more into it versus, you know, potentially cannibalize a different line.",
+      "zh": "如果价格更合理一些，我想它对更广泛的航司群体都会有吸引力。所以这真的取决于他们的项目目标，看他们是想借此卖出更多飞机，还是担心可能会蚕食自家其他产品线的销量。"
+    },
+    {
+      "id": 176,
+      "start_sec": 2093,
+      "speaker": "Brian Sumers",
+      "en": "So if you do do it, it's a ways away and it's not a high priority right now.",
+      "zh": "所以就算你们真的考虑，那也是很久以后的事了，目前并不是高优先级事项。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2098,
+      "speaker": "Lukas Johnson",
+      "en": "You can always move priorities depending on price, Brian. There's always a price for everything.",
+      "zh": "优先级总是可以根据价格来调整的，Brian。凡事皆有价码。"
+    },
+    {
+      "id": 178,
+      "start_sec": 2102,
+      "speaker": "Brian Sumers",
+      "en": "Are you negotiating in public, Lukas?",
+      "zh": "Lukas，你这是在公开谈判吗？"
+    },
+    {
+      "id": 179,
+      "start_sec": 2104,
+      "speaker": "Lukas Johnson",
+      "en": "No, I'm just saying that's just a, you know, a phrase you use on the revenue side. There is always a price for everything.",
+      "zh": "没有，我只是说这是收益管理部门常用的一句话。凡事皆有价码。"
+    },
+    {
+      "id": 180,
+      "start_sec": 2110,
+      "speaker": "Brian Sumers",
+      "en": "I understand.",
+      "zh": "我理解。"
+    },
+    {
+      "id": 181,
+      "start_sec": 2113,
+      "speaker": "Brian Sumers",
+      "en": "A quick few questions before we go here. I'll try to make you uncomfortable, but I probably won't. All our listeners want to know when's the IPO going to be? When are you going to be worth hundreds of millions of dollars? Personally, I want it for you. When's it happening?",
+      "zh": "在结束之前我再快速问几个问题。我会试着让你感到不自在，但估计很难做到。我们所有的听众都想知道，微风航空什么时候IPO？你什么时候能身价数亿美元？就我个人而言，我是真心希望你发财。这事什么时候发生？"
+    },
+    {
+      "id": 182,
+      "start_sec": 2129,
+      "speaker": "Lukas Johnson",
+      "en": "Well, I would say the last month has not helped. We're certainly moving in that direction for sure. There's no definitive timing, but Brian, you know, you'll be the first one of many phone calls I'm sure when we get to that time.",
+      "zh": "嗯，我得说过去这一个月的情况并没有帮上忙。当然，我们肯定正在朝那个方向迈进。目前还没有确切的时间表，但Brian，你放心，等到了那个时候，我肯定会第一时间给你打电话。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2144,
+      "speaker": "Brian Sumers",
+      "en": "Can you give us an idea? Are we talking months? Are we talking years? Are we talking nobody knows?",
+      "zh": "你能大概透露一下吗？是几个月内，还是几年内，还是说谁也不知道？"
+    },
+    {
+      "id": 184,
+      "start_sec": 2149,
+      "speaker": "Lukas Johnson",
+      "en": "No, I mean the biggest things, right, are stringing together profitability. I didn't mention earlier, we did hit our first 12 months fully operating profit margin positive, right? So that's a tremendous milestone for the team. It's what we've been working for.",
+      "zh": "不是的，我的意思是，最重要的事情是实现持续盈利。我刚才没提到，我们已经实现了首个完整12个月的营业利润率为正，对吧？这对团队来说是一个巨大的里程碑。这也是我们一直在努力的目标。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2163,
+      "speaker": "Lukas Johnson",
+      "en": "And so, hitting milestones like first quarter, string of quarters, first year, those are really important pieces as you get to an IPO story. So we've got a lot of work ahead of us that we still got to do to get to that point.",
+      "zh": "所以，达成首个季度盈利、连续多个季度盈利、首个年度盈利这样的里程碑，在构建IPO故事时是非常重要的部分。要达到那个目标，我们前面还有很多工作要做。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2174,
+      "speaker": "Lukas Johnson",
+      "en": "But when we feel comfortable, we think we've got a great story on that side. We've just got to continue to build off of it and hopefully have a really positive, stable macro environment would be great, Brian.",
+      "zh": "但等我们觉得时机成熟时，我们认为我们在那方面有一个很棒的故事。我们只需要继续在此基础上发展，如果能有一个非常积极、稳定的宏观环境就更好了，Brian。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2184,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, that's sort of out of our control, isn't it? Speaking of the macro environment and going back to the government for a little bit, this week Lukas, the Secretary of Transportation went on television and said something like, 'My boss really likes big deals.'",
+      "zh": "是啊，这某种程度上超出了我们的控制，不是吗？说到宏观环境，再稍微聊回政府这边，Lukas，这周交通部长上电视说了类似这样的话：‘我老板非常喜欢大交易。’"
+    },
+    {
+      "id": 188,
+      "start_sec": 2202,
+      "speaker": "Brian Sumers",
+      "en": "You're probably not going to tell me if Breeze is up for a merger, although I hope that you will, but what do you think the landscape is? We have one merger ongoing now. It's kind of boring. What else are we going to see?",
+      "zh": "你大概不会告诉我微风航空是否准备参与合并，虽然我希望你能告诉我，但你对目前的行业格局怎么看？现在已经有一宗合并正在进行了，有点无聊。我们还会看到什么其他动向？"
+    },
+    {
+      "id": 189,
+      "start_sec": 2214,
+      "speaker": "Lukas Johnson",
+      "en": "I think that question does depend on the timing of the deal makes sense now, but the macro ultimately plays into this, right? You've got a couple of airlines that have got to make decisions one way or the other by this year, right? Three to six months, most likely.",
+      "zh": "我觉得这个问题确实取决于交易时机现在是否合适，但宏观环境最终也会起作用，对吧？有几家航司今年无论如何都必须做出决定了，对吧？最有可能在三到六个月内。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2230,
+      "speaker": "Lukas Johnson",
+      "en": "I would expect it sooner than later, especially at a more distressed time, right? It's going to be the natural move for the industry, one way or the other.",
+      "zh": "我预计这会宜早不宜迟，尤其是在当前这种比较困难的时期，对吧？不管怎样，这都将是行业的自然选择。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2237,
+      "speaker": "Brian Sumers",
+      "en": "Who's buying JetBlue, Lukas?",
+      "zh": "Lukas，谁会买下捷蓝航空？"
+    },
+    {
+      "id": 192,
+      "start_sec": 2239,
+      "speaker": "Lukas Johnson",
+      "en": "I am the last person to know, but you could talk to my boss, who probably would have a thousand theories.",
+      "zh": "我是最不可能知道的人，但你可以去问问我老板，他大概能有一千种理论。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2244,
+      "speaker": "Brian Sumers",
+      "en": "He probably would. He could go on and on and on. Another insider question for you. You're an astute observer of the industry. Scott Kirby has made it very clear that he wants to get eventually to a higher margin than Delta.",
+      "zh": "他确实会，他能滔滔不绝地讲个没完。再问你一个业内问题。你是行业的敏锐观察者。Scott Kirby已经非常明确地表示，他最终希望实现比达美航空更高的利润率。"
+    },
+    {
+      "id": 194,
+      "start_sec": 2262,
+      "speaker": "Brian Sumers",
+      "en": "There's some questions about whether Delta's advantage is structural and it's going to be hard for United to catch up. But Scott Kirby is Scott Kirby. So in this two-horse race, who do you like to win and when might United win?",
+      "zh": "有人质疑达美航空的优势是否是结构性的，美联航是否很难追上。但Scott Kirby就是Scott Kirby。所以在这场双雄争霸中，你看好谁赢？美联航什么时候能赢？"
+    },
+    {
+      "id": 195,
+      "start_sec": 2280,
+      "speaker": "Lukas Johnson",
+      "en": "Trying to make me choose sides here, Brian.",
+      "zh": "Brian，你这是想让我选边站队啊。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2282,
+      "speaker": "Brian Sumers",
+      "en": "Well, both of these airlines hate you. What's the difference?",
+      "zh": "反正这两家航司都讨厌你，有什么区别？"
+    },
+    {
+      "id": 197,
+      "start_sec": 2286,
+      "speaker": "Lukas Johnson",
+      "en": "Not just them two, you can add in the other eight, Brian. It's fine. Nobody's around, do I have to charge you a quarter? What's the official policy here?",
+      "zh": "不止它们两家，你可以把另外八家也算上，Brian，没关系。反正周围也没别人，我需要收你两毛五吗？这儿的官方规定是什么？"
+    },
+    {
+      "id": 198,
+      "start_sec": 2294,
+      "speaker": "Brian Sumers",
+      "en": "Well, if you say something nice about Scott Kirby, you've got to put the quarter in the jar.",
+      "zh": "嗯，如果你说了Scott Kirby的好话，你就得往罐子里投两毛五。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2299,
+      "speaker": "Lukas Johnson",
+      "en": "I would say the most impressive thing they have done structurally over the last 10 years, you took really big cities that were big and competitive and you've gained significant share there, right? And so you do have a powerful setup on that side.",
+      "zh": "我想说过去10年他们在结构上做得最令人印象深刻的一点是，他们拿下了那些规模庞大且竞争激烈的大城市，并在那里获得了可观的市场份额，对吧？所以他们在这方面确实有很强的布局。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2315,
+      "speaker": "Lukas Johnson",
+      "en": "Whether they're going to continue to be able to own those markets to an even greater extent, that's what it would take to defeat kind of the Delta structural advantage. Delta's super stable, smart, capable company.",
+      "zh": "他们能否继续在更大程度上主导这些市场，将是击败达美航空那种结构性优势的关键。达美是一家超级稳定、聪明且有能力的公司。"
+    },
+    {
+      "id": 201,
+      "start_sec": 2327,
+      "speaker": "Lukas Johnson",
+      "en": "They're going to run their own race on that side, and they do have several structural advantages that they've been really good at keeping on that side.",
+      "zh": "他们会按照自己的节奏去跑，而且他们确实拥有几项结构性优势，并且一直非常擅长保持这些优势。"
+    },
+    {
+      "id": 202,
+      "start_sec": 2334,
+      "speaker": "Lukas Johnson",
+      "en": "So I would say it's hard to make a determination. But they are in the biggest metros, and if their game is to own the biggest metros, you do have a strong potential case for United.",
+      "zh": "所以我很难下定论。但美联航身处最大的大都市圈，如果他们的策略就是主导这些最大的大都市圈，那美联航确实有很强的潜在胜算。"
+    },
+    {
+      "id": 203,
+      "start_sec": 2344,
+      "speaker": "Brian Sumers",
+      "en": "So you didn't answer the question.",
+      "zh": "所以你还是没回答这个问题。"
+    },
+    {
+      "id": 204,
+      "start_sec": 2346,
+      "speaker": "Lukas Johnson",
+      "en": "No, I'm not going to answer that. If everybody already hates you, Brian, why make somebody hate you twice as much?",
+      "zh": "对，我不打算回答这个问题。Brian，如果大家都已经讨厌你了，干嘛还要让别人加倍讨厌你呢？"
+    },
+    {
+      "id": 205,
+      "start_sec": 2352,
+      "speaker": "Brian Sumers",
+      "en": "Well, let me ask another question. You compete with American Airlines. How much longer do you think Robert Isom might have as the CEO of that airline?",
+      "zh": "好吧，那我换个问题。你们和美航有竞争关系。你觉得Robert Isom还能担任美航CEO多久？"
+    },
+    {
+      "id": 206,
+      "start_sec": 2360,
+      "speaker": "Lukas Johnson",
+      "en": "Oh god, Brian, this is why you invited me on. No, I am not the insider of the domestic airlines. I tend to fly them the least on that side. So I don't have any specifics on that side.",
+      "zh": "天哪，Brian，这就是你请我上节目的原因吧。不，我并不是国内航司的内幕人士。我平时坐他们的航班最少。所以我在这方面没有任何具体消息。"
+    },
+    {
+      "id": 207,
+      "start_sec": 2374,
+      "speaker": "Lukas Johnson",
+      "en": "But I think we both feel strongly there's going to be a fresh candidate that would be amazing at that job. I'd love if somebody would give him a look, that's going to be on the market in the next couple of months.",
+      "zh": "但我认为我们俩都强烈感觉到，将会有一位新人选能把这份工作干得出色。我很希望有人能考虑一下他，他未来几个月就会进入人才市场了。"
+    },
+    {
+      "id": 208,
+      "start_sec": 2384,
+      "speaker": "Brian Sumers",
+      "en": "Jude Bricker? I know that's who you mean.",
+      "zh": "Jude Bricker？我知道你指的是他。"
+    },
+    {
+      "id": 209,
+      "start_sec": 2387,
+      "speaker": "Lukas Johnson",
+      "en": "That is who I mean. Jude's an amazing leader. Don't think it's reality, but would love to see what...",
+      "zh": "我指的就是他。Jude是一位了不起的领导者。虽然觉得不太现实，但很想看看……"
+    },
+    {
+      "id": 210,
+      "start_sec": 2394,
+      "speaker": "Lukas Johnson",
+      "en": "what he could do. You know, on my things that I've learned over the 15 years, never being on the other side of Jude in a deal is one of the like top five or ten. So he's made the list.",
+      "zh": "他能做出什么样的成绩。你知道，在我这15年学到的经验里，在谈判桌上绝对不要站在Jude的对立面，这能排进前五甚至前十。所以他已经上榜了。"
+    },
+    {
+      "id": 211,
+      "start_sec": 2404,
+      "speaker": "Brian Sumers",
+      "en": "And he already has the cowboy boots for Texas and the drawl.",
+      "zh": "而且他早就备好了去得州穿的牛仔靴，还带点得州口音。"
+    },
+    {
+      "id": 212,
+      "start_sec": 2408,
+      "speaker": "Lukas Johnson",
+      "en": "You know, he is a Texan slash every, you know, he can morph.",
+      "zh": "你知道，他既是得州人，又什么都能适应，他很能随机应变。"
+    },
+    {
+      "id": 213,
+      "start_sec": 2412,
+      "speaker": "Brian Sumers",
+      "en": "Last question for you, Lukas, but I said two things about you that I think are a compliment. One, I think you're the second smartest person that I've spoken to in the industry, and two, I think that you're the second most arrogant person in the industry.",
+      "zh": "Lukas，最后一个问题。我之前对你有两句评价，我觉得算是夸奖。第一，我认为你是我在这个行业里交谈过的第二聪明的人；第二，我认为你是这个行业里第二狂傲的人。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2430,
+      "speaker": "Brian Sumers",
+      "en": "But of course, number one in both of these things is Mr. Scott Kirby, and he's done very well for himself. And I'm curious, do you consider what I said to be a compliment, or are you mad at me?",
+      "zh": "当然了，这两项排第一的都是Scott Kirby先生，他自己也混得风生水起。我很好奇，你觉得我这话算是夸你，还是你生我气了？"
+    },
+    {
+      "id": 215,
+      "start_sec": 2441,
+      "speaker": "Lukas Johnson",
+      "en": "Honestly, I would consider that a compliment. Scott's been an incredible leader and has changed quite a bit over the years, you know. I think at least public persona has changed quite a bit on that side.",
+      "zh": "说实话，我会把这当成夸奖。Scott是一位了不起的领导者，而且这些年变化很大。我觉得至少他在公众面前的形象这方面改变了不少。"
+    },
+    {
+      "id": 216,
+      "start_sec": 2452,
+      "speaker": "Lukas Johnson",
+      "en": "And contrary to, you know, public opinion or the opinion that you put out, Brian, I don't think I know everything, but I do want people to, you know, disprove it, and it's not the easiest to work for me. I get it. I get it.",
+      "zh": "而且与公众的看法或者Brian你刚才说的相反，我并不觉得自己无所不知，不过我确实希望别人能用事实来反驳我。在我手下干活确实不太容易，我懂，我都懂。"
+    },
+    {
+      "id": 217,
+      "start_sec": 2462,
+      "speaker": "Brian Sumers",
+      "en": "Thank you for coming on The Air Show, Lukas Johnson. You've been great.",
+      "zh": "感谢Lukas Johnson做客《The Air Show》，你今天聊得太棒了。"
+    },
+    {
+      "id": 218,
+      "start_sec": 2465,
+      "speaker": "Lukas Johnson",
+      "en": "No, I appreciate it, Brian. Thank you so much.",
+      "zh": "哪里，我很荣幸，Brian。非常感谢。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2471,
+      "speaker": "Brian Sumers",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有意向赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 220,
+      "start_sec": 2483,
+      "speaker": "Brian Sumers",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由Leo Duran制作和剪辑。我们的主题曲由Joshua Mosier创作。感谢收听，我们很快再见。"
+    }
+  ]
+}

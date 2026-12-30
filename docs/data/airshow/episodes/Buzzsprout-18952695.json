@@ -1,0 +1,1191 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-18952695",
+  "title": "Oil, and the Rest of the World",
+  "pub_date": "2026-04-02T20:00:00Z",
+  "duration_sec": 1638,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/18952695-oil-and-the-rest-of-the-world.mp3",
+  "summary_zh": "本期节目聚焦霍尔木兹海峡封锁引发的全球航油危机，对比美国与海外航司截然不同的处境。美国航司依托本土炼油体系与旺盛国内需求仍保持乐观，但海外航司正面临油价飙升与供应中断的双重夹击。Brian分享了对新西兰航空CEO与威兹航空CCO的访谈：新西兰航油价格飙升至每桶217美元，叠加美元计价与本币弱势错配，倒逼其削减5%运力；欧洲廉航虽有部分燃油及裂解价差对冲，却难解实物断供隐患与高管精力耗散。Jon深度剖析了航油炼化机制与供应链动态，指出海峡停航已在供应链中形成巨大“气泡”，4月欧美与亚太将迎来库存见底的“悬崖时刻”。澳大利亚因高度依赖亚洲进口被迫动用政府融资保供，欧洲则在炼能萎缩与对俄制裁叠加下，半数进口航油依赖中东，正面临史无前例的断供考验。",
+  "key_takeaways_zh": [
+    "美国航司凭借本土炼油体系与强劲国内需求得以消化油价涨幅，但海外航司普遍面临航油价格暴涨与美元计价汇率错配的双重挤压。",
+    "亚太与澳新市场高度依赖途经霍尔木兹海峡的原油及航油供应，终端票价难以覆盖每桶逾200美元的成本，已迫使新西兰航空与捷星航空削减运力。",
+    "燃油及裂解价差对冲虽能为威兹航空等欧洲廉航提供短期价格缓冲，却无法化解实物断供风险，且高频危机应对正严重挤占高管推进长期战略的精力。",
+    "霍尔木兹海峡自2月28日封锁后已在航油供应链中形成巨大“气泡”，沙特东西管道仅能输送原油且运力饱和，4月全球将面临商业库存见底的临界点。",
+    "欧洲因近年大幅缩减本土炼油产能并叠加对俄制裁，50%的进口航油依赖中东且商业库存仅够维持一个多月，使其在本次能源冲击中尤为脆弱。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 62,
+      "title_zh": "美欧亚航司对油价的冷暖分化",
+      "summary_zh": "对比美联航、达美航空、美航及西南航空高管对强劲需求覆盖燃油成本的乐观预期，Brian指出海外航司正承受沉重压力。新西兰航空CEO透露，其航油采购价已从危机前的每桶85至90美元飙升至217美元，凸显亚太航油对霍尔木兹海峡的高度依赖与美国本土炼油优势的鲜明反差。",
+      "quote_en": "All these guys more or less say demand is so strong that it outweighs the run-up in fuel. But I've talked to some senior executives at non-U.S. airlines recently, and I don't hear such optimism."
+    },
+    {
+      "start_sec": 273,
+      "title_zh": "美元计价错配与澳新航司削减运力",
+      "summary_zh": "全球航油以美元结算，令本币较弱国家的航司遭遇严重汇率错配，例如新西兰航空国内全价经济舱机票折合仅300美元却须用美元购油。受限于本土市场规模较小且面临汽车与轮渡竞争，新西兰航空与捷星航空难以通过提价转嫁成本，被迫分别削减约5%和12%的航班。",
+      "quote_en": "Fuel is priced in U.S. dollars, and that is a real pain for airlines from countries with weak currencies."
+    },
+    {
+      "start_sec": 588,
+      "title_zh": "威兹航空对冲策略与高管精力耗散",
+      "summary_zh": "威兹航空CCO Jan Malin强调其A321neo机队的单位成本优势，并披露公司已对今年二、三季度分别完成72%和61%的燃油及裂解价差对冲。但Brett指出金融对冲无法解决实物断供问题，Brian也提醒频繁的“打地鼠”式危机管理正使海外航司高管难以兼顾AI转型等长期战略。",
+      "quote_en": "You may have a hedge, but they may not have the oil to deliver to you if there's an actual shortage."
+    },
+    {
+      "start_sec": 998,
+      "title_zh": "航油裂解价差飙升与供应链气泡",
+      "summary_zh": "Jon拆解了航油作为中间馏分油的炼化经济性，指出全球汽油需求见顶而航空需求年增约4%，令3月底航油裂解价差飙升至每桶81.44美元。霍尔木兹海峡自2月28日封锁后已在供应链中形成巨大“气泡”，最后驶往英国与马耳他的油轮将于4月初抵港，海外航空业正逼近库存见底的悬崖时刻。",
+      "quote_en": "This industry outside of the US has been off the cliff for a few weeks, and April is when airlines start looking down."
+    },
+    {
+      "start_sec": 1292,
+      "title_zh": "澳大利亚能源软肋与政府出手保供",
+      "summary_zh": "澳大利亚85%的航油依赖进口，其中92%来自高度依赖中东原油的五个亚洲经济体。由于长途海运面临停战后油价回落的巨额敞口风险，油企不愿贸然发货，迫使澳政府动用出口融资介入采购以平抑波动，而巴基斯坦、印尼等发展中国家则面临更严峻的能源危机。",
+      "quote_en": "New Zealand is at the end of a long chain on the energy supply, and Australia is going to be joining them as the poster children for probably the first-world energy crisis."
+    },
+    {
+      "start_sec": 1477,
+      "title_zh": "欧洲炼能萎缩与对俄制裁叠加危机",
+      "summary_zh": "Jon指出欧洲因结构性短板处境更为凶险：去年欧洲关停了约40万桶/日的炼油产能，叠加对俄制裁不仅切断俄油供应，还封堵了印度转炼的俄油航煤。数据显示欧洲50%进口航油依赖中东，商业库存仅够维持一个多月，正应验国际航协去年11月发布的前瞻性预警。",
+      "quote_en": "Jet fuel scarcity in Europe is largely reliant on commercial inventories that typically amount to just over one month of demand."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "drink the Kool-Aid",
+      "meaning_zh": "盲目轻信、被彻底洗脑追捧",
+      "note_zh": "源自1978年琼斯镇事件，在商业与媒体语境中常用来调侃某人毫无保留地全盘接受某家公司或高管的公关说辞。",
+      "start_sec": 18
+    },
+    {
+      "term": "full Y ticket",
+      "meaning_zh": "全价经济舱机票",
+      "note_zh": "航空收益管理术语，Y舱通常代表无改签退票限制的最高档经济舱订座舱位，临近出发购票时价格最贵。",
+      "start_sec": 284
+    },
+    {
+      "term": "demand destruction",
+      "meaning_zh": "需求破坏 / 需求萎缩",
+      "note_zh": "大宗商品与能源经济学常用词，指油价或票价暴涨至消费者无法承受的临界点后，引发终端需求断崖式或结构性下滑。",
+      "start_sec": 373
+    },
+    {
+      "term": "crack spread",
+      "meaning_zh": "裂解价差",
+      "note_zh": "能源与航空财务核心指标，指原油与航油、柴油等精炼成品油之间的价差，反映炼化、运输与仓储成本，供应链吃紧时会急剧扩大。",
+      "start_sec": 711
+    },
+    {
+      "term": "collar",
+      "meaning_zh": "领式期权（燃油对冲策略）",
+      "note_zh": "航司套期保值常用工具，通过同时买入看涨期权锁定采购上限并卖出看跌期权降低权利金支出，将油价成本锁定在特定区间内。",
+      "start_sec": 749
+    },
+    {
+      "term": "play whack-a-mole",
+      "meaning_zh": "疲于救火、按下葫芦浮起瓢",
+      "note_zh": "字面意为玩“打地鼠”游戏，职场与管理语境下形容高管在危机中不断应付层出不穷的突发难题，无暇顾及长期战略目标。",
+      "start_sec": 791
+    },
+    {
+      "term": "middle distillate",
+      "meaning_zh": "中间馏分油",
+      "note_zh": "炼油工业专业术语，指原油分馏过程中处于中段沸点范围的成品油，主要包括航空煤油与柴油，每桶42加仑原油仅能产约3至4加仑航油。",
+      "start_sec": 1045
+    },
+    {
+      "term": "Wile E. Coyote",
+      "meaning_zh": "悬空未觉的坠崖时刻（歪心狼效应）",
+      "note_zh": "借用经典动画中角色冲出悬崖却暂未下坠、低头一看才瞬间坠落的桥段，形象比喻海外航司靠原有库存硬撑、即将在4月迎来断供冲击的状态。",
+      "start_sec": 1213
+    }
+  ],
+  "references": [
+    {
+      "title": "The Air Current",
+      "creator": "Jon Ostrower",
+      "category": "article",
+      "note_zh": "Jon提及他前一周在The Air Current发表了深度调查报道，追踪了霍尔木兹海峡封锁后最后几艘驶往马耳他与英国的航油油轮动向及供应链“气泡”效应。",
+      "start_sec": 1198,
+      "links": []
+    },
+    {
+      "title": "IATA Jet Fuel Price Data and Supply Risk Warning",
+      "creator": "IATA (国际航空运输协会)",
+      "category": "article",
+      "note_zh": "Jon引用了国际航协3月27日的布伦特原油与航油裂解价差数据，并重点摘录其去年11月发布的前瞻性报告，该报告早已预警欧洲航油库存仅够维持一个多月且极易受地缘冲击影响。",
+      "start_sec": 1546,
+      "links": []
+    },
+    {
+      "title": "Kpler",
+      "creator": "Kpler",
+      "category": "other",
+      "note_zh": "Jon引用了该全球大宗商品与海运数据平台的统计数据，佐证欧洲一半的进口航油高度依赖中东供应。",
+      "start_sec": 1566,
+      "links": []
+    },
+    {
+      "title": "Vortexa",
+      "creator": "Vortexa",
+      "category": "other",
+      "note_zh": "Jon结合该能源与油轮实时追踪分析平台的数据，说明欧洲航油进口对中东地区的脆弱依赖。",
+      "start_sec": 1566,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, Editor-in-Chief at The Air Current.",
+      "zh": "我是 Jon Ostrower，《The Air Current》主编。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brett Snyder",
+      "en": "I'm Brett Snyder, author of Cranky Flier.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》作者。"
+    },
+    {
+      "id": 3,
+      "start_sec": 7,
+      "speaker": "Brian Sumers",
+      "en": "And I'm Brian Sumers. I write The Airline Observer. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky. I am back from vacation, gentlemen.",
+      "zh": "我是 Brian Sumers，《The Airline Observer》作者。您正在收听《The Air Show》，这档探讨航空业商业动态的播客。各位，我休假回来了。"
+    },
+    {
+      "id": 4,
+      "start_sec": 18,
+      "speaker": "Brian Sumers",
+      "en": "And I want to say you guys did a tremendous job with last week's episode on United. But it was a bit fawning. Both of you gentlemen should put at least one quarter in the jar. Maybe two? You really drank the Kool-Aid, right?",
+      "zh": "我想说，你们上周关于美联航的那期节目做得非常棒。不过稍微有点过于吹捧了。你们两位至少得往罐子里投一个 25 美分硬币。或者两个？你们真是被彻底洗脑了，对吧？"
+    },
+    {
+      "id": 5,
+      "start_sec": 32,
+      "speaker": "Jon Ostrower",
+      "en": "Ah, they must have given you too much caviar?",
+      "zh": "啊，他们一定是给你们吃了太多鱼子酱吧？"
+    },
+    {
+      "id": 6,
+      "start_sec": 34,
+      "speaker": "Brett Snyder",
+      "en": "I mean, Brian saying we drank the Kool-Aid from Scott Kirby, that's rich.",
+      "zh": "我是说，Brian 居然说我们被 Scott Kirby 洗脑了，这可真够讽刺的。"
+    },
+    {
+      "id": 7,
+      "start_sec": 40,
+      "speaker": "Brett Snyder",
+      "en": "For the record, Brian, I think you would have probably felt similarly if you were at the event instead of hanging out in New Zealand.",
+      "zh": "声明一下，Brian，如果你当时也在活动现场，而不是在新西兰闲逛，我想你大概也会有同样的感受。"
+    },
+    {
+      "id": 8,
+      "start_sec": 47,
+      "speaker": "Brett Snyder",
+      "en": "But to address that last point, they did have caviar samples. I only had one. I was actually just really high on stroopwafels the entire time.",
+      "zh": "不过说到最后一点，他们确实提供了鱼子酱试吃。我只吃了一口。其实我全程都是吃荷兰焦糖华夫饼吃嗨了。"
+    },
+    {
+      "id": 9,
+      "start_sec": 58,
+      "speaker": "Brian Sumers",
+      "en": "Man, that stroopwafel buzz, that's something special.",
+      "zh": "天哪，那种焦糖华夫饼带来的兴奋感，真是与众不同。"
+    },
+    {
+      "id": 10,
+      "start_sec": 62,
+      "speaker": "Brian Sumers",
+      "en": "Today, guys, I want to take us outside of the United States. We've covered so much rah-rah news domestically of late. I gave you a hard time about United, which, other than some small cuts in capacity, is operating business as usual.",
+      "zh": "各位，今天我想带大家把目光投向美国以外的市场。最近我们报道了太多国内一片大好的消息。我刚才还拿美联航打趣你们，除了小幅削减运力外，他们现在基本一切照常。"
+    },
+    {
+      "id": 11,
+      "start_sec": 78,
+      "speaker": "Brian Sumers",
+      "en": "Actually, maybe more than business as usual, considering all the new passenger experience investments. But it's not just United that's pretty happy right now.",
+      "zh": "实际上，考虑到所有那些新的旅客体验投资，甚至比平时还要好。但现在心情不错的并不止美联航一家。"
+    },
+    {
+      "id": 12,
+      "start_sec": 88,
+      "speaker": "Brian Sumers",
+      "en": "Ed Bastian says demand is on fire. Even Robert Isom appears cautiously optimistic. And Bob Jordan over at Southwest, we know that he is giddy.",
+      "zh": "Ed Bastian 说需求非常火爆。就连 Robert Isom 看起来也持谨慎乐观态度。至于西南航空的 Bob Jordan，我们知道他现在乐开了花。"
+    },
+    {
+      "id": 13,
+      "start_sec": 98,
+      "speaker": "Brian Sumers",
+      "en": "All these guys more or less say demand is so strong that it outweighs the run-up in fuel. But I've talked to some senior executives at non-U.S. airlines recently, and I don't hear such optimism.",
+      "zh": "这些人或多或少都表示，需求如此强劲，足以抵消燃油价格的飙升。但我最近和非美航司的一些高管聊过，却没听到这种乐观情绪。"
+    },
+    {
+      "id": 14,
+      "start_sec": 110,
+      "speaker": "Brian Sumers",
+      "en": "It sounds like the U.S. is an unusual market for a bunch of reasons, and demand is one of them, but it's not just that. Fuel is really expensive out there, especially in other countries.",
+      "zh": "听起来美国由于种种原因算是一个特殊的市场，需求是其中之一，但不仅如此。外面的燃油实在太贵了，尤其是在其他国家。"
+    },
+    {
+      "id": 15,
+      "start_sec": 123,
+      "speaker": "Brian Sumers",
+      "en": "While I was on holiday in New Zealand last week, I spent some time with Air New Zealand CEO Nikhil Ravishankar. The poor guy, who had been Chief Digital Officer until becoming CEO in October, is apparently some sort of digital savant.",
+      "zh": "上周我在新西兰度假时，抽空见了新西兰航空 CEO Nikhil Ravishankar。这位仁兄在去年十月出任 CEO 之前一直担任首席数字官，显然是个数字奇才。"
+    },
+    {
+      "id": 16,
+      "start_sec": 139,
+      "speaker": "Brian Sumers",
+      "en": "Like, the guy was super stoked when he showed me the new airport kiosks powered by what I think was an iPad. But we couldn't talk about that in our interview because, as of last week, guys, do you know what Air New Zealand was paying for jet fuel?",
+      "zh": "比如，他向我展示由 iPad 驱动的新型机场自助值机亭时兴奋极了。但我们在采访中没法聊这个，因为各位，你们知道截至上周，新西兰航空买航油花了多少钱吗？"
+    },
+    {
+      "id": 17,
+      "start_sec": 154,
+      "speaker": "Brett Snyder",
+      "en": "Sixteen bottle caps and 12% of New Zealand's dollar currency reserves?",
+      "zh": "16 个瓶盖外加新西兰 12% 的美元外汇储备？"
+    },
+    {
+      "id": 18,
+      "start_sec": 159,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, I don't really know what that means, but I'll go with it.",
+      "zh": "好吧，我不太明白那是什么意思，但我姑且顺着你说。"
+    },
+    {
+      "id": 19,
+      "start_sec": 161,
+      "speaker": "Jon Ostrower",
+      "en": "It's a lot, a lot. It's the equivalent of 17 bottle caps.",
+      "zh": "非常多，非常多。相当于 17 个瓶盖。"
+    },
+    {
+      "id": 20,
+      "start_sec": 166,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, they were paying last week, early last week, about $217 U.S. dollars per barrel. That was up from $85 to $90 U.S. dollars before the crisis.",
+      "zh": "是的，他们上周初支付的价格大约是每桶 217 美元。而危机前只有 85 到 90 美元。"
+    },
+    {
+      "id": 21,
+      "start_sec": 180,
+      "speaker": "Brian Sumers",
+      "en": "And I pushed him on how that was possible, because that sounds high even by the standards that we've been hearing in the U.S. And he told me that he was speculating, but he reminded me that markets tend to price fuel independently.",
+      "zh": "我追问他这怎么可能，因为即便按我们在美国听到的标准，这听起来也太高了。他告诉我他只是推测，但他提醒我，各市场往往会独立为燃油定价。"
+    },
+    {
+      "id": 22,
+      "start_sec": 195,
+      "speaker": "Brian Sumers",
+      "en": "Usually, they're pretty much the same price, but he noted that so much of fuel right now is supply-line specific. And this APAC jet fuel, it comes about 80% through the Strait of Hormuz.",
+      "zh": "通常情况下，各地价格基本一致，但他指出，目前很大一部分燃油高度依赖特定的供应链。而亚太地区的航油，大约有 80% 要经过霍尔木兹海峡。"
+    },
+    {
+      "id": 23,
+      "start_sec": 209,
+      "speaker": "Brian Sumers",
+      "en": "And he told me that a lot of the U.S. jet fuel tends to be refined out of U.S. crude.",
+      "zh": "他告诉我，美国的航油很大程度上是用美国本土原油提炼出来的。"
+    },
+    {
+      "id": 24,
+      "start_sec": 215,
+      "speaker": "Jon Ostrower",
+      "en": "New Zealand actually has an interesting advantage. Do you know the only prime minister on the face of the earth who used to be a CEO of an airline?",
+      "zh": "新西兰其实有个很有意思的优势。你知道地球上唯一一位曾经当过航司 CEO 的总理是谁吗？"
+    },
+    {
+      "id": 25,
+      "start_sec": 221,
+      "speaker": "Brian Sumers",
+      "en": "Yes, I do. Christopher Luxon.",
+      "zh": "是的，我知道。Christopher Luxon。"
+    },
+    {
+      "id": 26,
+      "start_sec": 223,
+      "speaker": "Jon Ostrower",
+      "en": "There you go. Air New Zealand former CEO. So, fun trivia for our listeners.",
+      "zh": "没错，新西兰航空前 CEO。给我们的听众来个冷知识。"
+    },
+    {
+      "id": 27,
+      "start_sec": 227,
+      "speaker": "Jon Ostrower",
+      "en": "But back to fuel dynamics. Yeah, the U.S. overwhelmingly uses domestically refined Jet A. Except for the West Coast, which is actually a weird market because it's actually isolated because of limited distribution pipelines.",
+      "zh": "但回到燃油动态上来。是的，美国绝大多数地区使用的都是本土提炼的 Jet A 航油。但西海岸除外，那其实是个很奇特的市场，由于输送管道有限，它实际上处于孤立状态。"
+    },
+    {
+      "id": 28,
+      "start_sec": 241,
+      "speaker": "Jon Ostrower",
+      "en": "So about 15% of that that goes into the West Coast comes from South Korea, which gets 70% of its oil from the Middle East. So we go round and round.",
+      "zh": "因此，进入西海岸的航油中约有 15% 来自韩国，而韩国 70% 的石油来自中东。所以我们又绕回来了。"
+    },
+    {
+      "id": 29,
+      "start_sec": 253,
+      "speaker": "Jon Ostrower",
+      "en": "It literally is a great illustration that the world is round. Just you go far enough around, something goes through the Strait of Hormuz that is getting affected here.",
+      "zh": "这简直完美印证了地球是圆的。只要你绕得够远，总会有经过霍尔木兹海峡的东西在这里受到影响。"
+    },
+    {
+      "id": 30,
+      "start_sec": 261,
+      "speaker": "Brett Snyder",
+      "en": "I think he just wanted to make it clear that the world is round. Some of our listeners may disagree.",
+      "zh": "我想他只是想明确一下地球是圆的。我们的一些听众可能会不同意。"
+    },
+    {
+      "id": 31,
+      "start_sec": 265,
+      "speaker": "Jon Ostrower",
+      "en": "Yes. If you are still believing the world is flat in 2026, this is not the podcast for you.",
+      "zh": "是的。如果你在 2026 年还相信地球是平的，那这档播客不适合你。"
+    },
+    {
+      "id": 32,
+      "start_sec": 273,
+      "speaker": "Brian Sumers",
+      "en": "And of course, non-U.S. airlines have another problem. Fuel is priced in U.S. dollars, and that is a real pain for airlines from countries with weak currencies.",
+      "zh": "当然，非美航司还有另一个问题。燃油是以美元计价的，这对于货币疲软国家的航司来说真是雪上加霜。"
+    },
+    {
+      "id": 33,
+      "start_sec": 284,
+      "speaker": "Brian Sumers",
+      "en": "So last week, I was going from Queenstown to Auckland, and I bought a full Y ticket because it was a last-minute decision. So the most expensive ticket that you can buy, about an hour and 50-minute block time.",
+      "zh": "所以上周我从皇后镇飞往奥克兰，因为是临时决定的，我买了一张全价 Y 舱机票。也就是你能买到的最贵的机票，轮挡时间大约 1 小时 50 分钟。"
+    },
+    {
+      "id": 34,
+      "start_sec": 300,
+      "speaker": "Brian Sumers",
+      "en": "And it was priced at about 500 New Zealand dollars one way, which sounds like a lot. But that is only $300 USD for a last-minute ticket. So a good fare, priced in New Zealand dollars, but they got to go out there and buy fuel in U.S. dollars, and there's a major gap there.",
+      "zh": "单程票价大约是 500 新西兰元，听起来好像很贵。但对于一张临时购买的机票来说，这折合美元只有 300 美元。所以按新西兰元计价算是个不错的票价，但他们得去市场上用美元购买燃油，这中间就存在很大的汇率缺口。"
+    },
+    {
+      "id": 35,
+      "start_sec": 319,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, it's an open market, and that open market runs on dollars. By the way, if you don't know why that is, Google Bretton Woods and you'll get a history lesson as to why that is the case.",
+      "zh": "没错，这是一个开放市场，而这个开放市场是以美元结算的。顺便说一句，如果你不知道为什么会这样，去谷歌一下“布雷顿森林体系”，你就能上一堂关于这背后原因的历史课。"
+    },
+    {
+      "id": 36,
+      "start_sec": 330,
+      "speaker": "Jon Ostrower",
+      "en": "I would also say on top of that, unless you're buying Iranian oil, and in that case you can pay with Chinese renminbi. And we're going to need at least one episode on a very different podcast to unpack the implications of that for the world economy.",
+      "zh": "除此之外我还要说，除非你买的是伊朗石油，那样的话你可以用人民币支付。而这事对世界经济的影响，我们至少得在另一档完全不同的播客里专门做一期节目才能剖析清楚。"
+    },
+    {
+      "id": 37,
+      "start_sec": 342,
+      "speaker": "Brian Sumers",
+      "en": "You'll lead that one, Jon.",
+      "zh": "那期节目就由你来主导吧，Jon。"
+    },
+    {
+      "id": 38,
+      "start_sec": 343,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, I will. I will.",
+      "zh": "行，我来，我来。"
+    },
+    {
+      "id": 39,
+      "start_sec": 344,
+      "speaker": "Brett Snyder",
+      "en": "I don't know, that might be the most boring podcast ever. Can we talk about mercantilism?",
+      "zh": "我不知道啊，那可能会成为史上最无聊的播客。我们能聊聊重商主义吗？"
+    },
+    {
+      "id": 40,
+      "start_sec": 349,
+      "speaker": "Jon Ostrower",
+      "en": "All I'm saying is widen your horizons, gentlemen. It's a whole wide world out there.",
+      "zh": "我只想说，各位，把眼界放宽点。外面的世界大着呢。"
+    },
+    {
+      "id": 41,
+      "start_sec": 354,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, countries can buy crude and refine it locally, but that's only if they have the capacity. Or they can buy jet fuel directly from these other countries and they can go on tankers.",
+      "zh": "好吧，各国可以购买原油并在本地炼制，但前提是他们得有炼油产能。或者他们也可以直接从其他国家购买航空煤油，用油轮运过来。"
+    },
+    {
+      "id": 42,
+      "start_sec": 364,
+      "speaker": "Jon Ostrower",
+      "en": "Either way, they have to buy it, which means that if one country is willing to pay more for that tanker, it will be rerouted to the highest bidder.",
+      "zh": "不管哪种方式，他们都得花钱买，这意味着如果某个国家愿意为那艘油轮出更高的价钱，油轮就会改道驶向出价最高的一方。"
+    },
+    {
+      "id": 43,
+      "start_sec": 373,
+      "speaker": "Jon Ostrower",
+      "en": "New Zealand is a rich country, of course, and they'll be able to pay for it until demand destruction sets in. If you're Pakistan, Indonesia, Vietnam, Thailand, those are not rich countries, and we're probably in the very early stages of what is going to become very rapidly a global energy crisis heading into April.",
+      "zh": "新西兰当然是个富裕国家，在需求破坏出现之前他们都付得起钱。但如果你是巴基斯坦、印度尼西亚、越南、泰国，这些并不是富裕国家，而随着进入四月，我们很可能正处于一场即将迅速演变成全球能源危机的极早期阶段。"
+    },
+    {
+      "id": 44,
+      "start_sec": 392,
+      "speaker": "Brett Snyder",
+      "en": "Am I the only one just trying to think of arbitrage opportunities here? Like, you guys want to go in and buy a tanker together?",
+      "zh": "难道只有我一个人在琢磨这里的套利机会吗？比如，你们想不想合伙买一艘油轮？"
+    },
+    {
+      "id": 45,
+      "start_sec": 397,
+      "speaker": "Brian Sumers",
+      "en": "I've heard that you can't, actually.",
+      "zh": "我听说其实你买不了。"
+    },
+    {
+      "id": 46,
+      "start_sec": 399,
+      "speaker": "Brett Snyder",
+      "en": "Oh.",
+      "zh": "哦。"
+    },
+    {
+      "id": 47,
+      "start_sec": 400,
+      "speaker": "Brian Sumers",
+      "en": "There was an article on that recently somewhere.",
+      "zh": "最近不知在哪儿看到过一篇关于这事的文章。"
+    },
+    {
+      "id": 48,
+      "start_sec": 402,
+      "speaker": "Brett Snyder",
+      "en": "Like someone tried to do that?",
+      "zh": "是说有人试过这么干吗？"
+    },
+    {
+      "id": 49,
+      "start_sec": 403,
+      "speaker": "Brian Sumers",
+      "en": "I think they tried to buy a barrel of fuel or a barrel of oil and they couldn't do it.",
+      "zh": "我想他们试过买一桶燃油或者一桶原油，结果没买成。"
+    },
+    {
+      "id": 50,
+      "start_sec": 407,
+      "speaker": "Brett Snyder",
+      "en": "Well, you could buy a barrel, and then you could fill it with oil.",
+      "zh": "好吧，你可以买个桶，然后往里面装满油。"
+    },
+    {
+      "id": 51,
+      "start_sec": 410,
+      "speaker": "Jon Ostrower",
+      "en": "Or you can get like a lot of empty Coke cans, fill those with oil.",
+      "zh": "或者你也可以弄一大堆空可乐罐，往里面装满油。"
+    },
+    {
+      "id": 52,
+      "start_sec": 414,
+      "speaker": "Brett Snyder",
+      "en": "Uh, yeah, all right. So fuel's going to be very expensive for those who can get it, I guess. But more expensive in some places than others, and the currency thing, it's a mess.",
+      "zh": "嗯，好吧。所以我想对那些能买到油的人来说，燃油也会非常昂贵。但有些地方会比其他地方更贵，再加上汇率问题，简直是一团糟。"
+    },
+    {
+      "id": 53,
+      "start_sec": 427,
+      "speaker": "Brett Snyder",
+      "en": "But in the U.S., what we keep hearing is that so far, demand can cover that increase. I think the 40 people on my flight yesterday on an A319 might disagree.",
+      "zh": "但在美国，我们一直听到的是，到目前为止，需求能够覆盖成本的上涨。我想昨天和我同乘一架 A319 航班的那 40 位乘客可能会不同意。"
+    },
+    {
+      "id": 54,
+      "start_sec": 438,
+      "speaker": "Brett Snyder",
+      "en": "But still, demand can cover that increase. Is that what you're saying, Brian, that that is not the case for these airlines outside the U.S. you're talking to?",
+      "zh": "但话虽如此，需求还是能覆盖成本上涨的。Brian，你的意思是，在你聊过的这些美国以外的航司中，情况并不是这样吗？"
+    },
+    {
+      "id": 55,
+      "start_sec": 447,
+      "speaker": "Brian Sumers",
+      "en": "Well, there are a lot of airlines outside the U.S., and I admit that I haven't spoken to any big network airlines in Europe. But the airlines that I have spoken to, and I spent the most time with Air New Zealand, say that the U.S. is a very special market.",
+      "zh": "嗯，美国以外的航司有很多，我承认我还没跟欧洲的任何大型网络型航司聊过。但我采访过的航司，其中我和新西兰航空聊得最多，他们都说美国是一个非常特殊的市场。"
+    },
+    {
+      "id": 56,
+      "start_sec": 462,
+      "speaker": "Brian Sumers",
+      "en": "And a lot of airlines in the world wish that they could have such a robust domestic market, where travelers apparently right now are so desperate to travel that they'll pay any price, or almost any price.",
+      "zh": "世界上很多航司都希望能拥有如此强劲的国内市场，在那里旅客目前显然非常渴望出行，以至于无论什么价格，或者说几乎任何价格他们都愿意支付。"
+    },
+    {
+      "id": 57,
+      "start_sec": 475,
+      "speaker": "Brian Sumers",
+      "en": "But speaking specifically about New Zealand, it's a much smaller domestic market, and Ravishankar told me that Air New Zealand competes with cars or even ferries, at least in parts of its domestic market.",
+      "zh": "但具体说到新西兰，它的国内市场要小得多，Ravishankar 告诉我，新西兰航空至少在部分国内市场上要与汽车甚至渡轮竞争。"
+    },
+    {
+      "id": 58,
+      "start_sec": 489,
+      "speaker": "Brett Snyder",
+      "en": "And sheep. Don't forget the sheep.",
+      "zh": "还有羊。别忘了羊。"
+    },
+    {
+      "id": 59,
+      "start_sec": 491,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, I'm glad to see that you didn't lose your sense of humor while I was on vacation.",
+      "zh": "是啊，Brett，很高兴看到我度假期间你并没有失去幽默感。"
+    },
+    {
+      "id": 60,
+      "start_sec": 496,
+      "speaker": "Brett Snyder",
+      "en": "I would never give you the satisfaction.",
+      "zh": "我才不会让你如愿呢。"
+    },
+    {
+      "id": 61,
+      "start_sec": 498,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, there is also the long-haul market, and we've heard that long-haul demand for all airlines is very robust.",
+      "zh": "没错，此外还有远程航线市场，我们听说所有航司的远程航线需求都非常强劲。"
+    },
+    {
+      "id": 62,
+      "start_sec": 506,
+      "speaker": "Brian Sumers",
+      "en": "But Ravishankar said that Air New Zealand has been unable to raise prices enough, and so it's cutting about 5% of its flights through early May. And Jetstar New Zealand is doing the same as well, I think it's cutting about 12% of its flights.",
+      "zh": "但 Ravishankar 表示，新西兰航空无法将票价提高到足够覆盖成本的水平，因此将在五月初之前削减约 5% 的航班。捷星新西兰也在做同样的事情，我想它削减了大约 12% 的航班。"
+    },
+    {
+      "id": 63,
+      "start_sec": 521,
+      "speaker": "Brian Sumers",
+      "en": "About the only positivity I heard from Air New Zealand executives was, 'At least we don't fly the A380.' To which I know what Qantas would respond: 'Yeah, at least our 787s can make it to New York.'",
+      "zh": "我从新西兰航空高管那里听到的唯一算得上积极的话就是：“至少我们不飞 A380。”对此我知道澳航会怎么回怼：“是啊，至少我们的 787 能飞到纽约。”"
+    },
+    {
+      "id": 64,
+      "start_sec": 534,
+      "speaker": "Brett Snyder",
+      "en": "Ooh, trans-Tasman battling. Got to love that.",
+      "zh": "哦，跨塔斯曼海的互怼。太爱看这个了。"
+    },
+    {
+      "id": 65,
+      "start_sec": 537,
+      "speaker": "Brian Sumers",
+      "en": "It's almost as good as United-American.",
+      "zh": "精彩程度几乎快赶上美联航和美航了。"
+    },
+    {
+      "id": 66,
+      "start_sec": 539,
+      "speaker": "Brett Snyder",
+      "en": "Almost. You know, that may be what Qantas says publicly, but in private they're probably like, 'Yeah, those airplanes suck.' Look, we can't blame them. It's not this management team that failed to order triple sevens, but I digress.",
+      "zh": "差不多。你知道，澳航公开场合可能会这么说，但私下里他们大概会说：“是啊，那些飞机真烂。”不过我们不能怪他们，又不是这一届管理层当初没订购 777，不过我扯远了。"
+    },
+    {
+      "id": 67,
+      "start_sec": 552,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, you know, look, New Zealand might be a special case because it has limited competition with Gulf carriers. There is some leakage to Europe, and Air New Zealand is routing some people through California where they pick up United to fly to Europe.",
+      "zh": "是啊，你看，新西兰可能算是个特例，因为它与海湾航司的竞争有限。确实有一部分客流外溢到了欧洲航线，新西兰航空正在安排一些旅客经由加利福尼亚中转，在那里换乘美联航飞往欧洲。"
+    },
+    {
+      "id": 68,
+      "start_sec": 568,
+      "speaker": "Brian Sumers",
+      "en": "I know Scott Kirby said that was producing a nice bump in traffic. Ravishankar said it's helpful, but not material. We've also talked about European carriers. It's probably a lot better for them because they don't have to compete heavily with Gulf carriers now, but I'm going to bet they'd rather have cheaper fuel.",
+      "zh": "我知道 Scott Kirby 说这带来了不错的客流增长。Ravishankar 则表示这有帮助，但影响并不显著。我们也聊到了欧洲航司，对他们来说情况可能要好得多，因为现在他们不必与海湾航司激烈竞争，但我敢打赌他们宁愿油价更便宜。"
+    },
+    {
+      "id": 69,
+      "start_sec": 587,
+      "speaker": "Brett Snyder",
+      "en": "Or more sheep in the fleet.",
+      "zh": "或者机队里多几只羊。"
+    },
+    {
+      "id": 70,
+      "start_sec": 588,
+      "speaker": "Brian Sumers",
+      "en": "Perhaps. All right, let's stop talking about sheep and let's go to the other side of the world. I also recently spoke with Jan Malin, the Chief Commercial Officer at Wizz Air.",
+      "zh": "也许吧。好了，咱们别再聊羊了，去看看地球的另一端吧。我最近还采访了威兹航空的首席商务官 Jan Malin。"
+    },
+    {
+      "id": 71,
+      "start_sec": 599,
+      "speaker": "Brian Sumers",
+      "en": "Our discussion was delayed about a week as he needed some time to move his remaining airplanes out of the Middle East. Malin is an American, and there's something unique about Americans. We tend to have more optimism than the average person outside of the United States.",
+      "zh": "我们的对话推迟了大约一周，因为他需要一些时间把剩下的飞机撤出中东。Malin 是美国人，美国人有个很特别的地方，我们往往比美国以外的普通人更乐观。"
+    },
+    {
+      "id": 72,
+      "start_sec": 616,
+      "speaker": "Brian Sumers",
+      "en": "So Malin tried to spin me. He said, we have A321neos with unit cost advantage, and it can be a competitive advantage against other carriers. Of course, not Ryanair, but he did name some other airlines over which they have an advantage. Brett, you want to guess what those powerhouse airlines are?",
+      "zh": "所以 Malin 试图跟我兜售这套说法。他说，我们有具备单位成本优势的 A321neo，这可以成为对抗其他航司的竞争优势。当然，不是指瑞安航空，但他确实点出了几家他们拥有优势的航司。Brett，你要不要猜猜这些“实力雄厚”的航司都是谁？"
+    },
+    {
+      "id": 73,
+      "start_sec": 636,
+      "speaker": "Brett Snyder",
+      "en": "Just any airline that doesn't matter?",
+      "zh": "就是随便哪家无关紧要的航司吧？"
+    },
+    {
+      "id": 74,
+      "start_sec": 639,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, pretty much. Malin said they have a nice advantage over airlines like Croatia Airlines, Air Montenegro, Bulgaria Air, and an airline that I wasn't sure still existed, but apparently it does, TAROM. The kinds of airlines that you feel really bad for.",
+      "zh": "是啊，差不多。Malin 说他们相对于克罗地亚航空、黑山航空、保加利亚航空，还有一家我都不确定是否还存在的航司——但显然它还在——罗马尼亚航空，都有不错的优势。都是那种让人挺同情的航司。"
+    },
+    {
+      "id": 75,
+      "start_sec": 655,
+      "speaker": "Brett Snyder",
+      "en": "Proud member of SkyTeam, sir. Those are barely airlines. I think most of those are government projects. So that's kind of silly to compare to them.",
+      "zh": "人家可是骄傲的天合联盟成员呢，先生。那些几乎都算不上正经航司，我觉得其中大多数都是政府项目，所以跟他们比挺可笑的。"
+    },
+    {
+      "id": 76,
+      "start_sec": 667,
+      "speaker": "Brett Snyder",
+      "en": "But if you are a European LCC, I mean, this goes back to what I was saying earlier, you know, on the demand side, how many increases can you really push through when, you know, you're trying to live on low fares?",
+      "zh": "但如果你是一家欧洲低成本航司，我是说，这又回到我之前说的需求端问题：当你试图靠低票价生存时，你到底能把票价涨多少呢？"
+    },
+    {
+      "id": 77,
+      "start_sec": 682,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, it's a good question. Malin's going theory, which is of course self-serving, is that cost-conscious Europeans are going to stay close to home this summer, spooked by high prices for long-haul trips. And then don't forget that the United States is a little bit scary now for certain segments of Europeans who may not want to visit.",
+      "zh": "是啊，这是个好问题。Malin 目前的理论——当然是站在他自己立场的——是注重成本的欧洲人今年夏天会待在离家近的地方，因为长途旅行的高价把他们吓到了。而且别忘了，现在美国对某些欧洲人群来说有点让人害怕，他们可能不太想去旅游。"
+    },
+    {
+      "id": 78,
+      "start_sec": 706,
+      "speaker": "Brett Snyder",
+      "en": "Ryanair is crazy hedged for the next year. And Wizz hedges too, right?",
+      "zh": "瑞安航空未来一年的燃油对冲做得非常疯狂。威兹航空也做对冲，对吧？"
+    },
+    {
+      "id": 79,
+      "start_sec": 711,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, not quite for the next year, but certainly for the next six months or so. Wizz, according to Malin, is 72% hedged from April 1st to June 30th, and then 61% hedged for July 1st to September 30th. They're also hedged on the crack spread, which is a big deal.",
+      "zh": "对，还没到未来一年那么长，但未来六个月左右肯定有。据 Malin 说，威兹航空在 4 月 1 日至 6 月 30 日期间的对冲比例为 72%，7 月 1 日至 9 月 30 日期间为 61%。他们还对裂解价差做了对冲，这非常关键。"
+    },
+    {
+      "id": 80,
+      "start_sec": 732,
+      "speaker": "Brian Sumers",
+      "en": "So, of course, if things normalize before fall, Wizz is going to be okay. But I'll remind you guys that nobody has any idea what's going to happen, and it's not like you can get easy hedges right now for the fall and beyond.",
+      "zh": "所以，如果秋天之前一切恢复正常，威兹航空当然不会有事。但我要提醒大家，没人知道接下来会发生什么，而且现在想为秋天及以后轻松买到对冲合约也没那么容易。"
+    },
+    {
+      "id": 81,
+      "start_sec": 749,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, even if you do get a hedge, and not to get into like the type of hedges that we're doing here, maybe it's a collar, whatever it is, but the point is, you may have a hedge, but they may not have the oil to deliver to you if there's an actual shortage. So we still have a bigger issue that could be coming down the pike, but still, it sounds like things aren't that bad for Wizz relatively.",
+      "zh": "是啊，就算你真的拿到了对冲合约——先不深究具体是哪种对冲，比如领口期权之类的——关键在于，你手里可能有对冲合约，但如果真的出现石油短缺，对方可能根本没有油交割给你。所以我们未来可能还面临更大的问题，不过即便如此，听起来威兹航空的处境相对来说还不算太糟。"
+    },
+    {
+      "id": 82,
+      "start_sec": 774,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, yes and no, Brett. You remember Jon's piano falling metaphor from a few weeks back? Like, I admire how the US carriers say, ah, nothing to see here, but I still don't get the sense that that's the case in the rest of the world.",
+      "zh": "嗯，对也不全对，Brett。你还记得几周前 Jon 说的那个“钢琴砸下来”的比喻吗？我很佩服美国航司能淡定地说“这没什么大不了的”，但我总觉得世界其他地方的情况并非如此。"
+    },
+    {
+      "id": 83,
+      "start_sec": 791,
+      "speaker": "Brian Sumers",
+      "en": "Malin is the new Chief Commercial Officer at Wizz Air, and he's kind of out there playing whack-a-mole. So he's spending so much time making cuts and thinking about what's going to happen in the future that, you know, maybe it's not the case, but I have a feeling that all executives in this position can lose sight of the long-term priorities while they're dealing with these crises.",
+      "zh": "Malin 是威兹航空新任首席商务官，他现在就像在打地鼠一样疲于应付。他花了太多时间去削减运力、思考未来会发生什么，虽然也许未必如此，但我总觉得处于这种位置的高管在应对这些危机时，很容易忽视长期的优先事项。"
+    },
+    {
+      "id": 84,
+      "start_sec": 816,
+      "speaker": "Brian Sumers",
+      "en": "And as an aside, I'll throw a quarter in the jar here. I think one of the great things that Scott Kirby can do is like two things at once, and I think that's a big reason why he is so good at what he does.",
+      "zh": "顺便提一句，我得往“夸夸罐”里投个硬币了。我觉得 Scott Kirby 最厉害的一点就是能同时兼顾两件事，我认为这也是他如此擅长本职工作的一个重要原因。"
+    },
+    {
+      "id": 85,
+      "start_sec": 829,
+      "speaker": "Brian Sumers",
+      "en": "Ravishankar over at Air New Zealand has a similar problem, right? He's that rare airline executive who understands how to use AI to change the travel experience and then take costs out of the business. It's something that he was brought on to do.",
+      "zh": "新西兰航空的 Ravishankar 也面临类似的问题，对吧？他是那种罕见的懂得如何利用人工智能来改变旅行体验、进而削减企业成本的航司高管，这也是他被聘请来的主要任务。"
+    },
+    {
+      "id": 86,
+      "start_sec": 847,
+      "speaker": "Brian Sumers",
+      "en": "But again, when you have to deal with a fuel crisis like this, and you're trying to cut routes, you're trying to figure out what the future is going to be like, it's hard to focus on any other priority. That's enough for me. Let's take a break, and when we return, Jon is going to tell us the latest on this fuel crisis.",
+      "zh": "但话又说回来，当你必须应对这样的燃油危机，忙着削减航线、琢磨未来会怎样时，很难把精力放在其他任何优先事项上。我这边先说这么多。我们休息一下，回来后 Jon 会给我们讲讲这场燃油危机的最新情况。"
+    },
+    {
+      "id": 87,
+      "start_sec": 868,
+      "speaker": "Brian Sumers",
+      "en": "Jon, I hope you have some good news for airlines like Air New Zealand and Wizz and every other non-US airline that has real concerns right now about how it will cover its costs.",
+      "zh": "Jon，我希望你能给新西兰航空、威兹航空以及所有其他目前正为如何覆盖成本而真正担忧的非美国航司带来一些好消息。"
+    },
+    {
+      "id": 88,
+      "start_sec": 972,
+      "speaker": "Brian Sumers",
+      "en": "And we are back. Let's talk oil and fuel prices and supply. What's the latest, Jon? Let me ask a stupid question. Is there any good news out there?",
+      "zh": "我们回来了。来聊聊油价、燃油价格和供应情况吧。Jon，最新情况如何？我问个傻问题，目前有任何好消息吗？"
+    },
+    {
+      "id": 89,
+      "start_sec": 983,
+      "speaker": "Jon Ostrower",
+      "en": "Well heck yeah, man. There's actually a rocket to send four humans to the moon on the launch pad in Florida right now, so that's pretty awesome.",
+      "zh": "那当然有啊，伙计。佛罗里达的发射台上现在就有一枚准备把四名宇航员送上月球的火箭，这挺酷的。"
+    },
+    {
+      "id": 90,
+      "start_sec": 989,
+      "speaker": "Brett Snyder",
+      "en": "Let's go, Artemis 2. Come on.",
+      "zh": "加油，阿尔忒弥斯2号！冲啊。"
+    },
+    {
+      "id": 91,
+      "start_sec": 992,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, so yeah, leaving the Earth looks pretty awesome right now.",
+      "zh": "是啊，所以说现在离开地球看起来确实挺棒的。"
+    },
+    {
+      "id": 92,
+      "start_sec": 995,
+      "speaker": "Brett Snyder",
+      "en": "That is quite the way to say it.",
+      "zh": "这说法还真是别致。"
+    },
+    {
+      "id": 93,
+      "start_sec": 998,
+      "speaker": "Jon Ostrower",
+      "en": "Look, I've spent the last month studying global jet fuel and the market and all the dynamics around how oil moves and how airplanes get their gas, and whoa boy, we're in a state of epic upheaval.",
+      "zh": "听着，过去一个月我一直在研究全球航油市场，以及石油如何流通、飞机如何加油的整套运作机制，天哪，我们正处于一场史无前例的剧烈动荡之中。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1014,
+      "speaker": "Jon Ostrower",
+      "en": "I think it's really important—we may actually have ended up doing this episode backwards, but it's okay—but I want to pause for a moment to bring our listeners up to speed on how all this works.",
+      "zh": "我觉得这非常重要——我们这期节目可能把顺序搞反了，不过没关系——我想先暂停一下，带听众朋友们快速了解一下这一切究竟是如何运作的。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1024,
+      "speaker": "Brett Snyder",
+      "en": "Ladies and gentlemen, class is in session. Professor Ostrower has arrived.",
+      "zh": "女士们先生们，现在开始上课。Ostrower 教授驾到了。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1031,
+      "speaker": "Jon Ostrower",
+      "en": "I promise, I promise to keep it interesting. Okay, one barrel of crude cannot create one barrel of jet fuel. Each 42-gallon barrel only produces about three to four gallons of jet fuel.",
+      "zh": "我保证，我保证讲得有趣点。好，一桶原油并不能提炼出一桶航油。每桶42加仑的原油只能生产出大约3到4加仑的航油。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1045,
+      "speaker": "Jon Ostrower",
+      "en": "It's also known as a middle distillate, along with diesel fuel that comes out of the refining process.",
+      "zh": "它和炼油过程中产出的柴油一样，也被称为中间馏分油。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1051,
+      "speaker": "Jon Ostrower",
+      "en": "So yeah, big picture, jet fuel is significantly more expensive than crude oil because of the specialty refining and the storage, but also—and I found this really, really interesting—gasoline demand globally for cars has effectively peaked, as China in particular has adopted electric vehicles.",
+      "zh": "所以从宏观上看，由于需要特殊炼化和储存，航油比原油贵得多；而且——我发现这一点非常非常有趣——随着中国等国家大力普及电动汽车，全球汽车汽油需求实际上已经见顶。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1070,
+      "speaker": "Jon Ostrower",
+      "en": "So you've got jet fuel riding on the back of a declining need, as aviation's need for fuel continues to grow at about 4% per year, give or take.",
+      "zh": "因此，航油需求是在汽油需求下滑的背景下出现的，而航空业对燃油的需求仍在以每年大约4%的速度增长。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1079,
+      "speaker": "Jon Ostrower",
+      "en": "But also because volumes of gasoline are just net higher, even with demand falling, jet fuel has to command a higher price to justify getting itself into a tanker. So that's really the open market for you.",
+      "zh": "此外，即便汽油需求在下降，其总产量依然远高于航油，因此航油必须卖出更高的价格，才划算装进油轮运出去。这就是公开市场的真实运作逻辑。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1091,
+      "speaker": "Jon Ostrower",
+      "en": "But look, Brian talked earlier about the crack spread. According to IATA, as of March 27th, Brent crude was selling for $113.75. But the crack spread was $81.44 above that, so effectively $195 a barrel for jet fuel on average.",
+      "zh": "不过，Brian 刚才提到了裂解价差。根据国际航协的数据，截至3月27日，布伦特原油售价为每桶113.75美元，但裂解价差在此基础上高出了81.44美元，也就是说航油的平均价格实际上达到了每桶195美元。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1109,
+      "speaker": "Jon Ostrower",
+      "en": "And in Asia and Oceania, that's about $208. That's Ravishankar's higher price.",
+      "zh": "而在亚洲和大洋洲，这个价格大约是208美元。这就是 Ravishankar 面临的更高成本。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1117,
+      "speaker": "Brian Sumers",
+      "en": "Or apparently 217 there in New Zealand.",
+      "zh": "或者在新西兰那边显然已经到了217美元。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1120,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, right? And that's just the average, right? There's a whole bunch of things that go into that. So the crack spread is effectively taking into account shipping costs, storage costs, refining costs, that's in a normal market. Well, when the Strait of Hormuz closes, everything spikes.",
+      "zh": "是啊，对吧？而且那还只是平均值。里面包含了很多因素。裂解价差实际上计入了运输成本、储存成本和炼油成本，这还是在正常市场下的情况。而一旦霍尔木兹海峡关闭，所有成本都会飙升。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1135,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, globally, last year, the world refined about 7.9 to 8.6 million barrels per day of jet fuel. February was the low, July was the high, as you'd expect. But for the sake of context, US airlines consumed about 14 to 15% of that last year.",
+      "zh": "好，去年全球每天大约炼制790万到860万桶航油。不出所料，2月是低谷，7月是高峰。为了方便大家理解，去年美国航司消耗了其中大约14%到15%的航油。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1153,
+      "speaker": "Jon Ostrower",
+      "en": "Fun fact: one full A321neo, 207 barrels of jet fuel. And one full 787-9, 795 barrels of jet fuel.",
+      "zh": "说个冷知识：一架加满油的 A321neo 需要207桶航油，而一架加满油的 787-9 则需要795桶航油。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1163,
+      "speaker": "Jon Ostrower",
+      "en": "So yeah, since the strait closed on February 28th to any kind of regular traffic, effectively cutting off 20 million barrels of oil products to the world, the hose of distribution in the supply chain—chain hose, mixed metaphor, sorry—has been crimped.",
+      "zh": "所以，自2月28日海峡对所有常规航运关闭以来，实际上切断了全球2000万桶石油产品的供应，供应链中的分销水管——抱歉，链条和水管混用比喻了——被彻底捏住了。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1180,
+      "speaker": "Jon Ostrower",
+      "en": "And so effectively what that means is that airplanes that are being fueled in Europe and Australia and Asia, fueled from Middle Eastern derived jet fuel, came out of the ground and left the Middle East before the conflict even started.",
+      "zh": "这意味着，如今在欧洲、澳大利亚和亚洲加注源自中东航油的飞机，它们所用的油甚至是在冲突爆发前就已经开采并运出中东的。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1198,
+      "speaker": "Jon Ostrower",
+      "en": "That means that a gigantic air bubble has been built up in this hose. I did a deep dive on this last week for The Air Current, and the last jet fuel tanker to pass the strait, which left Kuwait, arrives in Malta on April the 9th.",
+      "zh": "这意味着这根输送管里已经积聚了一个巨大的气泡。我上周为 The Air Current 对此进行了深入调查，最后一艘离开科威特通过海峡的航油油轮将于4月9日抵达马耳他。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1213,
+      "speaker": "Jon Ostrower",
+      "en": "The last tanker of jet fuel for the UK arrives on April the 2nd. Remember what I said about Wile E. Coyote-ing this thing? This industry outside of the US has been off the cliff for a few weeks, and April is when airlines start looking down.",
+      "zh": "最后一艘运往英国的航油油轮将于4月2日抵达。还记得我之前说的“歪心狼式悬空”吗？美国以外的航空业其实已经冲出悬崖好几周了，而到了4月，航司们就要开始往下看了。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1228,
+      "speaker": "Brian Sumers",
+      "en": "What about Saudi Arabia, Jon? Has it shifted capacity to its pipeline?",
+      "zh": "那沙特阿拉伯呢，Jon？他们把运力转移到输油管道上了吗？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1233,
+      "speaker": "Jon Ostrower",
+      "en": "This is actually really important, a good question. There's an East-West pipeline that runs to the Red Sea, Port of Yanbu on the opposite side of the country, so totally bypassing the need to travel through the strait.",
+      "zh": "这其实非常重要，是个好问题。沙特有一条东西向输油管道通往红海，即位于国家另一侧的延布港，从而完全绕开了通过海峡的需要。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1245,
+      "speaker": "Jon Ostrower",
+      "en": "The pipeline right now is at full capacity, running at 7 million barrels a day. However, and this is a very important however, those pipelines carry only crude, not refined jet fuel.",
+      "zh": "该管道目前正满负荷运转，每天输送700万桶。然而——这是一个非常关键的“然而”——这些管道只输送原油，不输送精炼航油。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1259,
+      "speaker": "Jon Ostrower",
+      "en": "So they have to get to their destination and go through the refining process, which may be limited by local refining capacity. And oh, by the way, the journeys of those tankers going through the Red Sea have to make a weeks-long trip to Europe, Asia, and elsewhere.",
+      "zh": "因此原油必须运抵目的地后再进行炼油加工，而这可能会受到当地炼油产能的限制。哦对了，那些经过红海的油轮还得花上好几周时间才能抵达欧洲、亚洲及其他地区。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1273,
+      "speaker": "Brett Snyder",
+      "en": "And then there's Australia and New Zealand, which I assume is using sheep to transport the oil.",
+      "zh": "还有澳大利亚和新西兰，我猜他们是用绵羊来运输石油的吧。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1279,
+      "speaker": "Brian Sumers",
+      "en": "You really like a bit, Brett.",
+      "zh": "你可真爱抖包袱，Brett。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1281,
+      "speaker": "Brett Snyder",
+      "en": "Shows cultural awareness, man. They love their sheep over there.",
+      "zh": "这叫有文化意识，老兄。那边的人可喜欢他们的绵羊了。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1284,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah. We operate mostly on stereotypes and Biscoff. Thank you very much. That's good.",
+      "zh": "是啊。我们主要靠刻板印象和焦糖饼干过活。非常感谢，这梗不错。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1290,
+      "speaker": "Brett Snyder",
+      "en": "Stroopwafels! Keep it consistent.",
+      "zh": "是荷式焦糖华夫饼！前后要一致啊。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1292,
+      "speaker": "Jon Ostrower",
+      "en": "Stroopwafels, sorry, sorry, sorry. Okay. Yeah, New Zealand is at the end of a long chain on the energy supply, and Australia is going to be joining them as the poster children for probably the first-world energy crisis.",
+      "zh": "荷式焦糖华夫饼，抱歉抱歉。好吧，新西兰处于能源供应链的末端，而澳大利亚也将和他们一起，成为这场发达国家能源危机的典型代表。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1306,
+      "speaker": "Jon Ostrower",
+      "en": "A lot of that jet fuel coming into Australia comes from Asia. So Australia imports 85% of its jet fuel, and 92% of that comes from five international sources: China, South Korea, Taiwan, Malaysia, and Singapore.",
+      "zh": "运往澳大利亚的航油很大一部分来自亚洲。澳大利亚85%的航油依赖进口，其中92%来自五个国际来源：中国、韩国、台湾、马来西亚和新加坡。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1321,
+      "speaker": "Jon Ostrower",
+      "en": "And you guys want to guess where they get their crude from?",
+      "zh": "你们想猜猜这些地方的原油是从哪儿来的吗？"
+    },
+    {
+      "id": 123,
+      "start_sec": 1324,
+      "speaker": "Brett Snyder",
+      "en": "Ooh, ooh, ooh, I bet I know. Is it the Strait of Hormuz?",
+      "zh": "哦哦哦，我敢说我知道。是霍尔木兹海峡吗？"
+    },
+    {
+      "id": 124,
+      "start_sec": 1328,
+      "speaker": "Jon Ostrower",
+      "en": "Yep, it is. But it's really interesting. I hit on this sort of the open market dynamics earlier, and Chris Bowen, who's actually the Climate and Energy Minister in Australia, captured this dynamic really beautifully.",
+      "zh": "没错，就是那儿。但这真的很有意思。我前面提到了公开市场的动态，而澳大利亚气候与能源部长 Chris Bowen 对这一动态的概括非常到位。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1339,
+      "speaker": "Jon Ostrower",
+      "en": "By the way, if you want a model of good governance and open government, Australia is fantastic. They post transcripts of every single press conference and interview the minister does, and defined by topic and searchability. It's amazing. Every country should follow suit. But I digress.",
+      "zh": "顺便说一句，如果你想找一个良政和政务公开的典范，澳大利亚做得太棒了。他们会公布部长每一场新闻发布会和采访的文字实录，还按主题分类并支持检索。简直太赞了，每个国家都该效仿。不过我扯远了。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1356,
+      "speaker": "Jon Ostrower",
+      "en": "Bowen was asked about sort of what the dynamic is being so far away from where the crude that's imported and the jet fuel is coming from. That's Asia, of course, here, right? The government's actually stepping in to use export financing to buy fuel.",
+      "zh": "Bowen 被问及，由于距离进口原油和航油的来源地——也就是亚洲——如此遥远，会面临怎样的市场动态。实际上，澳大利亚政府正在介入，利用出口融资来购买燃料。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1370,
+      "speaker": "Jon Ostrower",
+      "en": "And he really captured this beautifully, but I think this is going to be something that's going to persist globally. He says, quote, 'If you've got cargo in Korea, and it's $25 million more expensive than it was a couple of weeks ago, which is the case,'",
+      "zh": "他对此描述得非常精准，而且我认为这种情况将在全球范围内持续下去。他原话是这么说的：“如果你在韩国有一批货，而且比几周前贵了2500万美元——事实确实如此，”"
+    },
+    {
+      "id": 128,
+      "start_sec": 1383,
+      "speaker": "Jon Ostrower",
+      "en": "'and you're an oil company and you're looking at the oil price and saying, well, we can buy that now, but it'll take a while to get to Australia. By the time it gets here, this war might have ended, and the oil price might have fallen, and we're exposed.'",
+      "zh": "“而你是一家石油公司，看着油价会想：好吧，我们现在可以买下来，但运到澳大利亚需要一段时间。等运到这儿的时候，这场战争可能已经结束了，油价可能也跌了，那我们就面临风险敞口了。”"
+    },
+    {
+      "id": 129,
+      "start_sec": 1397,
+      "speaker": "Jon Ostrower",
+      "en": "'And if you do that multiple times, you're exposed to hundreds of millions of dollars of risk.' This is really fascinating. They're stepping in to buy and finance the arrivals so there is less price volatility.",
+      "zh": "“如果你多次这么操作，就面临数亿美元的风险。”这真的很有意思。政府正在介入购买并为到港货物提供融资，以减少价格波动。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1410,
+      "speaker": "Jon Ostrower",
+      "en": "Like, Australia has more jet fuel now than it did before this crisis started, but the problem is demand for fuel in the country, particularly for gasoline and diesel, has jumped about 100% as people have worried about the supply.",
+      "zh": "比如，澳大利亚现在的航油储备比危机开始前还要多，但问题在于国内对燃料的需求——尤其是汽油和柴油——因为人们担心供应短缺而激增了约100%。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1425,
+      "speaker": "Brett Snyder",
+      "en": "Let me make sure I understand this. You're saying because of the chance like the war might end and oil will go down, they're just—they don't want to send it? They're just waiting?",
+      "zh": "让我确认一下我理解得对不对。你的意思是，因为战争有可能结束、油价会下跌，所以他们就不想发货了？他们只是在观望？"
+    },
+    {
+      "id": 132,
+      "start_sec": 1434,
+      "speaker": "Jon Ostrower",
+      "en": "What he's getting at is the idea that there is a risk that the price may fall by the time it gets to Australia. In that case, they will have missed an opportunity to send it somewhere else for a much higher price.",
+      "zh": "他的意思是，存在这样一种风险：等油运到澳大利亚时价格可能已经跌了。那样的话，他们就错失了以更高价格把油卖到其他地方的机会。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1448,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, yeah.",
+      "zh": "对，对。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1449,
+      "speaker": "Jon Ostrower",
+      "en": "That's—this is the whole open market demand, right? This is oil trading at a geopolitical level.",
+      "zh": "这就是整个公开市场的需求逻辑，对吧？这就是地缘政治层面的石油贸易。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1454,
+      "speaker": "Brett Snyder",
+      "en": "Right, so that's the point. They don't want to send it. Why send it that far when it might have lost a bunch of value on the way or something.",
+      "zh": "没错，这就是关键所在。他们不想发货。既然在半路上就可能大幅贬值，干嘛还要运那么远呢。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1463,
+      "speaker": "Jon Ostrower",
+      "en": "Exactly. And those who can pay for it will pay for it, and countries that can afford it will do so. So, you know, again, if you're a Pakistan or an Indonesia or the Philippines, it's a very different dynamic.",
+      "zh": "完全正确。出得起钱的人就会买单，负担得起的国家就会这么做。所以，如果你是巴基斯坦、印度尼西亚或菲律宾，情况就完全不一样了。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1477,
+      "speaker": "Brian Sumers",
+      "en": "Jon, let's jump to the other side of the world now. Does Europe have it any better?",
+      "zh": "Jon，我们现在把目光转向世界的另一端。欧洲的情况会好一些吗？"
+    },
+    {
+      "id": 138,
+      "start_sec": 1482,
+      "speaker": "Jon Ostrower",
+      "en": "Oh god, no. No, no. In fact, it actually may be worse. There are structural issues within Europe that were in place before this crisis began that made this really, really, really vulnerable.",
+      "zh": "天哪，没有。绝对没有。事实上，情况可能更糟。欧洲内部在这次危机爆发前就存在结构性问题，这使得它变得非常、非常、非常脆弱。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1494,
+      "speaker": "Jon Ostrower",
+      "en": "First, European refining capacity has been dropping steadily in recent years. Europe took about 400,000 barrels a day of refining capacity out of operation last year. That was a function of dropping demand, more competition, more stringent environmental regulations that made them really economically unviable.",
+      "zh": "首先，欧洲的炼油产能近年来一直在稳步下降。去年欧洲关停了约每天40万桶的炼油产能。这是需求下降、竞争加剧以及更严格的环境法规共同作用的结果，这些因素让炼油厂在经济上变得无利可图。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1512,
+      "speaker": "Jon Ostrower",
+      "en": "And then on top of that, you add sanctions...",
+      "zh": "而在那之上，又叠加了制裁……"
+    },
+    {
+      "id": 141,
+      "start_sec": 1517,
+      "speaker": "Jon Ostrower",
+      "en": "Deliberately designed to cut off Russian oil and gas from getting into the EU. That was a very, very deliberate attempt to deny Russia a funding source for their war in Ukraine.",
+      "zh": "这些制裁蓄意旨在切断俄罗斯石油和天然气进入欧盟的渠道。那是一次非常、非常刻意的尝试，旨在切断俄罗斯在乌克兰战争中的资金来源。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1528,
+      "speaker": "Jon Ostrower",
+      "en": "The latest round of sanctions also bars European countries from buying jet fuel refined from India. That crude came from Russia. So they were cutting off the secondary benefit, effectively circumventing a direct transaction.",
+      "zh": "最新一轮制裁还禁止欧洲国家购买从印度炼制的航空煤油。那些原油来自俄罗斯。因此，他们是在切断这种次级收益，从而有效堵住绕开直接交易的漏洞。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1546,
+      "speaker": "Jon Ostrower",
+      "en": "Actually, interestingly enough, IATA warned about this last November. It was actually really a rather prescient document.",
+      "zh": "实际上，有趣的是，国际航协（IATA）去年11月就对此发出过警告。那确实是一份非常有先见之明的文件。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1551,
+      "speaker": "Jon Ostrower",
+      "en": "They wrote, quote, 'The growing reliance on imports combined with uneven infrastructure development underscores the risk of localized shortages and price volatility, particularly if geopolitical shocks or sanctions constrain global jet fuel availability further.'",
+      "zh": "他们写道，引用原文：“对进口的日益依赖加上基础设施发展不均衡，凸显了局部短缺和价格波动的风险，尤其是在地缘政治冲击或制裁进一步限制全球航空煤油供应的情况下。”"
+    },
+    {
+      "id": 145,
+      "start_sec": 1566,
+      "speaker": "Jon Ostrower",
+      "en": "Europe relies on the Middle East for half of its jet fuel imports, according to data from Kpler and Vortexa, half, guys.",
+      "zh": "根据 Kpler 和 Vortexa 的数据，欧洲有一半的航空煤油进口依赖中东，整整一半啊，伙计们。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1575,
+      "speaker": "Jon Ostrower",
+      "en": "And IATA really hit the nail on the head. They said, quote, 'Jet fuel scarcity in Europe is largely reliant on commercial inventories that typically amount to just over one month of demand.' April is going to be an unprecedented month for this industry, guys. I just, buckle up.",
+      "zh": "国际航协真的说到了点子上。他们表示，引用原文：“欧洲航空煤油的稀缺性很大程度上取决于商业库存，而这些库存通常仅够维持一个多月的需求。”伙计们，4月对这个行业来说将是前所未有的一个月。我只能说，系好安全带吧。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1592,
+      "speaker": "Brian Sumers",
+      "en": "Professor Ostrower, thank you for that lesson. I don't know what we would do without you here on The Air Show. We'd probably have a lot more episodes about Detroit and Spirit.",
+      "zh": "Ostrower 教授，感谢你的这一课。我真不知道《The Air Show》没有你该怎么办。我们大概会多出很多关于底特律和精神航空的节目吧。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1605,
+      "speaker": "Brett Snyder",
+      "en": "Ooh, do we have time?",
+      "zh": "噢，我们还有时间吗？"
+    },
+    {
+      "id": 149,
+      "start_sec": 1609,
+      "speaker": "Brian Sumers",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1621,
+      "speaker": "Brian Sumers",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作和剪辑。我们的主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    }
+  ]
+}
