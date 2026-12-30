@@ -1,0 +1,2071 @@
+{
+  "schema_version": "3.0",
+  "show_id": "sinica",
+  "guid": "gid://art19-episode-locator/V0/q445ROqMJg3RV2D_j1uSB3JtBEe6habEE97JAU-qXnk",
+  "title": "Documentarian Hao Wu on “TikTok Never Dies”: The Ban, the Court, and America’s China Panic",
+  "pub_date": "2026-12-29T16:00:00Z",
+  "duration_sec": 3330,
+  "audio_url": "https://rss.art19.com/episodes/49367444-2f2a-4eab-97b1-71fee03815eb.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+  "summary_zh": "本期节目中，Kaiser Kuo 与纪录片导演吴皓围绕其新片《TikTok Never Dies》展开深度对话。影片追踪了起诉美国政府禁令并上诉至最高法院的三位 TikTok 创作者，最终最高法院以 9 比 0 判其败诉，而该应用却在特朗普推动的合资分拆交易下得以存续。吴皓认为，这本质上是一部关于美国的电影，聚焦言论自由、创作者生计与国家安全之间的深层张力，而非单纯的中国科技故事。双方探讨了字节跳动在片中的缺席、国安派“有上膛的枪却无确凿罪证”的指控逻辑、“得克萨斯计划”与最终合资方案的异同，以及“TikTok 难民”涌入小红书所折射出的年轻一代心态。二人还将 TikTok 风波与气球事件、黄仁勋涉出口管制调查并置，剖析贯穿美国三届政府的“对华道德恐慌”与国会听证的表演政治，并强调美国不应因对等报复而背离自身的言论自由原则。",
+  "key_takeaways_zh": [
+    "《TikTok Never Dies》以美国创作者视角切入，折射出社交媒体已从单纯的网红经济演变为国内政治与地缘博弈争夺话语权的核心战场。",
+    "美国国安界对 TikTok 的指控始终停留在“上膛的枪”式的潜在风险假设上，缺乏“冒烟的枪”级别的实证，凸显国家安全逻辑与宪法第一修正案的持久冲突。",
+    "最终落地的 TikTok 美国合资剥离方案在数据托管与运营架构上酷似早年的“得克萨斯计划”，核心差异仅在于纸面所有权向美国资本转移。",
+    "美国年轻用户涌入小红书自称“TikTok 难民”及随后的“Chinamaxxing”热潮，表明年轻一代并不买账华盛顿的对华鹰派叙事，且对政府禁令采取戏谑反抗姿态。",
+    "吴皓与 Kaiser Kuo 均认为，面对中国封禁美国平台，“对等报复”虽在商业逻辑上成立，但美国更应坚守自身言论自由原则，而非在审查问题上向中国看齐。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 299,
+      "title_zh": "从直播经济到最高法院博弈",
+      "summary_zh": "吴皓回顾创作初衷，指出自己早年通过《虚你人生》（People's Republic of Desire）观察中国直播网红经济，并长期关注唯一在全球破圈的中国应用 TikTok。2024 年创作者与平台联手起诉美国政府后，他敏锐捕捉到最高法院诉讼背后的戏剧张力，却未料故事最终从法律交锋演变为中美贸易战与特朗普介入的政治大戏。",
+      "quote_en": "Little did I know that story moved beyond the legal arguments into the political realm, especially with Trump's involvement, and how the US-China trade war played into TikTok's fate in America."
+    },
+    {
+      "start_sec": 905,
+      "title_zh": "字节跳动缺席与淡化中国背景",
+      "summary_zh": "尽管 TikTok 招募并资助了原告创作者，字节跳动与 TikTok 美国团队却在诉讼与谈判期间一再拖延采访，直至成片定剪才松口，吴皓为维护编辑独立性选择拒绝。同时，由于中国舆论环境难以找到愿出镜的受访者，加之已有同类作品讲述公司起源，他刻意淡化张一鸣与抖音背景，转而聚焦美国本土的宪政与言论之争。",
+      "quote_en": "I don't want audiences to feel like ByteDance and TikTok, by agreeing to be part of the film, somehow they influenced my editorial judgment."
+    },
+    {
+      "start_sec": 1505,
+      "title_zh": "创作者生计、言论自由与幻灭感",
+      "summary_zh": "吴皓指出 TikTok 之争涉及三层利害：年营收逾百万美元的小微创作者生计、宪法第一修正案确立的言论自由原则，以及数字时代政治话语权的控制权。反特朗普的烘焙博主 Chloe 在最高法院 9 比 0 败诉后深感幻灭，意识到普通人的故事在最高法与地缘交易面前微不足道，只能退回日常内容创作。",
+      "quote_en": "How can we shut down an application just because there are certain speeches you don't like, or even if you have certain valid national security suspicions about the app?"
+    },
+    {
+      "start_sec": 1961,
+      "title_zh": "国安指控：上膛之枪却无实证",
+      "summary_zh": "采访过 Raja Krishnamoorthi、James Lewis 及 Alan Rozenshtein 等安全与法律人士后，吴皓发现“屁股决定脑袋”的规律：具备政府与执法背景者因见过大量网络间谍案，普遍认同中国潜在威胁论。但 Kaiser Kuo 与吴皓均指出，美国政府始终拿不出“冒烟的枪”式的确凿违规证据，仅以“上膛的枪”式的最坏假设推动禁令。",
+      "quote_en": "In the film, even the reporters said that there's never been any smoking gun, just a loaded gun. But I guess it comes back to this tension between national security worries and civil liberty, right?"
+    },
+    {
+      "start_sec": 2164,
+      "title_zh": "合资方案与“得克萨斯计划”",
+      "summary_zh": "2026 年 1 月落地的 TikTok 美国合资交易由 Oracle、Silver Lake 及阿联酋基金 MGX 主导，字节跳动持股略低于 20%，美国数据托管于 Oracle 服务器。吴皓指出，该方案在运营层面与字节早年提出的“得克萨斯计划”高度相似，区别仅在于纸面所有权变更，使美国政府得以宣称可对本土所有者追责。",
+      "quote_en": "In the end, the cynical view is that the deal is very similar to Project Texas, with the only difference being an ownership change on paper."
+    },
+    {
+      "start_sec": 2306,
+      "title_zh": "TikTok难民与小红书热潮",
+      "summary_zh": "2025 年 1 月禁令生效前夕，数十万美国用户涌入小红书并自称“TikTok 难民”，与中国网民幽默互动。吴皓认为此举本质上是美国年轻人向政府抗议的政治姿态，并与随后的 DeepSeek、IShowSpeed 访华及“Chinamaxxing”热潮共同表明，年轻一代并不买账华盛顿的对华安全恐慌叙事。",
+      "quote_en": "It became really obvious that people on TikTok, they don't buy into any of the national security or China hawk hysteria, right?"
+    },
+    {
+      "start_sec": 2526,
+      "title_zh": "气球事件、周受资与黄仁勋风波",
+      "summary_zh": "Kaiser Kuo 将 2023 年气球事件、TikTok CEO 周受资国会听证与近期黄仁勋涉出口管制风波并置，指出三者共享同一套由匿名官员、涉密简报与“中国必将作恶”先验假设构成的“对华道德恐慌”。吴皓借用受访者的话将国会听证斥为“歌舞伎”式表演政治，批评政客热衷作秀而无意探寻公开透明的事实证据。",
+      "quote_en": "During the filming of TikTok Never Dies, one person told me, 'All these congressional hearings, they're just kabukis.' They're just doing an act."
+    },
+    {
+      "start_sec": 2827,
+      "title_zh": "驳斥对等报复与坚守言论原则",
+      "summary_zh": "针对“中国封禁美国平台，故美国应封禁 TikTok”的对等论调，吴皓承认其在纯逻辑层面成立，但强调《TikTok Never Dies》真正叩问的是美国究竟要坚守何种立国原则。Kaiser Kuo 与吴皓达成共识：不应以商业上的“以牙还牙”为由在言论管控上向中国看齐，而应捍卫美国民众的表达自由。",
+      "quote_en": "That kind of principled stance probably is far more important than some commercial reciprocal arrangement, whether we want to play tit-for-tat with China."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "moral panic",
+      "meaning_zh": "道德恐慌",
+      "note_zh": "社会学与政治传播高频词，指公众与精英针对某一被视为威胁核心价值或安全的对象产生过度、非理性的集体焦虑，节目中用以形容美国跨党派对华恐慌。",
+      "start_sec": 265
+    },
+    {
+      "term": "ahead of the curve",
+      "meaning_zh": "领先于时代潮流；走在前沿",
+      "note_zh": "商业与科技评论常用习语，比喻在趋势或创新上领先同行，吴皓以此评价中国在网红与直播经济领域领先西方。",
+      "start_sec": 482
+    },
+    {
+      "term": "string someone along",
+      "meaning_zh": "吊着某人；敷衍拖延",
+      "note_zh": "口语习语，指通过不断给出模糊承诺让对方持续等待却无意兑现，Kaiser Kuo 用以分析 TikTok 公关团队拖延采访的策略。",
+      "start_sec": 1050
+    },
+    {
+      "term": "echo chamber",
+      "meaning_zh": "回音室效应；信息茧房",
+      "note_zh": "媒体研究核心术语，指推荐算法导致用户只接触与自身立场一致的信息，节目中提到反特朗普的 Chloe 因此完全不知 TikTok 上存在大批保守派创作者。",
+      "start_sec": 1476
+    },
+    {
+      "term": "smoking gun",
+      "meaning_zh": "确凿罪证；铁证",
+      "note_zh": "源自侦探小说，常与 loaded gun（上膛的枪，喻指潜在威胁）对比使用，本集用以概括美国政府在 TikTok 案中仅有风险假设却拿不出实证的窘境。",
+      "start_sec": 2117
+    },
+    {
+      "term": "kill switch",
+      "meaning_zh": "紧急终止开关；一键关停机制",
+      "note_zh": "科技与监管政策术语，指赋予监管方在发现安全异常时单方面强行关停系统或服务的权限，曾是字节跳动“得克萨斯计划”中的核心让步条款。",
+      "start_sec": 2226
+    },
+    {
+      "term": "kabuki",
+      "meaning_zh": "程式化作秀；演戏（原指日本歌舞伎）",
+      "note_zh": "在美国华盛顿政治语境（如 kabuki theater）中常作贬义，指政客在听证会或谈判中按固定剧本高调表态、博取镜头，而非真正探寻真相。",
+      "start_sec": 2703
+    },
+    {
+      "term": "tit-for-tat",
+      "meaning_zh": "以牙还牙；对等报复",
+      "note_zh": "国际关系与博弈论常用短语，指一方针对另一方的行为采取同等力度的反制，吴皓以此质疑基于商业对等原则封禁 TikTok 的合理性。",
+      "start_sec": 2883
+    }
+  ],
+  "references": [
+    {
+      "title": "People's Republic of Desire（《虚你人生》）",
+      "creator": "Hao Wu",
+      "category": "media",
+      "note_zh": "吴皓 2018 年获西南偏南电影节纪录片评审团大奖的作品，节目中多次将其与新片对比，剖析中国直播网红经济如何演变为全球创作者生态。",
+      "start_sec": 125,
+      "links": []
+    },
+    {
+      "title": "76 Days（《76天》）",
+      "creator": "Hao Wu",
+      "category": "media",
+      "note_zh": "吴皓记录武汉封城期间医院一线的获奖纪录片，开场介绍其导演履历时提及。",
+      "start_sec": 142,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/76_Days"
+        }
+      ]
+    },
+    {
+      "title": "Admissions Granted",
+      "creator": "Hao Wu",
+      "category": "media",
+      "note_zh": "吴皓此前执导的哈佛大学平权案纪录片，正是拍摄该最高法院诉讼的经验促使他敏锐发掘了 TikTok 案的叙事潜力。",
+      "start_sec": 152,
+      "links": []
+    },
+    {
+      "title": "TikTok Never Dies",
+      "creator": "Hao Wu",
+      "category": "media",
+      "note_zh": "本期核心讨论对象，吴皓执导的纪录片，追踪三位 TikTok 创作者将美国禁令诉至最高法院并见证平台最终存续的全过程。",
+      "start_sec": 162,
+      "links": []
+    },
+    {
+      "title": "TikTok, Boom.",
+      "creator": "Shalini Kantayya",
+      "category": "media",
+      "note_zh": "2021 年上映的 TikTok 主题纪录片，吴皓表示该片已较为完整地梳理了字节跳动与 TikTok 的中国起源，因此自己的新片选择另辟蹊径。",
+      "start_sec": 1226,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/TikTok,_Boom."
+        }
+      ]
+    },
+    {
+      "title": "Project Texas: The Details of TikTok's Plan to Remain Operational in the United States",
+      "creator": "Matt Perault, Samm Sacks (Lawfare)",
+      "category": "article",
+      "note_zh": "Kaiser Kuo 在对比 TikTok 最终合资方案与早期“得克萨斯计划”时向听众推荐了 Samm Sacks 撰写的相关深度分析文章。",
+      "start_sec": 2183,
+      "links": []
+    },
+    {
+      "title": "All in My Family（《我们一家人》）",
+      "creator": "Hao Wu",
+      "category": "media",
+      "note_zh": "吴皓执导的 Netflix 纪录短片，他在节目尾声透露正将其改编为自己的首部剧情长片，以讲述更多亚裔美国人与移民故事。",
+      "start_sec": 2966,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/All_in_My_Family"
+        }
+      ]
+    },
+    {
+      "title": "To Change China: Western Advisers in China（《改变中国》）",
+      "creator": "Jonathan Spence",
+      "category": "book",
+      "note_zh": "吴皓在片尾推荐环节力荐的历史著作，称该书通过西方顾问在华受挫的历程教会自己保持谦卑，认识到庞大体系有其内在逻辑。",
+      "start_sec": 3112,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/372985.To_Change_China"
+        }
+      ]
+    },
+    {
+      "title": "The Book of China: A Persian Merchant's Description of the Ming State for the Ottoman Court",
+      "creator": "ʿAli Akbar Khatayi (ed. and trans. Kaveh Hemmat, John Curry, and Hyunhee Park)",
+      "category": "book",
+      "note_zh": "Kaiser Kuo 在片尾推荐的明代游记译著，认为这位中亚商人在 15 至 16 世纪对明朝国家治理的观察为马可·波罗等经典游记提供了绝佳对照。",
+      "start_sec": 3167,
+      "links": [
+        {
+          "source": "goodreads",
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/252549838-the-book-of-china"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 9,
+      "speaker": "Kaiser Kuo",
+      "en": "Welcome to the Sinica Podcast, a weekly discussion of current affairs in China. In this program, we look at books, ideas, new research, intellectual currents, and cultural trends that can help us better understand what's happening in China's politics, foreign relations, economics, and society.",
+      "zh": "欢迎收听《Sinica Podcast》，这是一档每周探讨中国时事的播客节目。在本节目中，我们关注书籍、思想、最新研究、知识思潮与文化趋势，以帮助大家更好地理解中国政治、外交关系、经济与社会的动态。"
+    },
+    {
+      "id": 2,
+      "start_sec": 24,
+      "speaker": "Kaiser Kuo",
+      "en": "Join me each week for in-depth conversations that shed more light and bring less heat to how we think and talk about China. I'm Kaiser Kuo, coming to you this week from Kingston in New York's lovely Hudson Valley.",
+      "zh": "每周与我一同参与深度对话，为思考和讨论中国带来更多理性与洞察，减少情绪与喧嚣。我是 Kaiser Kuo，本周我在纽约州风景优美的哈德逊河谷金斯顿为您播报。"
+    },
+    {
+      "id": 3,
+      "start_sec": 86,
+      "speaker": "Kaiser Kuo",
+      "en": "I've known the director Hao Wu for more than 20 years now. He's from Chengdu, actually started out as a molecular biologist of all things. He worked for a long stretch in tech in both the U.S. and in China, and somewhere in there began making excellent documentaries.",
+      "zh": "我认识导演吴皓已经二十多年了。他来自成都，说来也巧，最初竟是一名分子生物学家。他在中美两国的科技行业工作了很长一段时间，并在这期间开始拍摄优秀的纪录片。"
+    },
+    {
+      "id": 4,
+      "start_sec": 102,
+      "speaker": "Kaiser Kuo",
+      "en": "In the interest of full disclosure, I am actually in his very first documentary, which was called Beijing or Bust from 2005, I think it was.",
+      "zh": "为了利益相关声明，我其实还参演了他的第一部纪录片，我想那应该是2005年的《Beijing or Bust》。"
+    },
+    {
+      "id": 5,
+      "start_sec": 110,
+      "speaker": "Hao Wu",
+      "en": "Yep.",
+      "zh": "是的。"
+    },
+    {
+      "id": 6,
+      "start_sec": 111,
+      "speaker": "Kaiser Kuo",
+      "en": "And so is my sister Mimi, who's about to arrive here at the Hudson home to spend the holidays with the fam. Anyway, that is about American-born Chinese living in Beijing in the 2000s, as both my sister and I were.",
+      "zh": "我妹妹 Mimi 也在里面，她很快就要到哈德逊河谷的家里和家人一起过节了。总之，那部片子讲述的是2000年代生活在北京的华裔美国人的故事，我和我妹妹当时就是其中一员。"
+    },
+    {
+      "id": 7,
+      "start_sec": 125,
+      "speaker": "Kaiser Kuo",
+      "en": "The films since then are the ones you're likelier to know and that are better to spend your time watching. People's Republic of Desire, his portrait of China's livestreaming stars and the fans who pour their money on them, won the Grand Jury Prize for documentary at South by Southwest in 2018.",
+      "zh": "他之后的几部作品大家可能更熟悉，也更值得花时间去观看。《欲望人民共和国》（People's Republic of Desire）刻画了中国的网络主播以及为他们一掷千金的粉丝，该片在2018年西南偏南电影节上荣获纪录片评审团大奖。"
+    },
+    {
+      "id": 8,
+      "start_sec": 142,
+      "speaker": "Kaiser Kuo",
+      "en": "All in My Family was a Netflix original. 76 Days, which was shot inside Wuhan's hospitals during the lockdown, won a Peabody and an Emmy.",
+      "zh": "《一家人》（All in My Family）是 Netflix 原创纪录片。《76天》（76 Days）在封控期间于武汉的医院内拍摄，斩获了皮博迪奖和艾美奖。"
+    },
+    {
+      "id": 9,
+      "start_sec": 152,
+      "speaker": "Kaiser Kuo",
+      "en": "Admissions Granted followed the affirmative action case at Harvard all the way to the Supreme Court, and Hao and I argued about that one in an Azerbaijani restaurant in Beijing last year.",
+      "zh": "《Admissions Granted》一路追踪了哈佛大学平权法案诉讼直至最高法院，去年我和吴皓还在北京一家阿塞拜疆餐厅里为此争论了一番。"
+    },
+    {
+      "id": 10,
+      "start_sec": 162,
+      "speaker": "Kaiser Kuo",
+      "en": "It was actually during that dinner that he first told me about his new film, which is called TikTok Never Dies. It premiered at Tribeca in June. It's due out in January, so just soon after you listen to this.",
+      "zh": "其实正是那顿晚餐期间，他第一次向我提起了他的新片《TikTok Never Dies》。该片于今年6月在翠贝卡电影节首映，预计1月正式上线，也就是大家听到这期节目后不久。"
+    },
+    {
+      "id": 11,
+      "start_sec": 173,
+      "speaker": "Kaiser Kuo",
+      "en": "It follows three TikTok creators: Chloe Sexton, who bakes cookies in Memphis, Tennessee; Topher Townsend, a rapper and conservative commentator, full-on MAGA dude from Philadelphia, Mississippi; and Steven King, comedian in Buckeye, Arizona.",
+      "zh": "影片追踪了三位 TikTok 创作者：在田纳西州孟菲斯烘焙曲奇的 Chloe Sexton；来自密西西比州费城、不折不扣的“MAGA”派说唱歌手兼保守派评论员 Topher Townsend；以及亚利桑那州巴克艾的喜剧演员 Steven King。"
+    },
+    {
+      "id": 12,
+      "start_sec": 187,
+      "speaker": "Kaiser Kuo",
+      "en": "They were among eight creators who actually together sued the federal government to stop the TikTok ban. They took a First Amendment case, again, all the way to the Supreme Court, and they lost nine to nothing.",
+      "zh": "他们是联手起诉联邦政府以阻止 TikTok 禁令的八位创作者中的三位。他们以第一修正案为由，同样一路打到了最高法院，最终以9比0败诉。"
+    },
+    {
+      "id": 13,
+      "start_sec": 199,
+      "speaker": "Kaiser Kuo",
+      "en": "The app, though, as you all know, survived anyway, saved by the very same president who first tried to kill it.",
+      "zh": "不过，正如大家所知，这款应用最终还是活了下来，而且救下它的正是当年最先试图封杀它的那位总统。"
+    },
+    {
+      "id": 14,
+      "start_sec": 208,
+      "speaker": "Kaiser Kuo",
+      "en": "So Hao has said that it is a film about America and not really about China at all, and I completely agree with him, so I should explain what it's doing on this show.",
+      "zh": "吴皓曾表示，这是一部关于美国的电影，其实跟中国关系不大，我完全同意他的看法，所以我得解释一下为什么要在我们的节目里聊它。"
+    },
+    {
+      "id": 15,
+      "start_sec": 217,
+      "speaker": "Kaiser Kuo",
+      "en": "Some of it is simply that I think it's a terrific film. It's really even-handed. Hao follows the story where it actually went; he never forces it into a frame that he built in advance.",
+      "zh": "部分原因很简单，我觉得这是一部非常棒的电影。它非常客观公正。吴皓顺应着故事的实际走向去拍摄，从不强行把它塞进自己预设的框架里。"
+    },
+    {
+      "id": 16,
+      "start_sec": 226,
+      "speaker": "Kaiser Kuo",
+      "en": "He manages to pack in a ton of real dramatic tension even though we all know the ending, and, you know, the tension builds very naturally just from the story itself.",
+      "zh": "尽管我们都知道结局，他还是成功地在片中注入了大量真实的戏剧张力，而且这种张力完全是从故事本身自然生发出来的。"
+    },
+    {
+      "id": 17,
+      "start_sec": 238,
+      "speaker": "Kaiser Kuo",
+      "en": "It looks and moves very much like the very app that it's about, about TikTok, right? It makes it impossible to stop watching, you know, to continue watching, which is something that I know you all know that feeling of getting into bed and scrolling for another three hours.",
+      "zh": "它的视觉风格和节奏非常像它所讲述的那款应用——也就是 TikTok，对吧？它让人欲罢不能，根本停不下来，我想大家都体会过那种躺上床后又刷了三个小时手机的感觉。"
+    },
+    {
+      "id": 18,
+      "start_sec": 254,
+      "speaker": "Kaiser Kuo",
+      "en": "The bigger reason is that what the film shows us, I think, is really important in this moment. By this moment, I really mean the whole TBT era, the Trump-Biden-Trump era.",
+      "zh": "更重要的原因是，我认为这部电影向我们展示的内容在当下具有极其重要的意义。我所说的当下，指的是整个“TBT时代”，即特朗普—拜登—特朗普时代。"
+    },
+    {
+      "id": 19,
+      "start_sec": 265,
+      "speaker": "Kaiser Kuo",
+      "en": "One thing that has held steady across all three administrations is what I would call, unhesitatingly, a moral panic over China. The TikTok ban was just one episode of it. There was also a certain spy balloon, if you'll recall.",
+      "zh": "在这三届政府中一以贯之的，是我会毫不犹豫地称之为“对中国的道德恐慌”。TikTok 禁令只是其中的一个插曲。如果大家还记得的话，还有那个所谓的“间谍气球”事件。"
+    },
+    {
+      "id": 20,
+      "start_sec": 279,
+      "speaker": "Kaiser Kuo",
+      "en": "And as I record this, Washington is still chewing on the Jensen Huang affair. These are not all the same story, I don't want to flatten them, but Hao spent three years watching one of these episodes really up close from start to finish, and I want to know what he saw.",
+      "zh": "就在我录制这期节目时，华盛顿仍在反复咀嚼黄仁勋事件。这些并不完全是同一回事，我不想把它们混为一谈，但吴皓花了三年时间，从头到尾近距离观察了其中一件事，我想知道他看到了什么。"
+    },
+    {
+      "id": 21,
+      "start_sec": 293,
+      "speaker": "Kaiser Kuo",
+      "en": "So Hao joins me right here in Kingston. Hao Wu, welcome to Sinica.",
+      "zh": "今天吴皓就来到金斯顿和我一起录制节目。吴皓，欢迎来到《Sinica》。"
+    },
+    {
+      "id": 22,
+      "start_sec": 297,
+      "speaker": "Hao Wu",
+      "en": "Thank you, Kaiser, for having me.",
+      "zh": "谢谢 Kaiser 的邀请。"
+    },
+    {
+      "id": 23,
+      "start_sec": 299,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, let's start with how the film began. Take me back to the point where you decided that there was a film in the TikTok fight. Where did the story stand when you started doing this, and what did you think you were setting out to make?",
+      "zh": "好，那我们就从这部电影的缘起聊起吧。带我回到你决定把 TikTok 之争拍成电影的那一刻。当你开始着手拍摄时，故事发展到了什么阶段？你当时觉得自己要拍一部什么样的片子？"
+    },
+    {
+      "id": 24,
+      "start_sec": 314,
+      "speaker": "Hao Wu",
+      "en": "So back in 2018, when People's Republic of Desire, my live streaming film, came out, at that time TikTok was already taking off in America.",
+      "zh": "早在2018年，我那部关于网络直播的纪录片《虚妄之国》（People's Republic of Desire）上映时，TikTok 在美国就已经开始走红了。"
+    },
+    {
+      "id": 25,
+      "start_sec": 324,
+      "speaker": "Hao Wu",
+      "en": "So I was really curious about TikTok because it still is the only app or digital product that came out of China that has gone viral all over the world. So I wanted to make a film about it.",
+      "zh": "所以我当时对 TikTok 非常好奇，因为它至今仍是中国唯一一款风靡全球的应用或数字产品。因此我一直想拍一部关于它的电影。"
+    },
+    {
+      "id": 26,
+      "start_sec": 338,
+      "speaker": "Hao Wu",
+      "en": "But at that time, I couldn't find a take on this story because People's Republic of Desire was about, you know, influencer culture and creator economy, so to speak.",
+      "zh": "但当时我找不到切入点，因为《虚妄之国》讲的就是网红文化和所谓“创作者经济”。"
+    },
+    {
+      "id": 27,
+      "start_sec": 349,
+      "speaker": "Hao Wu",
+      "en": "So I didn't want to make another film around TikTok about the same similar topic. So I've been waiting, I've been trying to understand the platform more, try to come up with a unique take.",
+      "zh": "所以我不想再围绕 TikTok 拍一部题材类似的电影。于是我一直在等，试着更深入地了解这个平台，希望能找到一个独特的视角。"
+    },
+    {
+      "id": 28,
+      "start_sec": 361,
+      "speaker": "Hao Wu",
+      "en": "So in 2024, right around the time Admissions Granted, my previous feature-length film about affirmative action case, came out, I heard about the TikTok creators and TikTok itself sued the US government to prevent the ban.",
+      "zh": "到了2024年，就在我上一部关于平权法案诉讼的长片《名校之路》（Admissions Granted）上映前后，我听说 TikTok 创作者和 TikTok 本身起诉了美国政府，试图阻止禁令。"
+    },
+    {
+      "id": 29,
+      "start_sec": 378,
+      "speaker": "Hao Wu",
+      "en": "Since I had just finished a film about a Supreme Court case, I was like, oh, okay, so here's another Supreme Court case around TikTok. And as a documentary filmmaker, I understood right away because there's definitely going to be anticipation and drama around the Supreme Court case.",
+      "zh": "因为我刚拍完一部关于最高法院案件的电影，我当时就想，哦，又来了一起围绕 TikTok 的最高法院案件。作为一名纪录片导演，我立刻明白了其中的潜力，因为最高法院的案件必然充满悬念和戏剧张力。"
+    },
+    {
+      "id": 30,
+      "start_sec": 395,
+      "speaker": "Hao Wu",
+      "en": "And it would be much easier to build a narrative around it, around the legal struggle. So at the very beginning, I just wanted to understand all the different legal arguments.",
+      "zh": "而且围绕着这场法律抗争来构建叙事也会容易得多。所以一开始，我只是想弄清楚各方不同的法律论据。"
+    },
+    {
+      "id": 31,
+      "start_sec": 406,
+      "speaker": "Hao Wu",
+      "en": "But little did I know that story moved beyond the legal arguments into the political realm, especially with Trump's involvement, and how the US-China trade war played into TikTok's fate in America.",
+      "zh": "但我万万没想到，这个故事很快就超越了法律层面，进入了政治领域，尤其是特朗普介入之后，以及中美贸易战如何影响了 TikTok 在美国的命运。"
+    },
+    {
+      "id": 32,
+      "start_sec": 420,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah. I mean, so I understand how this fits with People's Republic of Desire and Admissions Granted. I want to ask you about that first film, about People's Republic of Desire. I love that. That film follows Shen Man, is it?",
+      "zh": "是的。我理解这部片子是如何与《虚妄之国》和《名校之路》一脉相承的。我想问问你第一部电影《虚妄之国》，我非常喜欢那部片子。它跟拍了沈曼，是吧？"
+    },
+    {
+      "id": 33,
+      "start_sec": 433,
+      "speaker": "Hao Wu",
+      "en": "Shen Man, yeah.",
+      "zh": "对，沈曼。"
+    },
+    {
+      "id": 34,
+      "start_sec": 435,
+      "speaker": "Kaiser Kuo",
+      "en": "Shen Man, and then somebody called Big Li, who are both live streamers on the platform YY, and about the fans who, you know, spent a lot of money on them.",
+      "zh": "沈曼，还有一位叫大李的主播，他们都是 YY 平台上的网络主播，片子还讲了那些在他们身上花了很多钱的粉丝。"
+    },
+    {
+      "id": 35,
+      "start_sec": 443,
+      "speaker": "Hao Wu",
+      "en": "And the rich patrons who spend millions of dollars gifting them, buying virtual gifts, yeah.",
+      "zh": "还有那些挥金如土、豪掷数百万美元给他们刷礼物、买虚拟礼物的土豪金主。"
+    },
+    {
+      "id": 36,
+      "start_sec": 449,
+      "speaker": "Kaiser Kuo",
+      "en": "Millions of dollars. Now you've spent three years with American creators with a Chinese-owned app. What did you recognize? I know you wanted to make a different film, but was there anything from People's Republic of Desire that you recognized in these creators?",
+      "zh": "数百万美元。如今你花了三年时间跟拍使用这款中国背景应用的美国创作者。你从中看到了什么熟悉的影子？我知道你想拍一部不一样的电影，但你在这些创作者身上，有没有看到《虚妄之国》里曾出现过的东西？"
+    },
+    {
+      "id": 37,
+      "start_sec": 464,
+      "speaker": "Kaiser Kuo",
+      "en": "Because I certainly saw a certain kind of overlap, that thirst for stardom, that need to keep feeding the machine. There was a lot of—",
+      "zh": "因为我确实看到了一种重叠，那种对成名的渴望，那种需要不断“喂养”算法机器的迫切感。有很多——"
+    },
+    {
+      "id": 38,
+      "start_sec": 471,
+      "speaker": "Hao Wu",
+      "en": "Yeah, absolutely. I think, well, I started filming the YY film, People's Republic of Desire, back in 2014. That was when live streaming was just taking off in China, just started.",
+      "zh": "是的，完全没错。我早在2014年就开始拍摄那部关于 YY 的电影《虚妄之国》了。当时网络直播在中国才刚刚起步，刚刚兴起。"
+    },
+    {
+      "id": 39,
+      "start_sec": 482,
+      "speaker": "Hao Wu",
+      "en": "And then I think in a lot of areas of online influencer economy, China definitely has been ahead of the curve, right, compared to the West.",
+      "zh": "我觉得在网络网红经济的很多领域，与西方相比，中国确实一直走在前面。"
+    },
+    {
+      "id": 40,
+      "start_sec": 493,
+      "speaker": "Hao Wu",
+      "en": "So the creator economy portrayed in People's Republic of Desire and how the platform monetized human desires, it has so far spread to the rest of the world.",
+      "zh": "所以，《虚妄之国》中所描绘的创作者经济，以及平台如何将人类的欲望变现，如今已经席卷了全世界。"
+    },
+    {
+      "id": 41,
+      "start_sec": 506,
+      "speaker": "Hao Wu",
+      "en": "So in TikTok Never Dies, you definitely see the same TikTok creators. They're doing kind of similar things, right? They build their livelihoods, and very lucrative livelihoods on TikTok.",
+      "zh": "因此在《TikTok Never Dies》中，你肯定能看到同样的 TikTok 创作者。他们做的事情其实很相似，对吧？他们在 TikTok 上建立自己的生计，而且是非常丰厚的生计。"
+    },
+    {
+      "id": 42,
+      "start_sec": 517,
+      "speaker": "Hao Wu",
+      "en": "What they're doing on a day-to-day basis is creating content, interacting with the fans, and dealing with the good and bad of being always online and dealing with sometimes mental health issues.",
+      "zh": "他们每天做的就是创作内容、与粉丝互动，同时应对全天候在线带来的利弊，有时还要面对心理健康问题。"
+    },
+    {
+      "id": 43,
+      "start_sec": 530,
+      "speaker": "Hao Wu",
+      "en": "So in that regard, it's very similar, especially on the commercialization and the creator economy aspect. But I think with TikTok Never Dies, it just shows once social media has become so powerful, it has moved beyond a question of economic control or manipulation.",
+      "zh": "所以在这方面非常相似，尤其是在商业化和创作者经济层面。但我认为《TikTok Never Dies》表明，一旦社交媒体变得如此强大，它就已经超越了经济控制或操纵的问题。"
+    },
+    {
+      "id": 44,
+      "start_sec": 552,
+      "speaker": "Hao Wu",
+      "en": "Into the realm of who gets to have the power to control the social media platforms, because there's both domestic political powers as well as geopolitical influences influencing the controlling of social media.",
+      "zh": "它进入了“谁有权控制社交媒体平台”的领域，因为既有国内政治力量，也有地缘政治因素在影响着对社交媒体的控制权。"
+    },
+    {
+      "id": 45,
+      "start_sec": 565,
+      "speaker": "Kaiser Kuo",
+      "en": "That's right. Now, you've said before in another interview that you barely used TikTok at the time you started making this film. What did you have to learn about that platform in order to make the film, and did making it change the way that you viewed TikTok, the way that you thought about it?",
+      "zh": "没错。你之前在另一场采访中说过，你在开始拍这部电影时几乎没怎么用过 TikTok。为了拍这部电影，你必须去了解这个平台的哪些方面？拍摄这部电影有没有改变你对 TikTok 的看法？"
+    },
+    {
+      "id": 46,
+      "start_sec": 582,
+      "speaker": "Hao Wu",
+      "en": "I definitely spent a lot of time, once I started making this film, spent a lot of time following different creators on the platform, really trying to understand. Because for any new user to TikTok, all they're seeing are two, probably predominantly, actually three types of content. Number one,",
+      "zh": "一旦开始拍这部电影，我确实花了很多时间在平台上关注不同的创作者，真正去试着理解它。因为对于任何 TikTok 的新用户来说，他们看到的无非是两类、甚至主要是三类内容。第一类，"
+    },
+    {
+      "id": 47,
+      "start_sec": 599,
+      "speaker": "Hao Wu",
+      "en": "some kind of stunts, right? Kind of funny, make you laugh. Second one, singing and dancing. Third one, surprisingly, is actually religious content. Religious content has been proven extremely popular on TikTok.",
+      "zh": "是一些特技搞笑类的视频，对吧？就是那种挺好笑、能把你逗乐的。第二类是唱歌跳舞。第三类令人意外的是宗教内容，宗教内容在 TikTok 上被证明极其受欢迎。"
+    },
+    {
+      "id": 48,
+      "start_sec": 613,
+      "speaker": "Hao Wu",
+      "en": "So to move beyond that, to truly understand what this platform is, what kind of role it plays in American society, to understand what kind of political discourse, right, is happening on TikTok, I spent a lot of time following different types of creators and trained the algorithm to understand what I'm looking for.",
+      "zh": "所以为了超越这些表象，真正理解这个平台是什么、它在美国社会中扮演什么角色，以及理解 TikTok 上正在发生什么样的政治话语，我花了很多时间关注不同类型的创作者，并训练算法去理解我想看什么。"
+    },
+    {
+      "id": 49,
+      "start_sec": 631,
+      "speaker": "Hao Wu",
+      "en": "Gradually, the algorithm revealed more and more of the diversity in its content to me. And especially around the TikTok shutdown, you know, leading up to the Supreme Court ruling on the TikTok case and around the time when TikTok went into a 12-hour shutdown,",
+      "zh": "渐渐地，算法向我展示了越来越多内容的多样性。尤其是在 TikTok 关停前后，也就是最高法院对 TikTok 案作出裁决之前，以及 TikTok 经历了12小时关停的那段时间，"
+    },
+    {
+      "id": 50,
+      "start_sec": 647,
+      "speaker": "Hao Wu",
+      "en": "it blew my mind, the kind of creativity TikTok creators had in terms of creating farewell TikTok content, how they migrated to RedNote. They did so many funny takes on such a sad story. That was at the time I told myself, I finally get it. I finally get why people love TikTok.",
+      "zh": "TikTok 创作者们展现出的创造力让我大为震撼——他们制作告别 TikTok 的内容，迁移到小红书，用那么多幽默的方式来演绎这样一个悲伤的故事。就在那时我告诉自己：我终于明白了，我终于明白为什么人们这么喜欢 TikTok。"
+    },
+    {
+      "id": 51,
+      "start_sec": 667,
+      "speaker": "Kaiser Kuo",
+      "en": "And it's too late. Or you thought it was.",
+      "zh": "而且已经太晚了。或者你当时以为太晚了。"
+    },
+    {
+      "id": 52,
+      "start_sec": 669,
+      "speaker": "Hao Wu",
+      "en": "But it came back, right?",
+      "zh": "但它又回来了，对吧？"
+    },
+    {
+      "id": 53,
+      "start_sec": 670,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, obviously, right. It was only 12 hours that it was down, but the story actually kept outrunning you, though. I mean, the court ruled within days of hearing the case, the app went dark and, you know, came back to life, like we said, just half a day later.",
+      "zh": "是啊，显然如此。它只关停了12个小时，但整个事态的发展其实一直在跑赢你们的拍摄进度。我的意思是，法院在听证几天后就作出了裁决，应用下线了，然后正如我们所说，仅仅半天后又恢复了上线。"
+    },
+    {
+      "id": 54,
+      "start_sec": 682,
+      "speaker": "Kaiser Kuo",
+      "en": "And then there was this full year of extensions before a deal finally closed. How did you decide where the film actually ends? I mean, the saga is not totally over yet, but, you know, you had to draw the line somewhere. What was the hardest thing for you to have to leave out?",
+      "zh": "之后又是整整一年的延期，直到最终达成交易。你是如何决定这部电影在哪里收尾的？我是说，这场风波还没有完全结束，但你总得在某个地方画上句号。对你来说，最难割舍、不得不剪掉的部分是什么？"
+    },
+    {
+      "id": 55,
+      "start_sec": 699,
+      "speaker": "Hao Wu",
+      "en": "So when I started making TikTok Never Dies, I had expected to finish the film with the Supreme Court ruling. Everybody knew the case was going to the Supreme Court, Supreme Court would take it, and Supreme Court would hear the oral argument.",
+      "zh": "我刚开始拍《TikTok Never Dies》时，原本预计会在最高法院作出裁决时结束这部电影。大家都知道这个案子会提交到最高法院，最高法院会受理，并且会听取口头辩论。"
+    },
+    {
+      "id": 56,
+      "start_sec": 714,
+      "speaker": "Hao Wu",
+      "en": "And most experts I talked to were expecting Supreme Court would take a few months to deliberate and issue its ruling in the summer of... wait, 2020... now it's 2026.",
+      "zh": "我采访过的大多数专家都预计，最高法院会花几个月时间进行审议，并在……等等，2020……现在是2026年了。"
+    },
+    {
+      "id": 57,
+      "start_sec": 726,
+      "speaker": "Kaiser Kuo",
+      "en": "26, yeah.",
+      "zh": "26年，对。"
+    },
+    {
+      "id": 58,
+      "start_sec": 727,
+      "speaker": "Hao Wu",
+      "en": "It should be 2025.",
+      "zh": "应该是2025年。"
+    },
+    {
+      "id": 59,
+      "start_sec": 729,
+      "speaker": "Kaiser Kuo",
+      "en": "2025, right, right.",
+      "zh": "2025年，对，没错。"
+    },
+    {
+      "id": 60,
+      "start_sec": 730,
+      "speaker": "Hao Wu",
+      "en": "2025. It would issue its ruling in the summer of 2025. I thought that would be the end of my film. But I was completely shocked. I think most people were surprised the Supreme Court issued its full ruling just a few days, 10 days after it heard the oral argument.",
+      "zh": "2025年。原本预计会在2025年夏天作出裁决，我以为那就是我电影的结局。但我完全震惊了，我想大多数人都很惊讶，最高法院在听取口头辩论仅仅几天后——也就是10天后——就发布了完整裁决。"
+    },
+    {
+      "id": 61,
+      "start_sec": 745,
+      "speaker": "Hao Wu",
+      "en": "At that time I was just like, what's going to happen? TikTok shut down. Oh, it was dramatic, but then it came back, but then its fate remained uncertain. And so I guess as a documentary filmmaker, sometimes you just have to wait, you have to be patient for the story to play itself out.",
+      "zh": "当时我就在想，接下来会发生什么？TikTok 关停了，哇，真是充满戏剧性，但随后它又回来了，可它的命运依然悬而未决。所以我想，作为一名纪录片导演，有时候你只能等，你必须有耐心，等待故事自己水落石出。"
+    },
+    {
+      "id": 62,
+      "start_sec": 760,
+      "speaker": "Hao Wu",
+      "en": "So I waited, waited, and with every time Trump issued an executive order to save TikTok, right? That could be the end. But then it's still uncertain how China is going to react to what's happening with the trade war going on.",
+      "zh": "于是我等啊等，每次特朗普发布行政令去拯救 TikTok 时，对吧，那都可能是结局。但当时贸易战还在继续，中国方面会如何回应依然是个未知数。"
+    },
+    {
+      "id": 63,
+      "start_sec": 776,
+      "speaker": "Hao Wu",
+      "en": "So I guess in some way I was lucky. I mean, Trump really wanted to save this, right? Last October, even during the trade negotiation, TikTok became one of the most important topics for Trump.",
+      "zh": "所以从某种程度上说，我还挺幸运的。我是说，特朗普真的很想保住它，对吧？去年十月，甚至在贸易谈判期间，TikTok 都成了特朗普最关注的话题之一。"
+    },
+    {
+      "id": 64,
+      "start_sec": 788,
+      "speaker": "Hao Wu",
+      "en": "So Trump pushed Scott Bessent to finalize a deal with China. So January this year, finally, finally, we heard like, you know, ByteDance has finalized its deal to divest TikTok US, and on paper, TikTok became safe. So at that time, I ended my film.",
+      "zh": "于是特朗普敦促 Scott Bessent 与中国敲定协议。到了今年一月，我们终于、终于听说字节跳动敲定了剥离 TikTok 美国业务的交易，从纸面上看，TikTok 安全了。就在那时，我结束了我的电影。"
+    },
+    {
+      "id": 65,
+      "start_sec": 807,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I mean, in the hands of American surveillance capitalists instead of Chinese authoritarians. Um...",
+      "zh": "是啊，我是说，它落入了美国监控资本家手里，而不是中国威权主义者手里。嗯……"
+    },
+    {
+      "id": 66,
+      "start_sec": 813,
+      "speaker": "Hao Wu",
+      "en": "That's your take, not mine.",
+      "zh": "那是你的看法，不是我的。"
+    },
+    {
+      "id": 67,
+      "start_sec": 817,
+      "speaker": "Kaiser Kuo",
+      "en": "This is a film ultimately about law, but it's also very, very funny. It also keeps the creators' videos vertical inside of your widescreen format, right? And it moves, like I said, at the speed of the app. I mean, it's very, very, very quick-cut.",
+      "zh": "这部电影归根结底是关于法律的，但它也非常非常有趣。而且它还在你的宽银幕画幅里保留了创作者视频的竖屏形式，对吧？正如我所说，它的节奏就像这款应用本身一样快，剪辑非常非常迅速。"
+    },
+    {
+      "id": 68,
+      "start_sec": 833,
+      "speaker": "Kaiser Kuo",
+      "en": "Tell me about these directorial choices. Why did it matter to you that the film feel like watching TikTok?",
+      "zh": "跟我聊聊这些导演选择吧。为什么让这部电影给人一种在刷 TikTok 的感觉对你来说这么重要？"
+    },
+    {
+      "id": 69,
+      "start_sec": 842,
+      "speaker": "Hao Wu",
+      "en": "I think that was a goal I gave myself at the beginning of making this film, because I went into the film not fully understanding TikTok. It took me the entire production process for me to fully understand it.",
+      "zh": "我想这是我在开始拍这部电影时给自己定下的目标，因为我刚开始拍的时候并不完全了解 TikTok，我花了整个制作周期才彻底理解它。"
+    },
+    {
+      "id": 70,
+      "start_sec": 855,
+      "speaker": "Hao Wu",
+      "en": "So I wanted to help viewers, because most of the documentary viewers are not on TikTok. I want to help them understand the appeal of TikTok.",
+      "zh": "所以我想帮助观众，因为大多数纪录片观众并不玩 TikTok。我想帮助他们理解 TikTok 的吸引力所在。"
+    },
+    {
+      "id": 71,
+      "start_sec": 865,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, half of America is. It's like 178 million people.",
+      "zh": "嗯，一半的美国人都在用，大概有1.78亿人。"
+    },
+    {
+      "id": 72,
+      "start_sec": 869,
+      "speaker": "Hao Wu",
+      "en": "I mean, depends on who you talk to, right? If you talk to the PBS documentary-watching audience, most of them, I don't know the demographics number, I think most people, the average age of PBS audience is probably in the 50s or 60s, right?",
+      "zh": "我是说，这取决于你说的是哪类人群，对吧？如果你说的是看 PBS 纪录片的观众，他们中的大多数——我不清楚具体的人口统计数字，但我想大多数人、PBS 观众的平均年龄大概在五六十岁，对吧？"
+    },
+    {
+      "id": 73,
+      "start_sec": 883,
+      "speaker": "Hao Wu",
+      "en": "So depends on which platform you're talking to, most of them, they have heard about TikTok, but they haven't experienced TikTok, or they just have encountered some TikTok videos on other platforms like X, right?",
+      "zh": "所以取决于你面向哪个平台，他们中的大多数人都听说过 TikTok，但并没有亲身体验过，或者只是在 X 等其他平台上偶然刷到过一些 TikTok 视频，对吧？"
+    },
+    {
+      "id": 74,
+      "start_sec": 894,
+      "speaker": "Hao Wu",
+      "en": "So I really want to help educate what TikTok truly is, right? The fun aspect as well as the serious political debate aspect that's happening on TikTok.",
+      "zh": "所以我真的很想帮助大家了解 TikTok 究竟是什么，对吧？既包括它有趣的一面，也包括 TikTok 上正在发生的严肃政治辩论。"
+    },
+    {
+      "id": 75,
+      "start_sec": 905,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, there's one absence in the film that's pretty hard to miss. I mean, TikTok recruited these creators, TikTok paid for their legal bills, and yet nobody from ByteDance or from TikTok, you know, sits down with you for an interview.",
+      "zh": "嗯，这部电影里有一个很难让人忽视的缺席。我的意思是，TikTok 招募了这些创作者，TikTok 支付了他们的法律费用，但字节跳动或 TikTok 却没有任何人坐下来接受你的采访。"
+    },
+    {
+      "id": 76,
+      "start_sec": 919,
+      "speaker": "Kaiser Kuo",
+      "en": "I understand that wasn't for lack of trying on your part. I remember actually, I even, you know, made some introductions, but tell me that story. What did you ask them for, and what did they say in reply?",
+      "zh": "我知道这并不是因为你没有努力去争取。我记得其实我还帮你做过一些引荐，不过跟我讲讲那段经历吧。你当时向他们提出了什么请求，他们又是怎么回复的？"
+    },
+    {
+      "id": 77,
+      "start_sec": 931,
+      "speaker": "Hao Wu",
+      "en": "At the very beginning of making TikTok Never Dies, I reached out to TikTok US, as well as ByteDance, together. I wanted to have access, because I think People's Republic of Desire, the ending works because you finally got to see the YY CEO was featured in the film.",
+      "zh": "在开始制作《TikTok Never Dies》之初，我同时联系了 TikTok 美国和字节跳动。我希望能获得采访权限，因为我觉得《欲望人民共和国》（People's Republic of Desire）的结尾之所以成功，就是因为你最终在片中看到了 YY 的首席执行官出镜。"
+    },
+    {
+      "id": 78,
+      "start_sec": 951,
+      "speaker": "Hao Wu",
+      "en": "So I wanted to do something similar because I do feel like TikTok and ByteDance have become increasingly protective of its public messaging in the US because of all the controversies they have suffered through, right? So I wanted to give them a chance to tell their side of the story.",
+      "zh": "所以我也想做类似的事情，因为我确实觉得，由于经历了种种争议，TikTok 和字节跳动对它们在美国的公开信息传播变得越来越谨慎和具有保护意识，对吧？所以我想给他们一个机会，让他们讲述自己这一面的故事。"
+    },
+    {
+      "id": 79,
+      "start_sec": 972,
+      "speaker": "Hao Wu",
+      "en": "Initially, they were actually pretty receptive. I kept on talking to the TikTok US team throughout the making of this film. But because of the pending Supreme Court case, and then the shutdown, and then they were working closely with the Trump White House to save the deal...",
+      "zh": "起初，他们其实相当配合。在整部电影的制作过程中，我一直都在和 TikTok 美国团队保持沟通。但由于最高法院的案件尚未判决，接着又面临关停危机，然后他们又在与特朗普白宫密切合作以挽救交易……"
+    },
+    {
+      "id": 80,
+      "start_sec": 990,
+      "speaker": "Kaiser Kuo",
+      "en": "No upside there to talk publicly.",
+      "zh": "在这种时候公开表态对他们没有任何好处。"
+    },
+    {
+      "id": 81,
+      "start_sec": 992,
+      "speaker": "Hao Wu",
+      "en": "Yeah, they were like, no, they were basically, 'Why don't you wait? Wait a little bit more, wait a little bit more, we will make someone available.' I was asking, I said, 'Just give me anyone, give me anyone working on your team.'",
+      "zh": "是的，他们基本上就是说：“你再等等吧？再等一等，再等一等，我们会安排人接受采访的。”我当时就请求说：“随便给我安排谁都行，你们团队里任何一个人都可以。”"
+    },
+    {
+      "id": 82,
+      "start_sec": 1003,
+      "speaker": "Hao Wu",
+      "en": "I just want to document how, as a TikTok employee, how they feel about going through these ups and downs, the TikTok ban saga. But they were like, 'Oh, just wait.' By the time they finally agreed to make someone available, that's after the deal was finalized, after my film was pretty much locked.",
+      "zh": "我只是想记录作为一名 TikTok 员工，在经历 TikTok 禁令风波的这些起起伏伏时是什么感受。但他们就是说：“哦，再等等。”等到他们最终同意安排人出镜时，交易已经敲定了，我的电影也已经基本定剪了。"
+    },
+    {
+      "id": 83,
+      "start_sec": 1022,
+      "speaker": "Hao Wu",
+      "en": "I was like, 'Okay, at this stage, I kind of don't want you guys to come in, because I don't want audiences to feel like ByteDance and TikTok, by agreeing to be part of the film, somehow they influenced my editorial judgment.'",
+      "zh": "我当时就想：“好吧，到这个阶段，我反而不希望你们加入了，因为我不想让观众觉得字节跳动和 TikTok 通过同意参与这部电影，在某种程度上影响了我的剪辑和编辑判断。”"
+    },
+    {
+      "id": 84,
+      "start_sec": 1035,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I think at that point it would have been better—I mean, it wouldn't have added much to the narrative of the film at that point. I mean, I've done a lot of time, as you know, doing communications for big Chinese tech companies, so I have my own guesses about what their internal conversations would have been like.",
+      "zh": "是的，我觉得到了那个时候不加入反而更好——我的意思是，到那个阶段他们也无法为电影的叙事增添太多内容了。你知道，我以前花了很多时间在中国大型科技公司做公关传播，所以我对他们内部的讨论大概是什么样子也有自己的猜测。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1050,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I think I can imagine what—and that was probably a deliberate tactic, just sort of string you along, delay you, not antagonize you, not make you unfriendly toward the parent company, not make you unfriendly toward TikTok itself, but in the end, never really deliver.",
+      "zh": "是的，我大概能想象得到——那很可能是一种刻意的策略，就是一直吊着你、拖延你，既不激怒你，也不让你对母公司或 TikTok 本身产生敌意，但到头来却从来不真正兑现。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1066,
+      "speaker": "Hao Wu",
+      "en": "Okay, thank you for telling me the honest answer. I still don't understand their internal deliberation. On the surface, they were pretty helpful.",
+      "zh": "好吧，谢谢你告诉我这么坦诚的答案。我还是不太理解他们内部的考量。表面上看，他们还是挺配合的。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1074,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, I think that they probably talked to their legal team, and they said, 'Look, you know, we have a case pending before the Supreme Court. It wouldn't behoove us for management to speak to a documentarian.' I mean, it's just not a smart move. I mean, yeah, they're very conservative companies.",
+      "zh": "嗯，我觉得他们可能是和法务团队沟通过，法务说：“听着，我们在最高法院还有未决的案件。管理层去和纪录片导演交谈对我们没有任何好处。”我的意思是，这确实不是明智之举。他们都是非常保守的公司。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1090,
+      "speaker": "Hao Wu",
+      "en": "And also, it's a multi-multi-billion-dollar company, right?",
+      "zh": "而且，它还是一家价值数百亿美元的公司，对吧？"
+    },
+    {
+      "id": 89,
+      "start_sec": 1092,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, that's right. You know the Chinese internet as well as basically anyone else out there who's making these documentaries. You've worked for Chinese internet companies as well. You were at TripAdvisor for a long time, you were at Yahoo, you were at...",
+      "zh": "对，没错。在拍这类纪录片的人里面，你对中国互联网的了解几乎无人能及。你也在中国互联网公司工作过。你在 TripAdvisor 待了很长时间，你在雅虎待过，你还在……"
+    },
+    {
+      "id": 90,
+      "start_sec": 1105,
+      "speaker": "Hao Wu",
+      "en": "Alibaba.",
+      "zh": "阿里巴巴。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1106,
+      "speaker": "Kaiser Kuo",
+      "en": "At Alibaba, right. You chose to leave TikTok's Chinese story, though, almost entirely off of the screen. So there's no, you know, backstory about Zhang Yiming, about Douyin, about the acquisition of Musical.ly or anything like that, where the algorithm came from.",
+      "zh": "在阿里巴巴，对。不过你选择把 TikTok 的中国背景故事几乎完全留在了银幕之外。所以片中没有关于张一鸣、关于抖音、关于收购 Musical.ly 之类的背景故事，也没有讲算法是从哪里来的。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1123,
+      "speaker": "Kaiser Kuo",
+      "en": "Walk me through that decision to make this sort of—I mean, because, you know, in the background, there's always this: it's a Chinese company, it's Chinese ownership, it's Chinese ownership. But you made apparently a deliberate choice not to foreground that.",
+      "zh": "跟我讲讲你做出这个决定的过程吧——我的意思是，因为在大背景下，人们总是在说：这是一家中国公司，它是中国所有权。但你显然刻意选择不把这一点放在前景中突出表现。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1139,
+      "speaker": "Hao Wu",
+      "en": "I think at the very beginning of making this film, I definitely was planning to tell the full history of TikTok, including its origin, right? And also its sister product, Douyin. But then I think two things came up as I was doing the filming.",
+      "zh": "我想在开始制作这部电影之初，我确实计划要讲述 TikTok 的完整历史，包括它的起源，对吧？还有它的姐妹产品抖音。但在拍摄过程中，出现了两个情况。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1161,
+      "speaker": "Hao Wu",
+      "en": "One is I gradually realized the story is so complex—just how Americans react to TikTok. For example, like the whole argument between civil libertarians about, you know, banning TikTok would infringe on Americans' First Amendment rights...",
+      "zh": "一个是，我逐渐意识到这个故事本身就已经极其复杂了——光是美国人对 TikTok 的反应就足够复杂。比如，公民自由主义者之间的整个争论，也就是封禁 TikTok 会侵犯美国人的第一修正案权利……"
+    },
+    {
+      "id": 95,
+      "start_sec": 1179,
+      "speaker": "Hao Wu",
+      "en": "...as well as the national security establishment's concern about this being China spying on Americans through TikTok.",
+      "zh": "……以及国家安全机构担心这是中国在通过 TikTok 监视美国人。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1187,
+      "speaker": "Kaiser Kuo",
+      "en": "Learning all our dance moves.",
+      "zh": "学习我们所有的舞蹈动作。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1189,
+      "speaker": "Hao Wu",
+      "en": "Yeah, that goes all the way back to the founding of this republic. There's tension that has always been there. So, and for me, I guess I'm just more...",
+      "zh": "对，这种张力一直可以追溯到这个共和国的建立之初，它一直都存在。所以，对我来说，我想我只是更……"
+    },
+    {
+      "id": 98,
+      "start_sec": 1200,
+      "speaker": "Hao Wu",
+      "en": "...attracted to exploring that.",
+      "zh": "……被探索那一方面所吸引。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1201,
+      "speaker": "Kaiser Kuo",
+      "en": "The American side of the story.",
+      "zh": "故事中美国的那一面。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1203,
+      "speaker": "Hao Wu",
+      "en": "Yeah, the American side of the story. Why? I mean, the TikTok debate, as I started working on this more, is not unique, right? Throughout history, we've always kind of had to balance this.",
+      "zh": "对，故事中美国的那一面。为什么呢？我是说，随着我更深入地投入这个项目，我发现关于 TikTok 的争论并不是独一无二的，对吧？纵观历史，我们一直都得在两者之间寻找平衡。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1213,
+      "speaker": "Hao Wu",
+      "en": "So for me, that aspect became more interesting to me as a filmmaker, rather than keep on telling the origins of TikTok, the algorithm, because that had been so well covered in news reporting.",
+      "zh": "所以对我来说，作为一名电影人，那个层面变得更吸引我，而不是继续去讲 TikTok 的起源或算法，因为那些内容在新闻报道里已经讲得非常透彻了。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1226,
+      "speaker": "Hao Wu",
+      "en": "And there was also a feature documentary called TikTok, Boom. that came out right after Trump got elected the first time, 2020. The film came out in 2021. So they already covered the Chinese origin story of TikTok relatively...",
+      "zh": "而且还有一部叫《TikTok, Boom.》的纪录长片，就在特朗普第一次当选后的 2020 年……那部片子是 2021 年上映的。所以他们已经相对完整地讲述了 TikTok 的中国起源故事……"
+    },
+    {
+      "id": 103,
+      "start_sec": 1245,
+      "speaker": "Kaiser Kuo",
+      "en": "After Biden was elected, 2021.",
+      "zh": "是在拜登当选之后，2021 年。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1246,
+      "speaker": "Hao Wu",
+      "en": "No, after... oh, after Biden was elected. That's correct. That's correct.",
+      "zh": "不，是在……哦，是在拜登当选之后。没错，没错。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1251,
+      "speaker": "Kaiser Kuo",
+      "en": "After Biden was elected.",
+      "zh": "在拜登当选之后。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1252,
+      "speaker": "Hao Wu",
+      "en": "Yeah. So I was like, why do I want to retell the whole story? Also, the fact of the matter is, nowadays, I actually tried to find people in China—reporters, ex-ByteDance employees—to go on camera and talk about it.",
+      "zh": "对。所以我就想，我为什么要把整个故事再讲一遍呢？而且实际情况是，如今我也确实试着去中国找人——找记者、前字节跳动员工——希望他们能面对镜头谈谈这件事。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1265,
+      "speaker": "Hao Wu",
+      "en": "Now, because of the media environment in China, nobody wanted to talk. So I had nobody who was willing to go on record to tell me that part of the story. So it's a combination of things: my own interest and also the production limits.",
+      "zh": "但现在由于中国的媒体环境，没有人愿意开口。所以我找不到任何愿意公开实名受访、向我讲述那部分故事的人。所以这是几方面因素共同决定的：我个人的兴趣，以及制作上的客观限制。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1277,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. But the film wouldn't have made it if it was just a sort of dry historical explication of the whole history of the company. Instead, you found these great creators. There were originally eight plaintiffs in it.",
+      "zh": "是的，没错。而且如果这部电影只是枯燥地按时间线梳理这家公司的全部历史，它也不可能成功。相反，你找到了这些非常棒的创作者。最初起诉的原告共有八位。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1290,
+      "speaker": "Kaiser Kuo",
+      "en": "You've said that in a sense, TikTok did the first round of casting for you. You reached out to all eight of them, and then you ended up with Chloe, the baker; Topher, the MAGA influencer—who's an African-American, by the way—and Steven, who is a... I mean, he's a comedian, I suppose.",
+      "zh": "你说过，从某种意义上讲，TikTok 帮你完成了第一轮选角。你联系了全部八个人，最后选定了面包师 Chloe、MAGA 网红 Topher——顺便一提，他是非裔美国人——还有 Steven，他算是个……我想他是个喜剧演员吧。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1311,
+      "speaker": "Hao Wu",
+      "en": "Yeah, kind of flamboyant, gay comedian.",
+      "zh": "对，算是一位风格张扬的同性恋喜剧演员。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1314,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, really flamboyant. Does a lot of sort of drag stuff, and he's just...",
+      "zh": "对，非常张扬。他做很多变装表演之类的内容，而且他就是……"
+    },
+    {
+      "id": 112,
+      "start_sec": 1319,
+      "speaker": "Hao Wu",
+      "en": "Yeah, they're a lot of comedy skits.",
+      "zh": "对，主要是很多喜剧短剧。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1321,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah. What were you looking for? What did you see in these three that particularly stood out?",
+      "zh": "是的，没错。当时你在寻找什么样的人？你在这三个人身上看到了什么特别突出的特质？"
+    },
+    {
+      "id": 114,
+      "start_sec": 1327,
+      "speaker": "Hao Wu",
+      "en": "I think for filmmakers, we're always looking for characters that are compelling on screen, right? So for me, when I did my initial Zoom call with them, it was really like, is this person willing to share without me prompting so much about their life stories?",
+      "zh": "我觉得作为电影人，我们一直在寻找在银幕上极具感染力的人物，对吧？所以对我来说，最初和他们进行 Zoom 视频通话时，我主要看的是：这个人是否愿意在不需要我过多引导的情况下，主动分享自己的人生故事？"
+    },
+    {
+      "id": 115,
+      "start_sec": 1347,
+      "speaker": "Kaiser Kuo",
+      "en": "You already have a bunch of people who are already oversharing their lives, but...",
+      "zh": "你面对的已经是一群在网络上过度分享自己生活的人了，不过……"
+    },
+    {
+      "id": 116,
+      "start_sec": 1351,
+      "speaker": "Hao Wu",
+      "en": "That's correct, that's correct. Are they compelling? But then I think another important criterion I had was balance. I really want diversity in my casting.",
+      "zh": "没错，没错。他们是否足够吸引人？不过除此之外，我认为我的另一个重要标准是平衡。我非常希望在选角上体现多样性。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1363,
+      "speaker": "Kaiser Kuo",
+      "en": "And you got it.",
+      "zh": "而你确实做到了。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1364,
+      "speaker": "Hao Wu",
+      "en": "Yeah, it's not just like ethnic diversity; it's really political views. I was so happy I found Topher, the Black, deeply evangelical MAGA supporter living in Mississippi, because by following him, he really introduced a different side of America to me, a side I'd never encountered before.",
+      "zh": "对，这不仅仅是族裔上的多样性，更体现在政治立场上。我非常高兴找到了 Topher，这位生活在密西西比州的黑人、虔诚的福音派 MAGA 支持者，因为通过跟拍他，他确实向我展示了美国的另一面——一个我以前从未接触过的侧面。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1384,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, yeah. I mean, these are three people who would not have, by any natural means, ended up in the same room together. But you had them interacting quite a bit—I mean, in the Supreme Court case at least—and you know, they find themselves on the same side of this issue, which is really interesting.",
+      "zh": "是的，没错。我是说，这三个人在正常情况下绝无可能出现在同一个房间里。但你让他们有了相当多的互动——至少在最高法院那场官司中是这样——而且他们发现自己在这个议题上站在了同一阵线，这真的非常有趣。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1404,
+      "speaker": "Kaiser Kuo",
+      "en": "Topher is a Trump supporter. He watches Trump turn into the rescuer of the app. I mean, Chloe is very much not a Trump supporter.",
+      "zh": "Topher 是特朗普的支持者，他眼看着特朗普变成了这款应用的拯救者。而 Chloe 显然绝不是特朗普的支持者。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1414,
+      "speaker": "Hao Wu",
+      "en": "She's completely anti-Trump.",
+      "zh": "她是完全反特朗普的。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1417,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, but she has to watch the same thing. How did each of them take that in turn? I mean, it was really interesting to see especially Chloe, I thought, wrestling with this—I mean, confronting the fact...",
+      "zh": "对，没错，但她也不得不目睹同样的事情发生。他们各自又是如何看待这一转折的？我觉得尤其有趣的是看到 Chloe 在为此挣扎——也就是面对这样一个事实……"
+    },
+    {
+      "id": 123,
+      "start_sec": 1426,
+      "speaker": "Kaiser Kuo",
+      "en": "Something that I've had to confront a lot in these increasingly frequent days where I find myself actually in agreement with a position Trump ends up on vis-à-vis China, even though he got there by a path that I haven't walked a single step of. Yeah, tell me about Chloe.",
+      "zh": "这也是我最近越来越频繁地不得不面对的情况：我发现自己竟然认同特朗普最终在对华问题上的某个立场，尽管他得出那个结论的路径我一步都没有走过。对，跟我说说 Chloe 吧。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1443,
+      "speaker": "Hao Wu",
+      "en": "I think this is the beauty of politics and political alliances, right? People don't have to agree on everything, but people find common ground on certain issues to unite. It's kind of interesting, like during Tribeca press, right? We premiered the film at Tribeca, we did a round of press.",
+      "zh": "我觉得这就是政治和政治联盟的奇妙之处，对吧？人们不必在所有事情上都达成一致，但可以在某些具体议题上找到共同点并团结起来。这挺有意思的，比如在翠贝卡电影节的媒体宣传期间，我们在翠贝卡首映了这部电影，做了一轮媒体采访。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1462,
+      "speaker": "Hao Wu",
+      "en": "So Chloe and Topher, definitely, they were getting along better because we were spending so much time together doing the press tour. But at the very beginning, yeah, they were polar opposites on politics.",
+      "zh": "所以 Chloe 和 Topher 确实相处得越来越融洽，因为我们在宣传巡演期间有大量时间待在一起。但在最开始，没错，他们在政治立场上完全是两个极端。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1476,
+      "speaker": "Hao Wu",
+      "en": "And the reality is, on TikTok, they don't follow each other, and their followers actually don't see each other's content. For Chloe, it was a shocker that—because of the algorithm that creates the echo chamber on TikTok—Chloe didn't even know the MAGA conservative creators actually existed on TikTok.",
+      "zh": "而现实情况是，在 TikTok 上，他们互不关注，他们的粉丝也根本看不到彼此的内容。对 Chloe 来说，这简直令人震惊——由于算法在 TikTok 上制造了信息茧房，Chloe 甚至不知道 TikTok 上居然还存在 MAGA 保守派创作者。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1498,
+      "speaker": "Hao Wu",
+      "en": "For her, TikTok is all liberal. But, you know, I think as a filmmaker, I have the luxury of bringing them together.",
+      "zh": "在她看来，TikTok 上全都是自由派。不过，我觉得作为一名电影人，我有幸能把他们聚到一起。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1505,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah, that must have been fun. I mean, some people are going to come to this film thinking, come on...",
+      "zh": "是的，那一定很有意思。我是说，有些人来看这部电影时可能会想，拜托……"
+    },
+    {
+      "id": 129,
+      "start_sec": 1512,
+      "speaker": "Kaiser Kuo",
+      "en": "It's only an app, right? What's the big deal? What do you want that person to understand about what these three actually stood personally to lose?",
+      "zh": "不就是个应用嘛，有什么大不了的？你希望他们明白，这三个人个人层面究竟面临着怎样的损失？"
+    },
+    {
+      "id": 130,
+      "start_sec": 1522,
+      "speaker": "Hao Wu",
+      "en": "I think there are two levels of stakes, right, for this TikTok fight. Actually, three levels. The first one is obviously the livelihood of these creators.",
+      "zh": "我觉得在这场 TikTok 之争中，利害关系有两个层面，其实应该是三个层面。第一个层面显然是这些创作者的生计。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1535,
+      "speaker": "Kaiser Kuo",
+      "en": "Give me a sense. What kind of a livelihood are we talking about? Are they making hundreds of thousands?",
+      "zh": "给我个大概概念吧，我们说的是什么样的生计？他们能赚几十万美元吗？"
+    },
+    {
+      "id": 132,
+      "start_sec": 1539,
+      "speaker": "Hao Wu",
+      "en": "Hundreds of thousands of dollars, and maybe north of a million. Because, you know, I don't even know if they did a careful accounting themselves, like Chloe, right? Chloe's cookie business.",
+      "zh": "几十万美元，甚至可能超过一百万。因为我都不知道他们自己有没有仔细算过账，比如 Chloe 的饼干生意。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1551,
+      "speaker": "Hao Wu",
+      "en": "Only two years into her cookie business, they were making $1 million in revenue, and right now I think it's double or triple that. But I don't know how much their profit is, right?",
+      "zh": "她的饼干生意才做了两年，营收就达到了 100 万美元，现在我觉得已经翻倍甚至翻三倍了。不过我不知道他们的利润有多少。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1561,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, there's a lot of overhead with a cookie business.",
+      "zh": "是啊，做饼干生意各种成本很高。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1563,
+      "speaker": "Hao Wu",
+      "en": "Yeah, with the people and the rental of the commercial kitchen. So I think on one level it's definitely livelihood for these people, and it's not something they can easily replicate on Instagram Reels because the algorithms operate very differently between these platforms.",
+      "zh": "对，还有人工和商用厨房的租金。所以我认为在第一个层面上，这绝对关系到他们的生计，而且这是他们很难在 Instagram Reels 上轻易复制的，因为不同平台的算法运作方式差异很大。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1579,
+      "speaker": "Hao Wu",
+      "en": "The second level is more principled—the principle of free speech. Because a lot of observers, especially the ACLU, which is featured very prominently in the film, for them it's a speech issue.",
+      "zh": "第二个层面更具原则性，那就是言论自由的原则。因为很多观察人士，尤其是电影中着墨颇多的 ACLU（美国公民自由联盟），在他们看来这是一个言论问题。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1595,
+      "speaker": "Hao Wu",
+      "en": "Like, how can we shut down an application just because there are certain speeches you don't like, or even if you have certain valid national security suspicions about the app?",
+      "zh": "比如，我们怎么能仅仅因为存在某些你不喜欢的言论，或者哪怕你对这个应用存在某些合理的国家安全疑虑，就关停它呢？"
+    },
+    {
+      "id": 138,
+      "start_sec": 1606,
+      "speaker": "Hao Wu",
+      "en": "I think the third level of stake is really about how we're going to continue to control political discourse in our era.",
+      "zh": "我认为第三个层面的利害关系，其实是关于我们在这个时代该如何继续掌控政治话语权。"
+    },
+    {
+      "id": 139,
+      "start_sec": 1617,
+      "speaker": "Hao Wu",
+      "en": "I think people our age all know the power of X. We know the power of Elon Musk. But I think we are not sufficiently exposed to how other social media platforms are shaping political discourse, shaping political opinions, and mobilizing young voters, right?",
+      "zh": "我觉得我们这个年纪的人都知道 X 的力量，也知道 Elon Musk 的力量。但我认为我们还不够了解其他社交媒体平台是如何塑造政治话语、影响政治观点并动员年轻选民的。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1636,
+      "speaker": "Hao Wu",
+      "en": "Based on my limited understanding of TikTok after having made this film, I do believe TikTok has become a very powerful media and political tool. It's like, let's not be rash in the way we regulate these platforms, because that's going to have consequences for political participation in this country.",
+      "zh": "拍完这部电影后，基于我对 TikTok 有限的了解，我确实相信它已经成为一个非常强大的媒体和政治工具。所以在监管这些平台的方式上，我们不能操之过急，因为这会对这个国家的政治参与产生后果。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1658,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, absolutely. So they lost, as we've said, unanimously at the Supreme Court. The First Amendment argument didn't carry a single Supreme Court justice. And TikTok is still on their phones.",
+      "zh": "是的，完全正确。正如我们所说，他们在最高法院全票败诉了。第一修正案的论点没能说服哪怕一位大法官。但 TikTok 依然在他们的手机上。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1672,
+      "speaker": "Kaiser Kuo",
+      "en": "How do your three characters make sense of what they did now that it's over? Where has it left each of them emotionally? Do they feel like they won in some way even though they lost?",
+      "zh": "现在事情结束了，你片中的这三个角色如何看待他们所做的一切？这件事在情感上给他们各自留下了什么？他们会觉得自己虽然输了，但在某种程度上其实赢了吗？"
+    },
+    {
+      "id": 143,
+      "start_sec": 1688,
+      "speaker": "Hao Wu",
+      "en": "I think Chloe was the most articulate in the film. She felt kind of disillusioned by this whole process.",
+      "zh": "我觉得 Chloe 在片中表达得最清晰。她对整个过程感到有点幻灭。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1698,
+      "speaker": "Hao Wu",
+      "en": "Because during this legal fight, she was constantly sharing updates on TikTok about her role and the status of the case.",
+      "zh": "因为在这场法律抗争期间，她一直在 TikTok 上分享关于自己所扮演的角色以及案件进展的最新动态。"
+    },
+    {
+      "id": 145,
+      "start_sec": 1709,
+      "speaker": "Hao Wu",
+      "en": "For her, she had naively thought that by sharing her life story—how TikTok helped her build community, make a living, and support her entire family and her employees—somehow the justices or the judges in the circuit court would hear her story and understand where she's coming from.",
+      "zh": "她曾天真地以为，通过分享自己的人生故事——TikTok 如何帮她建立社群、谋生并养活全家和员工——最高法院的大法官或巡回法院的法官们总能听到她的故事，理解她的立场。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1733,
+      "speaker": "Hao Wu",
+      "en": "After the Supreme Court ruling, she felt completely ignored, right? Her story didn't count.",
+      "zh": "但在最高法院作出裁决后，她觉得自己完全被无视了，她的故事根本不重要。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1742,
+      "speaker": "Hao Wu",
+      "en": "And also, after watching how Trump—somebody she intensely disliked—tried to save TikTok, and understanding Trump is saving it because he benefited from TikTok, and seeing how geopolitical powers negotiate to reach a settlement on TikTok, she became like, \"Oh my God, we actually don't have as much power as we first thought.\"",
+      "zh": "而且，当她看到特朗普——一个她极其讨厌的人——试图拯救 TikTok，并明白他之所以这么做是因为他从中受益，同时又看到地缘政治力量如何通过谈判就 TikTok 达成和解时，她就觉得：“天哪，我们其实并没有自己起初以为的那么有力量。”"
+    },
+    {
+      "id": 148,
+      "start_sec": 1770,
+      "speaker": "Hao Wu",
+      "en": "So that's a little bit heartbreaking for me, watching her go through that.",
+      "zh": "所以看着她经历这些，我心里还是有点难过的。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1772,
+      "speaker": "Kaiser Kuo",
+      "en": "That turned her into like the world's first truly cynical cookie baker.",
+      "zh": "这把她变成了世界上第一个真正愤世嫉俗的饼干烘焙师。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1777,
+      "speaker": "Hao Wu",
+      "en": "But right now, at least she's like, \"I'm just going to focus on making good content.\" That little control she still has, right? To try to remain positive, try to keep on creating positive content.",
+      "zh": "不过现在，至少她觉得：“我就专注于做好内容吧。”她还保留着那么一点点掌控权，对吧？努力保持积极，继续创作正面的内容。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1790,
+      "speaker": "Kaiser Kuo",
+      "en": "Topher was less conflicted about this. He was just like, \"Yay, Trump! Trump to the rescue!\"",
+      "zh": "Topher 对此就没那么纠结了。他就是那种：“耶，特朗普！特朗普来救场了！”"
+    },
+    {
+      "id": 152,
+      "start_sec": 1794,
+      "speaker": "Hao Wu",
+      "en": "Trump all the way! He was, \"Yay, Trump all the way!\" But Topher right now is trying to do AI music on TikTok and Instagram Reels. It's a different story—maybe I'll film him or something.",
+      "zh": "一路力挺特朗普！他确实是那样。不过 Topher 现在正在尝试在 TikTok 和 Instagram Reels 上做 AI 音乐。那是另一个故事了，也许我以后会拍拍他什么的。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1808,
+      "speaker": "Kaiser Kuo",
+      "en": "Alongside the creators, the film actually leans on reporters who covered this story day in and day out—Drew Harwell of The Washington Post, Sapna Maheshwari of The New York Times among them. To me, they came across as sort of the film's neutral ground.",
+      "zh": "除了创作者之外，这部电影其实也倚重了日复一日追踪报道此事的记者——其中包括《华盛顿邮报》的 Drew Harwell、《纽约时报》的 Sapna Maheshwari 等人。对我来说，他们像是影片中的中立阵地。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1822,
+      "speaker": "Kaiser Kuo",
+      "en": "They don't argue for the ban or against it. They're the ones who are good at explaining all the complexities of the case, doing some of the sort of history that needs to be explained. They tell us what happened and what was actually known at each point along the way.",
+      "zh": "他们既不主张封禁，也不反对封禁。他们擅长解释这起案件的所有复杂性，梳理需要交代的历史背景。他们告诉我们究竟发生了什么，以及在每个时间节点上，外界实际上掌握了哪些信息。"
+    },
+    {
+      "id": 155,
+      "start_sec": 1840,
+      "speaker": "Kaiser Kuo",
+      "en": "What was the job that you had in mind for these guys? How did you decide who gets to speak for the facts of the story when the story is this contested?",
+      "zh": "你最初设想让这些人扮演什么角色？当一个故事如此充满争议时，你是如何决定由谁来代表故事的“事实”发声的？"
+    },
+    {
+      "id": 156,
+      "start_sec": 1850,
+      "speaker": "Hao Wu",
+      "en": "You mean which reporters I would include?",
+      "zh": "你是说我会选择哪些记者吗？"
+    },
+    {
+      "id": 157,
+      "start_sec": 1852,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, yeah. I mean, what was the job that you had in mind for, \"I'm going to have a New York Times reporter, I'm going to have a Washington Post reporter\"?",
+      "zh": "对，对。我的意思是，当你决定“我要找一位《纽约时报》的记者，再找一位《华盛顿邮报》的记者”时，你赋予他们的职能是什么？"
+    },
+    {
+      "id": 158,
+      "start_sec": 1859,
+      "speaker": "Hao Wu",
+      "en": "Yeah. I think the casting of these two reporters came out of my own research. I was reading a lot about which reporters have covered whom during the TikTok—because the TikTok ban saga has been happening for a long time, right? Since 2019 even, there started the national security concern of TikTok.",
+      "zh": "嗯，我觉得选定这两位记者源于我自己的调研。我读了很多报道，看哪些记者一直在追踪 TikTok——因为封禁 TikTok 这出大戏已经上演很久了，对吧？早在2019年，针对 TikTok 的国家安全担忧就已经开始了。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1880,
+      "speaker": "Hao Wu",
+      "en": "So reading their reporting—Sapna, the New York Times reporter, definitely I've been reading a lot of her reporting, sometimes on the pop culture aspect, pop culture influence of TikTok. And also, I'm based in New York, so it's natural for me to reach out to her.",
+      "zh": "所以读他们的报道时——Sapna 这位《纽约时报》的记者，我确实读过她很多报道，有时是关于流行文化方面的，TikTok 对流行文化的影响。而且我也住在纽约，所以联系她很自然。"
+    },
+    {
+      "id": 160,
+      "start_sec": 1898,
+      "speaker": "Hao Wu",
+      "en": "So for the reporter, my goal was basically like you said, a very kind of balanced viewpoint, especially telling the history, telling some of the complexity, and not to get too much of their own personal story or feelings into this film.",
+      "zh": "所以对于记者这个角色，我的目标基本就像你说的，提供一个非常平衡的视角，尤其是交代历史、展现其中的复杂性，同时不要把他们太多的个人故事或情绪带入到这部电影里。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1918,
+      "speaker": "Hao Wu",
+      "en": "But casting of Drew was—later on I realized I need to include some reporter who started covering TikTok earlier than Sapna. Because Drew started covering TikTok right around 2019, when TikTok was accused of censoring content around the Hong Kong protests.",
+      "zh": "但选择 Drew 是因为——后来我意识到需要加入一位比 Sapna 更早开始报道 TikTok 的记者。因为 Drew 大约在2019年就开始报道 TikTok 了，当时 TikTok 被指控在“香港反修例”示威期间审查内容。"
+    },
+    {
+      "id": 162,
+      "start_sec": 1937,
+      "speaker": "Hao Wu",
+      "en": "So he started really early, and then he covered how the content moderation policies evolved in the US. I felt like that was really, really important because algorithm and content moderation policies go hand in hand in inviting the US government's suspicion of some kind of content manipulation happening on TikTok.",
+      "zh": "所以他介入得非常早，而且追踪报道了美国的内容审核政策是如何演变的。我觉得这一点非常非常重要，因为算法和内容审核政策是相辅相成的，正是这两者引发了美国政府对 TikTok 上存在某种内容操纵的怀疑。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1961,
+      "speaker": "Kaiser Kuo",
+      "en": "And representing that suspicion, you sat down with people who really do believe in the threat. You had Raja Krishnamoorthi, who co-wrote the bill, who was the Democratic lead in the House Select Committee on US Competition with the Chinese Communist Party. James Lewis is in it.",
+      "zh": "而作为这种怀疑的代表，你也采访了那些真正相信存在威胁的人。你采访了共同起草该法案的 Raja Krishnamoorthi，他是众议院“美国与中国共产党战略竞争特设委员会”的民主党首席议员。James Lewis 也在片中。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1979,
+      "speaker": "Kaiser Kuo",
+      "en": "Having heard these guys out, what would you say is the strongest version of their case? And where for you do you think it runs out?",
+      "zh": "在听完这些人的陈述之后，你认为他们论点中最有力的部分是什么？而对你来说，你觉得这个论点在什么地方就站不住脚了？"
+    },
+    {
+      "id": 165,
+      "start_sec": 1990,
+      "speaker": "Hao Wu",
+      "en": "It's one thing that kind of struck me while making this film was my increasing realization that people who had actually worked in the government in some kind of security or law enforcement capacities, they sided with the government's argument that China is a risk.",
+      "zh": "在拍这部电影的过程中，有一件事让我印象很深，就是我越来越意识到，那些真正在政府的安全或执法部门工作过的人，都站在政府一边，认同“中国构成风险”这一论点。"
+    },
+    {
+      "id": 166,
+      "start_sec": 2014,
+      "speaker": "Hao Wu",
+      "en": "James Lewis, as well as Alan Rozenshtein, who's the University of Minnesota law professor—Alan worked at the Department of Justice before. So James Lewis worked for the government.",
+      "zh": "James Lewis 是这样，明尼苏达大学法学教授 Alan Rozenshtein 也是如此——Alan 以前在司法部工作过，James Lewis 也曾为政府效力。"
+    },
+    {
+      "id": 167,
+      "start_sec": 2029,
+      "speaker": "Hao Wu",
+      "en": "Based on what they told me, it's because they have seen so many instances, not just China, but also other countries—cybersecurity, cyber espionage activities. So for them, they tend to agree with the government.",
+      "zh": "根据他们告诉我的情况，这是因为他们见过太多案例了，不只是中国，还包括其他国家——网络安全、网络间谍活动等等。所以对他们来说，他们往往倾向于赞同政府的立场。"
+    },
+    {
+      "id": 168,
+      "start_sec": 2049,
+      "speaker": "Hao Wu",
+      "en": "So I think that made me—that's kind of interesting, because in China we have a saying, right? \"Pigu jueding naodai\"—where you sit determines how you think.",
+      "zh": "所以我就在想——这挺有意思的，因为中国有句俗话叫“屁股决定脑袋”，你坐在什么位置，就决定了你怎么思考。"
+    },
+    {
+      "id": 169,
+      "start_sec": 2060,
+      "speaker": "Kaiser Kuo",
+      "en": "Where you sit determines where you stand.",
+      "zh": "位置决定立场。"
+    },
+    {
+      "id": 170,
+      "start_sec": 2062,
+      "speaker": "Hao Wu",
+      "en": "Where you stand, right? So I think all of us, obviously, why we take a position on a particular divisive issue is definitely influenced by our past experience. I just found it fascinating that their past experience deeply influenced their current thinking around TikTok.",
+      "zh": "对，立场！所以我觉得，显然我们所有人之所以在某个充满争议的问题上采取某种立场，肯定都受到了过去经历的影响。我只是觉得很有意思，他们过去的经历深深地影响了他们如今对 TikTok 的看法。"
+    },
+    {
+      "id": 171,
+      "start_sec": 2081,
+      "speaker": "Hao Wu",
+      "en": "Secondly, I definitely think they do have a point that in the case what if US-China relationship deteriorates further, and there's a kind of war over Taiwan situation—would Chinese government use all its power to force ByteDance, and in turn force TikTok, to somehow...",
+      "zh": "其次，我确实觉得他们说得有一定道理：万一中美关系进一步恶化，比如出现台海爆发战争的情况——中国政府会不会动用一切权力去迫使字节跳动，进而迫使 TikTok，以某种方式去……"
+    },
+    {
+      "id": 172,
+      "start_sec": 2109,
+      "speaker": "Hao Wu",
+      "en": "...manipulate content on TikTok to influence views in the US? It's theoretically possible. It's certainly possible.",
+      "zh": "……操控 TikTok 上的内容来影响美国国内的舆论？这在理论上是可能的。绝对是可能的。"
+    },
+    {
+      "id": 173,
+      "start_sec": 2117,
+      "speaker": "Kaiser Kuo",
+      "en": "This is what it comes down to, that they're never forced to show you a smoking gun. All they will do is show you a loaded gun, right?",
+      "zh": "归根结底就是这样，他们从来不需要向你展示确凿的犯罪证据（smoking gun）。他们所做的只是向你展示一把上膛的枪（loaded gun），对吧？"
+    },
+    {
+      "id": 174,
+      "start_sec": 2128,
+      "speaker": "Hao Wu",
+      "en": "That's correct. In the film, even the reporters said that there's never been any smoking gun, just a loaded gun. But I guess it comes back to this tension between national security worries and civil liberty, right?",
+      "zh": "没错。在电影里，就连记者们也这么说，从来没有任何确凿的证据，只有一把上膛的枪。但我觉得这又回到了国家安全担忧和公民自由之间的张力，对吧？"
+    },
+    {
+      "id": 175,
+      "start_sec": 2149,
+      "speaker": "Kaiser Kuo",
+      "en": "This is the assumption that they're going to do their worst if they get the chance to. I feel like the surest way to ensure that they will do their worst is by assuming they will. It's just a terrible situation.",
+      "zh": "这就是假设一旦有机会，他们就会干出最坏的事。我觉得确保他们真的会干出最坏的事的最稳妥方法，就是先假设他们会这么做。这真是太糟糕的处境了。"
+    },
+    {
+      "id": 176,
+      "start_sec": 2164,
+      "speaker": "Kaiser Kuo",
+      "en": "Look at where it all ended up. The joint venture that closed this past January puts American data on Oracle servers and retains the algorithm there, which is a lot like what TikTok itself was pushing for and offered years ago under the name Project Texas.",
+      "zh": "看看事情最后的结局。今年一月敲定的合资企业把美国数据放在了 Oracle 的服务器上，并将算法保留在那里，这和 TikTok 自己几年前极力推动并提出的名为“德州计划”（Project Texas）的方案非常相似。"
+    },
+    {
+      "id": 177,
+      "start_sec": 2183,
+      "speaker": "Kaiser Kuo",
+      "en": "My friend Samm Sacks wrote a really good piece on this if you want to look that up. The big difference is who owns it: Oracle, Silver Lake, an Emirati fund called MGX, and ByteDance keeps just under 20% of it.",
+      "zh": "我的朋友 Samm Sacks 对此写过一篇非常好的文章，你们可以去查一下。最大的区别在于谁拥有它：Oracle、Silver Lake，以及一个名为 MGX 的阿联酋基金，而字节跳动只保留了不到 20% 的股份。"
+    },
+    {
+      "id": 178,
+      "start_sec": 2197,
+      "speaker": "Kaiser Kuo",
+      "en": "What does that outcome tell you about what the fight had been about all along?",
+      "zh": "这个结果让你觉得，这场争斗从头到尾到底是为了什么？"
+    },
+    {
+      "id": 179,
+      "start_sec": 2204,
+      "speaker": "Hao Wu",
+      "en": "There are different ways of looking at it. Some people I talked to after the deal was signed in January 2026—some were cynical. Some were saying this is exactly like Project Texas.",
+      "zh": "这件事有不同的看法。2026年1月协议签署后，我和一些人聊过，有些人很犬儒。他们说这和“德州计划”简直一模一样。"
+    },
+    {
+      "id": 180,
+      "start_sec": 2217,
+      "speaker": "Hao Wu",
+      "en": "By the way, I really wanted to include Project Texas in the film, but I couldn't find the screen time to tell it. It's very complicated, right?",
+      "zh": "顺便说一句，我真的很想把“德州计划”放进电影里，但我找不到足够的篇幅来讲述它。它太复杂了，对吧？"
+    },
+    {
+      "id": 181,
+      "start_sec": 2226,
+      "speaker": "Hao Wu",
+      "en": "So with Project Texas, TikTok and ByteDance were basically willing to let the US government monitor what's happening with its algorithm and its code deployment. They actually gave the US government a kill switch to kill TikTok altogether in the US if they find anything suspicious.",
+      "zh": "在“德州计划”中，TikTok 和字节跳动基本上愿意让美国政府监控其算法和代码部署的情况。他们甚至给了美国政府一个“终止开关”（kill switch），如果发现任何可疑之处，可以直接在美国彻底关停 TikTok。"
+    },
+    {
+      "id": 182,
+      "start_sec": 2245,
+      "speaker": "Hao Wu",
+      "en": "But the American government just didn't want to take that deal. One legitimate reason was that the US government is not in the role of constantly monitoring a commercial company's commercial activity, which is fair.",
+      "zh": "但美国政府就是不想接受那个协议。一个合理的理由是，美国政府的角色不是去持续监控一家商业公司的商业活动，这倒也公平。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2264,
+      "speaker": "Kaiser Kuo",
+      "en": "It's weird that you're saying this of a government that now owns 10% of Intel.",
+      "zh": "你说这话有点奇怪，毕竟这个政府现在可是拥有 Intel 10% 的股份。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2268,
+      "speaker": "Hao Wu",
+      "en": "That's true too, right? But in the end, the cynical view is that the deal is very similar to Project Texas, with the only difference being an ownership change on paper. In terms of operations, it's kind of similar to what Project Texas was envisioning, right?",
+      "zh": "那倒也是，对吧？但最终，比较犬儒的看法是，这个协议与“德州计划”非常相似，唯一的区别只是纸面上的所有权变更。在运营方面，它和“德州计划”所设想的差不多，对吧？"
+    },
+    {
+      "id": 185,
+      "start_sec": 2287,
+      "speaker": "Hao Wu",
+      "en": "The other view is that with the ownership change, yes, the US government can hold these American owners accountable if anything bad happens. In the past it was like, 'Oh, those owners are in China, we cannot hold them accountable,' if you believe that kind of argument.",
+      "zh": "另一种看法是，随着所有权的变更，是的，如果发生任何不好的事情，美国政府可以追究这些美国所有者的责任。过去则是那种说法：“哦，那些所有者在中国，我们没法追究他们的责任”——如果你相信这种论调的话。"
+    },
+    {
+      "id": 186,
+      "start_sec": 2306,
+      "speaker": "Kaiser Kuo",
+      "en": "Let's go back to that really strange week in January of 2025. With the ban just a few days away, hundreds of thousands of Americans suddenly downloaded Xiaohongshu.",
+      "zh": "让我们回到2025年1月那非常奇怪的一周。就在禁令即将生效的前几天，数十万美国人突然下载了小红书。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2318,
+      "speaker": "Kaiser Kuo",
+      "en": "They called themselves 'TikTok refugees' and started swapping memes and homework help with Chinese users, talking about 'meeting my Chinese spy' and 'staying in touch with my Chinese spy.' Very much tongue-in-cheek, very much sort of flipping the bird to the American government.",
+      "zh": "他们自称“TikTok 难民”，开始与中国用户互发表情包、互相辅导作业，嘴上还开玩笑说“见见我的中国间谍”、“和我的中国间谍保持联系”。这非常具有讽刺意味，很大程度上就是在对美国政府竖中指。"
+    },
+    {
+      "id": 188,
+      "start_sec": 2338,
+      "speaker": "Kaiser Kuo",
+      "en": "You were filming right through all of this. What did you make of this as it was happening? Did you think it was just a funny little piece of ephemera that was going to go away, or did you think this was a pretty meaningful phenomenon?",
+      "zh": "你当时一直在拍摄。事情发生的时候你怎么看？你觉得这只是一个很快就会过去的有趣小插曲，还是觉得这是一个相当有意义的现象？"
+    },
+    {
+      "id": 189,
+      "start_sec": 2351,
+      "speaker": "Hao Wu",
+      "en": "Personally, I wasn't too excited by the migration to RedNote, Xiaohongshu, at that time. It was obvious to me that China would start to regulate or control Xiaohongshu as all these Americans came in.",
+      "zh": "我个人当时对向 RedNote（小红书）的这波迁移并没有太兴奋。对我来说很明显，随着这么多美国人的涌入，中国方面一定会开始监管或控制小红书。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2370,
+      "speaker": "Kaiser Kuo",
+      "en": "Were you surprised when they didn't?",
+      "zh": "当他们没有这么做的时候，你感到惊讶吗？"
+    },
+    {
+      "id": 191,
+      "start_sec": 2372,
+      "speaker": "Hao Wu",
+      "en": "Wait, they did.",
+      "zh": "等等，他们做了。"
+    },
+    {
+      "id": 192,
+      "start_sec": 2373,
+      "speaker": "Kaiser Kuo",
+      "en": "They barely did.",
+      "zh": "他们几乎没怎么管。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2374,
+      "speaker": "Hao Wu",
+      "en": "Based on my understanding, first of all, they siloed out—I shouldn't speak to that because I haven't studied it for a while. I think Xiaohongshu did something to silo out the Chinese user base from the overseas user base. They didn't?",
+      "zh": "据我了解，首先，他们进行了隔离——我不该随便说，因为我有一阵子没关注了。我以为小红书做了些什么，把中国用户群和海外用户群隔离开了。他们没有吗？"
+    },
+    {
+      "id": 194,
+      "start_sec": 2393,
+      "speaker": "Kaiser Kuo",
+      "en": "No, no. It was all mixed in together.",
+      "zh": "不，没有。全都混在一起。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2396,
+      "speaker": "Hao Wu",
+      "en": "I guess I was talking to someone close to Xiaohongshu and they were so stressed out. They were trying to make some changes to accommodate all of that. But I feel like, like you said, it's more about the Americans, right?",
+      "zh": "我想我当时是跟一个接近小红书的人聊过，他们压力非常大，正试图做一些调整来适应这一切。但我觉得，就像你说的，这更多是关于美国人的，对吧？"
+    },
+    {
+      "id": 196,
+      "start_sec": 2410,
+      "speaker": "Hao Wu",
+      "en": "wanting to stick it up to the US government. It's a gesture. It's a gesture. Whether how long they could stay on Xiaohongshu, well, that's a completely different question, because Xiaohongshu, the way the app works, is very different from any of the American apps, right?",
+      "zh": "想要跟美国政府作对。这是一种姿态。至于他们能在小红书上待多久，那就是完全不同的问题了，因为小红书这个应用的运作方式，跟任何美国应用都非常不同，对吧？"
+    },
+    {
+      "id": 197,
+      "start_sec": 2424,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, very different, yeah.",
+      "zh": "是的，非常不同，没错。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2425,
+      "speaker": "Hao Wu",
+      "en": "Yeah, so to me that was just a really funny episode, really funny episode.",
+      "zh": "对，所以对我来说，那真是一段非常有趣的插曲，非常有趣。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2430,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I mean, I never would have guessed that it would have endured as long as it did. I was very pleased to see—I mean, it wasn't just that week, though. That was the same week where, you know, DeepSeek came out.",
+      "zh": "是的，我是说，我从没想过它能持续这么久。我很高兴看到——不过，不只是那一周。那也是DeepSeek发布的那一周。"
+    },
+    {
+      "id": 200,
+      "start_sec": 2444,
+      "speaker": "Kaiser Kuo",
+      "en": "And, you know, it wasn't very long before IShowSpeed made his first trip to China. And that sort of kick-started this whole thing that culminated in October of that year, you know, with Chinamaxxing, you know.",
+      "zh": "而且没过多久，IShowSpeed就进行了他的首次中国之行。这某种程度上开启了整个潮流，并在那年十月达到了高潮，就是所谓的“Chinamaxxing”（极致中国风潮）。"
+    },
+    {
+      "id": 201,
+      "start_sec": 2456,
+      "speaker": "Hao Wu",
+      "en": "Absolutely. I feel like for me what's interesting from the Xiaohongshu migration as well as Chinamaxxing is that it became really obvious that people on TikTok, they don't buy into any of the national security or China hawk hysteria, right?",
+      "zh": "完全同意。我觉得对我来说，小红书迁徙以及“Chinamaxxing”有趣的地方在于，它非常明显地表明，TikTok上的人根本不买那些国家安全或对华鹰派歇斯底里的账，对吧？"
+    },
+    {
+      "id": 202,
+      "start_sec": 2475,
+      "speaker": "Hao Wu",
+      "en": "So that to me was revealing, is that young people, they're much more welcoming, much more open, right?",
+      "zh": "所以这对我来说很能说明问题，就是年轻人要友好得多，开放得多，对吧？"
+    },
+    {
+      "id": 203,
+      "start_sec": 2482,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, I thought that was fascinating. I mean, I think that had to do in part with the very warm welcome that these TikTok refugees received on Xiaohongshu, by the segment of society that Xiaohongshu users represent.",
+      "zh": "是的，我觉得这非常迷人。我觉得这在一定程度上与这些“TikTok难民”在小红书上受到的热烈欢迎有关，这取决于小红书用户所代表的社会群体。"
+    },
+    {
+      "id": 204,
+      "start_sec": 2494,
+      "speaker": "Kaiser Kuo",
+      "en": "You know, these are wealthy, mostly, you know, women in their late 20s to say early 40s, in cosmopolitan areas. They have these lovely apartments and cute pets and cute little outfits, and they work, you know, reputable office jobs.",
+      "zh": "这些人富裕，大多是二十多岁末到四十岁出头、居住在大都市地区的女性。她们有漂亮的公寓、可爱的宠物和精致的小衣服，而且做着体面的白领工作。"
+    },
+    {
+      "id": 205,
+      "start_sec": 2512,
+      "speaker": "Kaiser Kuo",
+      "en": "And many of them speak English. And it was sort of the best possible corner of the Chinese internet for these people to open up and feel like, wow, you know, we've been lied to all this time about what China is about.",
+      "zh": "而且她们中很多人会说英语。这某种程度上是中国互联网上最适合这群人敞开心扉的角落，让他们觉得，哇，我们一直以来关于中国是什么样的都被骗了。"
+    },
+    {
+      "id": 206,
+      "start_sec": 2526,
+      "speaker": "Kaiser Kuo",
+      "en": "As I promised, I do want to set this TikTok story alongside a couple of others. The balloon spotted over Montana and shot down off of the coast of South Carolina in early February of 2023.",
+      "zh": "正如我所承诺的，我确实想把这个TikTok的故事与其他几件事放在一起看。比如2023年2月初在蒙大拿州上空被发现、随后在南卡罗来纳州海岸被击落的那个气球。"
+    },
+    {
+      "id": 207,
+      "start_sec": 2541,
+      "speaker": "Kaiser Kuo",
+      "en": "Seven weeks later, the CEO of TikTok, Shou Chew, was in front of the House Energy and Commerce Committee. How did you think about the mood of that moment as you were telling the story? I mean, it was this moment of panic, right? The balloon thing.",
+      "zh": "七周后，TikTok首席执行官周受资出现在美国众议院能源与商业委员会面前。在讲述这个故事时，你怎么看待当时的那种氛围？我是说，那是一个充满恐慌的时刻，对吧？就是气球事件。"
+    },
+    {
+      "id": 208,
+      "start_sec": 2559,
+      "speaker": "Hao Wu",
+      "en": "Absolutely. I think one person I interviewed—I didn't include that bit of the interview in the film—that person was telling me, watching Shou Chew being grilled on Capitol Hill, Shou Chew reminded that person of being a mafia boss.",
+      "zh": "绝对是。我记得我采访过的一个人——我没有把那段采访剪进电影里——那个人告诉我，看着周受资在国会山被质询，周受资让他想起了黑手党老大。"
+    },
+    {
+      "id": 209,
+      "start_sec": 2575,
+      "speaker": "Hao Wu",
+      "en": "I was kind of shocked. I was like, Shou Chew was the one... So basically that person was implying Shou Chew was being very combative, was being evasive, was being like a mafia boss trying to, and also like kind of swaggering to some degree.",
+      "zh": "我当时有点震惊。我就想，周受资是那个……所以那个人基本上是在暗示周受资非常具有好斗性，躲躲闪闪，像个黑手党老大一样，而且在某种程度上还有点大摇大摆、不可一世。"
+    },
+    {
+      "id": 210,
+      "start_sec": 2595,
+      "speaker": "Hao Wu",
+      "en": "I was like, that's totally not my impression of Shou Chew's performance. Not at all! I feel like from my perspective, Shou Chew was the one who's being grilled, who was barely, you know, grabbing onto anything trying to stay afloat, right?",
+      "zh": "我当时就想，这完全不是我对周受资表现的印象。完全不是！从我的角度看，周受资是那个被拷问的人，几乎是在拼命抓住任何东西试图勉强维持，对吧？"
+    },
+    {
+      "id": 211,
+      "start_sec": 2611,
+      "speaker": "Hao Wu",
+      "en": "So I do feel like around that time, on Capitol Hill, there was such antagonism towards China. They were viewing anybody deeply suspiciously, right? So I think the whole TikTok debate played into that paranoia, in my view.",
+      "zh": "所以我确实觉得在那个时候，国会山对华有如此强烈的敌意。他们看谁都带着深深的怀疑，对吧？所以我认为，整个TikTok辩论迎合了那种偏执情绪。"
+    },
+    {
+      "id": 212,
+      "start_sec": 2634,
+      "speaker": "Hao Wu",
+      "en": "But I also don't want to minimize the legitimate concerns they have because of their, you know, prior experiences.",
+      "zh": "但我也并不想淡化他们基于过往经验而产生的合理担忧。"
+    },
+    {
+      "id": 213,
+      "start_sec": 2644,
+      "speaker": "Kaiser Kuo",
+      "en": "I mean, I don't want to litigate the Jensen Huang affair, obviously not—nobody really knows enough yet. There's a real export control question in there, I suppose, that is still being investigated.",
+      "zh": "我是说，我不想去评判Jensen Huang事件，显然不行——目前还没有人真正了解足够多的情况。我想那里确实存在一个真正的出口管制问题，目前仍在调查中。"
+    },
+    {
+      "id": 214,
+      "start_sec": 2655,
+      "speaker": "Kaiser Kuo",
+      "en": "But as I've watched that whole thing unfold these last few weeks, I kept thinking about your film: the intelligence assessments nobody outside can actually read, the unnamed officials, a public that's asked to take a great deal just on faith, on trust, on the say-so of the government.",
+      "zh": "但在过去几周看着整件事展开的过程中，我一直在想你的电影：外界没人能真正看到的情报评估、匿名的官员、被要求仅凭信念、信任和政府的一面之词就接受大量信息的公众。"
+    },
+    {
+      "id": 215,
+      "start_sec": 2674,
+      "speaker": "Kaiser Kuo",
+      "en": "And above all, this background assumption that China is bad, right? China is going to do its worst if given the chance. So after three years steeped in the TikTok story, do you see a pattern across these episodes? And where does the comparison break down?",
+      "zh": "最重要的是，这种背景假设，即中国是坏的，对吧？只要有机会，中国就会干最坏的事。那么在沉浸于TikTok故事三年之后，你在这些事件中看到某种模式了吗？这种类比又在什么地方不成立呢？"
+    },
+    {
+      "id": 216,
+      "start_sec": 2693,
+      "speaker": "Hao Wu",
+      "en": "I think I've made two films now about Supreme Court cases, right? So I think...",
+      "zh": "我想我现在已经拍了两部关于最高法院案件的电影了，对吧？所以我认为……"
+    },
+    {
+      "id": 217,
+      "start_sec": 2703,
+      "speaker": "Hao Wu",
+      "en": "I've had definitely a lot more understanding of how the US political system works than before. During the filming of TikTok Never Dies, one person told me, 'All these congressional hearings, they're just kabukis.'",
+      "zh": "我现在对美国政治制度的运作方式肯定有了比以前多得多的了解。在拍摄《TikTok Never Dies》期间，有个人告诉我：“所有这些国会听证会，都只是演戏（kabuki）罢了。”"
+    },
+    {
+      "id": 218,
+      "start_sec": 2721,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah.",
+      "zh": "没错。"
+    },
+    {
+      "id": 219,
+      "start_sec": 2722,
+      "speaker": "Hao Wu",
+      "en": "They're just doing an act. The politicians just want to be on the air, doing some posturing. I mean, there is some attempt to get to the bottom of the truth, but mostly it's not.",
+      "zh": "他们只是在演戏。政客们只想上电视镜头，摆摆姿态。我是说，确实有一些试图查明真相的努力，但大多数情况下并非如此。"
+    },
+    {
+      "id": 220,
+      "start_sec": 2740,
+      "speaker": "Hao Wu",
+      "en": "So with that in mind, there's definitely a lot of parallels between what TikTok went through on Capitol Hill and what Jensen Huang went through, right? Like you said, politicians keep on saying there's evidence China's using TikTok to do content manipulation.",
+      "zh": "所以考虑到这一点，TikTok在国会山的遭遇与Jensen Huang的遭遇之间肯定有很多相似之处，对吧？就像你说的，政客们一直说有证据表明中国在利用TikTok进行内容操纵。"
+    },
+    {
+      "id": 221,
+      "start_sec": 2756,
+      "speaker": "Hao Wu",
+      "en": "And at the end of the day, everybody's guessing—I talked to many legal experts—the US government probably has evidence of one instance where the Chinese government asked TikTok to remove some content in another country, definitely not the US.",
+      "zh": "但归根结底，大家都在猜——我问过很多法律专家——美国政府可能有一项证据，证明中国政府曾要求TikTok删除另一个国家（绝对不是美国）的某些内容。"
+    },
+    {
+      "id": 222,
+      "start_sec": 2774,
+      "speaker": "Kaiser Kuo",
+      "en": "Okay.",
+      "zh": "好吧。"
+    },
+    {
+      "id": 223,
+      "start_sec": 2775,
+      "speaker": "Hao Wu",
+      "en": "But they didn't want to disclose it, because their argument is that by disclosing this, they could reveal their sources. But I think by revealing it, it's going to weaken their argument, because TikTok has definitely no evidence they have done anything wrong in the US.",
+      "zh": "但他们不想披露，因为他们的理由是披露可能会暴露他们的消息来源。但我认为，披露反而会削弱他们的论点，因为绝对没有证据表明TikTok在美国做错了任何事。"
+    },
+    {
+      "id": 224,
+      "start_sec": 2790,
+      "speaker": "Hao Wu",
+      "en": "So right now I do feel like that kind of withholding of security evidence around Jensen Huang, and also all this posturing on Capitol Hill, I kind of just want to tune out, because this is not about getting to the bottom of the truth, right?",
+      "zh": "所以现在我确实觉得，围绕Jensen Huang隐瞒安全证据的做法，以及国会山上所有的这些摆姿态，我都有点想屏蔽掉了，因为这根本不是为了查明真相，对吧？"
+    },
+    {
+      "id": 225,
+      "start_sec": 2808,
+      "speaker": "Hao Wu",
+      "en": "I want to hear more evidence about how Nvidia evaded export control. I want to hear more evidence about that rather than just like, 'Oh, there's some unnamed sources, a classified briefing that indicated he's guilty,' and then the media just names him as guilty without examining the evidence.",
+      "zh": "我想听到更多关于英伟达如何规避出口管制的证据，而不是仅仅听到“哦，有一些匿名消息来源、一份机密简报表明他有罪”，然后媒体甚至不审视证据就跟着给他定罪。"
+    },
+    {
+      "id": 226,
+      "start_sec": 2827,
+      "speaker": "Kaiser Kuo",
+      "en": "That's right. So Hao, you've lived and worked in both countries, and you've been steeped in the internet cultures of both. A lot of Americans who supported the ban on TikTok made an argument about reciprocity, right?",
+      "zh": "没错。那么浩，你在两个国家都生活和工作过，也沉浸在两国的互联网文化中。很多支持封禁TikTok的美国人提出了一个关于对等（reciprocity）的论点，对吧？"
+    },
+    {
+      "id": 227,
+      "start_sec": 2840,
+      "speaker": "Kaiser Kuo",
+      "en": "They said, 'China shut out our platforms years ago—you can't get on Facebook, YouTube, or Twitter. So why should we host their platform?' How do you think about that argument having watched this whole thing play out?",
+      "zh": "他们说：“中国多年前就把我们的平台拒之门外——你上不了Facebook、YouTube或Twitter。那我们为什么要接纳他们的平台？”在亲眼目睹整件事的发展后，你怎么看这个论点？"
+    },
+    {
+      "id": 228,
+      "start_sec": 2856,
+      "speaker": "Hao Wu",
+      "en": "I think all of those arguments against TikTok, on a purely logical level, they are valid. They're all valid arguments. But for me, the longer I've lived in the US—that's why I say TikTok Never Dies is really about America—it's about what kind of principle we want to uphold in this country.",
+      "zh": "我认为，所有这些反对TikTok的论点，在纯粹的逻辑层面上都是成立的。它们都是站得住脚的论点。但对我来说，我在美国住得越久——这就是为什么我说《TikTok Never Dies》其实是关于美国的——它关乎的是我们想在这个国家维护什么样的原则。"
+    },
+    {
+      "id": 229,
+      "start_sec": 2883,
+      "speaker": "Hao Wu",
+      "en": "For me, that kind of principled stance probably is far more important than some commercial reciprocal arrangement, whether we want to play tit-for-tat with China.",
+      "zh": "对我来说，这种有原则的立场可能比某种商业上的对等安排、或者我们是否要与中国针锋相对（tit-for-tat）要重要得多。"
+    },
+    {
+      "id": 230,
+      "start_sec": 2894,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, exactly. I mean, that's my attitude exactly. When I hear those arguments, I say, 'So you're suggesting that we should be like China then?'",
+      "zh": "是的，完全没错。这正是我的态度。当我听到那些论点时，我会说：“所以你的意思是我们应该变得像中国一样吗？”"
+    },
+    {
+      "id": 231,
+      "start_sec": 2903,
+      "speaker": "Hao Wu",
+      "en": "Exactly! China controls speech so heavily—do we want to go there? We definitely don't. We want to maintain our freedom of speech, even when sometimes that creates challenges for us.",
+      "zh": "完全正确！中国对言论的管控如此严格——我们想走到那一步吗？我们绝对不想。我们想维护我们的言论自由，即使有时这会给我们带来挑战。"
+    },
+    {
+      "id": 232,
+      "start_sec": 2915,
+      "speaker": "Hao Wu",
+      "en": "And also, China blocks us, we shouldn't block good products from them—especially when American users are already using it for creative expression and political expression in this country. That's the difference.",
+      "zh": "而且，中国封锁我们，我们不应该封锁他们的好产品——尤其是当美国用户已经在使用它进行创意表达和政治表达的时候。这就是区别所在。"
+    },
+    {
+      "id": 233,
+      "start_sec": 2936,
+      "speaker": "Hao Wu",
+      "en": "In some ways, TikTok was really smart. They grew really, really fast—too big to fail at this point, right? Because they are too big, shutting it down impacts American speech.",
+      "zh": "从某些方面来说，TikTok非常聪明。他们发展得非常非常快——到目前为止已经大而不能倒了，对吧？正因为他们太大了，关停它会影响到美国的言论。"
+    },
+    {
+      "id": 234,
+      "start_sec": 2948,
+      "speaker": "Kaiser Kuo",
+      "en": "Hao, you've talked elsewhere about the AI-generated short dramas that are coming out of China. Just last week, China moved to ban a lot of them—they removed some 500,000 or more series. Is that possibly where your attention is going to go next? What is next for you, do you know yet?",
+      "zh": "浩，你在别处谈到过来自中国的AI生成短剧。就在上周，中国采取行动封禁了很多这类短剧——他们下架了约50万部甚至更多的剧集。这可能是你接下来关注的重点吗？你下一步有什么计划，现在确定了吗？"
+    },
+    {
+      "id": 235,
+      "start_sec": 2966,
+      "speaker": "Hao Wu",
+      "en": "I think for me, because I'm raising my kids in America, I want to make more films about America now, rather than before when my focus was primarily China. So there are two projects I'm planning right now. One is a narrative feature adaptation of my Netflix short, All in My Family.",
+      "zh": "对我来说，因为我正在美国抚养孩子，所以我现在想拍更多关于美国的电影，而不是像以前那样主要关注中国。所以我现在正在筹备两个项目。一个是把我之前的Netflix短片《All in My Family》改编成剧情长片。"
+    },
+    {
+      "id": 236,
+      "start_sec": 2985,
+      "speaker": "Hao Wu",
+      "en": "That's in motion, so it's going to be my first narrative film.",
+      "zh": "这个项目已经在推进中了，所以它将是我的第一部剧情长片。"
+    },
+    {
+      "id": 237,
+      "start_sec": 2992,
+      "speaker": "Hao Wu",
+      "en": "working with actors. So one direction I want to pursue more is basically telling more Asian-American and Asian immigrant stories, because in America I still feel like we don't have enough of that story.",
+      "zh": "和演员一起合作。所以我希望更多探索的一个方向，基本上就是讲述更多亚裔美国人和亚裔移民的故事，因为我觉得在美国，这类故事还是远远不够。"
+    },
+    {
+      "id": 238,
+      "start_sec": 3003,
+      "speaker": "Hao Wu",
+      "en": "The second direction definitely is AI. I feel like let's stop fighting. AI for me, I don't know how you feel, AI for me is an existential threat, right? I want to do more around AI.",
+      "zh": "第二个方向绝对是AI。我觉得别再抗拒了。对我来说——我不知道你怎么看——AI对我而言是一种生存威胁，对吧？我想围绕AI做更多东西。"
+    },
+    {
+      "id": 239,
+      "start_sec": 3017,
+      "speaker": "Hao Wu",
+      "en": "It's just how to, as a filmmaker rather than a journalist, right? What kind of story, what kind of character can I focus on, can I tell? What kind of story can I tell that's going to be compelling two years, three years down the road?",
+      "zh": "只是作为一名电影人，而不是记者，对吧？我可以聚焦于什么样的故事、什么样的人物去讲述？什么样的故事在两年、三年后依然会引人入胜？"
+    },
+    {
+      "id": 240,
+      "start_sec": 3032,
+      "speaker": "Kaiser Kuo",
+      "en": "Well, let's leave it there. Thank you so much. So just tell the listeners really quickly where they can see the film when it comes out in January.",
+      "zh": "好，我们今天就聊到这里。非常感谢。能简单告诉听众们，一月份电影上映时他们可以在哪里看到吗？"
+    },
+    {
+      "id": 241,
+      "start_sec": 3039,
+      "speaker": "Hao Wu",
+      "en": "Oh yeah, so we are doing a virtual cinema release of TikTok Never Dies in January over the Martin Luther King Day weekend. So if people are interested, just visit tiktokneverdies.com to find out more details.",
+      "zh": "哦，对，我们将在一月的马丁·路德·金纪念日周末进行《TikTok Never Dies》的虚拟影院线上放映。如果大家感兴趣，可以访问 tiktokneverdies.com 了解更多详情。"
+    },
+    {
+      "id": 242,
+      "start_sec": 3053,
+      "speaker": "Kaiser Kuo",
+      "en": "Oh, fantastic. Great, great, great. I cannot recommend it more highly. You will be entertained and enlightened.",
+      "zh": "太棒了，太好了。我再怎么强烈推荐都不为过。你们一定会看得津津有味，而且有所启发。"
+    },
+    {
+      "id": 243,
+      "start_sec": 3059,
+      "speaker": "Kaiser Kuo",
+      "en": "Let's move on to the next segment of the show called Paying It Forward, where I'd like you to nominate—I'm sure you've met many of them—a young filmmaker, up and coming, whose work we should be paying attention to.",
+      "zh": "我们进入节目的下一个环节“薪火相传”（Paying It Forward）。我想请你提名一位——我相信你见过不少——值得我们关注的新锐年轻电影人。"
+    },
+    {
+      "id": 244,
+      "start_sec": 3071,
+      "speaker": "Kaiser Kuo",
+      "en": "Somebody who's working in documentary ideally, and maybe connected to China in some way, even better.",
+      "zh": "最好是拍纪录片的，如果和中国有某种联系，那就更好了。"
+    },
+    {
+      "id": 245,
+      "start_sec": 3076,
+      "speaker": "Hao Wu",
+      "en": "Oh, I think maybe Nanfu Wang is a filmmaker you could consider. She makes a lot of films about China, about the social issues that China suffers. And yeah, she may have a new film coming up.",
+      "zh": "哦，我觉得也许你们可以考虑一下王男栿。她拍了很多关于中国的电影，关注中国面临的各种社会问题。而且对，她可能快有新片要上映了。"
+    },
+    {
+      "id": 246,
+      "start_sec": 3094,
+      "speaker": "Kaiser Kuo",
+      "en": "Nanfu Wang, you said? Okay, great, great. Where is she based?",
+      "zh": "你说的是王男栿？好的，太好了。她目前住在哪里？"
+    },
+    {
+      "id": 247,
+      "start_sec": 3098,
+      "speaker": "Hao Wu",
+      "en": "She's based in New Jersey.",
+      "zh": "她住在新泽西。"
+    },
+    {
+      "id": 248,
+      "start_sec": 3099,
+      "speaker": "Kaiser Kuo",
+      "en": "Okay, all right, we'll check her out. I'll make sure to do that. And what about for recommendations that we have on the show every week? What do you have for us? A book, a movie, a film, another documentary, anything?",
+      "zh": "好的，我们会去关注她的，我一定会去了解。那每周节目的推荐环节呢？你有什么想推荐给大家的？书、电影、其他纪录片，什么都可以。"
+    },
+    {
+      "id": 249,
+      "start_sec": 3112,
+      "speaker": "Hao Wu",
+      "en": "I think for me, one of the most influential books was Jonathan Spence's To Change China.",
+      "zh": "我觉得对我影响最大的一本书，是史景迁（Jonathan Spence）的《改变中国》（To Change China）。"
+    },
+    {
+      "id": 250,
+      "start_sec": 3117,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, it's a great book.",
+      "zh": "是啊，那是本非常棒的书。"
+    },
+    {
+      "id": 251,
+      "start_sec": 3118,
+      "speaker": "Hao Wu",
+      "en": "Yeah, my fantasy is always making an anthology TV show about all these foreigners going to China wanting to change China, and then they had different experiences, right? A lot of setbacks.",
+      "zh": "对，我一直幻想拍一部单元剧，讲所有这些想去中国、想要改变中国的外国人，以及他们各自不同的经历，对吧？有很多挫折。"
+    },
+    {
+      "id": 252,
+      "start_sec": 3132,
+      "speaker": "Hao Wu",
+      "en": "So I think that book taught me humility. Because when we were younger, we're always like, if only we could change this and this about this system, the whole country would be different.",
+      "zh": "所以我认为那本书教会了我谦卑。因为年轻的时候，我们总是觉得，只要能改变这个制度里的这儿和那儿，整个国家就会不一样。"
+    },
+    {
+      "id": 253,
+      "start_sec": 3144,
+      "speaker": "Hao Wu",
+      "en": "But reading that book made me realize so many people before me had tried to change it. And the system has its own logic. It can be nudged, but it cannot be completely revamped right away. So I highly recommend that book.",
+      "zh": "但读了那本书之后我意识到，在我之前已经有那么多人都试着改变过它。而这个体系有它自己的逻辑。它可以被微调，但不可能立刻被彻底改造。所以我强烈推荐这本书。"
+    },
+    {
+      "id": 254,
+      "start_sec": 3160,
+      "speaker": "Kaiser Kuo",
+      "en": "That's a great recommendation. It's an evergreen recommendation. Jonathan Spence's To Change China.",
+      "zh": "这个推荐太棒了，是一本常读常新的书。史景迁的《改变中国》。"
+    },
+    {
+      "id": 255,
+      "start_sec": 3167,
+      "speaker": "Kaiser Kuo",
+      "en": "I'm going to recommend a book as well. It's called The Book of China: A Persian Merchant's Description of the Ming State for the Ottoman Court by Ali Akbar Khatayi. It was edited and translated by Kaveh Hemmat, John Curry, and Hyunhee Park.",
+      "zh": "我也来推荐一本书，叫《中国纪行》（The Book of China: A Persian Merchant's Description of the Ming State for the Ottoman Court），作者是 Ali Akbar Khatayi，由 Kaveh Hemmat、John Curry 和 Hyunhee Park 编辑并翻译。"
+    },
+    {
+      "id": 256,
+      "start_sec": 3183,
+      "speaker": "Kaiser Kuo",
+      "en": "And I just have a copy of it sitting over here. Yeah, highly recommend it. I've just tucked in and read a couple of chapters and the intro is really interesting.",
+      "zh": "我手边正好放着一本。对，强烈推荐。我刚读了几章，导言部分就非常有趣。"
+    },
+    {
+      "id": 257,
+      "start_sec": 3195,
+      "speaker": "Kaiser Kuo",
+      "en": "Once he starts in, it's just fascinating to hear this man. He is himself from what's modern, you know, Western Central Asia, probably Uzbekistan or Kazakhstan, but he makes his way to China during the late 15th century, I guess early 16th century, and he spends quite a bit of time in China.",
+      "zh": "一旦进入正文，听这个人讲述就太引人入胜了。他本人来自现代意义上的中亚西部，可能是乌兹别克斯坦或哈萨克斯坦，但在15世纪末、我想应该是16世纪初来到了中国，并在中国待了相当长一段时间。"
+    },
+    {
+      "id": 258,
+      "start_sec": 3217,
+      "speaker": "Kaiser Kuo",
+      "en": "It's a really interesting counterpoint if you've read, you know, The Travels of Marco Polo or any of the great travelers like Ibn Battuta. The things that he decides to focus on and zero in on—really, really fascinating stuff.",
+      "zh": "如果你读过《马可·波罗游记》，或者伊本·白图泰等其他伟大旅行家的作品，这本书是一个非常有趣的参照。他决定聚焦和关注的东西，真的非常迷人。"
+    },
+    {
+      "id": 259,
+      "start_sec": 3234,
+      "speaker": "Kaiser Kuo",
+      "en": "So this is a great addition to my library. Very glad to have it. The Book of China: A Persian Merchant's Description of the Ming State for the Ottoman Court by Ali Akbar Khatayi.",
+      "zh": "所以我很高兴把它收入我的书架。再次推荐 Ali Akbar Khatayi 的《中国纪行》（The Book of China）。"
+    },
+    {
+      "id": 260,
+      "start_sec": 3246,
+      "speaker": "Kaiser Kuo",
+      "en": "Thanks, Hao.",
+      "zh": "谢谢你，浩。"
+    },
+    {
+      "id": 261,
+      "start_sec": 3247,
+      "speaker": "Hao Wu",
+      "en": "Thank you, Kaiser. It's been a great conversation.",
+      "zh": "谢谢你，Kaiser，聊得非常愉快。"
+    },
+    {
+      "id": 262,
+      "start_sec": 3249,
+      "speaker": "Kaiser Kuo",
+      "en": "Yeah, let's go get some lunch. All right.",
+      "zh": "走吧，咱们吃午饭去。好嘞。"
+    },
+    {
+      "id": 263,
+      "start_sec": 3252,
+      "speaker": "Kaiser Kuo",
+      "en": "Thanks again to the East Asian Studies Center and the Mershon Center for International Security Studies, both at The Ohio State University, and they're supporting me this year through a grant from the Henry Luce Foundation.",
+      "zh": "再次感谢俄亥俄州立大学的东亚研究中心和默申国际安全研究中心，他们今年通过亨利·卢斯基金会的资助支持本节目。"
+    },
+    {
+      "id": 264,
+      "start_sec": 3266,
+      "speaker": "Kaiser Kuo",
+      "en": "The East Asian Studies Center administers an interdisciplinary MA in East Asian Studies, so if you're interested in learning more about that program or supporting the work of the center, please visit easc.osu.edu.",
+      "zh": "东亚研究中心开设了东亚研究跨学科硕士项目，如果您有兴趣了解该项目或支持中心的工作，请访问 easc.osu.edu。"
+    }
+  ]
+}

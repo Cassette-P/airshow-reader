@@ -3,8 +3,26 @@
   "show_id": "sinica",
   "podcast_title": "Sinica Podcast",
   "rss_url": "https://rss.art19.com/sinica",
-  "updated_at": "2026-12-21T11:15:11Z",
+  "updated_at": "2026-12-30T04:43:05Z",
   "episodes": [
+    {
+      "guid": "gid://art19-episode-locator/V0/q445ROqMJg3RV2D_j1uSB3JtBEe6habEE97JAU-qXnk",
+      "title": "Documentarian Hao Wu on “TikTok Never Dies”: The Ban, the Court, and America’s China Panic",
+      "pub_date": "2026-12-29T16:00:00Z",
+      "duration_sec": 3330,
+      "audio_url": "https://rss.art19.com/episodes/49367444-2f2a-4eab-97b1-71fee03815eb.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "file": "episodes/gid_art19-episode-locator_V0_q445ROqMJg3RV2D_j1uSB3JtBEe6habEE97JAU-qXnk.json",
+      "summary_zh": "本期节目中，Kaiser Kuo 与纪录片导演吴皓围绕其新片《TikTok Never Dies》展开深度对话。影片追踪了起诉美国政府禁令并上诉至最高法院的三位 TikTok 创作者，最终最高法院以 9 比 0 判其败诉，而该应用却在特朗普推动的合资分拆交易下得以存续。吴皓认为，这本质上是一部关于美国的电影，聚焦言论自由、创作者生计与国家安全之间的深层张力，而非单纯的中国科技故事。双方探讨了字节跳动在片中的缺席、国安派“有上膛的枪却无确凿罪证”的指控逻辑、“得克萨斯计划”与最终合资方案的异同，以及“TikTok 难民”涌入小红书所折射出的年轻一代心态。二人还将 TikTok 风波与气球事件、黄仁勋涉出口管制调查并置，剖析贯穿美国三届政府的“对华道德恐慌”与国会听证的表演政治，并强调美国不应因对等报复而背离自身的言论自由原则。",
+      "key_takeaways_zh": [
+        "《TikTok Never Dies》以美国创作者视角切入，折射出社交媒体已从单纯的网红经济演变为国内政治与地缘博弈争夺话语权的核心战场。",
+        "美国国安界对 TikTok 的指控始终停留在“上膛的枪”式的潜在风险假设上，缺乏“冒烟的枪”级别的实证，凸显国家安全逻辑与宪法第一修正案的持久冲突。",
+        "最终落地的 TikTok 美国合资剥离方案在数据托管与运营架构上酷似早年的“得克萨斯计划”，核心差异仅在于纸面所有权向美国资本转移。",
+        "美国年轻用户涌入小红书自称“TikTok 难民”及随后的“Chinamaxxing”热潮，表明年轻一代并不买账华盛顿的对华鹰派叙事，且对政府禁令采取戏谑反抗姿态。",
+        "吴皓与 Kaiser Kuo 均认为，面对中国封禁美国平台，“对等报复”虽在商业逻辑上成立，但美国更应坚守自身言论自由原则，而非在审查问题上向中国看齐。"
+      ],
+      "highlights_count": 8,
+      "transcript_count": 264
+    },
     {
       "guid": "gid://art19-episode-locator/V0/DNJrbCppeRNUEkGbFqkmegKsl2YmWohTdKwK_qDRT4w",
       "title": "Last Globalist Standing: In Conversation with Adam Tooze, Live at Columbia",

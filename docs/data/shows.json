@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "site_title": "Podcast Bilingual Reader",
-  "updated_at": "2026-12-30T03:17:40Z",
+  "updated_at": "2026-12-30T04:43:05Z",
   "shows": [
     {
       "id": "airshow",
@@ -18,8 +18,8 @@
       "subtitle": "Current Affairs in China · Hosted by Kaiser Kuo",
       "accent_color": "#9b2226",
       "index_file": "sinica/index.json",
-      "episode_count": 14,
-      "latest_pub_date": "2026-12-18T05:00:00Z"
+      "episode_count": 15,
+      "latest_pub_date": "2026-12-29T16:00:00Z"
     },
     {
       "id": "tal",
