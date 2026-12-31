@@ -1,0 +1,1540 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-18872397",
+  "title": "Euphoria Sweeps the Airlines",
+  "pub_date": "2026-03-19T10:00:00Z",
+  "duration_sec": 2349,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/18872397-euphoria-sweeps-the-airlines.mp3",
+  "summary_zh": "本期节目围绕华盛顿摩根大通工业会议展开，剖析美国航司在伊朗局势动荡与航油飙升背景下反常的乐观情绪。Brett指出，尽管油价大涨，达美航空、美联航、美航及西南航空均录得创纪录的预订与收入表现，机票收益率快速拉升以对冲燃油成本；且强劲需求不仅限于K型经济顶端，捷蓝航空和边疆航空同样未见放缓。Brian聚焦分析师追问的“护城河”议题，认为达美、美联航及深耕西海岸的阿拉斯加航空具备清晰壁垒，捷蓝应对得当，而美航CEO却难以阐明自身核心优势。Jon则从周期与机队视角发出警示：全球航司面临数百亿美元额外燃油支出，新机交付机位依然紧俏，发动机厂商话语权不降反升，全行业虽暂未大幅削减运力或加速老旧机型退役，但繁荣之下潜藏宏观与地缘风险。",
+  "key_takeaways_zh": [
+    "尽管地缘冲突推高航油价格，美国主要航司凭借创纪录的预订需求和迅速上涨的票价普遍上调了收入指引，但利润端更多是依靠高收入维持平衡而非同步暴涨。",
+    "与达美航空高管强调的“K型经济顶端优势”不同，捷蓝航空与边疆航空的强劲预订表明航空出行需求呈现全面韧性，经通胀调整后机票相对便宜是重要支撑。",
+    "相比欧洲与亚洲航司因中东航线受阻及航油出口受限而被迫减班，美国凭借能源净出口国地位展现更强供给缓冲，目前仅美联航主动小幅削减了淡季边缘运力。",
+    "在竞争护城河的拷问下，达美和美联航凭借枢纽、商旅与高端产品占据优势，阿拉斯加航空精准锚定西海岸本土壁垒，而美航管理层仍难以清晰界定自身结构性优势。",
+    "高油价进一步强化了新一代节油飞机及发动机厂商的议价权，航司既不愿放弃稀缺的交付机位，又面临发动机耐久性不足与老旧机队是否加速退役的长期考验。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 356,
+      "title_zh": "油价飙升下美航司收入创纪录",
+      "summary_zh": "尽管中东战事引发油价飙升，达美航空、美航、美联航和西南航空均报告了一季度创纪录的销售与预订数据。美联航透露近期收益率单周跳涨15%至20%，预计需增加约46亿美元收入来完全对冲燃油成本上涨，而目前强劲的单位收入走势使其有望达成目标。",
+      "quote_en": "United CEO Scott Kirby, not one to be bested by Robert Isom, went even further saying that the first ten weeks of this year have been United's top ten booking weeks."
+    },
+    {
+      "start_sec": 647,
+      "title_zh": "K型经济争议与全行业需求普涨",
+      "summary_zh": "达美航空CEO宣称其服务于K型经济最顶端，低端市场将首当其冲受损；然而捷蓝航空和边疆航空同样大幅上调了一季度单位收入预期，且预订量并未放缓。主播指出，经通胀调整后美国机票价格较2019年反而小幅下降，相对性价比支撑了各阶层消费者的出行意愿。",
+      "quote_en": "The underlying health of the economy is still there, particularly the high-end economy, the K that we talk about, and we serve the top end of that K."
+    },
+    {
+      "start_sec": 963,
+      "title_zh": "美联航率先微调运力与美欧分化",
+      "summary_zh": "在多数美国航司按兵不动之际，美联航成为唯一主动出手的例外，已削减五六月淡季1%的边缘航班以防局势恶化。与此同时，欧洲和亚洲航司因中东枢纽中断及航油供应受限大幅减班，凸显美国作为能源净出口国在航油供给上的独特缓冲。",
+      "quote_en": "I think the one outlier, I'm sure you will all be surprised, it was Scott Kirby saying that they are proactively cutting capacity at United."
+    },
+    {
+      "start_sec": 1183,
+      "title_zh": "护城河大考：三大航分化显现",
+      "summary_zh": "摩根大通分析师追问各航司的竞争护城河，达美航空和美联航凭借核心枢纽资源、高端客舱改造与商旅合约构筑了难以在短期内复制的壁垒。相比之下，美航CEO面对直球提问仅泛泛列举阳光地带网络、合作伙伴与机队，未能阐明真正具备防御性的核心优势。",
+      "quote_en": "Baker asked Robert Isom point blank, 'What's your moat?' What do you think Robert Isom said?"
+    },
+    {
+      "start_sec": 1558,
+      "title_zh": "捷蓝稳健应对与阿拉斯加本土壁垒",
+      "summary_zh": "捷蓝航空CEO虽手头筹码有限，仍条理清晰地以流动性、无抵押资产以及高粘性的加勒比与探亲客群作出得体回应。表现最佳的则是阿拉斯加航空CEO，他精准锚定西海岸本土文化、太平洋西北地区规模、高价值常旅客计划及新兴远程航线，展现出清晰的战略自觉。",
+      "quote_en": "Unlike Isom, CEO Ben Minicucci knows exactly what makes Alaska special."
+    },
+    {
+      "start_sec": 1925,
+      "title_zh": "高油价账单与新机交付机位紧俏",
+      "summary_zh": "波音商用飞机市场高管测算油价每上涨1美元将使全球航司多支出25亿美元，本轮油价飙升意味着400亿至500亿美元额外成本。即便如此，由于新一代节油机型可省油15%至20%且宽体机产能严重紧缺，没有航司愿意放弃交付机位，美国航司在2026至2027年日均将接收一架新机。",
+      "quote_en": "$1 per barrel increase in global fuel costs equals $2.5 billion in fuel spending by airlines worldwide."
+    },
+    {
+      "start_sec": 2154,
+      "title_zh": "发动机厂商霸权与悬崖边的狂欢",
+      "summary_zh": "高油价非但没有削弱发动机厂商的话语权，反而因节油刚需进一步巩固了GE和普惠对航司及主机厂的定价主导地位，尽管其耐久性与在翼时间表现仍广受诟病。美联航目前仅用停飞中东腾出的宽体机临时替代757执飞跨大陆航线而不急于退役老飞机，全行业正处于悬崖边尚未低头看风险的微妙阶段。",
+      "quote_en": "So, you know, we're kind of whistling past the graveyard a little bit, or even the better metaphor, we're Wile E. Coyote-ing this thing."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "moat",
+      "meaning_zh": "商业护城河 / 竞争壁垒",
+      "note_zh": "源自巴菲特价值投资概念，在航空业指航司依靠核心枢纽时刻、高端客舱、常旅客计划等建立的难以被对手短期复制的结构性优势。",
+      "start_sec": 143
+    },
+    {
+      "term": "swimming naked when the tide goes out",
+      "meaning_zh": "潮水退去才知谁在裸泳",
+      "note_zh": "华尔街经典习语，比喻行业景气时弱势航司的短板被高需求掩盖，一旦油价持续高企或需求回落便会暴露真实经营隐患。",
+      "start_sec": 174
+    },
+    {
+      "term": "treading water",
+      "meaning_zh": "勉强维持现状 / 止步不前",
+      "note_zh": "字面意为“踩水”，在航空财务语境下指航司虽靠强劲收入对冲了燃油成本飙升，但盈利端只能勉强守住不下滑。",
+      "start_sec": 346
+    },
+    {
+      "term": "pull-forward of bookings",
+      "meaning_zh": "预订需求前置 / 提前透支预订",
+      "note_zh": "指旅客因担忧油价上涨带动机票涨价，将原本计划稍后购买的暑期机票提前下单，可能对后期临近出发时的需求形成透支。",
+      "start_sec": 460
+    },
+    {
+      "term": "K-shaped economy",
+      "meaning_zh": "K型经济（分化型经济）",
+      "note_zh": "形容宏观经济呈K字形上下分化，高收入群体与高端消费持续强劲，而低收入群体与价格敏感型消费承压。",
+      "start_sec": 647
+    },
+    {
+      "term": "tanker fuel",
+      "meaning_zh": "携油飞行 / 跨地调运燃油",
+      "note_zh": "航空运行中常见fuel tankering指飞机在低油价机场多加油以避开高价机场，节目中亦指阿拉斯加航空计划从新加坡海运调油以应对美国西海岸高油价。",
+      "start_sec": 1117
+    },
+    {
+      "term": "fakakta",
+      "meaning_zh": "荒谬可笑的 / 扯淡的",
+      "note_zh": "源自意第绪语的美式口语俚语，Jon借此调侃各家航司高管千篇一律将“员工”标榜为护城河的公关套话。",
+      "start_sec": 1304
+    },
+    {
+      "term": "punch above its weight",
+      "meaning_zh": "超常发挥 / 影响力远超自身体量",
+      "note_zh": "原为拳击术语，指轻量级选手对抗重量级对手毫不逊色，此处称赞阿拉斯加航空常旅客计划以较小机队规模撬动了超额商业价值。",
+      "start_sec": 1750
+    },
+    {
+      "term": "cry uncle",
+      "meaning_zh": "认输 / 不堪重负求饶",
+      "note_zh": "地道美式习语，用于发问航司面对零部件涨价和维保成本攀升，究竟何时才会因无法承受而向发动机厂商彻底摊牌。",
+      "start_sec": 2207
+    },
+    {
+      "term": "time on wing",
+      "meaning_zh": "发动机在翼时间",
+      "note_zh": "航空机务与MRO核心专业术语，指发动机装在机翼上持续正常运行直至必须拆下送修的周期，直接决定航司运行可靠性与维修成本。",
+      "start_sec": 2207
+    }
+  ],
+  "references": [],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Brett Snyder",
+      "en": "I'm Brett Snyder, author of Cranky Flier.",
+      "zh": "我是 Brett Snyder，《Cranky Flier》的作者。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是 Jon Ostrower，《The Air Current》的主编。"
+    },
+    {
+      "id": 3,
+      "start_sec": 6,
+      "speaker": "Brian Sumers",
+      "en": "And I'm Brian Sumers and I write The Airline Observer. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是 Brian Sumers，《The Airline Observer》的作者。您正在收听的是《The Air Show》，一档探讨天空商业奥秘的播客。"
+    },
+    {
+      "id": 4,
+      "start_sec": 35,
+      "speaker": "Brian Sumers",
+      "en": "All right, guys, this week was the JP Morgan Industrials Conference in Washington, D.C., where all the publicly traded U.S. airlines, plus some others, come to give us an update on the state of the business.",
+      "zh": "好了各位，本周在华盛顿特区举行了摩根大通工业大会，所有美国上市航司以及其他一些公司都出席了大会，向我们介绍业务的最新状况。"
+    },
+    {
+      "id": 5,
+      "start_sec": 51,
+      "speaker": "Brian Sumers",
+      "en": "I always enjoy this event, guys, because Jamie Baker, one of the lead analysts at JP Morgan, doesn't really care so much about offending the people that he interviews, and I just love to see this.",
+      "zh": "我一直很喜欢这个活动，因为摩根大通的首席分析师之一 Jamie Baker 不太在乎是否会冒犯到他采访的人，我就喜欢看这个。"
+    },
+    {
+      "id": 6,
+      "start_sec": 66,
+      "speaker": "Brian Sumers",
+      "en": "We have too many people here that want to cozy up to executives. Now, this was a very interesting conference because we were all paying close attention to what airlines would say considering some uncertainty in the world right now.",
+      "zh": "我们这儿有太多人想讨好高管了。这次大会非常有趣，因为考虑到当前世界存在一些不确定性，我们都在密切关注航司会说些什么。"
+    },
+    {
+      "id": 7,
+      "start_sec": 82,
+      "speaker": "Brian Sumers",
+      "en": "Uh, guys, you know anything about high fuel prices?",
+      "zh": "呃，各位，你们对高企的燃油价格了解吗？"
+    },
+    {
+      "id": 8,
+      "start_sec": 86,
+      "speaker": "Brett Snyder",
+      "en": "No, never heard of it.",
+      "zh": "没，从未听说过。"
+    },
+    {
+      "id": 9,
+      "start_sec": 87,
+      "speaker": "Jon Ostrower",
+      "en": "Understatement.",
+      "zh": "轻描淡写了。"
+    },
+    {
+      "id": 10,
+      "start_sec": 88,
+      "speaker": "Brian Sumers",
+      "en": "So we're divvying up the show today. We're each going to focus on one theme that we saw coming out of the conference. Brett, you got the easy one this week. We're going to let you talk about fuel and capacity. What was your big picture takeaway?",
+      "zh": "所以我们今天把节目分工一下。我们每个人将重点关注大会上出现的一个主题。Brett，你这周的任务很轻松。我们让你谈谈燃油和运力。你宏观上最大的收获是什么？"
+    },
+    {
+      "id": 11,
+      "start_sec": 104,
+      "speaker": "Brett Snyder",
+      "en": "Everything is awesome! No, seriously, I'm not just saying that because it's been a while since I've carried a tune here, guys.",
+      "zh": "一切都很棒！不，说真的，我这么说不仅仅是因为我很久没在这儿哼歌了，伙计们。"
+    },
+    {
+      "id": 12,
+      "start_sec": 112,
+      "speaker": "Jon Ostrower",
+      "en": "Clearly.",
+      "zh": "显然。"
+    },
+    {
+      "id": 13,
+      "start_sec": 113,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I still haven't carried a tune. It was so, so strange listening to this group update their guidance in a massively positive direction considering everything that is going on in the world.",
+      "zh": "是啊，我还是没哼对调。考虑到世界正在发生的一切，听这群人以极其积极的方向更新他们的业绩指引，真是太奇怪了。"
+    },
+    {
+      "id": 14,
+      "start_sec": 127,
+      "speaker": "Brett Snyder",
+      "en": "You know, forget about spiking price of fuel, demand is good. It's just really, really good.",
+      "zh": "你知道，忘了飙升的燃油价格吧，需求很好。真的非常好。"
+    },
+    {
+      "id": 15,
+      "start_sec": 132,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, I heard a lot of that, too. A lot of these carriers are surprisingly bullish about their positions. But still, I think some of them are in better shape than others.",
+      "zh": "是的，Brett，我也听到了很多这样的声音。许多航司对自己的处境都出奇地乐观。但尽管如此，我认为其中一些航司的状况比其他航司要好。"
+    },
+    {
+      "id": 16,
+      "start_sec": 143,
+      "speaker": "Brian Sumers",
+      "en": "And a lot of it came down to that word that investors love to use: the moat. Some airlines have it, some don't.",
+      "zh": "很大程度上归结为投资者喜欢用的那个词：护城河。有些航司有，有些则没有。"
+    },
+    {
+      "id": 17,
+      "start_sec": 152,
+      "speaker": "Brian Sumers",
+      "en": "And I thought my good friend Jamie Baker, who I've actually never met, did a very nice job of asking questions that revealed to me who has a defendable moat and who does not.",
+      "zh": "我觉得我的好朋友 Jamie Baker（其实我从未见过他）提问得非常漂亮，向我揭示了谁拥有可防守的护城河，谁没有。"
+    },
+    {
+      "id": 18,
+      "start_sec": 165,
+      "speaker": "Brian Sumers",
+      "en": "Because right now demand is pretty good, and that's wonderful. But what if fuel prices stay high, guys, and maybe demand lags a little bit?",
+      "zh": "因为现在需求相当不错，这很棒。但如果燃油价格居高不下，而且需求可能会滞后一点呢，伙计们？"
+    },
+    {
+      "id": 19,
+      "start_sec": 174,
+      "speaker": "Brian Sumers",
+      "en": "Maybe we're going to discover, my favorite cliche, who's been swimming naked when the tide goes out. I just, I'm sorry, I love that one.",
+      "zh": "也许我们会发现我最喜欢的陈词滥调——退潮时谁在裸泳。我只是，抱歉，我很喜欢那句。"
+    },
+    {
+      "id": 20,
+      "start_sec": 184,
+      "speaker": "Brian Sumers",
+      "en": "All right, your turn, Jon. I know that you were actually in the room in Washington, D.C. What do you think was the most important element of this conference? Might it have something to do with airplanes?",
+      "zh": "好了，轮到你了，Jon。我知道你当时其实就在华盛顿特区的会场里。你认为这次大会最重要的要素是什么？会不会和飞机有关？"
+    },
+    {
+      "id": 21,
+      "start_sec": 197,
+      "speaker": "Jon Ostrower",
+      "en": "You know, I'm actually going to go ahead and do a wild card here, is that Jamie and Mark Streeter, his colleague, really want to come on The Air Show. And so we're going to have to make that happen.",
+      "zh": "你知道，我其实打算在这里出其不意一下，那就是 Jamie 和他的同事 Mark Streeter 非常想来上《The Air Show》。所以我们得想办法促成这件事。"
+    },
+    {
+      "id": 22,
+      "start_sec": 207,
+      "speaker": "Jon Ostrower",
+      "en": "And the lobbying was a little intense, but I think they made a strong case. But in all seriousness, it was a really, really, really interesting Monday there.",
+      "zh": "游说有点激烈，但我认为他们给出了强有力的理由。不过说正经的，那里的周一真的非常、非常、非常有趣。"
+    },
+    {
+      "id": 23,
+      "start_sec": 215,
+      "speaker": "Jon Ostrower",
+      "en": "So I was only there on the first day. I actually had to get home for a fourth-grade class performance.",
+      "zh": "我只在第一天去了那里。我其实得赶回家看四年级的班级演出。"
+    },
+    {
+      "id": 24,
+      "start_sec": 220,
+      "speaker": "Brian Sumers",
+      "en": "Jon, it sounds like you have the wrong priorities.",
+      "zh": "Jon，听起来你搞错了优先级。"
+    },
+    {
+      "id": 25,
+      "start_sec": 222,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, yeah. Thanks, Brian. Here's the thing. I am cursed with the affliction of journalism, which means I'm destined to never enjoy anything while it's good.",
+      "zh": "是啊，是啊。谢谢你，Brian。情况是这样的。我被新闻业的职业病诅咒了，这意味着我注定无法在事物美好的时候享受它。"
+    },
+    {
+      "id": 26,
+      "start_sec": 231,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, yeah, things are great, but it's like a no-hitter in baseball. Like, you don't talk about it because you're going to jinx it.",
+      "zh": "好吧，是的，情况很好，但这就像棒球里的无安打比赛。你不能谈论它，因为你会把它搞砸。"
+    },
+    {
+      "id": 27,
+      "start_sec": 239,
+      "speaker": "Jon Ostrower",
+      "en": "And honestly, I just feel like everyone is calling the peak right now. Doug Parker, I'm looking at you.",
+      "zh": "老实说，我总觉得现在每个人都在喊见顶了。Doug Parker，说的就是你。"
+    },
+    {
+      "id": 28,
+      "start_sec": 244,
+      "speaker": "Brett Snyder",
+      "en": "We're going to talk about it. We're going to talk about it all day long.",
+      "zh": "我们要谈论它。我们要整天谈论它。"
+    },
+    {
+      "id": 29,
+      "start_sec": 247,
+      "speaker": "Jon Ostrower",
+      "en": "We're going to talk about it all day long. But seriously, this is a cyclical business with a bad habit of pianos falling out of windows on top of this industry.",
+      "zh": "我们要整天谈论它。但说真的，这是一个周期性行业，总有钢琴从窗户掉下来砸到这个行业头上的坏习惯。"
+    },
+    {
+      "id": 30,
+      "start_sec": 255,
+      "speaker": "Jon Ostrower",
+      "en": "Like, I'm not saying you shouldn't celebrate when things are good. You absolutely should, and you should think about how you invest for the future to protect when things go bad.",
+      "zh": "我不是说情况好的时候你不应该庆祝。你绝对应该庆祝，而且你应该考虑如何为未来投资，以在情况变糟时保护自己。"
+    },
+    {
+      "id": 31,
+      "start_sec": 264,
+      "speaker": "Jon Ostrower",
+      "en": "But look, for the love of Joe Sutter, can we please talk about the 21-mile elephant in the room? Like Strait of Hormuz. It's really, really, really bad in Iran right now.",
+      "zh": "但看在 Joe Sutter 的份上，我们能不能谈谈房间里那个 21 英里宽的大象？比如霍尔木兹海峡。现在伊朗的情况真的非常、非常、非常糟糕。"
+    },
+    {
+      "id": 32,
+      "start_sec": 274,
+      "speaker": "Jon Ostrower",
+      "en": "We don't know how long it's going to last, but I think, as we hit on last week's episode, it is going to have a profound effect, and it feels like there's a massive incongruity right now within the industry.",
+      "zh": "我们不知道这会持续多久，但我认为，正如我们在上周节目中提到的，它将会产生深远的影响，而且感觉现在行业内部存在着巨大的不协调。"
+    },
+    {
+      "id": 33,
+      "start_sec": 285,
+      "speaker": "Brian Sumers",
+      "en": "So we have a lot of good",
+      "zh": "所以我们有很多好的"
+    },
+    {
+      "id": 34,
+      "start_sec": 287,
+      "speaker": "Brian Sumers",
+      "en": "we have a lot of bad. I think that's going to make for a nice show today. Brett, let's start with you because I do think that you get to talk about the most important takeaway from the conference.",
+      "zh": "也有很多不好的消息。我想这会让今天的节目非常精彩。Brett，我们先从你开始，因为我确实认为你要谈的是这次会议最重要的收获。"
+    },
+    {
+      "id": 35,
+      "start_sec": 299,
+      "speaker": "Brian Sumers",
+      "en": "As you noted, a lot of airlines were raising their revenue guidance, not really their profit guidance, but the revenue guidance, and it sounds like the better revenue is going to offset higher fuel prices.",
+      "zh": "正如你所指出的，许多航司都上调了营收指引，倒不是盈利指引，而是营收指引，听起来更好的营收将抵消更高的燃油价格。"
+    },
+    {
+      "id": 36,
+      "start_sec": 312,
+      "speaker": "Brian Sumers",
+      "en": "Do you hear any nuance from these airlines? Were they talking about it in a different way, or did it feel like they all got into a room before this and colluded about exactly what they were going to communicate to investors?",
+      "zh": "你从这些航司那里听到什么细微差别了吗？他们是以不同的方式谈论这件事，还是感觉他们在此之前都进了一间屋子，串通好了到底要向投资者传达什么信息？"
+    },
+    {
+      "id": 37,
+      "start_sec": 322,
+      "speaker": "Brett Snyder",
+      "en": "Well, don't tell the DOJ.",
+      "zh": "呃，别告诉美国司法部。"
+    },
+    {
+      "id": 38,
+      "start_sec": 324,
+      "speaker": "Brian Sumers",
+      "en": "Of course, that would be illegal. Yeah.",
+      "zh": "当然，那可是违法的。没错。"
+    },
+    {
+      "id": 39,
+      "start_sec": 326,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, because the DOJ is paying attention, for sure.",
+      "zh": "是啊，因为美国司法部肯定在盯着呢。"
+    },
+    {
+      "id": 40,
+      "start_sec": 329,
+      "speaker": "Jon Ostrower",
+      "en": "They're busy redacting.",
+      "zh": "他们正忙着做文件删减呢。"
+    },
+    {
+      "id": 41,
+      "start_sec": 331,
+      "speaker": "Brett Snyder",
+      "en": "That's, yeah, that's true. There was some nuance. But, you know, my God, I mean, listen, if you're looking for profit guidance to be improved, I mean, I think we should be looking, considering the price of oil, we should be looking for it not to be going down.",
+      "zh": "这倒是真的。确实有一些细微差别。但是，天哪，我的意思是，听着，如果你指望盈利指引有所改善，考虑到油价，我认为我们应该指望的是它不要下降。"
+    },
+    {
+      "id": 42,
+      "start_sec": 346,
+      "speaker": "Brett Snyder",
+      "en": "And that is kind of what we've seen because of the strength of revenue, is that they're treading water on profit, which in its own right is pretty impressive.",
+      "zh": "而这正是我们所看到的，由于营收表现强劲，他们在盈利方面勉强维持持平，这本身就已经相当令人印象深刻了。"
+    },
+    {
+      "id": 43,
+      "start_sec": 356,
+      "speaker": "Brett Snyder",
+      "en": "But yes, different airlines had different things. So overall though, everything is great. Like, look at some of this stuff. Delta CEO Ed Bastian said that Delta has had eight of its ten highest sales days ever in Q1.",
+      "zh": "不过是的，不同航司各有说法。但总体而言，一切都好。比如看看这些数据：达美航空首席执行官 Ed Bastian 表示，达美航空在第一季度迎来了公司历史上销售额最高的十天中的八天。"
+    },
+    {
+      "id": 44,
+      "start_sec": 372,
+      "speaker": "Brett Snyder",
+      "en": "And somehow five of those have been since this war started. And it's not just Delta, so American CEO Robert Isom said eight of its top ten revenue weeks have happened this quarter.",
+      "zh": "而且不知怎么的，其中五天还是在这场战争爆发之后。不只是达美航空，美航首席执行官 Robert Isom 也表示，其历史上营收最高的十周中有八周就发生在本季度。"
+    },
+    {
+      "id": 45,
+      "start_sec": 383,
+      "speaker": "Brett Snyder",
+      "en": "United CEO Scott Kirby, not one to be bested by Robert Isom, went even further saying that the first ten weeks of this year have been United's top ten booking weeks.",
+      "zh": "美联航首席执行官 Scott Kirby 不甘被 Robert Isom 比下去，更是进一步表示，今年的前十周是美联航历史上预订量最高的十周。"
+    },
+    {
+      "id": 46,
+      "start_sec": 393,
+      "speaker": "Brett Snyder",
+      "en": "So let that sink in a little. It's insane. Like the euphoria just continues. Southwest CEO Bob Jordan made it clear this isn't isolated to any one area.",
+      "zh": "所以大家好好消化一下这个消息。太疯狂了。这种乐观情绪还在继续。西南航空首席执行官 Bob Jordan 明确表示，这并非仅限于某一个领域。"
+    },
+    {
+      "id": 47,
+      "start_sec": 406,
+      "speaker": "Brett Snyder",
+      "en": "He said, quote, \"That strength is in all geographies, it's across all fare structures, it's across business, it's leisure, and as far as we have visibility, that demand strength is across all forward months,\" end quote.",
+      "zh": "他原话说道：“这种强劲势头遍及所有地区，涵盖所有票价结构，涵盖商务出行和休闲旅游，而且就我们目前所能看到的而言，这种强劲的需求贯穿未来所有月份。”"
+    },
+    {
+      "id": 48,
+      "start_sec": 419,
+      "speaker": "Brett Snyder",
+      "en": "If I haven't made this point clear enough yet, let me just give you one more number. Andrew Watterson said that if they didn't sell one dollar more in corporate bookings past last Friday, March would still be the biggest corporate month ever for the airline.",
+      "zh": "如果我还没把这一点说清楚，那我再给你们报一个数字。Andrew Watterson 表示，即使在上周五之后他们一美元的商旅预订都不再增加，三月仍将是该航司历史上商旅业务最大的一个月。"
+    },
+    {
+      "id": 49,
+      "start_sec": 436,
+      "speaker": "Brett Snyder",
+      "en": "For those keeping score at home, that's only half the month of March and it's already the best month ever. It's wild, and it's not even that it's holding up well, it's getting better?",
+      "zh": "给在家关注的朋友们算一下，这才只是三月份的一半，就已经是史上最佳月份了。太疯狂了，而且甚至不只是维持得很好，而是在变得更好？"
+    },
+    {
+      "id": 50,
+      "start_sec": 447,
+      "speaker": "Brett Snyder",
+      "en": "Alaska CEO Ben Minicucci also saw great demand. He said that some of this could actually be because of the war in Iran.",
+      "zh": "阿拉斯加航空首席执行官 Ben Minicucci 也看到了强劲的需求。他表示，其中一部分原因实际上可能是伊朗的战争。"
+    },
+    {
+      "id": 51,
+      "start_sec": 456,
+      "speaker": "Brian Sumers",
+      "en": "Can you unpack that? Like, say more.",
+      "zh": "你能详细解释一下吗？多说说。"
+    },
+    {
+      "id": 52,
+      "start_sec": 460,
+      "speaker": "Brett Snyder",
+      "en": "Sure, I can do that. So Ben said that when this all happened and oil prices spiked, Alaska saw a jump in demand. And he thinks it was probably at least some pull-forward of bookings to earlier than normal for, you know, the summer and potentially beyond, I guess.",
+      "zh": "当然，我可以解释。Ben 说，当这一切发生且油价飙升时，阿拉斯加航空看到了需求的跃升。他认为这至少在某种程度上是预订量比正常情况提前了，比如针对夏季甚至更远期的出行。"
+    },
+    {
+      "id": 53,
+      "start_sec": 477,
+      "speaker": "Brett Snyder",
+      "en": "Though United said it didn't actually see that sort of jump. But Alaska did. And the only rationale for something like this is people thinking that fares haven't already risen and they're somehow going to beat the oil price rise by buying their tickets quickly.",
+      "zh": "不过美联航表示他们实际上并没有看到这种跃升。但阿拉斯加航空看到了。对这种现象唯一的合理解释就是，人们以为票价还没涨，以为通过赶紧买票就能跑赢油价上涨。"
+    },
+    {
+      "id": 54,
+      "start_sec": 494,
+      "speaker": "Brett Snyder",
+      "en": "I've had more than one news outlet ask me something along those lines, you know, it's the take on the old \"when should I buy my tickets\" thing that we've all been asked 3,000 times.",
+      "zh": "已经有不止一家新闻媒体问过我类似的问题，你知道，这就是我们都被问过三千遍的那个老问题“我什么时候该买机票”的翻版。"
+    },
+    {
+      "id": 55,
+      "start_sec": 504,
+      "speaker": "Brett Snyder",
+      "en": "So it seems entirely possible that this is what people are thinking, but it's very clearly not true. Prices are already going up very quickly. Scott Kirby said that yields are up 15 to 20 percent in the last week alone.",
+      "zh": "所以人们完全有可能就是这么想的，但这显然不是真的。票价已经涨得非常快了。Scott Kirby 表示，仅在过去一周，收益率就上涨了 15% 到 20%。"
+    },
+    {
+      "id": 56,
+      "start_sec": 519,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I'll just point out, individual consumers, very dumb. Generally not rational at all. But is there something here about the law of big numbers that in the aggregate, we think that maybe consumers are rational?",
+      "zh": "Brett，我只想指出，个体消费者是非常愚蠢的，通常根本不理性。但这里面是不是有什么大数定律在起作用，让我们在总体上认为也许消费者是理性的？"
+    },
+    {
+      "id": 57,
+      "start_sec": 535,
+      "speaker": "Brian Sumers",
+      "en": "And so, do you think there's any truth that people bought tickets earlier and maybe this summer last-minute demand won't be as strong as airlines had hoped?",
+      "zh": "那么，你认为人们提前买票、导致今年夏天临近出发时的需求可能不会像航司希望的那么强劲，这种说法有道理吗？"
+    },
+    {
+      "id": 58,
+      "start_sec": 544,
+      "speaker": "Brett Snyder",
+      "en": "It is possible that people did that, but I don't think the airlines will have an issue with that because the fares have gone up so quickly. If people are buying earlier, they're not beating the rise.",
+      "zh": "人们确实有可能这么做了，但我不认为航司会因此遇到问题，因为票价涨得太快了。如果人们提前买票，他们并没有跑赢涨价。"
+    },
+    {
+      "id": 59,
+      "start_sec": 556,
+      "speaker": "Brett Snyder",
+      "en": "Unless, of course, oil goes to $200 next week, and then maybe they did get in ahead of it. But no, it's people may be dumb as you say, or maybe not, but they're still looking and seeing these higher fares that are going to be out there when they're going to buy.",
+      "zh": "当然，除非油价下周涨到 200 美元，那样的话也许他们确实抢先一步了。但不是这样的，人们可能像你说的那样愚蠢，也可能不是，但他们在准备购买时，仍然会看到市场上摆着的这些更高的票价。"
+    },
+    {
+      "id": 60,
+      "start_sec": 575,
+      "speaker": "Brett Snyder",
+      "en": "Because as I just said with Scott Kirby saying, you know, up 15 to 20 percent last week, and they're still buying it.",
+      "zh": "因为就像我刚才提到的 Scott Kirby 所说的，上周上涨了 15% 到 20%，而他们依然在买单。"
+    },
+    {
+      "id": 61,
+      "start_sec": 583,
+      "speaker": "Brett Snyder",
+      "en": "But, you know, if you're an airline, you just need that revenue to keep rolling in at high numbers. You don't need to pad yourself with selling cheaply in advance to support load factors, you just need to get good fares.",
+      "zh": "但你知道，如果你是一家航司，你只需要让高额收入源源不断地进来。你不需要通过提前低价售票来支撑客座率，你只需要拿到好票价。"
+    },
+    {
+      "id": 62,
+      "start_sec": 599,
+      "speaker": "Brett Snyder",
+      "en": "And as usual, you know, Scott Kirby laid it out here in numbers, and he said, quote, 'It's about 4.6 billion dollars at the moment for revenue to fully offset the fuel run-up. And to do that, we need RASM to be up another 8.5 points,' end quote.",
+      "zh": "而且像往常一样，Scott Kirby 在这里用数字把账算清楚了，他原话是这么说的：“目前需要大约 46 亿美元的收入来完全抵消燃油成本的飙升。要做到这一点，我们需要单位可用座英里收入（RASM）再上涨 8.5 个百分点。”"
+    },
+    {
+      "id": 63,
+      "start_sec": 619,
+      "speaker": "Brett Snyder",
+      "en": "He noted that March is up 14%, not points, percent, and Q2 will be up double digits, so they're on track to offset the fuel increase if nothing else changes, but fares are up very high.",
+      "zh": "他指出 3 月份上涨了 14%，不是百分点，是百分比，而且第二季度将实现两位数增长，因此如果其他条件不变，他们有望抵消燃油成本的上涨，但票价确实涨得非常高。"
+    },
+    {
+      "id": 64,
+      "start_sec": 632,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I thought that there were also some interesting comments on structural changes to the economy. There was a certain letter of the alphabet that was discussed quite a bit. What was your take on that letter of the alphabet?",
+      "zh": "Brett，我觉得关于经济结构性变化也有一些很有意思的评论。有一个字母被频繁讨论。你对那个字母怎么看？"
+    },
+    {
+      "id": 65,
+      "start_sec": 647,
+      "speaker": "Brett Snyder",
+      "en": "Yes, this episode is brought to you by the letter K. The K-shaped economy, it's pretty remarkable actually, and there was some divergence on this.",
+      "zh": "是的，本期节目由字母 K 赞助播出。K 型经济其实相当引人注目，而且大家对此存在一些分歧。"
+    },
+    {
+      "id": 66,
+      "start_sec": 658,
+      "speaker": "Brett Snyder",
+      "en": "So multiple CEOs talked about the K-shaped economy, which is basically where the rich continue to get richer and the poor suffer, as if that's apparently just the way things are now. And, you know what, King Ed at Delta is here for it, let me just say.",
+      "zh": "多位首席执行官都谈到了 K 型经济，基本上就是富人继续变得更富，而穷人则处境艰难，仿佛现在事情显然就是这样。而且，你知道吗，达美航空的“埃德国王”（Ed Bastian）对此非常受用，我只能这么说。"
+    },
+    {
+      "id": 67,
+      "start_sec": 676,
+      "speaker": "Brett Snyder",
+      "en": "He said, quote, 'The underlying health of the economy is still there, particularly the high-end economy, the K that we talk about, and we serve the top end of that K and probably the highest end of that K,' end quote. So I guess Bezos flies Delta, I don't know.",
+      "zh": "他原话是这么说的：“经济的潜在健康度依然存在，尤其是高端经济，也就是我们谈论的那个 K 型，而我们服务于那个 K 的顶端，甚至可能是最顶端。”所以我想贝索斯大概是坐达美航空的吧，我也不知道。"
+    },
+    {
+      "id": 68,
+      "start_sec": 693,
+      "speaker": "Brett Snyder",
+      "en": "But he went even further with this and said that, you know, others may have trouble. Let's see, the quote was, 'I think the issues that we've seen in our industry have tended to be at the lower end of the market, that's the impact. That's the area of the industry that's going to be impacted the most and had to take the most radical change to their business models due to the events of the last few weeks.'",
+      "zh": "但他甚至更进一步，表示其他人可能会遇到麻烦。我看看，他的原话是：“我认为我们在行业中看到的问题往往出现在市场低端，这就是影响所在。那是行业中受影响最大的领域，由于过去几周的事件，他们不得不对自己的商业模式做出最激进的改变。”"
+    },
+    {
+      "id": 69,
+      "start_sec": 714,
+      "speaker": "Brett Snyder",
+      "en": "'But it certainly, I don't think, going to be impacting the folks at the top end at all.' King Ed, ladies and gentlemen.",
+      "zh": "“但我认为这绝对不会对高端人群产生任何影响。”女士们先生们，这就是“埃德国王”。"
+    },
+    {
+      "id": 70,
+      "start_sec": 722,
+      "speaker": "Brian Sumers",
+      "en": "I think that's right, at least for what we're seeing right now, even if it is a bit elitist and perhaps concerning from a societal level. But we also heard other airlines talk about the lower end of the K, and they didn't seem so concerned either, did they, Brett?",
+      "zh": "我认为这没错，至少从我们目前看到的情况来看是这样，尽管这有点精英主义，而且从社会层面来看也许令人担忧。但我们也听到其他航司谈到了 K 型经济的低端，他们似乎也并不那么担心，是吧，Brett？"
+    },
+    {
+      "id": 71,
+      "start_sec": 740,
+      "speaker": "Brett Snyder",
+      "en": "No, which is why I thought Ed's comments were a bit strange, considering what we heard from others. JetBlue President and man of the people, Marty St. George, said that JetBlue is, quote, 'unique in that we very proactively and happily serve both sides of the K-shaped economy,' end quote.",
+      "zh": "是的，考虑到我们从其他航司那里听到的情况，我才觉得 Ed 的言论有点奇怪。捷蓝航空总裁兼“平民代言人” Marty St. George 表示，捷蓝航空“独特之处在于我们非常积极主动且乐意服务于 K 型经济的两端”。"
+    },
+    {
+      "id": 72,
+      "start_sec": 760,
+      "speaker": "Brett Snyder",
+      "en": "And JetBlue's numbers have been good on the revenue side. Unit revenues in Q1, their guidance previously was that it would be flat to up 4%, and now the guide is that it will be up 5 to 7%. And I can't stress how abnormal this revenue environment is.",
+      "zh": "而且捷蓝航空在收入端的数据一直不错。第一季度的单位收入，他们之前的指引是持平到上涨 4%，而现在的指引是上涨 5% 到 7%。我怎么强调这种收入环境有多反常都不为过。"
+    },
+    {
+      "id": 73,
+      "start_sec": 779,
+      "speaker": "Brett Snyder",
+      "en": "If we look at JetBlue again, remember when they added a ton of new capacity this winter in Fort Lauderdale to try and position themselves if Spirit failed, basically just poured a bunch in there? You know, they did that and they expected all that growth to be bad for short-term earnings, but Marty said that the negative impact was less than half what they thought it would be thanks to strong demand.",
+      "zh": "如果我们再看看捷蓝航空，还记得今年冬天他们在劳德代尔堡增加了大量新运力，试图在精神航空倒下时抢占位置，基本上就是往里猛砸运力吗？他们这么做了，并且原本预计所有这些增长都会对短期盈利产生负面影响，但 Marty 表示，由于需求强劲，负面影响不到他们原本预期的一半。"
+    },
+    {
+      "id": 74,
+      "start_sec": 802,
+      "speaker": "Brett Snyder",
+      "en": "And then there's Frontier, which certainly serves more of the other end of the economy than King Ed serves, but even Frontier, which has previously predicted stage-length-adjusted unit revenues would be up about 10% year-over-year in Q1, is now saying they'll be in the mid-teens.",
+      "zh": "还有边疆航空，它服务的显然更多是“埃德国王”所服务的另一端经济群体，但就连此前预测第一季度经平均航距调整后的单位收入将同比增长约 10% 的边疆航空，现在也表示这一数字将达到百分之十几的中段。"
+    },
+    {
+      "id": 75,
+      "start_sec": 817,
+      "speaker": "Brett Snyder",
+      "en": "It's still going to lose money, and actually at the worse end of its previous guidance, but Frontier doesn't make it sound like there's any kind of demand issue at all feeding into that. In fact, CEO Jimmy Dempsey said, quote, 'We haven't seen volume skip a beat in terms of bookings over the last two weeks since the oil crisis started.'",
+      "zh": "它仍然会亏损，而且实际上处于此前指引的较差一端，但边疆航空的表态听起来根本不像是有任何需求问题导致了这种局面。事实上，首席执行官 Jimmy Dempsey 原话是这么说的：“自两周前石油危机开始以来，我们在预订量方面没有看到任何放缓的迹象。”"
+    },
+    {
+      "id": 76,
+      "start_sec": 837,
+      "speaker": "Jon Ostrower",
+      "en": "So okay, is it a K-shaped economy if everything is kind of moving in the same direction?",
+      "zh": "好吧，如果所有东西都在朝着同一个方向移动，那还能算是 K 型经济吗？"
+    },
+    {
+      "id": 77,
+      "start_sec": 842,
+      "speaker": "Brett Snyder",
+      "en": "Apparently not for the airlines.",
+      "zh": "显然对航司来说不是。"
+    },
+    {
+      "id": 78,
+      "start_sec": 845,
+      "speaker": "Jon Ostrower",
+      "en": "Well, it's like the price of everything is up, but airfares, right? There is like a really great chart that I saw at the conference that effectively said, air travel, in terms of like CPI-adjusted changes since like 2019, air travel is down 3.5%, electricity is up 37%, so flying is cheap, it's just living is expensive?",
+      "zh": "嗯，这就像所有东西的价格都涨了，除了机票，对吧？我在大会上看到一张非常棒的图表，大致意思是，如果按 2019 年以来经 CPI 调整后的变化来看，航空旅行下降了 3.5%，电费上涨了 37%，所以坐飞机很便宜，只是生活成本很贵？"
+    },
+    {
+      "id": 79,
+      "start_sec": 871,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and Scott Kirby actually addressed that. He did say that airfare is down 2% between 2019 and 2025, and so some of this is just recapturing what you would expect from inflation, and that's maybe why it's easier for the airlines at this point, is because they haven't already seen the same kind of run-up as others.",
+      "zh": "是的，Scott Kirby 实际上也提到了这一点。他确实说过 2019 年到 2025 年间机票价格下降了 2%，所以其中一部分只是在补回通胀本应带来的涨幅，这也许就是为什么航司目前更容易应对的原因，因为他们此前并没有像其他行业那样经历过同等幅度的价格飙升。"
+    },
+    {
+      "id": 80,
+      "start_sec": 892,
+      "speaker": "Brett Snyder",
+      "en": "But I think the reality is that people just want to travel, regardless of where they are in the economy.",
+      "zh": "但我认为现实情况是，无论人们处于经济的哪个阶层，他们就是想出行。"
+    },
+    {
+      "id": 81,
+      "start_sec": 901,
+      "speaker": "Brett Snyder",
+      "en": "And they may have to cut back on a variety of things, but so far, travel is not something they want to cut back on. And it doesn't seem to be showing any signs of slowing right now.",
+      "zh": "他们可能不得不在各种事情上削减开支，但到目前为止，旅行并不是他们想要削减的项目。而且目前似乎也没有任何放缓的迹象。"
+    },
+    {
+      "id": 82,
+      "start_sec": 912,
+      "speaker": "Brian Sumers",
+      "en": "Brett, unfortunately I don't have anything as good as Jon's piano falling metaphor, but so far this show has been a little bit too positive for my taste. I want you to put on your skeptical hat here.",
+      "zh": "Brett，很遗憾我想不出像 Jon 那个“钢琴坠落”那样精妙的比喻，但到目前为止，这期节目对我来说有点太乐观了。我想让你在这里戴上怀疑论者的帽子。"
+    },
+    {
+      "id": 83,
+      "start_sec": 928,
+      "speaker": "Brian Sumers",
+      "en": "The war is still in its early phases and we don't know what's going to happen to oil prices. They could stay high, they could go even higher. Was there any pessimism here at the JP Morgan conference?",
+      "zh": "战争仍处于早期阶段，我们不知道油价会发生什么变化。油价可能会保持高位，甚至可能进一步走高。在摩根大通大会上有什么悲观情绪吗？"
+    },
+    {
+      "id": 84,
+      "start_sec": 942,
+      "speaker": "Brett Snyder",
+      "en": "Not really. There should have been. No, but there really wasn't. I think maybe caution. So Robert Isom probably spoke for almost everyone in the room when he said, quote, 'We're certainly going to be nimble in terms of capacity to make sure that supply and demand stay in balance,' end quote.",
+      "zh": "并没有。原本应该有的。不，但真的没有。我想也许有一些谨慎。所以 Robert Isom 在说“我们肯定会在运力方面保持灵活，以确保供需保持平衡”时，大概代表了在场几乎所有人的心声。"
+    },
+    {
+      "id": 85,
+      "start_sec": 963,
+      "speaker": "Brett Snyder",
+      "en": "But fares keep rising, they're covering costs, planes are being filled, it's all that. So I think the one outlier, I'm sure you will all be surprised, it was Scott Kirby saying that they are proactively cutting capacity at United.",
+      "zh": "但票价持续上涨，足以覆盖成本，飞机也坐满了，就是这样。所以我认为唯一的例外——我相信大家都会感到惊讶——是 Scott Kirby，他表示美联航正在主动削减运力。"
+    },
+    {
+      "id": 86,
+      "start_sec": 978,
+      "speaker": "Brett Snyder",
+      "en": "So they've already pulled out 1% in May and June, mostly on off-peak days, some of the more marginal flying. And the way he put it is that if things stay the same, they're probably okay, but it could get worse.",
+      "zh": "因此，他们已经在 5 月和 6 月削减了 1% 的运力，主要集中在非高峰日以及一些比较边缘的航线上。他的说法是，如果情况保持不变，他们可能没问题，但情况也可能会恶化。"
+    },
+    {
+      "id": 87,
+      "start_sec": 991,
+      "speaker": "Brett Snyder",
+      "en": "They're modeling all different ways of looking at this, and if it does get worse, they would rather be more conservative, pull out a little capacity, and then that'll position them better even if it gives up a little in short-term revenue and profit.",
+      "zh": "他们正在用各种不同的方式对此进行建模分析，如果情况真的恶化，他们宁愿采取更保守的策略，削减一点运力，这样即使会牺牲一点短期收入和利润，也能让他们处于更有利的位置。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1007,
+      "speaker": "Brett Snyder",
+      "en": "So, you know, that's probably as close as we got to pessimism in this whole thing. But nobody else is willing to pull the capacity trigger, but also they're not putting up a banner that says mission accomplished behind them. They're just kind of sitting there waiting to pounce if they have to.",
+      "zh": "所以，这大概就是整件事中最接近悲观情绪的表态了。其他人都还不愿意扣动削减运力的扳机，但他们也没有在身后挂起“任务完成”的横幅。他们只是坐在那里，必要时随时准备采取行动。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1024,
+      "speaker": "Brett Snyder",
+      "en": "But I do think we also have to remember here, everyone's vision of success is different. American in Q1, they're apparently happy where they are, but they're going to lose money in Q1. If Delta were going to lose money, I'm sure it would have cut back long ago. So they come from different positions, right?",
+      "zh": "但我确实认为我们也必须记住，每个人对成功的定义是不同的。美航在第一季度显然对现状很满意，但他们在第一季度是要亏钱的。如果达美航空要亏钱，我敢肯定他们早就削减运力了。所以大家的处境不同，对吧？"
+    },
+    {
+      "id": 90,
+      "start_sec": 1043,
+      "speaker": "Jon Ostrower",
+      "en": "This is amazing, because I feel like a lot of this feels very divergent from the way the rest of the world is coming at this right now. Like SAS is cutting a huge amount of flights, flights in Thailand and Vietnam have been cut because Chinese jet fuel is not being exported.",
+      "zh": "这太不可思议了，因为我觉得这在很大程度上与世界其他地区目前的应对方式截然不同。比如北欧航空正在大幅削减航班，泰国和越南的航班也因为中国航油不再出口而被削减。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1061,
+      "speaker": "Jon Ostrower",
+      "en": "We've got significant fuel surcharges coming at Cathay. A lot of that is to take obviously the Middle Eastern share over Hong Kong instead of Dubai and Doha, but there are cuts happening across the industry and the Middle East is still massively disrupted.",
+      "zh": "国泰航空也将推出大幅度的燃油附加费。这很大程度上显然是为了抢占中东航司的份额，让旅客经由香港而不是迪拜和多哈中转，但整个行业都在进行运力削减，中东地区仍然受到严重干扰。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1076,
+      "speaker": "Jon Ostrower",
+      "en": "If anything, I think what this is indicative of, and this is probably something that I've spent a lot of time thinking about recently, is how isolated the U.S. is from an energy perspective from the rest of the world. Like the U.S. is a net energy exporter.",
+      "zh": "如果说这说明了什么——这也是我最近花了很多时间思考的问题——那就是从能源角度来看，美国与世界其他地区是多么隔离。比如美国是一个能源净出口国。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1089,
+      "speaker": "Jon Ostrower",
+      "en": "We make all our own jet fuel here, and it's definitely not a closed ecosystem because it's an open market and that's why the price fluctuates. But obviously from a supply perspective, it becomes an opportunity to control your own destiny.",
+      "zh": "我们自己生产所有的航油，这绝对不是一个封闭的生态系统，因为它是一个开放市场，所以价格会波动。但显然从供应角度来看，这成了一个掌控自己命运的机会。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1101,
+      "speaker": "Jon Ostrower",
+      "en": "So I think there's an interesting sort of isolation that has gone on here relative to U.S. energy policy over the last 20 years that I think probably is protecting the airlines to some extent relative to major supply disruptions for things coming out of the Middle East.",
+      "zh": "所以我认为，过去 20 年来美国能源政策所形成的那种隔离状态非常有趣，我认为这在某种程度上保护了美国航司，使它们免受来自中东的重大供应中断的影响。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1117,
+      "speaker": "Brett Snyder",
+      "en": "I don't know, I mean, prices on the West Coast in particular are very high, and Alaska's CEO Ben Minicucci said that they are now putting together this plan to tanker fuel in from Singapore because that's going to be cheaper to do it that way. So there are certainly still jet fuel issues.",
+      "zh": "我不知道，我是说尤其是西海岸的油价非常高，阿拉斯加航空 CEO Ben Minicucci 表示，他们现在正制定计划从新加坡用油轮运油过来，因为那样做会更便宜。所以航油问题肯定还是存在的。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1135,
+      "speaker": "Brett Snyder",
+      "en": "I do think that the U.S. is unique from a demand environment. We're very isolated here, especially when you think about the huge windfall. If the Middle East carriers stay shut down, I mean, the Europeans are going to be making money hand over fist.",
+      "zh": "我确实认为美国在需求环境方面很独特。我们在这里非常独立，尤其是当你想到那笔巨大的意外之财时。如果中东航司继续停飞，欧洲航司将会赚得盆满钵满。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1153,
+      "speaker": "Brett Snyder",
+      "en": "Because that is an enormous amount of capacity that goes through the Middle East to Asia, Africa, all these different places. The U.S., there's very limited difference there. We're kind of playing in the same capacity market as we always do here.",
+      "zh": "因为通过中东前往亚洲、非洲以及所有这些不同地区的运力非常庞大。而在美国，这方面的差异非常有限。我们基本上还是在和以往一样的运力市场里竞争。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1171,
+      "speaker": "Brett Snyder",
+      "en": "So I think it's going to be interesting to see what does change here, but like for now, it is wild, but all is well, that's what the airlines are saying. It is crazy to hear this.",
+      "zh": "所以我认为看看这里会发生什么变化会很有意思，但就目前而言，虽然很疯狂，但一切都很好，这就是航司们所说的。听到这些真是太不可思议了。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1183,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Brett, but let's be clear here. Some airlines are more well than others. And this is where I want to talk about the moat. This is that simple idea that if you do something better than another airline,",
+      "zh": "是的，Brett，但我们要明确一点。有些航司比其他航司过得更好。这就是我想谈谈“护城河”的地方。这是一个很简单的理念，即如果你在某件事上做得比另一家航司更好，"
+    },
+    {
+      "id": 100,
+      "start_sec": 1199,
+      "speaker": "Brian Sumers",
+      "en": "you can get a premium from it, and then you can make more money than your competitors. And maybe that doesn't matter as much right now because demand is good for every carrier,",
+      "zh": "你就能从中获得溢价，进而比竞争对手赚更多的钱。也许现在这没那么重要，因为每家航司的需求都很好，"
+    },
+    {
+      "id": 101,
+      "start_sec": 1210,
+      "speaker": "Brian Sumers",
+      "en": "but if demand sags, some airlines are going to do pretty well, and some won't because customers are going to choose certain airlines over others.",
+      "zh": "但如果需求下滑，有些航司会表现得相当不错，而有些则不然，因为旅客会选择特定的航司而不是其他航司。"
+    },
+    {
+      "id": 102,
+      "start_sec": 1222,
+      "speaker": "Brian Sumers",
+      "en": "So it's pretty clear that Delta and United have similar moats. They've got real estate in important markets that no one can easily take away,",
+      "zh": "所以很明显，达美航空和美联航拥有相似的护城河。他们在重要市场拥有别人无法轻易夺走的机场核心资源，"
+    },
+    {
+      "id": 103,
+      "start_sec": 1233,
+      "speaker": "Brian Sumers",
+      "en": "they've got some key long-haul route authorities, the ones that still exist, they've got really nice corporate contracts locked down, and they have a premium product that some competitors can't match.",
+      "zh": "他们拥有一些关键的远程航线经营权（目前依然存在的那些），他们锁定了非常优质的商旅大客户协议，并且他们拥有一些竞争对手无法企及的高端产品。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1248,
+      "speaker": "Brian Sumers",
+      "en": "Brett, I don't think that you're a huge fan of those in-seat screens, but they are a differentiator that some customers do choose.",
+      "zh": "Brett，我觉得你不太喜欢那些座椅靠背屏幕，但它们确实是一些旅客会选择的差异化优势。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1257,
+      "speaker": "Brett Snyder",
+      "en": "I'm coming around on those more. It's not necessarily about the ability to watch there. It creates a very different feel. I know, it's tough for me.",
+      "zh": "我现在对那些屏幕改观很多了。这不一定是为了能在上面看东西，而是它营造了一种非常不同的氛围。我知道，这对我来说挺难承认的。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1268,
+      "speaker": "Brian Sumers",
+      "en": "So other carriers can match these things, but as Scott Kirby always says, it takes a really long time and a lot of money to retrofit aircraft and then redesign LOPAs.",
+      "zh": "所以其他航司也可以效仿这些做法，但正如 Scott Kirby 常说的，改装飞机和重新设计客舱客座布局图（LOPA）需要非常长的时间和大量的资金。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1280,
+      "speaker": "Brian Sumers",
+      "en": "So it could take 10 years if another airline wanted to match these attributes. I also must mention, guys, another thing that is apparently involved in Delta's moat. It is, as Bastian said, the Delta people. I think some of us are tired of hearing that.",
+      "zh": "所以如果另一家航司想达到这些标准，可能需要10年时间。伙计们，我还必须提一下达美护城河中显然包含的另一件事。正如 Bastian 所说，那就是“达美员工”。我想我们有些人已经听腻了。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1300,
+      "speaker": "Brett Snyder",
+      "en": "They all talked about people. Southwest said people. They all talk about people.",
+      "zh": "他们都在谈论员工。西南航空也说员工。他们全都在谈论员工。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1304,
+      "speaker": "Jon Ostrower",
+      "en": "Oh, it's fakakta. Guys, you're not the audience for that. It's for the people.",
+      "zh": "哦，真是胡扯。伙计们，你们不是这话的受众。这是说给员工听的。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1310,
+      "speaker": "Brett Snyder",
+      "en": "Listen, Jon, do you know why this podcast is so successful? It's the people. It's us.",
+      "zh": "听着，Jon，你知道为什么这个播客这么成功吗？是因为人。是因为我们。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1315,
+      "speaker": "Jon Ostrower",
+      "en": "I thought it was the level of crankiness.",
+      "zh": "我还以为是因为我们有多爱挑刺呢。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1318,
+      "speaker": "Brian Sumers",
+      "en": "Well, there is some truth to this moat argument with the people, and investors and smart people like us know exactly what Bastian really means here. He's talking about non-union people, but you don't actually want to say that.",
+      "zh": "好吧，关于员工构成护城河的论点确实有一定道理，投资者和像我们这样的聪明人都很清楚 Bastian 在这里的真正意思。他指的是非工会员工，但你不能真的直接说出口。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1332,
+      "speaker": "Brian Sumers",
+      "en": "So I talked about Delta and United. So let's talk about American. Baker asked Robert Isom point blank, \"What's your moat?\" What do you think Robert Isom said?",
+      "zh": "我刚才谈到了达美航空和美联航。现在我们来谈谈美航。Baker 直截了当地问 Robert Isom：“你们的护城河是什么？”你觉得 Robert Isom 是怎么回答的？"
+    },
+    {
+      "id": 114,
+      "start_sec": 1346,
+      "speaker": "Brett Snyder",
+      "en": "Is it that the Everglades provides a moat around Miami? Or, oh wait, no, no, no. It's the lake around Skyview 8 is a moat versus the rest of the headquarters campus?",
+      "zh": "难道是大沼泽地为迈阿密提供了一条护城河吗？或者，哦等等，不不不。是 Skyview 8 周围的湖相对于总部园区其他地方是一条护城河吗？"
+    },
+    {
+      "id": 115,
+      "start_sec": 1358,
+      "speaker": "Brian Sumers",
+      "en": "I think, Brett, if he had answered it that way, it would have been a better answer than he actually gave.",
+      "zh": "Brett，我觉得如果他真那样回答，会比他实际给出的答案更好。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1365,
+      "speaker": "Brian Sumers",
+      "en": "Can we pay to send Isom to like a month-long communications camp and we won't let him out until he's able to directly answer a question that maybe he had not expected?",
+      "zh": "我们能不能出钱把 Isom 送到类似为期一个月的沟通训练营，直到他能直接回答一个他可能没料到的问题，我们才放他出来？"
+    },
+    {
+      "id": 117,
+      "start_sec": 1378,
+      "speaker": "Brett Snyder",
+      "en": "I think instead of paying for that, I think we should give it to him. Let's invite him to the Air Show boot camp.",
+      "zh": "我觉得与其花钱送他去，不如我们免费送他这个机会。让我们邀请他参加《The Air Show》特训营吧。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1385,
+      "speaker": "Jon Ostrower",
+      "en": "We'll give him the questions in advance, he can spend a month preparing, and then he can come on the show.",
+      "zh": "我们会提前把问题给他，他可以花一个月时间准备，然后再上节目。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1390,
+      "speaker": "Brian Sumers",
+      "en": "And before I get to his awful answer, let me just say that he should have expected the question because Ed Bastian spoke to Baker before Isom. And the word \"moat\" came up 15 times during Bastian's session.",
+      "zh": "在我说到他那个糟糕的回答之前，我先说一句，他本来应该预料到这个问题的，因为 Ed Bastian 在 Isom 之前就和 Baker 谈过了。而且在 Bastian 的环节中，“护城河”这个词出现了15次。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1409,
+      "speaker": "Brian Sumers",
+      "en": "So if I were going to follow Bastian, I might reasonably assume that I might be asked about a moat. But I kind of wondered when he talked if he didn't even know what a moat was. So let me get into it.",
+      "zh": "所以如果我是排在 Bastian 之后发言，我有理由推测自己可能会被问到关于护城河的问题。但听他说话时，我甚至怀疑他根本不知道什么是护城河。那我来具体说说。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1423,
+      "speaker": "Brian Sumers",
+      "en": "He said, \"Jamie, let me start with this, we're a premium global airline,\" and he's really pleased with that. He said the biggest strength at American is what they do in North America and how they leverage that around the world.",
+      "zh": "他说：“Jamie，我先从这说起，我们是一家高端全球航司，”他对此非常满意。他说美航最大的优势在于他们在北美的业务，以及他们如何将其影响力延伸到全球。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1437,
+      "speaker": "Brian Sumers",
+      "en": "He talked about the network and he talked about the strength in the Sun Belt. Okay, fine, some of those things are strengths, but is the Sun Belt really a moat when Delta is a giant in Atlanta and is growing quite a bit in Austin? I'm not sure about that.",
+      "zh": "他谈到了航线网络，也谈到了在阳光地带（Sun Belt）的实力。好吧，行，其中有些确实是优势，但当达美航空在亚特兰大是个巨头，而且在奥斯汀也在大幅扩张时，阳光地带真的算护城河吗？我对此表示怀疑。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1456,
+      "speaker": "Brian Sumers",
+      "en": "Then he went to partners. Not sure how that is a moat. All these airlines have pretty similar partners. I guess you could talk about American's slot portfolio in London might actually be a moat, just because it's expensive for other airlines to get in,",
+      "zh": "然后他又提到了合作伙伴。不知道这怎么能算护城河。所有这些航司的合作伙伴都差不多。我想你可以说美航在伦敦的起降时刻组合可能算是一条护城河，仅仅因为其他航司进入的成本太高，"
+    },
+    {
+      "id": 124,
+      "start_sec": 1471,
+      "speaker": "Brian Sumers",
+      "en": "but I'm not sure that just having partners is a moat. From there, Isom went into his greatest hits, that's to say the fleet. He said, quote, \"In a world where supply chains are still very difficult, American apparently has the right fleet.\"",
+      "zh": "但我不确定仅仅拥有合作伙伴就算护城河。接着，Isom 开始老调重弹，也就是谈论机队。他原话说：“在一个供应链依然非常困难的世界里，美航显然拥有合适的机队。”"
+    },
+    {
+      "id": 125,
+      "start_sec": 1487,
+      "speaker": "Brian Sumers",
+      "en": "Perhaps so, guys, but wouldn't it be nice to have those A330s to play with? Then he went into loyalty. Fine program, but certainly not a moat.",
+      "zh": "也许吧，伙计们，但如果有那些 A330 可以调度不是更好吗？然后他谈到了常旅客计划。不错的项目，但肯定不是护城河。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1496,
+      "speaker": "Brian Sumers",
+      "en": "And then he finished by not answering any part of the question. He said, \"We have great confidence that we will be able to expand margins as we go forward, and that's beneficial to our customers, our team, and our investors as well.\"",
+      "zh": "最后他以完全没有回答问题的任何部分收尾。他说：“我们非常有信心在未来扩大营业利润率，这对我们的旅客、团队以及投资者都有利。”"
+    },
+    {
+      "id": 127,
+      "start_sec": 1511,
+      "speaker": "Brett Snyder",
+      "en": "Why does he do this to himself, guys? Why can't he spin and just like, you know, answer the question?",
+      "zh": "伙计们，他为什么要这样为难自己呢？为什么他不能圆滑一点，直接回答问题呢？"
+    },
+    {
+      "id": 128,
+      "start_sec": 1516,
+      "speaker": "Jon Ostrower",
+      "en": "Well, this isn't about spinning, right? This is about knowing who you are, what your business is, and what the fundamental structural strengths are that make you who you are.",
+      "zh": "嗯，这其实不是圆滑公关的问题，对吧？这关乎你是否清楚自己是谁、你的业务是什么，以及造就你的核心结构性优势究竟是什么。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1529,
+      "speaker": "Jon Ostrower",
+      "en": "And I think we've talked about it. We did a three-part freaking series on this, right? I think that there are big questions about why they're not able to define that.",
+      "zh": "而且我想我们也讨论过这个问题。我们为此做了一个整整三部分的系列报道，对吧？我认为关于他们为什么无法定义这一点，确实存在很大的疑问。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1540,
+      "speaker": "Jon Ostrower",
+      "en": "I don't think it's about spinning. I think this is just about really kind of a more core understanding. I mean, look, nothing he said was inaccurate. I just don't know if it constitutes a moat.",
+      "zh": "我不认为这是公关技巧的问题。我觉得这更多是对核心本质的理解。我的意思是，你看，他说的没有哪句是不准确的，我只是不确定这是否能构成一条护城河。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1550,
+      "speaker": "Jon Ostrower",
+      "en": "But American isn't also the only airline without a moat, so to speak. Look, how did other CEOs actually handle this question?",
+      "zh": "不过，美航也并不是唯一一家可以说没有护城河的航司。那么，其他航司的 CEO 实际上是如何应对这个问题的呢？"
+    },
+    {
+      "id": 132,
+      "start_sec": 1558,
+      "speaker": "Brian Sumers",
+      "en": "Well, guys, I'm developing a big soft spot for JetBlue's Joanna Geraghty.",
+      "zh": "嗯，伙计们，我现在对捷蓝航空的 Joanna Geraghty 越来越有好感了。"
+    },
+    {
+      "id": 133,
+      "start_sec": 1563,
+      "speaker": "Jon Ostrower",
+      "en": "Joanna, come on the show.",
+      "zh": "Joanna，来上我们的节目吧。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1564,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, she should. Robin Hayes did not give her much to work with, and I think a lot of people in the industry wonder if the airline even can turn it around.",
+      "zh": "是啊，她真该来。Robin Hayes 留给她的底子并不算好，我想业内很多人都在怀疑捷蓝航空到底能不能扭亏为盈。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1574,
+      "speaker": "Brian Sumers",
+      "en": "But I give her credit for some really good hires, including our good friend Marty St. George, and the always wonderful Daniel Shurz, who has been cleaning up the network.",
+      "zh": "但我很认可她做出的几项非常出色的人事任命，包括我们的好朋友 Marty St. George，以及一贯优秀的 Daniel Shurz，他一直在整顿航线网络。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1584,
+      "speaker": "Brian Sumers",
+      "en": "Shurz, by the way, told me last summer very honestly that JetBlue wasn't number one anywhere in really anything. That's changing a little bit as the airline makes a play in Fort Lauderdale.",
+      "zh": "顺便说一句，Shurz 去年夏天非常坦诚地告诉我，捷蓝航空在任何地方、任何方面都算不上第一。随着该航司在劳德代尔堡发力，这种情况正在发生一点改变。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1599,
+      "speaker": "Brian Sumers",
+      "en": "But typically, if an airline isn't number one in any market, it's kind of hard to have a moat.",
+      "zh": "但通常来说，如果一家航司在任何市场都不是第一，那确实很难拥有护城河。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1604,
+      "speaker": "Brett Snyder",
+      "en": "So, then Joanna did not have a good answer either?",
+      "zh": "这么说，Joanna 也没有给出一个好答案吗？"
+    },
+    {
+      "id": 139,
+      "start_sec": 1609,
+      "speaker": "Brian Sumers",
+      "en": "No, Brett, she actually had a pretty good answer considering what she's working with. And I think it might be because she's an ex-lawyer who knows how to spin a plausible answer and knows her business pretty well, even if it's not the strongest.",
+      "zh": "不，Brett，考虑到她手头的牌，她其实给出了一个相当不错的答案。我觉得这可能是因为她以前当过律师，懂得如何组织出一个听起来合情合理的回答，而且对自己的业务非常了解，哪怕这份家底并不是最强的。"
+    },
+    {
+      "id": 140,
+      "start_sec": 1625,
+      "speaker": "Brian Sumers",
+      "en": "So she went right into it. Number one, liquidity and an unencumbered asset base. Number two, that they have good business on both sides of the K-curve.",
+      "zh": "所以她直奔主题。第一，充足的流动性和无抵押资产基础；第二，他们在 K 型消费曲线的两端都有不错的业务。"
+    },
+    {
+      "id": 141,
+      "start_sec": 1635,
+      "speaker": "Brian Sumers",
+      "en": "Number three, strong presence in the Northeast and Florida that serves a very resilient VFR demographic.",
+      "zh": "第三，在东北部和佛罗里达州拥有强大的市场布局，服务于极具韧性的探亲访友（VFR）客群。"
+    },
+    {
+      "id": 142,
+      "start_sec": 1643,
+      "speaker": "Brian Sumers",
+      "en": "And then the last one, just this idea that a lot of customers who travel to the Caribbean are extremely loyal to JetBlue and also importantly tend to be extremely resilient during periods of economic uncertainty.",
+      "zh": "然后最后一点，就是很多前往加勒比海地区的旅客对捷蓝航空极其忠诚，而且同样重要的是，他们在经济不确定时期往往表现出极强的消费韧性。"
+    },
+    {
+      "id": 143,
+      "start_sec": 1659,
+      "speaker": "Brian Sumers",
+      "en": "I'm not sure all that stuff constitutes a moat, but is it a viable answer that I'm not making fun of? Yes, it is.",
+      "zh": "我不确定所有这些是否能构成护城河，但这是一个我不会去调侃的、站得住脚的答案吗？是的。"
+    },
+    {
+      "id": 144,
+      "start_sec": 1666,
+      "speaker": "Brett Snyder",
+      "en": "So, Brian, who handled the moat question the best here?",
+      "zh": "那么，Brian，这里面谁对护城河问题回答得最好？"
+    },
+    {
+      "id": 145,
+      "start_sec": 1671,
+      "speaker": "Brian Sumers",
+      "en": "Yeah, Geraghty did a nice job, but she didn't have that much to work with. The person who handled it the best is the CEO of your favorite airline, Jon. It's the one that you are blindly loyal to.",
+      "zh": "是的，Geraghty 表现得不错，但她手头可用的筹码不多。回答得最好的是你最喜欢的那家航司的 CEO，Jon。就是你盲目忠诚的那家。"
+    },
+    {
+      "id": 146,
+      "start_sec": 1684,
+      "speaker": "Jon Ostrower",
+      "en": "Stop.",
+      "zh": "打住。"
+    },
+    {
+      "id": 147,
+      "start_sec": 1685,
+      "speaker": "Brian Sumers",
+      "en": "Even when another carrier has a better price and schedule. We all know it's true. Those of us that talk to you offline know this.",
+      "zh": "哪怕其他航司的价格和时刻都更好。我们都知道这是真的，私下跟你聊过天的人都知道这一点。"
+    },
+    {
+      "id": 148,
+      "start_sec": 1694,
+      "speaker": "Brian Sumers",
+      "en": "But look, Alaska's also one of my favorite airlines too, and I think that's because unlike Isom, CEO Ben Minicucci knows exactly what makes Alaska special.",
+      "zh": "不过话说回来，阿拉斯加航空也是我最喜欢的航司之一，我想这是因为与 Isom 不同，CEO Ben Minicucci 非常清楚是什么让阿拉斯加航空与众不同。"
+    },
+    {
+      "id": 149,
+      "start_sec": 1705,
+      "speaker": "Brian Sumers",
+      "en": "And then by leaning into that as much as possible and forgetting the other stuff, Alaska has been able to withstand competition in Seattle and add market share in some important markets on the West Coast, if not Los Angeles and San Francisco.",
+      "zh": "然后通过尽可能地放大这些优势并舍弃其他无关紧要的东西，阿拉斯加航空得以在西雅图顶住竞争压力，并在西海岸的一些重要市场扩大了市场份额，即便不是在洛杉矶和旧金山。"
+    },
+    {
+      "id": 150,
+      "start_sec": 1724,
+      "speaker": "Brian Sumers",
+      "en": "So here's some quick stuff Minicucci outlined. Number one, the people and culture. That actually rings true to me. What I love about Alaska as a West Coaster is that it just screams West Coast to me.",
+      "zh": "下面快速列举一下 Minicucci 概述的几点。第一，员工和企业文化。这一点确实让我很有共鸣。作为一个西海岸人，我喜欢阿拉斯加航空的原因在于它浑身上下都散发着西海岸的气息。"
+    },
+    {
+      "id": 151,
+      "start_sec": 1737,
+      "speaker": "Brian Sumers",
+      "en": "Minicucci says the airline hires for that. Number two, it has scale and relevance in the Pacific Northwest. As he said, that's our hometown and we'll never give it up.",
+      "zh": "Minicucci 说他们在招聘时就是以此为标准的。第二，在太平洋西北地区拥有规模和市场影响力。正如他所说，那是我们的主场，我们永远不会放弃。"
+    },
+    {
+      "id": 152,
+      "start_sec": 1750,
+      "speaker": "Brian Sumers",
+      "en": "Number three, a very good loyalty program that punches above its weight. And then the network, not a nationwide network, not a great global network, but on the West Coast where it matters, this is an airline that flies where it needs to fly.",
+      "zh": "第三，一个非常出色、实力超群的常旅客计划。然后是航线网络，虽然不是全国性网络，也不是庞大的全球网络，但在至关重要的西海岸，这家航司飞到了它需要飞的每一个地方。"
+    },
+    {
+      "id": 153,
+      "start_sec": 1766,
+      "speaker": "Brian Sumers",
+      "en": "And then the missing piece has been long-haul, but Alaska is growing that, and I think that is going to work to the airline's advantage.",
+      "zh": "最后，此前缺失的一环一直是远程航线，但阿拉斯加航空正在拓展这一块，我认为这将成为该航司的优势。"
+    },
+    {
+      "id": 154,
+      "start_sec": 1775,
+      "speaker": "Brian Sumers",
+      "en": "What I also like about Minicucci, guys, is that he really knows how to make a point. Are we still floating baseless rumors here, Brett?",
+      "zh": "伙计们，我还喜欢 Minicucci 的一点是，他非常懂得如何把观点讲透。Brett，我们现在还在这里散布毫无根据的谣言吗？"
+    },
+    {
+      "id": 155,
+      "start_sec": 1783,
+      "speaker": "Brett Snyder",
+      "en": "Oh, absolutely. Are they going to buy Sun Country and open a Detroit hub?",
+      "zh": "哦，那当然。他们是要收购太阳城航空，然后在底特律开设枢纽吗？"
+    },
+    {
+      "id": 156,
+      "start_sec": 1788,
+      "speaker": "Brian Sumers",
+      "en": "No, what I want to see is Alaska buys American.",
+      "zh": "不，我想看到的是阿拉斯加航空收购美航。"
+    },
+    {
+      "id": 157,
+      "start_sec": 1791,
+      "speaker": "Brian Sumers",
+      "en": "And then Minicucci becomes its CEO.",
+      "zh": "然后 Minicucci 成为它的 CEO。"
+    },
+    {
+      "id": 158,
+      "start_sec": 1794,
+      "speaker": "Brett Snyder",
+      "en": "Okay, we'll get right on that.",
+      "zh": "好吧，我们这就去办。"
+    },
+    {
+      "id": 159,
+      "start_sec": 1795,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so Ben was actually on my flight out from Seattle to DC. Um, again flying economy this actually—",
+      "zh": "好吧，其实 Ben 就坐在我从西雅图飞往华盛顿特区的航班上。嗯，这次他依然坐经济舱——"
+    },
+    {
+      "id": 160,
+      "start_sec": 1802,
+      "speaker": "Brian Sumers",
+      "en": "That's nuts to me.",
+      "zh": "这在我看来简直太疯狂了。"
+    },
+    {
+      "id": 161,
+      "start_sec": 1803,
+      "speaker": "Brett Snyder",
+      "en": "Is he stalking you? Is that what's happening right now?",
+      "zh": "他是在跟踪你吗？现在是这么回事吗？"
+    },
+    {
+      "id": 162,
+      "start_sec": 1806,
+      "speaker": "Jon Ostrower",
+      "en": "We'll go with that. We'll go with that. But here's what I have noticed, and this might be one of those weird sort of coincidences, but every time I've been on a flight with him, the flight either leaves from or arrives at gate D2.",
+      "zh": "我们就这么认为吧。不过我注意到一个现象，这可能是那种奇怪的巧合之一：每次我和他坐同一班飞机，航班要么从 D2 登机口起飞，要么停靠在 D2 登机口。"
+    },
+    {
+      "id": 163,
+      "start_sec": 1818,
+      "speaker": "Brian Sumers",
+      "en": "Oh, so he does get preferential treatment.",
+      "zh": "哦，看来他确实享受了优待。"
+    },
+    {
+      "id": 164,
+      "start_sec": 1820,
+      "speaker": "Jon Ostrower",
+      "en": "You know what? I'm just saying that is the shortest walk out of SeaTac Airport. Maybe a coincidence, but I'm just saying we weren't in the N gates.",
+      "zh": "你知道吗？我只是想说，那是走出西雅图-塔科马国际机场最短的一段步行距离。也许是巧合，但我只是说我们当时可没在 N 登机口。"
+    },
+    {
+      "id": 165,
+      "start_sec": 1831,
+      "speaker": "Jon Ostrower",
+      "en": "But look, I think that the fact that he was flying from Seattle, obviously where he lives and where Alaska is based, I think speaks to the moat. Like this is Alaska's home turf.",
+      "zh": "不过你看，他从西雅图起飞——显然那是他居住的地方，也是阿拉斯加航空的总部所在地——我认为这说明了他们的护城河。这里就是阿拉斯加航空的主场。"
+    },
+    {
+      "id": 166,
+      "start_sec": 1842,
+      "speaker": "Jon Ostrower",
+      "en": "It's harder to be an invader, so to speak, if you're Delta, and to minimize or muscle out the home team. Look, that's on the domestic front.",
+      "zh": "如果你是达美航空，作为“入侵者”想要削弱或挤走主场球队，难度就大得多。当然，这只是在国内航线方面。"
+    },
+    {
+      "id": 167,
+      "start_sec": 1851,
+      "speaker": "Jon Ostrower",
+      "en": "I think there's still a big question about, you know, let's see how international goes. Certainly the connective tissue here between all of this is the loyalty program, and certainly they're learning that lesson.",
+      "zh": "我认为国际航线方面仍存在一个大问题，让我们拭目以待。当然，把这一切串联起来的纽带是常旅客计划，他们肯定也在从中吸取经验。"
+    },
+    {
+      "id": 168,
+      "start_sec": 1863,
+      "speaker": "Jon Ostrower",
+      "en": "I'm also really genuinely curious as to how much of the summer season to London, Rome, and Keflavik was already sold at one price before the war started, and what price Alaska will actually end up paying for gas either in Seattle or in Europe when those flights run this summer.",
+      "zh": "我也真心好奇，飞往伦敦、罗马和凯夫拉维克的夏季航季机票，有多少是在战争爆发前以某个价格售出的；以及今年夏天这些航班执飞时，阿拉斯加航空在西雅图或欧洲实际要支付多少燃油费。"
+    },
+    {
+      "id": 169,
+      "start_sec": 1880,
+      "speaker": "Jon Ostrower",
+      "en": "I think that's going to be an interesting question. But look, the moat is real, and the moat is actually somewhat growing. So let's watch this space.",
+      "zh": "我认为这将是一个有趣的问题。但你看，他们的护城河是真实存在的，而且实际上还在一定程度上扩大。所以让我们继续关注。"
+    },
+    {
+      "id": 170,
+      "start_sec": 1889,
+      "speaker": "Brian Sumers",
+      "en": "If any of our listeners think that we've become too much of Alaska fanboys, I just want to say come to the West Coast, fly them 10 times, and why don't you see if there's a difference.",
+      "zh": "如果我们的听众中有人觉得我们太像阿拉斯加航空的“死忠粉”了，我只想说：来西海岸，坐十次他们的航班，看看是不是真的有所不同。"
+    },
+    {
+      "id": 171,
+      "start_sec": 1900,
+      "speaker": "Brian Sumers",
+      "en": "Because I guarantee you we're not speaking as fanboys here, we're speaking as experts who understand the business, and there is right now something special about Alaska.",
+      "zh": "因为我向你们保证，我们不是以死忠粉的身份在说话，而是作为懂行的行业专家在发言，阿拉斯加航空现在确实有其特别之处。"
+    },
+    {
+      "id": 172,
+      "start_sec": 1911,
+      "speaker": "Brian Sumers",
+      "en": "All right, Jon, let's wrap it up with your area of expertise.",
+      "zh": "好了，Jon，我们来聊聊你最擅长的领域，为今天收个尾吧。"
+    },
+    {
+      "id": 173,
+      "start_sec": 1916,
+      "speaker": "Jon Ostrower",
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "id": 174,
+      "start_sec": 1917,
+      "speaker": "Brian Sumers",
+      "en": "You flew to DC, you were actually there in the room. What was the mood like and what was the most important thing that you learned?",
+      "zh": "你飞去了华盛顿特区，当时就在会议现场。现场气氛如何？你了解到最重要的信息是什么？"
+    },
+    {
+      "id": 175,
+      "start_sec": 1925,
+      "speaker": "Jon Ostrower",
+      "en": "Let's talk metal for a moment because I can't help myself. The reality is that demand for aircraft is intense right now.",
+      "zh": "我们先来聊聊飞机本身吧，因为我实在忍不住。现实情况是，目前市场对飞机的需求非常旺盛。"
+    },
+    {
+      "id": 176,
+      "start_sec": 1932,
+      "speaker": "Jon Ostrower",
+      "en": "It was intense when oil was at $65 a barrel, and it remains intense at $95 a barrel. Any airplane that burns 15 to 20% less than the previous generation is really, really attractive.",
+      "zh": "油价在每桶 65 美元时需求就很旺盛，现在涨到每桶 95 美元，需求依然旺盛。任何比上一代机型省油 15% 到 20% 的飞机都非常、非常有吸引力。"
+    },
+    {
+      "id": 177,
+      "start_sec": 1945,
+      "speaker": "Jon Ostrower",
+      "en": "But look, one of the points that kept coming up was that liquidity may be generous, but the reality is that if that liquidity gets eaten by fuel, there's less room to maneuver on fleet. So what does that mean?",
+      "zh": "但你看，会上反复提到的一个观点是，流动性或许很充裕，但现实是，如果这些流动性被燃油成本吞噬，机队调整的回旋余地就会变小。那么这意味着什么呢？"
+    },
+    {
+      "id": 178,
+      "start_sec": 1959,
+      "speaker": "Jon Ostrower",
+      "en": "Well, Darren Hulst, VP of marketing for Boeing Commercial, who was a guest on this show last year, shared an amazing stat actually in his presentation.",
+      "zh": "波音民用飞机集团市场营销副总裁 Darren Hulst——他去年也做客过我们节目——在他的演讲中分享了一个惊人的数据。"
+    },
+    {
+      "id": 179,
+      "start_sec": 1967,
+      "speaker": "Jon Ostrower",
+      "en": "$1 per barrel increase in global fuel costs equals $2.5 billion in fuel spending by airlines worldwide. So effectively we're looking at about 40 to 50 billion in additional spending by airlines on this spike.",
+      "zh": "全球燃油成本每桶上涨 1 美元，就相当于全球航司的燃油支出增加 25 亿美元。因此，这轮油价飙升实际上意味着航司要多支出约 400 亿到 500 亿美元。"
+    },
+    {
+      "id": 180,
+      "start_sec": 1984,
+      "speaker": "Jon Ostrower",
+      "en": "That is enormous, and it's going to shape how things play out, certainly in the short term, potentially in the medium and long term depending on how this crisis lasts.",
+      "zh": "这是一个巨大的数字，它将影响局势的发展——短期内肯定如此，至于中长期，则取决于这场危机会持续多久。"
+    },
+    {
+      "id": 181,
+      "start_sec": 1994,
+      "speaker": "Jon Ostrower",
+      "en": "But look, I said this last week, no one is getting out of line for their airplanes. Like those delivery positions are incredibly valuable when you think about the scarcity of output.",
+      "zh": "但你看，我上周就说过，没有人会放弃自己的飞机交付排队位置。考虑到产能的稀缺性，这些交付机位极其宝贵。"
+    },
+    {
+      "id": 182,
+      "start_sec": 2003,
+      "speaker": "Jon Ostrower",
+      "en": "That's true for single-aisle aircraft, over 100 airplanes per month coming out of Boeing and Airbus right now, and then you factor in Embraer on top of that.",
+      "zh": "单通道飞机就是如此，目前波音和空客每月合计交付超过 100 架飞机，再加上巴航工业的产能。"
+    },
+    {
+      "id": 183,
+      "start_sec": 2014,
+      "speaker": "Jon Ostrower",
+      "en": "But that's even doubly true for widebodies, which are still way off of the 2018 peak, and as the widebody fleet is pretty much older than it's ever been.",
+      "zh": "而对于宽体机来说更是如此，其产量仍远低于 2018 年的峰值，且目前的宽体机队机龄几乎是有史以来最老的。"
+    },
+    {
+      "id": 184,
+      "start_sec": 2025,
+      "speaker": "Jon Ostrower",
+      "en": "John Heimlich in his presentation made a really interesting point. He's the chief economist for A4A. He said that U.S. airlines are going to take an airplane a day between 2026 and 2027.",
+      "zh": "美国航空运输协会（A4A）首席经济学家 John Heimlich 在演讲中提出了一个非常有趣的观点。他表示，在 2026 年至 2027 年间，美国航司平均每天都将接收一架新飞机。"
+    },
+    {
+      "id": 185,
+      "start_sec": 2038,
+      "speaker": "Jon Ostrower",
+      "en": "He also made a great point on the success of the U.S. airlines right now, and that really hinges on the shape of the K staying that shape, right?",
+      "zh": "他还就目前美国航司的成功发表了精辟的见解，认为这实际上取决于“K 型”分化的形态能否保持下去，对吧？"
+    },
+    {
+      "id": 186,
+      "start_sec": 2046,
+      "speaker": "Jon Ostrower",
+      "en": "Like the top 30% of the market spending the way they're spending, enjoying the fruits of their labor or fruits of their investments, is really going to be the thing that decides whether or not this party keeps going.",
+      "zh": "也就是说，市场前 30% 的高收入群体继续保持目前的消费方式，享受他们的劳动或投资成果，这将真正决定这场盛宴能否继续下去。"
+    },
+    {
+      "id": 187,
+      "start_sec": 2060,
+      "speaker": "Jon Ostrower",
+      "en": "But I think you have to ask, where's the risk in all this? And I am really curious, you mentioned Kirby earlier, and United reducing capacity 1% heading into these spring months. Like what is coming out?",
+      "zh": "但我认为我们必须问一句：这一切的风险在哪里？我真的很好奇，你之前提到 Kirby 以及美联航在进入春季时削减了 1% 的运力。那么到底削减了什么呢？"
+    },
+    {
+      "id": 188,
+      "start_sec": 2073,
+      "speaker": "Jon Ostrower",
+      "en": "Yes, it's less profitable flying, but I think one of the big questions is like, when do retirements of older aircraft start accelerating? Or how long do A319s, 737-700s, 777-200s, the last of the 757s and the 767s stay in service?",
+      "zh": "是的，削减的是盈利能力较差的航班，但我认为一个关键问题是：老旧飞机的退役何时会开始加速？或者说，A319、737-700、777-200 以及最后一批 757 和 767 还能在机队中服役多久？"
+    },
+    {
+      "id": 189,
+      "start_sec": 2092,
+      "speaker": "Jon Ostrower",
+      "en": "Look, any capacity cuts at a large scale will probably be toward those older aircraft types first. Obviously, as upgauging and new technology benefits the MAX 8s and 9s, and eventually the 10 and the A321neo, and obviously the 350 and 787.",
+      "zh": "你看，任何大规模的运力削减可能都会首先针对那些老旧机型。显然，随着机型大型化和新技术的应用，MAX 8、MAX 9，以及最终的 MAX 10、A321neo，当然还有 A350 和 787 都会从中受益。"
+    },
+    {
+      "id": 190,
+      "start_sec": 2111,
+      "speaker": "Jon Ostrower",
+      "en": "I think what's going to be interesting to see is the downstream impact from those retirements, when and if they happen. And that's going to really hit the aftermarket for parts and engines, as, you know, the scarcity of aircraft has really made those incredibly red-hot sectors of aviation.",
+      "zh": "我认为值得关注的是，如果这些飞机真的退役，将会带来怎样的下游影响。这将真正冲击航材和发动机的售后市场，因为你知道，飞机的稀缺性已经让这些领域成为航空业极其炙手可热的板块。"
+    },
+    {
+      "id": 191,
+      "start_sec": 2129,
+      "speaker": "Jon Ostrower",
+      "en": "If airplanes are scarce and the demand is there, then the older airplanes have ultimately stayed in service longer, but if you match that up against astronomical fuel costs, it's an open question.",
+      "zh": "如果飞机稀缺且需求依然存在，那么老旧飞机最终就会在机队中服役更长时间；但如果把这一点与天文数字般的燃油成本放在一起考量，那这就是一个未知数了。"
+    },
+    {
+      "id": 192,
+      "start_sec": 2142,
+      "speaker": "Jon Ostrower",
+      "en": "It's excellent that the industry feels like it's doing really well right now, but I also feel like we're walking a tightrope on the world... who knows what happens next.",
+      "zh": "行业目前感觉良好固然很好，但我也觉得我们正走在全球局势的钢丝上……谁知道接下来会发生什么呢。"
+    },
+    {
+      "id": 193,
+      "start_sec": 2154,
+      "speaker": "Brian Sumers",
+      "en": "Jon, has anything changed in the relationship between airlines and engine manufacturers now that fuel is so much more expensive? I know they're kind of really angry at the reliability of these new engines, but with fuel so expensive, do they look a little bit better than they did?",
+      "zh": "Jon，现在燃油贵了这么多，航司和发动机制造商之间的关系有什么变化吗？我知道他们对这些新款发动机的可靠性非常恼火，但在燃油如此昂贵的情况下，这些新发动机看起来是不是比以前顺眼了一点？"
+    },
+    {
+      "id": 194,
+      "start_sec": 2174,
+      "speaker": "Jon Ostrower",
+      "en": "Oh god, no. No, I mean, I think the airlines are incredibly frustrated, and I think OEMs are too, that they don't feel like they have any leverage over the engine manufacturers.",
+      "zh": "天哪，完全没有。不，我的意思是，我认为航司感到极其沮丧，主机厂（OEM）也是如此，因为他们觉得自己对发动机制造商没有任何议价能力。"
+    },
+    {
+      "id": 195,
+      "start_sec": 2184,
+      "speaker": "Jon Ostrower",
+      "en": "That they are steering the economics of their customers and the pace of their production output, and largely this reinforces that. Like, you know, when you've got a product that is the lever for, in theory, reducing your costs, particularly on fuel spending, from a new aircraft perspective, that only puts them more in the driver's seat, not less so.",
+      "zh": "发动机制造商掌控着客户的经济效益以及生产交付的节奏，而目前的局面在很大程度上强化了这一点。比如，从新飞机的角度来看，当你手握一种理论上能降低成本、尤其是降低燃油支出的产品时，这只会让他们更加占据主导地位，而不是相反。"
+    },
+    {
+      "id": 196,
+      "start_sec": 2207,
+      "speaker": "Jon Ostrower",
+      "en": "So I think, you know, we'll see. I mean, one of the big questions also was, you know, when does the airline community cry uncle on a lot of the cost side of this, as far as escalation on parts and overall what GE and Pratt and others are getting paid for relative to the very, very slow pace of durability improvements and reliability of the engines that are out there and the time that they're spending on wing.",
+      "zh": "所以我想，我们走着瞧吧。另一个大问题是，航司界什么时候会在成本方面吃不消而求饶？无论是零部件价格的飙升，还是通用电气（GE）、普惠（Pratt）等公司获得的报酬，与现有发动机在耐用性、可靠性以及在翼时间方面极其缓慢的改进速度相比，都显得很不匹配。"
+    },
+    {
+      "id": 197,
+      "start_sec": 2235,
+      "speaker": "Jon Ostrower",
+      "en": "So yeah, I mean, I think that this is not going to help anything, and I think, you know, I actually asked the lessor panel, I said, 'Okay, so what's going to cause this dynamic to shift?' And the answer almost universally was a significant economic downturn that's going to cause you to revisit this.",
+      "zh": "所以是的，我认为这于事无补。我其实在租赁商小组讨论时问过：“好吧，那么什么会导致这种局面发生转变呢？”得到的答案几乎一致：只有一场重大的经济衰退才会迫使大家重新审视这一切。"
+    },
+    {
+      "id": 198,
+      "start_sec": 2250,
+      "speaker": "Jon Ostrower",
+      "en": "So, you know, we're kind of whistling past the graveyard a little bit, or even the better metaphor, we're Wile E. Coyote-ing this thing. And, you know, we're off the cliff and no one should look down. Let's see how this plays out, but, you know, I mean, there's any number of metaphors that might be apt here.",
+      "zh": "所以，我们有点像在走夜路吹口哨给自己壮胆，或者用个更贴切的比喻，我们就像动画里的歪心狼（Wile E. Coyote）一样，已经冲出了悬崖，谁都不敢往下看。让我们看看事情会如何发展吧，不过，这里可以用到的比喻简直数不胜数。"
+    },
+    {
+      "id": 199,
+      "start_sec": 2268,
+      "speaker": "Brett Snyder",
+      "en": "Well, we do have one point we can look at from the conference where Scott Kirby talked about, in response to a question, I think he said there were about seven widebody shells that are not needed because of the Tel Aviv and Dubai suspensions. And so people said, 'Well, what are you doing with those shells?'",
+      "zh": "不过，我们在这次大会上确实看到一个可以关注的例子，当时 Scott Kirby 在回答一个问题时提到，由于特拉维夫和迪拜航线停飞，大约有七架宽体机暂时用不上了。于是大家问：“那你们打算怎么处理这些飞机呢？”"
+    },
+    {
+      "id": 200,
+      "start_sec": 2289,
+      "speaker": "Brett Snyder",
+      "en": "And he said that they are probably going to primarily put it on transcon, and they will temporarily park 757s that were doing transcon instead. But 'temporarily' was very clear in that statement, that this is not a 'Hey, we're going to start retiring airplanes yet,' because times are still good, and I guess we haven't looked down yet, Wile E.",
+      "zh": "他说他们可能会主要把这些宽体机投入跨大陆航线，并暂时停飞原本执飞这些航线的 757。但他在发言中非常明确地强调了“暂时”这个词，也就是说，这并不意味着“嘿，我们要开始让飞机退役了”，因为现在行情依然不错，而且我想我们都还没往下看呢，歪心狼。"
+    },
+    {
+      "id": 201,
+      "start_sec": 2319,
+      "speaker": "Jon Ostrower",
+      "en": "You've been listening to The Air Show. If you have any suggestions or questions for us, or are interested in sponsoring the podcast, go to our website, theairshowpodcast.com to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 202,
+      "start_sec": 2328,
+      "speaker": "Brian Sumers",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑。我们的主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    }
+  ]
+}

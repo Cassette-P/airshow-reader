@@ -1,0 +1,1059 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-18910602",
+  "title": "United’s Media Day Extravaganza",
+  "pub_date": "2026-03-26T10:00:00Z",
+  "duration_sec": 1721,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/18910602-united-s-media-day-extravaganza.mp3",
+  "summary_zh": "本期节目由 Jon 和 Brett 复盘美联航在洛杉矶机库举办的媒体日。两位主播指出，美联航正借由驾驭复杂硬产品体系构筑护城河。面对油价上涨与下行隐忧，CEO Scott Kirby 强调逆周期投资与“永不无薪休假”，重注长期硬产品并力图通过真实忠诚度及根治滚动延误改善体验。节目重点拆解了多款新客舱：设有五类舱位、多达99个高端座位的升级版 787-9（含2027年推出的经济舱躺卧席 Relax Row）；将 CRJ-200 改为41座两舱的 CRJ-450；以及拆分百架空客订单打造跨大陆 A321neo（Coastliner）与取代 757-200 的 A321XLR。总体看，美联航正借K型经济红利押注高端化，验证以提升 RASM 对冲 CASM 上涨的战略，向达美航空发起正面挑战。",
+  "key_takeaways_zh": [
+    "美联航的真正护城河在于驾驭复杂度的能力，即便面临燃油成本攀升与行业下行风险，仍坚持逆周期投入长期客舱硬产品，力求在对手收缩时扩大领先优势。",
+    "CEO Scott Kirby 正推动服务理念转向“真实忠诚度”，要求以更诚实的“延误准点率（D0 for delays）”终结令旅客反感的滚动延误，宁可略微牺牲早起飞机会也要赢得信任。",
+    "全新 787-9“Elevated”内饰将高端座位推高至99个并划分为五种舱位，同时引入类似新西兰航空 Skycouch 的 Relax Row，但其动态收益管理及对超级经济舱的分流效应仍有待观察。",
+    "美联航将老旧的50座单舱 CRJ-200 改造为41座两舱 CRJ-450，既绕开了机队获取瓶颈与飞行员范围条款限制，又能让芝加哥和丹佛枢纽实现全两舱化，打通支线到远程航线的高端体验闭环。",
+    "美联航通过100架空客 A321neo 家族飞机（50架跨大陆 Coastliner 与50架洲际 A321XLR）全面替换老迈的 757-200，并在窄体机上实现类宽体机体验，正全面检验“靠增长 RASM 而非削减 CASM”的盈利模式。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 33,
+      "title_zh": "驾驭复杂度：美联航的护城河",
+      "summary_zh": "Jon 指出，美联航此次在洛杉矶机库高调展示大量复杂硬产品，核心逻辑在于将“管理复杂度的能力”打造成竞争护城河。美联航宣称已在除洛杉矶外的全部枢纽都会区位居市场第一，并放言终将拿下洛杉矶，但 Brett 提醒这仍受限于登机口资源，短期内难以实现。",
+      "quote_en": "Managing an airline is about managing complexity. And what we saw from United were a lot of new, complex hard products. In fact, managing complexity may be United's real moat."
+    },
+    {
+      "start_sec": 170,
+      "title_zh": "逆周期投资与永不无薪休假",
+      "summary_zh": "面对燃油价格飙升和市场下行风险，美联航反而借机宣示自身已具备穿越周期的韧性，CEO Scott Kirby 更立下不再因低谷而无薪休假的目标。与2019年疫情前容易被砍掉的软性服务不同，如今重金投入的客舱硬产品一旦装机便能长期留存，助其在行业复苏时抢占先机。",
+      "quote_en": "CEO Scott Kirby's version of 'we'll never lose money again' was 'we'll never furlough again.'"
+    },
+    {
+      "start_sec": 333,
+      "title_zh": "真实忠诚度与终结滚动延误",
+      "summary_zh": "Scott Kirby 抛开积分计划大谈“真实忠诚度”，希望每年推出令旅客惊叹的创新，并当场督促 CIO 解决令人痛恨的“滚动延误”问题。他提出追踪“延误后的准点率（D0 for delays）”，主张给出更现实的起飞时间，让旅客安心用餐休整而非在登机口苦等。",
+      "quote_en": "But Scott wasn't actually talking about the loyalty program, he was talking about literal loyalty. When's the last time we heard that?"
+    },
+    {
+      "start_sec": 468,
+      "title_zh": "K型经济下的高端化豪赌",
+      "summary_zh": "围绕美联航在部分新宽体机上塞入99个高端座位的激进布局，两位主播探讨了高端需求是否可持续。美联航认为高端需求一直存在且在经济下行期更具韧性，Jon 指出这本质上折射出美国收入分化与K型经济趋势，也是大型航司正在借势的浪潮。",
+      "quote_en": "Honestly, that's probably as much commentary about US income inequality than anything, but that's a wave that airlines are riding in the K-shaped economy."
+    },
+    {
+      "start_sec": 659,
+      "title_zh": "787-9升级内饰与躺卧席",
+      "summary_zh": "全新 787-9“Elevated”客舱将于4月22日首飞旧金山至新加坡航线，设有五种舱位，高端区延伸至机翼后方，宛如上世纪60年代环美航空 707 的客舱布局重现。美联航还计划于2027年推出类似新西兰航空 Skycouch 的 Relax Row，但如何动态定价以及避免分流超级经济舱客源目前仍待定。",
+      "quote_en": "If you look at a TWA 707 LOPA from the 1960s, half of the airplane was first class, and everything from the wing all the way to the back was coach."
+    },
+    {
+      "start_sec": 947,
+      "title_zh": "支线黑马：CRJ-450改造术",
+      "summary_zh": "美联航将天西航空大量闲置的50座单舱 CRJ-200 改造为41座两舱 CRJ-450，包含7个头等舱并拆除头等舱上方行李架、改设前部行李壁橱以提升空间感。该方案延续了 CRJ-550 的飞行员范围条款博弈思路，不仅能让芝加哥和丹佛枢纽实现全两舱运营，也打通了小城市到国际远程航线的高端服务链条。",
+      "quote_en": "This is the CRJ-550 strategy in a CRJ-200 package."
+    },
+    {
+      "start_sec": 1277,
+      "title_zh": "A321neo双线布局与细节",
+      "summary_zh": "美联航将100架空客窄体机均分为跨大陆专线“Coastliner”（A321neo，161座）与洲际航线 A321XLR（150座），正式宣告 757-200 走向终结，且发布会全程对延迟取证的 737 MAX 10 避而不谈。新单通道 Polaris 商务舱通过降低侧壁和半透明隔板营造出宽体机般的通透感，XLR 更拆除三个经济舱座位增设自助零食吧，直指美航同型机的体验短板。",
+      "quote_en": "Nocella described it as widebody comfort on a narrowbody plane."
+    },
+    {
+      "start_sec": 1656,
+      "title_zh": "押注RASM增长：向达美出招",
+      "summary_zh": "总结全场，Jon 指出在燃油成本承压的背景下，美联航正大举检验“靠提升座公里收益（RASM）而非削减单位成本（CASM）”的经营命题。这本是达美航空最擅长的逻辑，但美联航此次在产品端更进一步，已然把竞争压力抛给了达美 CEO Ed Bastian。",
+      "quote_en": "This airline is about to really test the thesis that growing RASM is the solution to rising CASM, not cutting costs."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "moat",
+      "meaning_zh": "护城河 / 竞争壁垒",
+      "note_zh": "商业战略高频词，指企业难以被竞争对手复制的长期竞争优势，本期用来形容美联航驾驭高复杂度硬产品体系的能力。",
+      "start_sec": 33
+    },
+    {
+      "term": "chest-thumping",
+      "meaning_zh": "拍胸脯炫耀 / 高调自夸",
+      "note_zh": "地道口语表达，形容企业在发布会或公开场合极具攻击性、充满自信的自我标榜与造势行为。",
+      "start_sec": 81
+    },
+    {
+      "term": "furlough",
+      "meaning_zh": "无薪休假 / 临时停薪留职",
+      "note_zh": "航空业劳资关系核心术语，指行业低谷期对员工实施的强制无薪停职，不同于永久裁员，工会员工通常保留优先召回权。",
+      "start_sec": 214
+    },
+    {
+      "term": "batten down the hatches",
+      "meaning_zh": "严阵以待 / 紧缩过冬",
+      "note_zh": "源于航海的习语，原指暴风雨前封紧舱盖，在商业语境中常指面对经济衰退或成本飙升时削减开支、采取防御姿态。",
+      "start_sec": 236
+    },
+    {
+      "term": "rolling delays",
+      "meaning_zh": "滚动延误",
+      "note_zh": "航空运行常见痛点术语，指航班起飞时间以10分钟、20分钟等小步幅反复向后推迟，导致旅客无法合理安排时间。",
+      "start_sec": 376
+    },
+    {
+      "term": "D0",
+      "meaning_zh": "零延误准点起飞率（Departure Zero）",
+      "note_zh": "航司运行考核核心指标，衡量航班在计划时刻或之前撤轮挡推出的比例，节目中 Kirby 将其延伸至衡量“延误后新公布时刻的准点兑现率”。",
+      "start_sec": 395
+    },
+    {
+      "term": "K-shaped economy",
+      "meaning_zh": "K型经济（分化型经济）",
+      "note_zh": "宏观经济术语，指高收入群体消费力持续走强而低收入群体承压的分化格局，解释了航司高端舱位需求在动荡期仍具韧性的原因。",
+      "start_sec": 525
+    },
+    {
+      "term": "LOPA",
+      "meaning_zh": "客舱客座布局图（Layout of Passenger Accommodations）",
+      "note_zh": "民航工程与商业规划专有缩写，指详细标注座椅间距、舱位划分、厨房与洗手间位置的飞机客舱平面图。",
+      "start_sec": 700
+    },
+    {
+      "term": "cannibalization",
+      "meaning_zh": "内部蚕食 / 自我分流",
+      "note_zh": "航司收益管理术语，指新产品（如 Relax Row）上线后反而吸走了自家原有高利润产品（如超级经济舱）的客源与收入。",
+      "start_sec": 862
+    },
+    {
+      "term": "scope clause",
+      "meaning_zh": "飞行员范围条款",
+      "note_zh": "美国干线航司飞行员工会协议中的关键条款，严格限制航司外包给支线航空的飞机数量、座位数上限及最大起飞重量。",
+      "start_sec": 1216
+    }
+  ],
+  "references": [
+    {
+      "title": "Emirates \"Jennifer Aniston\" Commercial",
+      "creator": "Emirates",
+      "category": "media",
+      "note_zh": "Jon 提及阿联酋航空邀请詹妮弗·安妮斯顿拍摄的经典广告，借此佐证全球高端航空需求早已被中东超级枢纽航司充分验证。",
+      "start_sec": 510,
+      "links": []
+    },
+    {
+      "title": "United Airlines Holdings Form 10-K",
+      "creator": "United Airlines Holdings",
+      "category": "other",
+      "note_zh": "Jon 引用美联航的 10-K 年度报告指出，尽管媒体日对 737 MAX 10 只字未提，但该公司仍预计在获得 FAA 批准后于今年晚些时候接收首批三架该机型。",
+      "start_sec": 1532,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 2,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是《The Air Current》主编 Jon Ostrower。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky.",
+      "zh": "我是《Cranky Flier》的作者 Brett Snyder。欢迎收听《The Air Show》，一档探讨天空商业故事的播客。"
+    },
+    {
+      "id": 3,
+      "start_sec": 12,
+      "speaker": "Brett Snyder",
+      "en": "Today we are going to talk about United, and what makes this most fun is that Brian is actually on vacation this week. So he missed the big media day that was held right in his backyard here in Los Angeles.",
+      "zh": "今天我们要聊聊美联航，最有意思的是 Brian 这周正好在休假。因此他错过了就在他家门口洛杉矶举办的大型媒体日。"
+    },
+    {
+      "id": 4,
+      "start_sec": 24,
+      "speaker": "Brett Snyder",
+      "en": "This was a very product-heavy announcement, so we know Brian has thoughts, but Jon and I are going to do the talking today.",
+      "zh": "这是一场干货满满的产品发布会，我们知道 Brian 肯定有不少想法，但今天由我和 Jon 来聊。"
+    },
+    {
+      "id": 5,
+      "start_sec": 33,
+      "speaker": "Jon Ostrower",
+      "en": "Yes, we are. From a high level, this whole event fit perfectly into last week's discussion about an airline's moat. Everything United has been doing is really about moat building.",
+      "zh": "没错。从宏观来看，整场活动与我们上周关于航司护城河的讨论完美契合。美联航所做的一切，其实都是在打造自己的护城河。"
+    },
+    {
+      "id": 6,
+      "start_sec": 44,
+      "speaker": "Jon Ostrower",
+      "en": "Short of bringing a backhoe to LAX, United made its point. There is so much to unpack here, and honestly, we're only going to scratch the surface because there was just so much to cover.",
+      "zh": "除了没把挖掘机开到洛杉矶国际机场，美联航已经把意思表达得很清楚了。这里面有太多值得拆解的内容，说实话我们今天只能触及皮毛，因为要讲的东西实在太多了。"
+    },
+    {
+      "id": 7,
+      "start_sec": 53,
+      "speaker": "Jon Ostrower",
+      "en": "To drive the point home, United highlighted that it was number one in its hub metro areas in only one place. That was Houston. Now it's number one in all of them except LA.",
+      "zh": "为了进一步说明这一点，美联航强调，过去它只在休斯顿这一个枢纽都会区排名第一。而现在，除了洛杉矶之外，它在所有枢纽都会区都做到了第一。"
+    },
+    {
+      "id": 8,
+      "start_sec": 65,
+      "speaker": "Jon Ostrower",
+      "en": "And SVP of Global Network and Alliances Patrick Quayle proclaimed they will eventually be number one in LA as well.",
+      "zh": "全球网络与联盟高级副总裁 Patrick Quayle 还宣称，他们最终在洛杉矶也会做到第一。"
+    },
+    {
+      "id": 9,
+      "start_sec": 72,
+      "speaker": "Brett Snyder",
+      "en": "And to be clear, he gave no timeline. This is not some major announcement about LAX here. They're going to need gates for that, so it's not happening soon.",
+      "zh": "而且必须说明，他并没有给出具体时间表。这算不上关于洛杉矶国际机场的重大官宣。要实现这一点他们需要更多登机口，所以短期内不会发生。"
+    },
+    {
+      "id": 10,
+      "start_sec": 81,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, there was a lot of chest-thumping at this event. Honestly, I'm just glad that United stopped short of saying that they're going to be number one in Atlanta.",
+      "zh": "是的，这场活动上有很多豪言壮语。说实话，我真庆幸美联航没有接着说他们还要在亚特兰大做到第一。"
+    },
+    {
+      "id": 11,
+      "start_sec": 90,
+      "speaker": "Jon Ostrower",
+      "en": "But let me also just add that a cult also made an appearance there. These fine folks go on every inaugural with Patrick Quayle, who is also better known as PQ, and they dress up for it.",
+      "zh": "不过我还得补充一句，现场还出现了一批“狂热粉丝”。这些铁杆支持者会跟着人称 PQ 的 Patrick Quayle 参加每一次首航，而且还会盛装出席。"
+    },
+    {
+      "id": 12,
+      "start_sec": 101,
+      "speaker": "Jon Ostrower",
+      "en": "And let me tell you, they were loudly cheering at everything he had to say. We deem them the PQpies.",
+      "zh": "我跟你说，他每讲一句话，这群人都会大声欢呼。我们把他们称为“PQ 粉”。"
+    },
+    {
+      "id": 13,
+      "start_sec": 107,
+      "speaker": "Brett Snyder",
+      "en": "I like it.",
+      "zh": "我喜欢这个叫法。"
+    },
+    {
+      "id": 14,
+      "start_sec": 108,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah. But okay, back to business here. Managing an airline is about managing complexity. And what we saw from United were a lot of new, complex hard products.",
+      "zh": "对。好了，言归正传。管理一家航空公司本质上就是管理复杂性。而我们在美联航身上看到的，正是大量全新且复杂的硬产品。"
+    },
+    {
+      "id": 15,
+      "start_sec": 120,
+      "speaker": "Jon Ostrower",
+      "en": "In fact, managing complexity may be United's real moat.",
+      "zh": "事实上，驾驭复杂性的能力，或许才是美联航真正的护城河。"
+    },
+    {
+      "id": 16,
+      "start_sec": 125,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's a good high-level summary, but maybe we should set the stage for those who weren't there, because I think that's also important just to show what this really was like.",
+      "zh": "没错，这个宏观总结很到位，不过我们或许该给没去现场的听众还原一下背景，因为我觉得让大家了解现场究竟是什么样也很重要。"
+    },
+    {
+      "id": 17,
+      "start_sec": 135,
+      "speaker": "Brett Snyder",
+      "en": "United brought in hundreds of media, including a lot of influencers who are far younger than we are.",
+      "zh": "美联航请来了数百名媒体人士，其中包括大量比我们年轻得多的网红博主。"
+    },
+    {
+      "id": 18,
+      "start_sec": 142,
+      "speaker": "Jon Ostrower",
+      "en": "So many influencers. So much influence.",
+      "zh": "网红实在太多了。影响力拉满。"
+    },
+    {
+      "id": 19,
+      "start_sec": 145,
+      "speaker": "Brett Snyder",
+      "en": "But they brought them all into LA for this, where we all sat in United's hangar, full of airplanes with fancy new enhancements on them.",
+      "zh": "他们把所有人都请到了洛杉矶，我们一起坐在美联航的机库里，里面停满了配备全新升级设施的飞机。"
+    },
+    {
+      "id": 20,
+      "start_sec": 157,
+      "speaker": "Brett Snyder",
+      "en": "And this was just a huge event. It was very well choreographed, clearly took an incredible amount of planning, when you think of all the different products that they were rolling out. And not to mention also a fair bit of money went into this, too.",
+      "zh": "这绝对是一场盛大的活动。编排得非常精细，考虑到他们要推出的这么多不同产品，背后显然经过了极其周密的策划。更不用说，为此也投入了相当可观的资金。"
+    },
+    {
+      "id": 21,
+      "start_sec": 170,
+      "speaker": "Brett Snyder",
+      "en": "I do know it was such a big event, you know, I think a lot of us did ask the question, is it the right time to do something like this with obviously the huge run-up in fuel that's going on, and things might turn south quickly, and might that throw everything into disarray.",
+      "zh": "我知道这场活动规模很大，但我想我们很多人确实都问过一个问题：眼下燃油价格明显大幅飙升，局势随时可能急转直下，现在搞这么大阵仗合适吗？这会不会让一切陷入混乱？"
+    },
+    {
+      "id": 22,
+      "start_sec": 185,
+      "speaker": "Brett Snyder",
+      "en": "But in a weird sense, I think United may have actually been happy about the timing of this. It keeps trying to prove that things are different now for the airline. No, there's no pronouncement that United will never lose money again.",
+      "zh": "但从某种奇怪的角度来看，我觉得美联航其实还挺满意这个时间点的。它一直在试图证明，如今的美联航已经不一样了。当然，他们并没有宣称美联航永远不会再亏损。"
+    },
+    {
+      "id": 23,
+      "start_sec": 198,
+      "speaker": "Brett Snyder",
+      "en": "But the point was hammered home that United has been preparing for the next downturn, and it is trying to be an airline that can continue to move forward with long-term plans even when things don't look good in the short term. And this was on full display at this event.",
+      "zh": "但他们反复强调的一点是，美联航一直在为下一次行业低谷做准备，它正努力成为一家即便在短期前景不佳时，依然能够继续推进长期规划的航空公司。这一点在本次活动中得到了充分展示。"
+    },
+    {
+      "id": 24,
+      "start_sec": 214,
+      "speaker": "Jon Ostrower",
+      "en": "Absolutely. CEO Scott Kirby's version of \"we'll never lose money again\" was \"we'll never furlough again.\" He didn't say it in those exact words, but what he did say was that he wanted to build an airline that didn't need to furlough again when things got bad.",
+      "zh": "完全同意。首席执行官 Scott Kirby 版本的“我们永远不会再亏损”，其实是“我们永远不会再被迫让员工无薪休假”。他虽然不是原话这么说的，但他的意思就是想打造一家在形势恶化时不需要再让员工无薪休假的航空公司。"
+    },
+    {
+      "id": 25,
+      "start_sec": 227,
+      "speaker": "Jon Ostrower",
+      "en": "Look, I've never equated Herb Kelleher and Scott Kirby to one another, but labor stability is really the key and the secret ingredient to managing complexity.",
+      "zh": "你看，我从来没有把 Herb Kelleher 和 Scott Kirby 相提并论，但劳资关系的稳定，确实是管理复杂性的关键和秘诀。"
+    },
+    {
+      "id": 26,
+      "start_sec": 236,
+      "speaker": "Jon Ostrower",
+      "en": "So I agree with you that this oil spike played right into their hands to prove their point. United was not talking about altering their plans, battening down the hatches.",
+      "zh": "所以我同意你的看法，这次油价飙升正好正中他们下怀，帮他们证明了自己的观点。美联航并没有讨论要修改计划或收缩防线。"
+    },
+    {
+      "id": 27,
+      "start_sec": 245,
+      "speaker": "Jon Ostrower",
+      "en": "I remember media day in 2019, and there was a ton of products that felt like they would be gone the moment there was a downturn, which we had just a few months later with COVID. I'm looking at you, United Club blanket warmer.",
+      "zh": "我还记得 2019 年的媒体日，当时推出了大量产品，让人感觉一旦行业进入低谷就会立刻被砍掉，而几个月后我们就迎来了新冠疫情。我说的就是你，United Club 贵宾室的毛毯加热器。"
+    },
+    {
+      "id": 28,
+      "start_sec": 256,
+      "speaker": "Jon Ostrower",
+      "en": "Its focus was really on hard products that once they're on airplanes, they're there for the long haul, no pun intended.",
+      "zh": "而这次的重点真正放在了硬产品上，一旦装上飞机，它们就会长期服役，这话绝非双关。"
+    },
+    {
+      "id": 29,
+      "start_sec": 262,
+      "speaker": "Brett Snyder",
+      "en": "Ba-dum-tss.",
+      "zh": "叮咚嚓。"
+    },
+    {
+      "id": 30,
+      "start_sec": 263,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah. Look, these investments have been on tap for a while, and I think there's a lot of strategic virtue to investing going into a downturn, because on the other side, you're going to be ready while others are still rebuilding.",
+      "zh": "是的。你看，这些投资其实已经酝酿了一段时间，而且我认为在步入低谷期时进行投资具有很高的战略价值，因为当低谷过去时，你已经准备就绪，而其他竞争对手还在重建之中。"
+    },
+    {
+      "id": 31,
+      "start_sec": 275,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that was definitely the vibe, and I think you're right about that. They did talk about this. Scott Kirby was talking about how they almost look forward to downturns because when other airlines mismanage it and they're prepared, it gives them opportunity to make gains.",
+      "zh": "没错，现场确实就是这种氛围，我觉得你说得很对。他们确实谈到了这一点。Scott Kirby 就说，他们甚至有点期待低谷期的到来，因为当其他航司应对失当而他们做好了准备时，这反而给了他们抢占优势的机会。"
+    },
+    {
+      "id": 32,
+      "start_sec": 290,
+      "speaker": "Brett Snyder",
+      "en": "It's kind of crazy to say it with all the uncertainty that's out there, but that was really how they were approaching this. And also to even drive that point home even further, in Scott's opening address to us at the event, what do you think it was that he said that really grabbed me?",
+      "zh": "在外部充满如此多不确定性的情况下这么说，听起来有点疯狂，但这确实就是他们应对局势的方式。而且为了进一步印证这一点，在 Scott 当天活动上的开场致辞中，你猜他说了什么最让我印象深刻？"
+    },
+    {
+      "id": 33,
+      "start_sec": 307,
+      "speaker": "Jon Ostrower",
+      "en": "Was it the part where he unprompted said he didn't think an airport shuttle model for eVTOLs wouldn't work when a full-scale model of Archer and its Midnight eVTOL was right there with him in the hangar?",
+      "zh": "是不是他主动提到，认为电动垂直起降飞行器（eVTOL）的机场接驳模式行不通的那一段？当时 Archer 公司及其 Midnight 电动垂直起降飞行器的全尺寸模型可就摆在他旁边的机库里。"
+    },
+    {
+      "id": 34,
+      "start_sec": 319,
+      "speaker": "Brett Snyder",
+      "en": "Okay, yes, that did raise some eyebrows. Pretty sure the Archer people in the room wanted to immediately disappear, but no, that was not what I was talking about. It was when Scott started talking about loyalty.",
+      "zh": "好吧，没错，那句话确实让人大跌眼镜。我敢肯定当时在场的 Archer 员工恨不得立刻找个地缝钻进去，不过不，我指的不是这个。我说的是 Scott 开始谈论“忠诚度”的时候。"
+    },
+    {
+      "id": 35,
+      "start_sec": 333,
+      "speaker": "Brett Snyder",
+      "en": "And this is normally when I start zoning out and Brian starts salivating, because this is not my jam. But Scott wasn't actually talking about the loyalty program, he was talking about literal loyalty. When's the last time we heard that?",
+      "zh": "通常一聊到这个我就会开始走神，而 Brian 则会两眼放光，因为这向来不是我的菜。但 Scott 当时其实并不是在谈常旅客计划，他谈的是字面意义上的忠诚度。我们有多久没听过这种说法了？"
+    },
+    {
+      "id": 36,
+      "start_sec": 347,
+      "speaker": "Brett Snyder",
+      "en": "He was talking about what United can do to get more people to fly with the airline and continue flying the airline. So he went on about wanting to do something new and different every year to keep people talking and finding new reasons to keep coming back.",
+      "zh": "他谈的是美联航能做些什么，来吸引更多人搭乘并持续选择美联航的航班。所以他接着说，希望每年都能推出一些新颖、与众不同的举措，让大家保持讨论的热度，并不断找到再次选择美联航的新理由。"
+    },
+    {
+      "id": 37,
+      "start_sec": 361,
+      "speaker": "Jon Ostrower",
+      "en": "What he said was that he wants people to say, and I quote, 'Wow, that's cool, and I have never seen or heard of that on another airline.'",
+      "zh": "他的原话是，他希望大家会感叹：“哇，这太酷了，我在其他航空公司从来没见过也没听说过这种体验。”"
+    },
+    {
+      "id": 38,
+      "start_sec": 368,
+      "speaker": "Brett Snyder",
+      "en": "Exactly. And it was kind of funny watching him on stage continuing to push on Jason Birnbaum, the CIO, for all these things that he wants done yesterday.",
+      "zh": "没错。看着他在台上不停地催促首席信息官 Jason Birnbaum，恨不得昨天就把这些事全都搞定，场面还挺搞笑的。"
+    },
+    {
+      "id": 39,
+      "start_sec": 376,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, especially that talk about rolling delays. That was really interesting. Can you unpack that for us?",
+      "zh": "是啊，尤其是关于滚动延误的那段讨论。那真的很有意思。你能给我们详细拆解一下吗？"
+    },
+    {
+      "id": 40,
+      "start_sec": 381,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, so this to me is a great example. Scott was saying that he hates rolling delays, which is music to every customer's ears, right? Because that is the worst. It's delayed 10 minutes, 20 minutes, 30 minutes, on and on and on.",
+      "zh": "好的，这对我来说是个很好的例子。Scott 说他讨厌滚动延误，这话对每位旅客来说都简直是天籁之音，对吧？因为那种体验糟透了。先是延误10分钟、接着20分钟、然后30分钟，没完没了。"
+    },
+    {
+      "id": 41,
+      "start_sec": 395,
+      "speaker": "Brett Snyder",
+      "en": "But what I found interesting that he said was that he doesn't have the data that he really wants, which is D0 for delays. In other words, if they post a delayed departure time, how often do they actually leave at that new time?",
+      "zh": "但我觉得他说的有意思的地方在于，他目前还没有自己真正想要的数据，也就是延误航班的“零延误率”（D0）。换句话说，如果他们发布了一个延误后的起飞时间，航班实际能准时在这个新时间起飞的概率有多高？"
+    },
+    {
+      "id": 42,
+      "start_sec": 410,
+      "speaker": "Jon Ostrower",
+      "en": "That's when he said, quote, 'I think it's better than other airlines, but I don't think it's very good.'",
+      "zh": "当时他原话是这么说的：“我觉得我们比其他航司做得好，但我认为这还远远不够好。”"
+    },
+    {
+      "id": 43,
+      "start_sec": 415,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, exactly. But he talked about how it's a mindset shift for the airline, and this is true because he knows why airlines do this, right? He's been in this industry forever. They want to fly the airplanes as soon as they can when there is a delay.",
+      "zh": "没错。他还谈到这对航司来说是一种思维方式的转变，这话确实在理，因为他深谙航司为什么会这么做，对吧？他在这个行业摸爬滚打这么多年了。一旦发生延误，航司总是希望能尽早把飞机飞出去。"
+    },
+    {
+      "id": 44,
+      "start_sec": 428,
+      "speaker": "Brett Snyder",
+      "en": "So they give the most conservative estimate and want people in the gate area waiting, and then it just keeps slipping as they go and makes everyone mad.",
+      "zh": "所以他们会给出一个最保守的预估时间，希望旅客留在登机口区域等候，结果时间就这么一推再推，把所有人都惹恼了。"
+    },
+    {
+      "id": 45,
+      "start_sec": 437,
+      "speaker": "Brett Snyder",
+      "en": "But he wants to give more realistic delay times so people can go eat, whatever, take care of the kids, whatever they have to do, and do it with confidence, and then come back when the posted delay is, so they don't have to waste their time.",
+      "zh": "但他希望能给出更切合实际的延误时间，这样旅客就可以放心地去吃顿饭、照顾孩子，或者处理其他任何需要做的事情，然后按照公布的延误时间再回来，不用把时间白白浪费在干等上。"
+    },
+    {
+      "id": 46,
+      "start_sec": 450,
+      "speaker": "Brett Snyder",
+      "en": "And as he said, this might mean that some flights could have left earlier, but they didn't because they had posted a new time and they were sticking to it. Overall, that's probably still better. Some people might not like it, but just thinking about it in this way shows that they really are trying to do it differently than it's always been done.",
+      "zh": "而且正如他所说，这可能意味着有些航班本来可以更早起飞，但他们没有这么做，因为既然已经公布了新时间，就要严格遵守。总体而言，这样做可能还是更好的。有些人或许会不喜欢，但光是从这个角度去思考问题，就足以说明他们确实在尝试打破常规、做出改变。"
+    },
+    {
+      "id": 47,
+      "start_sec": 468,
+      "speaker": "Jon Ostrower",
+      "en": "Which I suppose gets us to the whole point of the event, right? Sure, they had some product enhancements with food and things like that, but it was really the hard product that was either on display or at least being announced. They were really excited about talking about all of this, which ultimately points to their continued premium focus.",
+      "zh": "我想这也就切入了这次活动的核心主题，对吧？当然，他们在餐饮等方面也有一些产品升级，但真正摆出来展示或至少重点发布的，还是硬产品。他们对谈论这一切都显得非常兴奋，而这一切最终都指向了他们对高端化路线的持续聚焦。"
+    },
+    {
+      "id": 48,
+      "start_sec": 483,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and do we think the premium focus is real and sustainable, or is this just overly optimistic ego? Because after all, I think I heard the joke more than once that this was held in a hangar with the door open to be able to fit all their egos in the event.",
+      "zh": "是的，那我们认为这种对高端化的聚焦是真实且可持续的，还是仅仅是盲目乐观的自大呢？毕竟，我好像不止一次听到有人开玩笑说，这次活动之所以选在机库里还把大门敞开，就是为了装下他们那膨胀的自我。"
+    },
+    {
+      "id": 49,
+      "start_sec": 498,
+      "speaker": "Jon Ostrower",
+      "en": "Yes, there was no shortage of confidence in the room. Well, United does argue that this isn't about new demand for premium. Premium demand has always been there, but now there's just enough supply to feed it.",
+      "zh": "没错，现场确实一点都不缺自信。不过，美联航也确实主张，这并非关乎高端市场的新增需求。高端需求一直都在，只不过现在终于有了足够的运力供给去满足它。"
+    },
+    {
+      "id": 50,
+      "start_sec": 510,
+      "speaker": "Jon Ostrower",
+      "en": "Look, I honestly think that was probably evident with the rise of the Middle East superconnectors. Jennifer Aniston was a great vehicle to make that point, if you remember their Emirates ads where she wanders the cabin of a US airline looking for the shower.",
+      "zh": "你看，老实说我觉得随着中东超级枢纽航司的崛起，这一点就已经很明显了。Jennifer Aniston 就是个很好的例子，如果你还记得她拍的阿联酋航空广告，她在一家美国航司的客舱里四处转悠，只为找个淋浴间。"
+    },
+    {
+      "id": 51,
+      "start_sec": 525,
+      "speaker": "Jon Ostrower",
+      "en": "But Scott also made the point that if demand drops off, he doesn't think premium goes away. Honestly, that's probably as much commentary about US income inequality than anything, but that's a wave that airlines are riding in the K-shaped economy.",
+      "zh": "但 Scott 也指出，即使整体需求下滑，他认为高端需求也不会消失。老实说，这番话与其说是在谈航空业，不如说更像是在评论美国的收入不平等，但这确实是航司在“K型经济”中顺势而为的浪潮。"
+    },
+    {
+      "id": 52,
+      "start_sec": 538,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and I think United's probably right about this. But they're putting 99 premium seats on some of these new deliveries, which that's wild, right? That's a huge number of seats.",
+      "zh": "是的，我觉得美联航在这点上可能是对的。但他们在部分新交付的飞机上配置了多达99个高端舱位，这简直太疯狂了，对吧？这可是个庞大的座位数。"
+    },
+    {
+      "id": 53,
+      "start_sec": 551,
+      "speaker": "Brett Snyder",
+      "en": "But I suppose, look, if premium demand drops because everything may drop in different ways over time, they can always change configurations. But the point is they'll still want to have that premium focus, because maybe the numbers will change as the economy goes up and down, but they're still going to be targeting those premium travelers with this product, and that's what they're going to have.",
+      "zh": "不过我想，如果高端需求真的下降——毕竟随着时间推移，所有需求都可能以不同方式出现波动——他们随时可以调整客舱构型。但关键在于，他们依然会坚持这种高端化战略，因为即使具体数字会随着经济起伏而变化，他们仍将继续用这类产品去瞄准高端旅客，这就是他们的核心阵地。"
+    },
+    {
+      "id": 54,
+      "start_sec": 574,
+      "speaker": "Brett Snyder",
+      "en": "But look, we've talked about the big picture enough. We haven't even gotten into what any of this means. So should we get into the details here about the four, four and a half maybe, airplane announcements?",
+      "zh": "不过话说回来，宏观层面的东西我们已经聊得够多了，甚至还没来得及深入探讨这些举措的具体含义。那么，我们是不是该详细聊聊这四项——或者说四个半——飞机发布的具体细节了？"
+    },
+    {
+      "id": 55,
+      "start_sec": 586,
+      "speaker": "Brett Snyder",
+      "en": "Let's do that right after the break.",
+      "zh": "那我们进一段广告，回来之后再聊。"
+    },
+    {
+      "id": 56,
+      "start_sec": 659,
+      "speaker": "Brett Snyder",
+      "en": "And we're back. Okay, Jon, where do we even start? I guess let's start with the biggest airplane in the room. We got to crawl around the brand new fancy 787-9 with the so-called Elevated interior.",
+      "zh": "我们回来了。好了，Jon，我们该从哪儿说起呢？我想还是先从最重磅的飞机聊起吧。我们这次得以亲身体验了那架全新的豪华 787-9，它配备了所谓的“Elevated”全新客舱内饰。"
+    },
+    {
+      "id": 57,
+      "start_sec": 676,
+      "speaker": "Brett Snyder",
+      "en": "This goes into service on April 22nd from San Francisco to Singapore, then a week later from San Francisco to London, so this is not theoretical, this is happening. What was your take on it, Jon?",
+      "zh": "这架飞机将于4月22日正式投入商业运营，首航执飞旧金山至新加坡航线，一周后还将执飞旧金山至伦敦航线，所以这可不是纸上谈兵，而是马上就要发生的事。Jon，你对它有什么看法？"
+    },
+    {
+      "id": 58,
+      "start_sec": 687,
+      "speaker": "Jon Ostrower",
+      "en": "It was a really sharp-looking interior. But look, beyond the bells and whistles, of which there are many, including a touchscreen for making the seat lie flat. Let's see how long that survives in service, by the way.",
+      "zh": "这套客舱内饰看起来确实非常惊艳。不过话说回来，除了那些花哨的新配置——比如用来把座椅放平的触摸屏（顺便说一句，咱们走着瞧，看看这玩意儿投入运营后能撑多久）。"
+    },
+    {
+      "id": 59,
+      "start_sec": 700,
+      "speaker": "Jon Ostrower",
+      "en": "I was really struck by how much of a throwback this airplane is. Go with me on this journey. If you look at a TWA 707 LOPA from the 1960s, half of the airplane was first class, and everything from the wing all the way to the back was coach.",
+      "zh": "真正让我感到震撼的是，这架飞机在某种程度上简直是一种复古。不妨顺着我的思路想一想：如果你看看20世纪60年代环球航空（TWA）波音707的客舱客座布局图（LOPA），整架飞机一半都是头等舱，而从机翼一直到机尾则全是经济舱。"
+    },
+    {
+      "id": 60,
+      "start_sec": 717,
+      "speaker": "Jon Ostrower",
+      "en": "So comparing the 787 and 707 LOPA side by side, it's actually kind of stark. We're back to the future here. On the 787-9, the Economy Plus seats don't start until door three behind the wing.",
+      "zh": "所以把这架 787 和当年 707 的客舱客座布局图放在一起对比，这种反差其实相当明显，我们仿佛“回到未来”了。在这架 787-9 上，舒适经济舱（Economy Plus）直到机翼后方的3号门才开始。"
+    },
+    {
+      "id": 61,
+      "start_sec": 730,
+      "speaker": "Jon Ostrower",
+      "en": "There are five distinct classes here when you add the Polaris Studio. I think they should have called it the big front seat, but I digress. You've got a regular Polaris business class seat, Premium Plus, that's their domestic first-style recliner-ish, Economy Plus with extra legroom, and United Economy.",
+      "zh": "如果算上 Polaris Studio，这里一共有五个截然不同的舱位等级。我觉得他们本该管它叫“前排大座椅”，不过扯远了。除此之外，还有常规的 Polaris 商务舱座椅、Premium Plus（类似于国内航线头等舱风格的可调节座椅）、拥有额外腿部空间的舒适经济舱，以及美联航普通经济舱。"
+    },
+    {
+      "id": 62,
+      "start_sec": 750,
+      "speaker": "Jon Ostrower",
+      "en": "And by the way, that's even before they add the Relax Row starting in 2027. That's the OG Air New Zealand Skycouch reborn for the US. Something for everyone.",
+      "zh": "顺便一提，这甚至还没算上他们将从2027年开始推出的“Relax Row”。那其实就是新西兰航空元祖级“空中沙发”（Skycouch）在美国市场上的重生版。可以说，每个旅客都能找到适合自己的选择。"
+    },
+    {
+      "id": 63,
+      "start_sec": 760,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, and I will say when we were walking through this, you know, of course most people are up front looking at the fancy Polaris seats and taking videos. And it was interesting to see the different configurations where they have one cabin with the reverse herringbone, the other cabin with the herringbone, giving people different options about how they want to sit together.",
+      "zh": "是的，我得说，当我们参观这架飞机时，当然大多数人都挤在前排看那些豪华的 Polaris 座椅并拍视频。而且很有意思的是，他们采用了不同的客舱构型，一个区域是反鱼骨布局，另一个区域是正鱼骨布局，为想要坐在一起的旅客提供了不同的选择。"
+    },
+    {
+      "id": 64,
+      "start_sec": 780,
+      "speaker": "Brett Snyder",
+      "en": "That's great and all. But in the back, what about that, right? And there was plenty back there to talk about. The screen is gigantic. It is a delight, I must say.",
+      "zh": "这些固然都很棒，但后排呢，对吧？后排其实也有很多值得聊的地方。屏幕非常巨大，我必须说，这真是让人眼前一亮。"
+    },
+    {
+      "id": 65,
+      "start_sec": 795,
+      "speaker": "Brett Snyder",
+      "en": "You know, they're creating different opportunities for people in different classes in a way that they want you to know that they're not ignoring coach. I think they said that multiple times, that this is something that's important to them.",
+      "zh": "你看，他们在为不同舱位的旅客创造不同的体验，同时也在刻意传递一个信号：他们并没有忽视经济舱。我想他们已经多次强调，这一点对他们来说非常重要。"
+    },
+    {
+      "id": 66,
+      "start_sec": 809,
+      "speaker": "Brett Snyder",
+      "en": "And we did see that on some of the other airplanes as well, but this airplane, yes, it is a beautiful airplane on the inside. There's no question about that. But do they really need those 99 premium seats on a ton of routes? I guess we'll find out.",
+      "zh": "我们在其他一些飞机上也确实看到了这一点，但就这架飞机而言，它的内部确实非常漂亮，这一点毫无疑问。不过，他们真的需要在这么多航线上都配置多达99个高端舱位吗？我想时间会给出答案。"
+    },
+    {
+      "id": 67,
+      "start_sec": 824,
+      "speaker": "Brett Snyder",
+      "en": "But we did find out that not all of the new deliveries will have that. Some will only have 83.",
+      "zh": "不过我们确实了解到，并非所有新交付的飞机都会采用这种配置，其中一些“只”会配备83个高端舱位。"
+    },
+    {
+      "id": 68,
+      "start_sec": 829,
+      "speaker": "Jon Ostrower",
+      "en": "Only.",
+      "zh": "“只”有83个。"
+    },
+    {
+      "id": 69,
+      "start_sec": 830,
+      "speaker": "Brett Snyder",
+      "en": "Only. Well, that does include premium economy, so, you know, it's not a true flatbed. But they do like premium economy, and I remember Andrew Nocella, Chief Commercial Officer, told us that on most of their airplanes now, I guess they have three rows of premium economy, and on these they'll have five, and they like that bigger cabin that's done really well for them. So, yeah.",
+      "zh": "对，“只”有。好吧，这确实把超级经济舱也算进去了，所以它并不全是真正意义上的平躺座椅。但他们确实很看重超级经济舱，我记得首席商务官 Andrew Nocella 告诉我们，目前他们大多数飞机上大概有三排超级经济舱，而在这批新飞机上将增加到五排，他们很喜欢这种更大的客舱布局，因为这块的收益表现一直非常好。所以，就是这样。"
+    },
+    {
+      "id": 70,
+      "start_sec": 853,
+      "speaker": "Jon Ostrower",
+      "en": "Actually, I asked Andrew about how they're going to revenue manage the introduction of the Relax Row. And effectively, the answer was TBD.",
+      "zh": "其实我问过 Andrew，他们打算如何对即将推出的 Relax Row 进行收益管理。而他的回答基本上就是“待定”。"
+    },
+    {
+      "id": 71,
+      "start_sec": 862,
+      "speaker": "Jon Ostrower",
+      "en": "There's a lot of different ideas for how to sell it, you know, you're a person traveling alone, do you sell them all three seats? Is it less than the price of three seats? If you're a family, how do you do it? And ultimately, I think one of their big questions is how much cannibalization of Premium Plus is going to happen here.",
+      "zh": "关于怎么卖这个产品，他们有很多不同的想法。比如，如果是一个人独自出行，你会把三个座位全卖给他吗？价格会低于三个座位的总价吗？如果是家庭出行，又该怎么定价？归根结底，我认为他们面临的一个核心问题是，这会在多大程度上蚕食 Premium Plus 的客源。"
+    },
+    {
+      "id": 72,
+      "start_sec": 880,
+      "speaker": "Jon Ostrower",
+      "en": "And he actually acknowledged, yeah, there's probably going to be some, but I think it's going to be interesting to see how that really plays out.",
+      "zh": "他实际上也承认，是的，可能会有一定程度的分流，但我觉得接下来看看这事到底会如何发展，将会非常有趣。"
+    },
+    {
+      "id": 73,
+      "start_sec": 886,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, I also had some conversations about this with some other people. It sounds like they're going to be actively revenue managing this in maybe a different way than how Air New Zealand has done it, where it's more of just a flat add-on. And they can think about this in a lot of different ways, for example...",
+      "zh": "是的，我也和其他人聊过这个问题。听起来他们打算对此进行动态的收益管理，这可能与新西兰航空的做法不同——新西兰航空更多只是把它当作一个固定加价的附加项。而美联航可以从很多不同的角度来考虑这个问题，比如说……"
+    },
+    {
+      "id": 74,
+      "start_sec": 906,
+      "speaker": "Brett Snyder",
+      "en": "If you're going to London in the middle of winter, you know, the front seats may be full, but coach is usually pretty available. They can sell that Relax Row for less knowing that those are going to be empty seats otherwise, probably. So it's just a way to get extra revenue in the door.",
+      "zh": "如果你在隆冬时节去伦敦，前排座位可能已经坐满了，但经济舱通常还有不少空位。他们就可以把 Relax Row 卖得便宜一些，因为他们知道这些座位否则大概率也是空着。所以这其实就是一种增加额外收入的方式。"
+    },
+    {
+      "id": 75,
+      "start_sec": 923,
+      "speaker": "Brett Snyder",
+      "en": "But chances are if you're going to say like Rome in the summer, it's going to cost more, because they know all those coach seats are going to be full. So I agree, you know, what you got from Andrew that they don't quite know how they're going to price it yet or revenue manage it, I think that's true.",
+      "zh": "但如果你是在夏天去罗马，价格就很可能会更高，因为他们知道那些经济舱座位都会坐满。所以我同意你从 Andrew 那里了解到的情况——他们目前确实还不完全确定该如何定价或进行收益管理，我觉得这很真实。"
+    },
+    {
+      "id": 76,
+      "start_sec": 941,
+      "speaker": "Brett Snyder",
+      "en": "They're going to have to figure it out as it goes, but they already have ideas and there's a lot that they can do with it, I think.",
+      "zh": "他们只能边走边摸索，但他们已经有了一些想法，而且我认为这个产品还有很大的发挥空间。"
+    },
+    {
+      "id": 77,
+      "start_sec": 947,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so we talked about the biggest airplane on display at Media Day. Let's talk about the smallest.",
+      "zh": "好了，我们聊完了媒体日上展出的最大机型。现在来聊聊最小的机型吧。"
+    },
+    {
+      "id": 78,
+      "start_sec": 954,
+      "speaker": "Brett Snyder",
+      "en": "Okay, this is my favorite. I know this is silly, but man, I love this airplane. The CRJ-450. This is what stole the show for me.",
+      "zh": "好，这可是我的最爱。我知道这听起来有点傻，但天哪，我太喜欢这架飞机了。CRJ-450。对我来说，这才是全场最惊艳的亮点。"
+    },
+    {
+      "id": 79,
+      "start_sec": 966,
+      "speaker": "Brett Snyder",
+      "en": "Effectively what they're doing, they're taking these CRJ-200s, which of course have those tired and worn 50 single-class coach seats on board. They're going to pull those out and replace it with 41 seats, so that's seven first class, 16 Economy Plus, and 18 regular economy.",
+      "zh": "实际上他们的做法是，把这些 CRJ-200 拿过来——这些飞机上原本自然是那些陈旧磨损的 50 个全经济舱座位。他们会把那些座位拆掉，换成 41 个座位，也就是 7 个头等舱、16 个舒适经济舱（Economy Plus）以及 18 个普通经济舱。"
+    },
+    {
+      "id": 80,
+      "start_sec": 985,
+      "speaker": "Brett Snyder",
+      "en": "The first class seats have no overhead bins, so it feels surprisingly spacious for a CRJ-200. And instead, there is a closet up front with seven spots for roller bags, one for each of the first class seats.",
+      "zh": "头等舱座位上方没有行李架，所以对于一架 CRJ-200 来说，空间感出乎意料地宽敞。取而代之的是，前部设有一个储物柜，里面有七个拉杆箱位，正好对应七个头等舱座位。"
+    },
+    {
+      "id": 81,
+      "start_sec": 1000,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, this is the CRJ-550 strategy in a CRJ-200 package. I think I said to you yesterday that it kind of felt like a Scooby-Doo villain, you know, pulling off its mask.",
+      "zh": "是的，这就是把 CRJ-550 的策略套用在了 CRJ-200 的壳子里。我记得昨天还跟你说过，这感觉有点像《史酷比》里的反派，一把扯下面具。"
+    },
+    {
+      "id": 82,
+      "start_sec": 1014,
+      "speaker": "Jon Ostrower",
+      "en": "With the CRJ-550, that's a 65 to 69-seat CRJ-700 adapted to just 50 seats with an expanded coat and luggage closet. That mod was more considerable to make the 700 to a 550.",
+      "zh": "CRJ-550 原本是 65 到 69 座的 CRJ-700，被改装成只有 50 个座位，并配有一个加大的衣物和行李储物柜。把 700 改造成 550 的工程量要大得多。"
+    },
+    {
+      "id": 83,
+      "start_sec": 1032,
+      "speaker": "Jon Ostrower",
+      "en": "Turning the 200 into the 450 is far less complex, and it is a marketing name. But honestly, I think one of the things that I walked away with from this was that if United could get more CRJ-550s, they would, but this is their next best option.",
+      "zh": "把 200 改造成 450 要简单得多，而且这其实是个营销名称。但说实话，我从这件事中得出的一个感受是，如果美联航能拿到更多的 CRJ-550，他们肯定会要，但现在这是他们的退而求其次的最佳选择。"
+    },
+    {
+      "id": 84,
+      "start_sec": 1048,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, that's right. They did say they're increasing their 550s as well as part of this, I think. That was sort of buried in there. But ultimately, there are only so many airplanes you can get, and they're pretty much hitting the wall with that.",
+      "zh": "是的，没错。我觉得他们确实也提到过，作为这一计划的一部分，他们也在增加 550 的数量，只是这个信息被埋在里面不太起眼。但归根结底，市场上能拿到的飞机就那么多，他们在这方面基本上已经撞到天花板了。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1062,
+      "speaker": "Brett Snyder",
+      "en": "SkyWest has I think 300,000 CRJ-200s sitting in the desert, maybe not doing anything. So there's no shortage of CRJ-200s available. And I was told there's actually a fair bit of time left on these airframes.",
+      "zh": "天西航空（SkyWest）在沙漠里大概停着“三十万架”CRJ-200，可能闲着没事干。所以可用的 CRJ-200 并不缺。而且有人告诉我，这些机体的剩余寿命其实还相当可观。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1076,
+      "speaker": "Brett Snyder",
+      "en": "They still have a fair number of cycles left, so they can fly these well into the 2030s. But they just don't want to be flying this single-class experience anymore, because it's just not good for people.",
+      "zh": "它们还有相当多的起落循环次数可用，因此完全可以一直飞到 2030 年代。但他们只是不想再提供这种全经济舱的飞行体验了，因为这对旅客来说实在太不友好了。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1089,
+      "speaker": "Brett Snyder",
+      "en": "And man, when I walked on that airplane, it feels so different. It's wild. If you are in coach, yes, you're still going to hunch over to look out the window, and there's still that awkward like foot ledge thing on the side.",
+      "zh": "天哪，当我走上那架飞机时，感觉完全不一样了，太神奇了。如果你坐在经济舱，是的，你还是得弯腰才能看窗外，而且侧面依然有那个有点别扭的脚踏凸起。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1102,
+      "speaker": "Jon Ostrower",
+      "en": "I love that thing, by the way. That was actually my favorite part of the airplane. It's not bad. Well, because you have the window right next to your ankle.",
+      "zh": "顺便说一句，我倒很喜欢那个设计。那其实是我整架飞机上最喜欢的部分。还不错啊，因为窗户就在你脚踝旁边嘛。"
+    },
+    {
+      "id": 89,
+      "start_sec": 1108,
+      "speaker": "Brett Snyder",
+      "en": "It is true. It's good. But, you know, that's pretty much all that it shares with this. And it's also because they have so many fewer seats and they have the closet at front, they now have more room to put roller bags sideways up in, even in coach, into the existing overhead bins.",
+      "zh": "确实，挺不错的。但除此之外，它和以前几乎就没什么共同点了。而且正因为座位数大幅减少，加上前部有了储物柜，现在即便是经济舱，现有的头顶行李架也有了更多空间可以侧着放拉杆箱。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1125,
+      "speaker": "Brett Snyder",
+      "en": "So it's a better experience for everyone. And these airplanes are going to go into Chicago and Denver. At least in the beginning, they may get to Houston someday, someone told me, but it's mostly a Chicago and Denver airplane.",
+      "zh": "所以这对每个人来说都是更好的体验。这些飞机将会投入到芝加哥和丹佛航线。至少在初期是这样，有人告诉我它们将来某天也可能会飞休斯敦，但主要还是用于芝加哥和丹佛。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1136,
+      "speaker": "Brett Snyder",
+      "en": "Eventually that means that United will be all dual class in both of those airports, their big domestic hubs. And so, you know, that makes a big difference when they're trying to compete.",
+      "zh": "最终这意味着美联航在这两个大型国内枢纽机场将全面实现两舱布局。因此，当他们参与市场竞争时，这会带来很大的不同。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1149,
+      "speaker": "Brett Snyder",
+      "en": "And, you know, then I thought about this as well, and I got a post that's going to be going up on Cranky Flier here shortly with some of these numbers, but there just aren't a lot of the routes that these airplanes fly anyway that are overly full.",
+      "zh": "而且我也想过这个问题，我很快会在 Cranky Flier 上发布一篇包含这些数据的文章——本来这些飞机执飞的航线中，满座率特别高的就并不多。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1162,
+      "speaker": "Brett Snyder",
+      "en": "You think about a lot of the Essential Air Service routes, these don't have huge load factors. Certainly some of them do, and they'll have to give up some seats that they would have sold, but they seem incredibly confident that the extra revenue from Economy Plus and first class will easily pay for itself.",
+      "zh": "你想想那些基本航空服务（EAS）航线，它们的客座率本来就不算高。当然其中确实有一些航线客座率不错，他们将不得不放弃一部分原本能卖出去的座位，但他们似乎非常有信心，认为舒适经济舱和头等舱带来的额外收入将轻而易举地弥补这一损失。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1179,
+      "speaker": "Brett Snyder",
+      "en": "And we've seen that elsewhere in the network too. So this is now just going to create more differentiation for them, and it goes to that point of we're not just thinking about long-haul first class or business class, we're thinking about all the classes, we're thinking about all the cities, even the littlest of cities.",
+      "zh": "我们在他们航线网络的其他地方也看到过这种效果。所以现在这只会为他们创造更多的差异化优势，也印证了他们的理念：我们考虑的不仅仅是长途航线的头等舱或商务舱，我们考虑的是所有舱位、所有城市，哪怕是最小的城市。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1197,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, what I love about regional jet strategy at airlines is that we only ever get half the story. Like the CRJ 550 was a clever new product design, really well received. It's a 50-seat configuration in a bigger airplane, but what it really was, was a way to keep the CRJ 700s away from American.",
+      "zh": "是的，我最喜欢航空公司支线客机策略的一点是，我们往往只看到了故事的一半。比如 CRJ 550 是一个非常聪明的新产品设计，反响也很好。它是在更大的飞机里做 50 座的布局，但它真正的目的是把 CRJ 700 挡在美航之外。"
+    },
+    {
+      "id": 96,
+      "start_sec": 1216,
+      "speaker": "Jon Ostrower",
+      "en": "Because of how scope clauses are structured and how many aircraft in each size class are allowed under the labor agreements. Rather than hand capacity to a competitor, United had room for 50-seaters, so that's what they became.",
+      "zh": "因为飞行员范围条款（Scope Clause）的架构决定了劳资协议下每种座级允许运营多少架飞机。与其把运力拱手让给竞争对手，美联航当时正好还有 50 座飞机的配额，所以它们就成了 50 座的布局。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1229,
+      "speaker": "Jon Ostrower",
+      "en": "Look, United re-upped the CRJ 200s with SkyWest late last year, and that laid the groundwork for this deal.",
+      "zh": "你看，美联航去年年底与天西航空续签了 CRJ 200 的合作协议，这为现在的这笔交易奠定了基础。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1235,
+      "speaker": "Jon Ostrower",
+      "en": "And look, United gets to keep control of those aircraft, and as you mentioned, keep a consistent product for a business class passenger, for example, from start to finish all the way from a spoke on a Chicago or Denver network all the way to say Tokyo or Singapore.",
+      "zh": "而且美联航得以继续掌控这些飞机，正如你提到的，比如对商务舱旅客来说，从芝加哥或丹佛航线网络的支线出发地开始，一直到东京或新加坡，全程都能享受到一致的产品体验。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1252,
+      "speaker": "Brett Snyder",
+      "en": "Exactly. So this to me is a great add to the fleet, and it does show how, again, they are thinking about things differently and they're willing to invest to make these things happen.",
+      "zh": "没错。所以对我来说，这是对机队非常棒的补充，也再次表明他们正在以不同的方式思考问题，并且愿意投入资金去实现这些想法。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1261,
+      "speaker": "Brett Snyder",
+      "en": "We will watch for this. It sounds like the airplane we walked on hasn't—not everything has been certified on the aircraft yet, so it won't be in service till later this year, but it will be coming very shortly. They're ready to go. They're just waiting for final sign-off here.",
+      "zh": "我们会持续关注。听起来我们登上的那架飞机上还没有——并非所有部件都已完成适航取证，所以要到今年晚些时候才会投入运营，但很快就会来了。他们已经准备就绪，只等最后的签字批准。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1277,
+      "speaker": "Brett Snyder",
+      "en": "Now, Jon, let's talk about the two airplanes that they announced that we did not see in person because they are not ready, although they had pieces of this there. We had two A321neo announcements. You want to walk us through that?",
+      "zh": "现在，Jon，我们来聊聊他们宣布的另外两款飞机，我们没能亲眼看到，因为它们还没准备好，不过现场展示了一些零部件。关于 A321neo 有两项宣布，你能给我们介绍一下吗？"
+    },
+    {
+      "id": 102,
+      "start_sec": 1291,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, this was a big part of the media day. United is going to be splitting 100 incoming A320neo family aircraft into two distinct categories.",
+      "zh": "是的，这是媒体日的一个重头戏。美联航将把即将交付的 100 架 A320neo 系列飞机划分为两个截然不同的类别。"
+    },
+    {
+      "id": 103,
+      "start_sec": 1303,
+      "speaker": "Jon Ostrower",
+      "en": "One is going to be the Coastliner. It'll be a distinct sub-fleet of the 321neos, and branded as such. These are United's first with CFM engines, by the way.",
+      "zh": "其中一类将被称为“Coastliner”。它将是 A321neo 中的一个独立子机队，并以该名称进行品牌推广。顺便说一句，这是美联航首批搭载 CFM 发动机的飞机。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1314,
+      "speaker": "Jon Ostrower",
+      "en": "They're going to have 20 Polaris seats, 12 Premium Plus, 129 Economy, 36 of which are Economy Plus, for 161 total versus their 200 in the current layout. This is interestingly the revival of United PS effectively, as PS was Premium Service, from New York to LA and San Francisco.",
+      "zh": "它们将配备 20 个北极星（Polaris）商务舱座位、12 个豪华经济舱（Premium Plus）座位和 129 个经济舱座位（其中 36 个为舒适经济舱），总计 161 座，而目前布局是 200 座。有趣的是，这实际上相当于复活了美联航的 PS（Premium Service）航线，也就是纽约飞往洛杉矶和旧金山的高端服务。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1335,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, so this airplane with 161 seats, it may be similar to PS, but it is still much more dense than PS was. PS had far fewer seats on board. But you can compare it to the product that's in the market today, and it is a bit of a mixed product.",
+      "zh": "是的，这架 161 座的飞机可能和以前的 PS 类似，但它的客舱密度还是比当年的 PS 高得多，当年 PS 机上的座位数要少得多。不过你可以把它和目前市场上的产品对比一下，现在的体验有点参差不齐。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1352,
+      "speaker": "Brett Snyder",
+      "en": "You have some widebodies that have a full international experience, and then you have 757s flying that don't have premium economy at all, they have fewer flat beds, all that. So it's a bit mixed. This is going to standardize the experience.",
+      "zh": "现在有些宽体机提供完整的国际航线体验，而同时执飞的 757 根本没有超级经济舱，平躺座椅也更少等等。所以体验有点混杂。新机型将使这种体验实现标准化。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1364,
+      "speaker": "Brett Snyder",
+      "en": "I don't know if there will still be some widebodies on it; there very well may be at some point. But it also will standardize this with the international experience, because for the first time these seats in the front cabin will be considered Polaris, which before they were not.",
+      "zh": "我不知道到时候是否还会保留一些宽体机执飞，某个时候很可能会有。但这也会让它与国际航线体验保持一致，因为前舱的这些座位将首次被正式归为北极星（Polaris）商务舱，而以前并不是。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1380,
+      "speaker": "Brett Snyder",
+      "en": "So they get all the Polaris benefits on the ground with access to the lounge and all that kind of stuff as well. So it is a nice change for transcon and a nice upgrade, while also getting pretty efficient with it.",
+      "zh": "因此，旅客在地面也能享受到所有的北极星（Polaris）权益，包括使用贵宾室等等。所以这对横贯大陆航线来说是一个很好的改变和升级，同时也保持了很高的运营效率。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1393,
+      "speaker": "Jon Ostrower",
+      "en": "But let's talk about the A321XLRs now. Those are going to be Pratt-powered aircraft. They'll also have 20 Polaris seats and 12 Premium Plus, but there will be 11 fewer Economy seats, so 150 total. This is an airplane really for the six to eight hour missions, think transatlantic and heading maybe down to South America.",
+      "zh": "但现在我们来聊聊 A321XLR。这些飞机将搭载普惠发动机。它们同样会有 20 个北极星商务舱座位和 12 个豪华经济舱座位，但经济舱会少 11 个座位，总计 150 座。这是一款真正用于 6 到 8 小时航程任务的飞机，比如跨大西洋航线，甚至可能飞往南美洲。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1412,
+      "speaker": "Jon Ostrower",
+      "en": "Side fact about the XLR, which is not unique to United: US airlines are actually at a bit of a disadvantage with their airplanes on range capability. Why? Because the FAA assumed passenger weights are higher than EASA standards. The growing width of the American populace means that there isn't quite the same range capability.",
+      "zh": "关于 XLR 还有个冷知识，这并非美联航独有：美国航司在飞机的航程能力上其实处于一定的劣势。为什么呢？因为 FAA 设定的旅客假定体重高于欧洲航空安全局（EASA）的标准。美国民众体型越来越宽，意味着飞机的实际航程能力没那么强。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1436,
+      "speaker": "Jon Ostrower",
+      "en": "There is going to be a huge fuel savings on the generational shift to this airplane. Like this is the end of the line for the 757-200 at United.",
+      "zh": "向这款飞机的代际过渡将带来巨大的燃油节省。这就像是 757-200 在美联航的终点了。"
+    },
+    {
+      "id": 112,
+      "start_sec": 1445,
+      "speaker": "Brett Snyder",
+      "en": "Don't say such things, Jon! Why?",
+      "zh": "别这么说，Jon！为什么呀？"
+    },
+    {
+      "id": 113,
+      "start_sec": 1451,
+      "speaker": "Jon Ostrower",
+      "en": "I know. But hey, this is our opportunity to pick up really cheap 757s for that Alaska-based airline that we were planning years ago.",
+      "zh": "我懂。不过嘿，这正是我们以超低价捡漏 757 的好机会，用来组建我们多年前计划的那家总部设在阿拉斯加的航空公司。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1458,
+      "speaker": "Brett Snyder",
+      "en": "Ooh, Ostrower Pacific! Yeah, an idea so bad we decided not to do it.",
+      "zh": "噢，奥斯特罗尔太平洋航空（Ostrower Pacific）！是啊，那个主意太烂了，所以我们决定不干了。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1467,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so 50 Coastliners and 50 XLRs coming. We'll see the Coastliners obviously between New York and California, and the XLRs heading to Western Europe and maybe even to Brazil, was what Andrew Nocella shared with me.",
+      "zh": "好了，将有 50 架 Coastliner 和 50 架 XLR 交付。Coastliner 显然会执飞纽约和加利福尼亚之间的航线，而 Andrew Nocella 告诉我，XLR 将飞往西欧，甚至可能飞往巴西。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1483,
+      "speaker": "Jon Ostrower",
+      "en": "From my individual perspective, this might have actually been the most surprising physical product display of the day. I had a chance to sit in the single-aisle Polaris mockup, which came complete with a sidewall and a window.",
+      "zh": "从我个人的角度来看，这实际上可能是当天最令人惊喜的实体产品展示了。我有机会坐进了单通道飞机北极星商务舱的实体模型里，里面甚至完整配备了侧壁板和舷窗。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1495,
+      "speaker": "Jon Ostrower",
+      "en": "But what I was surprised by was that the feeling of shoulder space in that seat was significantly better. Nocella described it as widebody comfort on a narrowbody plane.",
+      "zh": "但让我感到惊讶的是，那个座椅的肩部空间感明显更好了。Nocella 将其描述为“在窄体机上实现宽体机的舒适度”。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1504,
+      "speaker": "Jon Ostrower",
+      "en": "In another universe, this actually probably would have been on Boeing's New Mid-Market Airplane, but that was shelved back at the start of the decade. One thing to remember is that the Coastliner, as a result of that, actually was supposed to be on the 737 MAX 10.",
+      "zh": "在另一个平行宇宙里，这原本很可能会装在波音的新型中端市场飞机（NMA）上，但那个项目早在十年前期就被搁置了。需要记住的一点是，正因如此，Coastliner 原本其实是要装在 737 MAX 10 上的。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1518,
+      "speaker": "Jon Ostrower",
+      "en": "That airplane isn't certified yet, been delayed a number of times for reasons that we've talked about repeatedly on this show. I actually asked Andrew about this, and he said that it wouldn't be too much of a stretch to assume that there's a MAX 10 Coastliner in United's future too.",
+      "zh": "那款飞机至今尚未获得适航取证，由于我们在节目中反复讨论过的原因，它已经多次推迟交付。我其实就此事问过 Andrew，他表示，假设美联航未来也会推出 MAX 10 版本的 Coastliner，这并不算太牵强。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1532,
+      "speaker": "Jon Ostrower",
+      "en": "Actually, according to United's 10-K, the airline is expecting the first three MAX 10s later this year once the FAA signs off, but those will not be in Coastliner configuration. And not a single person at United wanted to breathe a word about the airplane at the event—a notable absence.",
+      "zh": "实际上，根据美联航的 10-K 财报文件，一旦 FAA 批准，该航司预计将在今年晚些时候接收首批三架 MAX 10，但这些飞机不会采用 Coastliner 客舱构型。而且在活动现场，美联航没有一个人愿意提及这款飞机——这是一个非常耐人寻味的缺席。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1549,
+      "speaker": "Brett Snyder",
+      "en": "I want to go back to the Polaris seat because I sat in that as well, and this was absolutely a mockup. They were constantly trying to fix the thing after everyone was sitting in it.",
+      "zh": "我想再回到北极星商务舱座椅的话题，因为我也坐进去体验了，那绝对是个实体模型。在每个人都坐进去试过之后，工作人员一直在不停地修修补补。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1558,
+      "speaker": "Brett Snyder",
+      "en": "But, you know, we heard United management talk about the little things in how they constructed this and how important it was. They found that having the sidewalls slightly lowered and then finding a way to give more shoulder space.",
+      "zh": "不过，你也听到了，美联航管理层谈到了他们设计这款座椅时的种种细节以及这些细节的重要性。他们发现，把侧壁板稍微降低一点，就能想办法腾出更多的肩部空间。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1574,
+      "speaker": "Brett Snyder",
+      "en": "And then also they said they were using this translucent material so that it still provided privacy, but it allowed light to come in. All of these things together, from what they discovered, created something that had a much more airy feel, less like a coffin. It was a much better experience for people.",
+      "zh": "此外，他们还表示采用了这种半透明材料，既能保证隐私，又能让光线透进来。根据他们的研究，所有这些细节结合在一起，营造出一种更加通透的感觉，不那么像一口“棺材”了。这对旅客来说是好得多的体验。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1596,
+      "speaker": "Brett Snyder",
+      "en": "And so they really have gotten to this point where they're paying attention to all these tiny things to try and enhance the product, which does make them feel different than a lot of other airlines. And on that note, they, by the way, are very happy to point out how things are compared to other airlines.",
+      "zh": "所以他们确实已经做到了关注所有这些微小的细节，试图以此提升产品体验，这确实让他们感觉与许多其他航司有所不同。顺便一提，在这方面，他们非常乐意拿自己与其他航司作对比。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1614,
+      "speaker": "Brett Snyder",
+      "en": "For example, on the XLR, they proudly said that they removed three seats so that they could put a snack bar in for anyone in the cabin in coach to go and get snacks during the flight. And they noted how this was not what their competitor with an XLR did, which of course is American.",
+      "zh": "例如，在 XLR 上，他们自豪地表示自己拆除了三个座位，以便为经济舱的每一位旅客设置一个零食吧，方便大家在飞行途中去取用零食。他们还特别指出，同样拥有 XLR 的竞争对手可没有这么做，这指的当然就是美航。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1635,
+      "speaker": "Brett Snyder",
+      "en": "And that is true, and that is a row that I sat in when I got on American's airplane, and those are right next to the lav and are very uncomfortable to be in that position. So we didn't get to walk on the airplane—this one isn't delivered yet—but they get very creative with this to figure out the right way to make a better experience for people.",
+      "zh": "这确实是真的，我坐美航那架飞机时就坐在那一排，那些座位紧挨着洗手间，坐在那个位置非常不舒服。虽然我们这次没能登上真机参观——这架飞机还没有交付——但他们在这方面非常有创意，努力寻找正确的方式来为旅客打造更好的体验。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1656,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, look, I think if you step back from all of it, United has bitten off a lot here. There are serious cost pressures coming down the pike with fuel, and like, this airline is about to really test the thesis that growing RASM is the solution to rising CASM, not cutting costs.",
+      "zh": "是的，你看，我觉得如果退一步从全局来看，美联航这次摊子铺得很大。燃油方面即将面临严峻的成本压力，这家航司即将真正检验这样一个论点：解决单位座英里成本（CASM）上升的办法是提高单位可用座英里收入（RASM），而不是削减成本。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1674,
+      "speaker": "Jon Ostrower",
+      "en": "And that's actually a very Delta way of seeing the world. But a lot of what we saw from United went one big step further and focused on things that mattered the most to building an airline that people actually want to fly. Your move, Ed.",
+      "zh": "这其实是一种非常“达美式”的世界观。但我们从美联航身上看到的很多举措又向前迈出了一大步，专注于打造一家人们真正愿意乘坐的航空公司最核心的要素。该你出招了，Ed。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1690,
+      "speaker": "Jon Ostrower",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website, theairshowpodcast.com, to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果您对我们有任何建议或问题，或者有兴趣赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 130,
+      "start_sec": 1701,
+      "speaker": "Jon Ostrower",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑。主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    }
+  ]
+}
