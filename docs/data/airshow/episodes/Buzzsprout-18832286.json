@@ -1,0 +1,1121 @@
+{
+  "schema_version": "3.0",
+  "show_id": "airshow",
+  "guid": "Buzzsprout-18832286",
+  "title": "The Myriad Aviation Angles in The War In Iran",
+  "pub_date": "2026-03-12T10:00:00Z",
+  "duration_sec": 1653,
+  "audio_url": "https://www.buzzsprout.com/2329718/episodes/18832286-the-myriad-aviation-angles-in-the-war-in-iran.mp3",
+  "summary_zh": "本期节目中，Jon 与 Brett 深入剖析了伊朗战火对全球航空业引发的连锁震荡。战争不仅迫使中东空域大幅停摆，还直接动摇了迪拜与多哈等超级中转枢纽长期建立的安全形象，促使北美至印度、澳新至欧洲等跨洲客流加速绕道欧洲与北美。更严峻的是，霍尔木兹海峡事实上受阻导致国际油价剧烈震荡，而航油仅占原油炼化产出的 7% 至 9%，在供应冲击下航油裂解价差飙升，对高度依赖中东进口且炼厂萎缩的欧洲冲击尤甚。在航司财务层面，若航油涨至每加仑 4 美元，美联航与达美航空的全年税前利润将被彻底吞噬，缺乏燃油对冲的美国航司及正谋求走出破产重组的精神航空处境更为艰难。此外，大规模空域关闭进一步凸显了长航程宽体机与新一代大型货机的战略价值，而油价飙升也可能重新改写高维保成本下新一代节油发动机的经济账。",
+  "key_takeaways_zh": [
+    "伊朗冲突将战火直接推至民用设施与中东门户，首次对迪拜和多哈“安全超级中转枢纽”的长期品牌与客流结构构成实质性威胁。",
+    "航空业最致命的并非绝对高油价，而是受地缘政治与政府表态驱动的剧烈价格震荡，这使航司在运力规划与票价定价上无所适从。",
+    "受制于俄油断供、环保法规及炼厂关停，中东供应了欧洲半数进口航油，叠加航油极低的炼化占比，欧洲在航油裂解价差飙升中首当其冲。",
+    "美国大型航司普遍放弃了燃油对冲，若油价维持高位将不得不推高票价，而依赖超低票价且运营老旧 A320ceo 机队的精神航空将面临严峻生存考验。",
+    "空域绕飞与海运受阻正在强化航司对超长航程宽体机及 A350F、777-8F 等新一代大型货机的需求，同时油价上涨有望让维保高昂的新一代发动机重新具备节油经济性。"
+  ],
+  "highlights": [
+    {
+      "start_sec": 116,
+      "title_zh": "中东战火动摇超级中转枢纽根基",
+      "summary_zh": "美以空袭伊朗后，伊朗对以色列及海湾多国发动导弹与无人机反击，甚至出现阿联酋 F-16 在迪拜海滩上空拦截无人机的罕见画面。虽然阿联酋航空等中东航司过去 40 年在多次海湾战争与危机中展现出极强韧性，但此次民用目标受波及令迪拜、多哈的中转枢纽形象首次面临长期受损风险，一家飞机制造商估计此类地区冲突通常会带来持续 8 至 10 个月、约 10% 的客流滞后性低迷。",
+      "quote_en": "the image of these superconnecting hubs and their urban centers is getting really tarnished by war coming to their doorstep."
+    },
+    {
+      "start_sec": 326,
+      "title_zh": "全球跨洲客流绕道欧美重构航线",
+      "summary_zh": "由于大面积空域受限，全球航司的航路图已从标注“禁飞区”变为直接标注“可飞区”。原本由中东航司主导的北美至印度客流正转向加航直飞或经欧洲中转，反而在客观上利好欧洲航司；同时，澳新至欧洲旅客重新回流经美加中转的传统航线，与以始发目的地客流为主的特拉维夫不同，迪拜与多哈的停摆直接重塑了全球中转网络。",
+      "quote_en": "instead of where we can't fly, the maps now show where they can fly. It's easier to do that now."
+    },
+    {
+      "start_sec": 512,
+      "title_zh": "油价剧烈震荡令航司规划瘫痪",
+      "summary_zh": "受战事影响，WTI 原油在 3 月 9 日一度飙升至每桶 116 美元，较几周前暴涨 75%，随后在释放战略储备与白宫释放缓和信号后回落至 80 至 90 美元区间。两位主播指出，航司其实能够通过调整经营模式适应 30 美元或 116 美元的任何稳态油价，真正令人精疲力竭的是受政治表态左右的剧烈波动，彻底打破了行业对长期稳态与资本规划的预期。",
+      "quote_en": "It's these wild swings that make it impossible to plan."
+    },
+    {
+      "start_sec": 690,
+      "title_zh": "霍尔木兹受阻与欧洲航油危机",
+      "summary_zh": "承载全球 20% 至 30% 石油运输的霍尔木兹海峡因无人机袭船与保险公司拒保而陷入事实停摆。由于每桶原油炼化出的航油仅占 7% 至 9%，炼厂在供应危机中会优先保障汽柴油，导致航油裂解价差急剧拉大，欧洲裂解价差一度较原油高出逾 100 美元；叠加断供俄油与去年关停四座炼厂，中东占欧洲 50% 航油进口的脆弱格局彻底暴露。",
+      "quote_en": "when a supply shock hits, jet fuel gets hammered disproportionately as refiners and oil traders fill gasoline and diesel demand first."
+    },
+    {
+      "start_sec": 999,
+      "title_zh": "美欧航司盈利承压与对冲分化",
+      "summary_zh": "按 2025 年油耗测算，若航油涨至每加仑 4 美元，美联航与达美航空的燃油账单将分别暴增约 72 亿美元，足以完全抹平两家公司全年 43 亿与 62 亿美元的税前利润，精神航空等 ULCC 更是雪上加霜。美欧航司对冲策略分化明显：西南航空等美国航司已基本放弃燃油对冲，而英国航空母公司 IAG 暂缓涨价，瑞安航空更是以每桶 67 美元锁定了明年 4 月前 80% 的用油。",
+      "quote_en": "that means a $7.2 billion higher fuel bill that more than wipes out its profitability."
+    },
+    {
+      "start_sec": 1283,
+      "title_zh": "长航程机型需求与发动机维保博弈",
+      "summary_zh": "尽管当前油价冲击尚未达到 2008 年每桶 148 美元的峰值，但波音与空客仍面临漫长交付周期，去年宽体机交付量仅略高于 2018 年的一半，而空域关闭与海运受阻正凸显长航程宽体机及 A350F、777-8F 等新一代大型货机的价值。另一方面，近年来上涨约 35% 的发动机维保成本此前几乎吃光了新一代节油发动机的省油红利，此轮油价大涨有望让这笔经济账重新变得划算。",
+      "quote_en": "All these airspace closures really do underscore the need for longer range. Not to connect more distant points, but to just get around closed airspace."
+    }
+  ],
+  "vocab_notes": [
+    {
+      "term": "aerial thoroughfare",
+      "meaning_zh": "空中交通要道 / 空中大动脉",
+      "note_zh": "thoroughfare 原指车水马龙的交通干道，在航空语境下用于形容连接欧亚澳等主要市场的核心跨洲航路走廊。",
+      "start_sec": 134
+    },
+    {
+      "term": "superconnecting hub",
+      "meaning_zh": "超级中转枢纽",
+      "note_zh": "航空业专有表达，特指迪拜、多哈、阿布扎比或伊斯坦布尔这类依托地理中心优势、将全球东西南北客流高度集散的巨型枢纽机场。",
+      "start_sec": 205
+    },
+    {
+      "term": "traffic hangover",
+      "meaning_zh": "客流滞后性低迷 / 客流“宿醉效应”",
+      "note_zh": "hangover 原指宿醉，行业内常用来形容战争、疫情等突发危机结束后，旅客心理阴影导致需求持续低迷数月的拖尾效应。",
+      "start_sec": 286
+    },
+    {
+      "term": "whiplash",
+      "meaning_zh": "剧烈震荡 / 急转冲击",
+      "note_zh": "本义为追尾事故造成的颈部挥鞭伤，商业语境下生动比喻油价、政策或市场预期在短时间内大起大落，令企业高管无所适从。",
+      "start_sec": 512
+    },
+    {
+      "term": "crack spread",
+      "meaning_zh": "裂解价差",
+      "note_zh": "能源与航空金融核心术语，指原油价格与经炼油厂裂解加工后的成品油（如航油、汽油）价格之间的差额，决定航司实际承受的航油溢价。",
+      "start_sec": 858
+    },
+    {
+      "term": "own goal",
+      "meaning_zh": "乌龙球 / 自摆乌龙",
+      "note_zh": "源自足球术语，在政策与商业评论中常指因自身战略规划失当或操之过急而导致自食其果的被动局面。",
+      "start_sec": 898
+    },
+    {
+      "term": "fuel hedging",
+      "meaning_zh": "燃油对冲 / 航油套期保值",
+      "note_zh": "航司通过期货、期权等金融衍生品提前锁定未来航油采购成本的风险管理工具，油价暴涨时可缓冲成本，暴跌时则可能造成巨额亏损。",
+      "start_sec": 1184
+    },
+    {
+      "term": "pencil out",
+      "meaning_zh": "算得过账来 / 在财务上划算",
+      "note_zh": "北美商业高频习语，意为经过测算后某项投资或技术升级的收益能够覆盖成本并产生正回报。",
+      "start_sec": 1602
+    }
+  ],
+  "references": [
+    {
+      "title": "Argus Media",
+      "creator": "Argus Media",
+      "category": "media",
+      "note_zh": "Jon 引用该能源与大宗商品专业媒体的报道，说明中东地区占欧洲航油进口总量的 50%。",
+      "start_sec": 889,
+      "links": [
+        {
+          "source": "wikipedia",
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argus_Media"
+        }
+      ]
+    },
+    {
+      "title": "Kpler",
+      "creator": "Kpler",
+      "category": "other",
+      "note_zh": "大宗商品与航运追踪数据平台，其数据经由 Argus Media 报道并被主播引用，用以佐证欧洲对中东航油的高度依赖。",
+      "start_sec": 889,
+      "links": []
+    },
+    {
+      "title": "Vortexa",
+      "creator": "Vortexa",
+      "category": "other",
+      "note_zh": "能源货运分析平台，与 Kpler 一同作为欧洲航油进口来源占比数据的核心信源被提及。",
+      "start_sec": 889,
+      "links": []
+    },
+    {
+      "title": "IATA Report (November 2025) on European Refining and Jet Fuel",
+      "creator": "IATA",
+      "category": "article",
+      "note_zh": "Jon 引用国际航协去年 11 月发布的报告指出，去年欧洲关停四座炼厂减少 40 万桶产能，并早已预警进口依赖会在地缘冲击下引发短缺与价格剧烈波动。",
+      "start_sec": 935,
+      "links": []
+    },
+    {
+      "title": "Cirium",
+      "creator": "Cirium",
+      "category": "other",
+      "note_zh": "Brett 引用睿思誉（Cirium）航空排班与运力数据，对比美联航 2025 年 13% 的计划运力增长与 11% 的燃油消耗增幅。",
+      "start_sec": 1040,
+      "links": []
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "start_sec": 1,
+      "speaker": "Jon Ostrower",
+      "en": "I'm Jon Ostrower, editor-in-chief of The Air Current.",
+      "zh": "我是《The Air Current》的主编Jon Ostrower。"
+    },
+    {
+      "id": 2,
+      "start_sec": 4,
+      "speaker": "Brett Snyder",
+      "en": "And I'm Brett Snyder, author of Cranky Flier. You're listening to The Air Show, the podcast where we talk about what goes on in the business of the sky. Now, Jon is out again this week.",
+      "zh": "我是《Cranky Flier》的作者Brett Snyder。您正在收听《The Air Show》，这档播客专门探讨航空商业领域的那些事儿。本周Jon又缺席了。"
+    },
+    {
+      "id": 3,
+      "start_sec": 13,
+      "speaker": "Jon Ostrower",
+      "en": "Whoa, hold up, hold up, hold up, hold up. I'm back, I'm back, I'm back.",
+      "zh": "哇，等等，等等！我回来了，我回来了，我回来了。"
+    },
+    {
+      "id": 4,
+      "start_sec": 16,
+      "speaker": "Brett Snyder",
+      "en": "Sorry, just, you know, force of habit, my bad. What I meant to say is Brian is out this week actually, and he is on an aviation boondoggle, if I recall correctly.",
+      "zh": "抱歉，只是习惯成自然了，我的错。其实我想说的是Brian本周缺席了，如果我没记错的话，他是去参加航空业的公费考察了。"
+    },
+    {
+      "id": 5,
+      "start_sec": 27,
+      "speaker": "Jon Ostrower",
+      "en": "I guess, I believe he is somewhere in Asia?",
+      "zh": "我想是的，我记得他好像在亚洲的某个地方？"
+    },
+    {
+      "id": 6,
+      "start_sec": 31,
+      "speaker": "Brett Snyder",
+      "en": "I think that's right. But point well taken.",
+      "zh": "我觉得没错。不过你说得对。"
+    },
+    {
+      "id": 7,
+      "start_sec": 33,
+      "speaker": "Jon Ostrower",
+      "en": "I am in fact back on terra firma for like 20 minutes, but I've been a bit of everywhere lately. I was with you and Brian in Phoenix last month for the Cranky Network Awards, which were awesome. And I managed to end up in Los Angeles twice for teaching at USC and the Amazing Aerospace event.",
+      "zh": "实际上我刚刚脚踏实地了大概20分钟，但最近我几乎到处跑。上个月我和你还有Brian在菲尼克斯参加了Cranky航线网络奖颁奖礼，非常棒。我还设法去了两次洛杉矶，一次是在南加州大学授课，一次是参加Amazing Aerospace活动。"
+    },
+    {
+      "id": 8,
+      "start_sec": 49,
+      "speaker": "Jon Ostrower",
+      "en": "But I was also in Germany at the ZAL Innovation Days conference, also wonderful, and also visiting Airbus and their factory in Hamburg where they are making parts for A320s, A330s, A350s and a lot of Beluga action, which is very, very cool. I also had a stop in Helsinki. Let's just say my notebook is kind of full.",
+      "zh": "但我还去了德国参加ZAL创新日大会，同样很精彩，还参观了空客及其汉堡工厂，那里正在生产A320、A330、A350的部件，还能看到很多“大白鲸”运输机的起降，非常非常酷。我还在赫尔辛基停留了一下。这么说吧，我的笔记本已经写得满满当当了。"
+    },
+    {
+      "id": 9,
+      "start_sec": 67,
+      "speaker": "Brett Snyder",
+      "en": "Okay, all I heard was that you were in LA twice and didn't call, but that's fine. You never call, you never write. I did, this did make me look. When was the last time you were on the show? Oh god.",
+      "zh": "好吧，我只听到你去了两次洛杉矶却没给我打电话，不过没关系。你从不打电话，也从不写信。我确实查了一下。你上次上节目是什么时候来着？天哪。"
+    },
+    {
+      "id": 10,
+      "start_sec": 82,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so yeah, I had to check too. And actually it hasn't been that long, but as this episode will rather boldly illustrate, a lot of things can change in a very short amount of time. My last appearance on the show was February 20th, when Steve Giordano joined us, and the price of a barrel of West Texas Intermediate crude oil was 66 dollars and change.",
+      "zh": "好吧，是的，我也得查一下。其实也没过多久，但正如本期节目将要非常鲜明地展示的那样，很多事情在极短的时间内就会发生翻天覆地的变化。我上次上节目是2月20日，当时Steve Giordano也加入了我们，而西德克萨斯中质原油每桶的价格还是66美元多一点。"
+    },
+    {
+      "id": 11,
+      "start_sec": 104,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, got it.",
+      "zh": "是的，没错。"
+    },
+    {
+      "id": 12,
+      "start_sec": 105,
+      "speaker": "Jon Ostrower",
+      "en": "Though we probably should have bought aviation chaos futures at that point.",
+      "zh": "不过我们当时或许应该买点“航空混乱期货”的。"
+    },
+    {
+      "id": 13,
+      "start_sec": 110,
+      "speaker": "Brett Snyder",
+      "en": "I'm pretty sure we couldn't afford those, to be clear at this point, because that's a, that's a guarantee.",
+      "zh": "说实话，到了现在这个节骨眼上，我敢肯定我们可买不起那些，因为这几乎是稳赚不赔的。"
+    },
+    {
+      "id": 14,
+      "start_sec": 116,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, yeah, it really is. Okay, so we're recording this on March 10th and it's been 11 days since the US and Israel attacked Iran, and then Iran responded by launching ballistic missiles and drone attacks on Israel, Bahrain, Cyprus, Iraq, Jordan, Oman, Qatar, Saudi Arabia and the UAE.",
+      "zh": "是啊，确实如此。好的，我们录制这期节目是在3月10日，距离美国和以色列袭击伊朗已经过去11天了，随后伊朗予以反击，向以色列、巴林、塞浦路斯、伊拉克、约旦、阿曼、卡塔尔、沙特阿拉伯和阿联酋发射了弹道导弹并发动了无人机袭击。"
+    },
+    {
+      "id": 15,
+      "start_sec": 134,
+      "speaker": "Jon Ostrower",
+      "en": "That, as we have rightly noted, has sent a massive wave of disruption to flights operating throughout the region, but also any flight crossing overhead. This is a major aerial thoroughfare between India, Australia, Southeast Asia, and Europe too. This is the heart of global aviation. There's like a third of the world's population within a four-hour flight of where this is taking place.",
+      "zh": "正如我们所指出的，这给整个地区运营的航班以及所有飞越该空域的航班带来了巨大的冲击。这里是连接印度、澳大利亚、东南亚以及欧洲的主要空中走廊。这里堪称全球航空业的心脏地带，全球大约三分之一的人口都居住在距离事发地四小时航程的范围内。"
+    },
+    {
+      "id": 16,
+      "start_sec": 155,
+      "speaker": "Brett Snyder",
+      "en": "But we are here in North America, so none of this matters, everything's fine, I think. Oh, no. That's not how that goes. Well, the flights in that region running at a trickle, we were talking about this earlier, if we were based in the Middle East, we would have probably had like 20 emergency pods by now or something like this.",
+      "zh": "但我们身处北美，所以这些都无关紧要，我想一切都很好。哦，不。事情可不是这样的。嗯，那个地区的航班现在寥寥无几，我们之前还在聊，如果我们驻扎在中东，到现在大概已经录制了20期紧急播客了。"
+    },
+    {
+      "id": 17,
+      "start_sec": 174,
+      "speaker": "Brett Snyder",
+      "en": "But it's definitely interesting times when your network is being disrupted by ballistic missiles and drones. Not a common thing you would think, but also kind of a pretty lame excuse, but whatever. You know, for those stranded in the Middle East, what a show that is unfolding in front of them.",
+      "zh": "不过，当你的航线网络被弹道导弹和无人机打乱时，这绝对是个不同寻常的时期。你可能会觉得这并不常见，但同时也有点像是个挺蹩脚的借口，不过随便吧。你知道，对于那些滞留在中东的人来说，眼前上演的简直是一场大戏。"
+    },
+    {
+      "id": 18,
+      "start_sec": 193,
+      "speaker": "Brett Snyder",
+      "en": "There was a dogfight you were telling me over one of the beaches in Dubai with a UAE F-16 engaged one of the Iranian drones with an air-to-air missile. This is wild, man.",
+      "zh": "你刚才跟我说，在迪拜的一个海滩上空甚至发生了空战，一架阿联酋的F-16战斗机用空对空导弹击落了一架伊朗无人机。这太疯狂了，伙计。"
+    },
+    {
+      "id": 19,
+      "start_sec": 205,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah. Well, let's put it this way. I've spoken to a lot of airline folks in the region over the past 10 days. With that in mind, the recurring concern is that there's a long-term effect on the flows of people to places like Dubai and Doha. Look, the image of these superconnecting hubs and their urban centers is getting really tarnished by war coming to their doorstep.",
+      "zh": "是啊。这么说吧，过去10天里我跟该地区的很多航空业人士聊过。基于此，大家普遍且反复担忧的是，这会对前往迪拜和多哈等地的客流产生长期影响。你看，这些超级中转枢纽及其城市中心的形象，正因为战火烧到家门口而受到严重损害。"
+    },
+    {
+      "id": 20,
+      "start_sec": 226,
+      "speaker": "Brett Snyder",
+      "en": "Absolutely has. And it's kind of shocking actually, because it's not like this is a region that has been perfectly quiet and peaceful for the last decades while we're talking about it. Forever. Forever, but this is, it feels a little bit different this time, especially with so many civilian targets that have kind of been included here and really disrupted things.",
+      "zh": "绝对是的。而且这其实有点令人震惊，因为我们谈论的这个地区在过去几十年里也并非一直风平浪静、和平安宁。从来都不是。但这一次感觉有点不一样，尤其是有这么多民用目标被波及，真正地扰乱了正常秩序。"
+    },
+    {
+      "id": 21,
+      "start_sec": 251,
+      "speaker": "Brett Snyder",
+      "en": "But then again, it has been such a resilient region over time, so you and Brian got into this when you interviewed Sir Tim Clark last year. You know, you've got what, 40 years of Emirates growing like a weed through three Gulf Wars, are we calling this a war? I say bet.",
+      "zh": "但话又说回来，这个地区一直以来都极具韧性，你和Brian去年采访Tim Clark爵士时也深入探讨过这一点。你看，阿联酋航空在经历了三次海湾战争——我们现在把这也算作一场战争吗？我赌算——的40年里，依然像野草一样顽强生长。"
+    },
+    {
+      "id": 22,
+      "start_sec": 269,
+      "speaker": "Brett Snyder",
+      "en": "You know, global financial crisis, pandemics, on and on. This is the first time that it feels like there could be a real risk to what's going on. It's not just a blip in an area that, while it may be surrounded by chaos, has generally been safe and stable.",
+      "zh": "你知道，还有全球金融危机、疫情等等，接连不断。这是第一次让人觉得目前的局势可能存在真正的风险。这不再只是一个短暂的小插曲——过去这个地区虽然周边混乱，但自身总体上一直是安全稳定的。"
+    },
+    {
+      "id": 23,
+      "start_sec": 286,
+      "speaker": "Brett Snyder",
+      "en": "And people don't really know where this is going to go yet, I suppose, but I know, you know, one manufacturer's assessment in general with regional conflicts like this says it's typically like a 10 percent traffic",
+      "zh": "我想，人们目前还真的不知道局势会走向何方，但我知道，某家飞机制造商对类似这种地区冲突的总体评估认为，通常会导致约10%的客流量"
+    },
+    {
+      "id": 24,
+      "start_sec": 300,
+      "speaker": "Brett Snyder",
+      "en": "hangover for about 8 to 10 months. Uh, this could be more, could be less. We just, we don't really know because it's still early days, but there's no question that there is a big impact all around the region right now.",
+      "zh": "持续约8到10个月的后遗症。嗯，这可能会更长，也可能会更短。我们真的还不知道，因为现在还处于早期阶段，但毫无疑问，目前整个地区都受到了巨大影响。"
+    },
+    {
+      "id": 25,
+      "start_sec": 312,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, like this is, you know, dropping a boulder into a rushing torrent. Like what's your sense of like the disruption on passenger flows? How is this being handled, not just obviously in the region, but how the other global carriers are adapting to it?",
+      "zh": "是的，这就像把一块巨石扔进湍急的洪流中。你对客流受到的冲击有什么感受？不仅是在该地区内部，全球其他航司又是如何应对和适应这种情况的？"
+    },
+    {
+      "id": 26,
+      "start_sec": 326,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, well, I think they've all had to start using different maps now. So instead of where we can't fly, the maps now show where they can fly. It's easier to do that now.",
+      "zh": "嗯，我觉得他们现在都得开始用不同的航图了。以前地图上标的是哪里不能飞，现在直接标哪里能飞。现在这么做反而更省事。"
+    },
+    {
+      "id": 27,
+      "start_sec": 337,
+      "speaker": "Brett Snyder",
+      "en": "But really, I mean, when you think about this, so we've already seen this where traffic flows to India have changed. This is largely between North America and India, that is a Middle East-dominated route, right? People go through the Middle East in droves to get there.",
+      "zh": "但说真的，仔细想想，我们已经看到前往印度的客流发生了变化。这主要体现在北美和印度之间，那是一条由中东航司主导的航线，对吧？人们成群结队地通过中东中转前往那里。"
+    },
+    {
+      "id": 28,
+      "start_sec": 357,
+      "speaker": "Brett Snyder",
+      "en": "And now we're seeing some shifting where, I know last weekend, Air Canada added some more flights to Delhi at the last minute to try and get people over there. I wouldn't be surprised to see if US carriers do that as well.",
+      "zh": "而现在我们看到了一些转移，我知道上周末加拿大航空临时增加了一些飞往德里的航班，试图把旅客运过去。如果美国航司也这么做，我一点也不会感到惊讶。"
+    },
+    {
+      "id": 29,
+      "start_sec": 371,
+      "speaker": "Brett Snyder",
+      "en": "But even if they don't, you've got a surge of people going through Europe to get to India as well. And that's, in a perverse way, this is good news for the European carriers, that people are starting to think that way.",
+      "zh": "但即使他们不加飞，也有大量旅客选择经由欧洲前往印度。从某种反常的角度来看，这对欧洲航司来说反而是个好消息，因为人们开始倾向于这么走了。"
+    },
+    {
+      "id": 30,
+      "start_sec": 385,
+      "speaker": "Brett Snyder",
+      "en": "But will they continue to think that way and not want to risk some of the uncertainty of going through the Middle East, even when that opens back up?",
+      "zh": "但即使中东重新开放，人们是否还会继续这样选择，而不愿冒着经由中东的不确定性风险呢？"
+    },
+    {
+      "id": 31,
+      "start_sec": 392,
+      "speaker": "Brett Snyder",
+      "en": "And then you do see some of the old routes going again, where people are coming from Australia and New Zealand, they're going back through the US or Canada to get over to Europe.",
+      "zh": "此外，你还会看到一些老航线重新恢复活力，比如来自澳大利亚和新西兰的旅客，他们又开始经由美国或加拿大前往欧洲了。"
+    },
+    {
+      "id": 32,
+      "start_sec": 403,
+      "speaker": "Brett Snyder",
+      "en": "You know, the low-cost, low fares of the Middle East carriers had really taken so much of that traffic over time, to the point where, like Air New Zealand stopped flying the London-LA route, which went on to Auckland, because there just wasn't enough traffic going in that way anymore.",
+      "zh": "要知道，中东航司的低成本和低票价长期以来抢走了大量客流，甚至导致新西兰航空停飞了伦敦经洛杉矶飞往奥克兰的航线，因为走那条线的客流量实在不够了。"
+    },
+    {
+      "id": 33,
+      "start_sec": 422,
+      "speaker": "Brett Snyder",
+      "en": "So, you know, there are people doing that again because they're trying to avoid the Middle East. What I really want to know is what is the long-term impact on this, and I don't really have a way of knowing that yet.",
+      "zh": "所以，现在人们又开始这么走了，因为他们想避开中东。我真正想知道的是这会带来什么长期影响，但目前我还没有办法得知。"
+    },
+    {
+      "id": 34,
+      "start_sec": 433,
+      "speaker": "Brett Snyder",
+      "en": "You know, it's going to come down to people's level of comfort versus how much money they're willing to spend when airlines are up to full speed again, and how regular it is.",
+      "zh": "这最终将取决于当航司恢复全面运营时，旅客在安全舒适度与愿意支付的票价之间如何权衡，以及航线运营的稳定性如何。"
+    },
+    {
+      "id": 35,
+      "start_sec": 444,
+      "speaker": "Brett Snyder",
+      "en": "You know, I think one of the differences here, you think about Tel Aviv. Tel Aviv has shut down or had air service shut down a million times over the last, well, pick any year.",
+      "zh": "我觉得这里有一个区别，你可以想想特拉维夫。在过去——随便挑哪一年——特拉维夫的机场关闭或航班停飞过无数次。"
+    },
+    {
+      "id": 36,
+      "start_sec": 456,
+      "speaker": "Brett Snyder",
+      "en": "But even in the last couple of years with various attacks and wars and everything that's going on, we've seen airlines suspend service for long periods of time.",
+      "zh": "甚至在过去几年里，由于各种袭击、战争和持续不断的冲突，我们看到航司长期暂停了飞往那里的航班。"
+    },
+    {
+      "id": 37,
+      "start_sec": 466,
+      "speaker": "Brett Snyder",
+      "en": "But other than a small number on El Al, most people are not connecting over Tel Aviv. So this is a completely different situation when you have the big connecting hubs in Dubai and Doha that are impacted by this.",
+      "zh": "但除了少数搭乘以色列航空的旅客外，大多数人并不会在特拉维夫中转。因此，当迪拜和多哈这样的大型中转枢纽受到影响时，情况就完全不同了。"
+    },
+    {
+      "id": 38,
+      "start_sec": 483,
+      "speaker": "Brett Snyder",
+      "en": "And so that's where I'm particularly curious to see how that shakes out.",
+      "zh": "所以，我特别想看看这件事最终会如何演变。"
+    },
+    {
+      "id": 39,
+      "start_sec": 489,
+      "speaker": "Brett Snyder",
+      "en": "Now, Jon, we can talk about this region, it is not our primary focus. We tend to focus more on North America, but I do want to really just zoom out here for a minute and think about what the global impact is, not just the localized impact here.",
+      "zh": "Jon，我们可以聊聊这个地区，虽然它不是我们的主要关注点——我们通常更关注北美市场——但我确实想把视角拉远一点，思考一下这会带来什么全球性影响，而不仅仅是局部地区的影响。"
+    },
+    {
+      "id": 40,
+      "start_sec": 506,
+      "speaker": "Brett Snyder",
+      "en": "You know, not just on demand, but oil prices, things like that. Let's talk about that a little.",
+      "zh": "不仅是在航空需求方面，还有油价等等。我们来稍微聊聊这个。"
+    },
+    {
+      "id": 41,
+      "start_sec": 512,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, that's where the whiplash is. I think the prevailing feeling amongst the airline execs that I've spoken to in the last few days, particularly in North America, are like, I asked one, how's your whiplash with oil prices, you know, spiking and coming back down?",
+      "zh": "是啊，这正是让人措手不及的地方。过去几天我跟几位航司高管聊过，尤其是北美的，普遍的感受就是这样。我问其中一位，面对油价这样暴涨又回落，你觉得这种剧烈震荡怎么样？"
+    },
+    {
+      "id": 42,
+      "start_sec": 526,
+      "speaker": "Jon Ostrower",
+      "en": "And he's like, oh, my neck is sore, you know? It's like the insanity of this business where everyone wants a steady-state business to be able to make investments and attract shareholders and long-term capital flows.",
+      "zh": "他回答说，哎呀，我脖子都扭酸了。这就是这个行业疯狂的地方：每个人都希望业务处于稳定状态，以便进行投资、吸引股东和长期资本流入。"
+    },
+    {
+      "id": 43,
+      "start_sec": 539,
+      "speaker": "Jon Ostrower",
+      "en": "And it's like, oh no, we're going to stick a grenade in the whole middle of your operation. And that's what oil is right now. We are in the middle of an oil shock, one way or another.",
+      "zh": "结果突然间就像有人往你的整个运营正中间扔了一颗手榴弹。这就是目前油价的现状。不管怎么说，我们正处于一场石油冲击之中。"
+    },
+    {
+      "id": 44,
+      "start_sec": 549,
+      "speaker": "Jon Ostrower",
+      "en": "Where the price will end up settling is anyone's guess, but look, as of March 9th, which was yesterday as of point of recording here, oil briefly spiked to $116 a barrel, crude oil. That's a 75% increase from a few weeks earlier.",
+      "zh": "油价最终会稳定在什么水平谁也说不准，但你看，截至3月9日——也就是我们录制这期节目的昨天——原油价格一度飙升至每桶116美元。这比几周前上涨了75%。"
+    },
+    {
+      "id": 45,
+      "start_sec": 564,
+      "speaker": "Jon Ostrower",
+      "en": "Things settled down a bit after strategic reserves were opened and there really was an indication from the White House that maybe things are winding down, maybe they weren't, but enough to allow the price to settle between $80 and $90 a barrel.",
+      "zh": "在动用战略石油储备后，局势稍微平息了一些，而且白宫方面也释放出信号，表明局势或许正在缓和——当然也可能没有——但这足以让油价回落到每桶80至90美元之间。"
+    },
+    {
+      "id": 46,
+      "start_sec": 579,
+      "speaker": "Jon Ostrower",
+      "en": "Actually, in fact, the US Energy Information Administration said that its overall expectation for the second quarter was that oil is going to hover around about $85 a barrel.",
+      "zh": "事实上，美国能源信息署表示，他们对第二季度的总体预期是油价将维持在每桶85美元左右。"
+    },
+    {
+      "id": 47,
+      "start_sec": 591,
+      "speaker": "Brett Snyder",
+      "en": "Well, the good news for me is that I sold all of my barrels at $116 that I had sitting in my yard, so I really hit it at the top there.",
+      "zh": "对我来说的好消息是，我在院子里囤的那些原油都在116美元的时候全卖掉了，真是精准逃顶。"
+    },
+    {
+      "id": 48,
+      "start_sec": 598,
+      "speaker": "Jon Ostrower",
+      "en": "Brilliant, man. You and Jed Clampett.",
+      "zh": "太高明了，老兄。你简直就是Jed Clampett。"
+    },
+    {
+      "id": 49,
+      "start_sec": 600,
+      "speaker": "Brett Snyder",
+      "en": "That's right. But I think what you said",
+      "zh": "没错。但我觉得你刚才说的"
+    },
+    {
+      "id": 50,
+      "start_sec": 604,
+      "speaker": "Brett Snyder",
+      "en": "is important here. First of all, anyone who came into this industry looking for a steady business is not smart.",
+      "zh": "这一点很重要。首先，任何人进入这个行业如果是为了寻找稳健的生意，那可不太明智。"
+    },
+    {
+      "id": 51,
+      "start_sec": 613,
+      "speaker": "Jon Ostrower",
+      "en": "Go sell insurance or, you know...",
+      "zh": "不如去卖保险，或者……"
+    },
+    {
+      "id": 52,
+      "start_sec": 615,
+      "speaker": "Brett Snyder",
+      "en": "Yeah, get into the paper business. No, even that's...",
+      "zh": "对，去做纸张生意。不，就连那个也……"
+    },
+    {
+      "id": 53,
+      "start_sec": 618,
+      "speaker": "Jon Ostrower",
+      "en": "No, don't even...",
+      "zh": "别，千万别……"
+    },
+    {
+      "id": 54,
+      "start_sec": 620,
+      "speaker": "Brett Snyder",
+      "en": "But so that is obviously an issue. But airlines can manage the closer they are to some sort of steady state.",
+      "zh": "但这也显然是个问题。不过，航司越接近某种稳定状态，就越容易应对。"
+    },
+    {
+      "id": 55,
+      "start_sec": 629,
+      "speaker": "Brett Snyder",
+      "en": "Maybe that's $116 a barrel oil, maybe it's $30 a barrel oil, but wherever you are, if it stays in that range, you can create your company to work with what's there.",
+      "zh": "也许是每桶116美元的油价，也许是每桶30美元的油价，但无论处于什么水平，只要能维持在那个区间内，你就能根据现状来调整公司运营。"
+    },
+    {
+      "id": 56,
+      "start_sec": 640,
+      "speaker": "Brett Snyder",
+      "en": "It's these wild swings that make it impossible to plan, and that's what's unfortunate is that so much of this is, well, self-inflicted by the US government with the way that they talk about their initiatives, the way that they go into different places.",
+      "zh": "正是这种剧烈波动让人根本无法制定计划。不幸的是，很大程度上这是美国政府自找的——包括他们谈论各项举措的方式，以及他们介入不同地区的方式。"
+    },
+    {
+      "id": 57,
+      "start_sec": 655,
+      "speaker": "Brett Snyder",
+      "en": "And so you really can't sit here and think, okay, well, we're just going to be beholden to what happens in the market and all this, because you don't know what words are going to come out of someone's mouth the next day.",
+      "zh": "所以你真的不能坐在这里想，好吧，我们就听天由命，看市场怎么走。因为你根本不知道第二天谁的嘴里又会冒出什么话来。"
+    },
+    {
+      "id": 58,
+      "start_sec": 667,
+      "speaker": "Brett Snyder",
+      "en": "And so maybe we're at 85, maybe that's a good place for it to hover for a while, but we also don't know what's going to be said tomorrow, and that's why this is so exhausting for a lot of people.",
+      "zh": "也许现在油价在85美元，也许这是一个适合维持一段时间的水平，但我们也不知道明天又会有什么言论出来，这就是为什么这件事让很多人感到如此心力交瘁。"
+    },
+    {
+      "id": 59,
+      "start_sec": 679,
+      "speaker": "Brett Snyder",
+      "en": "And while most airlines can manage in a steady state, there are some airlines that can't manage in any state, so let's keep that in mind as well. They may be in more trouble here, but I digress.",
+      "zh": "虽然大多数航司在稳定状态下都能应付，但也有一些航司在任何状态下都经营不善，这一点我们也要记住。它们现在的处境可能会更糟，不过我扯远了。"
+    },
+    {
+      "id": 60,
+      "start_sec": 690,
+      "speaker": "Jon Ostrower",
+      "en": "Indeed. So, you know, look, I think there's twofold here. There's how long is this going to last, how do political leaders around the world sort of respond to this, but I think one of the triggering events here obviously really centers on the Strait of Hormuz.",
+      "zh": "确实。你看，我觉得这里有两方面的问题：一是这会持续多久，二是世界各地的政治领导人会如何应对。但我认为，这里最明显的导火索之一实际上集中在霍尔木兹海峡。"
+    },
+    {
+      "id": 61,
+      "start_sec": 706,
+      "speaker": "Jon Ostrower",
+      "en": "So for those of you who are not Middle Eastern geography experts, this is an intensely strategic waterway off of Iran's southern coast that connects the Gulf, Persian or Arabian depending on your geopolitical persuasion, and all of its oil distribution terminals spread across the coastal cities there to the rest of the world.",
+      "zh": "对于不太熟悉中东地理的听众来说，这是伊朗南部海岸外一条极具战略意义的水道，它将海湾地区——波斯湾还是阿拉伯湾，取决于你的地缘政治立场——以及分布在沿岸城市的石油集散终端与世界其他地区连接起来。"
+    },
+    {
+      "id": 62,
+      "start_sec": 726,
+      "speaker": "Jon Ostrower",
+      "en": "In terms of oil flows to Asia, up to Europe, and this is not just oil coming from Iran, this is oil coming out of the entire region.",
+      "zh": "它关系到流向亚洲乃至欧洲的石油运输，而且这不仅仅是来自伊朗的石油，而是来自整个地区的石油。"
+    },
+    {
+      "id": 63,
+      "start_sec": 734,
+      "speaker": "Jon Ostrower",
+      "en": "Those tankers that flow through the Strait on a normal day, they're full of crude, liquefied natural gas, other refined products, and they head to markets all over the world. Like 20 to 30% of the world's oil travels through the Strait on any given day.",
+      "zh": "在正常日子里，通过海峡的油轮满载着原油、液化天然气和其他精炼产品，驶向世界各地的市场。全球每天大约有20%到30%的石油要经过这条海峡。"
+    },
+    {
+      "id": 64,
+      "start_sec": 750,
+      "speaker": "Jon Ostrower",
+      "en": "And right now, it's effectively closed as Iran has sent drones to attack multiple ships moving through the area. This means that insurance companies are like, nope, I'm not going to insure any ships.",
+      "zh": "而现在，由于伊朗派出无人机袭击多艘经过该海域的船只，海峡实际上已经处于关闭状态。这意味着保险公司纷纷表示，不行，我们不会给任何船只承保。"
+    },
+    {
+      "id": 65,
+      "start_sec": 761,
+      "speaker": "Jon Ostrower",
+      "en": "The US government says maybe they'll insure ships so they go through, but again, there might be US Navy involvement escorting ships to protect them. But again, this is what makes this so volatile, that a huge amount of the flows of global energy are fundamentally disrupted from reaching market.",
+      "zh": "美国政府表示也许会为船只提供保险以便它们通行，此外美国海军也可能会介入，护送船只以提供保护。但正如我所说，正是这一点让局势如此动荡，因为全球能源的很大一部分供应流向市场的过程遭到了根本性的阻断。"
+    },
+    {
+      "id": 66,
+      "start_sec": 783,
+      "speaker": "Brett Snyder",
+      "en": "Now, I wrote about some of this myself actually, and if people do want the visual aid, I did have a little homemade map of the Strait of Hormuz. No actual jokes in this map, it's a real map, there's no Godzilla on this one.",
+      "zh": "其实我自己也写过这方面的内容，如果大家需要视觉辅助，我确实画了一张霍尔木兹海峡的简易地图。这张地图里可没开玩笑，是一张正经地图，上面没有哥斯拉。"
+    },
+    {
+      "id": 67,
+      "start_sec": 798,
+      "speaker": "Brett Snyder",
+      "en": "But this is a really fascinating point here because it's not technically closed, but Iran says if you're not their friend, you can't go through, and everything that's going on, this is a mess.",
+      "zh": "但这里有个很有意思的点，因为从技术上讲它并没有关闭，但伊朗说如果你不是他们的朋友，就不能通过。现在发生的一切真是一团糟。"
+    },
+    {
+      "id": 68,
+      "start_sec": 809,
+      "speaker": "Brett Snyder",
+      "en": "But let's back out a little bit here because that's the whole point of us doing this podcast, is we can go deeper into things that we may not necessarily do the same elsewhere. Let's do a little short lesson on crude oil and how that translates into jet fuel and what we're talking about here, Jon.",
+      "zh": "不过我们先退一步来看，因为我们做这档播客的意义就在于，我们可以把在其他地方未必会展开的话题讲得更深入。Jon，我们来上一堂关于原油的简短科普课吧，讲讲它是如何转化为航油的，以及我们这里讨论的问题。"
+    },
+    {
+      "id": 69,
+      "start_sec": 824,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, let's do it. So a barrel of oil is 42 gallons, and one barrel of oil is refined into various outputs: gasoline, diesel fuel, propane, butane, marine vessel oil, and yes, jet fuel.",
+      "zh": "好的，没问题。一桶原油是42加仑，一桶原油会被精炼成各种产品：汽油、柴油、丙烷、丁烷、船用燃料油，当然还有航油。"
+    },
+    {
+      "id": 70,
+      "start_sec": 839,
+      "speaker": "Jon Ostrower",
+      "en": "Interestingly enough, jet fuel only accounts for about 7 to 9% of that barrel as it's processed. So that means when a supply shock hits, jet fuel gets hammered disproportionately as refiners and oil traders fill gasoline and diesel demand first.",
+      "zh": "有趣的是，在加工过程中，航油只占那一桶原油的7%到9%左右。这意味着当供应冲击来袭时，由于炼油厂和石油交易商首先满足汽油和柴油的需求，航油会受到不成比例的重创。"
+    },
+    {
+      "id": 71,
+      "start_sec": 858,
+      "speaker": "Jon Ostrower",
+      "en": "So a barrel of crude oil may be $80 to $90, but the crack spread price for a barrel of jet fuel ends up significantly higher.",
+      "zh": "因此，一桶原油的价格可能是80到90美元，但一桶航油的裂解价差最终会高出许多。"
+    },
+    {
+      "id": 72,
+      "start_sec": 866,
+      "speaker": "Jon Ostrower",
+      "en": "On March 3rd, right after this began, European crack spreads were over $100 a barrel above crude, and US spreads were trading between $86 and $89 a barrel. I mean, that's a huge divergence here.",
+      "zh": "3月3日，也就是冲突刚开始后，欧洲的裂解价差比原油高出每桶100多美元，而美国的价差交易区间在每桶86到89美元之间。我的意思是，这里的分化非常巨大。"
+    },
+    {
+      "id": 73,
+      "start_sec": 880,
+      "speaker": "Brett Snyder",
+      "en": "And this is bad for everyone, but it's particularly bad for Europe, right?",
+      "zh": "这对所有人来说都是坏消息，但对欧洲尤其不利，对吧？"
+    },
+    {
+      "id": 74,
+      "start_sec": 884,
+      "speaker": "Jon Ostrower",
+      "en": "Oh, hugely, hugely. Look, the Middle East accounts for 50% of",
+      "zh": "哦，影响非常非常大。你看，中东地区占了"
+    },
+    {
+      "id": 75,
+      "start_sec": 889,
+      "speaker": "Jon Ostrower",
+      "en": "Europe's jet fuel imports. That is according to data that I found from Kpler and Vortexa, that was actually reported by Argus Media, give credit there.",
+      "zh": "欧洲航油进口量的50%。这是我从Kpler和Vortexa找到的数据，实际上最早由阿格斯（Argus Media）报道，功劳得归他们。"
+    },
+    {
+      "id": 76,
+      "start_sec": 898,
+      "speaker": "Jon Ostrower",
+      "en": "When you begin to unpack how it got this bad though, you begin to appreciate the kind of own goal that European energy strategy has been as they've sort of transitioned away from fossil fuels.",
+      "zh": "不过，当你开始剖析局面为何会恶化到如此地步时，你就会意识到欧洲在摆脱化石燃料转型的过程中，其能源战略简直是在自摆乌龙。"
+    },
+    {
+      "id": 77,
+      "start_sec": 909,
+      "speaker": "Jon Ostrower",
+      "en": "This is a moment where the energy transition taking place there to renewables, all essential of course given climate change, has left the continent also really vulnerable.",
+      "zh": "考虑到气候变化，欧洲向可再生能源的转型固然至关重要，但这一转型也使整个欧洲大陆变得非常脆弱。"
+    },
+    {
+      "id": 78,
+      "start_sec": 919,
+      "speaker": "Jon Ostrower",
+      "en": "Look, in 2022, Russia was cut off from Europe after that country's full-scale invasion of Ukraine. In response, Europe used economic sanctions as a way to sever oil flowing into Europe as a key funding source for Russia's war.",
+      "zh": "你看，2022年俄罗斯全面入侵乌克兰后，欧洲与俄罗斯切断了联系。作为回应，欧洲利用经济制裁切断了流入欧洲的石油，以此打击俄罗斯战争的关键资金来源。"
+    },
+    {
+      "id": 79,
+      "start_sec": 935,
+      "speaker": "Jon Ostrower",
+      "en": "Compound that with, according to an IATA report, four European refineries stopped processing crude last year alone. That took another 400,000 barrels of capacity from the market.",
+      "zh": "雪上加霜的是，根据国际航协（IATA）的一份报告，仅去年一年就有四家欧洲炼油厂停止了原油加工。这又从市场上抽走了40万桶的产能。"
+    },
+    {
+      "id": 80,
+      "start_sec": 946,
+      "speaker": "Jon Ostrower",
+      "en": "IATA actually said this was due to declining demand for traditional fuels, competition from new and more efficient large-scale refineries, and stringent environmental regulations that have rendered many older refineries unviable.",
+      "zh": "国际航协实际上指出，这是由于传统燃料需求下降、来自更高效的新型大型炼油厂的竞争，以及严格的环境法规使许多老旧炼油厂难以为继。"
+    },
+    {
+      "id": 81,
+      "start_sec": 962,
+      "speaker": "Jon Ostrower",
+      "en": "But look, IATA kind of summed it up neatly in this report, which is actually fairly recent, published just last November. This growing reliance on imports combined with uneven infrastructure development underscores the risk of localized shortages and price volatility,",
+      "zh": "但你看，国际航协在这份去年11月刚发布的最新报告中总结得很到位：对进口日益增长的依赖加上基础设施发展不均衡，凸显了局部短缺和价格波动的风险，"
+    },
+    {
+      "id": 82,
+      "start_sec": 976,
+      "speaker": "Jon Ostrower",
+      "en": "particularly if geopolitical shocks or sanctions constrain global jet fuel availability further. That looks really prescient.",
+      "zh": "尤其是如果地缘政治冲击或制裁进一步限制全球航油供应的话。现在看来这真是极具先见之明。"
+    },
+    {
+      "id": 83,
+      "start_sec": 985,
+      "speaker": "Jon Ostrower",
+      "en": "Okay, so let's step back from the big oil picture and delve into what this means for US airlines. Where are we in terms of the real impact here? Obviously fares are going to get hit first, capacity, what's the deal?",
+      "zh": "好了，让我们从宏观石油局势退一步，深入探讨这对美国航司意味着什么。目前的实际影响究竟如何？显然票价会首当其冲，运力方面又是什么情况？"
+    },
+    {
+      "id": 84,
+      "start_sec": 999,
+      "speaker": "Brett Snyder",
+      "en": "So we know exactly how much the US airlines paid for fuel last year, right? So that's a place to start here.",
+      "zh": "我们很清楚美国航司去年在燃油上花了多少钱，对吧？我们可以从这里切入。"
+    },
+    {
+      "id": 85,
+      "start_sec": 1006,
+      "speaker": "Brett Snyder",
+      "en": "In 2025, United Airlines consumed 4.6 billion gallons of fuel, which was roughly 25% of the total US airline usage last year. Remember, United does a lot of long-haul flying.",
+      "zh": "2025年，美联航消耗了46亿加仑燃油，约占去年美国航司总用油量的25%。别忘了，美联航执飞大量长途航线。"
+    },
+    {
+      "id": 86,
+      "start_sec": 1021,
+      "speaker": "Brett Snyder",
+      "en": "That was the least amount of money the company had spent in the past three years, paying an average of $2.44 per gallon at the pump, making up 21% of its total operating expenses, spending $11.4 billion with a B.",
+      "zh": "这是该公司过去三年里燃油支出最少的一年，平均每加仑油价为2.44美元，占其总运营支出的21%，总计花费了114亿美元。"
+    },
+    {
+      "id": 87,
+      "start_sec": 1040,
+      "speaker": "Brett Snyder",
+      "en": "So that's about 11% more than it consumed in 2023, though according to Cirium data, scheduled capacity last year was 13% higher.",
+      "zh": "这比其2023年的消耗量增加了约11%，不过根据Cirium（睿思誉）的数据，去年的计划运力高出了13%。"
+    },
+    {
+      "id": 88,
+      "start_sec": 1051,
+      "speaker": "Brett Snyder",
+      "en": "United posted full-year pretax earnings of $4.3 billion, and then even just using a basic calculation, that means that if we do go up to $4 a gallon, just to give us a round number to look at,",
+      "zh": "美联航公布的全年税前利润为43亿美元，即便只做个简单的估算，如果油价涨到每加仑4美元（我们姑且取个整数来算），"
+    },
+    {
+      "id": 89,
+      "start_sec": 1066,
+      "speaker": "Brett Snyder",
+      "en": "that means a $7.2 billion higher fuel bill that more than wipes out its profitability. The same goes for all these airlines except for the ones who weren't profitable to start with.",
+      "zh": "这意味着燃油账单将增加72亿美元，这足以彻底吞噬其全部利润。所有航司都是如此，除非那些原本就没盈利的航司。"
+    },
+    {
+      "id": 90,
+      "start_sec": 1077,
+      "speaker": "Brett Snyder",
+      "en": "But Delta had an average price of $2.30 a gallon in 2025, which was $9.8 billion, 17% of its total operating expense.",
+      "zh": "而达美航空在2025年的平均油价为每加仑2.30美元，总支出为98亿美元，占其总运营支出的17%。"
+    },
+    {
+      "id": 91,
+      "start_sec": 1087,
+      "speaker": "Brett Snyder",
+      "en": "So that'd be an increase in its fuel bill of $7.15 billion in a year when it generated a $6.2 billion pretax profit and a pretax margin of 9.8%.",
+      "zh": "因此，在达美航空创造62亿美元税前利润、税前利润率达9.8%的这一年里，其燃油账单将增加71.5亿美元。"
+    },
+    {
+      "id": 92,
+      "start_sec": 1100,
+      "speaker": "Jon Ostrower",
+      "en": "Not great at all.",
+      "zh": "这可一点都不乐观。"
+    },
+    {
+      "id": 93,
+      "start_sec": 1101,
+      "speaker": "Brett Snyder",
+      "en": "Fares need to rise, sir.",
+      "zh": "先生，票价必须得涨了。"
+    },
+    {
+      "id": 94,
+      "start_sec": 1103,
+      "speaker": "Jon Ostrower",
+      "en": "Well, look, those are the big guys, and Delta and United have obviously represented nearly all of the profit that was made in the industry last year in the US.",
+      "zh": "嗯，你看，这些都是行业巨头，达美航空和美联航显然贡献了去年美国航空业几乎所有的利润。"
+    },
+    {
+      "id": 95,
+      "start_sec": 1114,
+      "speaker": "Jon Ostrower",
+      "en": "But look, turning matters back here at home, given everything that we know about Spirit's bankruptcy exit plan, and you guys did a great job of unpacking that last week, what do you make of their prospects for a fuel environment that is radically different than just a few weeks ago,",
+      "zh": "但把视线转回国内，考虑到我们对精神航空破产退出计划的了解——你们上周对此做了非常精彩的剖析——面对与几周前截然不同的燃油环境，你如何看待他们的前景，"
+    },
+    {
+      "id": 96,
+      "start_sec": 1132,
+      "speaker": "Jon Ostrower",
+      "en": "and obviously in the context of their plans to keep a mostly A320ceo fleet? Oh god, that's a leading question.",
+      "zh": "尤其是在他们计划保留以A320ceo为主的机队的背景下？天哪，这问题诱导性太强了。"
+    },
+    {
+      "id": 97,
+      "start_sec": 1139,
+      "speaker": "Brett Snyder",
+      "en": "Did you want me to answer, sir? No, look, if the creditors were skittish before, this ain't going to help. That much is clear.",
+      "zh": "您还要我回答吗，先生？说真的，如果债权人之前就心存疑虑，现在这情况只会雪上加霜。这一点毋庸置疑。"
+    },
+    {
+      "id": 98,
+      "start_sec": 1149,
+      "speaker": "Brett Snyder",
+      "en": "But rising fuel costs, it just makes a tougher case for any ULCC, because they rely on keeping fares as low as possible, and they can't do that when their costs are going to be higher.",
+      "zh": "但燃油成本上升对任何超低成本航司（ULCC）来说都是更大的打击，因为它们依赖尽可能压低票价，而当成本上升时，它们就无法做到这一点。"
+    },
+    {
+      "id": 99,
+      "start_sec": 1161,
+      "speaker": "Brett Snyder",
+      "en": "But specifically on the A320ceo fleet, I don't think it changes anything about their strategy. It just means that, you know, with low ownership costs, they may have to sit those airplanes even more on off-peak times where they can't cover their costs.",
+      "zh": "不过具体到A320ceo机队，我不认为这会改变他们的策略。这只意味着，由于飞机持有成本低，在无法覆盖运营成本的非高峰时段，他们可能不得不让这些飞机更多地停场。"
+    },
+    {
+      "id": 100,
+      "start_sec": 1178,
+      "speaker": "Brett Snyder",
+      "en": "So I do not have high hopes for Spirit in this world right now.",
+      "zh": "所以，在目前的环境下，我对精神航空不抱太大希望。"
+    },
+    {
+      "id": 101,
+      "start_sec": 1184,
+      "speaker": "Jon Ostrower",
+      "en": "Definitely does not help. By the way, what ever happened to fuel hedging for the US carriers?",
+      "zh": "确实毫无帮助。顺便问一句，美国航司的燃油套期保值后来怎么样了？"
+    },
+    {
+      "id": 102,
+      "start_sec": 1190,
+      "speaker": "Brett Snyder",
+      "en": "Oh, yes. It's much less of a thing these days than it used to be. Remember in 2008 when Southwest was hedged and promptly used that to stay profitable unlike everyone else? They",
+      "zh": "哦，对。如今这比以前少见多了。还记得2008年西南航空做了燃油对冲，并借此在其他航司亏损时保持了盈利吗？他们"
+    },
+    {
+      "id": 103,
+      "start_sec": 1202,
+      "speaker": "Brett Snyder",
+      "en": "should have used it to fix their business, but that's a whole different issue. Anyway, Southwest recently decided it would hedge no longer.",
+      "zh": "本该借此整顿业务，但那是另一个话题了。不管怎么说，西南航空最近决定不再进行燃油套期保值。"
+    },
+    {
+      "id": 104,
+      "start_sec": 1210,
+      "speaker": "Brett Snyder",
+      "en": "Hedging has gotten more expensive with volatility, so, you know, some airlines gave this up years ago. Southwest is just a recent one to do that.",
+      "zh": "随着市场波动加剧，对冲成本变得越来越高，所以一些航司多年前就放弃了，西南航空只是最近才这样做。"
+    },
+    {
+      "id": 105,
+      "start_sec": 1218,
+      "speaker": "Brett Snyder",
+      "en": "And that doesn't really bother me in most cases because of the expense, but it certainly makes for higher costs in the immediate term for airlines that used to have more buffer.",
+      "zh": "考虑到高昂的费用，在大多数情况下我并不觉得这有什么问题，但对于过去拥有更多缓冲空间的航司来说，这无疑会在短期内推高成本。"
+    },
+    {
+      "id": 106,
+      "start_sec": 1230,
+      "speaker": "Brett Snyder",
+      "en": "In Europe, fuel hedging is still more prevalent than in the US, so British Airways, for example, through IAG, their parent, said on March 10th that it is holding off on fare increases because of its hedges.",
+      "zh": "在欧洲，燃油套期保值仍比美国更为普遍。例如，英国航空通过其母公司国际航空集团（IAG）在3月10日表示，由于拥有对冲保护，他们暂缓了票价上调。"
+    },
+    {
+      "id": 107,
+      "start_sec": 1245,
+      "speaker": "Brett Snyder",
+      "en": "That gives it a little more room to wait it out and see if this is going to be long-lasting.",
+      "zh": "这给了他们更多的喘息空间，可以观望一下这波上涨是否会持续很久。"
+    },
+    {
+      "id": 108,
+      "start_sec": 1250,
+      "speaker": "Brett Snyder",
+      "en": "And Ryanair certainly looks like the smartest guy in the room, having locked in 80% of its fuel purchasing at $67 a barrel all the way through April of next year.",
+      "zh": "而瑞安航空看起来无疑是最聪明的，他们以每桶67美元的价格锁定了截至明年4月的80%燃油采购量。"
+    },
+    {
+      "id": 109,
+      "start_sec": 1261,
+      "speaker": "Brett Snyder",
+      "en": "Then again, if oil crashes to $30 a barrel, Ryanair will look like the dumbest guy in the room, so that's always the risk you take.",
+      "zh": "话又说回来，如果油价暴跌至每桶30美元，瑞安航空就会看起来像最蠢的那个，所以这就是你永远要承担的风险。"
+    },
+    {
+      "id": 110,
+      "start_sec": 1270,
+      "speaker": "Jon Ostrower",
+      "en": "Well, yeah, it's a huge risk. That's why hedging is gambling, but that's how it works sometimes.",
+      "zh": "嗯，是的，风险很大。这就是为什么对冲本质上是赌博，但有时候事情就是这样运作的。"
+    },
+    {
+      "id": 111,
+      "start_sec": 1276,
+      "speaker": "Brett Snyder",
+      "en": "So I know we can't get through a discussion with you, Jon, without talking about aircraft manufacturers. So what does this all mean from their perspective?",
+      "zh": "Jon，我知道跟你聊天肯定绕不开飞机制造商。那么从他们的角度来看，这一切意味着什么？"
+    },
+    {
+      "id": 112,
+      "start_sec": 1283,
+      "speaker": "Jon Ostrower",
+      "en": "Well, look, this still isn't as bad for Boeing and Airbus customers as 2008 when oil hit $148 per barrel.",
+      "zh": "听着，对波音和空客的客户来说，目前的情况还没有2008年油价飙升至每桶148美元时那么糟糕。"
+    },
+    {
+      "id": 113,
+      "start_sec": 1295,
+      "speaker": "Jon Ostrower",
+      "en": "Look, if you go back in time to July of '08, when that peak hit on July 11th of that year, two days later—mostly by coincidence, but also very much timely—CFM, the joint venture between GE and Safran, launched the LEAP-X engine.",
+      "zh": "回想2008年7月，就在那年7月11日油价触顶的两天后——虽然很大程度上是巧合，但也非常及时——通用电气和赛峰集团的合资企业CFM推出了LEAP-X发动机。"
+    },
+    {
+      "id": 114,
+      "start_sec": 1312,
+      "speaker": "Jon Ostrower",
+      "en": "We know that today as the LEAP-1A and the LEAP-1B and the LEAP-1C, on the A320neo, 737 MAX, and Comac C919.",
+      "zh": "也就是我们今天所知的LEAP-1A、LEAP-1B和LEAP-1C，分别配装在空客A320neo、波音737 MAX和中国商飞C919上。"
+    },
+    {
+      "id": 115,
+      "start_sec": 1319,
+      "speaker": "Jon Ostrower",
+      "en": "Look, they were touting 16% better fuel efficiency at that point, and they even talked about, you know, paying $4 a gallon in jet fuel at the pump at that point.",
+      "zh": "当时他们宣传燃油效率提升了16%，甚至还提到了每加仑4美元的航空煤油零售价。"
+    },
+    {
+      "id": 116,
+      "start_sec": 1329,
+      "speaker": "Jon Ostrower",
+      "en": "The Pratt geared turbofan was launched about six, seven months earlier at the end of 2007 with Mitsubishi and Bombardier on the MRJ, the Mitsubishi Regional Jet, and also the CSeries.",
+      "zh": "普惠齿轮传动涡扇发动机（GTF）则早了大约六七个月，在2007年底随三菱的MRJ支线客机和庞巴迪C系列一同启动。"
+    },
+    {
+      "id": 117,
+      "start_sec": 1341,
+      "speaker": "Jon Ostrower",
+      "en": "But look, it would take another eight years before either of these engines entered service. This business moves at a glacial pace.",
+      "zh": "但你看，这两款发动机又过了八年才正式投入商业运营（EIS）。这个行业的发展节奏如同冰川移动一般缓慢。"
+    },
+    {
+      "id": 118,
+      "start_sec": 1349,
+      "speaker": "Jon Ostrower",
+      "en": "Of course, back then everything collapsed a few months later as the global financial crisis took hold, but Airbus launched the neo coming out of the downturn in December 2010. Boeing followed suit with the MAX in July 2011.",
+      "zh": "当然，当时几个月后全球金融危机爆发，一切都崩溃了。不过空客在2010年12月走出低谷时推出了neo，波音也在2011年7月紧随其后推出了MAX。"
+    },
+    {
+      "id": 119,
+      "start_sec": 1362,
+      "speaker": "Jon Ostrower",
+      "en": "The memories of that 2008 oil peak combined with very low interest rates meant that Boeing and Airbus got to accumulate record backlogs for both the 737 MAX and A321neo that have been only coming off of their production lines for less than a decade.",
+      "zh": "2008年高油价的惨痛记忆加上极低的利率，让波音和空客为737 MAX和A321neo积累了创纪录的储备订单，而这些飞机下线交付至今还不到十年。"
+    },
+    {
+      "id": 120,
+      "start_sec": 1378,
+      "speaker": "Jon Ostrower",
+      "en": "Look, here we are more than a decade and a half since that crisis, and those programs now have found themselves not being able to get airplanes fast enough to the airlines who need them. That was before this crisis.",
+      "zh": "如今距离那场危机已经过去十五年多了，这些项目现在面临的问题是无法足够快地向急需飞机的航司交付飞机。而这还是在本次危机爆发之前。"
+    },
+    {
+      "id": 121,
+      "start_sec": 1389,
+      "speaker": "Jon Ostrower",
+      "en": "COVID hit, supply chains meant a crimp in airline capacity as global GDP is now 25% larger than in 2019. So the need for capacity is greater than ever.",
+      "zh": "新冠疫情爆发后，供应链问题限制了航司运力，而如今全球GDP已比2019年增长了25%。因此，市场对运力的需求比以往任何时候都大。"
+    },
+    {
+      "id": 122,
+      "start_sec": 1400,
+      "speaker": "Jon Ostrower",
+      "en": "It's not equal across the world, but there is a healthy demand for new airplanes, and that looks unchanged at this point.",
+      "zh": "世界各地的需求并不均衡，但对新飞机的健康需求依然存在，目前来看这一点没有改变。"
+    },
+    {
+      "id": 123,
+      "start_sec": 1409,
+      "speaker": "Brett Snyder",
+      "en": "All right, so everyone's just doing their thing, working on these long timelines that it just doesn't have an impact yet, but I suppose it could if this becomes more of a structural change for some reason. But for now, everyone's just kind of doing their thing.",
+      "zh": "好吧，也就是说大家还是按部就班，在这些漫长的时间周期里推进项目，目前还没有受到影响。不过我想如果出于某种原因这演变成更结构性的变化，那可能会有影响。但就目前而言，大家还是各干各的。"
+    },
+    {
+      "id": 124,
+      "start_sec": 1425,
+      "speaker": "Jon Ostrower",
+      "en": "Yeah, no one's getting out of line. But I think that's the thesis for now. Look, capital expenditures look really tough when you're potentially hemorrhaging billions of dollars.",
+      "zh": "是的，没人退出排队。不过我认为这只是目前的判断。听着，当你可能正在亏损数十亿美元时，资本支出看起来会非常棘手。"
+    },
+    {
+      "id": 125,
+      "start_sec": 1434,
+      "speaker": "Jon Ostrower",
+      "en": "Richard Aboulafia, who heads up the AeroDynamic Advisory team, has an old adage that I think rings true here. He says when airlines make money, they order airplanes. If they continue to make money, they take delivery of those airplanes.",
+      "zh": "航空动力咨询公司（AeroDynamic Advisory）负责人Richard Aboulafia有句老话在这里非常贴切：航司赚钱时就会订购飞机，如果他们继续赚钱，就会接收这些飞机。"
+    },
+    {
+      "id": 126,
+      "start_sec": 1448,
+      "speaker": "Jon Ostrower",
+      "en": "This is a very cyclical business, and these are long lead-time items. I think it's going to be really interesting to see what types of airplanes are going to be needed in the years ahead.",
+      "zh": "这是一个周期性极强的行业，而且这些都是交付周期很长的产品。我认为未来几年市场会需要什么样的飞机，将会非常值得关注。"
+    },
+    {
+      "id": 127,
+      "start_sec": 1458,
+      "speaker": "Jon Ostrower",
+      "en": "I think generally widebody demand has been surging continuously as a replacement need for older airplanes. Look, Boeing and Airbus last year delivered something like just north of half the number of widebody airplanes that they did in 2018.",
+      "zh": "总体而言，由于老旧飞机的替换需求，宽体机需求一直在持续飙升。波音和空客去年交付的宽体机数量，大约只比2018年的一半多一点。"
+    },
+    {
+      "id": 128,
+      "start_sec": 1474,
+      "speaker": "Jon Ostrower",
+      "en": "The pandemic recovery has not happened yet on the widebody front. And I think there's an interesting element that kind of collides with this, coming full circle on the conversation.",
+      "zh": "在宽体机领域，疫情后的复苏其实还没有真正到来。而且我认为这里还有一个有趣的因素与之交汇，让我们的讨论回到了原点。"
+    },
+    {
+      "id": 129,
+      "start_sec": 1483,
+      "speaker": "Jon Ostrower",
+      "en": "All these airspace closures really do underscore the need for longer range. Not to connect more distant points, but to just get around closed airspace. And I think it's really interesting as we watch this unfold with the...",
+      "zh": "所有这些空域关闭确实凸显了对更长航程的需求。这并不是为了连接更遥远的目的地，而仅仅是为了绕开关闭的空域。随着事态的发展，我认为这真的很有意思……"
+    },
+    {
+      "id": 130,
+      "start_sec": 1498,
+      "speaker": "Jon Ostrower",
+      "en": "...tanker situation on the water, and also cargo transport. The same goes for a coming generation of super freighters, like A350 Freighter, 777-8F, which are going to be here in the coming years, which will effectively take delivery of some goods off of the water, which we've increasingly seen them being threatened as a result of this conflict and others.",
+      "zh": "……海上油轮的局势，以及货物运输也是如此。即将面世的新一代超级货机也一样，比如A350F、777-8F，它们将在未来几年投入运营，届时实际上会把一部分原本走海运的货物转移到空运，而我们越来越多地看到海运正受到这场冲突及其他事件的影响。"
+    },
+    {
+      "id": 131,
+      "start_sec": 1519,
+      "speaker": "Jon Ostrower",
+      "en": "So I think it's going to be interesting to watch that play out, especially when a lower unit cost option is available, when there's also a crap ton of performance in these, you know, 100-plus ton payload freighters that are coming to the market.",
+      "zh": "所以我认为观察这一趋势的演变会非常有趣，尤其是在有了单位成本更低的选择，而且这些即将进入市场的百吨以上载荷货机还具备极强性能的情况下。"
+    },
+    {
+      "id": 132,
+      "start_sec": 1534,
+      "speaker": "Brett Snyder",
+      "en": "All right, so that's just one piece of the pie here, even as we talk about the importance of this. Oil's not the only cost issue right now that's showing its head, right?",
+      "zh": "好吧，即使我们一直在谈论这件事的重要性，这也只是冰山一角。油价并不是目前唯一冒出来的成本问题，对吧？"
+    },
+    {
+      "id": 133,
+      "start_sec": 1547,
+      "speaker": "Jon Ostrower",
+      "en": "Oh no, completely. I mean, look, we've talked how many times about the role engines are playing on this entire business. The reality is that a sustained major spike in oil and jet fuel price is colliding with aircraft and engine maintenance, primarily engine.",
+      "zh": "哦不，完全不是。我们都已经谈过多少次发动机在整个行业中所扮演的角色了。现实情况是，原油和航油价格持续大幅飙升，正与飞机和发动机的维修成本碰撞在一起，尤其是发动机。"
+    },
+    {
+      "id": 134,
+      "start_sec": 1564,
+      "speaker": "Jon Ostrower",
+      "en": "That's driven up costs heavily. I think I heard recently that maintenance prices are up 35% over the last several years. This is driven by the new technology engines that were born during the 2008 oil peak.",
+      "zh": "这大幅推高了成本。我最近好像听到说，过去几年维修价格上涨了35%。这主要是由2008年油价峰值期间诞生的那一代新技术发动机所推动的。"
+    },
+    {
+      "id": 135,
+      "start_sec": 1578,
+      "speaker": "Jon Ostrower",
+      "en": "They're scarce, and aircraft manufacturers are trying to keep up. And the production coming out of GE, Safran, and Pratt right now are also disproportionately, based on history, going to spares for the fleet to address groundings of aircraft, durability issues, but also, you know, as the GTF deals with powder metal issues as those engines head to the shop for refurbishment.",
+      "zh": "这些发动机非常紧缺，飞机制造商也在拼命追赶进度。从历史上看，GE、赛峰和普惠目前生产的发动机中，有不成比例的一部分都作为备件流向了机队，用来解决飞机停场和耐久性问题，同时也用于应对普惠GTF发动机的粉末金属问题，因为这些发动机正陆续返厂翻修。"
+    },
+    {
+      "id": 136,
+      "start_sec": 1602,
+      "speaker": "Jon Ostrower",
+      "en": "The fuel price over the last few years, there was a consensus in the industry that those costs were effectively completely eating the fuel burn benefit of those engines. I'll be extremely curious to see the math on that as we roll through this oil shock and whether or not those start penciling out in the positive again.",
+      "zh": "过去几年的燃油价格水平下，业内有一个共识，那就是这些维修成本实际上完全吞噬了这些发动机的节油效益。随着我们经历这场石油冲击，我非常好奇这笔账会怎么算，以及这些发动机是否会重新开始在账面上变得划算。"
+    },
+    {
+      "id": 137,
+      "start_sec": 1624,
+      "speaker": "Brett Snyder",
+      "en": "You've been listening to The Air Show. If you have suggestions or questions for us, or if you're interested in sponsoring the podcast, go to our website theairshowpodcast.com to get in touch.",
+      "zh": "感谢收听《The Air Show》。如果你对我们有建议或问题，或者有意赞助本播客，请访问我们的网站 theairshowpodcast.com 与我们联系。"
+    },
+    {
+      "id": 138,
+      "start_sec": 1634,
+      "speaker": "Jon Ostrower",
+      "en": "Leo Duran produced and edited this episode. Our theme music is by Joshua Mosier. Thanks for listening, and we'll be back soon.",
+      "zh": "本期节目由 Leo Duran 制作并剪辑。主题曲由 Joshua Mosier 创作。感谢收听，我们很快再见。"
+    }
+  ]
+}
